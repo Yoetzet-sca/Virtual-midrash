@@ -244,6 +244,11 @@ input::placeholder { color: var(--sky); opacity: 1; }
 .insta-title { font-size: 15px; line-height: 1.25; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .insta-go { position: absolute; left: 12px; right: 12px; bottom: 16px; }
 .insta-go .btn { min-height: 48px; }
+.speed-row { display: flex; align-items: center; justify-content: center; gap: 26px; }
+.speed-row .round { width: 56px; height: 56px; font-size: 30px; font-weight: 700; line-height: 1; }
+.speed-row .round:disabled { opacity: 0.35; }
+.speed-now { font: 800 40px var(--display); min-width: 120px; text-align: center; }
+.chips.center { justify-content: center; }
 .sheet-back { position: absolute; inset: 0; background: rgba(4, 14, 26, 0.7); display: flex; align-items: flex-end; z-index: 5; }
 .sheet { width: 100%; background: var(--panel); border-radius: 20px 20px 0 0; padding: 22px 20px calc(22px + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 12px; }
 .sheet h2 { font-family: var(--display); font-size: 20px; line-height: 1.2; }

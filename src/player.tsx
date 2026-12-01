@@ -7,7 +7,7 @@ import { track, listened } from './analytics';
 type Player = {
   cls: ClassItem | null; playing: boolean; time: number; duration: number; error: string;
   rate: number;
-  play: (c: ClassItem, at?: number) => void; pause: () => void; toggle: (c: ClassItem) => void; seek: (t: number) => void; skip: (by: number) => void; cycleRate: () => void;
+  play: (c: ClassItem, at?: number) => void; pause: () => void; toggle: (c: ClassItem) => void; seek: (t: number) => void; skip: (by: number) => void; setSpeed: (n: number) => void;
 };
 const Ctx = createContext<Player | null>(null);
 export const usePlayer = () => useContext(Ctx)!;
@@ -110,9 +110,9 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
   }, [play]);
   const seek = useCallback((t: number) => { if (audio.current) audio.current.currentTime = t; }, []);
   const skip = useCallback((by: number) => { const a = audio.current; if (a) a.currentTime = Math.max(0, Math.min(a.duration || Infinity, a.currentTime + by)); }, []);
-  const cycleRate = useCallback(() => {
-    const steps = [1, 1.25, 1.5, 2];
-    const next = steps[(steps.indexOf(getPrefs().rate || 1) + 1) % steps.length];
+  // Any speed from half to triple, in tenths. It is remembered for the next class.
+  const setSpeed = useCallback((n: number) => {
+    const next = Math.round(Math.max(0.5, Math.min(3, n)) * 10) / 10;
     setPrefs({ rate: next }); setRate(next);
     if (audio.current) audio.current.playbackRate = next;
   }, []);
@@ -127,6 +127,6 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
     set('nexttrack', next ? () => play(next) : null);
   }, [cls, classes, skip, play]);
 
-  const value = useMemo(() => ({ cls, playing, time, duration, error, rate, play, pause, toggle, seek, skip, cycleRate }), [cls, playing, time, duration, error, rate, play, pause, toggle, seek, skip, cycleRate]);
+  const value = useMemo(() => ({ cls, playing, time, duration, error, rate, play, pause, toggle, seek, skip, setSpeed }), [cls, playing, time, duration, error, rate, play, pause, toggle, seek, skip, setSpeed]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

@@ -28,7 +28,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const [vDur, setVDur] = useState(0);
   const [vRate, setVRate] = useState(1);
   const vSeek = (to: number) => { const s = Math.max(0, vDur ? Math.min(vDur - 1, to) : to); setVTime(s); tellVideo('seekTo', [s, true]); };
-  const vCycleRate = () => { const steps = [1, 1.25, 1.5, 2]; const next = steps[(steps.indexOf(vRate) + 1) % steps.length]; setVRate(next); tellVideo('setPlaybackRate', [next]); };
+  // YouTube only plays at quarter steps (1, 1.25, 1.5…), so videos move by 0.25 where audio classes move by 0.1.
+  const vSetRate = (n: number) => { const next = Math.max(0.5, Math.min(2, Math.round(n * 4) / 4)); setVRate(next); tellVideo('setPlaybackRate', [next]); };
+  const [speed, setSpeedOpen] = useState<'' | 'audio' | 'video'>(''); // the speed picker, and which player it is for
   const toggleVideo = () => { tellVideo(videoPaused ? 'playVideo' : 'pauseVideo'); setVideoPaused(!videoPaused); };
   useEffect(() => {
     const onMessage = (e: MessageEvent) => {
@@ -262,7 +264,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                   <input type="range" disabled={!mine} aria-label="Position in class" min={0} max={Math.max(1, Math.floor((mine && p.duration) || c.durationSec))} value={Math.floor(mine ? p.time : prefs.positions[c.id]?.[0] || 0)} onChange={(e) => p.seek(Number(e.target.value))} />
                   <span className="scrub-time">{clock((mine && p.duration) || c.durationSec)}</span>
                   <button disabled={!mine} onClick={() => p.skip(30)} aria-label="Forward 30 seconds">+30</button>
-                  <button disabled={!mine} onClick={p.cycleRate} aria-label={'Speed ' + p.rate + ' times'} className="rate">{p.rate}×</button>
+                  <button disabled={!mine} onClick={() => setSpeedOpen('audio')} aria-label={'Speed ' + p.rate + ' times. Change speed.'} className="rate">{p.rate}×</button>
                 </div>
               )}
               {isVideo && (() => {
@@ -277,7 +279,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                     <input type="range" disabled={!open} aria-label="Position in video" min={0} max={Math.max(1, Math.floor(length))} value={Math.floor(open ? vTime : 0)} onChange={(e) => vSeek(Number(e.target.value))} />
                     <span className="scrub-time">{length ? clock(length) : ''}</span>
                     <button disabled={!open} onClick={() => vSeek(vTime + 30)} aria-label="Forward 30 seconds">+30</button>
-                    <button disabled={!open} onClick={vCycleRate} aria-label={'Speed ' + vRate + ' times'} className="rate">{open ? vRate : 1}×</button>
+                    <button disabled={!open} onClick={() => setSpeedOpen('video')} aria-label={'Speed ' + vRate + ' times. Change speed.'} className="rate">{open ? vRate : 1}×</button>
                   </div>
                 );
               })()}
@@ -339,6 +341,28 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
               <div className="spread"><b className="insta-title">{c.title}</b><button className="btn small ghost" onClick={() => setInsta('')}>Close</button></div>
               <iframe title={c.title} src={`https://www.instagram.com/reel/${c.instagram}/embed/`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="yes" />
               <a className="muted small center" href={c.link} target="_blank" rel="noreferrer">Open in Instagram</a>
+            </div>
+          </div>
+        );
+      })()}
+      {speed && (() => {
+        const video = speed === 'video';
+        const now = video ? vRate : p.rate;
+        const step = video ? 0.25 : 0.1;
+        const set = (n: number) => (video ? vSetRate(n) : p.setSpeed(n));
+        const show = (n: number) => String(Math.round(n * 100) / 100);
+        return (
+          <div className="sheet-back" onClick={() => setSpeedOpen('')}>
+            <div className="sheet speed" role="dialog" aria-label="Playback speed" onClick={(e) => e.stopPropagation()}>
+              <h2>Speed</h2>
+              <div className="speed-row">
+                <button className="round line" onClick={() => set(now - step)} disabled={now <= 0.5} aria-label="Slower">−</button>
+                <b className="speed-now" aria-live="polite">{show(now)}×</b>
+                <button className="round line" onClick={() => set(now + step)} disabled={now >= (video ? 2 : 3)} aria-label="Faster">+</button>
+              </div>
+              <div className="chips wrap center">{(video ? [1, 1.25, 1.5, 1.75, 2] : [1, 1.2, 1.5, 1.8, 2]).map((n) => <button key={n} className={'chip' + (Math.abs(now - n) < 0.01 ? ' on' : '')} onClick={() => set(n)}>{show(n)}×</button>)}</div>
+              {video && <p className="muted small center">YouTube videos change speed in steps of 0.25.</p>}
+              <button className="btn wide ghost" onClick={() => setSpeedOpen('')}>Done</button>
             </div>
           </div>
         );
