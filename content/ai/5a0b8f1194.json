@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2428405437",
+ "title": "The Berakhah on Tevilat Kelim (2)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction: Speaking between immersing utensils",
+   "about": "Tevilat Kelim berakha and speaking in between utensils at the Mikveh"
+  },
+  {
+   "at": 50,
+   "title": "Hilchot Shehita in Shulhan Arukh",
+   "about": "Comparing Tevilat Kelim to speaking between multiple slaughterings in Yore De'a"
+  },
+  {
+   "at": 104,
+   "title": "Two opinions in Shulhan Arukh on Shehita",
+   "about": "Tosafot and Rosh versus Ramban and Rashba in Masekhet Hullin"
+  },
+  {
+   "at": 157,
+   "title": "Rationales of Tosafot, Rosh, Ramban, and Rashba",
+   "about": "Distinguishing completed misvot from ongoing ones and non-obligatory acts"
+  },
+  {
+   "at": 256,
+   "title": "Stam and Yesh Omrim versus Safek Berakhot",
+   "about": "Applying Shulhan Arukh decision rules and the Taz on Safek Berakhot"
+  },
+  {
+   "at": 406,
+   "title": "Hilchot Sisit and wearing multiple garments",
+   "about": "Shulhan Arukh Orach Hayim Siman Chet and views of later Poskim"
+  },
+  {
+   "at": 504,
+   "title": "Conclusion on Tevilat Kelim",
+   "about": "Applying Safek Berakhot Lehakil when speaking during immersion"
+  }
+ ],
+ "unsupported": [
+  "multiple",
+  "requires",
+  "scenario",
+  "rulings",
+  "putting",
+  "drawing",
+  "poskim",
+  "applies",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether speaking between immersing multiple utensils at the Mikveh requires repeating the Berakha. He compares this scenario to rulings in Shulhan Arukh regarding speaking between slaughtering animals in Hilchot Shehita and putting on multiple garments in Hilchot Sisit. Drawing from opinions of Tosafot, Rosh, Ramban, Rashba, the Taz, Pri Megadim, and other Poskim, he discusses how the principle of Safek Berakhot applies to Tevilat Kelim.",
+ "subjects": [
+  "Tevilat Kelim",
+  "Hefsek bidibur",
+  "Shulhan Arukh",
+  "Hilchot Shehita",
+  "Hilchot Sisit",
+  "Tosafot and Rosh",
+  "Ramban and Rashba",
+  "Safek Berakhot Lehakil",
+  "Taz"
+ ],
+ "questions": [
+  "Does speaking between immersing utensils require repeating the Berakha?",
+  "How does Shulhan Arukh handle speaking in between multiple acts of Shehita?",
+  "What is the difference between completing an obligatory Misva and an optional act regarding a Hefsek?",
+  "How does the principle of Safek Berakhot apply to speaking between putting on multiple Sisit garments?"
+ ],
+ "quality": "good",
+ "terms": "beracha make arukh shechita mitzvah youre dont another shohan thats first need siman situation talked berakha rosh talk new shouldnt speaking utensil utensils amrim finished halakha made opinion principle regards shulhan stam tevilat whats berachot bringing chet chiyuv eat generally immersing kelim maran means slaughtering spoke theres though time wearing writes yesh achat approach argument best children circumstance cornered course even explain following food hilchot katan keli kistam kulam maintain meat next opinions others presented question rabbi rashba safek saif should situations talking taz tevila theory tosafot use accidentally afterwards already although approaches ate bedikat berakhot berura besisit bet braha bura certain circumstances cited clear clothing come david dea doesnt done follow four fundamentally havent hefsek hefseq hefzik immersed kof later law laws lehakil masechet megadim mishnah morning name necessitate obligation obligatory orachayim point prim ramban saw second separation several similar sissit sisyot speak stamm start talet tet thereafter therefore vyesh vyesho whether whole yesho yod yore yotet yourself abraham absolutely accompanied acheret address adonai afpeva against ago agree agrees akin alternatively amen animal animals apply appropriate arbaa arent aruch asher aside back bakkenafot bamudbet bank baruch bchananya bdibur begadim begin ben benakashah bidibur bigadim binyan biracha book brief briefly bring called cant cases certainly chiyuvit chulina citing clearly cloak cloaks comes common considered continue continued corners covered daatom dach deal dealing didnt different dispute distinction distinguish distinguishes don earliest eating effectively else every everybody everyone example exception explaining fact find finish followed gadol garments glasses great greatest hadeh halachic halachically halel hamet happened hayavim hayim hearing hefseek hefseh hes hichot hifzik hipsik home hulin hundred hundreds important imrotet indeed initial initially instead irrelevant itself joseph jsichah kaf kafah kafahayim kam kama kav kenafot kiddushan kol lahakel lahalakha lahave lchazor lealam levarich levasham lhalakha likewise lishhot loh lshechita lshitato magin mahlokit majority making manasakadur masyakhet matter matters meals mechuyabim mefsek megillah mentioned midst might mikveh mind mindset minutes minyan misvotah mitahila moment myself needs netilat never none nonetheless number obviously occasions ochor oftentimes oli omrim ones paam pairs paused people percent performance pesach pesachim peva place poschim posek positions poskin pots prefaced presenting presents primary principles purposefully purposes put quiet rambam rationale rav reality recall repeat respective respond rule sabal safeq saffek sareich sathik scheinberg seems segel sense shal shalar shofar shor shulchan siftedat simanim since single sivan slap someone specifically started starting starts state sticker still stopped style supposed take terminology theyre tibur tikiat together told tons tosfot translate try tvot types tzariq ulevarech uncertain unfortunately upon vadai vamen vamut vast velo vhayita vim vimdiber vracha vsivano wait wear words wore works wrist yadayim yesterday yet yivareche zayn zichron",
+ "words": 2035,
+ "language": "English",
+ "made": "2026-12-02",
+ "by": "groq whisper + gemini-3.6-flash"
+}
