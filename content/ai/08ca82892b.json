@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2427479274",
+ "title": "The Berakhah on Tevilat Kelim (1)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The nusach of the berakha",
+   "about": "Singular versus plural wording for tevilat kelim"
+  },
+  {
+   "at": 99,
+   "title": "Opinions of the poskim",
+   "about": "Shulhan Arukh, Me'iri, and Arukh HaShulhan"
+  },
+  {
+   "at": 293,
+   "title": "Comparing tevilat kelim to mezuzah",
+   "about": "Why the berakha structure differs between these mitzvot"
+  },
+  {
+   "at": 543,
+   "title": "Technical reasons for the distinction",
+   "about": "The ability to immerse multiple utensils at once"
+  }
+ ],
+ "unsupported": [
+  "forms",
+  "multiple",
+  "requires",
+  "upon",
+  "process"
+ ],
+ "claims": [
+  "The class also touches upon the halakha of speaking during the immersion process. (The teacher explicitly defers this topic to the next class: \"What are you doing in that situation? Is there another Berakha in place? ... We'll talk about that tomorrow.\")"
+ ],
+ "summary": "Rabbi Harari discusses the proper wording of the berakha for tevilat kelim, specifically addressing the distinction between the singular and plural forms when immersing one or multiple utensils. He examines the views of various poskim regarding this nusach and explores why this mitzvah requires a distinction in the berakha while other mitzvot, such as mezuzah, do not. The class also touches upon the halakha of speaking during the immersion process.",
+ "subjects": [
+  "Tevilat Kelim",
+  "Shulhan Arukh",
+  "Me'iri",
+  "Knesset HaGedola",
+  "Arukh HaShulhan",
+  "Peri Hadash",
+  "Shevet HaLevi",
+  "Levushem Mordechai",
+  "Chalkat Binyamin",
+  "Mezuzah",
+  "Halakha"
+ ],
+ "questions": [
+  "Should I say the berakha in the singular or plural if I am only immersing one utensil?",
+  "Why does the Shulhan Arukh distinguish between singular and plural for tevilat kelim but not for mezuzah?",
+  "Is the berakha valid if I use the plural form when immersing only one utensil?",
+  "Am I allowed to talk while I am in the middle of immersing my utensils?"
+ ],
+ "quality": "poor",
+ "terms": "kelim youre tevilat berakha utensil mezuzah utensils singular writes arukh plural putting talk action distinguish make mitzvah thats immersing keli mikveh regards shohan words bringing even jew means name non opposed single talking whether asher beracha dont general halakha ideal immersion made put sense siman supposed tivillat wall answer book class comes conversation door fact found halevi language maintains meiri mentions mezuzot mordechai parchment pause proper rabbi reason resh saying shevet should shulhan similar specifically suggests tivilat truth went ago alternatively amen another argue argues aruch ayin baruch basket binyamin circumstance converting different distinction doorpost doorposts either eli every example figurative fulfill gimel great hadash hes hundred ideally immerse impossible instead irrespective kaf kedishanu kedushan kof last look making masechet matter mentioned might mitzvot mushal nature never new nosech nuntet peri period problem rabbis referring reflect shem shouldnt shulchan side simankov sometimes taking teaching though time tomorrow use version vsivanu wouldnt written yevarech youll actual addition addressing adi adonalei against akin aleph although always anecdote answers anyway approach approaches aran argued arguments ashkenaz ashkenazi ashkenazic authorities avodah avodaz back background bamen banan based bayit bchol becoming bediavad began begin bhananiya blood bmisvahata bmitzvotah bought brakashar bring called calls cant certain certainly chalik chalkat chatechila children circumstances clarifying cohen commentary commentators community concept conjecture convert countries dach dafain days dean decided derived described difference dip discussed distinguishes distinguishing doesnt eastern easy epstein establish establishing european ever everyone exact exactly excuse explain explicitly eyes familiar feel fell felt finish five following france fulfilled fundamental furthermore gemara gemaraan germany guess guessing hagedola halakhot halekehet harambam hashulhan hatorah hem hemudbet hizki idea ill indeed interpretation irudu ivano jewishness jews kabalat kedosh kerim kidding kilim knesset known kofkaf kovkaf later leberakha lebushem lefichach left levushem likbo likboa likvah living livvusheh long looked lower maasim mahadurah maintain manufactured maran matot matters may mechel medieval medina medinot mention mentioning merasa mevarech mezuzahs mid midyan miiri milah min minha minhagin misnomer mitzrayim moment morning myself nearly nonetheless nosah noted noun nundalet nusach nushaot olam onset otchet page parashat parenthetically past peh person pesukim petet place poskim possibly posted potential potentially probably production purchased question quite rabbanan raised rama ready reish remind return reviaah rishonim ritva rubir saif sake scroll semen sfaradi shelo shenayim sides sifaradi sign silva simple simply situation sman somewhat southern spain speak start still straightforward structure svaradi swoop talmud tavis teach technical tell tells ten terms tevilah thatll theres tifilin times torah tried try trying tushbot understand unideally using vardic vav versions vim vosner war wasnt water wife word wrong years yechiel yerushal yisiyah yisrael yom yore yoredah yoter youd youve zara zayin zekon",
+ "words": 2032,
+ "language": "English",
+ "made": "2026-12-04",
+ "by": "groq whisper + gemini-3.1-flash-lite"
+}
