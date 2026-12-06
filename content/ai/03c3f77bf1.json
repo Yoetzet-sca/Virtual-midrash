@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "id": "richard-tobias:265eb6b4-2f1e-4053-abb3-d9af75557ece",
+ "title": "Unpacking Midrash - Episode 2 (Vayigash I)",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Midrash on Parashat Vayigash",
+   "about": "Rosh Hodesh Tevet Rambam approaches and Aliyat Kohen"
+  },
+  {
+   "at": 50,
+   "title": "Yehuda, Yosef, and the Midrash on Hayesh Lakhem Av",
+   "about": "Yehuda quoting Yosef and the Midrash asking about having a father"
+  },
+  {
+   "at": 99,
+   "title": "Avraham Saving Lot Versus Selling Yosef",
+   "about": "Avraham rescuing Lot and the brothers dividing into three groups"
+  },
+  {
+   "at": 206,
+   "title": "Understanding the Emotion and Family Values",
+   "about": "The Hakhamim filling in the conversation and lessons on family values"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "prompt",
+  "readers",
+  "saving",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Vayigash concerning the conversation between Yehuda and Yosef about whether the brothers have a father or a brother. He explains how the Midrash understands this as asking whether the brothers walked in the ways of Avraham, who risked his life to save Lot. He discusses how the Hakhamim bring out the emotion between the brothers and prompt readers to think about family and personal values.",
+ "subjects": [
+  "Parashat Vayigash",
+  "Conversation between Yehuda and Yosef",
+  "Midrash on Hayesh lakhem av o ah",
+  "Avraham saving Lot",
+  "Selling Yosef into slavery",
+  "Three groups among the brothers",
+  "Children of Abraham, Yitzhak and Yaakov",
+  "Hakhamim filling in gaps in Tanakh"
+ ],
+ "questions": [
+  "Why does the Midrash question Yosef asking whether the brothers have a father?",
+  "How does the Midrash contrast the behavior of the brothers with Avraham saving Lot?",
+  "What three groups did the brothers divide into concerning Yosef?",
+  "What emotional conversation between Yosef and Yehuda do the Hakhamim bring out?"
+ ],
+ "quality": "good",
+ "terms": "father understand yosef brother midrash saying yehuda conversation hachamim begin day real trying brothers didnt don mother parashat read sell story three achiv aliyat another approaches ask asking avraham biological cannot course doesn dramatic earth emotion emotions even everybody family fathers first front great group happened hes hope imply kill last life meaning nephew number pasuk person question save should slavery sold standing today try values went words years able abraham ach adonis ago ahead alachat alive aliyah already although always amar anew answered approach around avadav avu aya back bderech beauty began ben bidrash bite black boy bring cant captured catalyst chachamim children chodesh come conversations cross deeper different difficult dig discussing divides doesnt ela ends every everyone feelings felt fill forget forth fresh fulfill gaps gone grandfather groups guy guys halakhtim happening hard hashem hated hayesh however imagine isaac ishmaelim jealous jump jumping kama kohen laatzil lachem later learn lemod lessons lines look looking master may meisal memdalen midrashim morals new nonetheless nothing opposed ourselves overwhelming packed page parents part particularly people perek perhaps pesukim philosophy picking pit plus possible pull pulling rambam rather religion rishon risk rosh sale scorpions second selling series servants shealat shehalakh shehaya shehlo snakes split start stem still take taking talk tanakh task tevet thank thousands throw tide understanding variables vayigash vehu veilu vkama walk ways weeks white wonderful wont worked world writes written yaakov yesterday youre yutet",
+ "words": 938,
+ "language": "English",
+ "made": "2026-12-06",
+ "by": "groq whisper + gemini-3.8-flash"
+}
