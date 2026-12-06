@@ -163,5 +163,16 @@
     "affiliations": [],
     "feed": "",
     "defaultTopic": "Minhag of the Week"
+  },
+  {
+    "id": "david-tawil",
+    "name": "Rabbi David Tawil",
+    "title": "",
+    "bio": "",
+    "photo": "",
+    "affiliations": [],
+    "feed": "https://open.spotify.com/show/weekly-parasha-with-rabbi-david-tawil",
+    "podcastName": "Weekly Parasha with Rabbi David Tawil",
+    "defaultTopic": "Parasha"
   }
 ]
