@@ -1,0 +1,56 @@
+{
+ "v": 8,
+ "id": "yt:_mouoE4UurE",
+ "title": "Sephardic Community HIG Plasma Drive",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Community blood drive announcement",
+   "about": "COVID, hospitalizations, community responsibilities, blood drive"
+  },
+  {
+   "at": 48,
+   "title": "Plasma treatments and Mount Sinai Hospital",
+   "about": "Convalescent plasma, Mitzva, HaKarat HaTov, Mount Sinai Hospital, HIG"
+  },
+  {
+   "at": 96,
+   "title": "Drive details and location",
+   "about": "Age requirements, She'erit Zion in the Tent, Ocean Parkway, pre-registration"
+  }
+ ],
+ "unsupported": [
+  "announces",
+  "purpose",
+  "used",
+  "asks",
+  "ages",
+  "announcement",
+  "location"
+ ],
+ "claims": [],
+ "summary": "Mr. Esses announces an antibody blood drive to be run by the community on Thursday, October 22nd, for the purpose of donating plasma. He explains that plasma is used by Mount Sinai Hospital to develop hyperimmune globulin, or HIG, to treat COVID-19. He asks people between the ages of 18 and 65 who have had COVID and recovered to pre-register and come to She'erit Zion in the Tent on Ocean Parkway.",
+ "subjects": [
+  "COVID-19",
+  "Antibody blood drive",
+  "Plasma",
+  "Mount Sinai Hospital",
+  "Hyperimmune globulin (HIG)",
+  "She'erit Zion in the Tent on Ocean Parkway",
+  "Mitzva"
+ ],
+ "questions": [
+  "When is the community blood drive taking place?",
+  "Where is the blood drive located?",
+  "Who is eligible to participate in the blood drive?",
+  "What is the plasma used for?"
+ ],
+ "quality": "good",
+ "terms": "plasma community covid family help lives 22nd antibody beg blood come donating hig home hospitals mount need needs october patients people please recovered recovering saving sinai thursday treatment acts administering affecting age already always amazing analyze another arrive basis coming convalescent daily definitely developing development drive effective extreme fight forefront getting globulin good hakarat hashem hatov hopes hospital hospitalizations hyperimmune job less level live members minutes mitzvah new news ocean option outcomes pandemic parkway partnered pick positive possible pre prevention process proven quarantine register responsibilities responsibility running saves secret sheerit simple slot soon still successfully take takes technology tent test tested time together treating treatments unfortunately updated zion",
+ "words": 317,
+ "language": "",
+ "speaker": "Mr. Alan Esses",
+ "made": "2026-12-07",
+ "by": "gemini (video) + gemini-3.5-flash-lite"
+}
