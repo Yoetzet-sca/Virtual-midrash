@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2457946092",
+ "title": "Haye Sara 1",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rashi on the years of Sara",
+   "about": "Bereshit Perekav Gimel Pasuk Aleph and the repetition of shana"
+  },
+  {
+   "at": 46,
+   "title": "The meaning of the ages",
+   "about": "Rashi on being like twenty regarding sins"
+  },
+  {
+   "at": 91,
+   "title": "Sara and the Akedah",
+   "about": "Midrash on Sara seeing the Akedah and her death"
+  },
+  {
+   "at": 139,
+   "title": "Avraham Abinu's return",
+   "about": "Avraham Abinu returning to Hebron from Be'er Sheba"
+  }
+ ],
+ "unsupported": [
+  "opening",
+  "listed",
+  "separately",
+  "circumstances",
+  "death",
+  "relation",
+  "abinu",
+  "movements",
+  "ages",
+  "return"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the opening pasuk of Parashat Hayei Sara in Bereshit, focusing on Rashi's explanation of why the years of Sara's life are listed separately. He also discusses the Midrash regarding the circumstances of Sara's death in relation to the Akedah and Avraham Abinu's movements.",
+ "subjects": [
+  "Parashat Hayei Sara",
+  "Bereshit",
+  "Rashi",
+  "Avraham Abinu",
+  "Sara",
+  "Yitzchak",
+  "Akedah",
+  "Be'er Sheba",
+  "Hebron"
+ ],
+ "questions": [
+  "Why does the Torah repeat the word shana when describing Sara's age?",
+  "What does it mean that Sara was like twenty when she was a hundred?",
+  "How did Sara die according to the Midrash?",
+  "Did Avraham Abinu tell Sara about the Akedah?"
+ ],
+ "quality": "good",
+ "terms": "bat shana twenty shes sins dead esrim hundred mea hebron pasuk rashi sara sheba sheva abraham ber comes haye home seven thats veesim years akedah came didn died doesnt dont exactly happened happening midrash never nope parashah penalized sarah shamaim shanaim still told wants watching work youre according akidah aleph alone already avraham back bar beautiful become beer beit bekol bereshit bilohat bring broken call called camera come conversation dies don ehad either else end explained expounded fine first follows gave gets gimel give hands hear hes individually instead isreem khlal lasmo lcha left les levkotai life live lived lives lkach lohat lomad mala mitzvah nechtav nedrash need next notice numbers old onshin parashat perekav person pulled recording regarding saras sarav sarkar satan sees shabbat shanim shareina shekol shenei sit somewhere spirit stop story suki tell themselves therefore theres thirteen three time times turn vayavor vayu veklal vision vsheva vyihiyu wasnt went whats wife word world yesara yichel yitzchak yofi zero",
+ "words": 604,
+ "language": "English",
+ "made": "2026-12-16",
+ "by": "groq whisper + gemini-3.1-flash-lite"
+}
