@@ -1,0 +1,22 @@
+name: Find shul channels
+# Run by hand: looks up the YouTube channels of the affiliate shuls and schools and prints what it finds. Changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      extra:
+        description: 'More names to look up, separated by |'
+        required: false
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/find-channels.mjs
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          EXTRA: ${{ inputs.extra }}

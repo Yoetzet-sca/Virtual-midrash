@@ -171,6 +171,8 @@ for (const y of settings.youtube || []) {
     for (const v of videos) {
       // A teacher's own channel files everything under that teacher; a shared channel goes by the name in the title.
       let teacherId = (y.teacherId && teachers.some((t) => t.id === y.teacherId) ? y.teacherId : null) || whoIs(v.title);
+      // A shul's or school's channel ("onlyNamed") brings in only the classes whose title names one of our teachers.
+      if (!teacherId && y.onlyNamed) continue;
       if (!teacherId) {
         teacherId = 'sca';
         if (!teachers.some((t) => t.id === 'sca')) teachers.push({ id: 'sca', name: 'Sephardic Community Alliance', title: 'Classes and events from the SCA', bio: '', photo: '', affiliations: [], feed: '', defaultTopic: '' });
