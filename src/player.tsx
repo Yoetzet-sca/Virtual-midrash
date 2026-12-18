@@ -97,7 +97,7 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
       if ('mediaSession' in navigator) {
         const t = teachers.find((x) => x.id === c.teacherId);
         const art = c.image || t?.photo;
-        navigator.mediaSession.metadata = new MediaMetadata({ title: c.title, artist: t?.name || 'Virtual Midrash', album: 'Virtual Midrash', artwork: art ? [{ src: art }] : [] });
+        navigator.mediaSession.metadata = new MediaMetadata({ title: c.title, artist: t?.name || 'Kol SCA', album: 'Kol SCA', artwork: art ? [{ src: art }] : [] });
       }
     }
     else if (at != null) a.currentTime = at; // same class: jump to that part

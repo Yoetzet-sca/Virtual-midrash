@@ -42,7 +42,7 @@ export function Give({ data }: { data: AppData }) {
   const mail = (subject: string, lines: string[]) => `mailto:${data.links.officeEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.filter(Boolean).join('\n'))}`;
   const contact = [`Name: ${name.trim()}`, `Phone: ${phone.trim()}`, `Email: ${email.trim()}`];
   const dedication = honoree.trim() ? `${honor === 'memory' ? 'In memory of' : 'In honor of'} ${honoree.trim()}` : '';
-  const sponsorMail = mail('Sponsor a class', ['I’d like to sponsor a class on Virtual Midrash.', '', `Class: ${cls || 'Any class — please choose for me'}`, dedication && `Dedication: ${dedication}`, '', ...contact]);
+  const sponsorMail = mail('Sponsor a class', ['I’d like to sponsor a class on Kol SCA.', '', `Class: ${cls || 'Any class — please choose for me'}`, dedication && `Dedication: ${dedication}`, '', ...contact]);
   const pledgeMail = mail('Pledge to the SCA', ['I’d like to make a pledge to the SCA.', '', `Amount: $${amount.trim()}`, '', ...contact, '', 'Please contact me to arrange payment.']);
   const hasContact = name.trim() && phone.trim() && /^\S+@\S+\.\S+$/.test(email.trim());
   const pick = (k: typeof kind) => { setKind(k); setShowForm(false); };
@@ -50,7 +50,7 @@ export function Give({ data }: { data: AppData }) {
   return (
     <div className="page">
       <img className="give-logo" src="./brand/sca-primary-white.png" alt="Sephardic Community Alliance" />
-      <div><h1 className="big">Keep the Torah flowing</h1><p className="muted">Your gift to the SCA keeps every class on Virtual Midrash free for the whole community.</p></div>
+      <div><h1 className="big">Keep the Torah flowing</h1><p className="muted">Your gift to the SCA keeps every class on Kol SCA free for the whole community.</p></div>
       <div className="seg three">
         <button className={kind === 'donate' ? 'on' : ''} aria-pressed={kind === 'donate'} onClick={() => pick('donate')}>Donate</button>
         <button className={kind === 'sponsor' ? 'on' : ''} aria-pressed={kind === 'sponsor'} onClick={() => pick('sponsor')}>Sponsor a class</button>

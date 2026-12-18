@@ -9,7 +9,7 @@ export function Splash({ onDone }: { onDone: () => void }) {
   return (
     <button className="splash" onClick={onDone} aria-label="Continue">
       <img src="./brand/intro.webp" alt="Sephardic Community Alliance" />
-      <b>Virtual Midrash</b><span>Learn Torah, anytime, anywhere</span>
+      <b>Kol SCA</b><span>Learn Torah, anytime, anywhere</span>
     </button>
   );
 }

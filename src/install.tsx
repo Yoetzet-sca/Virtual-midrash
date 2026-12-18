@@ -1,4 +1,4 @@
-// Suggests putting Virtual Midrash on the home screen, from the second visit on, until answered.
+// Suggests putting Kol SCA on the home screen, from the second visit on, until answered.
 import { useEffect, useState } from 'react';
 import { usePrefs, setPrefs } from './store';
 
@@ -21,7 +21,7 @@ export function InstallPrompt() {
   return (
     <div className="install" role="region" aria-label="Add to home screen">
       <img src="./brand/icon-192.png" alt="" />
-      <span><b>Keep Virtual Midrash on your home screen</b>
+      <span><b>Keep Kol SCA on your home screen</b>
         <small>{saved ? 'One tap to open, like an app.' : 'Tap the Share button below, then “Add to Home Screen”.'}</small></span>
       {saved && <button className="btn small" onClick={add}>Add</button>}
       <button className="install-x" onClick={done} aria-label="Dismiss">×</button>

@@ -7,7 +7,7 @@ export function Privacy({ data }: { data: AppData }) {
   return (
     <div className="page legal">
       <div className="head"><button className="round line" onClick={() => history.back()} aria-label="Back"><IBack size={22} /></button><h1>Privacy &amp; terms</h1></div>
-      <p className="muted small">Virtual Midrash is a project of the Sephardic Community Alliance. Last updated November 2026.</p>
+      <p className="muted small">Kol SCA is a project of the Sephardic Community Alliance. Last updated November 2026.</p>
 
       <h2 className="sub">The short version</h2>
       <p>There is no account and no sign-in. We don’t ask for your name, email or phone number, and we don’t know who you are. What you pick and what you listen to is kept on your own phone.</p>

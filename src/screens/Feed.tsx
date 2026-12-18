@@ -313,7 +313,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
       <header className="feed-top">
         <div className="feed-brand">
           <span className="mark"><img src="./brand/vm-mark.png" alt="" /></span>
-          <span><strong>Virtual Midrash</strong><small>Sephardic Community Alliance</small></span>
+          <span><strong>Kol SCA</strong><small>Sephardic Community Alliance</small></span>
           <span className="grow" />
           {erubUp.length > 0 && <a className="erub-pill" href="#/week"><span className="dot good" />ERUB {erubUp.length === data.erub.length ? 'UP' : erubUp[0].short.toUpperCase() + ' UP'}</a>}
           <a className="icon-btn has-badge" href="#/saved" aria-label={fresh > 0 ? `Your classes: ${fresh} new from teachers you follow` : 'Your classes'}><ISaved />{fresh > 0 && <span className="badge-dot">{fresh > 9 ? '9+' : fresh}</span>}</a>

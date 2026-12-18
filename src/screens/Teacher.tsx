@@ -24,7 +24,7 @@ export function TeacherPage({ data, id }: { data: AppData; id: string }) {
       <div className="page-body top">
         <div className="spread">
           <button className="round line" onClick={() => history.back()} aria-label="Back"><IBack size={22} /></button>
-          <button className="round line" onClick={() => shareLink(t.name + ' on Virtual Midrash', '/teacher/' + id)} aria-label="Share this page"><IShare size={20} /></button>
+          <button className="round line" onClick={() => shareLink(t.name + ' on Kol SCA', '/teacher/' + id)} aria-label="Share this page"><IShare size={20} /></button>
         </div>
         <div className="who"><Avatar t={t} size={104} ring /><h1>{t.name}</h1></div>
         {t.affiliations.length > 0 && (

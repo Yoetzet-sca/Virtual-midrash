@@ -13,17 +13,17 @@ const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').repl
 
 export function sharePage(c, teacher, siteUrl) {
   const title = c.title;
-  const by = [...new Set([teacher?.name, c.topic, 'Virtual Midrash', 'Sephardic Community Alliance'].filter(Boolean))].join(' · ');
+  const by = [...new Set([teacher?.name, c.topic, 'Kol SCA', 'Sephardic Community Alliance'].filter(Boolean))].join(' · ');
   // WhatsApp and iMessage show about two lines: the summary of the class if there is one, then who and where.
   const short = c.summary && (c.summary.length > 180 ? c.summary.slice(0, 180).replace(/\s+\S*$/, '') + '…' : c.summary);
-  const about = short ? `${short} — ${teacher?.name || 'Virtual Midrash'}` : by;
+  const about = short ? `${short} — ${teacher?.name || 'Kol SCA'}` : by;
   const own = teacher?.photo?.startsWith('./') ? siteUrl + teacher.photo.slice(2) : teacher?.photo; // a link preview needs a full address
   const image = c.image || own || siteUrl + 'brand/icon-512.png';
   const target = '../#/class/' + encodeURIComponent(c.id);
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Virtual Midrash">
+<meta property="og:site_name" content="Kol SCA">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(about)}">
 <meta name="description" content="${esc(about)}">
@@ -32,7 +32,7 @@ export function sharePage(c, teacher, siteUrl) {
 <meta name="twitter:card" content="summary">
 <meta http-equiv="refresh" content="0; url=${esc(target)}">
 <script>location.replace(${JSON.stringify(target)})</script>
-</head><body style="background:#0b2540;color:#fff;font-family:sans-serif;padding:24px"><p>${esc(title)}</p><p><a style="color:#f26a2e" href="${esc(target)}">Open in Virtual Midrash</a></p></body></html>`;
+</head><body style="background:#0b2540;color:#fff;font-family:sans-serif;padding:24px"><p>${esc(title)}</p><p><a style="color:#f26a2e" href="${esc(target)}">Open in Kol SCA</a></p></body></html>`;
 }
 
 await mkdir(new URL('dist/c/', root), { recursive: true });
