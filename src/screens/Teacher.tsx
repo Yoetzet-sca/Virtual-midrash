@@ -50,18 +50,18 @@ export function TeacherPage({ data, id }: { data: AppData; id: string }) {
           ))}
         </>}
 
-        {docs.length > 0 && <>
-          <div className="label">WRITTEN TORAH · {docs.length}</div>
-          <div className="rows">{docs.slice(0, allDocs ? docs.length : 4).map((d) => <DocRow key={d.id} d={d} />)}</div>
-          {!allDocs && docs.length > 4 && <button className="btn wide ghost" style={{ marginTop: 12 }} onClick={() => setAllDocs(true)}>Show all {docs.length}</button>}
-        </>}
-
         <div className="label">RECORDED CLASSES</div>
         {classes.length === 0 ? <p className="muted">No recorded classes yet.</p> : <>
           {topics.length > 2 && <Chips items={topics.map((k) => ({ id: k, label: k }))} value={topic} onPick={setTopic} />}
           <div className="rows">{shown.slice(0, count).map((c) => <ClassRow key={c.id} c={c} showTeacher={false} />)}</div>
           {!!data.older && <p className="muted small">Loading older classes…</p>}
           {shown.length > count && <button className="btn wide ghost" style={{ marginTop: 12 }} onClick={() => setCount(count + 60)}>Show older classes ({shown.length - count} more)</button>}
+        </>}
+
+        {docs.length > 0 && <>
+          <div className="label">WRITTEN TORAH · {docs.length}</div>
+          <div className="rows">{docs.slice(0, allDocs ? docs.length : 4).map((d) => <DocRow key={d.id} d={d} />)}</div>
+          {!allDocs && docs.length > 4 && <button className="btn wide ghost" style={{ marginTop: 12 }} onClick={() => setAllDocs(true)}>Show all {docs.length}</button>}
         </>}
       </div>
     </div>
