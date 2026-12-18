@@ -439,14 +439,14 @@ input::placeholder { color: var(--sky); opacity: 1; }
 
 .d-back { grid-row: 1; grid-column: 1 / -1; z-index: 6; background: rgba(4, 14, 26, 0.78); display: flex; align-items: flex-start; justify-content: center; padding: 32px 24px; overflow-y: auto; }
 .d-panel { position: relative; width: 100%; max-width: 880px; background: var(--panel); border-radius: 18px; overflow: hidden; box-shadow: 0 24px 80px rgba(0, 0, 0, 0.5); display: flex; flex-direction: column; }
-.d-panel.narrow { max-width: 520px; }
+.d-panel.narrow { max-width: 440px; }
 .d-panel > h2, .d-panel > p, .d-panel > .btn { margin: 20px 24px 0; align-self: flex-start; }
 .d-panel > .btn { margin-bottom: 24px; }
 .d-x { position: absolute; right: 12px; top: 12px; z-index: 2; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(7, 24, 43, 0.8); font-size: 24px; line-height: 1; }
 .d-x:hover { background: var(--orange); color: var(--ink); }
 .d-video { aspect-ratio: 16 / 9; background: #000; }
 .d-video iframe { width: 100%; height: 100%; border: 0; display: block; }
-.d-insta { height: min(70vh, 720px); background: #fff; }
+.d-insta { background: #fff; }
 .d-insta iframe { width: 100%; height: 100%; border: 0; display: block; }
 .d-panel-body { padding: 22px 24px 26px; display: flex; flex-direction: column; gap: 14px; }
 .d-panel-body h2 { font-family: var(--display); font-weight: 800; font-size: 24px; line-height: 1.2; padding-right: 36px; }
@@ -488,7 +488,8 @@ input::placeholder { color: var(--sky); opacity: 1; }
 .d-post-media { position: relative; width: 100%; padding: 0; border: 1px solid var(--navy); border-radius: 6px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 42%, var(--mid), var(--panel) 70%); }
 .d-post-media.audio { aspect-ratio: 5 / 4; }
 .d-post-media.video { aspect-ratio: 16 / 9; background: #000; }
-.d-post-media.insta { height: 720px; background: #fff; }
+.d-post-media.insta { width: min(100%, 400px); height: 730px; margin: 0 auto; background: #fff; border-radius: 12px; }
+.d-insta { width: min(100%, 400px); height: min(78vh, 730px); margin: 0 auto; }
 .d-post-media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .d-post-media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .d-post-media .avatar { border-width: 4px; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35); }
