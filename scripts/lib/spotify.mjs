@@ -21,8 +21,9 @@ export function spotifyApi(token, fetcher = fetch) {
     for (let tries = 0; ; tries++) {
       const r = await fetcher(path.startsWith('http') ? path : API + path, { headers: { Authorization: `Bearer ${token}` } });
       if (r.status === 429 && tries < 3) { await new Promise((ok) => setTimeout(ok, (Number(r.headers.get('retry-after')) || 2) * 1000)); continue; }
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok) throw new Error(`Spotify answered ${r.status}: ${j.error?.message || 'an error'}`);
+      const text = await r.text();
+      let j = {}; try { j = JSON.parse(text); } catch { /* not JSON */ }
+      if (!r.ok) throw new Error(`Spotify answered ${r.status}: ${j.error?.message || (typeof j.error === 'string' ? j.error : '') || text.slice(0, 200) || 'no reason given'}`);
       return j;
     }
   };

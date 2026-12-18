@@ -10,6 +10,11 @@ const json = async (p) => JSON.parse(await readFile(new URL(p, root), 'utf8'));
 const api = spotifyApi(await spotifyToken(id, secret));
 const have = new Set((await json('content/teachers.json')).flatMap((t) => [t.feed, ...(t.spotify || [])]).map(showId).filter(Boolean));
 const names = [...new Set([...(await json('content/roster.json')).map((r) => r.name), ...(await json('content/teachers.json')).map((t) => t.name)])];
+// First, three plain questions, so a refusal can be told apart: one known show, its episodes, and one search.
+for (const [what, path] of [['a known show', '/shows/033CLcW3ktyPB75U12yOfv?market=US'], ['its episodes', '/shows/033CLcW3ktyPB75U12yOfv/episodes?market=US&limit=5'], ['a search', '/search?type=show&market=US&limit=5&q=Rabbi%20Nathan%20Dweck'], ['a search without a market', '/search?type=show&limit=5&q=Rabbi%20Nathan%20Dweck']]) {
+  try { const j = await api(path); console.log(`CHECK ${what}: ok — ${j.name || j.items?.length + ' items' || (j.shows?.items || []).length + ' shows'}`); }
+  catch (e) { console.log(`CHECK ${what}: ${e.message}`); }
+}
 let found = 0;
 for (const name of names) {
   try {
