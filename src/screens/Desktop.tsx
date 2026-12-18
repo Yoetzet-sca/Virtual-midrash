@@ -51,6 +51,31 @@ export function Sidebar({ data, tab }: { data: AppData; tab: string }) {
   );
 }
 
+// A row that runs off to the right (the circles, the chips). A mouse has no sideways swipe, so the row gets arrow
+// buttons at its ends, and turning the wheel over it moves it sideways.
+function Scroller({ className, children }: { className: string; children: React.ReactNode }) {
+  const box = useRef<HTMLDivElement>(null);
+  const [ends, setEnds] = useState({ left: false, right: false });
+  const check = () => { const el = box.current; if (el) setEnds({ left: el.scrollLeft > 4, right: el.scrollLeft + el.clientWidth < el.scrollWidth - 4 }); };
+  useEffect(() => {
+    const el = box.current;
+    if (!el) return;
+    check();
+    const ro = new ResizeObserver(check); ro.observe(el);
+    const wheel = (e: WheelEvent) => { if (Math.abs(e.deltaY) <= Math.abs(e.deltaX) || el.scrollWidth <= el.clientWidth) return; const before = el.scrollLeft; el.scrollLeft += e.deltaY; if (el.scrollLeft !== before) e.preventDefault(); };
+    el.addEventListener('wheel', wheel, { passive: false });
+    return () => { ro.disconnect(); el.removeEventListener('wheel', wheel); };
+  });
+  const move = (dir: number) => box.current?.scrollBy({ left: dir * box.current.clientWidth * 0.8, behavior: 'smooth' });
+  return (
+    <div className="d-scroller">
+      {ends.left && <button className="d-arrow left" onClick={() => move(-1)} aria-label="Scroll back">‹</button>}
+      <div ref={box} className={className} onScroll={check}>{children}</div>
+      {ends.right && <button className="d-arrow right" onClick={() => move(1)} aria-label="Scroll on">›</button>}
+    </div>
+  );
+}
+
 // One class as a tile. The picture plays it (or opens a video); the title opens everything about it.
 function Tile({ c, t }: { c: ClassItem; t?: Teacher }) {
   const p = usePlayer();
@@ -231,8 +256,8 @@ export function DesktopHome({ data, topic, setTopic }: { data: AppData; topic: s
           <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search classes, teachers, topics…" aria-label="Search classes" />
           {typed && <button type="button" className="textlink" onClick={() => { setTyped(''); if (searching) setTopic('For You'); }}>Clear</button>}
         </form>
-        <div className="d-stories">{people.map(({ t, fresh }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? 'fresh' : ''}><span className="d-ring"><Avatar t={t} size={66} /></span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</div>
-        <div className="chips scroll d-chips">{chips.map((t) => <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => { setTopic(t); if (!t.startsWith('q:')) setTyped(''); }}>{labelOf(t)}</button>)}</div>
+        <Scroller className="d-stories">{people.map(({ t, fresh }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? 'fresh' : ''}><span className="d-ring"><Avatar t={t} size={66} /></span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</Scroller>
+        <Scroller className="chips scroll d-chips">{chips.map((t) => <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => { setTopic(t); if (!t.startsWith('q:')) setTyped(''); }}>{labelOf(t)}</button>)}</Scroller>
         {topic !== 'For You' && <h2 className="d-h">{labelOf(topic)}<small> · {list.length.toLocaleString()} {list.length === 1 ? 'class' : 'classes'}</small></h2>}
         {list.length === 0 && <p className="muted">{topic === 'my:following' ? 'You are not following anyone yet. Open a teacher and press Follow.' : `Nothing for ${labelOf(topic)} right now.`}{!!data.older && ' Older classes are still loading…'}</p>}
         {searching

@@ -523,3 +523,15 @@ input::placeholder { color: var(--sky); opacity: 1; }
 .d-rail .tiny a { text-decoration: underline; }
 .d-feed .d-grid { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); }
 @media (max-width: 1180px) { .d-home { grid-template-columns: minmax(0, 600px); } .d-rail { display: none; } }
+
+/* Rows that run sideways get arrows on a computer; the phone pages' sideways rows wrap instead. */
+.d-scroller { position: relative; min-width: 0; }
+.d-scroller .d-stories, .d-scroller .d-chips { scrollbar-width: none; scroll-behavior: auto; }
+.d-scroller .d-stories::-webkit-scrollbar { display: none; }
+.d-arrow { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 34px; height: 34px; border-radius: 50%; border: 0; background: var(--white); color: var(--ink); font-size: 24px; line-height: 1; padding: 0 0 4px; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45); }
+.d-arrow.left { left: -10px; } .d-arrow.right { right: -10px; }
+.d-arrow:hover { background: var(--orange); }
+.d-scroller:has(.d-stories) .d-arrow { top: 40px; }
+.d-page .chips, .d-page .chips.scroll, .d-page .chips.bleed { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; }
+.d-page .people, .d-page .people.one { grid-auto-flow: row; grid-template-rows: none; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); grid-auto-columns: auto; overflow: visible; margin: 0; padding: 0; gap: 18px 10px; }
+.d-page { overflow-x: clip; }
