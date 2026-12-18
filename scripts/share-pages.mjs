@@ -7,7 +7,7 @@ import { existsSync } from 'node:fs';
 const root = new URL('..', import.meta.url);
 const dataFile = new URL('dist/data/app.json', root);
 if (!existsSync(dataFile)) { console.log('No data yet; skipping share pages.'); process.exit(0); }
-const site = (process.env.SITE_URL || 'https://yoetzet-sca.github.io/Virtual-midrash/').replace(/\/?$/, '/');
+const site = (process.env.SITE_URL || 'https://kolsca.com/').replace(/\/?$/, '/');
 const data = JSON.parse(await readFile(dataFile, 'utf8'));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
