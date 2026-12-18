@@ -51,7 +51,7 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
       const next = nextInSeries(done, classes);
       if (next) {
         playRef.current(next);
-        if (/^#?\/?(class\/.*)?$/.test(location.hash)) location.hash = '/class/' + encodeURIComponent(next.id);
+        if (/^#?\/?(class\/.*)?$/.test(location.hash) && !matchMedia('(min-width: 900px)').matches) location.hash = '/class/' + encodeURIComponent(next.id);
       }
     });
     on('loadedmetadata', () => {

@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { AppData, ClassItem } from './types';
 import { usePrefs, setPrefs, getPrefs } from './store';
 import { PlayerProvider, usePlayer } from './player';
@@ -15,6 +15,7 @@ import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISearch } from './icons';
 import { go } from './ui';
 import { startAnalytics } from './analytics';
 import { InstallPrompt } from './install';
+import { useWide, Sidebar, DesktopHome, ClassPanel, PlayerBar } from './screens/Desktop';
 
 const useHash = () => {
   const [h, setH] = useState(location.hash.replace(/^#\/?/, ''));
@@ -53,24 +54,45 @@ function Shell({ data }: { data: AppData }) {
   if (!prefs.onboarded) {
     return <Welcome data={data} onDone={() => { setPrefs({ onboarded: true }); location.hash = '/'; }} />;
   }
+  const wide = useWide();
+  // On a computer a class opens over the page you were on, so that page is remembered underneath it.
+  const under = useRef<{ route: string; arg?: string } | null>(null);
+  if (route !== 'class') under.current = { route, arg };
+  const page = (r: string, a?: string) => <>
+    {r === 'teacher' && <TeacherPage data={data} id={a || ''} />}
+    {r === 'explore' && <Explore data={data} place={a} pickTopic={(t) => { setTopic(t); go('/'); }} />}
+    {r === 'week' && <Week data={data} />}
+    {r === 'resources' && <Resources data={data} />}
+    {r === 'give' && <Give data={data} />}
+    {r === 'saved' && <Library data={data} />}
+    {r === 'privacy' && <Privacy data={data} />}
+  </>;
+  if (wide) {
+    const at = route === 'class' ? under.current || { route: '', arg: undefined } : { route, arg };
+    const menu = at.route === 'teacher' ? 'explore' : at.route === 'privacy' ? '' : at.route;
+    return (
+      <div className="desk">
+        <Sidebar data={data} tab={menu} />
+        <main className="d-main" key={at.route + '/' + (at.arg || '')}>
+          {at.route === '' ? <DesktopHome data={data} topic={topic} setTopic={setTopic} /> : <div className="d-page">{page(at.route, at.arg)}</div>}
+        </main>
+        <PlayerBar data={data} />
+        {route === 'class' && <ClassPanel data={data} id={arg || ''} onClose={() => (under.current ? history.back() : go('/'))} />}
+      </div>
+    );
+  }
   const isFeed = route === '' || route === 'class';
   const tab = isFeed || route === 'saved' || route === 'privacy' ? '' : route === 'teacher' ? 'explore' : route;
   return (
     <div className="shell">
       <main className={isFeed ? 'main feed-main' : 'main'}>
         {isFeed && <Feed data={data} startId={route === 'class' ? arg : undefined} topic={topic} setTopic={setTopic} />}
-        {route === 'teacher' && <TeacherPage data={data} id={arg || ''} />}
-        {route === 'explore' && <Explore data={data} place={arg} pickTopic={(t) => { setTopic(t); go('/'); }} />}
-        {route === 'week' && <Week data={data} />}
-        {route === 'resources' && <Resources data={data} />}
-        {route === 'give' && <Give data={data} />}
-        {route === 'saved' && <Library data={data} />}
-        {route === 'privacy' && <Privacy data={data} />}
+        {page(route, arg)}
       </main>
       {!isFeed && <MiniPlayer data={data} />}
       {!isFeed && <InstallPrompt />}
       <nav className="nav">
-        {TABS.map((t) => <a key={t.id} href={'#/' + t.id} className={t.id === tab ? 'on' : ''} aria-current={t.id === tab ? 'page' : undefined}><t.icon />{t.label}</a>)}
+        {TABS.map((t) => <a key={t.id} href={'#/' + t.id} className={t.id === tab ? 'on' : ''} aria-current={t.id === tab ? 'page' : undefined}>{<t.icon />}{t.label}</a>)}
       </nav>
     </div>
   );
