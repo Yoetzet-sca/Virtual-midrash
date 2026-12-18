@@ -535,3 +535,10 @@ input::placeholder { color: var(--sky); opacity: 1; }
 .d-page .chips, .d-page .chips.scroll, .d-page .chips.bleed { flex-wrap: wrap; overflow: visible; margin: 0; padding: 0; }
 .d-page .people, .d-page .people.one { grid-auto-flow: row; grid-template-rows: none; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); grid-auto-columns: auto; overflow: visible; margin: 0; padding: 0; gap: 18px 10px; }
 .d-page { overflow-x: clip; }
+
+/* Phone feed: a video is as wide as the space above the title allows, measured from that space itself (not the screen,
+   which browsers with extra bars report unreliably). */
+@supports (width: 1cqw) {
+  .shell .card-stage { container-type: size; }
+  .shell .card-photo.video, .shell .feed.has-ded .card-photo.video { width: min(calc(100cqw - 24px), 460px, calc(100cqh * 16 / 9)); }
+}
