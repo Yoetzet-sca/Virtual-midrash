@@ -105,12 +105,81 @@ function useTimely(data: AppData) {
   }, [data]);
 }
 
+// One class as a post in the middle column, the way a post sits in Instagram's feed on a computer: who posted it,
+// the class itself (it plays right there), the actions under it, then the title and the summary as the caption.
+function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolean; setOpen: (id: string) => void }) {
+  const p = usePlayer();
+  const prefs = usePrefs();
+  const [more, setMore] = useState(false);
+  const [note, setNote] = useState('');
+  const frame = useRef<HTMLIFrameElement>(null);
+  const mine = p.cls?.id === c.id;
+  const playing = mine && p.playing;
+  const isVideo = c.kind === 'video';
+  const following = prefs.following.includes(c.teacherId);
+  const liked = prefs.liked.includes(c.id);
+  const saved = prefs.saved.includes(c.id);
+  const heard = !!prefs.heard?.[c.id];
+  const at = prefs.positions[c.id]?.[0];
+  const link = '#/class/' + encodeURIComponent(c.id);
+  const tap = () => { if (isVideo) { p.pause(); setOpen(c.id); } else { setOpen(''); p.toggle(c); } };
+  const like = () => { if (!liked) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3); setPrefs({ liked: toggleIn(prefs.liked, c.id) }); };
+  const length = (mine && p.duration) || c.durationSec;
+  return (
+    <article className="d-post">
+      <header className="d-post-head">
+        <a href={'#/teacher/' + c.teacherId} className="d-post-who"><Avatar t={t} size={42} /><span><b>{t?.name}</b><small>{[when(c.date), c.topic].filter(Boolean).join(' · ')}</small></span></a>
+        {!following && <button className="d-post-follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, c.teacherId) })}>Follow</button>}
+      </header>
+      {isVideo && open
+        ? (c.instagram
+          ? <div className="d-post-media insta"><iframe title={c.title} src={`https://www.instagram.com/reel/${c.instagram}/embed/`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="yes" /></div>
+          : <div className="d-post-media video"><iframe ref={frame} title={c.title} src={`https://www.youtube-nocookie.com/embed/${c.youtubeId}?autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
+            onLoad={() => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*')} /></div>)
+        : (
+          <button className={'d-post-media' + (isVideo && c.image ? ' video pic' : isVideo && !c.instagram ? ' video' : ' audio') + (mine ? ' on' : '')} onDoubleClick={like} onClick={tap} aria-label={(playing ? 'Pause ' : isVideo ? 'Watch ' : 'Play ') + c.title}>
+            {isVideo && c.image ? <img src={sized(c.image, 500)} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none'; }} /> : <Avatar t={t} size={168} />}
+            <span className="d-post-play">{playing ? <IPause size={30} /> : <IPlay size={30} />}</span>
+            <span className="d-thumb-tags">
+              {heard && <span className="tag heard">✓ {isVideo ? 'WATCHED' : 'HEARD'}</span>}
+              {!heard && at ? <span className="tag new">CONTINUE · {clock(at)}</span> : null}
+              {c.instagram ? <span className="tag">INSTAGRAM</span> : isVideo ? <span className="tag">VIDEO</span> : null}
+              {c.durationSec > 0 && <span className="tag">{minutes(c.durationSec).toUpperCase()}</span>}
+            </span>
+          </button>
+        )}
+      {mine && !isVideo && (
+        <div className="d-post-line">
+          <span>{clock(p.time)}</span>
+          <input type="range" aria-label="Position in class" min={0} max={Math.max(1, Math.floor(length))} value={Math.floor(p.time)} onChange={(e) => p.seek(Number(e.target.value))} />
+          <span>{length ? clock(length) : ''}</span>
+        </div>
+      )}
+      <div className="d-post-acts">
+        <button className={liked ? 'hot' : ''} aria-pressed={liked} aria-label={liked ? 'Liked' : 'Like'} onClick={like}><IHeart size={26} fill={liked ? 'currentColor' : 'none'} /></button>
+        <a href={link} aria-label="About this class"><IInfo size={26} /></a>
+        <button aria-label="Share" onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') { setNote('Link copied'); setTimeout(() => setNote(''), 2200); } }}><IShare size={25} /></button>
+        {note && <span className="muted small">{note}</span>}
+        <span className="grow" />
+        <button aria-pressed={saved} aria-label={saved ? 'Saved' : 'Save'} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={26} fill={saved ? 'currentColor' : 'none'} /></button>
+      </div>
+      <div className="d-post-text">
+        <a className="d-post-title" href={link}>{c.title}</a>
+        {c.summary && <p className={'d-post-sum' + (more ? ' open' : '')}><span className="ai-tag">AI summary</span>{c.summary}{!more && <button className="d-post-more" onClick={() => setMore(true)}>more</button>}</p>}
+        {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
+      </div>
+    </article>
+  );
+}
+
 export function DesktopHome({ data, topic, setTopic }: { data: AppData; topic: string; setTopic: (t: string) => void }) {
   const prefs = usePrefs();
   const timely = useTimely(data);
   const [typed, setTyped] = useState(topic.startsWith('q:') ? topic.slice(2) : '');
+  const [open, setOpen] = useState(''); // the post whose video is playing; one at a time
+  const [n, setN] = useState(8);
   const teacher = useMemo(() => { const m = new Map(data.teachers.map((t) => [t.id, t])); return (id: string) => m.get(id); }, [data.teachers]);
-  // The order is worked out when the page opens (and when the archive arrives), not on every tap, so tiles stay put.
+  // The order is worked out when the page opens (and when the archive arrives), not on every tap, so posts stay put.
   const ranked = useMemo(() => rank(data, prefs).filter((c) => !prefs.hidden.includes(c.teacherId)), [data, prefs.hidden, prefs.following.length]); // eslint-disable-line react-hooks/exhaustive-deps
   const labelOf = (id: string) => (id === 'my:following' ? 'Following' : id.startsWith('q:') ? `“${id.slice(2)}”` : timely.find((x) => x.id === id)?.label || id);
   const chips = ['For You', ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.map((x) => x.id), ...data.topics];
@@ -119,41 +188,72 @@ export function DesktopHome({ data, topic, setTopic }: { data: AppData; topic: s
     if (topic === 'my:following') return ranked.filter((c) => prefs.following.includes(c.teacherId)).sort((a, b) => b.date.localeCompare(a.date));
     const special = timely.find((x) => x.id === topic);
     if (special) return ranked.filter((c) => special.ids.has(c.id));
-    return topic === 'For You' ? ranked : ranked.filter((c) => matchesTopic(c.topic, topic));
+    if (topic !== 'For You') return ranked.filter((c) => matchesTopic(c.topic, topic));
+    // For You: no teacher fills the feed. After two posts in a row from one teacher, the next goes further down.
+    const out: ClassItem[] = []; const held: ClassItem[] = [];
+    const same = (c: ClassItem) => out.length >= 2 && out[out.length - 1].teacherId === c.teacherId && out[out.length - 2].teacherId === c.teacherId;
+    for (const c of ranked.slice(0, 600)) {
+      if (same(c)) { held.push(c); continue; }
+      out.push(c);
+      for (let i = 0; i < held.length; i++) if (!same(held[i])) { out.push(held.splice(i, 1)[0]); break; }
+    }
+    return [...out, ...held, ...ranked.slice(600)];
   }, [data, ranked, topic, timely, prefs.hidden, prefs.following]);
+  useEffect(() => { setN(8); setOpen(''); }, [topic]);
+  // More posts arrive as the bottom comes into view.
+  const end = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = end.current;
+    if (!el) return;
+    const io = new IntersectionObserver((es) => es.some((e) => e.isIntersecting) && setN((x) => x + 8), { rootMargin: '900px' });
+    io.observe(el);
+    return () => io.disconnect();
+  }, [list]);
 
   const today = new Date();
   const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
   const dedication = data.schedule.notices.find((x) => x.date === todayKey && x.dedication)?.dedication;
-  const home = topic === 'For You';
-  const going = home ? Object.entries(prefs.positions).sort((a, b) => b[1][1] - a[1][1]).map(([id]) => data.classes.find((c) => c.id === id)).filter(Boolean).slice(0, 4) as ClassItem[] : [];
-  const fresh = home ? newFromFollowed(data, prefs).slice(0, 8) : [];
-  // Teachers in the order they last posted.
-  const people = useMemo(() => { const seen = new Set<string>(); const out: Teacher[] = []; for (const c of data.classes) { if (seen.has(c.teacherId)) continue; seen.add(c.teacherId); const t = teacher(c.teacherId); if (t && !prefs.hidden.includes(t.id)) out.push(t); if (out.length >= 14) break; } return out; }, [data.classes, teacher, prefs.hidden]);
-  const skip = new Set([...going, ...fresh].map((c) => c.id));
+  // The row of circles along the top: teachers in the order they last posted, the ones you follow first.
+  const people = useMemo(() => {
+    const seen = new Set<string>(); const out: { t: Teacher; fresh: boolean }[] = [];
+    for (const c of data.classes) { if (seen.has(c.teacherId)) continue; seen.add(c.teacherId); const t = teacher(c.teacherId); if (t && t.id !== 'sca' && !prefs.hidden.includes(t.id)) out.push({ t, fresh: Date.now() - new Date(c.date).getTime() < 3 * 86400000 }); if (out.length >= 40) break; }
+    return out.sort((a, b) => Number(prefs.following.includes(b.t.id)) - Number(prefs.following.includes(a.t.id))).slice(0, 24);
+  }, [data.classes, teacher, prefs.hidden, prefs.following]);
+  const suggested = people.filter((x) => !prefs.following.includes(x.t.id)).slice(0, 6);
+  const going = Object.entries(prefs.positions).sort((a, b) => b[1][1] - a[1][1]).map(([id]) => data.classes.find((c) => c.id === id)).filter(Boolean).slice(0, 3) as ClassItem[];
+  const searching = topic.startsWith('q:');
 
   return (
     <div className="d-home">
-      <form className="d-search" role="search" onSubmit={(e) => { e.preventDefault(); const q = typed.trim(); setTopic(q ? 'q:' + q : 'For You'); }}>
-        <ISearch size={20} />
-        <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search classes, teachers, topics…" aria-label="Search classes" />
-        {typed && <button type="button" className="textlink" onClick={() => { setTyped(''); if (topic.startsWith('q:')) setTopic('For You'); }}>Clear</button>}
-      </form>
-      {dedication && <a className="ded d-ded" href="#/give"><span>Today’s learning is dedicated</span><b>{dedication}</b></a>}
-      <div className="chips wrap">{chips.map((t) => <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => { setTopic(t); if (!t.startsWith('q:')) setTyped(''); }}>{labelOf(t)}</button>)}</div>
-
-      {going.length > 0 && <section><h2 className="d-h">Pick up where you left off</h2><div className="d-grid">{going.map((c) => <Tile key={c.id} c={c} t={teacher(c.teacherId)} />)}</div></section>}
-      {fresh.length > 0 && <section><h2 className="d-h">New from teachers you follow</h2><div className="d-grid">{fresh.map((c) => <Tile key={c.id} c={c} t={teacher(c.teacherId)} />)}</div></section>}
-      {home && <section>
-        <div className="spread"><h2 className="d-h">Teachers</h2><a className="textlink" href="#/explore">See all {data.teachers.length}</a></div>
-        <div className="d-people">{people.map((t) => <a key={t.id} href={'#/teacher/' + t.id}><Avatar t={t} size={76} /><span>{t.name}</span></a>)}</div>
-      </section>}
-      <section>
-        <h2 className="d-h">{home ? 'For you' : labelOf(topic)}{!home && <small> · {list.length.toLocaleString()} {list.length === 1 ? 'class' : 'classes'}</small>}</h2>
-        {list.length === 0
-          ? <p className="muted">{topic === 'my:following' ? 'You are not following anyone yet. Open a teacher and press Follow.' : `Nothing for ${labelOf(topic)} right now.`}{!!data.older && ' Older classes are still loading…'}</p>
-          : <Grid list={home ? list.filter((c) => !skip.has(c.id)) : list} teacher={teacher} />}
-      </section>
+      <div className="d-feed">
+        <form className="d-search" role="search" onSubmit={(e) => { e.preventDefault(); const q = typed.trim(); setTopic(q ? 'q:' + q : 'For You'); }}>
+          <ISearch size={20} />
+          <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search classes, teachers, topics…" aria-label="Search classes" />
+          {typed && <button type="button" className="textlink" onClick={() => { setTyped(''); if (searching) setTopic('For You'); }}>Clear</button>}
+        </form>
+        <div className="d-stories">{people.map(({ t, fresh }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? 'fresh' : ''}><span className="d-ring"><Avatar t={t} size={66} /></span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</div>
+        <div className="chips scroll d-chips">{chips.map((t) => <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => { setTopic(t); if (!t.startsWith('q:')) setTyped(''); }}>{labelOf(t)}</button>)}</div>
+        {topic !== 'For You' && <h2 className="d-h">{labelOf(topic)}<small> · {list.length.toLocaleString()} {list.length === 1 ? 'class' : 'classes'}</small></h2>}
+        {list.length === 0 && <p className="muted">{topic === 'my:following' ? 'You are not following anyone yet. Open a teacher and press Follow.' : `Nothing for ${labelOf(topic)} right now.`}{!!data.older && ' Older classes are still loading…'}</p>}
+        {searching
+          ? <Grid list={list} teacher={teacher} />
+          : <>
+            {list.slice(0, n).map((c) => <Post key={c.id} c={c} t={teacher(c.teacherId)} open={open === c.id} setOpen={setOpen} />)}
+            {list.length > n && <div ref={end} className="d-end" />}
+          </>}
+      </div>
+      <aside className="d-rail">
+        {dedication && <a className="ded d-ded" href="#/give"><span>Today’s learning is dedicated</span><b>{dedication}</b></a>}
+        {going.length > 0 && <section>
+          <div className="d-rail-h">Pick up where you left off</div>
+          {going.map((c) => <a key={c.id} className="d-rail-row" href={'#/class/' + encodeURIComponent(c.id)}><Avatar t={teacher(c.teacherId)} size={40} /><span><b>{c.title}</b><small>{teacher(c.teacherId)?.name} · at {clock(prefs.positions[c.id][0])}</small></span></a>)}
+        </section>}
+        {suggested.length > 0 && <section>
+          <div className="d-rail-h spread"><span>Teachers to follow</span><a href="#/explore">See all</a></div>
+          {suggested.map(({ t }) => <div key={t.id} className="d-rail-row"><a href={'#/teacher/' + t.id}><Avatar t={t} size={40} /></a><a href={'#/teacher/' + t.id}><b>{t.name}</b><small>{t.title ? t.title.split(' · ')[0] : 'Posted recently'}</small></a><button className="d-post-follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, t.id) })}>Follow</button></div>)}
+        </section>}
+        <p className="muted tiny">Kol SCA · Sephardic Community Alliance · <a href="#/give">Give</a> · <a href="#/privacy">Privacy</a></p>
+      </aside>
     </div>
   );
 }
