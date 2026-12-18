@@ -8,6 +8,7 @@ import { parseBrooklyn, parseDeal } from './lib/erub.mjs';
 import { parseCsv, resourceRows } from './lib/csv.mjs';
 import { lock, normalizeCode } from './lib/lock.mjs';
 import { channelIdFrom, parseYoutube, teacherForTitle } from './lib/youtube.mjs';
+import { parseDiscovery, titleFromCaption, discoveryProblem, accountVideos, discoveryUrl } from './lib/instagram.mjs';
 import { applyOverrides } from './lib/overrides.mjs';
 import { dafFor, weekInfo, CYCLE_DAYS } from './lib/calendar.mjs';
 import { searchTerms, parseModelJson, summaryPrompt, timedTranscript, parseTimedTranscript, unsupported, shortName, titleNames } from './lib/ai-text.mjs';
@@ -511,4 +512,23 @@ test('instagram: the code is read from a link or from pasted embed code', async 
   const rows = staffRows('"Instagram link","Teacher","Title","Date","Note"\n"https://www.instagram.com/reel/DgNWMUSTpf0/","Rabbi Ikey Tawil","How to light","11/26/2026",""\n', 'instagram');
   assert.equal(rows.length, 1);
   assert.equal(rows[0].teacher, 'Rabbi Ikey Tawil');
+});
+
+test('instagram: an account is read page by page, photos are left out, and a refusal is explained', async () => {
+  const page = (items, after) => ({ business_discovery: { media: { data: items, paging: after ? { cursors: { after } } : {} } }, id: '1' });
+  const reel = (code, caption, t = '2026-11-26T15:00:00+0000') => ({ media_type: 'VIDEO', media_product_type: 'REELS', permalink: `https://www.instagram.com/reel/${code}/`, caption, timestamp: t });
+  const p = parseDiscovery(page([reel('DgNWMUSTpf0', 'Happy Thanksgiving! \n\n#torah @sca_updates'), { media_type: 'IMAGE', media_product_type: 'FEED', permalink: 'https://www.instagram.com/p/AAAAAAA/' }], 'c2'));
+  assert.deepEqual(p.videos, [{ code: 'DgNWMUSTpf0', title: 'Happy Thanksgiving!', date: '2026-11-26' }]);
+  assert.equal(p.after, 'c2');
+  assert.equal(titleFromCaption('#parasha\nWhy did Yosef cry? A thought for the week.'), 'Why did Yosef cry? A thought for the week.');
+  assert.ok(titleFromCaption('x'.repeat(50) + ' ' + 'y'.repeat(80)).length <= 90);
+  const asked = [];
+  const get = async (u) => { asked.push(decodeURIComponent(u)); return asked.length === 1 ? page([reel('AAAAA1', 'One')], 'next') : page([reel('BBBBB2', 'Two')]); };
+  const r = await accountVideos(get, '178', 'rabbitawil');
+  assert.deepEqual(r.videos.map((v) => v.code), ['AAAAA1', 'BBBBB2']);
+  assert.match(asked[0], /business_discovery\.username\(rabbitawil\)/);
+  assert.match(asked[1], /media\.after\(next\)/);
+  assert.ok(!discoveryUrl('178', 'x').includes('access_token'));
+  assert.match(discoveryProblem({ error: { code: 110, message: 'Invalid user id' } }, 'someone'), /personal/);
+  assert.match(discoveryProblem({ error: { code: 190 } }, 'x'), /expired/);
 });

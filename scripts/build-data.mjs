@@ -14,6 +14,7 @@ import { parseBrooklyn, parseDeal } from './lib/erub.mjs';
 import { parseCsv, resourceRows, sameName } from './lib/csv.mjs';
 import { lock } from './lib/lock.mjs';
 import { applyOverrides } from './lib/overrides.mjs';
+import { accountVideos } from './lib/instagram.mjs';
 import { STAFF_TABS, staffRows, applyTeacherEdits, isoDate, modeOf, dayOf, instagramCode } from './lib/staff.mjs';
 import { dafFor, weekInfo } from './lib/calendar.mjs';
 import { channelIdFrom, feedUrl, parseYoutube, teacherForTitle, allVideos, samePerson } from './lib/youtube.mjs';
@@ -228,10 +229,32 @@ const docs = [];
   console.log(`  Still filed under the SCA itself: ${classes.filter((c) => c.teacherId === 'sca').length} classes`);
 }
 // ---- Instagram videos ----------------------------------------------------------
-// Instagram has no feed to read, so each video is listed by its link (the "App - Instagram" tab, or content/instagram.json)
-// with the teacher and a title. The app plays it in Instagram's own embedded player.
+// Two ways in. Accounts listed under "instagram" in content/settings.json are read on their own, through Instagram's
+// official lookup of public professional accounts (needs INSTAGRAM_TOKEN and INSTAGRAM_USER_ID). What is found is kept
+// in content/instagram-found.json, so the videos stay in the app if the key lapses. A single video can also be listed
+// by its link ("App - Instagram" tab, or content/instagram.json). The app plays each in Instagram's own embedded player.
 {
-  const rows = [...(await json('content/instagram.json').catch(() => [])), ...((await staffTab('instagram')) || [])];
+  const found = await json('content/instagram-found.json').catch(() => ({}));
+  const accounts = settings.instagram || [];
+  const { INSTAGRAM_TOKEN: token, INSTAGRAM_USER_ID: asker } = process.env;
+  if (accounts.length && !(token && asker)) console.log(`· Instagram: ${accounts.length} account(s) listed, waiting for INSTAGRAM_TOKEN and INSTAGRAM_USER_ID`);
+  if (accounts.length && token && asker) {
+    const get = async (url) => (await fetch(url, { headers: { Authorization: `Bearer ${token}` } })).json().catch(() => ({ error: { message: 'no answer' } }));
+    for (const a of accounts) {
+      const name = String(a.username || '').replace(/^@/, '');
+      const had = found[name] || [];
+      // The whole account the first time; after that only the newest page.
+      const { videos, problem } = await accountVideos(get, asker, name, had.length ? 1 : 20).catch((e) => ({ videos: [], problem: e.message }));
+      if (problem) warnings.push(`Instagram @${name} — ${problem}`);
+      const fresh = videos.filter((v) => !had.some((h) => h.code === v.code));
+      found[name] = [...fresh, ...had];
+      if (!problem) console.log(`✓ Instagram @${name}: ${found[name].length} videos${fresh.length ? ` (${fresh.length} new)` : ''}${found[name][0] ? ` — newest: "${found[name][0].title.slice(0, 50)}" (${found[name][0].date})` : ''}`);
+    }
+    await writeFile(new URL('content/instagram-found.json', root), JSON.stringify(found, null, 1) + '\n');
+  }
+  const auto = accounts.flatMap((a) => (found[String(a.username || '').replace(/^@/, '')] || []).map((v) => ({ link: `https://www.instagram.com/reel/${v.code}/`, teacher: a.teacher, title: v.title, date: v.date })));
+  // A hand-listed video comes first, so its title and teacher win over the automatic ones.
+  const rows = [...(await json('content/instagram.json').catch(() => [])), ...((await staffTab('instagram')) || []), ...auto];
   const seen = new Set(); let added = 0;
   for (const r of rows) {
     const code = instagramCode(r.link);
