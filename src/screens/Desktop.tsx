@@ -138,6 +138,15 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
   const [more, setMore] = useState(false);
   const [note, setNote] = useState('');
   const frame = useRef<HTMLIFrameElement>(null);
+  const insta = useRef<HTMLIFrameElement>(null);
+  // A click inside Instagram's frame can't be seen from here, but the page losing focus to that frame can: the class
+  // playing in the bar stops so the two don't talk over each other.
+  useEffect(() => {
+    if (!c.instagram) return;
+    const f = () => setTimeout(() => { if (document.activeElement === insta.current) { p.pause(); setOpen(''); } }, 0);
+    addEventListener('blur', f);
+    return () => removeEventListener('blur', f);
+  }, [c.instagram, p, setOpen]);
   const mine = p.cls?.id === c.id;
   const playing = mine && p.playing;
   const isVideo = c.kind === 'video';
@@ -156,10 +165,11 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
         <a href={'#/teacher/' + c.teacherId} className="d-post-who"><Avatar t={t} size={42} /><span><b>{t?.name}</b><small>{[when(c.date), c.topic].filter(Boolean).join(' · ')}</small></span></a>
         {!following && <button className="d-post-follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, c.teacherId) })}>Follow</button>}
       </header>
-      {isVideo && open
-        ? (c.instagram
-          ? <div className="d-post-media insta"><iframe title={c.title} src={`https://www.instagram.com/reel/${c.instagram}/embed/`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="yes" /></div>
-          : <div className="d-post-media video"><iframe ref={frame} title={c.title} src={`https://www.youtube-nocookie.com/embed/${c.youtubeId}?autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
+      {/* Instagram's player only starts from a click inside its own frame, so it is on the page from the start: one click plays it. */}
+      {c.instagram
+        ? <div className="d-post-media insta"><iframe ref={insta} title={c.title} loading="lazy" src={`https://www.instagram.com/reel/${c.instagram}/embed/`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="no" /></div>
+        : isVideo && open
+        ? (<div className="d-post-media video"><iframe ref={frame} title={c.title} src={`https://www.youtube-nocookie.com/embed/${c.youtubeId}?autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
             onLoad={() => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*')} /></div>)
         : (
           <button className={'d-post-media' + (isVideo && c.image ? ' video pic' : isVideo && !c.instagram ? ' video' : ' audio') + (mine ? ' on' : '')} onDoubleClick={like} onClick={tap} aria-label={(playing ? 'Pause ' : isVideo ? 'Watch ' : 'Play ') + c.title}>
