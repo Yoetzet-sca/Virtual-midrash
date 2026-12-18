@@ -35,11 +35,11 @@ export function ClassRow({ c, teacher, showTeacher = true, brief = true }: { c: 
   const [open, setOpen] = useState(false);
   const active = p.cls?.id === c.id && p.playing;
   const row = (
-    <button className="row" onClick={() => (c.kind === 'video' ? go('/class/' + encodeURIComponent(c.id)) : p.toggle(c))} aria-label={(active ? 'Pause ' : 'Play ') + c.title}>
+    <button className="row" onClick={() => (c.kind === 'video' || c.spotify ? go('/class/' + encodeURIComponent(c.id)) : p.toggle(c))} aria-label={(active ? 'Pause ' : 'Play ') + c.title}>
       <span className="row-play">{active ? <IPause size={18} /> : <IPlay size={18} />}</span>
       <span className="row-text">
         <span className="row-title">{c.title}</span>
-        <span className="row-meta">{heard && <b className="row-heard">✓ {c.kind === 'video' ? 'Watched' : 'Heard'} · </b>}{[showTeacher && teacher?.name, c.instagram ? 'Instagram video' : c.kind === 'video' && 'Video', c.film && 'Sound only', c.topic, when(c.date), minutes(c.durationSec)].filter(Boolean).join(' · ')}</span>
+        <span className="row-meta">{heard && <b className="row-heard">✓ {c.kind === 'video' ? 'Watched' : 'Heard'} · </b>}{[showTeacher && teacher?.name, c.instagram ? 'Instagram video' : c.spotify ? 'On Spotify' : c.kind === 'video' && 'Video', c.film && 'Sound only', c.topic, when(c.date), minutes(c.durationSec)].filter(Boolean).join(' · ')}</span>
       </span>
     </button>
   );

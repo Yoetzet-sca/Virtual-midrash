@@ -15,7 +15,7 @@ export const usePlayer = () => useContext(Ctx)!;
 // The next class in a series: the same teacher's next-posted class in the same topic (Arakhin 7 → Arakhin 8).
 export function nextInSeries(c: ClassItem, classes: ClassItem[]) {
   return classes
-    .filter((x) => x.kind === 'audio' && x.teacherId === c.teacherId && x.topic === c.topic && x.date > c.date)
+    .filter((x) => x.kind === 'audio' && !!x.audioUrl && x.teacherId === c.teacherId && x.topic === c.topic && x.date > c.date)
     .sort((a, b) => a.date.localeCompare(b.date))[0];
 }
 

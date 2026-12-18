@@ -88,3 +88,6 @@ export const perashaNow = (data: AppData, now = new Date()) => {
 
 // Classes whose title names this perasha or holiday as a whole word.
 export const classesNaming = (data: AppData, name: string) => searchIndex(indexFor(data).titles, name, true).map((i) => data.classes[i]);
+
+// Classes that play in someone else's embedded player (Instagram's, Spotify's) rather than the app's own.
+export const embedSrc = (c: { instagram?: string; spotify?: string }) => (c.instagram ? `https://www.instagram.com/reel/${c.instagram}/embed/` : c.spotify ? `https://open.spotify.com/embed/episode/${c.spotify}?utm_source=generator&theme=0` : '');

@@ -542,3 +542,10 @@ input::placeholder { color: var(--sky); opacity: 1; }
   .shell .card-stage { container-type: size; }
   .shell .card-photo.video, .shell .feed.has-ded .card-photo.video { width: min(calc(100cqw - 24px), 460px, calc(100cqh * 16 / 9)); }
 }
+
+/* Spotify episodes play in Spotify's embedded player. */
+.insta-sheet.spot { height: auto; }
+.insta-sheet.spot iframe { flex: none; height: 232px; background: none; border-radius: 12px; }
+.d-post-media.spot { height: 232px; border: 0; border-radius: 12px; background: none; }
+.d-spot { height: 232px; padding: 16px 16px 0; }
+.d-spot iframe { width: 100%; height: 100%; border: 0; border-radius: 12px; }

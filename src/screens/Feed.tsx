@@ -3,7 +3,7 @@ import type { AppData, ClassItem } from '../types';
 import { usePrefs, getPrefs, setPrefs, toggleIn, learn, markHeard } from '../store';
 import { usePlayer } from '../player';
 import { Avatar, erubLabel, go } from '../ui';
-import { classShare, clock, initials, matchesTopic, minutes, newFromFollowed, rank, shareLink, daysAgo, sized, findClasses, classesNaming, perashaNow } from '../util';
+import { classShare, clock, initials, matchesTopic, minutes, newFromFollowed, rank, shareLink, daysAgo, sized, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
 import { matches } from '../search';
 import { IHeart, IPause, IPlay, ISave, ISaved, ISearch, IShare, IInfo } from '../icons';
 
@@ -199,7 +199,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
           const playing = mine && p.playing;
           const img = c.image || t?.photo;
           const isVideo = c.kind === 'video' && !!c.youtubeId;
-          const isInsta = !!c.instagram;
+          const isInsta = !!c.instagram || !!c.spotify;
           const tap = () => {
             if (isInsta) { p.pause(); setVideo(''); setInsta(c.id); }
             else if (!isVideo) { started.current = Date.now(); p.toggle(c); }
@@ -232,7 +232,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                   {prefs.heard?.[c.id] && <span className="tag heard">✓ {c.kind === 'video' ? 'WATCHED' : 'HEARD'}</span>}
                   {daysAgo(c.date) <= 0 && !prefs.heard?.[c.id] && <span className="tag new">NEW TODAY</span>}
                   {isVideo && <span className="tag">VIDEO</span>}
-                  {isInsta && <span className="tag">INSTAGRAM VIDEO</span>}
+                  {isInsta && <span className="tag">{c.spotify ? 'ON SPOTIFY' : 'INSTAGRAM VIDEO'}</span>}
                   {c.film && <span className="tag">SOUND ONLY</span>}
                   {c.topic && <span className="tag">{c.topic.toUpperCase()}</span>}
                   {c.durationSec > 0 && <span className="tag">{(c.durationSec < 660 ? 'QUICK · ' : '') + minutes(c.durationSec).toUpperCase()}</span>}
@@ -255,7 +255,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                 {!prefs.swiped && <div className="card-hint">Swipe up for more from {t?.name.split(' ').slice(-1)[0]} · swipe sideways for another teacher · hold Follow to hide a teacher</div>}
                 {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
               </div>
-              {isInsta && <div className="insta-go"><button className="btn wide" onClick={tap}>Watch the video</button></div>}
+              {isInsta && <div className="insta-go"><button className="btn wide" onClick={tap}>{c.spotify ? 'Listen in Spotify’s player' : 'Watch the video'}</button></div>}
               {!isVideo && !isInsta && (
                 <div className={'scrub' + (mine ? '' : ' idle')}>
                   {!mine && <button className="scrub-cover" aria-label="Play" onClick={tap} />}
@@ -334,13 +334,13 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
       {insta && (() => {
         // Instagram videos play in Instagram's own player, opened over the feed.
         const c = data.classes.find((x) => x.id === insta);
-        if (!c?.instagram) return null;
+        if (!c || !embedSrc(c)) return null;
         return (
           <div className="sheet-back" onClick={() => setInsta('')}>
-            <div className="sheet insta-sheet" role="dialog" aria-label={c.title} onClick={(e) => e.stopPropagation()}>
+            <div className={'sheet insta-sheet' + (c.spotify ? ' spot' : '')} role="dialog" aria-label={c.title} onClick={(e) => e.stopPropagation()}>
               <div className="spread"><b className="insta-title">{c.title}</b><button className="btn small ghost" onClick={() => setInsta('')}>Close</button></div>
-              <iframe title={c.title} src={`https://www.instagram.com/reel/${c.instagram}/embed/`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="yes" />
-              <a className="muted small center" href={c.link} target="_blank" rel="noreferrer">Open in Instagram</a>
+              <iframe title={c.title} src={embedSrc(c)} allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="yes" />
+              <a className="muted small center" href={c.link} target="_blank" rel="noreferrer">Open in {c.spotify ? 'Spotify' : 'Instagram'}</a>
             </div>
           </div>
         );

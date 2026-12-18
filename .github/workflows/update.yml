@@ -43,6 +43,8 @@ jobs:
           SHEET_OVERRIDES_URL: ${{ secrets.SHEET_OVERRIDES_URL }}
           INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
       # Phone-sized copies of the teachers' headshots. Made once from the original, then kept in the repository
       # (content/people), so they no longer depend on the old Virtual Midrash site or its storage.
       - name: Make phone-sized headshots

@@ -5,7 +5,7 @@ import type { AppData, ClassItem, Teacher } from '../types';
 import { usePrefs, setPrefs, toggleIn, learn, markHeard } from '../store';
 import { usePlayer } from '../player';
 import { Avatar, erubLabel, go } from '../ui';
-import { classShare, clock, matchesTopic, minutes, newFromFollowed, rank, shareLink, sized, when, findClasses, classesNaming, perashaNow } from '../util';
+import { classShare, clock, matchesTopic, minutes, newFromFollowed, rank, shareLink, sized, when, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
 import { matches } from '../search';
 import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISave, ISaved, ISearch, IShare, IInfo, IGift } from '../icons';
 
@@ -82,7 +82,7 @@ function Tile({ c, t }: { c: ClassItem; t?: Teacher }) {
   const prefs = usePrefs();
   const mine = p.cls?.id === c.id;
   const playing = mine && p.playing;
-  const isVideo = c.kind === 'video';
+  const isVideo = c.kind === 'video' || !!c.spotify;
   const open = '#/class/' + encodeURIComponent(c.id);
   const at = prefs.positions[c.id]?.[0];
   return (
@@ -93,7 +93,7 @@ function Tile({ c, t }: { c: ClassItem; t?: Teacher }) {
         <span className="d-thumb-tags">
           {prefs.heard?.[c.id] && <span className="tag heard">✓ {isVideo ? 'WATCHED' : 'HEARD'}</span>}
           {!prefs.heard?.[c.id] && at ? <span className="tag new">CONTINUE · {clock(at)}</span> : null}
-          {c.instagram ? <span className="tag">INSTAGRAM</span> : isVideo ? <span className="tag">VIDEO</span> : null}
+          {c.instagram ? <span className="tag">INSTAGRAM</span> : c.spotify ? <span className="tag">SPOTIFY</span> : isVideo ? <span className="tag">VIDEO</span> : null}
           {c.durationSec > 0 && <span className="tag">{minutes(c.durationSec).toUpperCase()}</span>}
         </span>
       </button>
@@ -142,11 +142,11 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
   // A click inside Instagram's frame can't be seen from here, but the page losing focus to that frame can: the class
   // playing in the bar stops so the two don't talk over each other.
   useEffect(() => {
-    if (!c.instagram) return;
+    if (!embedSrc(c)) return;
     const f = () => setTimeout(() => { if (document.activeElement === insta.current) { p.pause(); setOpen(''); } }, 0);
     addEventListener('blur', f);
     return () => removeEventListener('blur', f);
-  }, [c.instagram, p, setOpen]);
+  }, [c.instagram, c.spotify, p, setOpen]);
   const mine = p.cls?.id === c.id;
   const playing = mine && p.playing;
   const isVideo = c.kind === 'video';
@@ -166,8 +166,8 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
         {!following && <button className="d-post-follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, c.teacherId) })}>Follow</button>}
       </header>
       {/* Instagram's player only starts from a click inside its own frame, so it is on the page from the start: one click plays it. */}
-      {c.instagram
-        ? <div className="d-post-media insta"><iframe ref={insta} title={c.title} loading="lazy" src={`https://www.instagram.com/reel/${c.instagram}/embed/`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="no" /></div>
+      {embedSrc(c)
+        ? <div className={'d-post-media ' + (c.spotify ? 'spot' : 'insta')}><iframe ref={insta} title={c.title} loading="lazy" src={embedSrc(c)} allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="no" /></div>
         : isVideo && open
         ? (<div className="d-post-media video"><iframe ref={frame} title={c.title} src={`https://www.youtube-nocookie.com/embed/${c.youtubeId}?autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
             onLoad={() => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*')} /></div>)
@@ -302,7 +302,7 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
   const frame = useRef<HTMLIFrameElement>(null);
   const isTube = !!c?.youtubeId;
   // A video takes over from whatever was playing in the bar. When YouTube says it reached the end, it counts as watched.
-  useEffect(() => { if (c && c.kind === 'video') p.pause(); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (c && (c.kind === 'video' || c.spotify)) p.pause(); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!isTube) return;
     const on = (e: MessageEvent) => {
@@ -334,11 +334,12 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
         <button className="d-x" onClick={onClose} aria-label="Close">×</button>
         {isTube && <div className="d-video"><iframe ref={frame} title={c.title} src={`https://www.youtube-nocookie.com/embed/${c.youtubeId}?autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
           onLoad={() => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*')} /></div>}
+        {c.spotify && <div className="d-spot"><iframe title={c.title} src={embedSrc(c)} allow="autoplay; clipboard-write; encrypted-media; fullscreen" /></div>}
         {c.instagram && <div className="d-insta"><iframe title={c.title} src={`https://www.instagram.com/reel/${c.instagram}/embed/`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="yes" /></div>}
         <div className="d-panel-body">
           <div className="tags">
             {heard && <span className="tag heard">✓ {word.toUpperCase()}</span>}
-            {c.instagram ? <span className="tag">INSTAGRAM VIDEO</span> : c.kind === 'video' ? <span className="tag">VIDEO</span> : null}
+            {c.instagram ? <span className="tag">INSTAGRAM VIDEO</span> : c.spotify ? <span className="tag">ON SPOTIFY</span> : c.kind === 'video' ? <span className="tag">VIDEO</span> : null}
             {c.film && <span className="tag">SOUND ONLY</span>}
             {c.topic && <span className="tag">{c.topic.toUpperCase()}</span>}
             {c.durationSec > 0 && <span className="tag">{minutes(c.durationSec).toUpperCase()}</span>}
@@ -349,12 +350,12 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
             <button className={'follow' + (following ? ' on' : '')} aria-pressed={following} onClick={() => setPrefs({ following: toggleIn(prefs.following, c.teacherId) })}>{following ? 'Following' : '+ Follow'}</button>
           </div>
           <div className="d-acts">
-            {c.kind === 'audio' && <button className="btn" onClick={() => p.toggle(c)}>{mine && p.playing ? <><IPause size={18} /> Pause</> : <><IPlay size={18} /> {prefs.positions[c.id] && !mine ? 'Continue' : 'Play'}</>}</button>}
+            {c.kind === 'audio' && !c.spotify && <button className="btn" onClick={() => p.toggle(c)}>{mine && p.playing ? <><IPause size={18} /> Pause</> : <><IPlay size={18} /> {prefs.positions[c.id] && !mine ? 'Continue' : 'Play'}</>}</button>}
             <button className={'d-act' + (liked ? ' hot' : '')} aria-pressed={liked} onClick={() => { if (!liked) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3); setPrefs({ liked: toggleIn(prefs.liked, c.id) }); }}><IHeart size={20} fill={liked ? 'currentColor' : 'none'} />{liked ? 'Liked' : 'Like'}</button>
             <button className="d-act" aria-pressed={saved} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={20} fill={saved ? 'currentColor' : 'none'} />{saved ? 'Saved' : 'Save'}</button>
             <button className="d-act" onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') { setNote('Link copied'); setTimeout(() => setNote(''), 2200); } }}><IShare size={20} />{note || 'Share'}</button>
             <button className="d-act" onClick={() => markHeard(c.id, !heard)}>{heard ? `✓ ${word[0].toUpperCase() + word.slice(1)} · clear` : `Mark as ${word}`}</button>
-            {c.instagram && <a className="d-act" href={c.link} target="_blank" rel="noreferrer">Open in Instagram</a>}
+            {(c.instagram || c.spotify) && <a className="d-act" href={c.link} target="_blank" rel="noreferrer">Open in {c.spotify ? 'Spotify' : 'Instagram'}</a>}
           </div>
           {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
           {c.summary && <p className="answer-sum flush"><span className="ai-tag">AI summary</span> {c.summary}</p>}

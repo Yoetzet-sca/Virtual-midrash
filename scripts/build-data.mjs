@@ -15,6 +15,7 @@ import { parseCsv, resourceRows, sameName } from './lib/csv.mjs';
 import { lock } from './lib/lock.mjs';
 import { applyOverrides } from './lib/overrides.mjs';
 import { accountVideos } from './lib/instagram.mjs';
+import { spotifyToken, spotifyApi, showEpisodes, showId } from './lib/spotify.mjs';
 import { STAFF_TABS, staffRows, applyTeacherEdits, isoDate, modeOf, dayOf, instagramCode } from './lib/staff.mjs';
 import { dafFor, weekInfo } from './lib/calendar.mjs';
 import { channelIdFrom, feedUrl, parseYoutube, teacherForTitle, allVideos, samePerson } from './lib/youtube.mjs';
@@ -88,6 +89,14 @@ const whoNamed = (name) => welcome((people.find((x) => x.name === name) || peopl
 
 // ---- Classes from each teacher's feed ---------------------------------------
 const classes = [];
+// Spotify: with the SCA's app key, a Spotify show is read through Spotify itself and its episodes play in Spotify's
+// embedded player. A teacher's main "feed" may be a Spotify show, and "spotify" may list more shows of theirs.
+let spotify = null;
+if (!FIXTURES && process.env.SPOTIFY_CLIENT_ID && process.env.SPOTIFY_CLIENT_SECRET) {
+  try { spotify = spotifyApi(await spotifyToken(process.env.SPOTIFY_CLIENT_ID, process.env.SPOTIFY_CLIENT_SECRET)); }
+  catch (e) { warnings.push(e.message); }
+}
+const spotifyShows = [];
 for (const t of teachers) {
   if (!t.feed) continue;
   try {
@@ -104,6 +113,7 @@ for (const t of teachers) {
         if (!feedUrl) throw new Error('Apple Podcasts did not list a feed for this show');
         console.log(`  ${t.name}: Apple Podcasts link resolves to ${feedUrl}`);
       }
+      if (isSpotifyShow(feedUrl) && spotify) { spotifyShows.push({ t, url: feedUrl }); continue; }
       if (isSpotifyShow(feedUrl)) {
         const name = t.podcastName || spotifyShowName(await get(feedUrl.split('?')[0]));
         if (!name) throw new Error('could not read the show name from Spotify');
@@ -141,6 +151,19 @@ for (const t of teachers) {
     console.log(`✓ ${t.name}: ${feed.items.length} classes`);
   } catch (e) {
     warnings.push(`Feed failed for ${t.name}: ${e.message}`);
+    console.warn(`! ${t.name}: ${e.message}`);
+  }
+}
+
+for (const t of teachers) for (const url of t.spotify || []) if (spotify) spotifyShows.push({ t, url });
+for (const { t, url } of spotifyShows) {
+  try {
+    const show = await showEpisodes(spotify, showId(url));
+    if (!t.photo) t.photo = show.image;
+    for (const e of show.episodes) classes.push({ id: `sp:${e.id}`, teacherId: t.id, title: e.title, date: e.date, durationSec: e.durationSec, audioUrl: '', spotify: e.id, image: '', link: e.link, topic: topicFor(e.title, t.defaultTopic || null), kind: 'audio' });
+    console.log(`✓ ${t.name}: ${show.episodes.length} episodes on Spotify ("${show.name}")`);
+  } catch (e) {
+    warnings.push(`Spotify show failed for ${t.name}: ${e.message}`);
     console.warn(`! ${t.name}: ${e.message}`);
   }
 }

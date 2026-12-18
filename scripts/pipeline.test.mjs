@@ -9,6 +9,7 @@ import { parseCsv, resourceRows } from './lib/csv.mjs';
 import { lock, normalizeCode } from './lib/lock.mjs';
 import { channelIdFrom, parseYoutube, teacherForTitle } from './lib/youtube.mjs';
 import { parseDiscovery, titleFromCaption, discoveryProblem, accountVideos, discoveryUrl } from './lib/instagram.mjs';
+import { parseEpisodes, showIsBy, showId } from './lib/spotify.mjs';
 import { applyOverrides } from './lib/overrides.mjs';
 import { dafFor, weekInfo, CYCLE_DAYS } from './lib/calendar.mjs';
 import { searchTerms, parseModelJson, summaryPrompt, timedTranscript, parseTimedTranscript, unsupported, shortName, titleNames } from './lib/ai-text.mjs';
@@ -531,4 +532,14 @@ test('instagram: an account is read page by page, photos are left out, and a ref
   assert.ok(!discoveryUrl('178', 'x').includes('access_token'));
   assert.match(discoveryProblem({ error: { code: 110, message: 'Invalid user id' } }, 'someone'), /personal/);
   assert.match(discoveryProblem({ error: { code: 190 } }, 'x'), /expired/);
+});
+
+test('spotify: episodes become class records and a show is matched to its teacher by name', () => {
+  const eps = parseEpisodes({ items: [{ id: 'abc', name: ' Makkot 2a ', release_date: '2026-12-01', duration_ms: 1805000, external_urls: { spotify: 'https://open.spotify.com/episode/abc' } }, null, { id: 'gone', name: 'x', release_date: '2026-01-01', is_playable: false }, { id: 'yr', name: 'Old one', release_date: '2019' }] });
+  assert.deepEqual(eps.map((e) => [e.id, e.title, e.date.slice(0, 10), e.durationSec]), [['abc', 'Makkot 2a', '2026-12-01', 1805], ['yr', 'Old one', '2019-01-01', 0]]);
+  assert.equal(showId('https://open.spotify.com/show/033CLcW3ktyPB75U12yOfv?si=x'), '033CLcW3ktyPB75U12yOfv');
+  assert.ok(showIsBy({ name: 'Massekhet Makkot with Rabbi Nathan Dweck', publisher: 'Rabbi Nathan Dweck' }, 'Rabbi Nathan Dweck'));
+  assert.ok(!showIsBy({ name: 'The Parasha with Rabbi Dweck', publisher: 'Joseph Dweck' }, 'Rabbi Nathan Dweck'));
+  assert.ok(showIsBy({ name: 'The Parasha with Rabbi Dweck', publisher: 'Joseph Dweck' }, 'Rabbi Joseph Dweck'));
+  assert.ok(!showIsBy({ name: 'Daily Halacha', publisher: 'Rabbi Eli Mansour' }, 'Rabbi Joey Soffer'));
 });
