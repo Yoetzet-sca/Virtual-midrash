@@ -18,6 +18,7 @@ export type Prefs = {
   swiped: boolean; // has learned the swipe directions, so the hint can go away
   // Quiet learning: small scores per topic and teacher, nudged by what people listen to, like and skip.
   learned: Record<string, number>;
+  homeView?: 'feed' | 'list'; // Home as the swiping feed (the default) or as a list
   heard: Record<string, number>; // class id -> when it was finished (or marked heard by hand)
 };
 const KEY = 'vm.prefs.v1';

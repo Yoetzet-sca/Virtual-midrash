@@ -8,6 +8,9 @@ import { ask, prepare, type Answer } from '../ask';
 import { usePlayer } from '../player';
 import { IPlay } from '../icons';
 import { kept, keep, useKeptScroll } from '../keep';
+import { applyFilters, useFilters } from '../filters';
+import { FilterBar } from './Home';
+import { usePrefs } from '../store';
 import { NoneFound, SkeletonRows, Trouble, retryOlder } from '../states';
 
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
@@ -55,10 +58,15 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   useKeptScroll('explore', index ? 1 : 0);
   const bySid = useMemo(() => new Map(data.classes.map((c) => [c.sid, c])), [data]);
   const ready = useMemo(() => prepare((index || []).filter((e) => bySid.has(e.i)), (sid) => bySid.get(sid)?.title || ''), [index, bySid]);
-  const answers = useMemo(() => (slow.length >= 3 ? ask(slow, ready) : []), [slow, ready]);
-  const answered = new Set(answers.map((a) => a.sid));
+  const answersAll = useMemo(() => (slow.length >= 3 ? ask(slow, ready) : []), [slow, ready]);
+  const answered = new Set(answersAll.map((a) => a.sid));
   // Results follow the typing a beat behind, so the keyboard never waits on the search.
-  const allFound = useMemo(() => (slow ? findClasses(data, slow) : []), [data, slow]);
+  const filters = useFilters();
+  const prefs = usePrefs();
+  const everyFound = useMemo(() => (slow ? findClasses(data, slow) : []), [data, slow]);
+  const allFound = useMemo(() => applyFilters(everyFound, filters, prefs), [everyFound, filters, prefs]);
+  const pass = useMemo(() => new Set(applyFilters(data.classes, filters, prefs).map((c) => c.sid)), [data.classes, filters, prefs]);
+  const answers = answersAll.filter((a) => pass.has(a.sid));
   const found = allFound.filter((c) => !answered.has(c.sid || '')).slice(0, 60);
   const foundDocs = useMemo(() => (slow ? (data.docs || []).filter((d) => matches(slow, d.title + ' ' + (teacher(d.teacherId)?.name || ''))).slice(0, 12) : []), [data, slow]);
   const foundTeachers = useMemo(() => (slow ? data.teachers.filter((t) => matches(slow, t.name)) : []), [data, slow]);
@@ -87,6 +95,7 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
       </label>
       {needle ? (
         <>
+          <FilterBar data={data} base={everyFound} />
           {allFound.length > 1 && <button className="btn wide" onClick={() => pickTopic('q:' + needle)}>Swipe through all {allFound.length} in the feed</button>}
           {foundTeachers.length > 0 && <div className="people one">{foundTeachers.map((t) => <a key={t.id} className="person" href={'#/teacher/' + t.id}><Avatar t={t} /><span>{t.name}</span></a>)}</div>}
           {answers.length > 0 && <>
@@ -120,6 +129,8 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
           <div className="label">RABBIS &amp; TEACHERS · BY SCHOOL OR SHUL</div>
           <div className="chips scroll bleed">{places.map((pl) => <button key={pl} className={'chip' + (pl === place ? ' on' : '')} aria-pressed={pl === place} onClick={() => setPlace(pl)}>{pl}</button>)}</div>
           <div className={'people' + (teachers.length <= 4 ? ' one' : '')}>{teachers.map((t) => <a key={t.id} className="person" href={'#/teacher/' + t.id}><Avatar t={t} /><span>{t.name}</span></a>)}</div>
+
+          <a className="panel live" href="#/resources"><span><strong>Community resources</strong><span className="muted small">Mikvaot, gemachim, hesed and more</span></span><span aria-hidden="true">›</span></a>
 
           <div className="label">NEWEST CLASSES</div>
           <div className="rows">{data.classes.slice(0, 8).map((c) => <ClassRow key={c.id} c={c} teacher={teacher(c.teacherId)} />)}</div>

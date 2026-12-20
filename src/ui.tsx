@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
 import type { AppData, ClassItem, Erub, Teacher, Doc } from './types';
-import { usePrefs, setPrefs } from './store';
+import { usePrefs, setPrefs, toggleIn } from './store';
 import { unlock } from './lock';
 import { usePlayer } from './player';
 import { initials, minutes, when, sized } from './util';
-import { IPause, IPlay } from './icons';
+import { ICam, IFilm, IPause, IPlay, ISave, ISpot, IWave } from './icons';
+import { provider } from './filters';
 
 export const go = (hash: string) => { location.hash = hash; };
 
@@ -29,19 +30,44 @@ export function Chips({ items, value, onPick }: { items: { id: string; label: st
   );
 }
 
+// Where a class plays, said the same way everywhere: an icon, the name, and how long it is. The icon alone carries the
+// provider's color; the name is always there too, so nothing depends on telling colors apart.
+const PROVIDERS = { audio: ['Audio', IWave], youtube: ['YouTube', IFilm], instagram: ['Instagram', ICam], spotify: ['Spotify', ISpot] } as const;
+export function Badge({ c, date = false }: { c: ClassItem; date?: boolean }) {
+  const kind = provider(c);
+  const [name, Icon] = PROVIDERS[kind];
+  return <span className={'pbadge ' + kind}><Icon size={14} />{[name, minutes(c.durationSec), date && when(c.date)].filter(Boolean).join(' · ')}</span>;
+}
+
+// One class as a compact row: the teacher's photo, the title, who and what, the badge with the date, how far in you
+// are, and two buttons: save and play. Used in search, on a teacher's page, in Your classes and in Home's list view.
 export function ClassRow({ c, teacher, showTeacher = true, brief = true }: { c: ClassItem; teacher?: Teacher; showTeacher?: boolean; brief?: boolean }) {
   const p = usePlayer();
-  const heard = !!usePrefs().heard?.[c.id];
+  const prefs = usePrefs();
+  const heard = !!prefs.heard?.[c.id];
+  const saved = prefs.saved.includes(c.id);
   const [open, setOpen] = useState(false);
-  const active = p.cls?.id === c.id && p.playing;
+  const mine = p.cls?.id === c.id;
+  const active = mine && p.playing;
+  const elsewhere = c.kind === 'video' || !!c.spotify;
+  const act = () => (elsewhere ? go('/class/' + encodeURIComponent(c.id)) : p.toggle(c));
+  const at = mine ? p.time : prefs.positions[c.id]?.[0] || 0;
+  const length = (mine && p.duration) || c.durationSec;
   const row = (
-    <button className="row" onClick={() => (c.kind === 'video' || c.spotify ? go('/class/' + encodeURIComponent(c.id)) : p.toggle(c))} aria-label={(active ? 'Pause ' : 'Play ') + c.title}>
-      <span className="row-play">{active ? <IPause size={18} /> : <IPlay size={18} />}</span>
-      <span className="row-text">
-        <span className="row-title">{c.title}</span>
-        <span className="row-meta">{heard && <b className="row-heard">✓ {c.kind === 'video' ? 'Watched' : 'Heard'} · </b>}{[showTeacher && teacher?.name, c.instagram ? 'Instagram video' : c.spotify ? 'On Spotify' : c.kind === 'video' && 'Video', c.film && 'Sound only', c.topic, when(c.date), minutes(c.durationSec)].filter(Boolean).join(' · ')}</span>
-      </span>
-    </button>
+    <div className={'row crow' + (mine ? ' on' : '')}>
+      {/* The whole left side plays the class for a finger or a mouse; the keyboard and screen readers use the play button. */}
+      <button className="crow-main" tabIndex={-1} aria-hidden="true" onClick={act}>
+        {showTeacher && <Avatar t={teacher} size={44} />}
+        <span className="row-text">
+          <span className="row-title">{c.title}</span>
+          {(showTeacher || c.topic) && <span className="row-meta">{[showTeacher && teacher?.name, c.topic].filter(Boolean).join(' · ')}</span>}
+          <span className="crow-badges"><Badge c={c} date />{heard && <b className="row-heard">✓ {c.kind === 'video' ? 'Watched' : 'Heard'}</b>}{c.film && <span className="row-meta">Sound only</span>}</span>
+          {at > 0 && length > 0 && !heard && <span className="crow-bar"><i style={{ width: `${Math.min(100, (at / length) * 100)}%` }} /></span>}
+        </span>
+      </button>
+      <button className={'crow-save' + (saved ? ' on' : '')} aria-pressed={saved} aria-label={(saved ? 'Saved to Kol SCA: ' : 'Save to Kol SCA: ') + c.title} title={saved ? 'Saved to Kol SCA' : 'Save to Kol SCA'} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={22} fill={saved ? 'currentColor' : 'none'} /></button>
+      <button className="crow-play" onClick={act} aria-label={(active ? 'Pause ' : elsewhere ? 'Open ' : 'Play ') + c.title}>{active ? <IPause size={18} /> : <IPlay size={18} />}</button>
+    </div>
   );
   if (!brief || !c.summary) return row;
   // The AI summary sits under the class, always labelled, and opens out when tapped.

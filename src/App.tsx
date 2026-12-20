@@ -12,7 +12,10 @@ import { Give } from './screens/Give';
 import { Library } from './screens/Library';
 import { Welcome } from './screens/Welcome';
 import { Privacy } from './screens/Privacy';
-import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISearch } from './icons';
+import { ICal, IHeart, IHome, ISaved, ISearch } from './icons';
+import { MiniPlayer, FullPlayer } from './playerui';
+import { HomeList } from './screens/Home';
+import { newFromFollowed } from './util';
 import { go } from './ui';
 import { startAnalytics } from './analytics';
 import { InstallPrompt } from './install';
@@ -25,25 +28,11 @@ const useHash = () => {
   return h;
 };
 
-function MiniPlayer({ data }: { data: AppData }) {
-  const p = usePlayer();
-  if (!p.cls) return null;
-  const t = data.teachers.find((x) => x.id === p.cls!.teacherId);
-  return (
-    <div className="mini">
-      <button className="mini-btn" onClick={() => p.toggle(p.cls!)} aria-label={p.playing ? 'Pause' : 'Play'}>{p.playing ? <IPause size={20} /> : <IPlay size={20} />}</button>
-      <a className="mini-text" href={'#/class/' + encodeURIComponent(p.cls.id)}><b>{p.cls.title}</b><span>{t?.name}</span></a>
-      <button className="mini-x" onClick={p.stop} aria-label="Close the player">×</button>
-      <div className="mini-bar" style={{ width: `${(p.duration ? p.time / p.duration : 0) * 100}%` }} />
-    </div>
-  );
-}
-
 const TABS = [
-  { id: '', label: 'Feed', icon: IHome },
-  { id: 'week', label: 'This Week', icon: ICal },
+  { id: '', label: 'Home', icon: IHome },
   { id: 'explore', label: 'Explore', icon: ISearch },
-  { id: 'resources', label: 'Resources', icon: IPeople },
+  { id: 'week', label: 'This Week', icon: ICal },
+  { id: 'saved', label: 'My Classes', icon: ISaved },
   { id: 'give', label: 'Give', icon: IHeart },
 ];
 
@@ -87,19 +76,24 @@ function Shell({ data }: { data: AppData }) {
       </div>
     );
   }
-  const isFeed = route === '' || route === 'class';
-  const tab = isFeed || route === 'saved' || route === 'privacy' ? '' : route === 'teacher' ? 'explore' : route === 'reader' ? 'week' : route;
+  // Home is the swiping feed unless this person switched it to the list. A class opened by link always opens in the feed.
+  const asList = route === '' && prefs.homeView === 'list';
+  const isFeed = (route === '' && !asList) || route === 'class';
+  const tab = isFeed || asList || route === 'privacy' ? '' : route === 'teacher' ? 'explore' : route === 'reader' || route === 'resources' ? 'week' : route;
+  const fresh = newFromFollowed(data, prefs).length;
   return (
     <div className="shell">
       <main className={isFeed ? 'main feed-main' : 'main'}>
         {isFeed && <Feed data={data} startId={route === 'class' ? arg : undefined} topic={topic} setTopic={setTopic} />}
+        {asList && <HomeList data={data} />}
         {page(route, arg)}
       </main>
       {!isFeed && <MiniPlayer data={data} />}
       {!isFeed && <InstallPrompt />}
       <nav className="nav">
-        {TABS.map((t) => <a key={t.id} href={'#/' + t.id} className={t.id === tab ? 'on' : ''} aria-current={t.id === tab ? 'page' : undefined}>{<t.icon />}{t.label}</a>)}
+        {TABS.map((t) => <a key={t.id} href={'#/' + t.id} className={t.id === tab ? 'on' : ''} aria-current={t.id === tab ? 'page' : undefined}>{<t.icon />}{t.label}{t.id === 'saved' && fresh > 0 && <span className="nav-dot" aria-label={`${fresh} new from teachers you follow`}>{fresh > 9 ? '9+' : fresh}</span>}</a>)}
       </nav>
+      {!isFeed && <FullPlayer data={data} />}
     </div>
   );
 }

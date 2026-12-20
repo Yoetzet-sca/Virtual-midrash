@@ -16,3 +16,12 @@ export const IPlay = ({ size = 24, fill = 'currentColor' }: P) => <svg aria-hidd
 export const IPause = ({ size = 24, fill = 'currentColor' }: P) => <svg aria-hidden="true" width={size} height={size} viewBox="0 0 24 24" fill={fill}><rect x="6" y="4" width="4.5" height="16" rx="1" /><rect x="13.5" y="4" width="4.5" height="16" rx="1" /></svg>;
 export const ISaved = (p: P) => <S {...p}><path d="M7 3h10v18l-5-3.800L7 21z" /><path d="M10 8h4" /></S>;
 export const IInfo = (p: P) => <S {...p}><circle cx="12" cy="12" r="9" /><path d="M12 11v6" /><path d="M12 7.500v.010" /></S>;
+// Where a class plays: our own audio, YouTube, Instagram or Spotify. Shown with the name beside it, never by color alone.
+export const IWave = (p: P) => <S {...p}><path d="M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4" /></S>;
+export const IFilm = (p: P) => <S {...p}><rect x="3" y="5" width="18" height="14" rx="3" /><path d="M10 9l5 3-5 3z" /></S>;
+export const ICam = (p: P) => <S {...p}><rect x="4" y="4" width="16" height="16" rx="5" /><circle cx="12" cy="12" r="3.5" /><path d="M17 7h.01" /></S>;
+export const ISpot = (p: P) => <S {...p}><circle cx="12" cy="12" r="9" /><path d="M8 10c3-1 6-.6 8.5 1M8.5 13c2.300-.7 4.500-.4 6.500.8M9 16c1.800-.5 3.400-.3 5 .6" /></S>;
+export const IFilter = (p: P) => <S {...p}><path d="M4 6h16M7 12h10M10 18h4" /></S>;
+export const IDown = (p: P) => <S {...p}><path d="M6 9l6 6 6-6" /></S>;
+export const IUp = (p: P) => <S {...p}><path d="M6 15l6-6 6 6" /></S>;
+export const IX = (p: P) => <S {...p}><path d="M6 6l12 12M18 6L6 18" /></S>;

@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AppData, ClassItem, Teacher } from '../types';
 import { usePrefs, setPrefs, toggleIn, learn, markHeard } from '../store';
 import { usePlayer } from '../player';
-import { Avatar, erubLabel, go } from '../ui';
+import { Avatar, Badge, erubLabel, go } from '../ui';
 import { classShare, clock, matchesTopic, minutes, newFromFollowed, rank, shareLink, sized, when, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
 import { matches } from '../search';
 import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISave, ISaved, ISearch, IShare, IInfo, IGift } from '../icons';
@@ -34,7 +34,7 @@ export function Sidebar({ data, tab }: { data: AppData; tab: string }) {
   const followed = data.teachers.filter((t) => prefs.following.includes(t.id));
   return (
     <aside className="d-side">
-      <a className="d-brand" href="#/"><span className="mark"><img src="./brand/vm-mark.png" alt="" /></span><span><strong>Kol SCA</strong><small>Sephardic Community Alliance</small></span></a>
+      <a className="d-brand" href="#/"><span className="mark sca"><img src="./brand/sca-icon-white.png" alt="" /></span><span><strong>Kol SCA</strong><small>Sephardic Community Alliance</small></span></a>
       <nav className="d-menu" aria-label="Main">
         {MENU.map((m) => (
           <a key={m.id} href={'#/' + m.id} className={m.id === tab ? 'on' : ''} aria-current={m.id === tab ? 'page' : undefined}>
@@ -96,8 +96,7 @@ function Tile({ c, t }: { c: ClassItem; t?: Teacher }) {
         <span className="d-thumb-tags">
           {prefs.heard?.[c.id] && <span className="tag heard">✓ {isVideo ? 'WATCHED' : 'HEARD'}</span>}
           {!prefs.heard?.[c.id] && at ? <span className="tag new">CONTINUE · {clock(at)}</span> : null}
-          {c.instagram ? <span className="tag">INSTAGRAM</span> : c.spotify ? <span className="tag">SPOTIFY</span> : isVideo ? <span className="tag">VIDEO</span> : null}
-          {c.durationSec > 0 && <span className="tag">{minutes(c.durationSec).toUpperCase()}</span>}
+          <Badge c={c} />
         </span>
       </button>
       <a className="d-tile-title" href={open}>{c.title}</a>
@@ -186,8 +185,7 @@ function Post({ c, t, open, setOpen, covered }: { c: ClassItem; t?: Teacher; ope
             <span className="d-thumb-tags">
               {heard && <span className="tag heard">✓ {isVideo ? 'WATCHED' : 'HEARD'}</span>}
               {!heard && at ? <span className="tag new">CONTINUE · {clock(at)}</span> : null}
-              {c.instagram ? <span className="tag">INSTAGRAM</span> : isVideo ? <span className="tag">VIDEO</span> : null}
-              {c.durationSec > 0 && <span className="tag">{minutes(c.durationSec).toUpperCase()}</span>}
+              <Badge c={c} />
             </span>
           </button>
         )}
@@ -357,10 +355,9 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
         <div className="d-panel-body">
           <div className="tags">
             {heard && <span className="tag heard">✓ {word.toUpperCase()}</span>}
-            {c.instagram ? <span className="tag">INSTAGRAM VIDEO</span> : c.spotify ? <span className="tag">ON SPOTIFY</span> : c.kind === 'video' ? <span className="tag">VIDEO</span> : null}
+            <Badge c={c} />
             {c.film && <span className="tag">SOUND ONLY</span>}
             {c.topic && <span className="tag">{c.topic.toUpperCase()}</span>}
-            {c.durationSec > 0 && <span className="tag">{minutes(c.durationSec).toUpperCase()}</span>}
           </div>
           <h2>{c.title}</h2>
           <div className="d-by">

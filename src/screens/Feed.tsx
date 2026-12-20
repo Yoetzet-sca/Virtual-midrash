@@ -2,7 +2,10 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AppData, ClassItem } from '../types';
 import { usePrefs, getPrefs, setPrefs, toggleIn, learn, markHeard } from '../store';
 import { usePlayer } from '../player';
-import { Avatar, erubLabel, go } from '../ui';
+import { Avatar, Badge, erubLabel, go } from '../ui';
+import { continuing, setFilters, useFilters } from '../filters';
+import { ViewToggle } from './Home';
+import { IWave } from '../icons';
 import { classShare, clock, initials, matchesTopic, minutes, newFromFollowed, rank, shareLink, daysAgo, sized, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
 import { matches } from '../search';
 import { IHeart, IPause, IPlay, ISave, ISaved, ISearch, IShare, IInfo } from '../icons';
@@ -17,6 +20,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const scroller = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState('');
   const [toast, setToast] = useState('');
+  // Audio only is the one filter the swiping feed uses: for driving, every card is something that just plays.
+  const audioOnly = useFilters().format === 'audio';
+  const resume = useMemo(() => continuing(data.classes, prefs)[0], [data.classes, prefs.positions]); // eslint-disable-line react-hooks/exhaustive-deps
   const [video, setVideo] = useState(''); // the class whose YouTube player is open
   const videoNow = useRef(''); videoNow.current = video;
   const [insta, setInsta] = useState(''); // the class whose Instagram player is open
@@ -87,13 +93,13 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   // Hidden teachers stay out of the feed, unless someone opens one of their classes directly.
   const cards = useMemo(() => {
     const direct = startId ? order.find((c) => c.id === startId)?.teacherId : undefined;
-    const shown = order.filter((c) => !prefs.hidden.includes(c.teacherId) || c.teacherId === direct);
+    const shown = order.filter((c) => (!prefs.hidden.includes(c.teacherId) || c.teacherId === direct) && (!audioOnly || c.kind === 'audio' || c.id === startId));
     if (topic.startsWith('q:')) { const hits = new Set(findClasses(data, topic.slice(2)).map((c) => c.id)); return shown.filter((c) => hits.has(c.id)); }
     if (topic === 'my:following') return shown.filter((c) => prefs.following.includes(c.teacherId)); // only the teachers this person follows
     const special = timely.find((x) => x.id === topic);
     if (special) return shown.filter((c) => special.ids.has(c.id));
     return topic === 'For You' ? shown : shown.filter((c) => matchesTopic(c.topic, topic));
-  }, [order, topic, prefs.hidden, prefs.following, startId, timely]);
+  }, [order, topic, prefs.hidden, prefs.following, startId, timely, audioOnly]);
 
   // Press and hold Follow to hide a teacher from the feed.
   const [hideAsk, setHideAsk] = useState('');
@@ -184,7 +190,6 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const today = new Date();
   const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
   const dedication = data.schedule.notices.find((n) => n.date === todayKey && n.dedication)?.dedication;
-  const fresh = newFromFollowed(data, prefs).length;
   const erubUp = data.erub.filter((e) => e.fresh && erubLabel(e).good);
   const topics = ['For You', ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.map((x) => x.id), ...data.topics];
   const current = p.cls && p.cls.id === active ? p : null;
@@ -237,11 +242,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                   {!mine && prefs.positions[c.id] && <span className="tag new">CONTINUE · {clock(prefs.positions[c.id][0])}</span>}
                   {prefs.heard?.[c.id] && <span className="tag heard">✓ {c.kind === 'video' ? 'WATCHED' : 'HEARD'}</span>}
                   {daysAgo(c.date) <= 0 && !prefs.heard?.[c.id] && <span className="tag new">NEW TODAY</span>}
-                  {isVideo && <span className="tag">VIDEO</span>}
-                  {isInsta && <span className="tag">{c.spotify ? 'ON SPOTIFY' : 'INSTAGRAM VIDEO'}</span>}
+                  <Badge c={c} />
                   {c.film && <span className="tag">SOUND ONLY</span>}
                   {c.topic && <span className="tag">{c.topic.toUpperCase()}</span>}
-                  {c.durationSec > 0 && <span className="tag">{(c.durationSec < 660 ? 'QUICK · ' : '') + minutes(c.durationSec).toUpperCase()}</span>}
                 </div>
                 <h2 className={'card-title' + (c.title.length > 100 ? ' xlong' : c.title.length > 55 ? ' long' : '')}>{c.title}</h2>
                 {c.summary && prefs.swiped && c.title.length <= 100 && !(isVideo && video === c.id && tube.trouble) && (
@@ -328,14 +331,16 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
       <header className="feed-top">
         <h1 className="sr-only">Kol SCA: Torah classes from the Sephardic Community Alliance</h1>
         <div className="feed-brand">
-          <span className="mark"><img src="./brand/vm-mark.png" alt="" /></span>
+          <span className="mark sca"><img src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></span>
           <span><strong>Kol SCA</strong><small>Sephardic Community Alliance</small></span>
           <span className="grow" />
           {erubUp.length > 0 && <a className="erub-pill" href="#/week"><span className="dot good" />ERUB {erubUp.length === data.erub.length ? 'UP' : erubUp[0].short.toUpperCase() + ' UP'}</a>}
-          <a className="icon-btn has-badge" href="#/saved" aria-label={fresh > 0 ? `Your classes: ${fresh} new from teachers you follow` : 'Your classes'}><ISaved />{fresh > 0 && <span className="badge-dot">{fresh > 9 ? '9+' : fresh}</span>}</a>
-          <a className="icon-btn" href="#/explore" aria-label="Search"><ISearch /></a>
+          <ViewToggle />
         </div>
         <div className="chips scroll">
+          {/* One tap each, for the car: only classes that simply play, and straight back into the last one. */}
+          <button className={'chip' + (audioOnly ? ' on' : '')} aria-pressed={audioOnly} onClick={() => setFilters({ format: audioOnly ? 'all' : 'audio' })}><IWave size={16} />Audio only</button>
+          {resume && <button className="chip" onClick={() => { p.play(resume); go('/class/' + encodeURIComponent(resume.id)); }} aria-label={'Continue ' + resume.title}><IPlay size={14} />Continue</button>}
           {topics.flatMap((t) => [
             <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => setTopic(t)}>{labelOf(t)}</button>,
             // While looking at only the teachers you follow, the way to change who that is sits right beside it.

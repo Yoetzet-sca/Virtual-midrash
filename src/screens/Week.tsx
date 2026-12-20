@@ -59,6 +59,7 @@ export function Week({ data }: { data: AppData }) {
   return (
     <div className="page">
       <div className="head"><div><h1>This Week</h1><p className="muted">Live classes around the community</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
+      <a className="panel live" href="#/resources"><span><strong>Community resources</strong><span className="muted small">Mikvaot, gemachim, hesed and more</span></span><span aria-hidden="true">›</span></a>
       {data.reader && (
         <a className="r-card" href="#/reader">
           <span><b>Shabbat Reader</b><small>{data.reader.label} · {data.reader.pieces} divrei Torah from our shuls. Pick your writers and print.</small></span>
