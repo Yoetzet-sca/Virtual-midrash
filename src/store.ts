@@ -6,6 +6,7 @@ export type Prefs = {
   topics: string[];
   following: string[];
   hidden: string[]; // teachers this person doesn't want in their feed
+  reader?: string[]; // writers picked for the Shabbat Reader; not set means everyone
   liked: string[];
   saved: string[];
   code: string;

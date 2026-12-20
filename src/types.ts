@@ -9,6 +9,7 @@ export type Resource = { category: string; name: string; area: string; note: str
 export type Shortcuts = { daf: Record<string, { tractate: string; page: number }>; perasha: { name: string; search: string[]; shabbat: string; ends?: string | null } | null; perashaNext?: { name: string; search: string[]; shabbat: string } | null; holiday: { name: string; date: string; search?: string[] } | null };
 export type Doc = { id: string; teacherId: string; title: string; date: string; url: string };
 export type AppData = {
+  reader?: { label: string; pieces: number }; // the weekly Shabbat Reader, when an issue is out
   older?: number; // classes still on their way: the newest arrive first, the archive follows in the background
   docs?: Doc[];
   shortcuts?: Shortcuts;
@@ -17,3 +18,8 @@ export type AppData = {
   resources: Resource[]; resourceCategories: string[]; erub: Erub[];
   links: { giveLively: string; officeEmail: string; newsletter: string; addressContact?: { name: string; sms: string } | null; connect?: { label: string; note: string; url: string }[] }; hasLockedDetails: boolean; analytics?: { goatcounter?: string } | null;
 };
+
+// The weekly Shabbat Reader: divrei Torah from the affiliated shuls' newsletters, exactly as they printed them.
+export interface ReaderPiece { id: string; title: string; writer: string; note?: string; html: string }
+export interface ReaderSection { name: string; pieces: ReaderPiece[] }
+export interface ReaderIssue { title: string; label: string; sections: ReaderSection[]; closing?: ReaderSection[] }

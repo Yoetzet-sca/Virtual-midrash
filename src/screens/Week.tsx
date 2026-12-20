@@ -59,6 +59,12 @@ export function Week({ data }: { data: AppData }) {
   return (
     <div className="page">
       <div className="head"><div><h1>This Week</h1><p className="muted">Live classes around the community</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
+      {data.reader && (
+        <a className="r-card" href="#/reader">
+          <span><b>Shabbat Reader</b><small>{data.reader.label} · {data.reader.pieces} divrei Torah from our shuls. Pick your writers and print.</small></span>
+          <IChevron />
+        </a>
+      )}
       {data.erub.length > 0 && <ErubCard erub={data.erub} />}
       <div className="days" style={{ gridTemplateColumns: `repeat(${Math.min(days.length, 5)}, minmax(0, 1fr))` }}>
         {days.map((d, i) => (

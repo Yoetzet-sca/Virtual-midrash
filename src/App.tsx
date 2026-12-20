@@ -15,6 +15,7 @@ import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISearch } from './icons';
 import { go } from './ui';
 import { startAnalytics } from './analytics';
 import { InstallPrompt } from './install';
+import { Reader } from './screens/Reader';
 import { useWide, Sidebar, DesktopHome, ClassPanel, PlayerBar } from './screens/Desktop';
 
 const useHash = () => {
@@ -66,10 +67,11 @@ function Shell({ data }: { data: AppData }) {
     {r === 'give' && <Give data={data} />}
     {r === 'saved' && <Library data={data} />}
     {r === 'privacy' && <Privacy data={data} />}
+    {r === 'reader' && <Reader data={data} />}
   </>;
   if (wide) {
     const at = route === 'class' ? under.current || { route: '', arg: undefined } : { route, arg };
-    const menu = at.route === 'teacher' ? 'explore' : at.route === 'privacy' ? '' : at.route;
+    const menu = at.route === 'teacher' ? 'explore' : at.route === 'privacy' ? '' : at.route === 'reader' ? 'week' : at.route;
     return (
       <div className="desk">
         <Sidebar data={data} tab={menu} />
@@ -82,7 +84,7 @@ function Shell({ data }: { data: AppData }) {
     );
   }
   const isFeed = route === '' || route === 'class';
-  const tab = isFeed || route === 'saved' || route === 'privacy' ? '' : route === 'teacher' ? 'explore' : route;
+  const tab = isFeed || route === 'saved' || route === 'privacy' ? '' : route === 'teacher' ? 'explore' : route === 'reader' ? 'week' : route;
   return (
     <div className="shell">
       <main className={isFeed ? 'main feed-main' : 'main'}>
