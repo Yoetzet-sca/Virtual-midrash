@@ -1,0 +1,51 @@
+{
+ "v": 6,
+ "id": "old:512",
+ "title": "If You Forgot Barech 'Alenu",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Forgetting Barekha Aleinu",
+   "about": "Barekhenu, Barekha Aleinu, corrections before Reseh"
+  },
+  {
+   "at": 45,
+   "title": "Corrections at Shomea Tefillah and Reseh",
+   "about": "Shomea Tefillah, Reseh, repeating from Barekha Aleinu"
+  },
+  {
+   "at": 101,
+   "title": "Repeating the Entire Amidah",
+   "about": "finishing the Amidah, obligation for men and women"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "needed",
+  "forgetting"
+ ],
+ "claims": [],
+ "summary": "Mr. Morris Arking explains what to do if someone accidentally says Barekhenu instead of Barekha Aleinu. He discusses where one can say the needed words during the Amidah, including before Shomea Tefillah or Reseh. He also explains when someone repeats from Barekha Aleinu or repeats the entire Amidah.",
+ "subjects": [
+  "Barekha Aleinu",
+  "Barekhenu",
+  "Mistakes in the Amidah",
+  "Shomea Tefillah",
+  "Reseh",
+  "Elohai Nesor",
+  "Repeating the Amidah"
+ ],
+ "questions": [
+  "What should someone do if they accidentally said Barekhenu instead of Barekha Aleinu?",
+  "Where can a person insert the missing words before reaching Reseh?",
+  "What should someone do if they started Reseh before correcting Barekhenu?",
+  "When does someone have to repeat the entire Amidah?"
+ ],
+ "quality": "good",
+ "terms": "back braka continue didnt still words hes repeat shofar shomeyat started tefillah aleinu amidah atah barekhenu bbarekha correct end even hatafilah last obligation ratzor saying shanim shomei tekaafi though yet yul 10th accidentally add alenu allocation anywhere applies arbi atar barakah barech barekha baruch berahot brech chance chomea completed decided entire everybody finish finishes forth fulfilled gets haleno han hashem ill important insert instead intents kabbalah key khalayno kolenu lokai make men mistake netzor night pariah pasuk person pray proper purposes reseh save shahreed shalom shema shempar sold starts steps switched take tala talamataah talum tefilah teilim tekapvi ten tenth thats three titillow vamidah women word",
+ "words": 344,
+ "language": "en",
+ "made": "2026-12-20",
+ "by": "groq whisper + gemini-3.7-flash"
+}
