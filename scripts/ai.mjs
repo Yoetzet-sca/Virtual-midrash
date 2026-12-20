@@ -84,6 +84,9 @@ for (const tier of [0, 1, 2, 3]) {
 console.log(`${todo.length} classes waiting; this run will try up to ${MAX_CLASSES} (or ${MAX_MINUTES} minutes of audio).`);
 
 class SlowDown extends Error {}
+// A spoken class runs well over a hundred words a minute. A transcript with fewer than forty a minute for a class of
+// three minutes or more has been cut short, and nothing is written from it.
+const tooShort = (c, tx) => c.durationSec >= 180 && tx.text.split(/\s+/).filter(Boolean).length < (c.durationSec / 60) * 40;
 
 async function transcribe(c) {
   const src = new URL(`.ai-tmp/${c.sid}.src`, root), small = new URL(`.ai-tmp/${c.sid}.mp3`, root);
@@ -107,7 +110,7 @@ async function transcribe(c) {
     if (!r.ok) throw new Error(`DeepInfra ${r.status}: ${(await r.text()).slice(0, 200)}`);
     const out = shape(await r.json());
     // A long class that comes back nearly empty is a failed job, not a quiet class.
-    if (c.durationSec > 300 && out.text.split(/\s+/).length < c.durationSec / 20) throw new Error(`DeepInfra returned only ${out.text.split(/\s+/).length} words for a ${Math.round(c.durationSec / 60)}-minute class`);
+    if (tooShort(c, out)) throw new Error(`DeepInfra returned only ${out.text.split(/\s+/).length} words for a ${Math.round(c.durationSec / 60)}-minute class`);
     return out;
   }
   const form = new FormData();
@@ -242,6 +245,7 @@ for (const c of queue) {
   const mins = Math.round(c.durationSec / 60);
   try {
     let tx = existsSync(txFile(c)) ? JSON.parse(await readFile(txFile(c), 'utf8')) : null; // already transcribed on an earlier run
+    if (tx && tooShort(c, tx)) { await rm(txFile(c), { force: true }); tx = null; } // a cut-short one from before: do it again
     if (!tx) { tx = await transcribe(c); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); minutes += mins; }
     const ai = await summarize(c, tx);
     await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `groq whisper + ${ai.model}` }, null, 1));
