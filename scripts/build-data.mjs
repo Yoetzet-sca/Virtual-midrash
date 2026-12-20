@@ -297,12 +297,27 @@ const docs = [];
   const day = (d) => Date.parse(d) / 86400000;
   const mine = new Map();
   for (const c of classes) { if (!mine.has(c.teacherId)) mine.set(c.teacherId, []); mine.get(c.teacherId).push({ title: plain(c.title), sec: c.durationSec, day: day(c.date) }); }
+  const spotifyFound = await json('content/spotify-found.json').catch(() => ({}));
+  let spotifySaved = false;
   const seenShow = new Set();
   for (const { t, url } of spotifyShows) {
     if (seenShow.has(showId(url))) continue;
     seenShow.add(showId(url));
+    // What was found is kept in content/spotify-found.json. A show already known is only asked for its newest page,
+    // and if Spotify refuses this hour the classes found earlier stay in the app.
+    const sid = showId(url), kept = spotifyFound[sid];
+    let show = kept;
     try {
-      const show = await showEpisodes(spotify, showId(url));
+      const fresh = await showEpisodes(spotify, sid, kept ? 1 : 40);
+      const ids = new Set(fresh.episodes.map((e) => e.id));
+      show = spotifyFound[sid] = { name: fresh.name, image: fresh.image, episodes: [...fresh.episodes, ...(kept?.episodes || []).filter((e) => !ids.has(e.id))] };
+      spotifySaved = true;
+    } catch (e) {
+      warnings.push(`Spotify show ${kept ? 'not refreshed' : 'failed'} for ${t.name}: ${e.message}`);
+      console.warn(`! ${t.name}: ${e.message}${kept ? ' — showing what was found before' : ''}`);
+      if (!kept) continue;
+    }
+    try {
       if (!t.photo) t.photo = show.image;
       const have = mine.get(t.id) || (mine.set(t.id, []), mine.get(t.id));
       let added = 0, same = 0;
@@ -320,6 +335,7 @@ const docs = [];
       console.warn(`! ${t.name}: ${e.message}`);
     }
   }
+  if (spotifySaved) await writeFile(new URL('content/spotify-found.json', root), JSON.stringify(spotifyFound, null, 1) + '\n');
 }
 
 classes.sort((a, b) => b.date.localeCompare(a.date));

@@ -23,6 +23,8 @@ export function spotifyApi(token, fetcher = fetch) {
       if (r.status === 429 && tries < 3) { await new Promise((ok) => setTimeout(ok, (Number(r.headers.get('retry-after')) || 2) * 1000)); continue; }
       const text = await r.text();
       let j = {}; try { j = JSON.parse(text); } catch { /* not JSON */ }
+      // After a change of plan, Spotify's servers disagree for a while about whether the owner has Premium: ask again.
+      if (r.status === 403 && /premium/i.test(text) && tries < 4) { await new Promise((ok) => setTimeout(ok, 1500 * (tries + 1))); continue; }
       if (!r.ok) throw new Error(`Spotify answered ${r.status}: ${j.error?.message || (typeof j.error === 'string' ? j.error : '') || text.slice(0, 200) || 'no reason given'}`);
       return j;
     }
