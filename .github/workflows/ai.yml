@@ -49,6 +49,10 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           SHEET_TEACHERS_URL: ${{ secrets.SHEET_TEACHERS_URL }}
           SHEET_OVERRIDES_URL: ${{ secrets.SHEET_OVERRIDES_URL }}
+          SHEET_RESOURCES_URL: ${{ secrets.SHEET_RESOURCES_URL }}
+          # So the Spotify shows that have real audio files are in the list to be transcribed too.
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
       - name: Transcribe and summarize
         id: ai
         run: node scripts/ai.mjs
