@@ -3,7 +3,7 @@ import type { AppData, ClassItem, Erub, Teacher, Doc } from './types';
 import { usePrefs, setPrefs, toggleIn } from './store';
 import { unlock } from './lock';
 import { usePlayer } from './player';
-import { initials, minutes, when, sized } from './util';
+import { initials, lengthOf, when, sized } from './util';
 import { ICam, IFilm, IPause, IPlay, ISave, ISpot, IWave } from './icons';
 import { provider } from './filters';
 
@@ -14,7 +14,7 @@ export function Avatar({ t, size = 68, ring = false }: { t?: Teacher; size?: num
   const style = { width: size, height: size, fontSize: size * 0.3 };
   return (
     <span className={'avatar' + (ring ? ' ring' : '')} style={style}>
-      {initials(t?.name || '?')}
+      <span aria-hidden="true">{initials(t?.name || '?')}</span>
       {t?.photo && !bad && <img src={size <= 80 && t.photoSmall ? t.photoSmall : sized(t.photo, 200)} alt={t.name} loading="lazy" decoding="async" onError={() => setBad(true)} />}
     </span>
   );
@@ -36,7 +36,7 @@ const PROVIDERS = { audio: ['Audio', IWave], youtube: ['YouTube', IFilm], instag
 export function Badge({ c, date = false }: { c: ClassItem; date?: boolean }) {
   const kind = provider(c);
   const [name, Icon] = PROVIDERS[kind];
-  return <span className={'pbadge ' + kind}><Icon size={14} />{[name, minutes(c.durationSec), date && when(c.date)].filter(Boolean).join(' · ')}</span>;
+  return <span className={'pbadge ' + kind}><Icon size={14} />{[name, lengthOf(c.durationSec), date && when(c.date)].filter(Boolean).join(' · ')}</span>;
 }
 
 // One class as a compact row: the teacher's photo, the title, who and what, the badge with the date, how far in you

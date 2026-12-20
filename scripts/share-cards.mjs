@@ -54,4 +54,19 @@ ${name.map((l, i) => `<text x="72" y="${y0 + i * size * 1.16}" font-family="Deja
   await sharp(Buffer.from(svg)).composite(layers).jpeg({ quality: 86 }).toFile(new URL(`dist/cards/${t.id}.jpg`, root).pathname);
   n++;
 }
+// One more, for kolsca.com itself.
+{
+  const big = await sharp(new URL('public/brand/sca-icon-white.png', root).pathname).resize({ height: 300 }).png().toBuffer();
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4f86"/><stop offset="0.7" stop-color="#0b2540"/></linearGradient></defs>
+<rect width="${W}" height="${H}" fill="url(#g)"/><rect x="0" y="${H - 14}" width="${W}" height="14" fill="#f26a2e"/>
+<text x="72" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="120" fill="#ffffff">Kol SCA</text>
+<text x="76" y="318" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" fill="#c9ddf0">Sephardic Community Alliance</text>
+<text x="76" y="400" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" fill="#a9cbea">Torah classes from our rabbis and teachers.</text>
+<text x="76" y="446" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" fill="#a9cbea">Learn anytime, anywhere.</text>
+<circle cx="96" cy="${H - 96}" r="30" fill="#f26a2e"/><path d="M86 ${H - 112} l26 16 -26 16z" fill="#0b2540"/>
+<text x="144" y="${H - 86}" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="30" fill="#ffffff">kolsca.com</text>
+</svg>`;
+  await sharp(Buffer.from(svg)).composite([{ input: big, left: W - 90 - 308, top: Math.round(H / 2 - 158) }]).jpeg({ quality: 88 }).toFile(new URL('dist/cards/kolsca.jpg', root).pathname);
+}
 console.log(`✓ Share cards: ${n} teachers (${plain} without a photo show their initials)`);

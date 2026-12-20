@@ -4,10 +4,10 @@ import { useEffect, useMemo, useState } from 'react';
 import type { AppData, ClassItem } from '../types';
 import { usePrefs, setPrefs, savePosition } from '../store';
 import { usePlayer } from '../player';
-import { Avatar, ClassRow } from '../ui';
+import { Avatar, ClassRow, DocRow } from '../ui';
 import { minutes } from '../util';
 import { ICam, IFilm, IFilter, IPlay, ISearch, ISpot, IWave, IX } from '../icons';
-import { NONE, FORMATS, LENGTHS, SHOWS, SORTS, activeCount, applyFilters, continuing, setFilters, useFilters, type Filters } from '../filters';
+import { NONE, FORMATS, LENGTHS, SHOWS, SORTS, activeChips, activeCount, applyFilters, continuing, setFilters, useFilters, type Filters } from '../filters';
 import { kept, keep, useKeptScroll } from '../keep';
 import { SkeletonRows } from '../states';
 
@@ -22,10 +22,10 @@ export function Brand() {
 }
 
 // The filter sheet. `base` is the list the filters will be applied to, so the button can say how many classes match.
-export function FilterSheet({ data, base, onClose }: { data: AppData; base: ClassItem[]; onClose: () => void }) {
+export function FilterSheet({ data, base, reading = 0, onClose }: { data: AppData; base: ClassItem[]; reading?: number; onClose: () => void }) {
   const f = useFilters();
   const prefs = usePrefs();
-  const n = useMemo(() => applyFilters(base, f, prefs).length, [base, f, prefs]);
+  const n = useMemo(() => (f.format === 'reading' ? reading : applyFilters(base, f, prefs).length), [base, f, prefs, reading]);
   const count = activeCount(f);
   useEffect(() => { const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose(); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [onClose]);
   const flip = (key: 'length' | 'show', id: string) => setFilters({ [key]: f[key].includes(id) ? f[key].filter((x) => x !== id) : [...f[key], id] } as Partial<Filters>);
@@ -47,24 +47,34 @@ export function FilterSheet({ data, base, onClose }: { data: AppData; base: Clas
           <div className="label">SORT</div>
           <div className="chips wrap">{SORTS.map(([id, label]) => chip(label, f.sort === id, () => setFilters({ sort: id })))}</div>
         </div>
-        <button className="btn wide" onClick={onClose}>Show {n.toLocaleString()} {n === 1 ? 'class' : 'classes'}</button>
+        <button className="btn wide" onClick={onClose}>Show {n.toLocaleString()} {f.format === 'reading' ? (n === 1 ? 'piece to read' : 'pieces to read') : n === 1 ? 'class' : 'classes'}</button>
       </div>
     </div>
   );
 }
 
 // The two filter controls that sit above a list: the Audio only shortcut and the button that opens the sheet.
-export function FilterBar({ data, base }: { data: AppData; base: ClassItem[] }) {
+export function FilterBar({ data, base, reading = 0 }: { data: AppData; base: ClassItem[]; reading?: number }) {
   const f = useFilters();
   const [open, setOpen] = useState(false);
   const count = activeCount(f);
+  const quick = (label: string, on: boolean, tap: () => void, icon?: React.ReactNode) => <button className={'chip' + (on ? ' on' : '')} aria-pressed={on} onClick={tap}>{icon}{label}</button>;
+  const u5 = f.length.includes('u5');
+  const chips = activeChips(f);
   return <>
-    <div className="filterbar">
-      <button className={'chip' + (f.format === 'audio' ? ' on' : '')} aria-pressed={f.format === 'audio'} onClick={() => setFilters({ format: f.format === 'audio' ? 'all' : 'audio' })}><IWave size={16} />Audio only</button>
+    <div className="filterbar" role="group" aria-label="Filters">
+      {quick('Audio only', f.format === 'audio', () => setFilters({ format: f.format === 'audio' ? 'all' : 'audio' }), <IWave size={16} />)}
+      {quick('Under 5 min', u5, () => setFilters({ length: u5 ? f.length.filter((x) => x !== 'u5') : [...f.length, 'u5'] }))}
+      {quick('Videos', f.format === 'video', () => setFilters({ format: f.format === 'video' ? 'all' : 'video' }))}
+      {quick('Reading', f.format === 'reading', () => setFilters({ format: f.format === 'reading' ? 'all' : 'reading' }))}
       <button className="chip outline" onClick={() => setOpen(true)}><IFilter size={16} />Filters{count > 0 && <span className="fcount">{count}</span>}</button>
-      {count > 0 && <button className="textlink" onClick={() => setFilters(NONE)}>Clear all</button>}
     </div>
-    {open && <FilterSheet data={data} base={base} onClose={() => setOpen(false)} />}
+    {/* What is on, in words, each with its own way off, so a filter is never working unseen. */}
+    {chips.length > 0 && <div className="factive">
+      {chips.map((x) => <button key={x.label} className="fon" onClick={() => setFilters(x.off)} aria-label={'Remove filter: ' + x.label}>{x.label}<IX size={13} /></button>)}
+      <button className="textlink" onClick={() => setFilters(NONE)}>Clear all</button>
+    </div>}
+    {open && <FilterSheet data={data} base={base} reading={reading} onClose={() => setOpen(false)} />}
   </>;
 }
 
@@ -112,14 +122,16 @@ export function HomeList({ data }: { data: AppData }) {
       <h1 className="sr-only">Kol SCA: Torah classes from the Sephardic Community Alliance</h1>
       <Brand />
       <a className="search as-link" href="#/explore"><ISearch size={20} /><span>Search or ask a question</span></a>
-      <FilterBar data={data} base={base} />
+      <FilterBar data={data} base={base} reading={(data.docs || []).length} />
       <ContinueRow data={data} />
-      <div className="label">{f.sort === 'short' ? 'SHORTEST FIRST' : f.sort === 'long' ? 'LONGEST FIRST' : 'NEWEST'}{count > 0 ? ` · ${list.length.toLocaleString()} ${list.length === 1 ? 'CLASS' : 'CLASSES'}` : ''}</div>
+      <div className="label">{f.format === 'reading' ? 'TO READ' : f.sort === 'short' ? 'SHORTEST FIRST' : f.sort === 'long' ? 'LONGEST FIRST' : 'NEWEST'}{count > 0 && f.format !== 'reading' ? ` · ${list.length.toLocaleString()} ${list.length === 1 ? 'CLASS' : 'CLASSES'}` : ''}</div>
       <div className="rows">{list.slice(0, n).map((c) => <ClassRow key={c.id} c={c} teacher={teacher(c.teacherId)} brief={false} />)}</div>
       {list.length > n && <button className="btn wide ghost" onClick={() => setN(n + 40)}>Show more</button>}
-      {list.length === 0 && (data.older
+      {f.format === 'reading' && <div className="rows">{(data.docs || []).slice(0, n).map((d) => <DocRow key={d.id} d={d} teacher={teacher(d.teacherId)} />)}</div>}
+      {f.format === 'reading' && (data.docs || []).length > n && <button className="btn wide ghost" onClick={() => setN(n + 40)}>Show more</button>}
+      {f.format !== 'reading' && list.length === 0 && (data.older
         ? <SkeletonRows n={4} label="Loading classes" />
-        : <div className="none-found" role="status"><h2>No classes match</h2><p className="muted">Nothing fits these filters. Try taking one off.</p><button className="btn small" onClick={() => setFilters(NONE)}>Clear all filters</button></div>)}
+        : <div className="none-found" role="status"><h2>No classes match your current filters.</h2><button className="btn small" onClick={() => setFilters(NONE)}>Clear filters</button></div>)}
       {!!data.older && list.length > 0 && <p className="muted small">Still loading older classes…</p>}
     </div>
   );

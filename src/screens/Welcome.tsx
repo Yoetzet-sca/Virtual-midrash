@@ -1,3 +1,4 @@
+import { matches } from '../search';
 import { useEffect, useState } from 'react';
 import type { AppData } from '../types';
 import { usePrefs, setPrefs, toggleIn } from '../store';
@@ -17,7 +18,8 @@ export function Splash({ onDone }: { onDone: () => void }) {
 export function Welcome({ data, onDone }: { data: AppData; onDone: () => void }) {
   const prefs = usePrefs();
   const n = prefs.topics.length + prefs.following.length;
-  const [all, setAll] = useState(false); // the full list is long; start with the most recent teachers
+  const [all, setAll] = useState(false);
+  const [find, setFind] = useState(''); // the full list is long; start with the most recent teachers
   // Whoever posted most recently comes first; teachers with nothing posted yet go last, by name.
   const latest = new Map<string, string>();
   for (const c of data.classes) if ((latest.get(c.teacherId) || '') < c.date) latest.set(c.teacherId, c.date);
@@ -30,10 +32,12 @@ export function Welcome({ data, onDone }: { data: AppData; onDone: () => void })
         <div className="label">TOPICS TO PUT FIRST</div>
         <div className="chips wrap">{data.topics.map((t) => <button key={t} className={'chip pick' + (prefs.topics.includes(t) ? ' on' : '')} aria-pressed={prefs.topics.includes(t)} onClick={() => setPrefs({ topics: toggleIn(prefs.topics, t) })}>{t}</button>)}</div>
         <div><div className="label">TEACHERS TO PUT FIRST</div><p className="muted small order-note">Listed by most recent class posted.</p></div>
-        <div className="people grid">{(all ? teachers : teachers.slice(0, 16)).map((t) => (
+        <label className="search"><span className="sr">Find a teacher</span><input type="search" value={find} onChange={(e) => setFind(e.target.value)} placeholder={`Find a teacher (${teachers.length})`} /></label>
+        {find.trim() && !teachers.some((t) => matches(find, t.name)) && <p className="muted small">No teacher by that name.</p>}
+        <div className="people grid">{(find.trim() ? teachers.filter((t) => matches(find, t.name)) : all ? teachers : teachers.slice(0, 16)).map((t) => (
           <button key={t.id} className={'person' + (prefs.following.includes(t.id) ? ' on' : '')} aria-pressed={prefs.following.includes(t.id)} onClick={() => setPrefs({ following: toggleIn(prefs.following, t.id) })}><Avatar t={t} /><span>{t.name}</span></button>
         ))}</div>
-        {!all && teachers.length > 16 && <button className="btn wide ghost" onClick={() => setAll(true)}>Show all {teachers.length} teachers</button>}
+        {!all && !find.trim() && teachers.length > 16 && <button className="btn wide ghost" onClick={() => setAll(true)}>Show all {teachers.length} teachers</button>}
       </div>
       <div className="welcome-foot"><button className="btn wide" onClick={onDone}>{n ? `Start learning (${n} picked)` : 'Start learning'}</button><span className="muted small">No sign-up. Your picks stay on this device.</span></div>
     </div>

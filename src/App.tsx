@@ -61,6 +61,12 @@ function Shell({ data }: { data: AppData }) {
   const under = useRef<{ route: string; arg?: string } | null>(null);
   const p = usePlayer();
   useEffect(() => { setBusy(() => p.playing); }, [p.playing]);
+  // The browser tab (and a bookmark, and the history list) names the class or teacher being looked at.
+  useEffect(() => {
+    const c = route === 'class' ? data.classes.find((x) => x.id === arg) : undefined;
+    const t = route === 'teacher' ? data.teachers.find((x) => x.id === arg) : c ? data.teachers.find((x) => x.id === c.teacherId) : undefined;
+    document.title = c ? `${c.title} · ${t?.name || 'Kol SCA'} · Kol SCA` : t ? `${t.name} · Kol SCA` : 'Kol SCA · Sephardic Community Alliance';
+  }, [route, arg, data]);
   const [offline, setOffline] = useState(!navigator.onLine);
   useEffect(() => { const f = () => setOffline(!navigator.onLine); addEventListener('online', f); addEventListener('offline', f); return () => { removeEventListener('online', f); removeEventListener('offline', f); }; }, []);
   if (!prefs.onboarded && !cameForAClass) {
@@ -100,7 +106,8 @@ function Shell({ data }: { data: AppData }) {
   const fresh = newFromFollowed(data, prefs).length;
   return (
     <div className="shell">
-      <main className={isFeed ? 'main feed-main' : 'main'}>
+      {/* A new page gets a fresh scrolling area, so it opens at its top and never at wherever the last page was left. */}
+      <main key={isFeed ? 'feed' : asList ? 'list' : route + '/' + (arg || '')} className={isFeed ? 'main feed-main' : 'main'}>
         {isFeed && <Feed data={data} startId={route === 'class' ? arg : undefined} topic={topic} setTopic={setTopic} />}
         {asList && <HomeList data={data} />}
         {page(route, arg)}

@@ -563,3 +563,21 @@ test('a Spotify show is matched to its public feed by its episodes, and each epi
   const found = candidates(JSON.stringify({ results: [{ collectionName: 'Cooking Daily', feedUrl: 'https://no' }, { collectionName: 'Massekhet Makkot with Rabbi Nathan Dweck', feedUrl: 'https://yes' }, { collectionName: 'No feed here' }] }), 'Massekhet Makkot with Rabbi Nathan Dweck ');
   assert.deepEqual(found.map((x) => x.url), ['https://yes']);
 });
+
+test('parashiyot: each name finds only its own parasha, in any spelling', async () => {
+  const { parashaQuery, titleNamesParasha, PARASHIYOT, fold } = await import('./.search.mjs');
+  const id = (q) => parashaQuery(q)?.id || null;
+  assert.equal(id('Vayehi'), 'vayehi'); assert.equal(id('vayechi'), 'vayehi'); assert.equal(id('Parashat Vayehi'), 'vayehi');
+  assert.equal(id('Vayakhel'), 'vayakhel'); assert.equal(id('Ki Tisa'), 'ki-tisa'); assert.equal(id('Ki Tavo'), 'ki-tabo'); assert.equal(id('Ki Teitzei'), 'ki-tesse');
+  assert.equal(id('Vayeshev'), 'vayesheb'); assert.equal(id('Vayigash'), 'vayigash'); assert.equal(id('Vayera'), 'vayera'); assert.equal(id('Vayikra'), 'vayikra');
+  assert.equal(id('Shemot'), 'shemot'); assert.equal(id('Shemini'), 'shemini'); assert.equal(id('Mishpatim'), 'mishpatim'); assert.equal(id('Tazria'), 'tazria'); assert.equal(id('Metzora'), 'mesora');
+  assert.equal(id('Mishnah'), null); assert.equal(id('Shabbat candles'), null); assert.equal(id('Rabbi Harari Vayehi'), null);
+  const names = (title) => PARASHIYOT.filter((p) => titleNamesParasha(fold(title).split(' '), p)).map((p) => p.id);
+  assert.deepEqual(names('Perashat Vayehi 5785'), ['vayehi']);
+  assert.deepEqual(names('Vayakhel-Pekude in a Nutshell'), ['vayakhel', 'pekudei']);
+  assert.deepEqual(names('Parashat Vayechi: Yaakob blesses'), ['vayehi']);
+  assert.deepEqual(names('Ki Tisa 2025'), ['ki-tisa']); assert.deepEqual(names('Ki Tetze - the captive'), ['ki-tesse']); assert.deepEqual(names('Ki Tabo'), ['ki-tabo']);
+  assert.deepEqual(names('Mishnah Berakhot 3'), []); assert.deepEqual(names('Vayikra 2024'), ['vayikra']); assert.deepEqual(names('Vaera'), ['vaera']);
+  // No spelling of one parasha is taken for another.
+  for (const p of PARASHIYOT) for (const n of p.names) assert.deepEqual(names(n), [p.id], `${n} → ${names(n)}`);
+});

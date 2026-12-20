@@ -1,6 +1,6 @@
 import type { AppData, ClassItem } from './types';
 import type { Prefs } from './store';
-import { buildIndex, searchIndex, type Index } from './search';
+import { buildIndex, searchIndex, parashaQuery, titleNamesParasha, type Index, type Parasha } from './search';
 
 export const matchesTopic = (classTopic: string | null, chosen: string) => classTopic === chosen || (chosen === 'Gemara' && classTopic === 'Daf Yomi');
 
@@ -9,6 +9,9 @@ export function minutes(sec: number) {
   const m = Math.max(1, Math.round(sec / 60));
   return m < 60 ? `${m} min` : `${Math.floor(m / 60)} hr ${m % 60 ? `${m % 60} min` : ''}`.trim();
 }
+// How long a class is, for a label. Under a quarter of an hour the exact time is given (4:33 and not 5 min), so a
+// class listed as under five minutes visibly is; longer ones round to minutes.
+export const lengthOf = (sec: number) => (!sec ? '' : sec < 900 ? clock(sec) : minutes(sec));
 export const clock = (sec: number) => {
   const s = Math.max(0, Math.floor(sec || 0));
   const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;
@@ -79,7 +82,18 @@ function indexFor(data: AppData) {
   return ix;
 }
 // Classes matching what someone typed (title, teacher or topic, any spelling), in the app's order.
-export const findClasses = (data: AppData, query: string) => searchIndex(indexFor(data).full, query).map((i) => data.classes[i]);
+// Classes whose titles name one parasha. Worked out once per parasha and class list.
+const byParasha = new WeakMap<object, Map<string, ClassItem[]>>();
+function parashaClasses(data: AppData, p: Parasha) {
+  let m = byParasha.get(data.classes);
+  if (!m) byParasha.set(data.classes, (m = new Map()));
+  let list = m.get(p.id);
+  if (!list) { const docs = indexFor(data).titles.docs; list = data.classes.filter((_, i) => titleNamesParasha(docs[i], p)); m.set(p.id, list); }
+  return list;
+}
+// A search that is exactly a parasha's name is answered from the parasha list, so Home, Explore and the weekly
+// shortcut all agree. Anything else goes through the forgiving search.
+export const findClasses = (data: AppData, query: string) => { const p = parashaQuery(query); return p ? parashaClasses(data, p) : searchIndex(indexFor(data).full, query).map((i) => data.classes[i]); };
 // The perasha to show: this week's until Shabbat ends in New York, then next week's.
 export const perashaNow = (data: AppData, now = new Date()) => {
   const sc = data.shortcuts;
@@ -87,7 +101,10 @@ export const perashaNow = (data: AppData, now = new Date()) => {
 };
 
 // Classes whose title names this perasha or holiday as a whole word.
-export const classesNaming = (data: AppData, name: string) => searchIndex(indexFor(data).titles, name, true).map((i) => data.classes[i]);
+export const classesNaming = (data: AppData, name: string) => { const p = parashaQuery(name); return p ? parashaClasses(data, p) : searchIndex(indexFor(data).titles, name, true).map((i) => data.classes[i]); };
 
 // Classes that play in someone else's embedded player (Instagram's, Spotify's) rather than the app's own.
 export const embedSrc = (c: { instagram?: string; spotify?: string }) => (c.instagram ? `https://www.instagram.com/reel/${c.instagram}/embed/` : c.spotify ? `https://open.spotify.com/embed/episode/${c.spotify}?utm_source=generator&theme=0` : '');
+
+// What Community resources holds, said from the real list: its first few categories.
+export const resourceLine = (data: AppData) => { const c = data.resourceCategories || []; return c.length ? c.slice(0, 3).join(', ') + (c.length > 3 ? ' and more' : '') : 'Community contacts and services'; };

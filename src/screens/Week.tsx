@@ -2,11 +2,28 @@ import { useMemo, useState } from 'react';
 import type { AppData, WeeklyClass } from '../types';
 import { usePrefs } from '../store';
 import { CodeBox, ErubCard, useUnlocked } from '../ui';
-import { shareLink } from '../util';
+import { resourceLine, shareLink } from '../util';
 import { IChevron, IShare } from '../icons';
 
 const DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+// A calendar file for a weekly class: every week at that time, New York time, an hour long. Null when the day or time
+// cannot be read.
+function calendarFile(w: WeeklyClass, who: string) {
+  const day = DAYS.indexOf(w.day.slice(0, 3));
+  const m = /(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m/i.exec(w.time);
+  if (day < 0 || !m) return '';
+  const hour = (Number(m[1]) % 12) + (m[3].toLowerCase() === 'p' ? 12 : 0), min = Number(m[2] || 0);
+  const d = new Date(); d.setDate(d.getDate() + ((day - d.getDay() + 7) % 7));
+  const two = (n: number) => String(n).padStart(2, '0');
+  const at = (h: number) => `${d.getFullYear()}${two(d.getMonth() + 1)}${two(d.getDate())}T${two(h)}${two(min)}00`;
+  const clean = (t: string) => t.replace(/[\\;,]/g, ' ').replace(/\s+/g, ' ').trim();
+  const text = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Kol SCA//EN', 'BEGIN:VEVENT', `UID:${clean(w.title).replace(/\W+/g, '-')}-${w.day}@kolsca.com`, `DTSTAMP:${at(hour)}Z`,
+    `DTSTART;TZID=America/New_York:${at(hour)}`, `DTEND;TZID=America/New_York:${at(Math.min(23, hour + 1))}`, 'RRULE:FREQ=WEEKLY', `SUMMARY:${clean(w.title)}${who ? ' — ' + clean(who) : ''}`,
+    `DESCRIPTION:${clean(w.mode === 'zoom' ? 'On Zoom.' : w.mode === 'both' ? 'In person and on Zoom.' : 'In person.')} Details: https://kolsca.com/#/week`, 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+  return 'data:text/calendar;charset=utf-8,' + encodeURIComponent(text);
+}
 
 function LiveClass({ w, data }: { w: WeeklyClass; data: AppData }) {
   const { code } = usePrefs();
@@ -20,9 +37,13 @@ function LiveClass({ w, data }: { w: WeeklyClass; data: AppData }) {
   const needsAddress = w.mode !== 'zoom' && !/\d/.test(place);
   const who = teacher?.name || w.teacherName;
   const ask = contact ? `sms:${contact.sms}?&body=${encodeURIComponent(`Hi, can I please get the address for ${w.title}${who ? ' with ' + who : ''} on ${w.day} at ${w.time}? Thank you!`)}` : '';
+  // A Zoom class with no link on show: ask the organizer for it by text.
+  const wantsLink = w.mode !== 'inperson' && !zoom && !!contact;
+  const askLink = contact ? `sms:${contact.sms}?&body=${encodeURIComponent(`Hi, can I please get the Zoom link for ${w.title}${who ? ' with ' + who : ''} on ${w.day} at ${w.time}? Thank you!`)}` : '';
+  const ics = calendarFile(w, who);
   return (
     <div className="panel col">
-      <div className="spread"><strong className="time">{w.time}</strong><span className="badge">{w.mode === 'zoom' ? 'ZOOM' : w.mode === 'both' ? 'IN PERSON + ZOOM' : 'IN PERSON'}</span></div>
+      <div className="spread"><strong className="time">{w.time} <small className="tz">ET</small></strong><span className="badge">{w.mode === 'zoom' ? 'ZOOM' : w.mode === 'both' ? 'IN PERSON + ZOOM' : 'IN PERSON'}</span></div>
       <div>
         <div className="panel-title">{w.title}</div>
         {(teacher || w.teacherName) && (teacher ? <a className="panel-sub link" href={'#/teacher/' + teacher.id}>{teacher.name}</a> : <div className="panel-sub">{w.teacherName}</div>)}
@@ -33,7 +54,9 @@ function LiveClass({ w, data }: { w: WeeklyClass; data: AppData }) {
       <div className="actions">
         {needsAddress && contact && <a className="btn small grow" href={ask}>Text for address</a>}
         {zoom && <a className="btn small grow" href={zoom} target="_blank" rel="noreferrer">Join on Zoom</a>}
+        {wantsLink && <a className="btn small grow" href={askLink}>Text for the Zoom link</a>}
         {w.mode !== 'zoom' && place && !needsAddress && (!w.lockedAddress || address) && <a className={'btn small grow' + (zoom ? ' ghost' : '')} href={'https://maps.google.com/?q=' + encodeURIComponent(place.replace(/\s*·\s*/g, ', '))} target="_blank" rel="noreferrer">Get directions</a>}
+        {ics && <a className="btn small ghost" href={ics} download={w.title.replace(/[^\w ]+/g, '').trim().replace(/\s+/g, '-') + '.ics'}>Add to calendar</a>}
         <button className="round line" aria-label="Share this class" onClick={() => shareLink(`${w.title} — ${w.day} ${w.time}`, '/week')}><IShare size={20} /></button>
       </div>
     </div>
@@ -59,7 +82,7 @@ export function Week({ data }: { data: AppData }) {
   return (
     <div className="page">
       <div className="head"><div><h1>This Week</h1><p className="muted">Live classes around the community</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
-      <a className="panel live" href="#/resources"><span><strong>Community resources</strong><span className="muted small">Mikvaot, gemachim, hesed and more</span></span><span aria-hidden="true">›</span></a>
+      <a className="panel live" href="#/resources"><span><strong>Community resources</strong><span className="muted small">{resourceLine(data)}</span></span><span aria-hidden="true">›</span></a>
       {data.reader && (
         <a className="r-card" href="#/reader">
           <span><b>Shabbat Reader</b><small>{data.reader.label} · {data.reader.pieces} divrei Torah from our shuls. Pick your writers and print.</small></span>

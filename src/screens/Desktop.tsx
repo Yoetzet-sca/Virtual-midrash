@@ -285,7 +285,7 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
           <input ref={box} value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search classes, teachers, topics…" aria-label="Search classes" />
           {typed && <button type="button" className="textlink" onClick={() => { setTyped(''); if (searching) setTopic('For You'); }}>Clear</button>}
         </form>
-        <Scroller className="d-stories">{people.map(({ t, fresh }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? 'fresh' : ''}><span className="d-ring"><Avatar t={t} size={66} /></span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</Scroller>
+        <Scroller className="d-stories">{people.map(({ t, fresh }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? 'fresh' : ''} aria-label={t.name + (fresh ? ', posted recently' : '')}><span className="d-ring"><Avatar t={t} size={66} /></span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</Scroller>
         <Scroller className="chips scroll d-chips">{chips.map((t) => <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => { setTopic(t); if (!t.startsWith('q:')) setTyped(''); }}>{labelOf(t)}</button>)}</Scroller>
         {/* Three states, never two at once: still looking (the older classes are on their way), found, or nothing found. */}
         {topic !== 'For You' && <h2 className="d-h">{labelOf(topic)}<small> · {data.older ? (list.length ? `${list.length.toLocaleString()} so far, still looking…` : 'looking…') : `${list.length.toLocaleString()} ${list.length === 1 ? 'class' : 'classes'}`}</small></h2>}

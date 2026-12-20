@@ -837,3 +837,23 @@ body { background: var(--ink); }
 .share-from input { width: 22px; height: 22px; accent-color: var(--orange); }
 .btn.wide svg { margin-right: 8px; }
 .offline { position: fixed; left: 50%; top: calc(10px + env(safe-area-inset-top)); transform: translateX(-50%); z-index: 40; max-width: min(92vw, 440px); padding: 10px 16px; border-radius: 12px; background: var(--white); color: var(--ink); font-size: 13.5px; font-weight: 700; text-align: center; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4); }
+
+/* ---- consolidated fixes ---- */
+.filterbar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -20px; padding: 0 20px; }
+.filterbar::-webkit-scrollbar { display: none; }
+.d-page .filterbar { flex-wrap: wrap; margin: 0; padding: 0; overflow: visible; }
+.factive { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: -6px; }
+.fon { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 10px 0 12px; border-radius: 999px; border: 1px solid var(--orange); background: rgba(242, 106, 46, 0.18); font-size: 13px; font-weight: 700; position: relative; }
+.fon::after { content: ''; position: absolute; inset: -4px 0; }
+.feed-top .chip svg:last-child { margin-left: 2px; }
+button.answer-sum { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; width: 100%; border: 0; background: none; text-align: left; font: inherit; color: inherit; }
+.answer-sum.clamp > span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.answer-sum.clamp.open > span { display: block; }
+.answer-sum.clamp > b { color: var(--sky); font-size: 12px; font-weight: 700; }
+.spot-frame, .spot-frame iframe { height: 80px; }
+.tz { font: 600 12px var(--body); color: var(--soft); }
+.actions { flex-wrap: wrap; }
+.none-found h2 { text-wrap: balance; }
+.d-stories a > span:last-child { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.2; }
+.d-side { padding-bottom: 30px; }
+@media (min-width: 900px) { .sheet-back.fixed { align-items: center; } .sheet-back.fixed .sheet { border-radius: 20px; } }

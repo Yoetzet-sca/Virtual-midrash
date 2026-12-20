@@ -2,13 +2,13 @@ import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import type { AppData, ClassItem, SearchEntry, Teacher } from '../types';
 import { Avatar, ClassRow, DocRow } from '../ui';
 import { ISearch } from '../icons';
-import { matches } from '../search';
-import { findClasses, perashaNow } from '../util';
+import { fold, matches, parashaQuery, titleNamesParasha } from '../search';
+import { findClasses, perashaNow, resourceLine } from '../util';
 import { ask, prepare, type Answer } from '../ask';
 import { usePlayer } from '../player';
 import { IPlay } from '../icons';
 import { kept, keep, useKeptScroll } from '../keep';
-import { applyFilters, useFilters } from '../filters';
+import { NONE, activeCount, applyFilters, setFilters, showsReading, useFilters } from '../filters';
 import { FilterBar } from './Home';
 import { usePrefs } from '../store';
 import { NoneFound, SkeletonRows, Trouble, retryOlder } from '../states';
@@ -19,12 +19,14 @@ const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60))
 function AnswerCard({ c, teacher, a }: { c: ClassItem; teacher?: Teacher; a: Answer }) {
   const p = usePlayer();
   const [all, setAll] = useState(false);
+  const [wide, setWide] = useState(false);
   const parts = c.chapters || [];
   const shown = all ? parts.map((_, n) => n) : a.part >= 0 && parts[a.part] ? [a.part] : [];
   return (
     <div className="answer">
       <ClassRow c={c} teacher={teacher} brief={false} />
-      <p className="answer-sum"><span className="ai-tag">AI summary</span> {a.summary}</p>
+      {/* Two lines, opening to the whole summary when pressed. */}
+      <button className={'answer-sum clamp' + (wide ? ' open' : '')} aria-expanded={wide} onClick={() => setWide(!wide)}><span><span className="ai-tag">AI summary</span> {a.summary}</span><b>{wide ? 'Show less' : 'Read more'}</b></button>
       {shown.map((n) => <button key={n} className="part" onClick={() => p.play(c, parts[n][0])}><IPlay size={12} /><b>{clock(parts[n][0])}</b><span>{parts[n][1]}</span></button>)}
       {parts.length > 1 && !all && <button className="part more" onClick={() => setAll(true)}>All {parts.length} parts of this class</button>}
     </div>
@@ -66,15 +68,22 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   const everyFound = useMemo(() => (slow ? findClasses(data, slow) : []), [data, slow]);
   const allFound = useMemo(() => applyFilters(everyFound, filters, prefs), [everyFound, filters, prefs]);
   const pass = useMemo(() => new Set(applyFilters(data.classes, filters, prefs).map((c) => c.sid)), [data.classes, filters, prefs]);
-  const answers = answersAll.filter((a) => pass.has(a.sid));
+  // A search that is a parasha's name shows only that parasha's classes, here too: the search of what was said in each
+  // class is looser, and would bring back the look-alike names.
+  const named = useMemo(() => (parashaQuery(slow) ? new Set(everyFound.map((c) => c.sid)) : null), [slow, everyFound]);
+  const answers = answersAll.filter((a) => pass.has(a.sid) && (!named || named.has(a.sid)));
   const found = allFound.filter((c) => !answered.has(c.sid || '')).slice(0, 60);
-  const foundDocs = useMemo(() => (slow ? (data.docs || []).filter((d) => matches(slow, d.title + ' ' + (teacher(d.teacherId)?.name || ''))).slice(0, 12) : []), [data, slow]);
+  const everyDoc = useMemo(() => (slow ? (data.docs || []).filter((d) => { const pq = parashaQuery(slow); return pq ? titleNamesParasha(fold(d.title).split(' '), pq) : matches(slow, d.title + ' ' + (teacher(d.teacherId)?.name || '')); }).slice(0, 12) : []), [data, slow]);
+  // Written pieces are left out once a filter about classes is on, and are all that shows under Reading.
+  const foundDocs = showsReading(filters) ? everyDoc : [];
   const foundTeachers = useMemo(() => (slow ? data.teachers.filter((t) => matches(slow, t.name)) : []), [data, slow]);
   // Three states, never two at once. Still looking: the results are a beat behind the typing, the index of what was
   // said in each class is on its way, or the older classes are. Nothing found: only once all of that has finished.
   const total = found.length + foundTeachers.length + answers.length + foundDocs.length;
   // While the results are still catching up with what was typed, the old ones are taken away, not left on show.
-  const behind = slow !== needle;
+  // …and held back until the index of what was said in each class has arrived, so the list is drawn once, in its final
+  // order, and never shifts under someone who has started reading it.
+  const behind = slow !== needle || (!!needle && !index && !indexFailed);
   const looking = behind || (!index && !indexFailed) || !!data.older;
   // This week's shortcuts
   const now = new Date();
@@ -95,9 +104,9 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
         <input ref={box} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search or ask a question" />
         {q && <button type="button" className="search-x" onClick={() => { setQ(''); box.current?.focus(); }} aria-label="Clear search">×</button>}
       </label>
+      <FilterBar data={data} base={needle ? everyFound : data.classes} reading={needle ? everyDoc.length : (data.docs || []).length} />
       {needle ? (
         <>
-          <FilterBar data={data} base={everyFound} />
           {!behind && <>
           {allFound.length > 1 && <button className="btn wide" onClick={() => pickTopic('q:' + needle)}>Swipe through all {allFound.length} in the feed</button>}
           {foundTeachers.length > 0 && <div className="people one">{foundTeachers.map((t) => <a key={t.id} className="person" href={'#/teacher/' + t.id}><Avatar t={t} /><span>{t.name}</span></a>)}</div>}
@@ -115,7 +124,10 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
           </>}
           {indexFailed && <Trouble text={total > 0 ? 'Could not search inside the classes, so these are matches by title only.' : 'Could not search inside the classes just now.'} onRetry={() => { setIndexFailed(false); setTries(tries + 1); }} />}
           {data.olderFailed && <Trouble text={total > 0 ? 'The older classes did not load, so some results may be missing.' : 'The older classes did not load, so this search could not finish.'} onRetry={retryOlder} />}
-          {!looking && total === 0 && !data.olderFailed && (
+          {!looking && total === 0 && !data.olderFailed && activeCount(filters) > 0 && everyFound.length + everyDoc.length > 0 && (
+            <div className="none-found" role="status"><h2>No classes match your current filters.</h2><p className="muted">“{needle}” has {everyFound.length} {everyFound.length === 1 ? 'class' : 'classes'} without them.</p><button className="btn small" onClick={() => setFilters(NONE)}>Clear filters</button></div>
+          )}
+          {!looking && total === 0 && !data.olderFailed && !(activeCount(filters) > 0 && everyFound.length + everyDoc.length > 0) && (
             <NoneFound query={needle} onClear={() => { setQ(''); box.current?.focus(); }} onEdit={() => { box.current?.focus(); box.current?.select(); }}>
               {shortcuts.length > 0 && <div className="chips wrap center">{shortcuts.map((s) => <button key={s.label} className="chip outline" onClick={s.go}>{s.value}</button>)}</div>}
             </NoneFound>
@@ -134,10 +146,13 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
           <div className="chips scroll bleed">{places.map((pl) => <button key={pl} className={'chip' + (pl === place ? ' on' : '')} aria-pressed={pl === place} onClick={() => setPlace(pl)}>{pl}</button>)}</div>
           <div className={'people' + (teachers.length <= 4 ? ' one' : '')}>{teachers.map((t) => <a key={t.id} className="person" href={'#/teacher/' + t.id}><Avatar t={t} /><span>{t.name}</span></a>)}</div>
 
-          <a className="panel live" href="#/resources"><span><strong>Community resources</strong><span className="muted small">Mikvaot, gemachim, hesed and more</span></span><span aria-hidden="true">›</span></a>
+          <a className="panel live" href="#/resources"><span><strong>Community resources</strong><span className="muted small">{resourceLine(data)}</span></span><span aria-hidden="true">›</span></a>
 
-          <div className="label">NEWEST CLASSES</div>
-          <div className="rows">{data.classes.slice(0, 8).map((c) => <ClassRow key={c.id} c={c} teacher={teacher(c.teacherId)} />)}</div>
+          <div className="label">{filters.format === 'reading' ? 'NEWEST TO READ' : 'NEWEST CLASSES'}</div>
+          {filters.format === 'reading'
+            ? <div className="rows">{(data.docs || []).slice(0, 12).map((d) => <DocRow key={d.id} d={d} teacher={teacher(d.teacherId)} />)}</div>
+            : <div className="rows">{applyFilters(data.classes, filters, prefs).slice(0, 8).map((c) => <ClassRow key={c.id} c={c} teacher={teacher(c.teacherId)} />)}</div>}
+          {filters.format !== 'reading' && activeCount(filters) > 0 && applyFilters(data.classes, filters, prefs).length === 0 && <div className="none-found" role="status"><h2>No classes match your current filters.</h2><button className="btn small" onClick={() => setFilters(NONE)}>Clear filters</button></div>}
         </>
       )}
     </div>

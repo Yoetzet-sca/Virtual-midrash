@@ -5,7 +5,8 @@ import { usePrefs, getPrefs, setPrefs, toggleIn, learn, markHeard } from '../sto
 import { usePlayer } from '../player';
 import { Avatar, Badge, erubLabel, go } from '../ui';
 import { SpotifyPlayer } from '../spotify';
-import { continuing, setFilters, useFilters } from '../filters';
+import { NONE, activeCount, applyFilters, continuing, setFilters, useFilters } from '../filters';
+import { IX } from '../icons';
 import { ViewToggle } from './Home';
 import { IWave } from '../icons';
 import { classShare, clock, initials, matchesTopic, minutes, newFromFollowed, rank, shareLink, daysAgo, sized, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
@@ -23,7 +24,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const [active, setActive] = useState('');
   const [toast, setToast] = useState('');
   // Audio only is the one filter the swiping feed uses: for driving, every card is something that just plays.
-  const audioOnly = useFilters().format === 'audio';
+  const filters = useFilters();
+  const audioOnly = filters.format === 'audio';
+  const others = activeCount(filters) - (audioOnly ? 1 : 0); // filters chosen in the list or in search, beyond Audio only
   const resume = useMemo(() => continuing(data.classes, prefs)[0], [data.classes, prefs.positions]); // eslint-disable-line react-hooks/exhaustive-deps
   const [video, setVideo] = useState(''); // the class whose YouTube player is open
   const videoNow = useRef(''); videoNow.current = video;
@@ -95,13 +98,16 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   // Hidden teachers stay out of the feed, unless someone opens one of their classes directly.
   const cards = useMemo(() => {
     const direct = startId ? order.find((c) => c.id === startId)?.teacherId : undefined;
-    const shown = order.filter((c) => (!prefs.hidden.includes(c.teacherId) || c.teacherId === direct) && (!audioOnly || c.kind === 'audio' || c.id === startId));
+    // The filters chosen in the list or in search carry into the feed, so swiping through a filtered search stays filtered.
+    const visible = order.filter((c) => !prefs.hidden.includes(c.teacherId) || c.teacherId === direct);
+    const pass = activeCount(filters) ? new Set(applyFilters(visible, filters, prefs).map((c) => c.id)) : null;
+    const shown = pass ? visible.filter((c) => pass.has(c.id) || c.id === startId) : visible;
     if (topic.startsWith('q:')) { const hits = new Set(findClasses(data, topic.slice(2)).map((c) => c.id)); return shown.filter((c) => hits.has(c.id)); }
     if (topic === 'my:following') return shown.filter((c) => prefs.following.includes(c.teacherId)); // only the teachers this person follows
     const special = timely.find((x) => x.id === topic);
     if (special) return shown.filter((c) => special.ids.has(c.id));
     return topic === 'For You' ? shown : shown.filter((c) => matchesTopic(c.topic, topic));
-  }, [order, topic, prefs.hidden, prefs.following, startId, timely, audioOnly]);
+  }, [order, topic, prefs.hidden, prefs.following, startId, timely, filters, prefs.saved, prefs.heard, prefs.positions]);
 
   // Press and hold Follow to hide a teacher from the feed.
   const [hideAsk, setHideAsk] = useState('');
@@ -342,6 +348,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
         <div className="chips scroll">
           {/* One tap each, for the car: only classes that simply play, and straight back into the last one. */}
           <button className={'chip' + (audioOnly ? ' on' : '')} aria-pressed={audioOnly} onClick={() => setFilters({ format: audioOnly ? 'all' : 'audio' })}><IWave size={16} />Audio only</button>
+          {others > 0 && <button className="chip on" onClick={() => setFilters(audioOnly ? { ...NONE, format: 'audio' } : NONE)} aria-label={`${others} more ${others === 1 ? 'filter is' : 'filters are'} on. Remove.`}>{others} {others === 1 ? 'filter' : 'filters'}<IX size={14} /></button>}
           {resume && <button className="chip" onClick={() => { p.play(resume); go('/class/' + encodeURIComponent(resume.id)); }} aria-label={'Continue ' + resume.title}><IPlay size={14} />Continue</button>}
           {topics.flatMap((t) => [
             <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => setTopic(t)}>{labelOf(t)}</button>,

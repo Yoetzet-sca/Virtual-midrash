@@ -5,7 +5,7 @@ import type { ClassItem } from './types';
 import type { Prefs } from './store';
 import { matchesTopic } from './util';
 
-export type Filters = { format: 'all' | 'audio' | 'video' | 'kol' | 'youtube' | 'instagram' | 'spotify'; length: string[]; show: string[]; topic: string; sort: 'recent' | 'short' | 'long' };
+export type Filters = { format: 'all' | 'audio' | 'video' | 'kol' | 'youtube' | 'instagram' | 'spotify' | 'reading'; length: string[]; show: string[]; topic: string; sort: 'recent' | 'short' | 'long' };
 export const NONE: Filters = { format: 'all', length: [], show: [], topic: '', sort: 'recent' };
 let state: Filters = NONE;
 const subs = new Set<() => void>();
@@ -15,7 +15,7 @@ export const useFilters = () => useSyncExternalStore((f) => { subs.add(f); retur
 export const activeCount = (f: Filters) => (f.format !== 'all' ? 1 : 0) + f.length.length + f.show.length + (f.topic ? 1 : 0);
 
 export const provider = (c: ClassItem) => (c.spotify ? 'spotify' : c.instagram ? 'instagram' : c.kind === 'video' ? 'youtube' : 'audio');
-export const FORMATS: [Filters['format'], string][] = [['all', 'All'], ['audio', 'Audio only'], ['video', 'Video only'], ['kol', 'Kol SCA audio'], ['youtube', 'YouTube'], ['instagram', 'Instagram'], ['spotify', 'Spotify']];
+export const FORMATS: [Filters['format'], string][] = [['all', 'All'], ['audio', 'Audio only'], ['video', 'Video only'], ['kol', 'Kol SCA audio'], ['youtube', 'YouTube'], ['instagram', 'Instagram'], ['spotify', 'Spotify'], ['reading', 'Reading / PDF']];
 export const LENGTHS: [string, string, number, number][] = [['u5', 'Under 5 min', 1, 300], ['5', '5–15', 300, 900], ['15', '15–30', 900, 1800], ['30', '30–60', 1800, 3600], ['60', '60+', 3600, Infinity]];
 export const SHOWS: [string, string][] = [['follow', 'Teachers I follow'], ['new', 'Not played'], ['going', 'In progress'], ['saved', 'Saved']];
 export const SORTS: [Filters['sort'], string][] = [['recent', 'Most recent'], ['short', 'Shortest first'], ['long', 'Longest first']];
@@ -27,6 +27,7 @@ const formatOk = (c: ClassItem, f: Filters['format']) => {
 // Every chosen filter must hold; within Length, any one of the chosen lengths. A class of unknown length (an Instagram
 // video) is left out once a length is chosen. The list comes in newest first and stays that way unless sorted by length.
 export function applyFilters(list: ClassItem[], f: Filters, prefs: Prefs): ClassItem[] {
+  if (f.format === 'reading') return []; // written pieces only: no class is shown, the pages list the PDFs
   const lengths = LENGTHS.filter((l) => f.length.includes(l[0]));
   const out = list.filter((c) =>
     formatOk(c, f.format)
@@ -48,4 +49,17 @@ export function continuing(classes: ClassItem[], prefs: Prefs): ClassItem[] {
   return Object.entries(prefs.positions).sort((a, b) => b[1][1] - a[1][1])
     .map(([id, [at]]) => { const c = byId.get(id); return c && c.kind === 'audio' && c.audioUrl && at >= 30 && (!c.durationSec || at < c.durationSec * 0.95) ? c : null; })
     .filter(Boolean).slice(0, 10) as ClassItem[];
+}
+
+// Written pieces (PDFs) show beside classes only when nothing about classes has been chosen, or when Reading has.
+export const showsReading = (f: Filters) => f.format === 'reading' || (f.format === 'all' && !f.length.length && !f.show.length);
+// The filters that are on, as words, each with what turning it off means: shown as small removable chips.
+export function activeChips(f: Filters): { label: string; off: Partial<Filters> }[] {
+  const out: { label: string; off: Partial<Filters> }[] = [];
+  if (f.format !== 'all') out.push({ label: FORMATS.find((x) => x[0] === f.format)![1], off: { format: 'all' } });
+  for (const l of f.length) { const name = LENGTHS.find((x) => x[0] === l)![1]; out.push({ label: /min/.test(name) ? name : name + ' min', off: { length: f.length.filter((x) => x !== l) } }); }
+  for (const sh of f.show) out.push({ label: SHOWS.find((x) => x[0] === sh)![1], off: { show: f.show.filter((x) => x !== sh) } });
+  if (f.topic) out.push({ label: f.topic, off: { topic: '' } });
+  if (f.sort !== 'recent') out.push({ label: SORTS.find((x) => x[0] === f.sort)![1], off: { sort: 'recent' } });
+  return out;
 }
