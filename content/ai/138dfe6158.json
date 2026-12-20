@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "id": "sp:2LJSGm8Gj077W4li8zdHvd",
+ "title": "VaYesheb: Two Minute Drill",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Length of the Parasha and Yosef's Dreams",
+   "about": "Pesukim count, sheaves, sun and moon, pit, Reuven"
+  },
+  {
+   "at": 55,
+   "title": "Yehuda and Tamar",
+   "about": "Er, Onan, Shelah, Yibum, admitting guilt, Perets, David HaMelech"
+  },
+  {
+   "at": 95,
+   "title": "Yosef in the House of Potifar",
+   "about": "Potifar's wife, resisting seduction, shalshelet, jail"
+  }
+ ],
+ "unsupported": [
+  "contains",
+  "bring",
+  "account",
+  "ancestry",
+  "resisting",
+  "length"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tawil reviews four themes in Parashat Vayesheb, noting that it contains 112 Pesukim. He discusses Yosef's dreams, the brothers throwing him into a pit, and Hashem's plan to bring him to Egypt. He also details the account of Yehuda and Tamar, the ancestry of David HaMelech, and Yosef resisting the wife of Potifar before being thrown into jail.",
+ "subjects": [
+  "Parashat Vayesheb",
+  "Yosef's dreams",
+  "Reuven saving Yosef",
+  "Yehuda and Tamar",
+  "Lineage of David HaMelech and Mashiach",
+  "Potifar's wife",
+  "Shalshelet on Vaymaen"
+ ],
+ "questions": [
+  "How many Pesukim are in Parashat Vayesheb?",
+  "What were Yosef's two dreams?",
+  "What lessons can be learned from the actions of Yehuda and Tamar?",
+  "What special musical note appears on the word Vaymaen in the Torah?"
+ ],
+ "quality": "good",
+ "terms": "parashat tamar yehuda yosef brothers parasha weeks bowing end first four gets guilt next onan shelah stays story vayeshev 24th admit admitted altercation appreciate arachim begets bolt boy cant coinciding david death die digression divine doesnt dont dream dreams dresses drill egypt embarrassed emotion everyone finally generation grandfather hamelech hanukkah harlot hashem havrashat house impregnated jail kanish last learn lessons lied lightning lineage list long looks major mashiach matot meets minute moment moon needs never number padashah pediclamate peretz pesukim pit plan potifa potifas ranks reuven rises sarah saving seduce shal shalit sheevs shorter shout shows significantly sins sixth sold sons stage stars strong sun takes talk themes therefore theres throw thrown tied torah tries valuable vaymaen wait welcome wife word yaakov yehudah yivum yosefs young",
+ "words": 340,
+ "language": "en",
+ "made": "2026-12-20",
+ "by": "deepinfra whisper + gemini-3.7-flash"
+}
