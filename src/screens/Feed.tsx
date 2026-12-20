@@ -6,6 +6,7 @@ import { Avatar, erubLabel, go } from '../ui';
 import { classShare, clock, initials, matchesTopic, minutes, newFromFollowed, rank, shareLink, daysAgo, sized, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
 import { matches } from '../search';
 import { IHeart, IPause, IPlay, ISave, ISaved, ISearch, IShare, IInfo } from '../icons';
+import { Embed, KolActs, Trouble, retryOlder, tubeLink, tubeSrc, useTube } from '../states';
 
 export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData; startId?: string; topic: string; setTopic: (t: string) => void }) {
   const prefs = usePrefs();
@@ -20,7 +21,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const videoNow = useRef(''); videoNow.current = video;
   const [insta, setInsta] = useState(''); // the class whose Instagram player is open
   const [videoPaused, setVideoPaused] = useState(false);
-  const frame = useRef<HTMLIFrameElement>(null);
+  // Whether the open video has loaded, is playing, or has stalled (see useTube).
+  const tube = useTube(video);
+  const frame = tube.frame;
   // YouTube's player takes play/pause commands as messages, and reports its state back the same way.
   const tellVideo = (func: string, args: unknown[] = []) => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args }), '*');
   // Where the open video is, as YouTube's player reports it, so videos get the same bar as audio classes.
@@ -218,8 +221,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                   {img && <img src={sized(img, 500)} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none'; }} />}
                   {isVideo && video === c.id
                     ? <>
-                      <iframe ref={frame} title={c.title} src={`https://www.youtube-nocookie.com/embed/${c.youtubeId}?autoplay=1&playsinline=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
-                        onLoad={() => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*')} />
+                      {/* The picture stays, with a spinner, until YouTube's player has arrived. */}
+                      {tube.phase === 'wait' && <span className="spin" role="status" aria-label="Loading the video" />}
+                      <iframe key={tube.n} ref={frame} className={tube.phase === 'wait' ? 'wait' : ''} title={c.title} src={tubeSrc(c.youtubeId!, true)} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen onLoad={tube.hello} />
                       {/* Covers the video except its bottom strip, where YouTube's own bar (seek, full screen) stays reachable. */}
                       <button className="video-tap" aria-label={videoPaused ? 'Play' : 'Pause'} onClick={tap}>{videoPaused && <span className="disc"><IPlay size={28} /></span>}</button>
                     </>
@@ -227,7 +231,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                 </div>
               </div>
               <div className="card-info">
-                <div className="tags">
+                {/* A stalled video: the help sits here, under the video and outside its frame, in place of the labels. */}
+                {isVideo && video === c.id && tube.trouble && <Trouble text="Having trouble playing this video?" onRetry={() => { setVideoPaused(false); tube.retry(); }} href={tubeLink(c.youtubeId!)} where="YouTube" />}
+                <div className={'tags' + (isVideo && video === c.id && tube.trouble ? ' gone' : '')}>
                   {!mine && prefs.positions[c.id] && <span className="tag new">CONTINUE · {clock(prefs.positions[c.id][0])}</span>}
                   {prefs.heard?.[c.id] && <span className="tag heard">✓ {c.kind === 'video' ? 'WATCHED' : 'HEARD'}</span>}
                   {daysAgo(c.date) <= 0 && !prefs.heard?.[c.id] && <span className="tag new">NEW TODAY</span>}
@@ -238,7 +244,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                   {c.durationSec > 0 && <span className="tag">{(c.durationSec < 660 ? 'QUICK · ' : '') + minutes(c.durationSec).toUpperCase()}</span>}
                 </div>
                 <h2 className={'card-title' + (c.title.length > 100 ? ' xlong' : c.title.length > 55 ? ' long' : '')}>{c.title}</h2>
-                {c.summary && prefs.swiped && c.title.length <= 100 && (
+                {c.summary && prefs.swiped && c.title.length <= 100 && !(isVideo && video === c.id && tube.trouble) && (
                   <button className={'card-sum' + (c.title.length > 55 ? ' one' : '')} onClick={() => setAbout(c.id)} aria-label="AI summary of this class. Open to read it all.">
                     {/* iPhones ignore a line limit set on a button itself, so the limit sits on this inner span. */}
                     <span className="card-sum-text"><span className="ai-tag">AI summary</span>{c.summary}</span>
@@ -285,14 +291,14 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
               })()}
               <div className={'rail' + (isVideo ? ' no-who' : '')}>
                 <a className="rail-who" href={'#/teacher/' + c.teacherId} aria-label={t?.name + ' page'}><Avatar t={t} size={52} ring /></a>
-                <button onClick={() => like(c)} aria-pressed={prefs.liked.includes(c.id)} className={prefs.liked.includes(c.id) ? 'hot' : ''}>
+                <button onClick={() => like(c)} aria-pressed={prefs.liked.includes(c.id)} title="Like on Kol SCA" className={prefs.liked.includes(c.id) ? 'hot' : ''}>
                   <IHeart size={30} fill={prefs.liked.includes(c.id) ? 'currentColor' : 'none'} />{prefs.liked.includes(c.id) ? 'Liked' : 'Like'}
                 </button>
-                <button onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })} aria-pressed={prefs.saved.includes(c.id)}>
+                <button onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })} aria-pressed={prefs.saved.includes(c.id)} title="Save to Kol SCA, under Your classes">
                   <ISave size={28} fill={prefs.saved.includes(c.id) ? 'currentColor' : 'none'} />{prefs.saved.includes(c.id) ? 'Saved' : 'Save'}
                 </button>
                 <button onClick={() => setAbout(c.id)} aria-label="About this class"><IInfo size={28} />About</button>
-                <button onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') say('Link copied'); }}>
+                <button title="Share class" onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') say('Link copied'); }}>
                   <IShare size={28} />Share
                 </button>
               </div>
@@ -301,13 +307,22 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
         })}
           </div>
         ))}
-        {cards.length === 0 && (
-          <div className="feed-empty">
-            <h2>Nothing here yet</h2>
-            <p>{topic === 'my:following' ? 'You are not following anyone now.' : `No classes for ${labelOf(topic)} right now. New ones appear as soon as a teacher posts.`}</p>
-            <button className="btn" onClick={() => setTopic('For You')}>Back to For You</button>
+        {/* Empty only once everything has loaded: while the older classes are on their way, say so instead. */}
+        {cards.length === 0 && (data.older && topic !== 'my:following' ? (
+          <div className="feed-empty" role="status">
+            <span className="spin" aria-hidden="true" />
+            <h2>Looking…</h2>
+            <p>Going through the older classes for {labelOf(topic)}.</p>
           </div>
-        )}
+        ) : (
+          <div className="feed-empty">
+            <h2>{topic.startsWith('q:') ? 'No classes found' : 'Nothing here yet'}</h2>
+            <p>{topic === 'my:following' ? 'You are not following anyone now.' : topic.startsWith('q:') ? `Nothing matches ${labelOf(topic)}. Check the spelling or try fewer words.` : `No classes for ${labelOf(topic)} right now. New ones appear as soon as a teacher posts.`}</p>
+            {data.olderFailed && <Trouble text="The older classes did not load." onRetry={retryOlder} />}
+            {topic.startsWith('q:') && <a className="btn" href="#/explore">Change search</a>}
+            <button className={'btn' + (topic.startsWith('q:') ? ' ghost' : '')} onClick={() => setTopic('For You')}>Back to For You</button>
+          </div>
+        ))}
       </div>
 
       <header className="feed-top">
@@ -340,8 +355,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
           <div className="sheet-back" onClick={() => setInsta('')}>
             <div className={'sheet insta-sheet' + (c.spotify ? ' spot' : '')} role="dialog" aria-label={c.title} onClick={(e) => e.stopPropagation()}>
               <div className="spread"><b className="insta-title">{c.title}</b><button className="btn small ghost" onClick={() => setInsta('')}>Close</button></div>
-              <iframe title={c.title} src={embedSrc(c)} allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="yes" />
-              <a className="muted small center" href={c.link} target="_blank" rel="noreferrer">Open in {c.spotify ? 'Spotify' : 'Instagram'}</a>
+              <Embed c={c} t={teacher(c.teacherId)} tall />
+              <div className="label kol-label">IN KOL SCA</div>
+              <KolActs c={c} t={teacher(c.teacherId)} />
             </div>
           </div>
         );
@@ -361,7 +377,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                 <b className="speed-now" aria-live="polite">{show(now)}×</b>
                 <button className="round line" onClick={() => set(now + step)} disabled={now >= (video ? 2 : 3)} aria-label="Faster">+</button>
               </div>
-              <div className="chips wrap center">{(video ? [1, 1.25, 1.5, 1.75, 2] : [1, 1.2, 1.5, 1.8, 2]).map((n) => <button key={n} className={'chip' + (Math.abs(now - n) < 0.01 ? ' on' : '')} onClick={() => set(n)}>{show(n)}×</button>)}</div>
+              <div className="chips wrap center speed-chips">{[0.75, 1, 1.25, 1.5, 1.75, 2].map((n) => <button key={n} className={'chip' + (Math.abs(now - n) < 0.01 ? ' on' : '')} aria-pressed={Math.abs(now - n) < 0.01} onClick={() => set(n)}>{show(n)}×</button>)}</div>
               {video && <p className="muted small center">YouTube videos change speed in steps of 0.25.</p>}
               <button className="btn wide ghost" onClick={() => setSpeedOpen('')}>Done</button>
             </div>

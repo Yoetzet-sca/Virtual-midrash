@@ -112,9 +112,10 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
   }, [play]);
   const seek = useCallback((t: number) => { if (audio.current) audio.current.currentTime = t; }, []);
   const skip = useCallback((by: number) => { const a = audio.current; if (a) a.currentTime = Math.max(0, Math.min(a.duration || Infinity, a.currentTime + by)); }, []);
-  // Any speed from half to triple, in tenths. It is remembered for the next class.
+  // Any speed from half to triple. The quick choices are quarters (0.75, 1.25…) and − / + moves a tenth at a time, so
+  // speeds are kept to the nearest twentieth. It is remembered for the next class.
   const setSpeed = useCallback((n: number) => {
-    const next = Math.round(Math.max(0.5, Math.min(3, n)) * 10) / 10;
+    const next = Math.round(Math.max(0.5, Math.min(3, n)) * 20) / 20;
     setPrefs({ rate: next }); setRate(next);
     if (audio.current) audio.current.playbackRate = next;
   }, []);

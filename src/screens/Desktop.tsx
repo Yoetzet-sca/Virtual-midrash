@@ -8,6 +8,7 @@ import { Avatar, erubLabel, go } from '../ui';
 import { classShare, clock, matchesTopic, minutes, newFromFollowed, rank, shareLink, sized, when, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
 import { matches } from '../search';
 import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISave, ISaved, ISearch, IShare, IInfo, IGift } from '../icons';
+import { Embed, KolActs, NoneFound, SkeletonRows, SkeletonTiles, Trouble, Tube, retryOlder } from '../states';
 
 export function useWide() {
   const q = '(min-width: 900px)';
@@ -56,7 +57,8 @@ export function Sidebar({ data, tab }: { data: AppData; tab: string }) {
 function Scroller({ className, children }: { className: string; children: React.ReactNode }) {
   const box = useRef<HTMLDivElement>(null);
   const [ends, setEnds] = useState({ left: false, right: false });
-  const check = () => { const el = box.current; if (el) setEnds({ left: el.scrollLeft > 4, right: el.scrollLeft + el.clientWidth < el.scrollWidth - 4 }); };
+  // Only a real change is stored: storing a fresh object on every pass made this redraw itself without end.
+  const check = () => { const el = box.current; if (!el) return; const left = el.scrollLeft > 4, right = el.scrollLeft + el.clientWidth < el.scrollWidth - 4; setEnds((was) => (was.left === left && was.right === right ? was : { left, right })); };
   useEffect(() => {
     const el = box.current;
     if (!el) return;
@@ -137,8 +139,11 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
   const prefs = usePrefs();
   const [more, setMore] = useState(false);
   const [note, setNote] = useState('');
-  const frame = useRef<HTMLIFrameElement>(null);
   const insta = useRef<HTMLIFrameElement>(null);
+  // The summary shows two lines; "Read more" is offered only when there is more than that to read.
+  const sum = useRef<HTMLParagraphElement>(null);
+  const [clipped, setClipped] = useState(false);
+  useEffect(() => { const el = sum.current; if (el && !more) setClipped(el.scrollHeight > el.clientHeight + 2); }, [c.summary, more]);
   // A click inside Instagram's frame can't be seen from here, but the page losing focus to that frame can: the class
   // playing in the bar stops so the two don't talk over each other.
   useEffect(() => {
@@ -167,10 +172,9 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
       </header>
       {/* Instagram's player only starts from a click inside its own frame, so it is on the page from the start: one click plays it. */}
       {embedSrc(c)
-        ? <div className={'d-post-media ' + (c.spotify ? 'spot' : 'insta')}><iframe ref={insta} title={c.title} loading="lazy" src={embedSrc(c)} allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="no" /></div>
+        ? <Embed c={c} t={t} className="d-post-media" frameRef={insta} />
         : isVideo && open
-        ? (<div className="d-post-media video"><iframe ref={frame} title={c.title} src={`https://www.youtube-nocookie.com/embed/${c.youtubeId}?autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
-            onLoad={() => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*')} /></div>)
+        ? <Tube c={c} className="d-post-media video" onEnded={() => markHeard(c.id)} />
         : (
           <button className={'d-post-media' + (isVideo && c.image ? ' video pic' : isVideo && !c.instagram ? ' video' : ' audio') + (mine ? ' on' : '')} onDoubleClick={like} onClick={tap} aria-label={(playing ? 'Pause ' : isVideo ? 'Watch ' : 'Play ') + c.title}>
             {isVideo && c.image ? <img src={sized(c.image, 500)} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none'; }} /> : <Avatar t={t} size={168} />}
@@ -190,17 +194,22 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
           <span>{length ? clock(length) : ''}</span>
         </div>
       )}
-      <div className="d-post-acts">
-        <button className={liked ? 'hot' : ''} aria-pressed={liked} aria-label={liked ? 'Liked' : 'Like'} title={liked ? 'Liked' : 'Like'} onClick={like}><IHeart size={26} fill={liked ? 'currentColor' : 'none'} /></button>
+      {/* Beside Instagram's or Spotify's own heart and save buttons, ours are spelled out so nobody mixes them up. */}
+      {embedSrc(c) ? <>
+        <div className="label kol-label">IN KOL SCA</div>
+        <KolActs c={c} t={t} className="pills"><a href={link}><IInfo size={20} /><span>About this class</span></a></KolActs>
+      </> : <div className="d-post-acts">
+        <button className={liked ? 'hot' : ''} aria-pressed={liked} aria-label={liked ? 'Liked on Kol SCA' : 'Like on Kol SCA'} title={liked ? 'Liked on Kol SCA' : 'Like on Kol SCA'} onClick={like}><IHeart size={26} fill={liked ? 'currentColor' : 'none'} /></button>
         <a href={link} aria-label="About this class" title="About this class"><IInfo size={26} /></a>
-        <button aria-label="Share" title="Share" onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') { setNote('Link copied'); setTimeout(() => setNote(''), 2200); } }}><IShare size={25} /></button>
+        <button aria-label="Share class" title="Share class" onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') { setNote('Link copied'); setTimeout(() => setNote(''), 2200); } }}><IShare size={25} /></button>
         {note && <span className="muted small">{note}</span>}
         <span className="grow" />
-        <button aria-pressed={saved} aria-label={saved ? 'Saved' : 'Save'} title={saved ? 'Saved — press to remove' : 'Save for later'} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={26} fill={saved ? 'currentColor' : 'none'} /></button>
-      </div>
+        <button aria-pressed={saved} aria-label={saved ? 'Saved to Kol SCA' : 'Save to Kol SCA'} title={saved ? 'Saved to Kol SCA — press to remove' : 'Save to Kol SCA, under Your classes'} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={26} fill={saved ? 'currentColor' : 'none'} /></button>
+      </div>}
       <div className="d-post-text">
         <h2 className="d-post-h"><a className="d-post-title" href={link}>{c.title}</a></h2>
-        {c.summary && <p className={'d-post-sum' + (more ? ' open' : '')}><span className="ai-tag">AI summary</span>{c.summary}{!more && <button className="d-post-more" onClick={() => setMore(true)}>… more</button>}</p>}
+        {c.summary && <p ref={sum} className={'d-post-sum' + (more ? ' open' : '')}><span className="ai-tag">AI summary</span>{c.summary}</p>}
+        {c.summary && (clipped || more) && <button className="d-post-more" aria-expanded={more} onClick={() => setMore(!more)}>{more ? 'Show less' : 'Read more'}</button>}
         {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
       </div>
     </article>
@@ -213,6 +222,7 @@ export function DesktopHome({ data, topic, setTopic }: { data: AppData; topic: s
   const [typed, setTyped] = useState(topic.startsWith('q:') ? topic.slice(2) : '');
   const [open, setOpen] = useState(''); // the post whose video is playing; one at a time
   const [n, setN] = useState(8);
+  const box = useRef<HTMLInputElement>(null);
   const teacher = useMemo(() => { const m = new Map(data.teachers.map((t) => [t.id, t])); return (id: string) => m.get(id); }, [data.teachers]);
   // The order is worked out when the page opens (and when the archive arrives), not on every tap, so posts stay put.
   const ranked = useMemo(() => rank(data, prefs).filter((c) => !prefs.hidden.includes(c.teacherId)), [data, prefs.hidden, prefs.following.length]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -264,18 +274,26 @@ export function DesktopHome({ data, topic, setTopic }: { data: AppData; topic: s
         <h1 className="sr-only">Kol SCA: Torah classes from the Sephardic Community Alliance</h1>
         <form className="d-search" role="search" onSubmit={(e) => { e.preventDefault(); const q = typed.trim(); setTopic(q ? 'q:' + q : 'For You'); }}>
           <ISearch size={20} />
-          <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search classes, teachers, topics…" aria-label="Search classes" />
+          <input ref={box} value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search classes, teachers, topics…" aria-label="Search classes" />
           {typed && <button type="button" className="textlink" onClick={() => { setTyped(''); if (searching) setTopic('For You'); }}>Clear</button>}
         </form>
         <Scroller className="d-stories">{people.map(({ t, fresh }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? 'fresh' : ''}><span className="d-ring"><Avatar t={t} size={66} /></span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</Scroller>
         <Scroller className="chips scroll d-chips">{chips.map((t) => <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => { setTopic(t); if (!t.startsWith('q:')) setTyped(''); }}>{labelOf(t)}</button>)}</Scroller>
-        {topic !== 'For You' && <h2 className="d-h">{labelOf(topic)}<small> · {list.length.toLocaleString()} {list.length === 1 ? 'class' : 'classes'}</small></h2>}
-        {list.length === 0 && <p className="muted">{topic === 'my:following' ? 'You are not following anyone yet. Open a teacher and press Follow.' : `Nothing for ${labelOf(topic)} right now.`}{!!data.older && ' Older classes are still loading…'}</p>}
+        {/* Three states, never two at once: still looking (the older classes are on their way), found, or nothing found. */}
+        {topic !== 'For You' && <h2 className="d-h">{labelOf(topic)}<small> · {data.older ? (list.length ? `${list.length.toLocaleString()} so far, still looking…` : 'looking…') : `${list.length.toLocaleString()} ${list.length === 1 ? 'class' : 'classes'}`}</small></h2>}
+        {data.olderFailed && topic !== 'For You' && <Trouble text={list.length ? 'The older classes did not load, so some may be missing here.' : 'The older classes did not load, so this could not finish.'} onRetry={retryOlder} />}
+        {list.length === 0 && !data.older && !data.olderFailed && (searching
+          ? <NoneFound query={topic.slice(2)} onClear={() => { setTyped(''); setTopic('For You'); }} onEdit={() => { box.current?.focus(); box.current?.select(); }} />
+          : <p className="muted">{topic === 'my:following' ? 'You are not following anyone yet. Open a teacher and press Follow.' : `Nothing for ${labelOf(topic)} right now.`}</p>)}
         {searching
-          ? <Grid list={list} teacher={teacher} />
+          ? <>
+            <Grid list={list} teacher={teacher} />
+            {!!data.older && <SkeletonTiles n={list.length ? 3 : 6} label={`Searching for ${topic.slice(2)}`} />}
+          </>
           : <>
             {list.slice(0, n).map((c) => <Post key={c.id} c={c} t={teacher(c.teacherId)} open={open === c.id} setOpen={setOpen} />)}
             {list.length > n && <div ref={end} className="d-end" />}
+            {list.length === 0 && !!data.older && topic !== 'my:following' && <SkeletonRows n={4} label="Loading classes" />}
           </>}
       </div>
       <aside className="d-rail">
@@ -300,19 +318,9 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
   const prefs = usePrefs();
   const [note, setNote] = useState('');
   const c = data.classes.find((x) => x.id === id);
-  const frame = useRef<HTMLIFrameElement>(null);
   const isTube = !!c?.youtubeId;
   // A video takes over from whatever was playing in the bar. When YouTube says it reached the end, it counts as watched.
   useEffect(() => { if (c && (c.kind === 'video' || c.spotify)) p.pause(); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
-  useEffect(() => {
-    if (!isTube) return;
-    const on = (e: MessageEvent) => {
-      if (!/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin) || typeof e.data !== 'string') return;
-      try { if (JSON.parse(e.data)?.info?.playerState === 0) markHeard(id); } catch { /* not a player message */ }
-    };
-    addEventListener('message', on);
-    return () => removeEventListener('message', on);
-  }, [id, isTube]);
   useEffect(() => { const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose(); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [onClose]);
   if (!c) return (
     <div className="d-back" onClick={onClose}><div className="d-panel" role="dialog" onClick={(e) => e.stopPropagation()}>
@@ -329,15 +337,15 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
   const heard = !!prefs.heard?.[c.id];
   const more = data.classes.filter((x) => x.teacherId === c.teacherId && x.id !== c.id).slice(0, 6);
   const word = c.kind === 'video' ? 'watched' : 'heard';
+  const theirs = !!(c.instagram || c.spotify); // played in Instagram's or Spotify's player, which has buttons of its own
   return (
     <div className="d-back" onClick={onClose}>
       <div className={'d-panel' + (c.instagram ? ' narrow' : '')} role="dialog" aria-label={c.title} onClick={(e) => e.stopPropagation()}>
         {/* The close button has a bar of its own, so it never sits on top of YouTube's or Spotify's own controls. */}
         <div className="d-panel-top"><span>{t?.name}</span><button className="d-x" onClick={onClose} aria-label="Close">×</button></div>
-        {isTube && <div className="d-video"><iframe ref={frame} title={c.title} src={`https://www.youtube-nocookie.com/embed/${c.youtubeId}?autoplay=1&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen
-          onLoad={() => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'listening', id: 1, channel: 'widget' }), '*')} /></div>}
-        {c.spotify && <div className="d-spot"><iframe title={c.title} src={embedSrc(c)} allow="autoplay; clipboard-write; encrypted-media; fullscreen" /></div>}
-        {c.instagram && <div className="d-insta"><iframe title={c.title} src={`https://www.instagram.com/reel/${c.instagram}/embed/`} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling="yes" /></div>}
+        {isTube && <Tube key={c.id} c={c} className="d-video" onEnded={() => markHeard(id)} />}
+        {c.spotify && <Embed key={c.id} c={c} t={t} className="d-spot" />}
+        {c.instagram && <Embed key={c.id} c={c} t={t} className="d-insta" tall />}
         <div className="d-panel-body">
           <div className="tags">
             {heard && <span className="tag heard">✓ {word.toUpperCase()}</span>}
@@ -353,10 +361,10 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
           </div>
           <div className="d-acts">
             {c.kind === 'audio' && !c.spotify && <button className="btn" onClick={() => p.toggle(c)}>{mine && p.playing ? <><IPause size={18} /> Pause</> : <><IPlay size={18} /> {prefs.positions[c.id] && !mine ? 'Continue' : 'Play'}</>}</button>}
-            <button className={'d-act' + (liked ? ' hot' : '')} aria-pressed={liked} onClick={() => { if (!liked) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3); setPrefs({ liked: toggleIn(prefs.liked, c.id) }); }}><IHeart size={20} fill={liked ? 'currentColor' : 'none'} />{liked ? 'Liked' : 'Like'}</button>
-            <button className="d-act" aria-pressed={saved} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={20} fill={saved ? 'currentColor' : 'none'} />{saved ? 'Saved' : 'Save'}</button>
-            <button className="d-act" onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') { setNote('Link copied'); setTimeout(() => setNote(''), 2200); } }}><IShare size={20} />{note || 'Share'}</button>
-            <button className="d-act" onClick={() => markHeard(c.id, !heard)}>{heard ? `✓ ${word[0].toUpperCase() + word.slice(1)} · clear` : `Mark as ${word}`}</button>
+            <button className={'d-act' + (liked ? ' hot' : '')} aria-pressed={liked} onClick={() => { if (!liked) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3); setPrefs({ liked: toggleIn(prefs.liked, c.id) }); }}><IHeart size={20} fill={liked ? 'currentColor' : 'none'} />{liked ? 'Liked' : 'Like'}{theirs && ' on Kol SCA'}</button>
+            <button className="d-act" aria-pressed={saved} title="Find it later under Your classes" onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={20} fill={saved ? 'currentColor' : 'none'} />{saved ? 'Saved' : 'Save'}{theirs && ' to Kol SCA'}</button>
+            <button className="d-act" onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') { setNote('Link copied'); setTimeout(() => setNote(''), 2200); } }}><IShare size={20} />{note || 'Share class'}</button>
+            <button className={'d-act' + (heard ? ' done' : '')} aria-pressed={heard} onClick={() => markHeard(c.id, !heard)}>{heard ? `✓ ${word[0].toUpperCase() + word.slice(1)} · clear` : `Mark as ${word}`}</button>
             {(c.instagram || c.spotify) && <a className="d-act" href={c.link} target="_blank" rel="noreferrer">Open in {c.spotify ? 'Spotify' : 'Instagram'}</a>}
           </div>
           {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
@@ -389,6 +397,15 @@ export function PlayerBar({ data }: { data: AppData }) {
     addEventListener('keydown', k);
     return () => removeEventListener('keydown', k);
   }, [p]);
+  // The quick speeds open from the speed itself; − and + still move a tenth at a time.
+  const [speeds, setSpeeds] = useState(false);
+  useEffect(() => {
+    if (!speeds) return;
+    const away = (e: Event) => { if (!(e.target as HTMLElement).closest?.('.d-speed')) setSpeeds(false); };
+    const esc = (e: KeyboardEvent) => e.key === 'Escape' && setSpeeds(false);
+    addEventListener('pointerdown', away); addEventListener('keydown', esc);
+    return () => { removeEventListener('pointerdown', away); removeEventListener('keydown', esc); };
+  }, [speeds]);
   const c = p.cls;
   if (!c) return null; // nothing loaded: no bar, so it never sits empty under a YouTube or Spotify window
   const t = data.teachers.find((x) => x.id === c.teacherId);
@@ -413,11 +430,14 @@ export function PlayerBar({ data }: { data: AppData }) {
       <div className="d-bar-side">
         <span className="d-speed" role="group" aria-label="Speed">
           <button onClick={() => p.setSpeed(p.rate - 0.1)} disabled={p.rate <= 0.5} aria-label="Slower">−</button>
-          <b aria-live="polite">{p.rate}×</b>
+          <button className="d-speed-now" aria-haspopup="true" aria-expanded={speeds} aria-label={`Speed ${p.rate} times. Pick a speed.`} title="Pick a speed" onClick={() => setSpeeds(!speeds)}>{p.rate}×</button>
           <button onClick={() => p.setSpeed(p.rate + 0.1)} disabled={p.rate >= 3} aria-label="Faster">+</button>
+          {speeds && <span className="d-speed-menu" role="group" aria-label="Quick speeds">
+            {[0.75, 1, 1.25, 1.5, 1.75, 2].map((x) => <button key={x} className={'chip' + (Math.abs(p.rate - x) < 0.01 ? ' on' : '')} aria-pressed={Math.abs(p.rate - x) < 0.01} onClick={() => { p.setSpeed(x); setSpeeds(false); }}>{x}×</button>)}
+          </span>}
         </span>
-        <button className={liked ? 'hot' : ''} aria-pressed={liked} aria-label={liked ? 'Liked' : 'Like'} onClick={() => { if (!liked) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3); setPrefs({ liked: toggleIn(prefs.liked, c.id) }); }}><IHeart size={20} fill={liked ? 'currentColor' : 'none'} /></button>
-        <button aria-pressed={saved} aria-label={saved ? 'Saved' : 'Save'} title={saved ? 'Saved — press to remove' : 'Save for later'} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={20} fill={saved ? 'currentColor' : 'none'} /></button>
+        <button className={liked ? 'hot' : ''} aria-pressed={liked} aria-label={liked ? 'Liked on Kol SCA' : 'Like on Kol SCA'} title={liked ? 'Liked on Kol SCA' : 'Like on Kol SCA'} onClick={() => { if (!liked) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3); setPrefs({ liked: toggleIn(prefs.liked, c.id) }); }}><IHeart size={20} fill={liked ? 'currentColor' : 'none'} /></button>
+        <button aria-pressed={saved} aria-label={saved ? 'Saved to Kol SCA' : 'Save to Kol SCA'} title={saved ? 'Saved to Kol SCA — press to remove' : 'Save to Kol SCA, under Your classes'} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={20} fill={saved ? 'currentColor' : 'none'} /></button>
         <a href={'#/class/' + encodeURIComponent(c.id)} aria-label="About this class" title="About this class"><IInfo size={20} /></a>
         <button className="d-bar-x" onClick={p.stop} aria-label="Close the player" title="Close the player">×</button>
       </div>

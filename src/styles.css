@@ -240,7 +240,7 @@ input::placeholder { color: var(--sky); opacity: 1; }
 
 /* Confirmation sheet */
 .insta-sheet { height: min(92%, 860px); padding-top: 14px; }
-.insta-sheet iframe { flex: 1; width: 100%; border: 0; border-radius: 12px; background: #fff; min-height: 0; }
+.insta-sheet .embed { flex: 1; min-height: 0; border-radius: 12px; }
 .insta-title { font-size: 15px; line-height: 1.25; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
 .insta-go { position: absolute; left: 12px; right: 12px; bottom: 16px; }
 .insta-go .btn { min-height: 48px; }
@@ -510,7 +510,8 @@ input::placeholder { color: var(--sky); opacity: 1; }
 .d-post-title { font-weight: 700; font-size: 16px; line-height: 1.35; }
 .d-post-sum { font-size: 14px; line-height: 1.5; color: var(--soft); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; position: relative; }
 .d-post-sum.open { display: block; }
-.d-post-more { position: absolute; right: 0; bottom: 0; padding: 0 0 0 28px; border: 0; background: linear-gradient(90deg, transparent, var(--ink) 40%); color: var(--sky); font-weight: 700; font-size: 14px; line-height: 1.5; }
+.d-post-more { align-self: flex-start; min-height: 44px; margin: -8px 0 -10px; padding: 0; border: 0; background: none; color: var(--sky); font-weight: 700; font-size: 14px; }
+.d-post-more:hover { color: var(--white); text-decoration: underline; }
 .d-end { height: 1px; }
 .d-rail { position: sticky; top: 22px; display: flex; flex-direction: column; gap: 22px; }
 .d-rail section { display: flex; flex-direction: column; gap: 12px; }
@@ -547,9 +548,9 @@ input::placeholder { color: var(--sky); opacity: 1; }
 
 /* Spotify episodes play in Spotify's embedded player. */
 .insta-sheet.spot { height: auto; }
-.insta-sheet.spot iframe { flex: none; height: 232px; background: none; border-radius: 12px; }
+.insta-sheet.spot .embed { flex: none; height: 232px; }
 .d-post-media.spot { height: 152px; border: 0; border-radius: 12px; background: none; }
-.d-spot { height: 152px; padding: 0 16px; }
+.d-spot { height: 152px; margin: 0 16px; }
 .d-spot iframe { width: 100%; height: 100%; border: 0; border-radius: 12px; }
 
 /* ---- Shabbat Reader ---- */
@@ -604,11 +605,111 @@ input::placeholder { color: var(--sky); opacity: 1; }
 
 /* Review fixes on the computer layout */
 .d-bar .d-bar-x { font-size: 24px; line-height: 1; margin-left: 4px; }
-.d-post-more { padding-left: 34px; }
-.d-scroller .d-stories, .d-scroller .d-chips { padding-right: 34px; }
-.d-scroller:has(.d-arrow.right)::after, .d-scroller:has(.d-arrow.left)::before { content: ""; position: absolute; top: 0; bottom: 0; width: 64px; z-index: 1; pointer-events: none; }
-.d-scroller:has(.d-arrow.right)::after { right: 0; background: linear-gradient(90deg, transparent, var(--ink) 70%); }
-.d-scroller:has(.d-arrow.left)::before { left: 0; background: linear-gradient(270deg, transparent, var(--ink) 70%); }
+/* A row that runs on: it fades to nothing 44px before the edge, and the arrow sits in that clear strip. Nothing is
+   ever under an arrow, and the last item can always be scrolled clear of it. */
+.d-scroller { --fade-l: 0px; --fade-r: 0px; }
+.d-scroller:has(.d-arrow.left) { --fade-l: 44px; }
+.d-scroller:has(.d-arrow.right) { --fade-r: 44px; }
+.d-scroller .d-stories, .d-scroller .d-chips { padding-left: 0; padding-right: 0;
+  -webkit-mask-image: linear-gradient(90deg, transparent var(--fade-l), #000 calc(var(--fade-l) * 2.4), #000 calc(100% - var(--fade-r) * 2.4), transparent calc(100% - var(--fade-r)));
+  mask-image: linear-gradient(90deg, transparent var(--fade-l), #000 calc(var(--fade-l) * 2.4), #000 calc(100% - var(--fade-r) * 2.4), transparent calc(100% - var(--fade-r))); }
+.d-scroller .d-arrow.left { left: 0; } .d-scroller .d-arrow.right { right: 0; }
+.d-arrow::after { content: ''; position: absolute; inset: -5px; }
 .d-page .head .sca, .d-page .head a.chip.outline { display: none; }
 .d-page .page-head { justify-content: flex-start; gap: 14px; }
 .d-page .legal .head { justify-content: flex-start; gap: 14px; }
+
+/* ---- Loading, nothing found, something failed ---- */
+.skel { display: block; position: relative; overflow: hidden; background: rgba(255, 255, 255, 0.1); border-radius: 8px; }
+.skel::after { content: ''; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.14), transparent); animation: skel 1.3s ease-in-out infinite; }
+@keyframes skel { to { transform: translateX(100%); } }
+.skel.sq { width: 52px; height: 52px; border-radius: 10px; flex-shrink: 0; }
+.skel.line { height: 12px; } .skel.line.short { width: 44%; height: 10px; }
+.skel.thumb { aspect-ratio: 16 / 10; border-radius: 12px; margin-bottom: 4px; }
+.skel-row { pointer-events: none; } .skel-lines { flex: 1; display: flex; flex-direction: column; gap: 9px; }
+.d-tile:has(.skel) { display: flex; flex-direction: column; gap: 9px; }
+.spin { width: 40px; height: 40px; border-radius: 50%; border: 3px solid rgba(255, 255, 255, 0.3); border-top-color: var(--white); animation: spin 0.9s linear infinite; flex-shrink: 0; }
+.spin.small { width: 22px; height: 22px; border-width: 2.5px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .skel::after { animation: none; } .spin { animation-duration: 2.4s; } }
+.trouble { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 12px; border: 1px solid var(--orange); border-radius: 12px; background: rgba(242, 106, 46, 0.16); font-size: 14px; font-weight: 600; line-height: 1.35; text-align: left; pointer-events: auto; }
+.trouble > span:first-child { flex: 1 1 170px; }
+.trouble-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.trouble .btn.small { min-height: 44px; padding: 0 14px; }
+.trouble.under { margin-top: 8px; }
+.none-found { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 12px; text-align: center; border: 1px dashed var(--line); border-radius: 16px; }
+.none-found h2 { font-family: var(--display); font-size: 22px; }
+.none-found p { max-width: 420px; }
+.none-acts { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+.search-x { flex: none; width: 44px; height: 44px; margin-right: -12px; border: 0; background: none; font-size: 24px; line-height: 1; color: var(--soft); }
+.search input::-webkit-search-cancel-button { display: none; }
+.feed-empty .spin { margin-bottom: 4px; }
+.feed-empty .trouble { width: 100%; }
+.tags.gone { display: none; }
+
+/* ---- Players that belong to someone else: YouTube, Instagram, Spotify ---- */
+.tube { position: relative; overflow: hidden; }
+.tube > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.7); }
+.tube > iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.tube > .spin, .card-photo > .spin { position: absolute; left: calc(50% - 20px); top: calc(50% - 20px); z-index: 1; }
+iframe.wait { opacity: 0; }
+.d-panel > .trouble.under, .d-panel > .embed-help { margin: 8px 18px 0; }
+.embed { position: relative; overflow: hidden; }
+.embed.insta { background: #fff; color: #10233f; }
+.embed.spot { background: var(--panel); border-radius: 12px; }
+.embed > iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.embed-wait { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 16px; text-align: center; }
+.embed.spot .embed-wait { flex-direction: row; justify-content: flex-start; text-align: left; }
+.embed-wait-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.embed-wait-text b { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.25; }
+.embed-wait-text small { font-size: 12px; font-weight: 600; opacity: 0.75; }
+.embed.insta .spin { border-color: rgba(16, 35, 63, 0.2); border-top-color: #10233f; }
+.embed-help { margin: 6px 0 0; text-align: center; }
+.embed-help a { color: var(--sky); font-weight: 700; text-decoration: underline; display: inline-block; padding: 6px 2px; }
+.d-post-media.embed.spot { border: 0; }
+/* Ours, spelled out, beside their player's own heart and save */
+.kol-label { margin: 10px 0 -4px; }
+.kol-acts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.kol-acts button, .kol-acts a { min-height: 60px; padding: 6px 4px; border: 1px solid var(--line); border-radius: 12px; background: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; font-weight: 700; line-height: 1.2; text-align: center; }
+.kol-acts b { font-size: 17px; line-height: 20px; }
+.kol-acts .hot { color: #ff6b85; border-color: #ff6b85; }
+.kol-acts .on { color: var(--orange); border-color: var(--orange); }
+.kol-acts .done { color: var(--green); border-color: var(--green); }
+.kol-acts.pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.kol-acts.pills button, .kol-acts.pills a { flex-direction: row; min-height: 44px; padding: 0 14px; border-radius: 999px; font-size: 13.5px; gap: 8px; }
+.kol-acts.pills button:hover, .kol-acts.pills a:hover { border-color: var(--white); }
+.d-act.done { color: var(--green); border-color: var(--green); }
+/* Instagram's player needs 326px. On the narrowest phones the sheet gives it the full width. */
+.insta-sheet { padding-left: 8px; padding-right: 8px; }
+.insta-sheet > .spread, .insta-sheet > .label { padding: 0 8px; }
+@media (max-width: 341px) { .insta-sheet:not(.spot) { padding-left: 0; padding-right: 0; } .insta-sheet:not(.spot) .embed { flex: 1 0 auto; width: 326px; margin: 0 calc((100% - 326px) / 2); border-radius: 0; } .insta-sheet:not(.spot) .kol-acts, .insta-sheet:not(.spot) .trouble { margin-left: 8px; margin-right: 8px; } }
+
+/* ---- Speed ---- */
+.speed-chips .chip { min-width: 64px; justify-content: center; }
+.d-speed { position: relative; }
+.d-bar .d-speed-now { min-width: 52px; font-size: 13px; font-variant-numeric: tabular-nums; color: var(--white); }
+.d-speed-menu { position: absolute; right: 0; bottom: calc(100% + 12px); z-index: 5; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 10px; border: 1px solid var(--line); border-radius: 16px; background: var(--panel); box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5); }
+.d-bar .d-speed-menu .chip { min-width: 64px; min-height: 44px; justify-content: center; color: var(--white); background: rgba(255, 255, 255, 0.14); font-size: 14px; }
+.d-bar .d-speed-menu .chip.on { background: var(--orange); color: var(--ink); }
+
+/* ---- Easy to hit: every player and menu control is at least 44 by 44 ---- */
+.scrub button { height: 44px; }
+.scrub input { height: 44px; }
+.d-bar button, .d-bar-side a { min-width: 44px; min-height: 44px; }
+.d-speed button { min-width: 44px; min-height: 44px; }
+.d-bar .d-bar-x { border: 1.5px solid var(--sky); color: var(--white); font-size: 24px; margin-left: 8px; }
+.d-bar .d-bar-x:hover { background: var(--orange); border-color: var(--orange); color: var(--ink); }
+.d-bar { padding-bottom: calc(10px + env(safe-area-inset-bottom)); }
+.d-post-acts button, .d-post-acts a { width: 44px; height: 44px; }
+.d-x { width: 44px; height: 44px; }
+.d-post-follow { min-height: 44px; }
+.textlink { min-height: 44px; }
+.mini { padding-right: 4px; }
+.mini-text { flex: 1; }
+.mini-x { flex: none; width: 44px; height: 44px; border: 0; background: none; font-size: 26px; line-height: 1; color: var(--soft); }
+.icon-btn { flex-shrink: 0; }
+/* Instagram's sheet: as tall as the screen allows, and it scrolls on a short phone so the video keeps a usable height. */
+.insta-sheet:not(.spot) { height: min(100%, 860px); overflow-y: auto; }
+.insta-sheet:not(.spot) .embed { min-height: 300px; }
+.insta-sheet > * { flex-shrink: 0; }
+.insta-sheet:not(.spot) > .embed { flex: 1 0 300px; }

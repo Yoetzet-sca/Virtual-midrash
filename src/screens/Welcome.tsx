@@ -35,7 +35,7 @@ export function Welcome({ data, onDone }: { data: AppData; onDone: () => void })
         ))}</div>
         {!all && teachers.length > 16 && <button className="btn wide ghost" onClick={() => setAll(true)}>Show all {teachers.length} teachers</button>}
       </div>
-      <div className="welcome-foot"><button className="btn wide" onClick={onDone}>{n ? `Start learning (${n} picked)` : 'Start learning'}</button><span className="muted small">No sign-up. Your picks stay on this phone.</span></div>
+      <div className="welcome-foot"><button className="btn wide" onClick={onDone}>{n ? `Start learning (${n} picked)` : 'Start learning'}</button><span className="muted small">No sign-up. Your picks stay on this device.</span></div>
     </div>
   );
 }

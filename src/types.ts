@@ -10,6 +10,7 @@ export type Shortcuts = { daf: Record<string, { tractate: string; page: number }
 export type Doc = { id: string; teacherId: string; title: string; date: string; url: string };
 export type AppData = {
   reader?: { label: string; pieces: number }; // the weekly Shabbat Reader, when an issue is out
+  olderFailed?: boolean; // the older classes could not be fetched: searches say so and offer to try again
   older?: number; // classes still on their way: the newest arrive first, the archive follows in the background
   docs?: Doc[];
   shortcuts?: Shortcuts;

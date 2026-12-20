@@ -33,6 +33,7 @@ function MiniPlayer({ data }: { data: AppData }) {
     <div className="mini">
       <button className="mini-btn" onClick={() => p.toggle(p.cls!)} aria-label={p.playing ? 'Pause' : 'Play'}>{p.playing ? <IPause size={20} /> : <IPlay size={20} />}</button>
       <a className="mini-text" href={'#/class/' + encodeURIComponent(p.cls.id)}><b>{p.cls.title}</b><span>{t?.name}</span></a>
+      <button className="mini-x" onClick={p.stop} aria-label="Close the player">×</button>
       <div className="mini-bar" style={{ width: `${(p.duration ? p.time / p.duration : 0) * 100}%` }} />
     </div>
   );
@@ -123,16 +124,21 @@ export function App() {
   const [data, setData] = useState<AppData | null>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
+    let first: AppData | null = null;
+    // The newest classes are on screen; the rest of the archive follows. Three tries, then carry on with what there is,
+    // and say so wherever someone is searching, with a way to try again.
+    const rest = (d: AppData, tries: number): Promise<void> => fetch('./data/older.json', { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then((o: { classes: ClassItem[]; docs: AppData['docs'] }) => setData({ ...d, classes: [...d.classes, ...o.classes].sort((a, b) => b.date.localeCompare(a.date)), docs: o.docs, older: 0 }))
+      .catch(() => (tries > 1 ? new Promise<void>((ok) => setTimeout(ok, 4000)).then(() => rest(d, tries - 1)) : setData({ ...d, older: 0, olderFailed: true })));
     fetch('./data/app.json', { cache: 'no-cache' }).then((r) => r.json()).then((d: AppData) => {
       startAnalytics(d.analytics?.goatcounter);
+      first = d;
       setData(d);
-      if (!d.older) return;
-      // The newest classes are on screen; the rest of the archive follows. Three tries, then carry on with what there is.
-      const rest = (tries: number): Promise<void> => fetch('./data/older.json', { cache: 'no-cache' }).then((r) => r.json())
-        .then((o: { classes: ClassItem[]; docs: AppData['docs'] }) => setData({ ...d, classes: [...d.classes, ...o.classes].sort((a, b) => b.date.localeCompare(a.date)), docs: o.docs, older: 0 }))
-        .catch(() => (tries > 1 ? new Promise<void>((ok) => setTimeout(ok, 4000)).then(() => rest(tries - 1)) : setData({ ...d, older: 0 })));
-      rest(3);
+      if (d.older) rest(d, 3);
     }).catch(() => setFailed(true));
+    const again = () => { if (first?.older) { setData(first); rest(first, 2); } };
+    addEventListener('kol:older', again);
+    return () => removeEventListener('kol:older', again);
   }, []);
   if (failed) return <div className="state"><h1>Can’t load classes right now</h1><p>Check your connection and try again.</p><button className="btn" onClick={() => location.reload()}>Try again</button></div>;
   // Someone arriving at one particular class (a shared link, or the class they were in the middle of) waits the extra

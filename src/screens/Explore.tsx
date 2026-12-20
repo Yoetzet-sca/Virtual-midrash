@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import type { AppData, ClassItem, SearchEntry, Teacher } from '../types';
 import { Avatar, ClassRow, DocRow } from '../ui';
 import { ISearch } from '../icons';
@@ -7,6 +7,7 @@ import { findClasses, perashaNow } from '../util';
 import { ask, prepare, type Answer } from '../ask';
 import { usePlayer } from '../player';
 import { IPlay } from '../icons';
+import { NoneFound, SkeletonRows, Trouble, retryOlder } from '../states';
 
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
@@ -36,12 +37,18 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   const slow = useDeferredValue(needle);
   // The AI search index is only fetched once someone starts typing.
   const [index, setIndex] = useState<SearchEntry[] | null>(null);
+  const [indexFailed, setIndexFailed] = useState(false);
+  const [tries, setTries] = useState(0);
+  const typing = !!needle;
   useEffect(() => {
-    if (!needle || index) return;
+    if (!typing || index || indexFailed) return;
     let live = true;
-    fetch('./data/search.json').then((r) => (r.ok ? r.json() : [])).then((j) => live && setIndex(Array.isArray(j) ? j : [])).catch(() => live && setIndex([]));
+    fetch('./data/search.json').then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+      .then((j) => live && setIndex(Array.isArray(j) ? j : []))
+      .catch(() => live && setIndexFailed(true));
     return () => { live = false; };
-  }, [needle, index]);
+  }, [typing, index, indexFailed, tries]);
+  const box = useRef<HTMLInputElement>(null);
   const bySid = useMemo(() => new Map(data.classes.map((c) => [c.sid, c])), [data]);
   const ready = useMemo(() => prepare((index || []).filter((e) => bySid.has(e.i)), (sid) => bySid.get(sid)?.title || ''), [index, bySid]);
   const answers = useMemo(() => (slow.length >= 3 ? ask(slow, ready) : []), [slow, ready]);
@@ -51,6 +58,10 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   const found = allFound.filter((c) => !answered.has(c.sid || '')).slice(0, 60);
   const foundDocs = useMemo(() => (slow ? (data.docs || []).filter((d) => matches(slow, d.title + ' ' + (teacher(d.teacherId)?.name || ''))).slice(0, 12) : []), [data, slow]);
   const foundTeachers = useMemo(() => (slow ? data.teachers.filter((t) => matches(slow, t.name)) : []), [data, slow]);
+  // Three states, never two at once. Still looking: the results are a beat behind the typing, the index of what was
+  // said in each class is on its way, or the older classes are. Nothing found: only once all of that has finished.
+  const total = found.length + foundTeachers.length + answers.length + foundDocs.length;
+  const looking = slow !== needle || (!index && !indexFailed) || !!data.older;
   // This week's shortcuts
   const now = new Date();
   const todayKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
@@ -67,7 +78,8 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
     <div className="page">
       <div className="head"><h1>Explore</h1><span className="grow" /><a className="chip outline" href="#/saved">Your classes</a><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
       <label className="search"><ISearch size={20} /><span className="sr">Search</span>
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search or ask a question" />
+        <input ref={box} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search or ask a question" />
+        {q && <button type="button" className="search-x" onClick={() => { setQ(''); box.current?.focus(); }} aria-label="Clear search">×</button>}
       </label>
       {needle ? (
         <>
@@ -80,9 +92,17 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
           </>}
           <div className="rows">{found.map((c) => <ClassRow key={c.id} c={c} teacher={teacher(c.teacherId)} />)}</div>
           {foundDocs.length > 0 && <><div className="label">TO READ</div><div className="rows">{foundDocs.map((d) => <DocRow key={d.id} d={d} teacher={teacher(d.teacherId)} />)}</div></>}
-          {found.length + foundTeachers.length + answers.length + foundDocs.length === 0 && !data.older && <p className="muted">No classes found for “{q}” yet.</p>}
-          {!!data.older && <p className="muted small">Still loading older classes — more may turn up in a moment.</p>}
-          <button className="chip" onClick={() => setQ('')}>Clear search</button>
+          {looking && <>
+            {total > 0 && <p className="muted small">Still looking through {data.older ? 'older classes' : 'what was said in each class'}…</p>}
+            <SkeletonRows n={total > 0 ? 2 : 5} label={`Searching for ${needle}`} />
+          </>}
+          {indexFailed && <Trouble text={total > 0 ? 'Could not search inside the classes, so these are matches by title only.' : 'Could not search inside the classes just now.'} onRetry={() => { setIndexFailed(false); setTries(tries + 1); }} />}
+          {data.olderFailed && <Trouble text={total > 0 ? 'The older classes did not load, so some results may be missing.' : 'The older classes did not load, so this search could not finish.'} onRetry={retryOlder} />}
+          {!looking && total === 0 && !data.olderFailed && (
+            <NoneFound query={needle} onClear={() => { setQ(''); box.current?.focus(); }} onEdit={() => { box.current?.focus(); box.current?.select(); }}>
+              {shortcuts.length > 0 && <div className="chips wrap center">{shortcuts.map((s) => <button key={s.label} className="chip outline" onClick={s.go}>{s.value}</button>)}</div>}
+            </NoneFound>
+          )}
         </>
       ) : (
         <>
