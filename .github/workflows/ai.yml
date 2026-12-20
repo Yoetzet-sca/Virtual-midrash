@@ -10,7 +10,7 @@ on:
     inputs:
       max_classes:
         description: How many classes to do in this run
-        default: '20'
+        default: '40'
   push:
     branches: [main]
     paths: ['.github/ai-run']
@@ -60,7 +60,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          AI_MAX_CLASSES: ${{ inputs.max_classes || vars.AI_MAX_CLASSES || '20' }}
+          AI_MAX_CLASSES: ${{ inputs.max_classes || vars.AI_MAX_CLASSES || '40' }}
           # 0 = no cap: work through the whole library, a couple of hours of audio per hourly run.
           AI_TOTAL_CAP: ${{ vars.AI_TOTAL_CAP || '0' }}
       - name: Save the summaries
