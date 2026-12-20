@@ -1,0 +1,58 @@
+name: AI cost test
+# Run by hand. Saves nothing: summarizes the same classes twice, the usual way and a cheaper way, and prints both with
+# the tokens each used, so the two can be compared before anything is switched.
+on:
+  workflow_dispatch:
+    inputs:
+      classes:
+        description: How many classes
+        default: '20'
+      thinking:
+        description: Writer thinking level for the cheaper pass (low, medium, high)
+        default: 'low'
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Install ffmpeg
+        run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq || true; sudo apt-get install -y -qq ffmpeg)
+      - name: Read the class list
+        run: npm run data
+        env:
+          COMMUNITY_CODE: ${{ secrets.COMMUNITY_CODE }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          SHEET_TEACHERS_URL: ${{ secrets.SHEET_TEACHERS_URL }}
+          SHEET_OVERRIDES_URL: ${{ secrets.SHEET_OVERRIDES_URL }}
+          SHEET_RESOURCES_URL: ${{ secrets.SHEET_RESOURCES_URL }}
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+      - name: Pass A — the usual way
+        run: node scripts/ai.mjs
+        env:
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_MAX_CLASSES: ${{ inputs.classes }}
+          AI_MAX_VIDEOS: '0'
+          AI_PARALLEL: '4'
+          AI_DRY: '1'
+      - name: Pass B — the cheaper way, with the usual checker as referee
+        run: node scripts/ai.mjs
+        env:
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AI_MAX_CLASSES: ${{ inputs.classes }}
+          AI_MAX_VIDEOS: '0'
+          AI_PARALLEL: '4'
+          AI_DRY: '1'
+          AI_WRITE_THINKING: ${{ inputs.thinking }}
+          AI_CHECK_LITE: '1'
+          AI_REFEREE: '1'

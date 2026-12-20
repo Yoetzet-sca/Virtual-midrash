@@ -29,6 +29,12 @@ const GROQ = process.env.GROQ_API_KEY, GEMINI = process.env.GEMINI_API_KEY, DEEP
 // Both run the same Whisper model, so the transcripts are the same kind either way.
 const FAST = !!DEEPINFRA;
 const MAX_CLASSES = Number(process.env.AI_MAX_CLASSES || 20);
+// Trying out a cheaper way of working (see .github/workflows/ai-test.yml). AI_WRITE_THINKING: how much the writer "thinks"
+// before answering (low, medium, high). AI_CHECK_LITE=1: the meaning check goes to a Lite model. AI_DRY=1: nothing is
+// saved. AI_REFEREE=1: every finished summary is also judged by the usual full-strength checker, for comparison.
+const WRITE_THINKING = process.env.AI_WRITE_THINKING || '', CHECK_LITE = process.env.AI_CHECK_LITE === '1', DRY = process.env.AI_DRY === '1', REFEREE = process.env.AI_REFEREE === '1';
+const used = {}; // tokens by role and model
+const tally = (role, model, u = {}) => { const k = `${role} · ${model}`; const t = used[k] || (used[k] = { calls: 0, input: 0, output: 0, thinking: 0 }); t.calls++; t.input += u.promptTokenCount || 0; t.output += u.candidatesTokenCount || 0; t.thinking += u.thoughtsTokenCount || 0; };
 const MAX_MINUTES = Number(process.env.AI_MAX_MINUTES || (FAST ? 6000 : 600));
 const ONLY_UNDER_MIN = Number(process.env.AI_ONLY_UNDER_MINUTES || 75);
 const TOTAL_CAP = Number(process.env.AI_TOTAL_CAP || 0); // stop once this many classes have summaries in all (0 = no cap)
@@ -182,25 +188,28 @@ async function summarize(c, tx) {
   return best;
 }
 
-async function checkMeaning(c, tx, ai) {
+async function checkMeaning(c, tx, ai, { referee = false } = {}) {
   const transcript = (tx.segments?.length ? timedTranscript(tx.segments) : tx.text).slice(0, 140000);
-  return gemini([{ text: checkPrompt({ title: c.title, transcript, summary: ai.summary, parts: ai.chapters.map((x) => x.title) }) }], (text) => parseCheck(text), { notFirst: ai.model });
+  return gemini([{ text: checkPrompt({ title: c.title, transcript, summary: ai.summary, parts: ai.chapters.map((x) => x.title) }) }], (text) => parseCheck(text), { notFirst: ai.model, lite: CHECK_LITE && !referee, role: referee ? 'referee' : 'check' });
 }
 
 // One request to Gemini, trying its models in turn. `accept` turns the reply into the result, or throws to try the next model.
-async function gemini(parts, accept, { json = true, seconds = 90, extra = {}, notFirst = '' } = {}) {
-  const body = { contents: [{ role: 'user', parts }], generationConfig: { temperature: 0.2, ...(json ? { responseMimeType: 'application/json' } : {}), ...extra } };
+async function gemini(parts, accept, { json = true, seconds = 90, extra = {}, notFirst = '', lite = false, think = '', role = 'other' } = {}) {
+  const body = { contents: [{ role: 'user', parts }], generationConfig: { temperature: 0.2, ...(json ? { responseMimeType: 'application/json' } : {}), ...(think ? { thinkingConfig: { thinkingLevel: think } } : {}), ...extra } };
   let last = 'no model available';
   const order = [...(await geminiModels())];
   if (notFirst && order.length > 1 && order[0] === notFirst) order.push(order.shift()); // a checker should not be the writer when another model is on hand
+  if (lite) order.sort((a, b) => /lite/.test(b) - /lite/.test(a)); // the Lite models first, newest first
   for (const model of order) {
     let r;
     try {
       r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'x-goog-api-key': GEMINI, 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(seconds * 1000) });
     } catch (e) { last = `${model}: no answer in ${seconds} seconds`; console.log(`  (${last}; trying the next model)`); drop(model); continue; }
     if (r.ok) {
-      const text = (await r.json()).candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
-      try { const out = accept(text, model); if (models) models = [model, ...models.filter((m) => m !== model)]; /* ask the one that answered first next time */ return out; } catch (e) { last = `${model}: ${e.message}`; console.log(`  (${last})`); continue; }
+      const j = await r.json();
+      tally(role, model, j.usageMetadata);
+      const text = j.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
+      try { const out = accept(text, model); if (models && !lite) models = [model, ...models.filter((m) => m !== model)]; /* ask the one that answered first next time */ return out; } catch (e) { last = `${model}: ${e.message}`; console.log(`  (${last})`); continue; }
     }
     last = `${model} ${r.status}: ${(await r.text()).replace(/\s+/g, ' ').slice(0, 160)}`;
     console.log(`  (${last})`);
@@ -216,7 +225,7 @@ async function askGemini(c, tx, { redo = '', fix = [] } = {}) {
   const transcript = tx.segments?.length ? timedTranscript(tx.segments) : tx.text;
   const secs = lengthOf(c, tx);
   const prompt = summaryPrompt({ title: c.title, teacher: speakerOf(c, tx), minutes: Math.round(secs / 60), transcript: transcript.slice(0, 140000), redo, fix });
-  return gemini([{ text: prompt }], (text, model) => ({ ...parseModelJson(text, secs || Infinity), model }));
+  return gemini([{ text: prompt }], (text, model) => ({ ...parseModelJson(text, secs || Infinity), model }), { think: WRITE_THINKING, role: 'write' });
 }
 
 // A YouTube video has no audio file to send for transcription. Gemini is given the public link and writes the transcript
@@ -259,13 +268,15 @@ async function work() {
         if (tx && (tooShort(c, tx) || (tx.by === 'deepinfra' && tx.v !== 2))) { await rm(txFile(c), { force: true }); tx = null; } // a cut-short one from before: do it again
         if (!tx) { tx = await transcribe(c); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); minutes += mins; }
         const ai = await summarize(c, tx);
-        await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `${FAST ? "deepinfra" : "groq"} whisper + ${ai.model}` }, null, 1));
+        if (REFEREE) { try { const ref = await checkMeaning(c, tx, ai, { referee: true }); ai.referee = ref.claims.length ? 'FAILED — ' + ref.claims.join(' / ') : 'passed'; } catch (e) { ai.referee = 'could not run: ' + e.message; } }
+        if (!DRY) await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `${FAST ? "deepinfra" : "groq"} whisper + ${ai.model}` }, null, 1));
         done++;
         console.log(`\n✓ ${teacherName(c.teacherId)} — ${c.title} (${mins} min, ${tx.text.split(/\s+/).length} words${tx.sentMb ? ', sent ' + tx.sentMb + ' MB' : ''}, ${ai.model}${ai.quality === 'poor' ? ', marked POOR' : ''})`);
         console.log(`  Summary: ${ai.summary}`);
         console.log(`  Subjects: ${ai.subjects.join('; ')}`);
         console.log(`  Questions: ${ai.questions.join(' | ')}`);
         console.log(`  Meaning check: ${ai.claims.length ? 'FAILED, summary will not be shown — ' + ai.claims.join(' / ') : 'passed'}`);
+        if (ai.referee) console.log(`  Referee (full-strength check of the same summary): ${ai.referee}`);
         console.log(`  Words not found in the transcript: ${ai.unsupported.length ? ai.unsupported.join(', ') : 'none'}`);
         console.log(`  Topic: ${ai.topic || 'none'} (title rules said: ${c.topic || 'none'})`);
         console.log(`  Parts: ${ai.chapters.map((x) => `${Math.floor(x.at / 60)}:${String(x.at % 60).padStart(2, '0')} ${x.title}`).join(' | ')}`);
@@ -314,5 +325,6 @@ for (const c of stoppedByGemini ? [] : videos) {
   }
 }
 await rm(new URL('.ai-tmp/', root), { recursive: true, force: true });
+if (Object.keys(used).length) { console.log('\nGemini tokens this run (role · model: calls, input, output, of which thinking):'); for (const [k, t] of Object.entries(used).sort()) console.log(`  TOKENS ${k}: ${t.calls} calls, ${t.input} in, ${t.output + t.thinking} out, ${t.thinking} thinking`); }
 if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `waiting=${todo.length - done}\nfast=${FAST && done > 0 && !stoppedByGemini ? 1 : 0}\n`, { flag: 'a' });
 console.log(`\nDone this run: ${done} classes (${minutes} minutes transcribed) and ${videosDone} videos. Still waiting: ${todo.length - done} classes, ${videos.length - videosDone} videos.`);
