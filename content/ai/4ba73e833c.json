@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "id": "old:5110",
+ "title": "Pirkei Abot Series (class 21)",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Free Will and Repeated Action",
+   "about": "Hashem watching, free will, and daily charity"
+  },
+  {
+   "at": 109,
+   "title": "Store Parable and Collateral",
+   "about": "Store owner credit parable and accountability to Hashem"
+  },
+  {
+   "at": 238,
+   "title": "Torah, Wisdom, and Action",
+   "about": "Derech Eres, fear of Hashem, and tree parable"
+  },
+  {
+   "at": 363,
+   "title": "Essential Halakhot",
+   "about": "Kinnim, Niddah, and mathematical calculations"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "shape",
+  "person",
+  "relationship",
+  "mentions",
+  "fundamental",
+  "kinnim",
+  "essential",
+  "compared",
+  "mathematical",
+  "calculations"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses statements from Masekhet Abot regarding free will, charity, and character traits, explaining how repeated actions shape a person. He reviews the relationship between Torah study, fear of Hashem, sustenance, and good deeds, using the parable of a tree's roots and branches. Finally, he mentions how fundamental Halakha topics like Kinnim and Niddah are essential compared to subjects like mathematical calculations.",
+ "subjects": [
+  "Masekhet Abot",
+  "Free will and Hashem",
+  "Charity and character traits",
+  "Parable of credit at a store",
+  "Torah and Derech Eres",
+  "Torah study and fear of Hashem",
+  "Kemah and Torah",
+  "Parable of tree roots and branches",
+  "Laws of Kinnim and Niddah"
+ ],
+ "questions": [
+  "Why is giving small amounts of charity daily better than one big amount?",
+  "What is the parable of the store owner credit?",
+  "How do tree roots and branches illustrate wisdom versus action?",
+  "How do Torah study, fear of Hashem, and sustenance relate to each other?"
+ ],
+ "quality": "good",
+ "terms": "torah youre therefore need theres understand hashem hes saw action day even judge mishnah amount apply branches cant charity derech different doesnt dont erez give given good make somebody take though times whats wind without yourself acquire actions azad back bin bird character chokhmah come comes daat difficult famous free god gufayhal hen imen kemach lastly life maaseh meaning meant mitzvah nida open payment remain roots sense similar statement store study stuff sure sustenance system thank thats thousand tree tula whatever wheat wisdom wont yimen yira aakivach abam abbam able abstract abundance according akhut allah allow almost alternatively amounts applied avot azia beginning biakiva big bil bina birds bnai bomb break brings calendar call chaisad change collateral complement complementing complicated constantly continuation continue continues cost create credit daily days deed deeper depending didnt dollar dollars done due earlier effect end ends everythings explains explanation fear fearful figure figuring filova finishing firm forth fourth gematia gets giving greater greatest guarantee hakollah halakho hamim happening harshly hayswam imin important increase increasing influence interact interaction interesting jenaizad jewish kadosh kaspatua kinin kitsin knows kulli lahukhba last laws learning look looks lunar maasih made making mathematics matriot may meanings means might mishrayid mom morning multiple nabi needs net next nice offered omed opposite ourselves overturn owner pad paddock parable parables parperaullah part parts pay pedaot people perhaps picture pirkei pita positive price problem process purpose putting quantity rabbah rather reality realize repeated rov running sathashem seem seems seen show simple small solar sometimes spoke spread starting statements step stores strong studying summing taking talk talking talks theyre third tickle time together train trait traits trap try trying types ufidhainida ufitechei ultimately understood upon use watching ways weve whereas within words working world written yad youll yudzayin",
+ "words": 1116,
+ "language": "en",
+ "made": "2026-12-20",
+ "by": "groq whisper + gemini-3.6-flash"
+}
