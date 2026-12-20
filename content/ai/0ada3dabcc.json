@@ -1,0 +1,49 @@
+{
+ "v": 6,
+ "id": "sp:276rS23Hn1tdJeDSMHhp9a",
+ "title": "Erubin Perek 8 Mishna 6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 19,
+   "title": "Placement of the board",
+   "about": "Board positioned across two different spots"
+  },
+  {
+   "at": 100,
+   "title": "Visibility requirements",
+   "about": "Proportion of board above and below water"
+  }
+ ],
+ "unsupported": [
+  "placement",
+  "relation",
+  "areas",
+  "amount",
+  "level",
+  "change",
+  "status",
+  "visibility",
+  "requirements"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ikey Tawil discusses the placement of a board in relation to different areas. He explains that the amount of the board visible above or below the water level does not change the status of the board.",
+ "subjects": [
+  "Erubim",
+  "Mishna",
+  "Placement of a board",
+  "Tephah",
+  "Visibility of objects",
+  "Halakha"
+ ],
+ "questions": [
+  "Does it matter how much of the board is visible above the water?",
+  "How does the placement of the board affect its status in the Mishna?"
+ ],
+ "quality": "good",
+ "terms": "half nine another board difference doesnt long look make means meh page picture show spot tephah visible water zah zuh",
+ "words": 71,
+ "language": "en",
+ "made": "2026-12-20",
+ "by": "groq whisper + gemini-3.1-flash-lite"
+}

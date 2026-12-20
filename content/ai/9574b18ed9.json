@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "id": "richard-hidary:fec739d3-c762-4d8d-a268-2d3af40f6af6",
+ "title": "Temurah 11 - Vital Organs",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 535,
+   "title": "Unblemished animals and fetuses",
+   "about": "Barapada opinion on unblemished animals"
+  },
+  {
+   "at": 895,
+   "title": "Sanctification of limbs",
+   "about": "Whether holiness spreads to the whole animal"
+  },
+  {
+   "at": 1132,
+   "title": "Vital organs and spreading holiness",
+   "about": "Ravah on heart and head sanctification"
+  },
+  {
+   "at": 2008,
+   "title": "Shearing consecrated animals",
+   "about": "Concerns about shearing and public perception"
+  },
+  {
+   "at": 2068,
+   "title": "Shehita of a fetus",
+   "about": "Performing Shehita on a pregnant animal"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "rules",
+  "sanctification",
+  "conditions",
+  "extends",
+  "holiness"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary discusses the Masekhet Temurah and the rules regarding the sanctification of animals and their limbs. He examines the conditions under which a vow to sanctify a part of an animal extends to the entire animal, specifically focusing on vital organs.",
+ "subjects": [
+  "Masekhet Temurah",
+  "Kedushat Haguf",
+  "Ola",
+  "Shehita",
+  "Bet HaMikdash",
+  "Vital organs",
+  "Fetus",
+  "Vows"
+ ],
+ "questions": [
+  "Does the sanctification of a limb extend to the whole animal?",
+  "What happens if a person sanctifies a vital organ like the heart or head?",
+  "Is it permitted to perform Shehita on a fetus inside the Bet HaMikdash?",
+  "Does shearing a consecrated animal create confusion regarding the law?"
+ ],
+ "quality": "good",
+ "terms": "animal limb spread fetus whole holy aheh therefore becomes dead head make part ravah shear shearing unblemished whats agree case courtyard hashem heart inside kodesh law mimenu ola opinion temple violate weaken without amaleh anytime automatically away barap barapada barapadas become big born bring brought challenge confused consecrated didnt effect either entire even excluded far first fit fulfilled gives heres immediately issue karina kedushataguh killing kolba life makes means missing mother necessary need next outside pasuk pasukah pregnant problem question rav rebi redefine revi sacrificial sanctified second seems separates shahitah shehita shih shulman slaughter someone specifically theres throughout took totally vehevum vow words yieh yih yoh yudah",
+ "words": 553,
+ "language": "en",
+ "made": "2026-12-20",
+ "by": "groq whisper + gemini-3.1-flash-lite"
+}

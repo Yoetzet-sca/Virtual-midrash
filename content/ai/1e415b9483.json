@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "id": "richard-tobias:a59ba9ab-43db-4eed-abfa-9cc6cdc7f796",
+ "title": "Perashat Nisabim Episode 2 - Painfully Stubborn",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 15,
+   "title": "Introduction to Sefer Debarim",
+   "about": "Opening remarks regarding Sefer Debarim"
+  },
+  {
+   "at": 150,
+   "title": "The Nature of Stubbornness",
+   "about": "Discussing the behavior of being difficult and stubborn"
+  },
+  {
+   "at": 228,
+   "title": "Consequences and Reality",
+   "about": "The results of following or ignoring rules"
+  },
+  {
+   "at": 328,
+   "title": "The Need for Change",
+   "about": "The mentality of refusing to improve and the need for change"
+  }
+ ],
+ "unsupported": [
+  "concept",
+  "presented",
+  "refusing",
+  "acknowledge",
+  "importance",
+  "nature",
+  "need"
+ ],
+ "claims": [
+  "as presented in Sefer Debarim - The transcript mentions Sefer Dvarim, but does not present the concept of stubbornness as originating from or being a teaching of the book itself."
+ ],
+ "summary": "This class explores the concept of stubbornness as presented in Sefer Debarim. It examines the consequences of refusing to acknowledge reality and the importance of being open to change and improvement.",
+ "subjects": [
+  "Sefer Debarim",
+  "Stubbornness",
+  "Consequences of actions",
+  "Personal improvement",
+  "Relationship with Hashem"
+ ],
+ "questions": [
+  "What are the consequences of being stubborn?",
+  "Why is it important to be open to change?",
+  "How does stubbornness affect one's relationship with Hashem?"
+ ],
+ "quality": "poor",
+ "terms": "look stubborn sefer shem became consequences buh cant difficult follow good happen place rules theres time whats willing actions adjustment aqqqah captures change chased com dont dvarim essence eyes fact finally hashem hes improvement instead jewish led life loosely mentality negative open pasukh people person phrase positive possible realities reveling saying sent somebody someone sqa strange thats thinks towards translated work youre zah",
+ "words": 258,
+ "language": "en",
+ "made": "2026-12-20",
+ "by": "groq whisper + gemini-3.1-flash-lite"
+}
