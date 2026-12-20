@@ -5,7 +5,7 @@ const api = async (path) => { const r = await fetch(`https://www.googleapis.com/
 const plain = (s) => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim();
 const secs = (iso) => { const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(iso || '') || []; return (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0); };
 const found = JSON.parse(await readFile(new URL('../content/spotify-found.json', import.meta.url), 'utf8'));
-const jobs = [['10st5R8iS5hnenl1jETNMZ', ['RabbiDweck', 'RabbiJosephDweck']], ['6opB4EacuhjYvvlGH82eO2', ['vehagita']]];
+const jobs = [['10st5R8iS5hnenl1jETNMZ', ['RabbiDweck']], ['4K5FOrrlOXRepm29ENnj1S', ['RabbiDweck']]];
 for (const [sid, handles] of jobs) {
   const show = found[sid];
   console.log(`\n=== ${show.name.trim()} (${show.episodes.length} on Spotify)`);
@@ -34,7 +34,14 @@ for (const [sid, handles] of jobs) {
       }
       console.log(`    matched by title: ${byTitle} · by length only: ${byLength} · not found: ${miss.length}`);
       pairs.forEach((p) => console.log('    ' + p));
-      if (miss.length) console.log('    not found, e.g.: ' + miss.slice(0, 6).join(' | '));
+      // Exact-title misses, each with the nearest video (same length to 1%, or most shared words)
+      for (const e of show.episodes) {
+        const t = plain(e.title); if (vids.some((v) => plain(v.title) === t)) continue;
+        const words = t.split(' ').filter((w) => w.length > 2);
+        const best = vids.map((v) => { const vt = new Set(plain(v.title).split(' ')); return [words.filter((w) => vt.has(w)).length / Math.max(1, words.length), v]; }).sort((x, y) => y[0] - x[0])[0];
+        const len = vids.find((v) => e.durationSec > 0 && Math.abs(v.sec - e.durationSec) <= Math.max(3, e.durationSec * 0.01) && Math.abs(Date.parse(v.date) - Date.parse(e.date)) < 6 * 86400e3);
+        console.log(`    X "${e.title.slice(0, 60)}" ${e.date.slice(0, 10)} ${e.durationSec}s  ~ ${best ? `${best[0].toFixed(2)} "${best[1].title.slice(0, 55)}" ${best[1].date.slice(0, 10)} ${best[1].sec}s` : '-'}${len ? `  | same length+week: "${len.title.slice(0, 40)}"` : ''}`);
+      }
       console.log('    newest videos: ' + vids.slice(0, 5).map((v) => `"${v.title.slice(0, 40)}" ${v.sec}s`).join(' | '));
     } catch (e) { console.log(`  @${h}: ${e.message}`); }
   }
