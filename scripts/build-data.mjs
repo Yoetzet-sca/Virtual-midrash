@@ -379,9 +379,13 @@ const docs = [];
         const near = (h, by) => e.durationSec > 0 && h.sec > 0 && Math.abs(h.sec - e.durationSec) <= by;
         const words = new Set(title.split(' ').filter((w) => w.length > 1));
         const alike = (h) => { const hw = h.title.split(' ').filter((w) => w.length > 1); const both = hw.filter((w) => words.has(w)).length; return both >= 2 && both / Math.max(1, Math.min(hw.length, words.size)) >= 0.5; };
+        const sameWords = (h) => { const hw = [...new Set(h.title.split(' ').filter((w) => w.length > 1))]; const small = hw.length <= words.size ? hw : [...words]; const big = hw.length <= words.size ? words : new Set(hw); return small.length >= 3 && small.every((w) => big.has(w)); };
         const twin = have.find((h) => (title.length > 5 && h.title === title && (near(h, Math.max(3, e.durationSec * 0.01)) || Math.abs(h.day - d) <= 3))
           || (!h.spotify && near(h, Math.max(3, e.durationSec * 0.01)) && Math.abs(h.day - d) <= 4 && alike(h))
-          || (!h.spotify && e.durationSec >= 300 && near(h, 2) && Math.abs(h.day - d) <= 3));
+          || (!h.spotify && e.durationSec >= 300 && near(h, 2) && Math.abs(h.day - d) <= 3)
+          // (4) Put up again later under a rearranged title ("Yitro 2026 - Sinai…" / "Sinai… | Yitro 2026"): a class of
+          // five minutes or more, within 1% in length, where every word of the shorter title is in the longer one.
+          || (!h.spotify && e.durationSec >= 300 && near(h, Math.max(3, e.durationSec * 0.01)) && sameWords(h)));
         const dup = !!twin;
         if (twin && same < 2) pairs.push(`"${e.title.slice(0, 44)}" = "${twin.raw.slice(0, 44)}"`);
         if (dup) { same++; continue; }
