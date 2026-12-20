@@ -283,7 +283,11 @@ async function work() {
 await Promise.all(Array.from({ length: PARALLEL }, work));
 // ---- Videos (YouTube channels marked "aiSummaries" in content/settings.json) --------------------
 const MAX_VIDEOS = Number(process.env.AI_MAX_VIDEOS || 3);
-const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c));
+// Videos with next to no speech (a montage, a recap with music) cannot be summarized. They are noted once and left
+// alone, instead of being sent to every model again on every run.
+const noneFile = new URL('content/ai-none.json', root);
+const none = existsSync(noneFile) ? JSON.parse(await readFile(noneFile, 'utf8')) : {};
+const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c) && !none[c.id]);
 let videosDone = 0;
 if (videos.length && !stoppedByGemini) console.log(`\n${videos.length} videos waiting; this run will try up to ${MAX_VIDEOS}.`);
 for (const c of stoppedByGemini ? [] : videos) {
@@ -306,6 +310,7 @@ for (const c of stoppedByGemini ? [] : videos) {
   } catch (e) {
     console.log(`\n! VIDEO ${c.title}: ${e.message}`);
     if (e instanceof SlowDown) break;
+    if (/transcript came back too short/.test(e.message)) { none[c.id] = { title: c.title, why: 'almost no speech', noted: new Date().toISOString().slice(0, 10) }; await writeFile(noneFile, JSON.stringify(none, null, 1) + '\n'); }
   }
 }
 await rm(new URL('.ai-tmp/', root), { recursive: true, force: true });
