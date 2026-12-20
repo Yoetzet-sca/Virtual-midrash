@@ -78,8 +78,10 @@ export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teac
     return () => clearTimeout(timer);
   }, [asked, playing]);
   useEffect(() => { if (playing) setUnlocked(false); }, [playing]);
-  const length = dur || c.durationSec;
-  const preview = dur > 0 && c.durationSec > 120 && dur < Math.min(90, c.durationSec / 2);
+  const length = (dur > 0 ? dur : 0) || c.durationSec;
+  // Spotify plays about a minute to anyone not signed in to Spotify in this browser. When what it loaded is that short
+  // and the class is longer, say so plainly rather than let the class seem to end early.
+  const preview = dur > 0 && dur <= 95 && c.durationSec > dur + 20;
   const toggle = () => {
     const k = ctl.current;
     if (!k) return;
@@ -103,7 +105,7 @@ export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teac
         <button disabled={state !== 'ready'} onClick={() => seek(pos + 30)} aria-label="Forward 30 seconds">+30</button>
       </div>
       {unlocked && !playing && <p className="spot-note" role="status">Press play once on Spotify’s player below. After that these buttons work.</p>}
-      {preview && <Trouble text="Spotify is only playing a preview of this class here." href={c.link} where="Spotify" />}
+      {preview && <Trouble text={`Spotify plays only the first ${Math.round(dur)} seconds here unless you are signed in to Spotify in this browser.`} href={c.link} where="Spotify" />}
       {state === 'failed' && <Trouble text="Spotify’s player is not loading." onRetry={() => setN(n + 1)} href={c.link} where="Spotify" />}
       {/* Spotify's player: visible, so it is clear where the class comes from, but not pressable unless it has to be. */}
       <div className={'spot-frame' + (unlocked ? ' open' : '')} aria-hidden={unlocked ? undefined : true}><div ref={holder} /></div>
