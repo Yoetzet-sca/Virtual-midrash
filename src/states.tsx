@@ -1,6 +1,7 @@
 // The in-between states every screen shares: still loading, nothing found, something failed. And the frames for
 // classes that play in someone else's player (YouTube, Instagram, Spotify), which each need their own loading and
 // "this isn't playing" states because the app cannot see inside those players.
+import { openShare } from './share';
 import { useEffect, useRef, useState } from 'react';
 import type { ClassItem, Teacher } from './types';
 import { Avatar } from './ui';
@@ -194,7 +195,7 @@ export function KolActs({ c, t, className = '', children }: { c: ClassItem; t?: 
     <div className={'kol-acts ' + className} role="group" aria-label="In Kol SCA">
       <button className={liked ? 'hot' : ''} aria-pressed={liked} onClick={() => { if (!liked) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3); setPrefs({ liked: toggleIn(prefs.liked, c.id) }); }}><IHeart size={20} fill={liked ? 'currentColor' : 'none'} /><span>{liked ? 'Liked on Kol SCA' : 'Like on Kol SCA'}</span></button>
       <button className={saved ? 'on' : ''} aria-pressed={saved} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={20} fill={saved ? 'currentColor' : 'none'} /><span>{saved ? 'Saved to Kol SCA' : 'Save to Kol SCA'}</span></button>
-      <button onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') { setNote('Link copied'); setTimeout(() => setNote(''), 2200); } }}><IShare size={20} /><span>{note || 'Share class'}</span></button>
+      <button onClick={() => openShare(c)}><IShare size={20} /><span>{note || 'Share class'}</span></button>
       <button className={heard ? 'done' : ''} aria-pressed={heard} onClick={() => markHeard(c.id, !heard)}><b aria-hidden="true">✓</b><span>{heard ? `${word[0].toUpperCase() + word.slice(1)} · clear` : `Mark as ${word}`}</span></button>
       {children}
     </div>

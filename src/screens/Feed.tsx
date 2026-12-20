@@ -1,3 +1,4 @@
+import { openShare } from '../share';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AppData, ClassItem } from '../types';
 import { usePrefs, getPrefs, setPrefs, toggleIn, learn, markHeard } from '../store';
@@ -302,7 +303,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                   <ISave size={28} fill={prefs.saved.includes(c.id) ? 'currentColor' : 'none'} />{prefs.saved.includes(c.id) ? 'Saved' : 'Save'}
                 </button>
                 <button onClick={() => setAbout(c.id)} aria-label="About this class"><IInfo size={28} />About</button>
-                <button title="Share class" onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') say('Link copied'); }}>
+                <button title="Share class" onClick={() => openShare(c)}>
                   <IShare size={28} />Share
                 </button>
               </div>

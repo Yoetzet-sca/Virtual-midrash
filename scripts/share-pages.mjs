@@ -18,7 +18,9 @@ export function sharePage(c, teacher, siteUrl) {
   const short = c.summary && (c.summary.length > 180 ? c.summary.slice(0, 180).replace(/\s+\S*$/, '') + '…' : c.summary);
   const about = short ? `${short} — ${teacher?.name || 'Kol SCA'}` : by;
   const own = teacher?.photo?.startsWith('./') ? siteUrl + teacher.photo.slice(2) : teacher?.photo; // a link preview needs a full address
-  const image = c.image || own || siteUrl + 'brand/icon-512.png';
+  // The picture is the teacher's Kol SCA card when there is one (see share-cards.mjs), else the class's own picture.
+  const card = teacher && existsSync(new URL(`dist/cards/${teacher.id}.jpg`, root)) ? siteUrl + `cards/${teacher.id}.jpg` : '';
+  const image = card || c.image || own || siteUrl + 'brand/icon-512.png';
   const target = '../#/class/' + encodeURIComponent(c.id);
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
@@ -27,11 +29,11 @@ export function sharePage(c, teacher, siteUrl) {
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(about)}">
 <meta name="description" content="${esc(about)}">
-<meta property="og:image" content="${esc(image)}">
+<meta property="og:image" content="${esc(image)}">${card ? '\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">' : ''}
 <meta property="og:url" content="${esc(siteUrl + 'c/' + c.sid + '.html')}">
-<meta name="twitter:card" content="summary">
-<meta http-equiv="refresh" content="0; url=${esc(target)}">
-<script>location.replace(${JSON.stringify(target)})</script>
+<meta name="twitter:card" content="${card ? 'summary_large_image' : 'summary'}">
+<script>var t=parseInt(new URLSearchParams(location.search).get('t'));location.replace(${JSON.stringify(target)}+(t>0?'?t='+t:''))</script>
+<noscript><meta http-equiv="refresh" content="0; url=${esc(target)}"></noscript>
 </head><body style="background:#0b2540;color:#fff;font-family:sans-serif;padding:24px"><p>${esc(title)}</p><p><a style="color:#f26a2e" href="${esc(target)}">Open in Kol SCA</a></p></body></html>`;
 }
 

@@ -14,6 +14,17 @@ import { Welcome } from './screens/Welcome';
 import { Privacy } from './screens/Privacy';
 import { ICal, IHeart, IHome, ISaved, ISearch } from './icons';
 import { MiniPlayer, FullPlayer } from './playerui';
+import { ShareSheet } from './share';
+import { setBusy, startUpdates } from './update';
+import { savePosition } from './store';
+
+// Someone who arrives on a link to one class (from WhatsApp, say) goes straight to that class. The welcome, with its
+// topics and teachers to pick, waits for the next time they open the app.
+const cameForAClass = /^#\/class\//.test(location.hash);
+// A link can ask for a class to start part-way in ("…?t=760"): that is kept as the place to pick up from.
+const linked = /^#\/class\/([^?]+)\?t=(\d+)/.exec(location.hash);
+if (linked) { try { savePosition(decodeURIComponent(linked[1]), Number(linked[2])); } catch { /* a bad link: open the class from the start */ } history.replaceState(null, '', location.pathname + location.search + '#/class/' + linked[1]); }
+startUpdates();
 import { HomeList } from './screens/Home';
 import { newFromFollowed } from './util';
 import { go } from './ui';
@@ -48,7 +59,11 @@ function Shell({ data }: { data: AppData }) {
   const wide = useWide();
   // On a computer a class opens over the page you were on, so that page is remembered underneath it.
   const under = useRef<{ route: string; arg?: string } | null>(null);
-  if (!prefs.onboarded) {
+  const p = usePlayer();
+  useEffect(() => { setBusy(() => p.playing); }, [p.playing]);
+  const [offline, setOffline] = useState(!navigator.onLine);
+  useEffect(() => { const f = () => setOffline(!navigator.onLine); addEventListener('online', f); addEventListener('offline', f); return () => { removeEventListener('online', f); removeEventListener('offline', f); }; }, []);
+  if (!prefs.onboarded && !cameForAClass) {
     return <Welcome data={data} onDone={() => { setPrefs({ onboarded: true }); location.hash = '/'; }} />;
   }
   if (route !== 'class') under.current = { route, arg };
@@ -73,6 +88,8 @@ function Shell({ data }: { data: AppData }) {
         </main>
         <PlayerBar data={data} />
         {route === 'class' && <ClassPanel data={data} id={arg || ''} onClose={() => (under.current ? history.back() : go('/'))} />}
+        <ShareSheet data={data} />
+        {offline && <div className="offline" role="status">You’re offline. Classes will play again when you’re back online.</div>}
       </div>
     );
   }
@@ -94,6 +111,8 @@ function Shell({ data }: { data: AppData }) {
         {TABS.map((t) => <a key={t.id} href={'#/' + t.id} className={t.id === tab ? 'on' : ''} aria-current={t.id === tab ? 'page' : undefined}>{<t.icon />}{t.label}{t.id === 'saved' && fresh > 0 && <span className="nav-dot" aria-label={`${fresh} new from teachers you follow`}>{fresh > 9 ? '9+' : fresh}</span>}</a>)}
       </nav>
       {!isFeed && <FullPlayer data={data} />}
+      <ShareSheet data={data} />
+      {offline && <div className="offline" role="status">You’re offline. Classes will play again when you’re back online.</div>}
     </div>
   );
 }
@@ -134,7 +153,7 @@ export function App() {
     addEventListener('kol:older', again);
     return () => removeEventListener('kol:older', again);
   }, []);
-  if (failed) return <div className="state"><h1>Can’t load classes right now</h1><p>Check your connection and try again.</p><button className="btn" onClick={() => location.reload()}>Try again</button></div>;
+  if (failed) return <div className="state"><h1>{navigator.onLine ? 'Can’t load classes right now' : 'You’re offline'}</h1><p>{navigator.onLine ? 'Check your connection and try again.' : 'Kol SCA needs a connection to load and play classes. Reconnect and try again.'}</p><button className="btn" onClick={() => location.reload()}>Try again</button></div>;
   // Someone arriving at one particular class (a shared link, or the class they were in the middle of) waits the extra
   // moment for the archive when that class is in it, so the feed opens on the right card.
   const wanted = data?.older ? [(location.hash.match(/^#\/class\/(.+)/) || [])[1], Object.entries(getPrefs().positions).sort((a, b) => b[1][1] - a[1][1])[0]?.[0]].filter(Boolean).map((x) => { try { return decodeURIComponent(x as string); } catch { return x; } }) : [];

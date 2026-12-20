@@ -70,6 +70,8 @@ export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teac
   }, [seen, c.spotify, c.id, n]);
   // One thing plays at a time: starting this stops our own audio, and our own audio starting pauses this.
   useEffect(() => { if (playing) p.pause(); }, [playing]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Lets the rest of the app know something outside our own player is playing (an update waits for it to stop).
+  useEffect(() => { if (!playing) return; document.body.dataset.playing = '1'; return () => { document.body.dataset.playing = ''; }; }, [playing]);
   useEffect(() => { if (p.playing && playing) ctl.current?.pause(); }, [p.playing]); // eslint-disable-line react-hooks/exhaustive-deps
   // Our button was pressed and nothing started within three seconds: this browser wants the press to land on Spotify.
   useEffect(() => {
