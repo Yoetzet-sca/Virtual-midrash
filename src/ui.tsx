@@ -153,3 +153,10 @@ export function DocRow({ d, teacher }: { d: Doc; teacher?: Teacher }) {
     </a>
   );
 }
+
+// The build someone is running, small and out of the way: the first thing to ask for when something looks out of date.
+declare const __BUILD__: string;
+export function Version() {
+  const v = typeof __BUILD__ === 'string' ? __BUILD__ : '';
+  return v ? <p className="version">Kol SCA version {v}</p> : null;
+}

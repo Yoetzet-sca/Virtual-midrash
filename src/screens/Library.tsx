@@ -2,7 +2,7 @@ import type { AppData, ClassItem } from '../types';
 import { useEffect, useState } from 'react';
 import { usePrefs, setPrefs, toggleIn, savePosition, markHeard } from '../store';
 import { usePlayer } from '../player';
-import { Avatar, ClassRow } from '../ui';
+import { Avatar, ClassRow, Version } from '../ui';
 import { clock, newFromFollowed } from '../util';
 
 // Everything this person has set aside or is in the middle of. Stored on this phone only.
@@ -66,6 +66,7 @@ export function Library({ data }: { data: AppData }) {
             <div className="two" style={{ marginTop: 10 }}><button className="btn small" onClick={() => { setPrefs({ topics: [], following: [], hidden: [], liked: [], saved: [], positions: {}, learned: {}, onboarded: false }); setAsk(false); }}>Yes, reset</button><button className="btn small ghost" onClick={() => setAsk(false)}>Cancel</button></div></div>
         : <button className="textlink" onClick={() => setAsk(true)}>Reset everything</button>}
       <p className="muted small" style={{ marginTop: 18 }}><a href="#/privacy">Privacy &amp; terms</a></p>
+      <Version />
     </div>
   );
 }

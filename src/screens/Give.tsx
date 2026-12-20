@@ -22,11 +22,13 @@ function GiveLivelyForm({ url }: { url: string }) {
 
 const DAYS: Record<string, string> = { Sun: 'Sundays', Mon: 'Mondays', Tue: 'Tuesdays', Wed: 'Wednesdays', Thu: 'Thursdays', Fri: 'Fridays', Sat: 'Saturdays' };
 
-export function Give({ data }: { data: AppData }) {
-  const [kind, setKind] = useState<'donate' | 'sponsor' | 'pledge'>('donate');
+// `place` is what follows #/give/ in the address: "sponsor", "sponsor/<teacher id>" (from a teacher's page) or "pledge".
+export function Give({ data, place = '' }: { data: AppData; place?: string }) {
+  const [want, who] = place.split('/');
+  const [kind, setKind] = useState<'donate' | 'sponsor' | 'pledge'>(want === 'sponsor' || want === 'pledge' ? want : 'donate');
   const [showForm, setShowForm] = useState(false);
   // Sponsor a class
-  const [cls, setCls] = useState('');
+  const [cls, setCls] = useState(() => { const t = want === 'sponsor' && who ? data.teachers.find((x) => x.id === who) : undefined; return t && data.classes.some((c) => c.teacherId === t.id) ? `${t.name}’s recorded classes` : ''; });
   const [honor, setHonor] = useState<'memory' | 'honor'>('memory');
   const [honoree, setHonoree] = useState('');
   // Pledge
@@ -92,8 +94,8 @@ export function Give({ data }: { data: AppData }) {
         <div className="field"><label htmlFor="g-phone">Phone</label><input id="g-phone" type="tel" autoComplete="tel" value={phone} onChange={(e) => setPhone(e.target.value)} /></div>
         <div className="field"><label htmlFor="g-email">Email</label><input id="g-email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} /></div>
         {kind === 'sponsor'
-          ? <a className={'btn wide' + (hasContact ? '' : ' off')} aria-disabled={!hasContact} href={hasContact ? sponsorMail : undefined}>Send sponsorship request</a>
-          : <a className={'btn wide' + (hasContact && amount.trim() ? '' : ' off')} aria-disabled={!(hasContact && amount.trim())} href={hasContact && amount.trim() ? pledgeMail : undefined}>Send my pledge</a>}
+          ? <a className={'btn wide' + (hasContact ? '' : ' off')} aria-disabled={!hasContact} href={hasContact ? sponsorMail : undefined}>Prepare sponsorship email</a>
+          : <a className={'btn wide' + (hasContact && amount.trim() ? '' : ' off')} aria-disabled={!(hasContact && amount.trim())} href={hasContact && amount.trim() ? pledgeMail : undefined}>Prepare pledge email</a>}
         <p className="muted small center">{hasContact ? 'Opens an email to the SCA office with these details filled in. Press send to finish.' : 'Add your name, phone and email so the office can reach you.'}</p>
         {kind === 'sponsor' && (showForm
           ? <GiveLivelyForm url={data.links.giveLively} />

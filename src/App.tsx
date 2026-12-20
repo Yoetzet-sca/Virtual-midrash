@@ -17,14 +17,15 @@ import { ICal, IHeart, IHome, ISaved, ISearch } from './icons';
 import { MiniPlayer, FullPlayer } from './playerui';
 import { ShareSheet } from './share';
 import { setBusy, startUpdates } from './update';
-import { savePosition } from './store';
+import { shared } from './store';
+import { NONE, TODAY, setFilters } from './filters';
 
 // Someone who arrives on a link to one class (from WhatsApp, say) goes straight to that class. The welcome, with its
 // topics and teachers to pick, waits for the next time they open the app.
 const cameForAClass = /^#\/class\//.test(location.hash);
-// A link can ask for a class to start part-way in ("…?t=760"): that is kept as the place to pick up from.
+// A link can ask for a class to start part-way in ("…?t=760"): pressing play on that class starts there.
 const linked = /^#\/class\/([^?]+)\?t=(\d+)/.exec(location.hash);
-if (linked) { try { savePosition(decodeURIComponent(linked[1]), Number(linked[2])); } catch { /* a bad link: open the class from the start */ } history.replaceState(null, '', location.pathname + location.search + '#/class/' + linked[1]); }
+if (linked) { try { shared.id = decodeURIComponent(linked[1]); shared.at = Number(linked[2]); } catch { /* a bad link: open the class from the start */ } history.replaceState(null, '', location.pathname + location.search + '#/class/' + linked[1]); }
 startUpdates();
 import { HomeList } from './screens/Home';
 import { newFromFollowed } from './util';
@@ -58,6 +59,8 @@ function Shell({ data }: { data: AppData }) {
   // Every hook is called before the welcome screen's early return: React needs the same hooks on every render, and
   // calling these two only after onboarding left a blank screen the moment someone finished or skipped the welcome.
   const wide = useWide();
+  // "Today's new recordings" (from This Week): a clean start — no filter or chip left over from earlier — on the newest.
+  useEffect(() => { if (route === 'new') { setFilters(NONE); setTopic(TODAY); location.replace(location.pathname + location.search + '#/'); } }, [route]); // eslint-disable-line react-hooks/exhaustive-deps
   // On a computer a class opens over the page you were on, so that page is remembered underneath it.
   const under = useRef<{ route: string; arg?: string } | null>(null);
   const p = usePlayer();
@@ -79,7 +82,7 @@ function Shell({ data }: { data: AppData }) {
     {r === 'explore' && <Explore data={data} place={a} pickTopic={(t) => { setTopic(t); go('/'); }} />}
     {r === 'week' && <Week data={data} />}
     {r === 'resources' && <Resources data={data} />}
-    {r === 'give' && <Give data={data} />}
+    {r === 'give' && <Give data={data} place={a} />}
     {r === 'saved' && <Library data={data} />}
     {r === 'privacy' && <Privacy data={data} />}
     {r === 'reader' && <Reader data={data} />}

@@ -7,7 +7,7 @@ import { usePlayer } from '../player';
 import { Avatar, ClassRow, DocRow } from '../ui';
 import { minutes } from '../util';
 import { ICam, IFilm, IFilter, IPlay, ISearch, ISpot, IWave, IX } from '../icons';
-import { NONE, FORMATS, LENGTHS, SHOWS, SORTS, activeChips, activeCount, applyFilters, continuing, setFilters, useFilters, type Filters } from '../filters';
+import { NONE, FORMATS, LENGTHS, SHOWS, SORTS, activeChips, activeCount, applyFilters, continuing, filterDocs, pickFormat, setFilters, useFilters, type Filters } from '../filters';
 import { kept, keep, useKeptScroll } from '../keep';
 import { SkeletonRows } from '../states';
 
@@ -30,18 +30,20 @@ export function FilterSheet({ data, base, reading = 0, onClose }: { data: AppDat
   useEffect(() => { const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose(); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [onClose]);
   const flip = (key: 'length' | 'show', id: string) => setFilters({ [key]: f[key].includes(id) ? f[key].filter((x) => x !== id) : [...f[key], id] } as Partial<Filters>);
   const ICONS: Record<string, typeof IWave> = { 'p-kol': IWave, 'p-youtube': IFilm, 'p-instagram': ICam, 'p-spotify': ISpot };
-  const chip = (label: string, on: boolean, tap: () => void, cls = '') => { const Icon = ICONS[cls]; return <button key={label} className={'fchip ' + cls + (on ? ' on' : '')} aria-pressed={on} onClick={tap}>{Icon && <Icon size={15} />}{label}</button>; };
+  const chip = (label: string, on: boolean, tap: () => void, cls = '', off = false) => { const Icon = ICONS[cls]; return <button key={label} className={'fchip ' + cls + (on ? ' on' : '')} aria-pressed={on} disabled={off} onClick={tap}>{Icon && <Icon size={15} />}{label}</button>; };
+  const reads = f.format === 'reading'; // length, saved and played are about classes: switched off while Reading is chosen
   return (
     <div className="sheet-back fixed" onClick={onClose}>
       <div className="sheet filters" role="dialog" aria-label="Filters" onClick={(e) => e.stopPropagation()}>
         <div className="spread"><h2>Filters{count > 0 && <span className="fcount">{count}</span>}</h2><button className="textlink" disabled={!count && f.sort === 'recent'} onClick={() => setFilters(NONE)}>Clear all</button></div>
         <div className="filters-scroll">
           <div className="label">FORMAT</div>
-          <div className="chips wrap">{FORMATS.map(([id, label]) => chip(label, f.format === id, () => setFilters({ format: id }), 'p-' + id))}</div>
+          <div className="chips wrap">{FORMATS.map(([id, label]) => chip(label, f.format === id, () => pickFormat(id), 'p-' + id))}</div>
           <div className="label">LENGTH</div>
-          <div className="chips wrap">{LENGTHS.map(([id, label]) => chip(label, f.length.includes(id), () => flip('length', id)))}</div>
+          <div className="chips wrap">{LENGTHS.map(([id, label]) => chip(label, f.length.includes(id), () => flip('length', id), '', reads))}</div>
           <div className="label">SHOW</div>
-          <div className="chips wrap">{SHOWS.map(([id, label]) => chip(label, f.show.includes(id), () => flip('show', id)))}</div>
+          <div className="chips wrap">{SHOWS.map(([id, label]) => chip(label, f.show.includes(id), () => flip('show', id), '', reads && id !== 'follow'))}
+          {reads && <p className="muted small flush">Length, Not played, In progress and Saved apply to classes, not to written pieces.</p>}</div>
           <div className="label">TOPIC</div>
           <div className="chips wrap">{data.topics.map((t) => chip(t, f.topic === t, () => setFilters({ topic: f.topic === t ? '' : t })))}</div>
           <div className="label">SORT</div>
@@ -64,9 +66,9 @@ export function FilterBar({ data, base, reading = 0 }: { data: AppData; base: Cl
   return <>
     <div className="filterbar" role="group" aria-label="Filters">
       {quick('Audio only', f.format === 'audio', () => setFilters({ format: f.format === 'audio' ? 'all' : 'audio' }), <IWave size={16} />)}
-      {quick('Under 5 min', u5, () => setFilters({ length: u5 ? f.length.filter((x) => x !== 'u5') : [...f.length, 'u5'] }))}
+      {quick('Under 5 min', u5, () => setFilters({ length: u5 ? f.length.filter((x) => x !== 'u5') : [...f.length, 'u5'], ...(f.format === 'reading' ? { format: 'all' as const } : {}) }))}
       {quick('Videos', f.format === 'video', () => setFilters({ format: f.format === 'video' ? 'all' : 'video' }))}
-      {quick('Reading', f.format === 'reading', () => setFilters({ format: f.format === 'reading' ? 'all' : 'reading' }))}
+      {quick('Reading', f.format === 'reading', () => pickFormat(f.format === 'reading' ? 'all' : 'reading'))}
       <button className="chip outline" onClick={() => setOpen(true)}><IFilter size={16} />Filters{count > 0 && <span className="fcount">{count}</span>}</button>
     </div>
     {/* What is on, in words, each with its own way off, so a filter is never working unseen. */}
@@ -110,6 +112,7 @@ export function HomeList({ data }: { data: AppData }) {
   const f = useFilters();
   const base = useMemo(() => data.classes.filter((c) => !prefs.hidden.includes(c.teacherId)), [data.classes, prefs.hidden]);
   const list = useMemo(() => applyFilters(base, f, prefs), [base, f, prefs]);
+  const docs = useMemo(() => filterDocs(data.docs || [], f, prefs), [data.docs, f, prefs]);
   const key = JSON.stringify(f);
   const [n, setN] = useState(() => kept('list:n:' + key, 30));
   useEffect(() => { setN(kept('list:n:' + key, 30)); }, [key]);
@@ -122,13 +125,14 @@ export function HomeList({ data }: { data: AppData }) {
       <h1 className="sr-only">Kol SCA: Torah classes from the Sephardic Community Alliance</h1>
       <Brand />
       <a className="search as-link" href="#/explore"><ISearch size={20} /><span>Search or ask a question</span></a>
-      <FilterBar data={data} base={base} reading={(data.docs || []).length} />
+      <FilterBar data={data} base={base} reading={docs.length} />
       <ContinueRow data={data} />
       <div className="label">{f.format === 'reading' ? 'TO READ' : f.sort === 'short' ? 'SHORTEST FIRST' : f.sort === 'long' ? 'LONGEST FIRST' : 'NEWEST'}{count > 0 && f.format !== 'reading' ? ` · ${list.length.toLocaleString()} ${list.length === 1 ? 'CLASS' : 'CLASSES'}` : ''}</div>
       <div className="rows">{list.slice(0, n).map((c) => <ClassRow key={c.id} c={c} teacher={teacher(c.teacherId)} brief={false} />)}</div>
       {list.length > n && <button className="btn wide ghost" onClick={() => setN(n + 40)}>Show more</button>}
-      {f.format === 'reading' && <div className="rows">{(data.docs || []).slice(0, n).map((d) => <DocRow key={d.id} d={d} teacher={teacher(d.teacherId)} />)}</div>}
-      {f.format === 'reading' && (data.docs || []).length > n && <button className="btn wide ghost" onClick={() => setN(n + 40)}>Show more</button>}
+      {f.format === 'reading' && <div className="rows">{docs.slice(0, n).map((d) => <DocRow key={d.id} d={d} teacher={teacher(d.teacherId)} />)}</div>}
+      {f.format === 'reading' && docs.length > n && <button className="btn wide ghost" onClick={() => setN(n + 40)}>Show more</button>}
+      {f.format === 'reading' && docs.length === 0 && <div className="none-found" role="status"><h2>Nothing to read from the teachers you follow.</h2><button className="btn small" onClick={() => setFilters({ show: [] })}>Show all written pieces</button></div>}
       {f.format !== 'reading' && list.length === 0 && (data.older
         ? <SkeletonRows n={4} label="Loading classes" />
         : <div className="none-found" role="status"><h2>No classes match your current filters.</h2><button className="btn small" onClick={() => setFilters(NONE)}>Clear filters</button></div>)}

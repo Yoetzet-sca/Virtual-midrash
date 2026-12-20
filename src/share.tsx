@@ -23,12 +23,13 @@ export function ShareSheet({ data }: { data: AppData }) {
   const p = usePlayer();
   const [from, setFrom] = useState(false);
   const [copied, setCopied] = useState(false);
-  useEffect(() => { setFrom(false); setCopied(false); }, [c]);
+  // The moment is the one showing when the sheet opened: it does not tick on while someone decides where to send it.
+  const [now, setNow] = useState(0);
+  useEffect(() => { setFrom(false); setCopied(false); setNow(c && p.cls?.id === c.id && c.sid ? Math.floor(p.time) : 0); }, [c]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (!c) return; const k = (e: KeyboardEvent) => e.key === 'Escape' && openShare(null); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [c]);
   if (!c) return null;
   const t = data.teachers.find((x) => x.id === c.teacherId);
   // "From this point" is offered for our own audio while it is the class in the player and at least ten seconds in.
-  const now = p.cls?.id === c.id && c.sid ? Math.floor(p.time) : 0;
   const at = from && now > 10 ? now : 0;
   const url = fullUrl(c, at);
   const text = `${c.title} — ${t?.name || 'Kol SCA'}`;

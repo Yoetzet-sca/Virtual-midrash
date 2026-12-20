@@ -8,7 +8,7 @@ import { ask, prepare, type Answer } from '../ask';
 import { usePlayer } from '../player';
 import { IPlay } from '../icons';
 import { kept, keep, useKeptScroll } from '../keep';
-import { NONE, activeCount, applyFilters, setFilters, showsReading, useFilters } from '../filters';
+import { NONE, activeCount, applyFilters, filterDocs, setFilters, showsReading, useFilters } from '../filters';
 import { FilterBar } from './Home';
 import { usePrefs } from '../store';
 import { NoneFound, SkeletonRows, Trouble, retryOlder } from '../states';
@@ -75,7 +75,9 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   const found = allFound.filter((c) => !answered.has(c.sid || '')).slice(0, 60);
   const everyDoc = useMemo(() => (slow ? (data.docs || []).filter((d) => { const pq = parashaQuery(slow); return pq ? titleNamesParasha(fold(d.title).split(' '), pq) : matches(slow, d.title + ' ' + (teacher(d.teacherId)?.name || '')); }).slice(0, 12) : []), [data, slow]);
   // Written pieces are left out once a filter about classes is on, and are all that shows under Reading.
-  const foundDocs = showsReading(filters) ? everyDoc : [];
+  const foundDocs = showsReading(filters) ? filterDocs(everyDoc, filters, prefs) : [];
+  const allDocs = useMemo(() => filterDocs(data.docs || [], filters, prefs), [data.docs, filters, prefs]);
+  const browse = useMemo(() => (needle ? [] : applyFilters(data.classes, filters, prefs)), [needle, data.classes, filters, prefs]);
   const foundTeachers = useMemo(() => (slow ? data.teachers.filter((t) => matches(slow, t.name)) : []), [data, slow]);
   // Three states, never two at once. Still looking: the results are a beat behind the typing, the index of what was
   // said in each class is on its way, or the older classes are. Nothing found: only once all of that has finished.
@@ -97,6 +99,17 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
     week && { label: 'This week’s parasha', value: week.name, go: () => setQ(week.search[0]) },
     sc?.holiday && { label: holidayIn <= 0 ? 'Holiday now' : `Holiday in ${holidayIn} day${holidayIn === 1 ? '' : 's'}`, value: sc.holiday.name, go: () => setQ(sc.holiday!.name) },
   ].filter(Boolean) as { label: string; value: string; go: () => void }[];
+  const filtering = activeCount(filters) > 0;
+  const reads = filters.format === 'reading';
+  const newest = <>
+    <div className="label">{reads ? (filtering && filters.show.length ? 'TO READ · ' + allDocs.length : 'NEWEST TO READ') : filtering ? `${browse.length.toLocaleString()} ${browse.length === 1 ? 'CLASS MATCHES' : 'CLASSES MATCH'}` : 'NEWEST CLASSES'}</div>
+    {!reads && filtering && browse.length > 1 && <button className="btn wide" onClick={() => pickTopic('For You')}>Swipe through all {browse.length.toLocaleString()} in the feed</button>}
+    {reads
+      ? <div className="rows">{allDocs.slice(0, 12).map((d) => <DocRow key={d.id} d={d} teacher={teacher(d.teacherId)} />)}</div>
+      : <div className="rows">{browse.slice(0, filtering ? 12 : 8).map((c) => <ClassRow key={c.id} c={c} teacher={teacher(c.teacherId)} />)}</div>}
+    {reads && allDocs.length === 0 && <div className="none-found" role="status"><h2>Nothing to read from the teachers you follow.</h2><button className="btn small" onClick={() => setFilters({ show: [] })}>Show all written pieces</button></div>}
+    {!reads && filtering && browse.length === 0 && <div className="none-found" role="status"><h2>No classes match your current filters.</h2><button className="btn small" onClick={() => setFilters(NONE)}>Clear filters</button></div>}
+  </>;
   return (
     <div className="page">
       <div className="head"><h1>Explore</h1><span className="grow" /><a className="chip outline" href="#/saved">My Classes</a><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
@@ -104,7 +117,7 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
         <input ref={box} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search or ask a question" />
         {q && <button type="button" className="search-x" onClick={() => { setQ(''); box.current?.focus(); }} aria-label="Clear search">×</button>}
       </label>
-      <FilterBar data={data} base={needle ? everyFound : data.classes} reading={needle ? everyDoc.length : (data.docs || []).length} />
+      <FilterBar data={data} base={needle ? everyFound : data.classes} reading={needle ? filterDocs(everyDoc, filters, prefs).length : allDocs.length} />
       {needle ? (
         <>
           {!behind && <>
@@ -135,6 +148,8 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
         </>
       ) : (
         <>
+          {/* With a filter on, what it matches comes first, straight under the chips, with the way into the feed. */}
+          {filtering && newest}
           {shortcuts.length > 0 && <>
             <div className="label">THIS WEEK</div>
             <div className="shortcuts">{shortcuts.map((s) => <button key={s.label} onClick={s.go}><span>{s.label}</span><b>{s.value}</b></button>)}</div>
@@ -148,11 +163,7 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
 
           <a className="panel live" href="#/resources"><span><strong>Community resources</strong><span className="muted small">{resourceLine(data)}</span></span><span aria-hidden="true">›</span></a>
 
-          <div className="label">{filters.format === 'reading' ? 'NEWEST TO READ' : 'NEWEST CLASSES'}</div>
-          {filters.format === 'reading'
-            ? <div className="rows">{(data.docs || []).slice(0, 12).map((d) => <DocRow key={d.id} d={d} teacher={teacher(d.teacherId)} />)}</div>
-            : <div className="rows">{applyFilters(data.classes, filters, prefs).slice(0, 8).map((c) => <ClassRow key={c.id} c={c} teacher={teacher(c.teacherId)} />)}</div>}
-          {filters.format !== 'reading' && activeCount(filters) > 0 && applyFilters(data.classes, filters, prefs).length === 0 && <div className="none-found" role="status"><h2>No classes match your current filters.</h2><button className="btn small" onClick={() => setFilters(NONE)}>Clear filters</button></div>}
+          {!filtering && newest}
         </>
       )}
     </div>

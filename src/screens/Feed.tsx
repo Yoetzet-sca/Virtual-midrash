@@ -5,7 +5,7 @@ import { usePrefs, getPrefs, setPrefs, toggleIn, learn, markHeard } from '../sto
 import { usePlayer } from '../player';
 import { Avatar, Badge, erubLabel, go } from '../ui';
 import { SpotifyPlayer } from '../spotify';
-import { NONE, activeCount, applyFilters, continuing, setFilters, useFilters } from '../filters';
+import { NONE, TODAY, activeCount, applyFilters, continuing, setFilters, todays, useFilters } from '../filters';
 import { IX } from '../icons';
 import { ViewToggle } from './Home';
 import { IWave } from '../icons';
@@ -107,8 +107,10 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
       daf && { id: 'wk:daf', label: `Today’s daf: ${daf.tractate} ${daf.page}`, ids: ids(findClasses(data, `${daf.tractate} ${daf.page}`).filter((c) => matches(`${daf.tractate} ${daf.page}`, c.title))) },
     ].filter(Boolean) as { id: string; label: string; ids: Set<string> }[]).filter((x) => x.ids.size > 0); // no chip that leads nowhere
   }, [data]);
+  const newToday = useMemo(() => todays(order).any, [order]);
+  useEffect(() => { if (topic === TODAY && !newToday) { setToast('No new recordings today — here are the newest'); const t = setTimeout(() => setToast(''), 3500); return () => clearTimeout(t); } }, [topic, newToday]);
   // A search from Explore can be opened in the feed too: its chip is 'q:' followed by what was searched.
-  const labelOf = (id: string) => (id === 'my:following' ? 'Following' : id.startsWith('q:') ? `“${id.slice(2)}”` : timely.find((x) => x.id === id)?.label || id);
+  const labelOf = (id: string) => (id === TODAY ? (newToday ? 'New today' : 'Newest') : id === 'my:following' ? 'Following' : id.startsWith('q:') ? `“${id.slice(2)}”` : timely.find((x) => x.id === id)?.label || id);
   // Hidden teachers stay out of the feed, unless someone opens one of their classes directly.
   const cards = useMemo(() => {
     const direct = startId ? order.find((c) => c.id === startId)?.teacherId : undefined;
@@ -116,7 +118,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
     const visible = order.filter((c) => !prefs.hidden.includes(c.teacherId) || c.teacherId === direct);
     const pass = activeCount(filters) ? new Set(applyFilters(visible, filters, prefs).map((c) => c.id)) : null;
     const shown = pass ? visible.filter((c) => pass.has(c.id) || c.id === startId) : visible;
-    if (topic.startsWith('q:')) { const hits = new Set(findClasses(data, topic.slice(2)).map((c) => c.id)); return shown.filter((c) => hits.has(c.id)); }
+    // A search opened from Explore keeps the order it had there (the chosen sort, or newest first).
+    if (topic.startsWith('q:')) { const ok = new Set(shown.map((c) => c.id)); const hits = findClasses(data, topic.slice(2)).filter((c) => ok.has(c.id)); return filters.sort === 'recent' ? hits : applyFilters(hits, { ...NONE, sort: filters.sort }, prefs); }
+    if (topic === TODAY) return todays(shown).list;
     if (topic === 'my:following') return shown.filter((c) => prefs.following.includes(c.teacherId)); // only the teachers this person follows
     const special = timely.find((x) => x.id === topic);
     if (special) return shown.filter((c) => special.ids.has(c.id));
@@ -149,9 +153,11 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
       const first = startId ? sorted.find((c) => c.id === startId) : undefined;
       // The feed is for what is new: each teacher's column holds their newest 60. Everything older is in search, topics
       // and the teacher's page, and still opens here when someone taps or shares it.
-      return { teacherId, list: (first ? [first, ...sorted.filter((c) => c !== first)] : sorted).slice(0, 60) };
+      // A search or a set of filters opened from Explore is the exception: "Swipe through all 138" has to hold all 138.
+      const most = topic.startsWith('q:') ? Infinity : others > 0 ? 300 : 60;
+      return { teacherId, list: (first ? [first, ...sorted.filter((c) => c !== first)] : sorted).slice(0, most) };
     });
-  }, [cards, startId]);
+  }, [cards, startId, topic, others]);
   const activeCol = Math.max(0, columns.findIndex((col) => col.list.some((c) => c.id === active)));
   // Only a few cards are drawn in full at a time: the one on screen, the ones just above and below it, and the top of the
   // teachers on either side. The rest are empty placeholders of the same size. Drawing hundreds of cards with photos
@@ -222,11 +228,11 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
   const dedication = data.schedule.notices.find((n) => n.date === todayKey && n.dedication)?.dedication;
   const erubUp = data.erub.filter((e) => e.fresh && erubLabel(e).good);
-  const topics = ['For You', ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.map((x) => x.id), ...data.topics];
+  const topics = ['For You', ...(topic === TODAY ? [TODAY] : []), ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.map((x) => x.id), ...data.topics];
   const current = p.cls && p.cls.id === active ? p : null;
 
   return (
-    <div className={'feed' + (dedication ? ' has-ded' : '')}>
+    <div className={'feed' + (dedication ? ' has-ded' : '')} data-count={columns.reduce((n, col) => n + col.list.length, 0)}>
       <div className="feed-x" ref={scroller}>
         {columns.map((col, ci) => (
           <div className="feed-col" key={col.teacherId} data-col={ci}>

@@ -1,6 +1,7 @@
 // The computer layout: a menu down the left, classes to browse in the middle, and one player bar along the bottom.
 // Phones and upright tablets keep the swiping feed; this takes over on a window about 900px wide or more.
 import { openShare } from '../share';
+import { NONE, TODAY, activeChips, activeCount, applyFilters, setFilters, todays, useFilters } from '../filters';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AppData, ClassItem, Teacher } from '../types';
 import { usePrefs, setPrefs, toggleIn, learn, markHeard } from '../store';
@@ -233,10 +234,13 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
   const teacher = useMemo(() => { const m = new Map(data.teachers.map((t) => [t.id, t])); return (id: string) => m.get(id); }, [data.teachers]);
   // The order is worked out when the page opens (and when the archive arrives), not on every tap, so posts stay put.
   const ranked = useMemo(() => rank(data, prefs).filter((c) => !prefs.hidden.includes(c.teacherId)), [data, prefs.hidden, prefs.following.length]); // eslint-disable-line react-hooks/exhaustive-deps
-  const labelOf = (id: string) => (id === 'my:following' ? 'Following' : id.startsWith('q:') ? `“${id.slice(2)}”` : timely.find((x) => x.id === id)?.label || id);
-  const chips = ['For You', ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.map((x) => x.id), ...data.topics];
-  const list = useMemo(() => {
+  const newest = useMemo(() => todays(ranked), [ranked]);
+  const labelOf = (id: string) => (id === TODAY ? (newest.any ? 'New today' : 'Newest') : id === 'my:following' ? 'Following' : id.startsWith('q:') ? `“${id.slice(2)}”` : timely.find((x) => x.id === id)?.label || id);
+  const chips = ['For You', ...(topic === TODAY ? [TODAY] : []), ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.map((x) => x.id), ...data.topics];
+  const filters = useFilters();
+  const unfiltered = useMemo(() => {
     if (topic.startsWith('q:')) return findClasses(data, topic.slice(2)).filter((c) => !prefs.hidden.includes(c.teacherId));
+    if (topic === TODAY) return newest.list;
     if (topic === 'my:following') return ranked.filter((c) => prefs.following.includes(c.teacherId)).sort((a, b) => b.date.localeCompare(a.date));
     const special = timely.find((x) => x.id === topic);
     if (special) return ranked.filter((c) => special.ids.has(c.id));
@@ -251,6 +255,10 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
     }
     return [...out, ...held, ...ranked.slice(600)];
   }, [data, ranked, topic, timely, prefs.hidden, prefs.following]);
+  // Filters chosen in Explore (Audio only, Under 5 min, a sort…) carry over here and stay on show, so "Swipe through
+  // all N" opens those same N.
+  const filtering = activeCount(filters) > 0 || filters.sort !== 'recent';
+  const list = useMemo(() => (filtering ? applyFilters(unfiltered, filters, prefs) : unfiltered), [unfiltered, filters, filtering, prefs.following, prefs.saved, prefs.heard, prefs.positions]); // eslint-disable-line react-hooks/exhaustive-deps
   const firstTopic = useRef(topic);
   useEffect(() => { if (firstTopic.current === topic) { firstTopic.current = '\u0000'; return; } setN(8); setOpen(''); }, [topic]);
   // More posts arrive as the bottom comes into view.
@@ -287,8 +295,14 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
         </form>
         <Scroller className="d-stories">{people.map(({ t, fresh }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? 'fresh' : ''} aria-label={t.name + (fresh ? ', posted recently' : '')}><span className="d-ring"><Avatar t={t} size={66} /></span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</Scroller>
         <Scroller className="chips scroll d-chips">{chips.map((t) => <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => { setTopic(t); if (!t.startsWith('q:')) setTyped(''); }}>{labelOf(t)}</button>)}</Scroller>
+        {filtering && <div className="chips wrap d-filters" role="group" aria-label="Filters that are on">
+          {activeChips(filters).map((x) => <button key={x.label} className="chip on small" onClick={() => setFilters(x.off)} aria-label={`Remove filter: ${x.label}`}>{x.label} ×</button>)}
+          {filters.sort !== 'recent' && <button className="chip on small" onClick={() => setFilters({ sort: 'recent' })} aria-label="Remove sorting">{filters.sort === 'short' ? 'Shortest first' : 'Longest first'} ×</button>}
+          <button className="textlink" onClick={() => setFilters(NONE)}>Clear all</button>
+        </div>}
         {/* Three states, never two at once: still looking (the older classes are on their way), found, or nothing found. */}
         {topic !== 'For You' && <h2 className="d-h">{labelOf(topic)}<small> · {data.older ? (list.length ? `${list.length.toLocaleString()} so far, still looking…` : 'looking…') : `${list.length.toLocaleString()} ${list.length === 1 ? 'class' : 'classes'}`}</small></h2>}
+        {topic === TODAY && !newest.any && <p className="muted">No new recordings today — here are the newest.</p>}
         {data.olderFailed && topic !== 'For You' && <Trouble text={list.length ? 'The older classes did not load, so some may be missing here.' : 'The older classes did not load, so this could not finish.'} onRetry={retryOlder} />}
         {list.length === 0 && !data.older && !data.olderFailed && (searching
           ? <NoneFound query={topic.slice(2)} onClear={() => { setTyped(''); setTopic('For You'); }} onEdit={() => { box.current?.focus(); box.current?.select(); }} />
@@ -330,6 +344,9 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
   // A video takes over from whatever was playing in the bar. When YouTube says it reached the end, it counts as watched.
   useEffect(() => { if (c && (c.kind === 'video' || c.spotify)) p.pause(); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose(); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [onClose]);
+  // Picking another class under "More from…" shows it from the top, not from where the last one was scrolled to.
+  const back = useRef<HTMLDivElement>(null);
+  useEffect(() => { back.current?.scrollTo({ top: 0 }); }, [id]);
   if (!c) return (
     <div className="d-back" onClick={onClose}><div className="d-panel" role="dialog" onClick={(e) => e.stopPropagation()}>
       <h2>{data.older ? 'Finding that class…' : 'That class is no longer here'}</h2>
@@ -346,7 +363,7 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
   const more = data.classes.filter((x) => x.teacherId === c.teacherId && x.id !== c.id).slice(0, 6);
   const word = c.kind === 'video' ? 'watched' : 'heard';
   return (
-    <div className="d-back" onClick={onClose}>
+    <div className="d-back" ref={back} onClick={onClose}>
       <div className={'d-panel' + (c.instagram ? ' narrow' : '')} role="dialog" aria-label={c.title} onClick={(e) => e.stopPropagation()}>
         {/* The close button has a bar of its own, so it never sits on top of YouTube's or Spotify's own controls. */}
         <div className="d-panel-top"><span>{t?.name}</span><button className="d-x" onClick={onClose} aria-label="Close">×</button></div>

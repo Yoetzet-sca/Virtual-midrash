@@ -111,7 +111,7 @@ export function Week({ data }: { data: AppData }) {
             <p className="muted">No live classes on this day.</p>
             <div className="none-acts">
               {next && <button className="btn small" onClick={() => setSel(next.key)}>Next live class: {next.name} {next.date.getDate()}</button>}
-              <a className={'btn small' + (next ? ' ghost' : '')} href="#/">Listen to today’s new recordings</a>
+              <a className={'btn small' + (next ? ' ghost' : '')} href="#/new">Listen to today’s new recordings</a>
             </div>
           </div>
         );

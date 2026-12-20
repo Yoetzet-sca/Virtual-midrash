@@ -51,6 +51,20 @@ export function continuing(classes: ClassItem[], prefs: Prefs): ClassItem[] {
     .filter(Boolean).slice(0, 10) as ClassItem[];
 }
 
+// Written pieces have no length and cannot be saved or played, so of the filters only "Teachers I follow" applies to them.
+export const filterDocs = <T extends { teacherId: string }>(docs: T[], f: Filters, prefs: Prefs): T[] => (f.show.includes('follow') ? docs.filter((d) => prefs.following.includes(d.teacherId)) : docs);
+// Choosing Reading drops the filters that are about classes only, so none is left working unseen on a list it cannot apply to.
+export const pickFormat = (id: Filters['format']) => setFilters(id === 'reading' ? { format: id, length: [], show: state.show.filter((x) => x === 'follow') } : { format: id });
+
+// "Today's new recordings": the classes posted today (this device's date), newest first. None yet today: the newest thirty.
+export const TODAY = 'new:today';
+export function todays(list: ClassItem[]): { list: ClassItem[]; any: boolean } {
+  const day = new Date().toDateString();
+  const byDate = [...list].sort((a, b) => b.date.localeCompare(a.date));
+  const now = byDate.filter((c) => new Date(c.date).toDateString() === day);
+  return now.length ? { list: now, any: true } : { list: byDate.slice(0, 30), any: false };
+}
+
 // Written pieces (PDFs) show beside classes only when nothing about classes has been chosen, or when Reading has.
 export const showsReading = (f: Filters) => f.format === 'reading' || (f.format === 'all' && !f.length.length && !f.show.length);
 // The filters that are on, as words, each with what turning it off means: shown as small removable chips.

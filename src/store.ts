@@ -68,6 +68,10 @@ export function markHeard(id: string, on = true) {
   });
 }
 
+// A link that opens a class part-way in ("…?t=760"). It is held here, not saved: someone's own place in the class is
+// only replaced once they press play on the shared moment.
+export const shared = { id: '', at: 0 };
+
 export function savePosition(id: string, seconds: number | null) {
   setPrefs((p) => {
     const positions = { ...p.positions };
