@@ -1,4 +1,5 @@
-import { Component, useEffect, useRef, useState } from 'react';
+import { Component, useEffect, useMemo, useRef, useState } from 'react';
+import { useGone } from './gone';
 import type { ReactNode } from 'react';
 import type { AppData, ClassItem } from './types';
 import { usePrefs, setPrefs, getPrefs } from './store';
@@ -166,5 +167,23 @@ export function App() {
   const wanted = data?.older ? [(location.hash.match(/^#\/class\/(.+)/) || [])[1], Object.entries(getPrefs().positions).sort((a, b) => b[1][1] - a[1][1])[0]?.[0]].filter(Boolean).map((x) => { try { return decodeURIComponent(x as string); } catch { return x; } }) : [];
   const waiting = wanted.some((id) => !data!.classes.some((c) => c.id === id));
   if (!data || waiting) return <div className="state"><img src="./brand/sca-icon-white.png" alt="" width={96} /></div>;
-  return <Safe><PlayerProvider teachers={data.teachers} classes={data.classes}><Shell data={data} /></PlayerProvider></Safe>;
+  return <Ready data={data} />;
+}
+
+// Classes found to be taken down are left out everywhere.
+function Ready({ data }: { data: AppData }) {
+  const gone = useGone();
+  const shown = useMemo(() => (Object.keys(gone).length ? { ...data, classes: data.classes.filter((c) => !gone[c.id]) } : data), [data, gone]);
+  return <Safe><PlayerProvider teachers={shown.teachers} classes={shown.classes}><Shell data={shown} /><GoneNote /></PlayerProvider></Safe>;
+}
+
+function GoneNote() {
+  const [note, setNote] = useState('');
+  useEffect(() => {
+    let t = 0;
+    const on = () => { setNote('That class is no longer available, so it has been removed from your list.'); clearTimeout(t); t = window.setTimeout(() => setNote(''), 4000); };
+    window.addEventListener('kol:gone', on);
+    return () => { window.removeEventListener('kol:gone', on); clearTimeout(t); };
+  }, []);
+  return note ? <div className="gone-note" role="status">{note}</div> : null;
 }

@@ -3,6 +3,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import type { ClassItem, Teacher } from './types';
 import { learn, getPrefs, setPrefs, savePosition, markHeard } from './store';
 import { track, listened } from './analytics';
+import { markGone, reallyGone } from './gone';
 
 type Player = {
   cls: ClassItem | null; playing: boolean; time: number; duration: number; error: string;
@@ -83,7 +84,23 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
         track('listen', `${teachers.find((x) => x.id === c.teacherId)?.name || c.teacherId} / ${c.topic || 'No topic'}`);
       }
     });
-    on('error', () => { setPlaying(false); setError('This class could not be played. It may have been removed by the teacher.'); });
+    on('error', () => {
+      setPlaying(false);
+      const c = clsRef.current, src = a.currentSrc || a.src;
+      if (!c || !c.audioUrl || !src) return; // nothing was meant to be playing
+      const notFound = a.error?.code === 4; // the file could not be opened at all
+      const trouble = () => { if (clsRef.current?.id === c.id) setError('This class could not be played. Check your connection and try again.'); };
+      if (!notFound) { trouble(); return; }
+      // Taken down by the teacher: hide it, rather than leave a class that cannot play.
+      reallyGone(c.audioUrl).then((gone) => {
+        if (!gone) { trouble(); return; }
+        track('unavailable', c.title);
+        savePosition(c.id, null);
+        markGone(c.id);
+        if (clsRef.current?.id === c.id) { clsRef.current = null; setCls(null); }
+        window.dispatchEvent(new CustomEvent('kol:gone', { detail: c.title }));
+      });
+    });
     return () => { a.pause(); a.src = ''; };
   }, []);
 
