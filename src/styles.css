@@ -335,8 +335,9 @@ input::placeholder { color: var(--sky); opacity: 1; }
 .card-sum.one .card-sum-text { -webkit-line-clamp: 1; }
 @media (max-height: 700px) { .card-sum { max-height: 1.55em; } .card-sum-text { -webkit-line-clamp: 1; } }
 .answer-sum.flush { margin: 0; }
-.sheet.about { max-height: 82%; }
-.sheet.about .parts { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; min-height: 0; }
+.sheet.about { max-height: 82%; overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+.sheet.about > * { flex-shrink: 0; }
+.sheet.about .parts { display: flex; flex-direction: column; gap: 8px; }
 .sheet.about .part { margin: 0; flex-shrink: 0; }
 
 /* Before a class has started, a tap anywhere on its bar starts it. */
@@ -769,7 +770,8 @@ iframe.wait { opacity: 0; }
 .viewtog button { min-height: 38px; padding: 0 13px; border: 0; border-radius: 999px; background: none; font-weight: 700; font-size: 13px; position: relative; }
 .viewtog button::after { content: ''; position: absolute; inset: -3px 0; }
 .viewtog button.on { background: var(--white); color: var(--ink); }
-.homelist .feed-brand { padding: 0; }
+.homelist .feed-brand { padding: 0; margin: -8px -8px 0 -4px; } /* same spot as on the swipe feed, so switching Feed and List does not move it */
+@media (max-width: 380px) { .homelist .feed-brand { margin: -8px -12px 0 -8px; } }
 .search.as-link span { font-size: 16px; }
 .filterbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .filterbar .chip, .feed-top .chip { gap: 7px; }

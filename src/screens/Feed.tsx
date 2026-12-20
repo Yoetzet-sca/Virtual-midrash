@@ -33,7 +33,12 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const [insta, setInsta] = useState(''); // the class whose Instagram player is open
   const [videoPaused, setVideoPaused] = useState(false);
   // Whether the open video has loaded, is playing, or has stalled (see useTube).
-  const tube = useTube(video);
+  // The video on screen has its YouTube player got ready quietly behind the picture, so that the tap on Play can start
+  // it there and then. (iPhones only let a video start as part of a tap; a player that is still loading when the tap
+  // lands does not start, which used to mean tapping two or three times.)
+  const [warm, setWarm] = useState('');
+  const tube = useTube(video || warm, undefined, !!video);
+  const asked = useRef(false); // Play was sent to the player as part of the tap
   const frame = tube.frame;
   // YouTube's player takes play/pause commands as messages, and reports its state back the same way.
   const tellVideo = (func: string, args: unknown[] = []) => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'command', func, args }), '*');
@@ -46,6 +51,15 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const vSetRate = (n: number) => { const next = Math.max(0.5, Math.min(2, Math.round(n * 4) / 4)); setVRate(next); tellVideo('setPlaybackRate', [next]); };
   const [speed, setSpeedOpen] = useState<'' | 'audio' | 'video'>(''); // the speed picker, and which player it is for
   const toggleVideo = () => { tellVideo(videoPaused ? 'playVideo' : 'pauseVideo'); setVideoPaused(!videoPaused); };
+  // A video opened before its player was ready is started as soon as the player arrives. If the phone refuses (no tap
+  // behind it), the play sign comes back so the next tap starts it.
+  useEffect(() => {
+    if (!video || tube.phase === 'wait' || tube.phase === 'play' || tube.phase === 'error') return;
+    if (!asked.current) { asked.current = true; tellVideo('playVideo'); }
+    const t = setTimeout(() => setVideoPaused(true), 2500);
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [video, tube.phase, tube.n]);
   useEffect(() => {
     const onMessage = (e: MessageEvent) => {
       if (!/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin) || typeof e.data !== 'string') return;
@@ -189,6 +203,15 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [active]);
 
+  useEffect(() => {
+    setWarm('');
+    const c = cards.find((x) => x.id === active);
+    if (!c || c.kind !== 'video' || !c.youtubeId || (navigator as unknown as { connection?: { saveData?: boolean } }).connection?.saveData) return;
+    const t = setTimeout(() => setWarm(c.id), 500); // not while swiping past
+    return () => clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [active]);
+
   const say = (m: string) => { setToast(m); setTimeout(() => setToast(''), 2200); };
   const like = (c: ClassItem) => {
     if (!prefs.liked.includes(c.id)) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3);
@@ -220,7 +243,13 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
             if (isInsta) { p.pause(); setVideo(''); setInsta(c.id); }
             else if (!isVideo) { started.current = Date.now(); p.toggle(c); }
             else if (video === c.id) toggleVideo(); // already open: the whole screen pauses and resumes it
-            else { p.pause(); setVideo(c.id); setVideoPaused(false); setVTime(0); setVDur(0); setVRate(1); }
+            else {
+              p.pause(); setVideoPaused(false); setVTime(0); setVDur(0); setVRate(1);
+              // Ready and waiting: start it as part of this tap.
+              asked.current = warm === c.id && tube.phase !== 'wait';
+              if (asked.current) tellVideo('playVideo');
+              setVideo(c.id);
+            }
           };
           return (
             <section key={c.id} data-id={c.id} className="card">
@@ -232,11 +261,11 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                 <div className={'card-photo' + (isVideo ? ' video' : '')}>
                   <span>{isVideo ? '' : initials(t?.name || '')}</span>
                   {img && <img src={sized(img, 500)} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none'; }} />}
+                  {isVideo && (video === c.id || warm === c.id) && <iframe key={c.id + tube.n} ref={frame} className={video !== c.id || tube.phase === 'wait' ? 'wait' : ''} tabIndex={video === c.id ? 0 : -1} aria-hidden={video !== c.id} title={c.title} src={tubeSrc(c.youtubeId!, true, false)} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen onLoad={tube.hello} />}
                   {isVideo && video === c.id
                     ? <>
                       {/* The picture stays, with a spinner, until YouTube's player has arrived. */}
                       {tube.phase === 'wait' && <span className="spin" role="status" aria-label="Loading the video" />}
-                      <iframe key={tube.n} ref={frame} className={tube.phase === 'wait' ? 'wait' : ''} title={c.title} src={tubeSrc(c.youtubeId!, true)} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen onLoad={tube.hello} />
                       {/* Covers the video except its bottom strip, where YouTube's own bar (seek, full screen) stays reachable. */}
                       <button className="video-tap" aria-label={videoPaused ? 'Play' : 'Pause'} onClick={tap}>{videoPaused && <span className="disc"><IPlay size={28} /></span>}</button>
                     </>
@@ -245,7 +274,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
               </div>
               <div className="card-info">
                 {/* A stalled video: the help sits here, under the video and outside its frame, in place of the labels. */}
-                {isVideo && video === c.id && tube.trouble && <Trouble text="Having trouble playing this video?" onRetry={() => { setVideoPaused(false); tube.retry(); }} href={tubeLink(c.youtubeId!)} where="YouTube" />}
+                {isVideo && video === c.id && tube.trouble && <Trouble text="Having trouble playing this video?" onRetry={() => { setVideoPaused(false); asked.current = false; tube.retry(); }} href={tubeLink(c.youtubeId!)} where="YouTube" />}
                 <div className={'tags' + (isVideo && video === c.id && tube.trouble ? ' gone' : '')}>
                   {!mine && prefs.positions[c.id] && <span className="tag new">CONTINUE · {clock(prefs.positions[c.id][0])}</span>}
                   {prefs.heard?.[c.id] && <span className="tag heard">✓ {c.kind === 'video' ? 'WATCHED' : 'HEARD'}</span>}

@@ -67,7 +67,8 @@ export const retryOlder = () => dispatchEvent(new Event('kol:older'));
 // ---- YouTube ----------------------------------------------------------------------------------------------------------
 // YouTube's player reports what it is doing as messages. This follows them for one open video: still loading, ready,
 // playing, or failed. After ten seconds without playing, `trouble` turns on so the page can offer a way round.
-export function useTube(id: string, onEnded?: () => void) {
+// `wanted` is false while a player is only being got ready ahead of a tap: no "having trouble" until it was asked to play.
+export function useTube(id: string, onEnded?: () => void, wanted = true) {
   const open = !!id;
   const frame = useRef<HTMLIFrameElement>(null);
   const [n, setN] = useState(0);
@@ -89,9 +90,14 @@ export function useTube(id: string, onEnded?: () => void) {
       } catch { /* not a player message */ }
     };
     addEventListener('message', on);
-    const timer = setTimeout(() => setSlow(true), 10000);
-    return () => { removeEventListener('message', on); clearTimeout(timer); };
+    return () => removeEventListener('message', on);
   }, [id, n]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => {
+    setSlow(false);
+    if (!open || !wanted) return;
+    const timer = setTimeout(() => setSlow(true), 10000);
+    return () => clearTimeout(timer);
+  }, [id, n, wanted]); // eslint-disable-line react-hooks/exhaustive-deps
   // Called when the frame has loaded: ask the player to start reporting, and to say so if the video cannot be played.
   const hello = () => {
     const w = frame.current?.contentWindow;
@@ -99,10 +105,10 @@ export function useTube(id: string, onEnded?: () => void) {
     w?.postMessage(JSON.stringify({ event: 'command', func: 'addEventListener', args: ['onError'], id: 1, channel: 'widget' }), '*');
     setPhase((was) => (was === 'wait' ? 'ready' : was));
   };
-  return { frame, n, phase, hello, trouble: open && (phase === 'error' || (slow && phase !== 'play')), retry: () => setN((x) => x + 1) };
+  return { frame, n, phase, hello, trouble: open && wanted && (phase === 'error' || (slow && phase !== 'play')), retry: () => setN((x) => x + 1) };
 }
 
-export const tubeSrc = (id: string, inline = false) => `https://www.youtube-nocookie.com/embed/${id}?autoplay=1${inline ? '&playsinline=1' : ''}&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
+export const tubeSrc = (id: string, inline = false, auto = true) => `https://www.youtube-nocookie.com/embed/${id}?autoplay=${auto ? 1 : 0}${inline ? '&playsinline=1' : ''}&rel=0&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
 export const tubeLink = (id: string) => `https://www.youtube.com/watch?v=${id}`;
 
 // A YouTube video on a computer: its picture and a spinner until the player is there, and help under it if it stalls.
