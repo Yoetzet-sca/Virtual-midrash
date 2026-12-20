@@ -163,7 +163,7 @@ export function Embed({ c, t, className = '', tall = false, frameRef, off = fals
     return () => removeEventListener('message', on);
   }, [c.id, c.spotify, c.durationSec, frame]);
   return <>
-    <div ref={box} className={`embed ${c.spotify ? 'spot' : 'insta'} ${className}`}>
+    <div ref={box} className={`embed ${c.spotify ? 'spot' : 'insta'} ${loaded ? 'loaded' : ''} ${className}`}>
       {!loaded && (
         <div className="embed-wait" aria-hidden={seen ? undefined : true}>
           <Avatar t={t} size={c.spotify ? 56 : 96} />

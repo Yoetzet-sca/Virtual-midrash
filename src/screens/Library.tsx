@@ -34,7 +34,7 @@ export function Library({ data }: { data: AppData }) {
   );
   return (
     <div className="page">
-      <div className="head"><div><h1>Your classes</h1><p className="muted">Kept on this device</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
+      <div className="head"><div><h1>My Classes</h1><p className="muted">Kept on this device</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
       {prefs.following.length > 0 && <Section title="NEW FROM TEACHERS YOU FOLLOW" list={fresh} empty="Nothing new since you last looked. New classes from teachers you follow will show here." />}
       <Section title="CONTINUE LISTENING" list={inProgress} empty="Classes you start and don’t finish will wait for you here." note={(c) => `You’re ${clock(prefs.positions[c.id][0])} in`} remove={forget} />
       <Section title="SAVED" list={saved} empty="Press Save (the bookmark) on a class to keep it here." remove={(c) => setPrefs({ saved: prefs.saved.filter((x) => x !== c.id) })} />

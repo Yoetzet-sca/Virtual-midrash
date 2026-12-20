@@ -818,3 +818,14 @@ iframe.wait { opacity: 0; }
 .spot-frame iframe { display: block; width: 100%; height: 152px; border: 0; }
 .spot-by { margin: -2px 0 0; text-align: center; } .spot-by a { color: var(--sky); font-weight: 700; text-decoration: underline; display: inline-block; padding: 6px 2px; }
 .d-post .spot-player { margin-bottom: 2px; }
+
+/* ---- review fixes ---- */
+body { background: var(--ink); }
+.crow-who { flex: none; display: flex; border-radius: 50%; margin-right: 8px; }
+.crow > .row-text { cursor: pointer; padding: 2px 0; }
+.crow .row-meta a { text-decoration: underline; text-decoration-color: rgba(255, 255, 255, 0.35); text-underline-offset: 2px; padding: 6px 0; }
+.embed.insta:not(.loaded) { background: var(--panel); color: var(--white); border: 1px solid var(--navy); }
+.embed.insta:not(.loaded) .spin { border-color: rgba(255, 255, 255, 0.3); border-top-color: var(--white); }
+.d-post-media.insta:not(.loaded), .d-insta:not(.loaded) { background: var(--panel); }
+.btn:disabled, .btn.off { opacity: 1; background: #24466f; border-color: #24466f; color: #dbe8f5; }
+.btn.ghost:disabled { background: transparent; border-color: rgba(255, 255, 255, 0.4); color: rgba(255, 255, 255, 0.6); }

@@ -80,7 +80,19 @@ export function Week({ data }: { data: AppData }) {
           {n.text && <div className="notice">{n.text}</div>}
         </div>
       ))}
-      {classes.length === 0 && <p className="muted">No live classes on this day.</p>}
+      {classes.length === 0 && (() => {
+        // The next day in the row that has a live class, and a way to something to listen to right now.
+        const next = days.slice(days.indexOf(day) + 1).find((d) => data.schedule.weekly.some((w) => w.day === d.name));
+        return (
+          <div className="none-found">
+            <p className="muted">No live classes on this day.</p>
+            <div className="none-acts">
+              {next && <button className="btn small" onClick={() => setSel(next.key)}>Next live class: {next.name} {next.date.getDate()}</button>}
+              <a className={'btn small' + (next ? ' ghost' : '')} href="#/">Listen to today’s new recordings</a>
+            </div>
+          </div>
+        );
+      })()}
       {classes.map((w, i) => <LiveClass key={day.key + i} w={w} data={data} />)}
       {data.links.newsletter && (
         <a className="panel live blue" href={data.links.newsletter} target="_blank" rel="noreferrer">

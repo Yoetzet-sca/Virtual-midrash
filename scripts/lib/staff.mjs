@@ -1,5 +1,5 @@
 // The staff tabs of the SCA Google Sheet: "App - Fix a class", "App - Teachers", "App - This Week", "App - Notices",
-// "App - Instagram".
+// "App - Instagram", "App - Spotify feeds".
 // Staff type plain words under plain headings; this turns each tab into what the build uses.
 import { csvRows, sameName } from './csv.mjs';
 
@@ -8,6 +8,7 @@ export const STAFF_TABS = {
   teachers: { tab: 'App - Teachers', columns: { name: 'Name', title: 'Title', bio: 'Bio', photo: 'Photo link', feed: 'Podcast link', hide: 'Hide', note: 'Note' }, needs: ['name', 'feed'] },
   week: { tab: 'App - This Week', columns: { day: 'Day', time: 'Time', teacher: 'Teacher', title: 'Class', mode: 'Zoom / In person / Both', location: 'Location', note: 'Note' }, needs: ['day', 'title'] },
   instagram: { tab: 'App - Instagram', columns: { link: 'Instagram link', teacher: 'Teacher', title: 'Title', date: 'Date', note: 'Note' }, needs: ['link', 'teacher'] },
+  feeds: { tab: 'App - Spotify feeds', columns: { teacher: 'Teacher', show: 'Show', spotify: 'Spotify link', feed: 'Feed link', status: 'Status', note: 'Note' }, needs: ['show', 'spotify'] },
   notices: { tab: 'App - Notices', columns: { date: 'Date', text: 'Announcement', dedication: 'Dedication', note: 'Note' }, needs: ['date', 'text'] },
 };
 

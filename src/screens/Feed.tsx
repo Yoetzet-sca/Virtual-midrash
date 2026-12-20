@@ -298,7 +298,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                 <button onClick={() => like(c)} aria-pressed={prefs.liked.includes(c.id)} title="Like on Kol SCA" className={prefs.liked.includes(c.id) ? 'hot' : ''}>
                   <IHeart size={30} fill={prefs.liked.includes(c.id) ? 'currentColor' : 'none'} />{prefs.liked.includes(c.id) ? 'Liked' : 'Like'}
                 </button>
-                <button onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })} aria-pressed={prefs.saved.includes(c.id)} title="Save to Kol SCA, under Your classes">
+                <button onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })} aria-pressed={prefs.saved.includes(c.id)} title="Save to Kol SCA, under My Classes">
                   <ISave size={28} fill={prefs.saved.includes(c.id) ? 'currentColor' : 'none'} />{prefs.saved.includes(c.id) ? 'Saved' : 'Save'}
                 </button>
                 <button onClick={() => setAbout(c.id)} aria-label="About this class"><IInfo size={28} />About</button>

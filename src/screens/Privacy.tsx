@@ -13,7 +13,7 @@ export function Privacy({ data }: { data: AppData }) {
       <p>There is no account and no sign-in. We don’t ask for your name, email or phone number, and we don’t know who you are. What you pick and what you listen to is kept on your own device.</p>
 
       <h2 className="sub">What stays on your device</h2>
-      <p>The topics you chose, the teachers you follow or hide, the classes you liked or saved, your place in each class, your playback speed, and the community code if you entered one. This is stored in your browser on this device only. It is never sent to the SCA. You can erase it at any time from <a href="#/saved">Your classes</a> › Reset everything, or by clearing this site’s data in your browser.</p>
+      <p>The topics you chose, the teachers you follow or hide, the classes you liked or saved, your place in each class, your playback speed, and the community code if you entered one. This is stored in your browser on this device only. It is never sent to the SCA. You can erase it at any time from <a href="#/saved">My Classes</a> › Reset everything, or by clearing this site’s data in your browser.</p>
       <p>Anything you type in the search box is matched on your device and is not sent anywhere.</p>
 
       <h2 className="sub">What the SCA can see</h2>

@@ -40,7 +40,7 @@ export function Badge({ c, date = false }: { c: ClassItem; date?: boolean }) {
 }
 
 // One class as a compact row: the teacher's photo, the title, who and what, the badge with the date, how far in you
-// are, and two buttons: save and play. Used in search, on a teacher's page, in Your classes and in Home's list view.
+// are, and two buttons: save and play. Used in search, on a teacher's page, in My Classes and in Home's list view.
 export function ClassRow({ c, teacher, showTeacher = true, brief = true }: { c: ClassItem; teacher?: Teacher; showTeacher?: boolean; brief?: boolean }) {
   const p = usePlayer();
   const prefs = usePrefs();
@@ -55,16 +55,14 @@ export function ClassRow({ c, teacher, showTeacher = true, brief = true }: { c: 
   const length = (mine && p.duration) || c.durationSec;
   const row = (
     <div className={'row crow' + (mine ? ' on' : '')}>
-      {/* The whole left side plays the class for a finger or a mouse; the keyboard and screen readers use the play button. */}
-      <button className="crow-main" tabIndex={-1} aria-hidden="true" onClick={act}>
-        {showTeacher && <Avatar t={teacher} size={44} />}
-        <span className="row-text">
-          <span className="row-title">{c.title}</span>
-          {(showTeacher || c.topic) && <span className="row-meta">{[showTeacher && teacher?.name, c.topic].filter(Boolean).join(' · ')}</span>}
-          <span className="crow-badges"><Badge c={c} date />{heard && <b className="row-heard">✓ {c.kind === 'video' ? 'Watched' : 'Heard'}</b>}{c.film && <span className="row-meta">Sound only</span>}</span>
-          {at > 0 && length > 0 && !heard && <span className="crow-bar"><i style={{ width: `${Math.min(100, (at / length) * 100)}%` }} /></span>}
-        </span>
-      </button>
+      {/* The teacher's photo and name open their page. The title and everything else plays the class. */}
+      {showTeacher && <a className="crow-who" href={'#/teacher/' + c.teacherId} aria-label={(teacher?.name || 'Teacher') + ': open their page'}><Avatar t={teacher} size={44} /></a>}
+      <div className="row-text" onClick={act}>
+        <span className="row-title">{c.title}</span>
+        {(showTeacher || c.topic) && <span className="row-meta">{showTeacher && teacher && <a href={'#/teacher/' + c.teacherId} onClick={(e) => e.stopPropagation()}>{teacher.name}</a>}{showTeacher && teacher && c.topic ? ' · ' : ''}{c.topic}</span>}
+        <span className="crow-badges"><Badge c={c} date />{heard && <b className="row-heard">✓ {c.kind === 'video' ? 'Watched' : 'Heard'}</b>}{c.film && <span className="row-meta">Sound only</span>}</span>
+        {at > 0 && length > 0 && !heard && <span className="crow-bar"><i style={{ width: `${Math.min(100, (at / length) * 100)}%` }} /></span>}
+      </div>
       <button className={'crow-save' + (saved ? ' on' : '')} aria-pressed={saved} aria-label={(saved ? 'Saved to Kol SCA: ' : 'Save to Kol SCA: ') + c.title} title={saved ? 'Saved to Kol SCA' : 'Save to Kol SCA'} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={22} fill={saved ? 'currentColor' : 'none'} /></button>
       <button className="crow-play" onClick={act} aria-label={(active ? 'Pause ' : elsewhere ? 'Open ' : 'Play ') + c.title}>{active ? <IPause size={18} /> : <IPlay size={18} />}</button>
     </div>

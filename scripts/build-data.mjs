@@ -303,6 +303,8 @@ const docs = [];
   // The public podcast feed behind each Spotify show, where one exists, and the audio file for each episode in it.
   const feeds = await json('content/spotify-feeds.json').catch(() => ({}));
   let feedsSaved = false, feedLooks = 0, ownAudio = 0, spotifyOnly = 0;
+  // Feed links staff pasted in the "App - Spotify feeds" tab, by show. An Apple Podcasts link works too.
+  const pasted = new Map(((await staffTab('feeds')) || []).filter((r) => r.feed && showId(r.spotify)).map((r) => [showId(r.spotify), r.feed.trim()]));
   const seenShow = new Set();
   for (const { t, url } of spotifyShows) {
     if (seenShow.has(showId(url))) continue;
@@ -334,6 +336,16 @@ const docs = [];
     // whose audio file is not known yet, or once a day. A few shows per update, so no run is slowed by this.
     const fd = feeds[sid] || (feeds[sid] = { rss: '', lookedAt: 0, readAt: 0, audio: {} });
     try {
+      const link = pasted.get(sid);
+      if (link && fd.pasted !== link && !FIXTURES) {
+        fd.pasted = link; feedsSaved = true;
+        const appleId = applePodcastId(link);
+        const url = appleId ? feedFromAppleLookup(await get(appleLookupUrl(appleId))) : link;
+        const items = url ? parseFeed(await get(url)).items : [];
+        // A pasted link is still checked against the show's own episodes, so a wrong link cannot put the wrong audio on a class.
+        if (isSameShow(show.episodes, items)) { fd.rss = url; fd.audio = matchEpisodes(show.episodes, items); fd.readAt = Date.now(); console.log(`  ✓ feed link from the sheet for "${show.name.trim()}": ${Object.keys(fd.audio).length} of ${show.episodes.length} episodes`); }
+        else { warnings.push(`Spotify feeds tab: the feed link for "${show.name.trim()}" does not have the same episodes as the show, so it was not used`); console.warn(`  ! pasted feed for "${show.name.trim()}" does not match the show`); }
+      }
       if (!fd.rss && Date.now() - fd.lookedAt > 7 * 86400e3 && feedLooks < 20 && !FIXTURES) {
         feedLooks++; fd.lookedAt = Date.now(); feedsSaved = true;
         const tried = [];

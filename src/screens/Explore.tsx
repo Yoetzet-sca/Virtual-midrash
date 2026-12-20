@@ -73,7 +73,9 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   // Three states, never two at once. Still looking: the results are a beat behind the typing, the index of what was
   // said in each class is on its way, or the older classes are. Nothing found: only once all of that has finished.
   const total = found.length + foundTeachers.length + answers.length + foundDocs.length;
-  const looking = slow !== needle || (!index && !indexFailed) || !!data.older;
+  // While the results are still catching up with what was typed, the old ones are taken away, not left on show.
+  const behind = slow !== needle;
+  const looking = behind || (!index && !indexFailed) || !!data.older;
   // This week's shortcuts
   const now = new Date();
   const todayKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
@@ -88,7 +90,7 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   ].filter(Boolean) as { label: string; value: string; go: () => void }[];
   return (
     <div className="page">
-      <div className="head"><h1>Explore</h1><span className="grow" /><a className="chip outline" href="#/saved">Your classes</a><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
+      <div className="head"><h1>Explore</h1><span className="grow" /><a className="chip outline" href="#/saved">My Classes</a><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
       <label className="search"><ISearch size={20} /><span className="sr">Search</span>
         <input ref={box} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search or ask a question" />
         {q && <button type="button" className="search-x" onClick={() => { setQ(''); box.current?.focus(); }} aria-label="Clear search">×</button>}
@@ -96,6 +98,7 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
       {needle ? (
         <>
           <FilterBar data={data} base={everyFound} />
+          {!behind && <>
           {allFound.length > 1 && <button className="btn wide" onClick={() => pickTopic('q:' + needle)}>Swipe through all {allFound.length} in the feed</button>}
           {foundTeachers.length > 0 && <div className="people one">{foundTeachers.map((t) => <a key={t.id} className="person" href={'#/teacher/' + t.id}><Avatar t={t} /><span>{t.name}</span></a>)}</div>}
           {answers.length > 0 && <>
@@ -105,9 +108,10 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
           </>}
           <div className="rows">{found.map((c) => <ClassRow key={c.id} c={c} teacher={teacher(c.teacherId)} />)}</div>
           {foundDocs.length > 0 && <><div className="label">TO READ</div><div className="rows">{foundDocs.map((d) => <DocRow key={d.id} d={d} teacher={teacher(d.teacherId)} />)}</div></>}
+          </>}
           {looking && <>
-            {total > 0 && <p className="muted small">Still looking through {data.older ? 'older classes' : 'what was said in each class'}…</p>}
-            <SkeletonRows n={total > 0 ? 2 : 5} label={`Searching for ${needle}`} />
+            {total > 0 && !behind && <p className="muted small">Still looking through {data.older ? 'older classes' : 'what was said in each class'}…</p>}
+            <SkeletonRows n={total > 0 && !behind ? 2 : 5} label={`Searching for ${needle}`} />
           </>}
           {indexFailed && <Trouble text={total > 0 ? 'Could not search inside the classes, so these are matches by title only.' : 'Could not search inside the classes just now.'} onRetry={() => { setIndexFailed(false); setTries(tries + 1); }} />}
           {data.olderFailed && <Trouble text={total > 0 ? 'The older classes did not load, so some results may be missing.' : 'The older classes did not load, so this search could not finish.'} onRetry={retryOlder} />}

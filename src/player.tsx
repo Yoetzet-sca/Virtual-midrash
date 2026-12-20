@@ -62,6 +62,9 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
       a.playbackRate = getPrefs().rate || 1;
     });
     on('timeupdate', () => {
+      // Still loading a class that will pick up part-way in: the clock keeps showing the saved place, and nothing is
+      // recorded, until the player has actually moved there.
+      if (resumeAt.current > 5 || (a.seeking && a.currentTime < 1)) return;
       setTime(a.currentTime);
       const c = clsRef.current;
       // Real listening time (ignores skipping ahead): only small forward steps while playing count.
