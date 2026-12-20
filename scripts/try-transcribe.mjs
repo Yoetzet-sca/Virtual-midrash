@@ -18,6 +18,8 @@ for (const c of picks) {
   console.log(`sent file: ${((await stat('/tmp/try/a.mp3')).size / 1048576).toFixed(1)} MB at ${kbps} kbps`);
   const tries = {
     'native, audio only': ['https://api.deepinfra.com/v1/inference/openai/whisper-large-v3-turbo', { audio: 1 }],
+    'native + temperature 0': ['https://api.deepinfra.com/v1/inference/openai/whisper-large-v3-turbo', { audio: 1, temperature: '0' }],
+    'native + initial_prompt': ['https://api.deepinfra.com/v1/inference/openai/whisper-large-v3-turbo', { audio: 1, initial_prompt: hint }],
     'native + initial_prompt + temperature': ['https://api.deepinfra.com/v1/inference/openai/whisper-large-v3-turbo', { audio: 1, initial_prompt: hint, temperature: '0' }],
     'native + language en': ['https://api.deepinfra.com/v1/inference/openai/whisper-large-v3-turbo', { audio: 1, language: 'en' }],
     'openai-style, verbose_json': ['https://api.deepinfra.com/v1/openai/audio/transcriptions', { file: 1, model: 'openai/whisper-large-v3-turbo', response_format: 'verbose_json', temperature: '0', prompt: hint }],
@@ -26,7 +28,7 @@ for (const c of picks) {
   };
   for (const [name, [url, fields]] of Object.entries(tries)) {
     const f = new FormData();
-    for (const [k, v] of Object.entries(fields)) f.append(k, v === 1 ? new Blob([bytes], { type: 'audio/mpeg' }) : v, v === 1 ? 'class.mp3' : undefined);
+    for (const [k, v] of Object.entries(fields)) { if (v === 1) f.append(k, new Blob([bytes], { type: 'audio/mpeg' }), 'class.mp3'); else f.append(k, v); }
     const t0 = Date.now();
     try {
       const r = await fetch(url, { method: 'POST', headers: { authorization: `bearer ${KEY}` }, body: f, signal: AbortSignal.timeout(600000) });
