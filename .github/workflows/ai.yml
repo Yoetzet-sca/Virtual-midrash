@@ -54,6 +54,7 @@ jobs:
         run: node scripts/ai.mjs
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           AI_MAX_CLASSES: ${{ inputs.max_classes || vars.AI_MAX_CLASSES || '20' }}
           # 0 = no cap: work through the whole library, a couple of hours of audio per hourly run.
@@ -72,10 +73,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
       # GitHub's own hourly timer often skips runs, so while classes are still waiting this job waits out the
       # transcription allowance and starts the next run itself. Set the repository variable AI_PAUSE to 1 to stop.
-      - name: Start the next run in 50 minutes
+      # With paid transcription there is no hourly allowance to wait out: while runs keep finishing classes, the next
+      # one starts after two minutes. On the free allowance, or once a service asks to slow down, it waits 50.
+      - name: Start the next run
         if: ${{ steps.ai.outputs.waiting != '0' && steps.ai.outputs.waiting != '' && vars.AI_PAUSE != '1' }}
         run: |
-          sleep 3000
+          sleep ${{ steps.ai.outputs.fast == '1' && '120' || '3000' }}
           gh api -X POST repos/${{ github.repository }}/actions/workflows/ai.yml/dispatches -f ref=main
         env:
           GH_TOKEN: ${{ github.token }}

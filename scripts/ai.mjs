@@ -2,7 +2,7 @@
 //
 //   1. Reads the class list (public/data/app.json — run `npm run data` first).
 //   2. For classes not done yet: downloads the audio to this machine only for the moment it takes to
-//      shrink it, sends it to Groq (Whisper) for a transcript, then sends the transcript text to Gemini.
+//      shrink it, sends it to DeepInfra (or Groq, when no DeepInfra key is set) for a Whisper transcript, then sends the transcript text to Gemini.
 //   3. Saves what the site publishes in content/ai/<id>.json (summary, subjects, questions, search words).
 //      The full transcripts go to ai-transcripts/ (kept in the job's private cache, not in the repository).
 //
@@ -24,13 +24,16 @@ const VERSION = 6; // 6: a part title the checker rejects is dropped; only the s
 
 const run = promisify(execFile);
 const root = new URL('..', import.meta.url);
-const GROQ = process.env.GROQ_API_KEY, GEMINI = process.env.GEMINI_API_KEY;
+const GROQ = process.env.GROQ_API_KEY, GEMINI = process.env.GEMINI_API_KEY, DEEPINFRA = process.env.DEEPINFRA_API_KEY;
+// Transcription: DeepInfra when its key is set (paid by the minute, no hourly allowance), otherwise Groq's free tier.
+// Both run the same Whisper model, so the transcripts are the same kind either way.
+const FAST = !!DEEPINFRA;
 const MAX_CLASSES = Number(process.env.AI_MAX_CLASSES || 20);
-const MAX_MINUTES = Number(process.env.AI_MAX_MINUTES || 600);
+const MAX_MINUTES = Number(process.env.AI_MAX_MINUTES || (FAST ? 6000 : 600));
 const ONLY_UNDER_MIN = Number(process.env.AI_ONLY_UNDER_MINUTES || 75);
 const TOTAL_CAP = Number(process.env.AI_TOTAL_CAP || 0); // stop once this many classes have summaries in all (0 = no cap)
-console.log(`Keys present — Groq: ${GROQ ? 'yes' : 'NO'}, Gemini: ${GEMINI ? 'yes' : 'NO'}`);
-if (!GROQ || !GEMINI) { console.error('Both GROQ_API_KEY and GEMINI_API_KEY must be set as repository secrets.'); process.exit(1); }
+console.log(`Keys present — DeepInfra: ${DEEPINFRA ? 'yes' : 'no'}, Groq: ${GROQ ? 'yes' : 'no'}, Gemini: ${GEMINI ? 'yes' : 'NO'}. Transcribing with ${FAST ? 'DeepInfra' : 'Groq'}.`);
+if (!(GROQ || DEEPINFRA) || !GEMINI) { console.error('GEMINI_API_KEY and one of DEEPINFRA_API_KEY or GROQ_API_KEY must be set as repository secrets.'); process.exit(1); }
 
 const data = JSON.parse(await readFile(new URL('public/data/app.json', root), 'utf8'));
 const settings = JSON.parse(await readFile(new URL('content/settings.json', root), 'utf8'));
@@ -91,6 +94,22 @@ async function transcribe(c) {
   const kbps = Math.max(12, Math.min(24, Math.floor((23 * 8 * 1024) / Math.max(60, c.durationSec))));
   await run('ffmpeg', ['-v', 'error', '-y', '-i', src.pathname, '-ac', '1', '-ar', '16000', '-b:a', `${kbps}k`, small.pathname]);
   const bytes = (await stat(small)).size;
+  const hint = 'A Torah class from the Sephardic community of Brooklyn. Words that may come up: Parasha, Halakha, Gemara, Mishna, Rashi, Rambam, Shulhan Arukh, Berakhot, Shabbat, Bava Batra, Arakhin, Tosafot, pasuk, Hashem, misvah, tefillah, Hakhamim.';
+  const shape = (j) => ({ text: j.text || '', language: j.language || '', sentMb: +(bytes / 1048576).toFixed(1), by: FAST ? 'deepinfra' : 'groq', segments: (j.segments || []).map((s) => ({ start: +Number(s.start).toFixed(1), end: +Number(s.end).toFixed(1), text: String(s.text || '').trim() })) });
+  if (FAST) {
+    const f = new FormData();
+    f.append('audio', new Blob([await readFile(small)], { type: 'audio/mpeg' }), 'class.mp3');
+    f.append('initial_prompt', hint); f.append('temperature', '0');
+    const r = await fetch(`https://api.deepinfra.com/v1/inference/${process.env.DEEPINFRA_MODEL || 'openai/whisper-large-v3-turbo'}`, { method: 'POST', headers: { authorization: `bearer ${DEEPINFRA}` }, body: f, signal: AbortSignal.timeout(600000) });
+    await rm(src, { force: true }); await rm(small, { force: true });
+    if (r.status === 429) throw new SlowDown(`Transcription rate limit: ${(await r.text()).slice(0, 200)}`);
+    if (r.status === 401 || r.status === 402 || r.status === 403) throw new SlowDown(`Transcription account problem (${r.status}): ${(await r.text()).slice(0, 200)}`);
+    if (!r.ok) throw new Error(`DeepInfra ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    const out = shape(await r.json());
+    // A long class that comes back nearly empty is a failed job, not a quiet class.
+    if (c.durationSec > 300 && out.text.split(/\s+/).length < c.durationSec / 20) throw new Error(`DeepInfra returned only ${out.text.split(/\s+/).length} words for a ${Math.round(c.durationSec / 60)}-minute class`);
+    return out;
+  }
   const form = new FormData();
   form.append('file', new Blob([await readFile(small)], { type: 'audio/mpeg' }), 'class.mp3');
   form.append('model', process.env.GROQ_MODEL || 'whisper-large-v3-turbo');
@@ -237,7 +256,7 @@ for (const c of queue) {
     console.log(`  Parts: ${ai.chapters.map((x) => `${Math.floor(x.at / 60)}:${String(x.at % 60).padStart(2, '0')} ${x.title}`).join(' | ')}`);
     console.log(`  Transcript opens: ${tx.text.slice(0, 220).replace(/\s+/g, ' ')}…`);
   } catch (e) {
-    if (e instanceof SlowDown && /^Groq/.test(e.message) && !groqResting) { groqResting = true; console.log(`\n⏸ Transcription paused — ${e.message}`); continue; }
+    if (e instanceof SlowDown && /^(Groq|Transcription)/.test(e.message) && !groqResting) { groqResting = true; console.log(`\n⏸ Transcription paused — ${e.message}`); continue; }
     if (e instanceof SlowDown) { stoppedByGemini = true; console.log(`\n⏸ Stopping for now — ${e.message}`); break; }
     failed++;
     console.log(`\n! ${teacherName(c.teacherId)} — ${c.title}: ${e.message}`);
@@ -272,5 +291,5 @@ for (const c of stoppedByGemini ? [] : videos) {
   }
 }
 await rm(new URL('.ai-tmp/', root), { recursive: true, force: true });
-if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `waiting=${todo.length - done}\n`, { flag: 'a' });
+if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `waiting=${todo.length - done}\nfast=${FAST && done > 0 && !stoppedByGemini ? 1 : 0}\n`, { flag: 'a' });
 console.log(`\nDone this run: ${done} classes (${minutes} minutes transcribed) and ${videosDone} videos. Still waiting: ${todo.length - done} classes, ${videos.length - videosDone} videos.`);
