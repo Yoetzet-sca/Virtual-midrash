@@ -213,6 +213,8 @@ async function gemini(parts, accept, { json = true, seconds = 90, extra = {}, no
     }
     last = `${model} ${r.status}: ${(await r.text()).replace(/\s+/g, ' ').slice(0, 160)}`;
     console.log(`  (${last})`);
+    // The prepaid credit has run out: no model will answer until more is added, so stop here and not class after class.
+    if (r.status === 402) throw new SlowDown('Gemini credit is used up. Add credit in Google AI Studio (Billing) and the next run carries on from here.');
     if (r.status === 429 || r.status === 404) drop(model); // no free allowance, or not available: stop asking it this run
   }
   if (/ 429:/.test(last)) throw new SlowDown(`Gemini rate limit: ${last}`);
