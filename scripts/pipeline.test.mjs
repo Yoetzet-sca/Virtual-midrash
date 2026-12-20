@@ -543,3 +543,23 @@ test('spotify: episodes become class records and a show is matched to its teache
   assert.ok(showIsBy({ name: 'The Parasha with Rabbi Dweck', publisher: 'Joseph Dweck' }, 'Rabbi Joseph Dweck'));
   assert.ok(!showIsBy({ name: 'Daily Halacha', publisher: 'Rabbi Eli Mansour' }, 'Rabbi Joey Soffer'));
 });
+
+test('a Spotify show is matched to its public feed by its episodes, and each episode to its audio file', async () => {
+  const { matchEpisodes, isSameShow, candidates } = await import('./lib/podfeed.mjs');
+  const eps = [
+    { id: 'a', title: 'Makkot 18b', date: '2026-08-13T12:00:00.000Z', durationSec: 1090 },
+    { id: 'b', title: 'Makkot 18a', date: '2026-08-12T12:00:00.000Z', durationSec: 1200 },
+    { id: 'c', title: 'Makkot 17b', date: '2026-08-11T12:00:00.000Z', durationSec: 900 },
+  ];
+  const feed = [
+    { title: 'Makkot 18b', date: '2026-08-13T10:00:00.000Z', durationSec: 1091, audioUrl: 'https://x/18b.mp3' },
+    { title: 'Makkot – 18a', date: '2026-08-12T10:00:00.000Z', durationSec: 1200, audioUrl: 'https://x/18a.mp3' },
+    { title: 'Renamed in the feed', date: '2026-08-11T09:00:00.000Z', durationSec: 901, audioUrl: 'https://x/17b.mp3' },
+  ];
+  assert.deepEqual(matchEpisodes(eps, feed), { a: 'https://x/18b.mp3', b: 'https://x/18a.mp3', c: 'https://x/17b.mp3' });
+  assert.equal(isSameShow(eps, feed), true);
+  // Another teacher's show with the same kind of titles but different classes is not accepted.
+  assert.equal(isSameShow(eps, [{ title: 'Makkot 2a', date: '2025-01-01T00:00:00.000Z', durationSec: 2000, audioUrl: 'u' }, { title: 'Makkot 18b', date: '2025-03-01T00:00:00.000Z', durationSec: 2400, audioUrl: 'u' }]), false);
+  const found = candidates(JSON.stringify({ results: [{ collectionName: 'Cooking Daily', feedUrl: 'https://no' }, { collectionName: 'Massekhet Makkot with Rabbi Nathan Dweck', feedUrl: 'https://yes' }, { collectionName: 'No feed here' }] }), 'Massekhet Makkot with Rabbi Nathan Dweck ');
+  assert.deepEqual(found.map((x) => x.url), ['https://yes']);
+});

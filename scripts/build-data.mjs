@@ -16,6 +16,7 @@ import { lock } from './lib/lock.mjs';
 import { applyOverrides } from './lib/overrides.mjs';
 import { accountVideos } from './lib/instagram.mjs';
 import { spotifyToken, spotifyApi, showEpisodes, showId } from './lib/spotify.mjs';
+import { matchEpisodes, isSameShow, candidates } from './lib/podfeed.mjs';
 import { STAFF_TABS, staffRows, applyTeacherEdits, isoDate, modeOf, dayOf, instagramCode } from './lib/staff.mjs';
 import { dafFor, weekInfo } from './lib/calendar.mjs';
 import { channelIdFrom, feedUrl, parseYoutube, teacherForTitle, allVideos, samePerson } from './lib/youtube.mjs';
@@ -299,6 +300,9 @@ const docs = [];
   for (const c of classes) { if (!mine.has(c.teacherId)) mine.set(c.teacherId, []); mine.get(c.teacherId).push({ title: plain(c.title), raw: c.title, sec: c.durationSec, day: day(c.date) }); }
   const spotifyFound = await json('content/spotify-found.json').catch(() => ({}));
   let spotifySaved = false, spotifyPaused = '', spotifyAsked = 0;
+  // The public podcast feed behind each Spotify show, where one exists, and the audio file for each episode in it.
+  const feeds = await json('content/spotify-feeds.json').catch(() => ({}));
+  let feedsSaved = false, feedLooks = 0, ownAudio = 0, spotifyOnly = 0;
   const seenShow = new Set();
   for (const { t, url } of spotifyShows) {
     if (seenShow.has(showId(url))) continue;
@@ -326,6 +330,28 @@ const docs = [];
       if (!kept) continue;
       }
     }
+    // Find the show's public feed (once; looked for again weekly if there was none), and read it when there are episodes
+    // whose audio file is not known yet, or once a day. A few shows per update, so no run is slowed by this.
+    const fd = feeds[sid] || (feeds[sid] = { rss: '', lookedAt: 0, readAt: 0, audio: {} });
+    try {
+      if (!fd.rss && Date.now() - fd.lookedAt > 7 * 86400e3 && feedLooks < 20 && !FIXTURES) {
+        feedLooks++; fd.lookedAt = Date.now(); feedsSaved = true;
+        const tried = [];
+        for (const term of [show.name.trim(), `${show.name.trim()} ${t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Dr\.) /, '')}`]) {
+          for (const cand of candidates(await get(appleSearchUrl(term)), show.name)) {
+            if (tried.includes(cand.url)) continue;
+            tried.push(cand.url);
+            const items = parseFeed(await get(cand.url)).items;
+            if (isSameShow(show.episodes, items)) { fd.rss = cand.url; fd.audio = matchEpisodes(show.episodes, items); fd.readAt = Date.now(); break; }
+          }
+          if (fd.rss) break;
+        }
+        console.log(fd.rss ? `  ✓ feed found for "${show.name.trim()}": ${fd.rss} (${Object.keys(fd.audio).length} of ${show.episodes.length} episodes)` : `  · no public feed found for "${show.name.trim()}" (${tried.length} looked at)`);
+      } else if (fd.rss && !FIXTURES && feedLooks < 20 && (show.episodes.some((e) => !fd.audio[e.id]) ? Date.now() - fd.readAt > 3600e3 : Date.now() - fd.readAt > 86400e3)) {
+        feedLooks++;
+        fd.audio = { ...fd.audio, ...matchEpisodes(show.episodes, parseFeed(await get(fd.rss)).items) }; fd.readAt = Date.now(); feedsSaved = true;
+      }
+    } catch (e) { console.warn(`  ! feed for "${show.name.trim()}": ${e.message}`); }
     try {
       if (!t.photo) t.photo = show.image;
       const have = mine.get(t.id) || (mine.set(t.id, []), mine.get(t.id));
@@ -347,7 +373,10 @@ const docs = [];
         if (twin && same < 2) pairs.push(`"${e.title.slice(0, 44)}" = "${twin.raw.slice(0, 44)}"`);
         if (dup) { same++; continue; }
         have.push({ title, raw: e.title, sec: e.durationSec, day: d, spotify: true });
-        classes.push({ id: `sp:${e.id}`, teacherId: t.id, title: e.title, date: e.date, durationSec: e.durationSec, audioUrl: '', spotify: e.id, image: '', link: e.link, topic: topicFor(e.title, null) || topicFor(show.name, t.defaultTopic || null), kind: 'audio' });
+        // With the audio file in hand the class plays in the app's own player; without it, in Spotify's.
+        const audioUrl = fd.audio[e.id] || '';
+        if (audioUrl) ownAudio++; else spotifyOnly++;
+        classes.push({ id: `sp:${e.id}`, teacherId: t.id, title: e.title, date: e.date, durationSec: e.durationSec, audioUrl, ...(audioUrl ? {} : { spotify: e.id }), image: '', link: e.link, topic: topicFor(e.title, null) || topicFor(show.name, t.defaultTopic || null), kind: 'audio' });
         added++;
       }
       console.log(`✓ ${t.name}: ${added} episodes on Spotify ("${show.name.trim()}")${same ? ` — ${same} left out, already in the app, e.g. ${pairs.join('; ')}` : ''}`);
@@ -357,6 +386,8 @@ const docs = [];
     }
   }
   if (spotifySaved) await writeFile(new URL('content/spotify-found.json', root), JSON.stringify(spotifyFound, null, 1) + '\n');
+  if (feedsSaved) await writeFile(new URL('content/spotify-feeds.json', root), JSON.stringify(feeds, null, 1) + '\n');
+  if (ownAudio + spotifyOnly) console.log(`✓ Spotify shows: ${ownAudio} episodes play in the app's own player, ${spotifyOnly} still need Spotify's`);
 }
 
 classes.sort((a, b) => b.date.localeCompare(a.date));
