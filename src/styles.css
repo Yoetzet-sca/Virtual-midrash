@@ -541,6 +541,7 @@ input::placeholder { color: var(--sky); opacity: 1; }
 @supports (width: 1cqw) {
   .shell .card-stage { container-type: size; }
   .shell .card-photo.video, .shell .feed.has-ded .card-photo.video { width: min(calc(100cqw - 24px), 460px, calc(100cqh * 16 / 9)); }
+  .shell .card-photo:not(.video) { height: min(100cqh, calc(100cqw - 56px), 340px); }
 }
 
 /* Spotify episodes play in Spotify's embedded player. */
