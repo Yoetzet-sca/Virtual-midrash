@@ -90,6 +90,8 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
   const play = useCallback((c: ClassItem, at?: number) => {
     const a = audio.current!;
     setError('');
+    // Spotify, Instagram and YouTube classes have their own players: there is no sound file here to play.
+    if (!c.audioUrl) { a.pause(); return; }
     if (clsRef.current?.id !== c.id) {
       // Moving to another class: keep the place in the one being left, so coming back picks up where it stopped.
       const was = clsRef.current;

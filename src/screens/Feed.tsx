@@ -183,7 +183,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
     const next = cards.find((c) => c.id === active);
     if (!next) return;
     if (Date.now() - started.current < 5000) learn(['t:' + p.cls.teacherId, p.cls.topic && 'k:' + p.cls.topic], -1); // swiped away within seconds
-    if (next.kind === 'video') { p.pause(); return; } // videos start when tapped
+    if (next.kind === 'video' || !next.audioUrl) { p.pause(); return; } // videos and Spotify or Instagram classes start when tapped
     started.current = Date.now();
     p.play(next);
     // eslint-disable-next-line react-hooks/exhaustive-deps
