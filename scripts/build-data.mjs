@@ -298,7 +298,7 @@ const docs = [];
   const mine = new Map();
   for (const c of classes) { if (!mine.has(c.teacherId)) mine.set(c.teacherId, []); mine.get(c.teacherId).push({ title: plain(c.title), raw: c.title, sec: c.durationSec, day: day(c.date) }); }
   const spotifyFound = await json('content/spotify-found.json').catch(() => ({}));
-  let spotifySaved = false, spotifyPaused = '';
+  let spotifySaved = false, spotifyPaused = '', spotifyAsked = 0;
   const seenShow = new Set();
   for (const { t, url } of spotifyShows) {
     if (seenShow.has(showId(url))) continue;
@@ -309,15 +309,22 @@ const docs = [];
     let show = kept;
     try {
       if (spotifyPaused) throw new Error(spotifyPaused);
+      // Spotify allows a small app few questions. A show already on file is looked at again only every six hours, at
+      // most twelve shows in one update, and not at all until a pause Spotify asked for has passed.
+      if (kept && (Date.now() < (spotifyFound._pausedUntil || 0) || Date.now() - (kept.checkedAt || 0) < 6 * 3600e3 || spotifyAsked >= 12)) throw new Error('not due');
+      spotifyAsked++;
       const fresh = await showEpisodes(spotify, sid, kept ? 1 : 40);
       const ids = new Set(fresh.episodes.map((e) => e.id));
-      show = spotifyFound[sid] = { name: fresh.name, image: fresh.image, episodes: [...fresh.episodes, ...(kept?.episodes || []).filter((e) => !ids.has(e.id))] };
+      show = spotifyFound[sid] = { name: fresh.name, image: fresh.image, checkedAt: Date.now(), episodes: [...fresh.episodes, ...(kept?.episodes || []).filter((e) => !ids.has(e.id))] };
       spotifySaved = true;
     } catch (e) {
-      if (/slow down/.test(e.message)) spotifyPaused = e.message; // no more questions this hour
+      if (e.message === 'not due') { if (!kept) continue; }
+      else {
+      if (/slow down/.test(e.message)) { spotifyPaused = e.message; const m = /in (\d+) (minutes|seconds)/.exec(e.message); spotifyFound._pausedUntil = Date.now() + (m ? Number(m[1]) * (m[2] === 'minutes' ? 60e3 : 1e3) : 3600e3); spotifySaved = true; }
       warnings.push(`Spotify show ${kept ? 'not refreshed' : 'failed'} for ${t.name}: ${e.message}`);
       console.warn(`! ${t.name}: ${e.message}${kept ? ' — showing what was found before' : ''}`);
       if (!kept) continue;
+      }
     }
     try {
       if (!t.photo) t.photo = show.image;
