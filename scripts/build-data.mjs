@@ -155,19 +155,6 @@ for (const t of teachers) {
   }
 }
 
-for (const t of teachers) for (const url of t.spotify || []) if (spotify) spotifyShows.push({ t, url });
-for (const { t, url } of spotifyShows) {
-  try {
-    const show = await showEpisodes(spotify, showId(url));
-    if (!t.photo) t.photo = show.image;
-    for (const e of show.episodes) classes.push({ id: `sp:${e.id}`, teacherId: t.id, title: e.title, date: e.date, durationSec: e.durationSec, audioUrl: '', spotify: e.id, image: '', link: e.link, topic: topicFor(e.title, t.defaultTopic || null), kind: 'audio' });
-    console.log(`✓ ${t.name}: ${show.episodes.length} episodes on Spotify ("${show.name}")`);
-  } catch (e) {
-    warnings.push(`Spotify show failed for ${t.name}: ${e.message}`);
-    console.warn(`! ${t.name}: ${e.message}`);
-  }
-}
-
 // ---- Videos from YouTube channels ---------------------------------------------
 // Each video is filed under the teacher named in its title; otherwise under the SCA itself.
 for (const y of settings.youtube || []) {
@@ -295,6 +282,46 @@ const docs = [];
   }
   if (rows.length) console.log(`✓ Instagram: ${added} videos listed`);
 }
+// ---- Spotify shows ---------------------------------------------------------------
+// A teacher's main "feed" may be a Spotify show, and "spotify" in content/settings.json lists more shows by teacher
+// name. They are read last, so that an episode the app already has from the teacher's own podcast, SoundCloud or
+// YouTube is not added a second time: the same title, or the same length within a few days, counts as the same class.
+{
+  for (const x of settings.spotify || []) {
+    if (!spotify) break;
+    const id = whoNamed(x.teacher);
+    const t = teachers.find((y) => y.id === id);
+    if (t) spotifyShows.push({ t, url: x.url }); else warnings.push(`Spotify — no teacher called "${x.teacher}", so ${x.url} was not read`);
+  }
+  const plain = (s) => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9\u0590-\u05ff]+/g, ' ').trim();
+  const day = (d) => Date.parse(d) / 86400000;
+  const mine = new Map();
+  for (const c of classes) { if (!mine.has(c.teacherId)) mine.set(c.teacherId, []); mine.get(c.teacherId).push({ title: plain(c.title), sec: c.durationSec, day: day(c.date) }); }
+  const seenShow = new Set();
+  for (const { t, url } of spotifyShows) {
+    if (seenShow.has(showId(url))) continue;
+    seenShow.add(showId(url));
+    try {
+      const show = await showEpisodes(spotify, showId(url));
+      if (!t.photo) t.photo = show.image;
+      const have = mine.get(t.id) || (mine.set(t.id, []), mine.get(t.id));
+      let added = 0, same = 0;
+      for (const e of show.episodes) {
+        const title = plain(e.title), d = day(e.date);
+        const dup = have.some((h) => (title.length > 5 && h.title === title) || (e.durationSec > 60 && h.sec > 60 && Math.abs(h.sec - e.durationSec) <= Math.max(3, e.durationSec * 0.01) && Math.abs(h.day - d) <= 4));
+        if (dup) { same++; continue; }
+        have.push({ title, sec: e.durationSec, day: d });
+        classes.push({ id: `sp:${e.id}`, teacherId: t.id, title: e.title, date: e.date, durationSec: e.durationSec, audioUrl: '', spotify: e.id, image: '', link: e.link, topic: topicFor(e.title, null) || topicFor(show.name, t.defaultTopic || null), kind: 'audio' });
+        added++;
+      }
+      console.log(`✓ ${t.name}: ${added} episodes on Spotify ("${show.name.trim()}")${same ? ` — ${same} left out, already in the app` : ''}`);
+    } catch (e) {
+      warnings.push(`Spotify show failed for ${t.name}: ${e.message}`);
+      console.warn(`! ${t.name}: ${e.message}`);
+    }
+  }
+}
+
 classes.sort((a, b) => b.date.localeCompare(a.date));
 // AI summaries (made by scripts/ai.mjs): a topic where the title gave none, the parts of the class, and the search index.
 const sidOf = (id) => createHash('sha1').update(id).digest('hex').slice(0, 10);
