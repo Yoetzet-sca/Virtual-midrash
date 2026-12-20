@@ -1,0 +1,24 @@
+name: Try transcription
+# Run by hand: sends one or two classes to the transcription service in several ways and prints the word counts. Saves nothing.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: npm run data
+        env:
+          SHEET_RESOURCES_URL: ${{ secrets.SHEET_RESOURCES_URL }}
+      - run: node scripts/try-transcribe.mjs
+        env:
+          DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
