@@ -251,7 +251,7 @@ const docs = [];
   const { INSTAGRAM_TOKEN: token, INSTAGRAM_USER_ID: asker } = process.env;
   if (accounts.length && !(token && asker)) console.log(`· Instagram: ${accounts.length} account(s) listed, waiting for INSTAGRAM_TOKEN and INSTAGRAM_USER_ID`);
   if (accounts.length && token && asker) {
-    const get = async (url) => (await fetch(url, { headers: { Authorization: `Bearer ${token}` } })).json().catch(() => ({ error: { message: 'no answer' } }));
+    const get = async (url) => (await fetch(url, { headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(20000) })).json().catch(() => ({ error: { message: 'no answer' } }));
     for (const a of accounts) {
       const name = String(a.username || '').replace(/^@/, '');
       const had = found[name] || [];
@@ -298,7 +298,7 @@ const docs = [];
   const mine = new Map();
   for (const c of classes) { if (!mine.has(c.teacherId)) mine.set(c.teacherId, []); mine.get(c.teacherId).push({ title: plain(c.title), raw: c.title, sec: c.durationSec, day: day(c.date) }); }
   const spotifyFound = await json('content/spotify-found.json').catch(() => ({}));
-  let spotifySaved = false;
+  let spotifySaved = false, spotifyPaused = '';
   const seenShow = new Set();
   for (const { t, url } of spotifyShows) {
     if (seenShow.has(showId(url))) continue;
@@ -308,11 +308,13 @@ const docs = [];
     const sid = showId(url), kept = spotifyFound[sid];
     let show = kept;
     try {
+      if (spotifyPaused) throw new Error(spotifyPaused);
       const fresh = await showEpisodes(spotify, sid, kept ? 1 : 40);
       const ids = new Set(fresh.episodes.map((e) => e.id));
       show = spotifyFound[sid] = { name: fresh.name, image: fresh.image, episodes: [...fresh.episodes, ...(kept?.episodes || []).filter((e) => !ids.has(e.id))] };
       spotifySaved = true;
     } catch (e) {
+      if (/slow down/.test(e.message)) spotifyPaused = e.message; // no more questions this hour
       warnings.push(`Spotify show ${kept ? 'not refreshed' : 'failed'} for ${t.name}: ${e.message}`);
       console.warn(`! ${t.name}: ${e.message}${kept ? ' — showing what was found before' : ''}`);
       if (!kept) continue;

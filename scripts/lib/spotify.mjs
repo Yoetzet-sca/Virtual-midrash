@@ -10,6 +10,7 @@ export async function spotifyToken(id, secret, fetcher = fetch) {
     method: 'POST',
     headers: { Authorization: 'Basic ' + Buffer.from(`${id}:${secret}`).toString('base64'), 'Content-Type': 'application/x-www-form-urlencoded' },
     body: 'grant_type=client_credentials',
+    signal: AbortSignal.timeout(20000),
   });
   const j = await r.json().catch(() => ({}));
   if (!j.access_token) throw new Error(`Spotify did not accept the app key (${j.error_description || j.error || r.status})`);
@@ -19,8 +20,14 @@ export async function spotifyToken(id, secret, fetcher = fetch) {
 export function spotifyApi(token, fetcher = fetch) {
   return async (path) => {
     for (let tries = 0; ; tries++) {
-      const r = await fetcher(path.startsWith('http') ? path : API + path, { headers: { Authorization: `Bearer ${token}` } });
-      if (r.status === 429 && tries < 3) { await new Promise((ok) => setTimeout(ok, (Number(r.headers.get('retry-after')) || 2) * 1000)); continue; }
+      const r = await fetcher(path.startsWith('http') ? path : API + path, { headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(20000) });
+      // Told to slow down: wait a few seconds and ask again, but never for long. When Spotify asks for a long pause
+      // (it can ask for hours) the request is given up, and the app keeps the episodes it found earlier.
+      if (r.status === 429) {
+        const wait = Number(r.headers.get('retry-after')) || 2;
+        if (wait > 8 || tries >= 2) throw new Error(`Spotify asked us to slow down (try again in ${wait > 90 ? Math.round(wait / 60) + ' minutes' : wait + ' seconds'})`);
+        await new Promise((ok) => setTimeout(ok, wait * 1000)); continue;
+      }
       const text = await r.text();
       let j = {}; try { j = JSON.parse(text); } catch { /* not JSON */ }
       // After a change of plan, Spotify's servers disagree for a while about whether the owner has Premium: ask again.
