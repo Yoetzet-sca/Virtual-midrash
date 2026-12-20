@@ -9,6 +9,7 @@ import { classShare, clock, matchesTopic, minutes, newFromFollowed, rank, shareL
 import { matches } from '../search';
 import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISave, ISaved, ISearch, IShare, IInfo, IGift } from '../icons';
 import { kept, keep, useKeptScroll } from '../keep';
+import { SpotifyPlayer } from '../spotify';
 import { Embed, KolActs, NoneFound, SkeletonRows, SkeletonTiles, Trouble, Tube, retryOlder, tubeLink } from '../states';
 
 export function useWide() {
@@ -175,7 +176,7 @@ function Post({ c, t, open, setOpen, covered }: { c: ClassItem; t?: Teacher; ope
       </header>
       {/* Instagram's player only starts from a click inside its own frame, so it is on the page from the start: one click plays it. */}
       {embedSrc(c)
-        ? <Embed c={c} t={t} className="d-post-media" frameRef={insta} off={covered} />
+        ? (c.spotify ? (covered ? null : <SpotifyPlayer c={c} t={t} />) : <Embed c={c} t={t} className="d-post-media" frameRef={insta} off={covered} />)
         : isVideo && open && !covered
         ? <Tube c={c} className="d-post-media video" onEnded={() => markHeard(c.id)} />
         : (
@@ -350,7 +351,7 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
         {/* The close button has a bar of its own, so it never sits on top of YouTube's or Spotify's own controls. */}
         <div className="d-panel-top"><span>{t?.name}</span><button className="d-x" onClick={onClose} aria-label="Close">×</button></div>
         {isTube && <Tube key={c.id} c={c} className="d-video" onEnded={() => markHeard(id)} />}
-        {c.spotify && <Embed key={c.id} c={c} t={t} className="d-spot" />}
+        {c.spotify && <SpotifyPlayer key={c.id} c={c} t={t} className="in-panel" />}
         {c.instagram && <Embed key={c.id} c={c} t={t} className="d-insta" tall />}
         <div className="d-panel-body">
           <div className="tags">

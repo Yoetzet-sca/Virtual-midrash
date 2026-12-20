@@ -797,3 +797,24 @@ iframe.wait { opacity: 0; }
 .fchip.p-kol:not(.on) svg { color: #8cc4ff; } .fchip.p-youtube:not(.on) svg { color: #ff7a72; } .fchip.p-instagram:not(.on) svg { color: #d9a8ff; } .fchip.p-spotify:not(.on) svg { color: #4be08a; }
 .feed-brand > span:nth-child(2) { overflow: hidden; } .feed-brand small { overflow: hidden; text-overflow: ellipsis; }
 @media (max-width: 350px) { .feed-brand small { display: none; } }
+
+/* ---- A Spotify class played with our own buttons ---- */
+.spot-player { display: flex; flex-direction: column; gap: 10px; padding: 14px; border-radius: 16px; background: var(--panel); border: 1px solid var(--navy); }
+.spot-player.in-panel { margin: 0 16px; }
+.insta-sheet .spot-player { padding: 0; border: 0; background: none; }
+.spot-main { display: flex; align-items: center; gap: 12px; }
+.spot-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.spot-text b { line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.spot-text small { font-size: 13px; color: var(--soft); }
+.spot-play { flex: none; width: 60px; height: 60px; border: 0; border-radius: 50%; background: var(--orange); color: var(--ink); display: flex; align-items: center; justify-content: center; }
+.spot-play:disabled { background: var(--navy); color: var(--white); }
+.spot-line { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--soft); font-variant-numeric: tabular-nums; }
+.spot-line button { flex: none; min-width: 44px; height: 44px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.5); background: none; font-size: 12px; font-weight: 700; color: var(--white); }
+.spot-line button:disabled { opacity: 0.45; }
+.spot-line input { flex: 1; min-width: 40px; height: 44px; accent-color: var(--orange); }
+.spot-note { margin: 0; padding: 8px 10px; border-radius: 10px; background: rgba(242, 106, 46, 0.2); border: 1px solid var(--orange); font-size: 13px; font-weight: 600; }
+.spot-frame { height: 152px; border-radius: 12px; overflow: hidden; pointer-events: none; opacity: 0.9; }
+.spot-frame.open { pointer-events: auto; opacity: 1; box-shadow: 0 0 0 2px var(--orange); }
+.spot-frame iframe { display: block; width: 100%; height: 152px; border: 0; }
+.spot-by { margin: -2px 0 0; text-align: center; } .spot-by a { color: var(--sky); font-weight: 700; text-decoration: underline; display: inline-block; padding: 6px 2px; }
+.d-post .spot-player { margin-bottom: 2px; }

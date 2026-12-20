@@ -3,6 +3,7 @@ import type { AppData, ClassItem } from '../types';
 import { usePrefs, getPrefs, setPrefs, toggleIn, learn, markHeard } from '../store';
 import { usePlayer } from '../player';
 import { Avatar, Badge, erubLabel, go } from '../ui';
+import { SpotifyPlayer } from '../spotify';
 import { continuing, setFilters, useFilters } from '../filters';
 import { ViewToggle } from './Home';
 import { IWave } from '../icons';
@@ -264,7 +265,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                 {!prefs.swiped && <div className="card-hint">Swipe up for more from {t?.name.split(' ').slice(-1)[0]} · swipe sideways for another teacher · hold Follow to hide a teacher</div>}
                 {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
               </div>
-              {isInsta && <div className="insta-go"><button className="btn wide" onClick={tap}>{c.spotify ? 'Listen in Spotify’s player' : 'Watch the video'}</button></div>}
+              {isInsta && <div className="insta-go"><button className="btn wide" onClick={tap}>{c.spotify ? 'Listen here' : 'Watch the video'}</button></div>}
               {!isVideo && !isInsta && (
                 <div className={'scrub' + (mine ? '' : ' idle')}>
                   {!mine && <button className="scrub-cover" aria-label="Play" onClick={tap} />}
@@ -360,7 +361,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
           <div className="sheet-back" onClick={() => setInsta('')}>
             <div className={'sheet insta-sheet' + (c.spotify ? ' spot' : '')} role="dialog" aria-label={c.title} onClick={(e) => e.stopPropagation()}>
               <div className="spread"><b className="insta-title">{c.title}</b><button className="btn small ghost" onClick={() => setInsta('')}>Close</button></div>
-              <Embed c={c} t={teacher(c.teacherId)} tall />
+              {c.spotify ? <SpotifyPlayer c={c} t={teacher(c.teacherId)} /> : <Embed c={c} t={teacher(c.teacherId)} tall />}
               <div className="label kol-label">IN KOL SCA</div>
               <KolActs c={c} t={teacher(c.teacherId)} />
             </div>
