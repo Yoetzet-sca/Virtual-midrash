@@ -241,34 +241,46 @@ async function transcribeVideo(c) {
 const already = todoAll - todo.length;
 if (TOTAL_CAP && already >= TOTAL_CAP) { console.log(`Trial cap reached: ${already} classes have summaries (cap ${TOTAL_CAP}). Nothing to do.`); process.exit(0); }
 let done = 0, minutes = 0, failed = 0, groqResting = false, stoppedByGemini = false;
-for (const c of queue) {
-  if (done >= MAX_CLASSES || minutes >= MAX_MINUTES || (TOTAL_CAP && already + done >= TOTAL_CAP)) break;
-  if (groqResting && !existsSync(txFile(c))) continue; // only finish ones already transcribed
-  const mins = Math.round(c.durationSec / 60);
-  try {
-    let tx = existsSync(txFile(c)) ? JSON.parse(await readFile(txFile(c), 'utf8')) : null; // already transcribed on an earlier run
-    if (tx && (tooShort(c, tx) || (tx.by === 'deepinfra' && tx.v !== 2))) { await rm(txFile(c), { force: true }); tx = null; } // a cut-short one from before: do it again
-    if (!tx) { tx = await transcribe(c); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); minutes += mins; }
-    const ai = await summarize(c, tx);
-    await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `groq whisper + ${ai.model}` }, null, 1));
-    done++;
-    console.log(`\n✓ ${teacherName(c.teacherId)} — ${c.title} (${mins} min, ${tx.text.split(/\s+/).length} words${tx.sentMb ? ', sent ' + tx.sentMb + ' MB' : ''}, ${ai.model}${ai.quality === 'poor' ? ', marked POOR' : ''})`);
-    console.log(`  Summary: ${ai.summary}`);
-    console.log(`  Subjects: ${ai.subjects.join('; ')}`);
-    console.log(`  Questions: ${ai.questions.join(' | ')}`);
-    console.log(`  Meaning check: ${ai.claims.length ? 'FAILED, summary will not be shown — ' + ai.claims.join(' / ') : 'passed'}`);
-    console.log(`  Words not found in the transcript: ${ai.unsupported.length ? ai.unsupported.join(', ') : 'none'}`);
-    console.log(`  Topic: ${ai.topic || 'none'} (title rules said: ${c.topic || 'none'})`);
-    console.log(`  Parts: ${ai.chapters.map((x) => `${Math.floor(x.at / 60)}:${String(x.at % 60).padStart(2, '0')} ${x.title}`).join(' | ')}`);
-    console.log(`  Transcript opens: ${tx.text.slice(0, 220).replace(/\s+/g, ' ')}…`);
-  } catch (e) {
-    if (e instanceof SlowDown && /^(Groq|Transcription)/.test(e.message) && !groqResting) { groqResting = true; console.log(`\n⏸ Transcription paused — ${e.message}`); continue; }
-    if (e instanceof SlowDown) { stoppedByGemini = true; console.log(`\n⏸ Stopping for now — ${e.message}`); break; }
-    failed++;
-    console.log(`\n! ${teacherName(c.teacherId)} — ${c.title}: ${e.message}`);
-    if (failed >= 4) { console.log('Too many failures in a row; stopping.'); break; }
+// Several classes are worked on at once (AI_PARALLEL, four by default with paid transcription): each waits mostly on
+// the services, so this is several times quicker for the same cost. A class is counted when it is started, so the run
+// never begins more than its limit.
+const PARALLEL = Math.max(1, Number(process.env.AI_PARALLEL || (FAST ? 4 : 1)));
+let next = 0, started = 0, stop = false;
+async function work() {
+  while (!stop && next < queue.length) {
+    const c = queue[next++];
+    await (async () => {
+      started++;
+      if (stop || started > MAX_CLASSES || minutes >= MAX_MINUTES || (TOTAL_CAP && already + done >= TOTAL_CAP)) { stop = true; return; }
+      if (groqResting && !existsSync(txFile(c))) return; // only finish ones already transcribed
+      const mins = Math.round(c.durationSec / 60);
+      try {
+        let tx = existsSync(txFile(c)) ? JSON.parse(await readFile(txFile(c), 'utf8')) : null; // already transcribed on an earlier run
+        if (tx && (tooShort(c, tx) || (tx.by === 'deepinfra' && tx.v !== 2))) { await rm(txFile(c), { force: true }); tx = null; } // a cut-short one from before: do it again
+        if (!tx) { tx = await transcribe(c); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); minutes += mins; }
+        const ai = await summarize(c, tx);
+        await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `groq whisper + ${ai.model}` }, null, 1));
+        done++;
+        console.log(`\n✓ ${teacherName(c.teacherId)} — ${c.title} (${mins} min, ${tx.text.split(/\s+/).length} words${tx.sentMb ? ', sent ' + tx.sentMb + ' MB' : ''}, ${ai.model}${ai.quality === 'poor' ? ', marked POOR' : ''})`);
+        console.log(`  Summary: ${ai.summary}`);
+        console.log(`  Subjects: ${ai.subjects.join('; ')}`);
+        console.log(`  Questions: ${ai.questions.join(' | ')}`);
+        console.log(`  Meaning check: ${ai.claims.length ? 'FAILED, summary will not be shown — ' + ai.claims.join(' / ') : 'passed'}`);
+        console.log(`  Words not found in the transcript: ${ai.unsupported.length ? ai.unsupported.join(', ') : 'none'}`);
+        console.log(`  Topic: ${ai.topic || 'none'} (title rules said: ${c.topic || 'none'})`);
+        console.log(`  Parts: ${ai.chapters.map((x) => `${Math.floor(x.at / 60)}:${String(x.at % 60).padStart(2, '0')} ${x.title}`).join(' | ')}`);
+        console.log(`  Transcript opens: ${tx.text.slice(0, 220).replace(/\s+/g, ' ')}…`);
+      } catch (e) {
+        if (e instanceof SlowDown && /^(Groq|Transcription)/.test(e.message) && !groqResting) { groqResting = true; console.log(`\n⏸ Transcription paused — ${e.message}`); return; }
+        if (e instanceof SlowDown) { stoppedByGemini = true; console.log(`\n⏸ Stopping for now — ${e.message}`); stop = true; return; }
+        failed++;
+        console.log(`\n! ${teacherName(c.teacherId)} — ${c.title}: ${e.message}`);
+        if (failed >= 6) { console.log('Too many failures; stopping.'); stop = true; }
+      }
+    })();
   }
 }
+await Promise.all(Array.from({ length: PARALLEL }, work));
 // ---- Videos (YouTube channels marked "aiSummaries" in content/settings.json) --------------------
 const MAX_VIDEOS = Number(process.env.AI_MAX_VIDEOS || 3);
 const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c));
