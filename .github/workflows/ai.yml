@@ -78,7 +78,8 @@ jobs:
       - name: Start the next run
         if: ${{ steps.ai.outputs.waiting != '0' && steps.ai.outputs.waiting != '' && vars.AI_PAUSE != '1' }}
         run: |
-          sleep ${{ steps.ai.outputs.fast == '1' && '120' || '3000' }}
+          # The quick chain is on only while the file .github/ai-fast exists (remove it to go back to hourly).
+          if [ "${{ steps.ai.outputs.fast }}" = "1" ] && [ -f .github/ai-fast ]; then sleep 120; else sleep 3000; fi
           gh api -X POST repos/${{ github.repository }}/actions/workflows/ai.yml/dispatches -f ref=main
         env:
           GH_TOKEN: ${{ github.token }}
