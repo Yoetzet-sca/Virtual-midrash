@@ -311,6 +311,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
       </div>
 
       <header className="feed-top">
+        <h1 className="sr-only">Kol SCA: Torah classes from the Sephardic Community Alliance</h1>
         <div className="feed-brand">
           <span className="mark"><img src="./brand/vm-mark.png" alt="" /></span>
           <span><strong>Kol SCA</strong><small>Sephardic Community Alliance</small></span>

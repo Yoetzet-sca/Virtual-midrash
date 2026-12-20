@@ -596,3 +596,7 @@ input::placeholder { color: var(--sky); opacity: 1; }
   .reader .r-text p.he { font-size: 12pt; text-align: right; } .reader .r-text h4 { font-size: 9.5pt; margin: 7pt 0 2pt; break-after: avoid; }
   .reader .r-credit { color: #444; font-size: 7.5pt; margin-top: 8pt; }
 }
+
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.d-rail-h h2, h2.d-rail-h { font: inherit; color: inherit; margin: 0; }
+.d-post-h { font: inherit; margin: 0; }

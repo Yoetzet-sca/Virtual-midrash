@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
+import { Component, useEffect, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
 import type { AppData, ClassItem } from './types';
 import { usePrefs, setPrefs, getPrefs } from './store';
 import { PlayerProvider, usePlayer } from './player';
@@ -52,12 +53,14 @@ function Shell({ data }: { data: AppData }) {
   const [route, ...rest] = hash.split('/');
   const arg = rest.length ? decodeURIComponent(rest.join('/')) : undefined;
 
-  if (!prefs.onboarded) {
-    return <Welcome data={data} onDone={() => { setPrefs({ onboarded: true }); location.hash = '/'; }} />;
-  }
+  // Every hook is called before the welcome screen's early return: React needs the same hooks on every render, and
+  // calling these two only after onboarding left a blank screen the moment someone finished or skipped the welcome.
   const wide = useWide();
   // On a computer a class opens over the page you were on, so that page is remembered underneath it.
   const under = useRef<{ route: string; arg?: string } | null>(null);
+  if (!prefs.onboarded) {
+    return <Welcome data={data} onDone={() => { setPrefs({ onboarded: true }); location.hash = '/'; }} />;
+  }
   if (route !== 'class') under.current = { route, arg };
   const page = (r: string, a?: string) => <>
     {r === 'teacher' && <TeacherPage data={data} id={a || ''} />}
@@ -100,6 +103,22 @@ function Shell({ data }: { data: AppData }) {
   );
 }
 
+// If any screen fails, say so and offer a way back, rather than leaving an empty page.
+class Safe extends Component<{ children: ReactNode }, { broke: boolean }> {
+  state = { broke: false };
+  static getDerivedStateFromError() { return { broke: true }; }
+  render() {
+    if (!this.state.broke) return this.props.children;
+    return (
+      <div className="state">
+        <h1>Something went wrong</h1>
+        <p>Sorry about that. Reloading usually fixes it.</p>
+        <button className="btn" onClick={() => { location.hash = '/'; location.reload(); }}>Reload Kol SCA</button>
+      </div>
+    );
+  }
+}
+
 export function App() {
   const [data, setData] = useState<AppData | null>(null);
   const [failed, setFailed] = useState(false);
@@ -121,5 +140,5 @@ export function App() {
   const wanted = data?.older ? [(location.hash.match(/^#\/class\/(.+)/) || [])[1], Object.entries(getPrefs().positions).sort((a, b) => b[1][1] - a[1][1])[0]?.[0]].filter(Boolean).map((x) => { try { return decodeURIComponent(x as string); } catch { return x; } }) : [];
   const waiting = wanted.some((id) => !data!.classes.some((c) => c.id === id));
   if (!data || waiting) return <div className="state"><img src="./brand/sca-icon-white.png" alt="" width={96} /></div>;
-  return <PlayerProvider teachers={data.teachers} classes={data.classes}><Shell data={data} /></PlayerProvider>;
+  return <Safe><PlayerProvider teachers={data.teachers} classes={data.classes}><Shell data={data} /></PlayerProvider></Safe>;
 }

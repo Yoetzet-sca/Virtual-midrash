@@ -199,7 +199,7 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
         <button aria-pressed={saved} aria-label={saved ? 'Saved' : 'Save'} onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={26} fill={saved ? 'currentColor' : 'none'} /></button>
       </div>
       <div className="d-post-text">
-        <a className="d-post-title" href={link}>{c.title}</a>
+        <h2 className="d-post-h"><a className="d-post-title" href={link}>{c.title}</a></h2>
         {c.summary && <p className={'d-post-sum' + (more ? ' open' : '')}><span className="ai-tag">AI summary</span>{c.summary}{!more && <button className="d-post-more" onClick={() => setMore(true)}>more</button>}</p>}
         {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
       </div>
@@ -261,6 +261,7 @@ export function DesktopHome({ data, topic, setTopic }: { data: AppData; topic: s
   return (
     <div className="d-home">
       <div className="d-feed">
+        <h1 className="sr-only">Kol SCA: Torah classes from the Sephardic Community Alliance</h1>
         <form className="d-search" role="search" onSubmit={(e) => { e.preventDefault(); const q = typed.trim(); setTopic(q ? 'q:' + q : 'For You'); }}>
           <ISearch size={20} />
           <input value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search classes, teachers, topics…" aria-label="Search classes" />
@@ -280,12 +281,12 @@ export function DesktopHome({ data, topic, setTopic }: { data: AppData; topic: s
       <aside className="d-rail">
         {dedication && <a className="ded d-ded" href="#/give"><span>Today’s learning is dedicated</span><b>{dedication}</b></a>}
         {going.length > 0 && <section>
-          <div className="d-rail-h">Pick up where you left off</div>
+          <h2 className="d-rail-h">Pick up where you left off</h2>
           {going.map((c) => <a key={c.id} className="d-rail-row" href={'#/class/' + encodeURIComponent(c.id)}><Avatar t={teacher(c.teacherId)} size={40} /><span><b>{c.title}</b><small>{teacher(c.teacherId)?.name} · at {clock(prefs.positions[c.id][0])}</small></span></a>)}
         </section>}
         {suggested.length > 0 && <section>
-          <div className="d-rail-h spread"><span>Teachers to follow</span><a href="#/explore">See all</a></div>
-          {suggested.map(({ t }) => <div key={t.id} className="d-rail-row"><a href={'#/teacher/' + t.id}><Avatar t={t} size={40} /></a><a href={'#/teacher/' + t.id}><b>{t.name}</b><small>{t.title ? t.title.split(' · ')[0] : 'Posted recently'}</small></a><button className="d-post-follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, t.id) })}>Follow</button></div>)}
+          <div className="d-rail-h spread"><h2>Teachers to follow</h2><a href="#/explore">See all</a></div>
+          {suggested.map(({ t }) => <div key={t.id} className="d-rail-row"><a href={'#/teacher/' + t.id} tabIndex={-1} aria-hidden="true"><Avatar t={t} size={40} /></a><a href={'#/teacher/' + t.id}><b>{t.name}</b><small>{t.title ? t.title.split(' · ')[0] : 'Posted recently'}</small></a><button className="d-post-follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, t.id) })}>Follow</button></div>)}
         </section>}
         <p className="muted tiny">Kol SCA · Sephardic Community Alliance · <a href="#/give">Give</a> · <a href="#/privacy">Privacy</a></p>
       </aside>
