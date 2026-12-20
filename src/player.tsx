@@ -7,7 +7,7 @@ import { track, listened } from './analytics';
 type Player = {
   cls: ClassItem | null; playing: boolean; time: number; duration: number; error: string;
   rate: number;
-  play: (c: ClassItem, at?: number) => void; pause: () => void; toggle: (c: ClassItem) => void; seek: (t: number) => void; skip: (by: number) => void; setSpeed: (n: number) => void;
+  play: (c: ClassItem, at?: number) => void; pause: () => void; stop: () => void; toggle: (c: ClassItem) => void; seek: (t: number) => void; skip: (by: number) => void; setSpeed: (n: number) => void;
 };
 const Ctx = createContext<Player | null>(null);
 export const usePlayer = () => useContext(Ctx)!;
@@ -105,6 +105,8 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
   }, [teachers]);
   playRef.current = play;
   const pause = useCallback(() => audio.current?.pause(), []);
+  // Done listening: stop the sound and put the player away. The place in the class is already saved as it plays.
+  const stop = useCallback(() => { audio.current?.pause(); setCls(null); setPlaying(false); }, []);
   const toggle = useCallback((c: ClassItem) => {
     if (clsRef.current?.id === c.id && !audio.current!.paused) audio.current!.pause(); else play(c);
   }, [play]);
@@ -127,6 +129,6 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
     set('nexttrack', next ? () => play(next) : null);
   }, [cls, classes, skip, play]);
 
-  const value = useMemo(() => ({ cls, playing, time, duration, error, rate, play, pause, toggle, seek, skip, setSpeed }), [cls, playing, time, duration, error, rate, play, pause, toggle, seek, skip, setSpeed]);
+  const value = useMemo(() => ({ cls, playing, time, duration, error, rate, play, pause, stop, toggle, seek, skip, setSpeed }), [cls, playing, time, duration, error, rate, play, pause, stop, toggle, seek, skip, setSpeed]);
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
 }

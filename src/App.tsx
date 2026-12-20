@@ -74,7 +74,7 @@ function Shell({ data }: { data: AppData }) {
   </>;
   if (wide) {
     const at = route === 'class' ? under.current || { route: '', arg: undefined } : { route, arg };
-    const menu = at.route === 'teacher' ? 'explore' : at.route === 'privacy' ? '' : at.route === 'reader' ? 'week' : at.route;
+    const menu = at.route === 'teacher' ? 'explore' : at.route === 'reader' ? 'week' : at.route; // Privacy lights up nothing
     return (
       <div className="desk">
         <Sidebar data={data} tab={menu} />

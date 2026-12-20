@@ -26,7 +26,7 @@ export function Welcome({ data, onDone }: { data: AppData; onDone: () => void })
     <div className="welcome">
       <div className="welcome-scroll">
         <div className="welcome-top"><img className="sca-logo" src="./brand/sca-logo-white.png" alt="Sephardic Community Alliance" /><span className="grow" /><button className="skip" onClick={onDone}>Skip</button></div>
-        <div><h1 className="huge">What should your feed put first?</h1><p className="muted">Tap what you want up front. Everything else is still there, just further along.</p></div>
+        <div><h1 className="huge">What should your feed put first?</h1><p className="muted">Choose what you want up front. Everything else is still there, just further along.</p></div>
         <div className="label">TOPICS TO PUT FIRST</div>
         <div className="chips wrap">{data.topics.map((t) => <button key={t} className={'chip pick' + (prefs.topics.includes(t) ? ' on' : '')} aria-pressed={prefs.topics.includes(t)} onClick={() => setPrefs({ topics: toggleIn(prefs.topics, t) })}>{t}</button>)}</div>
         <div><div className="label">TEACHERS TO PUT FIRST</div><p className="muted small order-note">Listed by most recent class posted.</p></div>

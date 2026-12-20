@@ -37,7 +37,7 @@ export function Library({ data }: { data: AppData }) {
       <div className="head"><div><h1>Your classes</h1><p className="muted">Kept on this device</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
       {prefs.following.length > 0 && <Section title="NEW FROM TEACHERS YOU FOLLOW" list={fresh} empty="Nothing new since you last looked. New classes from teachers you follow will show here." />}
       <Section title="CONTINUE LISTENING" list={inProgress} empty="Classes you start and don’t finish will wait for you here." note={(c) => `You’re ${clock(prefs.positions[c.id][0])} in`} remove={forget} />
-      <Section title="SAVED" list={saved} empty="Tap Save on a class to keep it here." remove={(c) => setPrefs({ saved: prefs.saved.filter((x) => x !== c.id) })} />
+      <Section title="SAVED" list={saved} empty="Press Save (the bookmark) on a class to keep it here." remove={(c) => setPrefs({ saved: prefs.saved.filter((x) => x !== c.id) })} />
       {heard.length > 0 && <Section title={`HEARD · ${Object.keys(prefs.heard || {}).length}`} list={heard} empty="" remove={(c) => markHeard(c.id, false)} />}
       <Section title="LIKED" list={liked} empty="Classes you like show up here." remove={(c) => setPrefs({ liked: prefs.liked.filter((x) => x !== c.id) })} />
 
@@ -51,7 +51,7 @@ export function Library({ data }: { data: AppData }) {
       ))}
 
       <div className="label">HIDDEN FROM YOUR FEED</div>
-      {prefs.hidden.length === 0 ? <p className="muted small">No hidden teachers. Press and hold Follow on a class to hide a teacher.</p> : people(prefs.hidden).map((t) => (
+      {prefs.hidden.length === 0 ? <p className="muted small">No hidden teachers. To hide one, open the teacher’s page and choose “Hide from my feed”.</p> : people(prefs.hidden).map((t) => (
         <div className="pref" key={t.id}><a href={'#/teacher/' + t.id}><Avatar t={t} size={44} /><b>{t.name}</b></a><button className="btn small" onClick={() => setPrefs({ hidden: prefs.hidden.filter((x) => x !== t.id) })}>Show again</button></div>
       ))}
 
