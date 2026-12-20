@@ -98,11 +98,13 @@ async function transcribe(c) {
   await run('ffmpeg', ['-v', 'error', '-y', '-i', src.pathname, '-ac', '1', '-ar', '16000', '-b:a', `${kbps}k`, small.pathname]);
   const bytes = (await stat(small)).size;
   const hint = 'A Torah class from the Sephardic community of Brooklyn. Words that may come up: Parasha, Halakha, Gemara, Mishna, Rashi, Rambam, Shulhan Arukh, Berakhot, Shabbat, Bava Batra, Arakhin, Tosafot, pasuk, Hashem, misvah, tefillah, Hakhamim.';
-  const shape = (j) => ({ text: j.text || '', language: j.language || '', sentMb: +(bytes / 1048576).toFixed(1), by: FAST ? 'deepinfra' : 'groq', segments: (j.segments || []).map((s) => ({ start: +Number(s.start).toFixed(1), end: +Number(s.end).toFixed(1), text: String(s.text || '').trim() })) });
+  const shape = (j) => ({ text: j.text || '', language: j.language || '', sentMb: +(bytes / 1048576).toFixed(1), by: FAST ? 'deepinfra' : 'groq', v: 2, segments: (j.segments || []).map((s) => ({ start: +Number(s.start).toFixed(1), end: +Number(s.end).toFixed(1), text: String(s.text || '').trim() })) });
   if (FAST) {
     const f = new FormData();
     f.append('audio', new Blob([await readFile(small)], { type: 'audio/mpeg' }), 'class.mp3');
-    f.append('initial_prompt', hint); f.append('temperature', '0');
+    // No list of expected words is sent to DeepInfra. Tried on real classes, sending one made it drop about two thirds of
+    // what was said (2,600 words back from a class of 7,000); without it the whole class comes back.
+    f.append('temperature', '0');
     const r = await fetch(`https://api.deepinfra.com/v1/inference/${process.env.DEEPINFRA_MODEL || 'openai/whisper-large-v3-turbo'}`, { method: 'POST', headers: { authorization: `bearer ${DEEPINFRA}` }, body: f, signal: AbortSignal.timeout(600000) });
     await rm(src, { force: true }); await rm(small, { force: true });
     if (r.status === 429) throw new SlowDown(`Transcription rate limit: ${(await r.text()).slice(0, 200)}`);
@@ -245,7 +247,7 @@ for (const c of queue) {
   const mins = Math.round(c.durationSec / 60);
   try {
     let tx = existsSync(txFile(c)) ? JSON.parse(await readFile(txFile(c), 'utf8')) : null; // already transcribed on an earlier run
-    if (tx && tooShort(c, tx)) { await rm(txFile(c), { force: true }); tx = null; } // a cut-short one from before: do it again
+    if (tx && (tooShort(c, tx) || (tx.by === 'deepinfra' && tx.v !== 2))) { await rm(txFile(c), { force: true }); tx = null; } // a cut-short one from before: do it again
     if (!tx) { tx = await transcribe(c); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); minutes += mins; }
     const ai = await summarize(c, tx);
     await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `groq whisper + ${ai.model}` }, null, 1));
