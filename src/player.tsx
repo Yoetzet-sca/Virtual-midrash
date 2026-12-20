@@ -40,7 +40,7 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
     audio.current = a;
     const on = (e: string, f: () => void) => a.addEventListener(e, f);
     on('play', () => setPlaying(true));
-    on('pause', () => { setPlaying(false); const c = clsRef.current; if (c && a.currentTime > 10 && !a.ended) savePosition(c.id, a.currentTime); });
+    on('pause', () => { setPlaying(false); const c = clsRef.current; if (c && a.currentTime > 5 && !a.ended) savePosition(c.id, a.currentTime); });
     on('ended', () => {
       setPlaying(false);
       const done = clsRef.current;
@@ -57,7 +57,7 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
     on('loadedmetadata', () => {
       setDuration(Number.isFinite(a.duration) ? a.duration : 0);
       // Pick up where they left off.
-      if (resumeAt.current > 10 && (!Number.isFinite(a.duration) || resumeAt.current < a.duration - 30)) a.currentTime = resumeAt.current;
+      if (resumeAt.current > 5 && (!Number.isFinite(a.duration) || resumeAt.current < a.duration - 30)) a.currentTime = resumeAt.current;
       resumeAt.current = 0;
       a.playbackRate = getPrefs().rate || 1;
     });
@@ -70,7 +70,7 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
       if (c && Math.abs(a.currentTime - lastSaved.current) > 5) {
         lastSaved.current = a.currentTime;
         const nearEnd = Number.isFinite(a.duration) && a.currentTime > a.duration - 30;
-        savePosition(c.id, nearEnd || a.currentTime < 10 ? null : a.currentTime);
+        savePosition(c.id, nearEnd || a.currentTime < 5 ? null : a.currentTime);
         if (nearEnd && !getPrefs().heard?.[c.id]) markHeard(c.id); // the last half minute is goodbyes: it counts as heard
       }
       // Listening for a full minute counts as interest in that teacher and topic.
@@ -88,6 +88,9 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
     const a = audio.current!;
     setError('');
     if (clsRef.current?.id !== c.id) {
+      // Moving to another class: keep the place in the one being left, so coming back picks up where it stopped.
+      const was = clsRef.current;
+      if (was && a.currentTime > 5 && !a.ended && !(Number.isFinite(a.duration) && a.currentTime > a.duration - 30)) savePosition(was.id, a.currentTime);
       clsRef.current = c;
       setCls(c); setTime(0); setDuration(c.durationSec || 0);
       resumeAt.current = at ?? (getPrefs().positions[c.id]?.[0] || 0);

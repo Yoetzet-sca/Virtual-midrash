@@ -109,7 +109,8 @@ export function Tube({ c, className, onEnded }: { c: ClassItem; className: strin
   const tube = useTube(c.id, onEnded);
   return <>
     <div className={className + ' tube'}>
-      {c.image && <img src={sized(c.image, 500)} alt="" onError={(e) => { e.currentTarget.style.display = 'none'; }} />}
+      {/* The class's own picture, or YouTube's still for the video, shows until the player is ready. */}
+      <img src={c.image ? sized(c.image, 500) : `https://i.ytimg.com/vi/${c.youtubeId}/hqdefault.jpg`} alt="" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
       {tube.phase === 'wait' && <span className="spin" role="status" aria-label="Loading the video" />}
       <iframe key={tube.n} ref={tube.frame} className={tube.phase === 'wait' ? 'wait' : ''} title={c.title} src={tubeSrc(c.youtubeId!)} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen onLoad={tube.hello} />
     </div>
@@ -121,7 +122,8 @@ export function Tube({ c, className, onEnded }: { c: ClassItem; className: strin
 // Their players load only when the class is about to come into view; until then, and while they load, a light card of
 // our own holds the place. The app cannot see inside either player, so a removed or sign-in-only post cannot be detected:
 // instead there is always a line under the player with the way out, and a clear message if the player never arrives.
-export function Embed({ c, t, className = '', tall = false, frameRef }: { c: ClassItem; t?: Teacher; className?: string; tall?: boolean; frameRef?: React.RefObject<HTMLIFrameElement> }) {
+// `off` takes the player away for a while: the same class is open in a window on top, and two copies must not play.
+export function Embed({ c, t, className = '', tall = false, frameRef, off = false }: { c: ClassItem; t?: Teacher; className?: string; tall?: boolean; frameRef?: React.RefObject<HTMLIFrameElement>; off?: boolean }) {
   const box = useRef<HTMLDivElement>(null);
   const own = useRef<HTMLIFrameElement>(null);
   const frame = frameRef || own;
@@ -139,11 +141,11 @@ export function Embed({ c, t, className = '', tall = false, frameRef }: { c: Cla
     return () => io.disconnect();
   }, [seen]);
   useEffect(() => {
-    if (!seen) return;
     setLoaded(false); setSlow(false);
+    if (!seen || off) return;
     const timer = setTimeout(() => setSlow(true), 10000);
     return () => clearTimeout(timer);
-  }, [seen, n, c.id]);
+  }, [seen, n, c.id, off]);
   // Spotify's player says how long the thing it is playing is. When that is far shorter than the class, it is playing
   // only a preview; when it plays the real class to the end, the class counts as heard.
   useEffect(() => {
@@ -165,11 +167,11 @@ export function Embed({ c, t, className = '', tall = false, frameRef }: { c: Cla
       {!loaded && (
         <div className="embed-wait" aria-hidden={seen ? undefined : true}>
           <Avatar t={t} size={c.spotify ? 56 : 96} />
-          <span className="embed-wait-text"><b>{c.title}</b><small>{slow ? `${where} is not loading` : `${c.spotify ? 'On Spotify' : 'Instagram video'} · loading…`}</small></span>
-          {!slow && seen && <span className="spin small" role="status" aria-label={`Loading ${where}’s player`} />}
+          <span className="embed-wait-text"><b>{c.title}</b><small>{off ? 'Open in the window above' : slow ? `${where} is not loading` : `${c.spotify ? 'On Spotify' : 'Instagram video'} · loading…`}</small></span>
+          {!slow && seen && !off && <span className="spin small" role="status" aria-label={`Loading ${where}’s player`} />}
         </div>
       )}
-      {seen && <iframe key={n} ref={frame} className={loaded ? '' : 'wait'} title={c.title} src={embedSrc(c)} allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling={tall ? 'yes' : 'no'} onLoad={() => setLoaded(true)} />}
+      {seen && !off && <iframe key={n} ref={frame} className={loaded ? '' : 'wait'} title={c.title} src={embedSrc(c)} allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; fullscreen" allowFullScreen scrolling={tall ? 'yes' : 'no'} onLoad={() => setLoaded(true)} />}
     </div>
     {slow && !loaded
       ? <Trouble className="under" text={`${where}’s player is not loading.`} onRetry={() => setN((x) => x + 1)} href={c.link} where={where} />

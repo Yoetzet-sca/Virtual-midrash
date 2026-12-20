@@ -8,7 +8,7 @@ import { Avatar, erubLabel, go } from '../ui';
 import { classShare, clock, matchesTopic, minutes, newFromFollowed, rank, shareLink, sized, when, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
 import { matches } from '../search';
 import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISave, ISaved, ISearch, IShare, IInfo, IGift } from '../icons';
-import { Embed, KolActs, NoneFound, SkeletonRows, SkeletonTiles, Trouble, Tube, retryOlder } from '../states';
+import { Embed, KolActs, NoneFound, SkeletonRows, SkeletonTiles, Trouble, Tube, retryOlder, tubeLink } from '../states';
 
 export function useWide() {
   const q = '(min-width: 900px)';
@@ -134,7 +134,7 @@ function useTimely(data: AppData) {
 
 // One class as a post in the middle column, the way a post sits in Instagram's feed on a computer: who posted it,
 // the class itself (it plays right there), the actions under it, then the title and the summary as the caption.
-function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolean; setOpen: (id: string) => void }) {
+function Post({ c, t, open, setOpen, covered }: { c: ClassItem; t?: Teacher; open: boolean; setOpen: (id: string) => void; covered: boolean }) {
   const p = usePlayer();
   const prefs = usePrefs();
   const [more, setMore] = useState(false);
@@ -172,8 +172,8 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
       </header>
       {/* Instagram's player only starts from a click inside its own frame, so it is on the page from the start: one click plays it. */}
       {embedSrc(c)
-        ? <Embed c={c} t={t} className="d-post-media" frameRef={insta} />
-        : isVideo && open
+        ? <Embed c={c} t={t} className="d-post-media" frameRef={insta} off={covered} />
+        : isVideo && open && !covered
         ? <Tube c={c} className="d-post-media video" onEnded={() => markHeard(c.id)} />
         : (
           <button className={'d-post-media' + (isVideo && c.image ? ' video pic' : isVideo && !c.instagram ? ' video' : ' audio') + (mine ? ' on' : '')} onDoubleClick={like} onClick={tap} aria-label={(playing ? 'Pause ' : isVideo ? 'Watch ' : 'Play ') + c.title}>
@@ -216,7 +216,8 @@ function Post({ c, t, open, setOpen }: { c: ClassItem; t?: Teacher; open: boolea
   );
 }
 
-export function DesktopHome({ data, topic, setTopic }: { data: AppData; topic: string; setTopic: (t: string) => void }) {
+// `openClass` is the class open in the window over the page, if any: its own player in the feed steps aside meanwhile.
+export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: AppData; topic: string; setTopic: (t: string) => void; openClass?: string }) {
   const prefs = usePrefs();
   const timely = useTimely(data);
   const [typed, setTyped] = useState(topic.startsWith('q:') ? topic.slice(2) : '');
@@ -291,7 +292,7 @@ export function DesktopHome({ data, topic, setTopic }: { data: AppData; topic: s
             {!!data.older && <SkeletonTiles n={list.length ? 3 : 6} label={`Searching for ${topic.slice(2)}`} />}
           </>
           : <>
-            {list.slice(0, n).map((c) => <Post key={c.id} c={c} t={teacher(c.teacherId)} open={open === c.id} setOpen={setOpen} />)}
+            {list.slice(0, n).map((c) => <Post key={c.id} c={c} t={teacher(c.teacherId)} open={open === c.id} setOpen={setOpen} covered={openClass === c.id} />)}
             {list.length > n && <div ref={end} className="d-end" />}
             {list.length === 0 && !!data.older && topic !== 'my:following' && <SkeletonRows n={4} label="Loading classes" />}
           </>}
@@ -365,7 +366,7 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
             <button className="d-act" aria-pressed={saved} title="Find it later under Your classes" onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={20} fill={saved ? 'currentColor' : 'none'} />{saved ? 'Saved' : 'Save'}{theirs && ' to Kol SCA'}</button>
             <button className="d-act" onClick={async () => { const r = await shareLink(`${c.title} — ${t?.name}`, classShare(c)); if (r === 'copied') { setNote('Link copied'); setTimeout(() => setNote(''), 2200); } }}><IShare size={20} />{note || 'Share class'}</button>
             <button className={'d-act' + (heard ? ' done' : '')} aria-pressed={heard} onClick={() => markHeard(c.id, !heard)}>{heard ? `✓ ${word[0].toUpperCase() + word.slice(1)} · clear` : `Mark as ${word}`}</button>
-            {(c.instagram || c.spotify) && <a className="d-act" href={c.link} target="_blank" rel="noreferrer">Open in {c.spotify ? 'Spotify' : 'Instagram'}</a>}
+            {(c.instagram || c.spotify || isTube) && <a className="d-act" href={isTube ? tubeLink(c.youtubeId!) : c.link} target="_blank" rel="noreferrer">Open in {c.spotify ? 'Spotify' : c.instagram ? 'Instagram' : 'YouTube'}</a>}
           </div>
           {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
           {c.summary && <p className="answer-sum flush"><span className="ai-tag">AI summary</span> {c.summary}</p>}

@@ -80,7 +80,7 @@ function Shell({ data }: { data: AppData }) {
       <div className="desk">
         <Sidebar data={data} tab={menu} />
         <main className="d-main" key={at.route + '/' + (at.arg || '')}>
-          {at.route === '' ? <DesktopHome data={data} topic={topic} setTopic={setTopic} /> : <div className="d-page">{page(at.route, at.arg)}</div>}
+          {at.route === '' ? <DesktopHome data={data} topic={topic} setTopic={setTopic} openClass={route === 'class' ? arg : ''} /> : <div className="d-page">{page(at.route, at.arg)}</div>}
         </main>
         <PlayerBar data={data} />
         {route === 'class' && <ClassPanel data={data} id={arg || ''} onClose={() => (under.current ? history.back() : go('/'))} />}

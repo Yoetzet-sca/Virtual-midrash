@@ -398,6 +398,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                 <div className="label">JUMP TO A PART</div>
                 <div className="parts">{c.chapters!.map(([at, title]) => <button key={at} className="part" onClick={() => { p.play(c, at); setAbout(''); }}><IPlay size={12} /><b>{clock(at)}</b><span>{title}</span></button>)}</div>
               </>}
+              {(c.youtubeId || c.instagram || c.spotify) && <a className="btn wide ghost" href={c.youtubeId ? tubeLink(c.youtubeId) : c.link} target="_blank" rel="noreferrer">Open in {c.spotify ? 'Spotify' : c.instagram ? 'Instagram' : 'YouTube'}</a>}
               {prefs.heard?.[c.id]
                 ? <button className="btn wide ghost" onClick={() => markHeard(c.id, false)}>✓ {c.kind === 'video' ? 'Watched' : 'Heard'} · tap to clear</button>
                 : <button className="btn wide ghost" onClick={() => markHeard(c.id)}>Mark as {c.kind === 'video' ? 'watched' : 'heard'}</button>}
