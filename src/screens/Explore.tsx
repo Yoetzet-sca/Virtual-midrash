@@ -7,6 +7,7 @@ import { findClasses, perashaNow } from '../util';
 import { ask, prepare, type Answer } from '../ask';
 import { usePlayer } from '../player';
 import { IPlay } from '../icons';
+import { kept, keep, useKeptScroll } from '../keep';
 import { NoneFound, SkeletonRows, Trouble, retryOlder } from '../states';
 
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
@@ -28,8 +29,10 @@ function AnswerCard({ c, teacher, a }: { c: ClassItem; teacher?: Teacher; a: Ans
 }
 
 export function Explore({ data, place: startPlace, pickTopic }: { data: AppData; place?: string; pickTopic: (t: string) => void }) {
-  const [q, setQ] = useState('');
-  const [place, setPlace] = useState(startPlace || 'All');
+  // The search and the school or shul chosen are remembered, so Back from a teacher or a class returns to them.
+  const [q, setQ] = useState(() => kept('explore:q', ''));
+  const [place, setPlace] = useState(() => startPlace || kept('explore:place', 'All'));
+  useEffect(() => { keep('explore:q', q); keep('explore:place', place); }, [q, place]);
   const places = useMemo(() => ['All', ...[...new Set(data.teachers.flatMap((t) => t.affiliations))].sort()], [data]);
   const teachers = data.teachers.filter((t) => place === 'All' || t.affiliations.includes(place));
   const teacher = (id: string) => data.teachers.find((t) => t.id === id);
@@ -49,6 +52,7 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
     return () => { live = false; };
   }, [typing, index, indexFailed, tries]);
   const box = useRef<HTMLInputElement>(null);
+  useKeptScroll('explore', index ? 1 : 0);
   const bySid = useMemo(() => new Map(data.classes.map((c) => [c.sid, c])), [data]);
   const ready = useMemo(() => prepare((index || []).filter((e) => bySid.has(e.i)), (sid) => bySid.get(sid)?.title || ''), [index, bySid]);
   const answers = useMemo(() => (slow.length >= 3 ? ask(slow, ready) : []), [slow, ready]);

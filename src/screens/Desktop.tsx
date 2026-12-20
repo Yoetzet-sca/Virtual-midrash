@@ -8,6 +8,7 @@ import { Avatar, erubLabel, go } from '../ui';
 import { classShare, clock, matchesTopic, minutes, newFromFollowed, rank, shareLink, sized, when, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
 import { matches } from '../search';
 import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISave, ISaved, ISearch, IShare, IInfo, IGift } from '../icons';
+import { kept, keep, useKeptScroll } from '../keep';
 import { Embed, KolActs, NoneFound, SkeletonRows, SkeletonTiles, Trouble, Tube, retryOlder, tubeLink } from '../states';
 
 export function useWide() {
@@ -105,9 +106,12 @@ function Tile({ c, t }: { c: ClassItem; t?: Teacher }) {
   );
 }
 
-function Grid({ list, teacher, step = 24 }: { list: ClassItem[]; teacher: (id: string) => Teacher | undefined; step?: number }) {
-  const [n, setN] = useState(step);
-  useEffect(() => setN(step), [list, step]);
+function Grid({ list, teacher, step = 24, name = '' }: { list: ClassItem[]; teacher: (id: string) => Teacher | undefined; step?: number; name?: string }) {
+  // How many were showing is remembered under `name`, so Back returns to the same spot in a long list.
+  const [n, setN] = useState(() => kept('grid:' + name, step));
+  const first = useRef(true);
+  useEffect(() => { if (first.current) { first.current = false; return; } setN(step); }, [name, step]);
+  useEffect(() => { if (name) keep('grid:' + name, n); }, [name, n]);
   return <>
     <div className="d-grid">{list.slice(0, n).map((c) => <Tile key={c.id} c={c} t={teacher(c.teacherId)} />)}</div>
     {list.length > n && <button className="btn ghost d-more" onClick={() => setN(n + step * 2)}>Show more</button>}
@@ -222,7 +226,9 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
   const timely = useTimely(data);
   const [typed, setTyped] = useState(topic.startsWith('q:') ? topic.slice(2) : '');
   const [open, setOpen] = useState(''); // the post whose video is playing; one at a time
-  const [n, setN] = useState(8);
+  const [n, setN] = useState(() => kept('home:n:' + topic, 8));
+  useEffect(() => { keep('home:n:' + topic, n); }, [topic, n]);
+  useKeptScroll('home:' + topic);
   const box = useRef<HTMLInputElement>(null);
   const teacher = useMemo(() => { const m = new Map(data.teachers.map((t) => [t.id, t])); return (id: string) => m.get(id); }, [data.teachers]);
   // The order is worked out when the page opens (and when the archive arrives), not on every tap, so posts stay put.
@@ -245,7 +251,8 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
     }
     return [...out, ...held, ...ranked.slice(600)];
   }, [data, ranked, topic, timely, prefs.hidden, prefs.following]);
-  useEffect(() => { setN(8); setOpen(''); }, [topic]);
+  const firstTopic = useRef(topic);
+  useEffect(() => { if (firstTopic.current === topic) { firstTopic.current = '\u0000'; return; } setN(8); setOpen(''); }, [topic]);
   // More posts arrive as the bottom comes into view.
   const end = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -288,7 +295,7 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
           : <p className="muted">{topic === 'my:following' ? 'You are not following anyone yet. Open a teacher and press Follow.' : `Nothing for ${labelOf(topic)} right now.`}</p>)}
         {searching
           ? <>
-            <Grid list={list} teacher={teacher} />
+            <Grid list={list} teacher={teacher} name={topic} />
             {!!data.older && <SkeletonTiles n={list.length ? 3 : 6} label={`Searching for ${topic.slice(2)}`} />}
           </>
           : <>
