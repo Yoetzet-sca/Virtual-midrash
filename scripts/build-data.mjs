@@ -304,7 +304,8 @@ const docs = [];
   const feeds = await json('content/spotify-feeds.json').catch(() => ({}));
   let feedsSaved = false, feedLooks = 0, ownAudio = 0, spotifyOnly = 0;
   // Feed links staff pasted in the "App - Spotify feeds" tab, by show. An Apple Podcasts link works too.
-  const pasted = new Map(((await staffTab('feeds')) || []).filter((r) => r.feed && showId(r.spotify)).map((r) => [showId(r.spotify), r.feed.trim()]));
+  const hints = await json('content/spotify-feed-hints.json').catch(() => ({}));
+  const pasted = new Map([...Object.entries(hints).filter(([k, v]) => !k.startsWith('_') && typeof v === 'string'), ...((await staffTab('feeds')) || []).filter((r) => r.feed && showId(r.spotify)).map((r) => [showId(r.spotify), r.feed.trim()])]);
   const seenShow = new Set();
   for (const { t, url } of spotifyShows) {
     if (seenShow.has(showId(url))) continue;
