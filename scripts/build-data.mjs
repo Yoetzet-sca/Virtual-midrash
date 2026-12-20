@@ -296,7 +296,7 @@ const docs = [];
   const plain = (s) => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9\u0590-\u05ff]+/g, ' ').trim();
   const day = (d) => Date.parse(d) / 86400000;
   const mine = new Map();
-  for (const c of classes) { if (!mine.has(c.teacherId)) mine.set(c.teacherId, []); mine.get(c.teacherId).push({ title: plain(c.title), sec: c.durationSec, day: day(c.date) }); }
+  for (const c of classes) { if (!mine.has(c.teacherId)) mine.set(c.teacherId, []); mine.get(c.teacherId).push({ title: plain(c.title), raw: c.title, sec: c.durationSec, day: day(c.date) }); }
   const spotifyFound = await json('content/spotify-found.json').catch(() => ({}));
   let spotifySaved = false;
   const seenShow = new Set();
@@ -320,21 +320,28 @@ const docs = [];
     try {
       if (!t.photo) t.photo = show.image;
       const have = mine.get(t.id) || (mine.set(t.id, []), mine.get(t.id));
-      let added = 0, same = 0;
+      let added = 0, same = 0; const pairs = [];
       for (const e of show.episodes) {
         const title = plain(e.title), d = day(e.date);
-        // The same class twice means: the same title with the same length or the same week (a parasha title comes round
-        // every year, so the title alone is not enough); or, against the teacher's other sources, the same length to the
-        // second on a class of five minutes or more posted within three days. Short daily clips never match on length.
-        const near = (h, by) => Math.abs(h.sec - e.durationSec) <= by;
-        const dup = have.some((h) => (title.length > 5 && h.title === title && ((e.durationSec > 0 && h.sec > 0 && near(h, Math.max(3, e.durationSec * 0.01))) || Math.abs(h.day - d) <= 3))
-          || (!h.spotify && e.durationSec >= 300 && h.sec >= 300 && near(h, 2) && Math.abs(h.day - d) <= 3));
+        // The same class twice means one of three things. (1) The same title with the same length or the same week —
+        // a parasha title comes round every year, so the title alone is not enough. (2) Against the teacher's other
+        // sources: much the same title (half its words shared), within 1% in length, posted within four days.
+        // (3) Against the teacher's other sources: a class of five minutes or more, the same length to two seconds,
+        // within three days. Short daily clips never match on length alone.
+        const near = (h, by) => e.durationSec > 0 && h.sec > 0 && Math.abs(h.sec - e.durationSec) <= by;
+        const words = new Set(title.split(' ').filter((w) => w.length > 1));
+        const alike = (h) => { const hw = h.title.split(' ').filter((w) => w.length > 1); const both = hw.filter((w) => words.has(w)).length; return both >= 2 && both / Math.max(1, Math.min(hw.length, words.size)) >= 0.5; };
+        const twin = have.find((h) => (title.length > 5 && h.title === title && (near(h, Math.max(3, e.durationSec * 0.01)) || Math.abs(h.day - d) <= 3))
+          || (!h.spotify && near(h, Math.max(3, e.durationSec * 0.01)) && Math.abs(h.day - d) <= 4 && alike(h))
+          || (!h.spotify && e.durationSec >= 300 && near(h, 2) && Math.abs(h.day - d) <= 3));
+        const dup = !!twin;
+        if (twin && same < 2) pairs.push(`"${e.title.slice(0, 44)}" = "${twin.raw.slice(0, 44)}"`);
         if (dup) { same++; continue; }
-        have.push({ title, sec: e.durationSec, day: d, spotify: true });
+        have.push({ title, raw: e.title, sec: e.durationSec, day: d, spotify: true });
         classes.push({ id: `sp:${e.id}`, teacherId: t.id, title: e.title, date: e.date, durationSec: e.durationSec, audioUrl: '', spotify: e.id, image: '', link: e.link, topic: topicFor(e.title, null) || topicFor(show.name, t.defaultTopic || null), kind: 'audio' });
         added++;
       }
-      console.log(`✓ ${t.name}: ${added} episodes on Spotify ("${show.name.trim()}")${same ? ` — ${same} left out, already in the app` : ''}`);
+      console.log(`✓ ${t.name}: ${added} episodes on Spotify ("${show.name.trim()}")${same ? ` — ${same} left out, already in the app, e.g. ${pairs.join('; ')}` : ''}`);
     } catch (e) {
       warnings.push(`Spotify show failed for ${t.name}: ${e.message}`);
       console.warn(`! ${t.name}: ${e.message}`);
