@@ -323,9 +323,14 @@ const docs = [];
       let added = 0, same = 0;
       for (const e of show.episodes) {
         const title = plain(e.title), d = day(e.date);
-        const dup = have.some((h) => (title.length > 5 && h.title === title) || (e.durationSec > 60 && h.sec > 60 && Math.abs(h.sec - e.durationSec) <= Math.max(3, e.durationSec * 0.01) && Math.abs(h.day - d) <= 4));
+        // The same class twice means: the same title with the same length or the same week (a parasha title comes round
+        // every year, so the title alone is not enough); or, against the teacher's other sources, the same length to the
+        // second on a class of five minutes or more posted within three days. Short daily clips never match on length.
+        const near = (h, by) => Math.abs(h.sec - e.durationSec) <= by;
+        const dup = have.some((h) => (title.length > 5 && h.title === title && ((e.durationSec > 0 && h.sec > 0 && near(h, Math.max(3, e.durationSec * 0.01))) || Math.abs(h.day - d) <= 3))
+          || (!h.spotify && e.durationSec >= 300 && h.sec >= 300 && near(h, 2) && Math.abs(h.day - d) <= 3));
         if (dup) { same++; continue; }
-        have.push({ title, sec: e.durationSec, day: d });
+        have.push({ title, sec: e.durationSec, day: d, spotify: true });
         classes.push({ id: `sp:${e.id}`, teacherId: t.id, title: e.title, date: e.date, durationSec: e.durationSec, audioUrl: '', spotify: e.id, image: '', link: e.link, topic: topicFor(e.title, null) || topicFor(show.name, t.defaultTopic || null), kind: 'audio' });
         added++;
       }
