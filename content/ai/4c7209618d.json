@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2460599388",
+ "title": "Arachin daf 33",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Starting Masekhet Arakhin",
+   "about": "Asara B'tevet, daf lamed bet, finding the place in the text"
+  },
+  {
+   "at": 45,
+   "title": "Reviewing the Mishna",
+   "about": "Checking the page and determining today's daf"
+  },
+  {
+   "at": 91,
+   "title": "Finding the exact place",
+   "about": "Lamed bet amud aleph, checking the lines on the page"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "place",
+  "text",
+  "finding",
+  "exact"
+ ],
+ "claims": [
+  "\"He looks at where they stopped on Lamed Bet Amud Bet\" - The transcript shows they stopped on Lamed Bet Amud Aleph, not Amud Bet."
+ ],
+ "summary": "Rabbi Soffer goes through Masekhet Arakhin, discussing the daf of the day and reviewing their place in the text. He looks at where they stopped on Lamed Bet Amud Bet and notes that today is Asara B'tevet.",
+ "subjects": [
+  "Masekhet Arakhin",
+  "Asara B'tevet",
+  "Lamed Bet Amud Bet",
+  "Lamed Gimel",
+  "Mishna"
+ ],
+ "questions": [
+  "What daf of Masekhet Arakhin are they studying?",
+  "Where did they stop on the previous page?",
+  "What day is today according to the class?"
+ ],
+ "quality": "poor",
+ "terms": "lamed bet mishnah aleph gimel omer fine today todays amur bite kishu lines stopped tebima amud amut bottom crazy hold lamid minute read rebi recording shana start thats allah arakhin asara back bagaliel behind bkhule btevet correct daf daft didnt eight even everyone first gamla good half iburat labait liten massech minayin mishna mithut morning page pathetic quickly rabana ravot richie seven six sorry started tan thank totally wide wohan",
+ "words": 314,
+ "language": "English",
+ "made": "2026-12-20",
+ "by": "groq whisper + gemini-3.5-flash-lite"
+}
