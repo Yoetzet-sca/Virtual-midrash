@@ -173,6 +173,7 @@ for (const t of teachers) {
 
 // ---- Videos from YouTube channels ---------------------------------------------
 // Each video is filed under the teacher named in its title; otherwise under the SCA itself.
+let ytFailed = 0;
 for (const y of settings.youtube || []) {
   try {
     let all, whole = false;
@@ -189,6 +190,7 @@ for (const y of settings.youtube || []) {
         catch (e) { warnings.push(`YouTube ${y.url}: ${e.message} — showing only the newest videos`); }
       }
       if (!all) all = parseYoutube(await get(feedUrl(channelId)));
+      if (process.env.YOUTUBE_API_KEY && !whole) ytFailed++; // only the newest few came through: fill the rest from the last good list
     }
     // Videos titled in Arabic are left out for now (SCA's choice).
     const kept = settings.skipArabicTitles ? all.filter((v) => !/[\u0600-\u06FF\u0750-\u077F]/.test(v.title)) : all;
@@ -214,8 +216,24 @@ for (const y of settings.youtube || []) {
     }
     console.log(`✓ YouTube ${y.url}: ${videos.length} videos${whole ? ' (whole channel)' : ' (newest only)'}` + (videos[0] ? ` — newest: "${videos[0].title.slice(0, 60)}" (${videos[0].date.slice(0, 10)})` : ''));
   } catch (e) {
+    ytFailed++;
     warnings.push(`YouTube failed for ${y.url}: ${e.message}`);
     console.warn(`! YouTube ${y.url}: ${e.message}`);
+  }
+}
+// YouTube sometimes cannot be read at all (the day's allowance is used up, or it is refusing requests). The videos
+// have not gone anywhere, so the list from the last time every channel was read is used rather than dropping them
+// from the app until YouTube answers again.
+if (!FIXTURES) {
+  const lastFile = new URL('content/youtube-last.json', root);
+  const now_yt = classes.filter((c) => c.youtubeId);
+  if (!ytFailed && now_yt.length) await writeFile(lastFile, JSON.stringify(now_yt) + '\n');
+  else if (ytFailed && existsSync(lastFile)) {
+    const have = new Set(classes.map((c) => c.id));
+    const kept = JSON.parse(await readFile(lastFile, 'utf8')).filter((c) => !have.has(c.id) && (c.teacherId === 'sca' || people.some((p) => p.id === c.teacherId)));
+    for (const c of kept) { welcome(c.teacherId); if (c.teacherId === 'sca' && !teachers.some((t) => t.id === 'sca')) teachers.push({ id: 'sca', name: 'Sephardic Community Alliance', title: 'Classes and events from the SCA', bio: '', photo: '', affiliations: [], feed: '', defaultTopic: '' }); classes.push(c); }
+    console.log(`  YouTube could not be read for ${ytFailed} channel(s): kept ${kept.length} videos from the last good list.`);
+    warnings.push(`YouTube could not be read this time, so ${kept.length} videos are shown from the last good list. New videos will appear once YouTube answers again.`);
   }
 }
 // Links being checked before they are assigned to a teacher (content/settings.json → probe). Nothing here reaches the app.

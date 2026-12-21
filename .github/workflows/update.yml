@@ -54,7 +54,7 @@ jobs:
         run: |
           git config user.name "Virtual Midrash bot"
           git config user.email "noreply@github.com"
-          git add content/people; for f in content/instagram-found.json content/spotify-found.json content/spotify-feeds.json; do [ -f "$f" ] && git add "$f"; done
+          git add content/people; for f in content/youtube-last.json content/instagram-found.json content/spotify-found.json content/spotify-feeds.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then echo "Nothing new to save."; exit 0; fi
           git commit -q -m "Saved by the update: $(git diff --cached --name-only | wc -l) files"
           git pull -q --rebase || true

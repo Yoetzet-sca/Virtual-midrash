@@ -1,0 +1,31 @@
+name: Seed YouTube list
+# Run by hand, once: takes the video list from an earlier published build and saves it as the fallback list.
+on:
+  workflow_dispatch:
+    inputs:
+      run:
+        description: Id of a good "Update and publish" run
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch that build
+        run: |
+          mkdir -p /tmp/site && gh run download "${{ inputs.run }}" -n github-pages -D /tmp/site && tar -xf /tmp/site/artifact.tar -C /tmp/site && ls /tmp/site/data | head
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: node scripts/seed-youtube.mjs /tmp/site
+      - name: Save the list
+        run: |
+          git config user.name "Kol SCA bot"; git config user.email "noreply@anthropic.com"
+          git add content/youtube-last.json
+          git commit -m "YouTube: last good list of videos, from an earlier build" && git pull --rebase && git push
