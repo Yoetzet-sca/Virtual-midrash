@@ -363,6 +363,8 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
           <h2>{c.title}</h2>
           <div className="d-by">
             <a href={'#/teacher/' + c.teacherId} className="d-by-who"><Avatar t={t} size={44} /><span><b>{t?.name}</b><small>Uploaded {new Date(c.date).toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' })}</small></span></a>
+            {/* An episode of a show with many speakers, filed under its guest: say which show, and link to it. */}
+            {c.show && c.show !== c.teacherId && <a className="chip outline small" href={'#/teacher/' + c.show}>From {data.teachers.find((x) => x.id === c.show)?.name}</a>}
             <button className={'follow' + (following ? ' on' : '')} aria-pressed={following} onClick={() => setPrefs({ following: toggleIn(prefs.following, c.teacherId) })}>{following ? 'Following' : '+ Follow'}</button>
           </div>
           <div className="d-acts">

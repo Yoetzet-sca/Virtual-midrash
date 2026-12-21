@@ -174,5 +174,27 @@
     "feed": "https://open.spotify.com/show/4qDA3mq2tXRiYreJtqp12E",
     "podcastName": "Weekly Parasha with Rabbi David Tawil",
     "defaultTopic": "Parasha"
+  },
+  {
+    "id": "greatest-parasha-podcast",
+    "name": "The Greatest Parasha Podcast",
+    "title": "A weekly parasha podcast from the Sephardic Synagogue, with a different guest most weeks",
+    "bio": "",
+    "photo": "",
+    "affiliations": [
+      "Sephardic Synagogue"
+    ],
+    "feed": "https://anchor.fm/s/fc9c875c/podcast/rss",
+    "defaultTopic": "Parasha",
+    "show": {
+      "about": "A show with many speakers. An episode is also filed under a teacher when its title names that teacher, alone. 'aliases' are other spellings the show uses for someone on our list; 'skip' are names in titles that must not be matched to anyone (SCA's decision).",
+      "aliases": {
+        "Yitzchak Blau": "Yitzi Blau"
+      },
+      "skip": [
+        "Ricky Hidary",
+        "Joey Mizrahi"
+      ]
+    }
   }
 ]

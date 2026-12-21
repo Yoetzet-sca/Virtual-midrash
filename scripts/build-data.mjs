@@ -58,7 +58,7 @@ async function staffTab(kind) {
 // ---- Teachers -------------------------------------------------------------
 const teachers = (await sheetOr('SHEET_TEACHERS_URL', await json('content/teachers.json')))
   .filter((t) => t.id && t.name)
-  .map((t) => ({ id: t.id, name: t.name, title: t.title || '', bio: t.bio || '', photo: t.photo || '', affiliations: list(t.affiliations), feed: t.feed || '', podcastName: t.podcastName || '', defaultTopic: t.defaultTopic || '' }));
+  .map((t) => ({ id: t.id, name: t.name, title: t.title || '', bio: t.bio || '', photo: t.photo || '', affiliations: list(t.affiliations), feed: t.feed || '', podcastName: t.podcastName || '', defaultTopic: t.defaultTopic || '', ...(t.show ? { show: t.show } : {}) }));
 
 // Staff edits from the sheet: a new teacher, a changed title, bio, photo or podcast, or a teacher to hide.
 const slugName = (name) => name.toLowerCase().replace(/\b(rabbi|mrs|ms|mr|dr)\b\.?/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -142,14 +142,29 @@ for (const t of teachers) {
     const feed = parseFeed(xml);
     // Headshot supplied by SCA wins; otherwise fall back to the feed's profile picture.
     if (!t.photo) t.photo = feed.image;
+    // A show with many speakers ("Hukat Balak: Rabbi Joey Soffer"): an episode is also filed under the teacher its title
+    // names, when it names exactly one of ours. Two guests together, a guest who is not on our list, or a name the SCA
+    // has said not to match, leave the episode with the show alone. Never a guess.
+    const guestOf = (title) => {
+      if (!t.show) return null;
+      if ((t.show.skip || []).some((n) => title.toLowerCase().includes(n.toLowerCase()))) return null;
+      let who = (title.includes(':') ? title.slice(title.indexOf(':') + 1) : title).split(/\s+on\s+/i)[0];
+      if (/&|\band\b|,/i.test(who)) return null;
+      for (const [said, ours] of Object.entries(t.show.aliases || {})) who = who.replace(new RegExp(said, 'i'), ours);
+      return whoIs(who);
+    };
+    let credited = 0;
     for (const it of feed.items.slice(0, settings.maxClassesPerTeacher || Infinity)) {
+      const guest = guestOf(it.title);
+      if (guest) credited++;
       classes.push({
-        id: `${t.id}:${it.guid}`, teacherId: t.id, title: it.title, date: it.date, durationSec: it.durationSec,
+        id: `${t.id}:${it.guid}`, teacherId: guest || t.id, ...(t.show ? { show: t.id } : {}), title: it.title, date: it.date, durationSec: it.durationSec,
         audioUrl: it.audioUrl, image: it.image && it.image !== feed.image ? it.image : '', link: it.link,
         topic: topicFor(it.title, t.defaultTopic || null), kind: 'audio',
       });
     }
     console.log(`✓ ${t.name}: ${feed.items.length} classes`);
+    if (t.show) { const by = new Map(); for (const c of classes) if (c.show === t.id && c.teacherId !== t.id) by.set(c.teacherId, (by.get(c.teacherId) || 0) + 1); console.log(`  Also filed under the teacher named in the title: ${credited} of ${feed.items.length} — ${[...by].map(([id, n]) => `${teachers.find((x) => x.id === id)?.name} ${n}`).join(' · ')}`); console.log(`  With the show only: ${classes.filter((c) => c.show === t.id && c.teacherId === t.id).map((c) => c.title).join(' | ').slice(0, 1500)}`); }
   } catch (e) {
     warnings.push(`Feed failed for ${t.name}: ${e.message}`);
     console.warn(`! ${t.name}: ${e.message}`);
@@ -557,6 +572,8 @@ const AFFILIATION = [
 ];
 for (const t of teachers) if (!t.affiliations.length && t.title) t.affiliations = [...new Set(AFFILIATION.filter(([re]) => re.test(t.title)).map((x) => x[1]))];
 
+// The app only needs to know that an entry is a show, not its matching rules.
+for (const t of teachers) if (t.show) t.show = true;
 const out = {
   shortcuts,
   generatedAt: now.toISOString(), topics: TOPICS, teachers, classes, docs, schedule, resources, erub,
