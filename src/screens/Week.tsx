@@ -97,6 +97,7 @@ function Schedule({ data }: { data: AppData }) {
         </div>
       ))}
       {classes.map((w, i) => <LiveClass key={day.key + i} w={w} data={data} />)}
+      {days.length > 0 && <p className="muted small center">Times can change. Confirm with the host if in doubt.</p>}
     </div>
   );
 }
@@ -128,7 +129,7 @@ export function Week({ data, place = '', pickTopic }: { data: AppData; place?: s
   const notices = data.schedule.notices.filter((n) => n.date === today);
   return (
     <div className="page">
-      <div className="head"><div><h1>This Week</h1><p className="muted">What’s new, and what’s coming up</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
+      <div className="head"><div><h1>This Week</h1><p className="muted">What’s new this week</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
       {notices.map((n, i) => (
         <div key={i}>
           {n.text && <div className="notice">{n.text}</div>}

@@ -35,7 +35,7 @@ export function FilterSheet({ data, base, reading = 0, onClose }: { data: AppDat
   return (
     <div className="sheet-back fixed" onClick={onClose}>
       <div className="sheet filters" role="dialog" aria-label="Filters" onClick={(e) => e.stopPropagation()}>
-        <div className="spread"><h2>Filters{count > 0 && <span className="fcount">{count}</span>}</h2><button className="textlink" disabled={!count && f.sort === 'recent'} onClick={() => setFilters(NONE)}>Clear all</button></div>
+        <div className="spread"><h2>Filters{count > 0 && <span className="fcount">{count}</span>}</h2><span className="fhead-acts"><button className="textlink" disabled={!count && f.sort === 'recent'} onClick={() => setFilters(NONE)}>Clear all</button><button className="round line fclose" aria-label="Close filters" onClick={onClose}>×</button></span></div>
         <div className="filters-scroll">
           <div className="label">FORMAT</div>
           <div className="chips wrap">{FORMATS.map(([id, label]) => chip(label, f.format === id, () => pickFormat(id), 'p-' + id))}</div>

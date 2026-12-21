@@ -39,7 +39,6 @@ export function Privacy({ data }: { data: AppData }) {
       <h2 className="sub">Terms of use</h2>
       <ul>
         <li>The classes belong to the teachers who gave them and to the SCA. They are offered free for personal learning and for sharing with others by link. Please don’t republish or sell them.</li>
-        <li>The live class schedule is provided for convenience and can change. Confirm with the host if in doubt.</li>
         <li>Classes express the views of their teachers. For a question of practice, ask your rabbi.</li>
         <li>The app is provided as is. We work to keep it accurate and available but can’t promise it always will be.</li>
       </ul>

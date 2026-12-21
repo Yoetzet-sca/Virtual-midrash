@@ -24,10 +24,10 @@ export function useWide() {
 
 const MENU = [
   { id: '', label: 'Home', icon: IHome },
-  { id: 'explore', label: 'Search & teachers', icon: ISearch },
+  { id: 'explore', label: 'Search & Teachers', icon: ISearch },
   { id: 'saved', label: 'My Classes', icon: ISaved },
-  { id: 'week', label: 'This week', icon: ICal },
-  { id: 'resources', label: 'Community resources', icon: IPeople },
+  { id: 'week', label: 'This Week', icon: ICal },
+  { id: 'resources', label: 'Community Resources', icon: IPeople },
   { id: 'give', label: 'Give', icon: IGift },
 ];
 

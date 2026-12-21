@@ -880,3 +880,6 @@ button.answer-sum { display: flex; flex-direction: column; align-items: flex-sta
 .wk-day .textlink { align-self: flex-start; }
 button.panel.live { width: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer; }
 button.panel.live { border: 0; }
+
+.fhead-acts { display: flex; align-items: center; gap: 14px; }
+.fclose { width: 44px; height: 44px; font-size: 24px; line-height: 1; display: grid; place-items: center; flex: none; }
