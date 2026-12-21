@@ -4,7 +4,8 @@ import type { AppData } from '../types';
 // Give Lively's own donation form (their simpler design: no suggested amounts, no "in honor of", no address), shown inside the page. Payment is handled entirely by Give Lively.
 function GiveLivelyForm({ url }: { url: string }) {
   const box = useRef<HTMLDivElement>(null);
-  const slug = url.split('/donate/')[1]?.split(/[?#/]/)[0] || '';
+  // The organization and, when there is one, its campaign: "sephardic-community-alliance/kol-sca".
+  const slug = (url.split('/donate/')[1] || '').split(/[?#]/)[0].replace(/\/+$/, '');
   // Once the form has drawn itself, the "Form not showing?" line has done its job and steps aside.
   const [drawn, setDrawn] = useState(false);
   useEffect(() => {
@@ -16,7 +17,7 @@ function GiveLivelyForm({ url }: { url: string }) {
   useEffect(() => {
     if (!slug) return;
     const s = document.createElement('script');
-    s.src = `https://secure.givelively.org/widgets/simple_donation/${slug}.js?show_suggested_amount_buttons=false&show_in_honor_of=false&address_required=false&has_required_custom_question=false`;
+    s.src = `https://secure.givelively.org/widgets/simple_donation/${slug}.js?show_suggested_amount_buttons=false&show_in_honor_of=true&address_required=false&has_required_custom_question=false`; // as in the embed code Give Lively gives the SCA for this campaign
     document.head.appendChild(s);
     return () => { s.remove(); };
   }, [slug]);
