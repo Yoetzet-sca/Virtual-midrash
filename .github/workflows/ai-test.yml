@@ -7,9 +7,6 @@ on:
       classes:
         description: How many classes
         default: '20'
-      cheaper:
-        description: Also run the cheaper pass (yes / no)
-        default: 'no'
       thinking:
         description: Writer thinking level for the cheaper pass (low, medium, high)
         default: 'low'
@@ -48,7 +45,6 @@ jobs:
           AI_PARALLEL: '4'
           AI_DRY: '1'
       - name: Pass B — the cheaper way, with the usual checker as referee
-        if: inputs.cheaper == 'yes'
         run: node scripts/ai.mjs
         env:
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
