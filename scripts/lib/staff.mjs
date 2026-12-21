@@ -6,7 +6,7 @@ import { csvRows, sameName } from './csv.mjs';
 export const STAFF_TABS = {
   fixes: { tab: 'App - Fix a class', columns: { match: 'Class title contains', teacher: 'Only for this teacher', hide: 'Hide', topic: 'Change topic to', moveTo: 'Move to teacher', note: 'Note' }, needs: ['match'] },
   teachers: { tab: 'App - Teachers', columns: { name: 'Name', title: 'Title', bio: 'Bio', photo: 'Photo link', feed: 'Podcast link', hide: 'Hide', note: 'Note' }, needs: ['name', 'feed'] },
-  week: { tab: 'App - This Week', columns: { day: 'Day', time: 'Time', teacher: 'Teacher', title: 'Class', mode: 'Zoom / In person / Both', location: 'Location', note: 'Note' }, needs: ['day', 'title'] },
+  week: { tab: 'App - This Week', columns: { day: 'Day', time: 'Time', teacher: 'Teacher', title: 'Class', mode: 'Zoom / In person / Both', location: 'Location', from: 'First date', through: 'Last date', note: 'Note' }, needs: ['title'] },
   instagram: { tab: 'App - Instagram', columns: { link: 'Instagram link', teacher: 'Teacher', title: 'Title', date: 'Date', note: 'Note' }, needs: ['link', 'teacher'] },
   feeds: { tab: 'App - Spotify feeds', columns: { teacher: 'Teacher', show: 'Show', spotify: 'Spotify link', feed: 'Feed link', status: 'Status', note: 'Note' }, needs: ['show', 'spotify'] },
   notices: { tab: 'App - Notices', columns: { date: 'Date', text: 'Announcement', dedication: 'Dedication', note: 'Note' }, needs: ['date', 'text'] },

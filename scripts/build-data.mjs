@@ -457,12 +457,18 @@ for (const c of classes) c.topic = topicName(c.topic);
 for (const c of classes) c.sid = sidOf(c.id);
 
 // ---- Weekly schedule --------------------------------------------------------
+const nyDay = (offset = 0) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date(now.getTime() + offset * 86400000));
 const code = process.env.COMMUNITY_CODE || '';
 const sched = await json('content/schedule.json');
 // The sheet's "This Week" tab, once it has rows, is the schedule; teachers are written by name there.
-const weekTab = ((await staffTab('week')) || []).filter((r) => dayOf(r.day) && r.title).map((r) => {
+// A scheduled class is only shown for the dates someone has entered for it: "First date" to "Last date" (a class that
+// meets once has just a first date). A row with no dates is not shown, and a row drops off by itself after its last
+// date, so a schedule nobody has kept up disappears instead of going out of date.
+const dayFromDate = (iso) => ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][new Date(iso + 'T12:00:00Z').getUTCDay()];
+const weekTab = ((await staffTab('week')) || []).filter((r) => r.title && (dayOf(r.day) || isoDate(r.from))).map((r) => {
   const t = r.teacher ? teachers.find((x) => samePerson(x.name, r.teacher)) : null;
-  return { day: dayOf(r.day), time: r.time, teacherId: t?.id || '', teacherName: t ? '' : r.teacher, title: r.title, mode: modeOf(r.mode), location: r.location };
+  const from = isoDate(r.from), through = isoDate(r.through) || from; // no last date: that one day only
+  return { day: dayOf(r.day) || dayFromDate(from), time: r.time, teacherId: t?.id || '', teacherName: t ? '' : r.teacher, title: r.title, mode: modeOf(r.mode), location: r.location, from, through };
 });
 const noticeTab = ((await staffTab('notices')) || []).map((n) => ({ date: isoDate(n.date), text: n.text, dedication: n.dedication }));
 const weeklyRows = weekTab.length ? weekTab : await sheetOr('SHEET_SCHEDULE_URL', sched.weekly);
@@ -472,9 +478,10 @@ const secret = (v) => {
   if (!code) { warnings.push('A private address or Zoom link was left out because COMMUNITY_CODE is not set.'); return ''; }
   return lock(v, code);
 };
+{ const undated = weeklyRows.filter((r) => r.title && !r.from).length; if (undated) warnings.push(`This Week: ${undated} scheduled ${undated === 1 ? 'class has' : 'classes have'} no First date, so ${undated === 1 ? 'it is' : 'they are'} not shown. Add dates in the "App - This Week" tab.`); }
 const schedule = {
-  weekly: weeklyRows.filter((r) => r.day && r.title).map((r) => ({
-    day: r.day, time: r.time || '', teacherId: r.teacherId || '', teacherName: r.teacherName || '', title: r.title,
+  weekly: weeklyRows.filter((r) => r.day && r.title && r.from && r.through >= nyDay(0) && r.from <= nyDay(13)).map((r) => ({
+    day: r.day, time: r.time || '', teacherId: r.teacherId || '', teacherName: r.teacherName || '', title: r.title, from: r.from, through: r.through,
     mode: r.mode || 'inperson', location: r.location || '',
     // Zoom links and home addresses never go out in the clear.
     lockedZoom: secret(r.zoomUrl), lockedAddress: secret(r.privateAddress),

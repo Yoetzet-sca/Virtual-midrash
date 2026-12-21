@@ -873,3 +873,10 @@ button.answer-sum { display: flex; flex-direction: column; align-items: flex-sta
    instead of sitting half-hidden against the button, so it reads as "there is more" and not as cut off. */
 .sheet.filters { max-height: min(94%, 920px); }
 .filters-scroll { padding-bottom: 30px; -webkit-mask-image: linear-gradient(#000 calc(100% - 26px), transparent); mask-image: linear-gradient(#000 calc(100% - 26px), transparent); }
+
+/* This Week: new classes grouped by day */
+.wk-day { display: flex; flex-direction: column; gap: 8px; }
+.wk-day-h { display: flex; align-items: baseline; gap: 10px; margin-top: 6px; } .wk-day-h b { font-family: var(--display, inherit); font-size: 13px; letter-spacing: 0.08em; color: var(--white); }
+.wk-day .textlink { align-self: flex-start; }
+button.panel.live { width: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+button.panel.live { border: 0; }

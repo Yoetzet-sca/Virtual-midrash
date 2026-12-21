@@ -11,6 +11,7 @@ import { classShare, clock, matchesTopic, minutes, newFromFollowed, rank, shareL
 import { matches } from '../search';
 import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISave, ISaved, ISearch, IShare, IInfo, IGift } from '../icons';
 import { kept, keep, useKeptScroll } from '../keep';
+import { useTimely } from '../timely';
 import { SpotifyPlayer } from '../spotify';
 import { Embed, KolActs, NoneFound, SkeletonRows, SkeletonTiles, Trouble, Tube, retryOlder, tubeLink } from '../states';
 
@@ -120,23 +121,6 @@ function Grid({ list, teacher, step = 24, name = '' }: { list: ClassItem[]; teac
   </>;
 }
 
-// The same timely shortcuts the phone feed has: this week's parasha, a holiday coming up, today's daf.
-function useTimely(data: AppData) {
-  return useMemo(() => {
-    const now = new Date();
-    const key = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
-    const sc = data.shortcuts;
-    const daf = sc?.daf[key];
-    const days = sc?.holiday ? (new Date(sc.holiday.date + 'T12:00:00').getTime() - now.getTime()) / 86400000 : 99;
-    const ids = (list: ClassItem[]) => new Set(list.map((c) => c.id));
-    const week = perashaNow(data, now);
-    return ([
-      week && { id: 'wk:perasha', label: `Parasha: ${week.name}`, ids: ids(week.search.flatMap((x) => classesNaming(data, x))) },
-      sc?.holiday && days <= 42 && { id: 'wk:holiday', label: sc.holiday.name, ids: ids((sc.holiday.search || [sc.holiday.name]).flatMap((x) => classesNaming(data, x))) },
-      daf && { id: 'wk:daf', label: `Today’s daf: ${daf.tractate} ${daf.page}`, ids: ids(findClasses(data, `${daf.tractate} ${daf.page}`).filter((c) => matches(`${daf.tractate} ${daf.page}`, c.title))) },
-    ].filter(Boolean) as { id: string; label: string; ids: Set<string> }[]).filter((x) => x.ids.size > 0);
-  }, [data]);
-}
 
 // One class as a post in the middle column, the way a post sits in Instagram's feed on a computer: who posted it,
 // the class itself (it plays right there), the actions under it, then the title and the summary as the caption.

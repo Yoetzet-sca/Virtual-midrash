@@ -80,7 +80,7 @@ function Shell({ data }: { data: AppData }) {
   const page = (r: string, a?: string) => <>
     {r === 'teacher' && <TeacherPage data={data} id={a || ''} />}
     {r === 'explore' && <Explore data={data} place={a} pickTopic={(t) => { setTopic(t); go('/'); }} />}
-    {r === 'week' && <Week data={data} />}
+    {r === 'week' && <Week data={data} place={a} pickTopic={(t) => { setTopic(t); go('/'); }} />}
     {r === 'resources' && <Resources data={data} />}
     {r === 'give' && <Give data={data} place={a} />}
     {r === 'saved' && <Library data={data} />}
