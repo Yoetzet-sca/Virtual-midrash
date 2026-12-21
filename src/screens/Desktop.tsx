@@ -422,6 +422,7 @@ export function PlayerBar({ data }: { data: AppData }) {
   }, [p]);
   // The quick speeds open from the speed itself; − and + still move a tenth at a time.
   const [speeds, setSpeeds] = useState(false);
+  useEffect(() => { const shut = () => setSpeeds(false); addEventListener('hashchange', shut); return () => removeEventListener('hashchange', shut); }, []); // the speed menu does not follow you to another page
   useEffect(() => {
     if (!speeds) return;
     const away = (e: Event) => { if (!(e.target as HTMLElement).closest?.('.d-speed')) setSpeeds(false); };

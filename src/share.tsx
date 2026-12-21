@@ -10,6 +10,8 @@ import { IShare } from './icons';
 let sharing: ClassItem | null = null;
 const subs = new Set<() => void>();
 export const openShare = (c: ClassItem | null) => { sharing = c; subs.forEach((f) => f()); };
+// Going to another page puts the sheet away: it belongs to the class that was on screen.
+if (typeof window !== 'undefined') window.addEventListener('hashchange', () => { if (sharing) openShare(null); });
 
 const fullUrl = (c: ClassItem, at: number) => {
   const base = location.href.split('#')[0].split('?')[0].replace(/[^/]*$/, '');
