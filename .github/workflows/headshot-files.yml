@@ -1,0 +1,43 @@
+name: Headshots from Drive links
+# Run by hand. Fetches single photos the SCA shared as Google Drive links onto the headshot-new branch, to be restyled.
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: 'JSON list of [name, Drive file id] pairs'
+        required: true
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch the photos
+        env:
+          FILES: ${{ inputs.files }}
+        run: |
+          mkdir out && cd out
+          echo "$FILES" > index.json
+          python3 - <<'PY'
+          import json, urllib.request, re, os
+          for name, fid in json.load(open('index.json')):
+              slug = re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+              url = f'https://drive.usercontent.google.com/download?id={fid}&export=download&confirm=t'
+              try:
+                  req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+                  data = urllib.request.urlopen(req, timeout=60).read()
+                  kind = 'jpg' if data[:3] == b'\xff\xd8\xff' else 'png' if data[:8] == b'\x89PNG\r\n\x1a\n' else 'webp' if data[8:12] == b'WEBP' else 'heic' if b'ftyphei' in data[:16] else 'bin'
+                  open(f'{slug}.{kind}', 'wb').write(data)
+                  print(name, '→', f'{slug}.{kind}', len(data), 'bytes')
+              except Exception as e:
+                  print('FAILED', name, e)
+          PY
+          ls -la
+      - name: Save them
+        run: |
+          cd out
+          git init -q -b headshot-new
+          git add -A
+          git -c user.name="virtual-midrash-bot" -c user.email="bot@users.noreply.github.com" commit -q -m "Headshots from Drive links"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" headshot-new
