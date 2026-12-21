@@ -883,3 +883,20 @@ button.panel.live { border: 0; }
 
 .fhead-acts { display: flex; align-items: center; gap: 14px; }
 .fclose { width: 44px; height: 44px; font-size: 24px; line-height: 1; display: grid; place-items: center; flex: none; }
+
+/* Give on a phone: the whole form on one screen, nothing to scroll for. */
+@media (max-width: 899px) {
+  .page.give { gap: 10px; padding-top: calc(12px + env(safe-area-inset-top)); padding-bottom: 14px; }
+  .page.give .give-logo { width: auto; height: 52px; align-self: flex-start; }
+  .page.give h1.big { font-size: 24px; line-height: 1.15; }
+  .page.give h1.big + .muted { font-size: 14px; line-height: 1.35; margin-top: 2px; }
+  .page.give .seg button { min-height: 44px; }
+  .page.give .gl-wrap { padding: 4px; min-height: 0; }
+  .page.give .field { gap: 4px; }
+  .page.give .money { height: 50px; }
+  /* Name, phone and email say what they are inside the box; the label stays for screen readers. */
+  .page.give .field.tight label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .page.give .field.tight input { height: 46px; }
+  .page.give .btn.wide { min-height: 48px; }
+  .page.give .muted.small.center { margin: 0; line-height: 1.3; }
+}

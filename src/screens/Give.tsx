@@ -5,6 +5,14 @@ import type { AppData } from '../types';
 function GiveLivelyForm({ url }: { url: string }) {
   const box = useRef<HTMLDivElement>(null);
   const slug = url.split('/donate/')[1]?.split(/[?#/]/)[0] || '';
+  // Once the form has drawn itself, the "Form not showing?" line has done its job and steps aside.
+  const [drawn, setDrawn] = useState(false);
+  useEffect(() => {
+    const el = box.current; if (!el) return;
+    const seen = () => { if (el.querySelector('iframe, form, input, button')) setDrawn(true); };
+    const o = new MutationObserver(seen); o.observe(el, { childList: true, subtree: true }); seen();
+    return () => o.disconnect();
+  }, []);
   useEffect(() => {
     if (!slug) return;
     const s = document.createElement('script');
@@ -15,7 +23,7 @@ function GiveLivelyForm({ url }: { url: string }) {
   return (
     <div className="gl-wrap">
       <div ref={box} id="give-lively-widget" className="gl-simple-donation-widget" />
-      <p className="gl-help">Form not showing? <a href={url} target="_blank" rel="noreferrer">Open the donation page</a></p>
+      {!drawn && <p className="gl-help">Form not showing? <a href={url} target="_blank" rel="noreferrer">Open the donation page</a></p>}
     </div>
   );
 }
@@ -40,7 +48,7 @@ export function Give({ data, place = '' }: { data: AppData; place?: string }) {
   const pick = (k: typeof kind) => { setKind(k); history.replaceState(null, '', '#/give' + (k === 'donate' ? '' : '/' + k)); };
 
   return (
-    <div className="page">
+    <div className="page give">
       <img className="give-logo" src="./brand/sca-primary-white.png" alt="Sephardic Community Alliance" />
       <div><h1 className="big">Keep the Torah flowing</h1><p className="muted">Your gift supports the SCA and keeps Kol SCA free for the whole community.</p></div>
       <div className="seg">
@@ -51,15 +59,14 @@ export function Give({ data, place = '' }: { data: AppData; place?: string }) {
       {kind === 'donate' && <><GiveLivelyForm url={data.links.giveLively} /><p className="muted small center">Card, Apple Pay or Google Pay · Tax receipt by email</p></>}
 
       {kind === 'pledge' && <>
-        <p className="muted">Make a pledge now and pay later. The SCA office will contact you to arrange payment.</p>
-        <div className="field"><label htmlFor="g-amount">Pledge amount</label>
+        <div className="field"><label htmlFor="g-amount">Pledge amount <span className="muted">· pay later</span></label>
           <div className="money"><span>$</span><input id="g-amount" inputMode="decimal" value={amount} onChange={(e) => setAmount(e.target.value.replace(/[^\d.,]/g, ''))} placeholder="0" /></div>
         </div>
-        <div className="field"><label htmlFor="g-name">Your name</label><input id="g-name" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} /></div>
-        <div className="field"><label htmlFor="g-phone">Phone</label><input id="g-phone" type="tel" autoComplete="tel" value={phone} onChange={(e) => setPhone(e.target.value)} /></div>
-        <div className="field"><label htmlFor="g-email">Email</label><input id="g-email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} /></div>
+        <div className="field tight"><label htmlFor="g-name">Your name</label><input id="g-name" placeholder="Your name" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} /></div>
+        <div className="field tight"><label htmlFor="g-phone">Phone</label><input id="g-phone" placeholder="Phone" type="tel" autoComplete="tel" value={phone} onChange={(e) => setPhone(e.target.value)} /></div>
+        <div className="field tight"><label htmlFor="g-email">Email</label><input id="g-email" placeholder="Email" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} /></div>
         <a className={'btn wide' + (hasContact && amount.trim() ? '' : ' off')} aria-disabled={!(hasContact && amount.trim())} href={hasContact && amount.trim() ? pledgeMail : undefined}>Prepare pledge email</a>
-        <p className="muted small center">{hasContact ? 'Opens an email to the SCA office with these details filled in. Press send to finish.' : 'Add your name, phone and email so the office can reach you.'}</p>
+        <p className="muted small center">{hasContact ? 'Opens an email to the SCA office with these details. Press send, and the office will contact you to arrange payment.' : 'Pledge now and pay later. Add your name, phone and email so the SCA office can reach you.'}</p>
       </>}
       <p className="muted small center"><a href="#/privacy">Privacy &amp; terms</a></p>
     </div>
