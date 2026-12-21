@@ -905,3 +905,6 @@ button.panel.live { border: 0; }
 .d-own { align-self: center; font-size: 13px; }
 
 .sheet-back.warm { visibility: hidden; pointer-events: none; } /* a Spotify player being got ready behind the scenes */
+
+.avatar.none { background: #12335c; }
+.avatar img.tree { inset: 9%; width: 82%; height: 82%; object-fit: contain; }

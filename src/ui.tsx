@@ -13,8 +13,9 @@ export function Avatar({ t, size = 68, ring = false }: { t?: Teacher; size?: num
   const [bad, setBad] = useState(false);
   const style = { width: size, height: size, fontSize: size * 0.3 };
   return (
-    <span className={'avatar' + (ring ? ' ring' : '')} style={style}>
-      <span aria-hidden="true">{initials(t?.name || '?')}</span>
+    <span className={'avatar' + (ring ? ' ring' : '') + (t?.photo && !bad ? '' : ' none')} style={style}>
+      {/* No photo of this person (or it will not load): the SCA's tree stands in. While a photo loads, their initials. */}
+      {t?.photo && !bad ? <span aria-hidden="true">{initials(t?.name || '?')}</span> : <img className="tree" src="./brand/sca-icon-white.png" alt={t?.name || ''} />}
       {t?.photo && !bad && <img src={size <= 80 && t.photoSmall ? t.photoSmall : sized(t.photo, 200)} alt={t.name} loading="lazy" decoding="async" onError={() => setBad(true)} />}
     </span>
   );
