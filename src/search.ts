@@ -113,3 +113,14 @@ export function titleNamesParasha(words: string[], p: Parasha): boolean {
   const names = pWords.find((x) => x.p === p)!.names;
   return names.some((n) => { for (let i = 0; i + n.length <= words.length; i++) if (n.every((w, k) => same(p.exact, w, words[i + k]))) return true; return false; });
 }
+
+// A search opened in the feed gets its own chip. When it is the same thing as one of the timely chips ("vayehi" and
+// "Parasha: Vayehi", or a fast day searched by name), the timely chip is left out so the row does not say it twice.
+export function sameAsSearch(label: string, topic: string): boolean {
+  if (!topic.startsWith('q:')) return false;
+  const q = topic.slice(2).trim().toLowerCase(), l = label.replace(/^Parasha:\s*/i, '').trim().toLowerCase();
+  if (!q) return false;
+  if (q === l) return true;
+  const a = parashaQuery(q), b = parashaQuery(l);
+  return !!a && !!b && a === b;
+}

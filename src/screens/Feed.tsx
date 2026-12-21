@@ -1,7 +1,7 @@
 import { openShare } from '../share';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AppData, ClassItem } from '../types';
-import { usePrefs, getPrefs, setPrefs, toggleIn, learn, markHeard } from '../store';
+import { usePrefs, getPrefs, setPrefs, toggleIn, learn, markHeard, useSharedMoment } from '../store';
 import { usePlayer } from '../player';
 import { Avatar, Badge, erubLabel, go } from '../ui';
 import { SpotifyPlayer } from '../spotify';
@@ -10,7 +10,7 @@ import { IX } from '../icons';
 import { ViewToggle } from './Home';
 import { IWave } from '../icons';
 import { classShare, clock, initials, matchesTopic, minutes, newFromFollowed, rank, shareLink, daysAgo, sized, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
-import { matches } from '../search';
+import { matches, sameAsSearch } from '../search';
 import { IHeart, IPause, IPlay, ISave, ISaved, ISearch, IShare, IInfo } from '../icons';
 import { Embed, KolActs, Trouble, retryOlder, tubeLink, tubeSrc, useTube } from '../states';
 
@@ -110,6 +110,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const newToday = useMemo(() => todays(order).any, [order]);
   useEffect(() => { if (topic === TODAY && !newToday) { setToast('No new recordings today — here are the newest'); const t = setTimeout(() => setToast(''), 3500); return () => clearTimeout(t); } }, [topic, newToday]);
   // A search from Explore can be opened in the feed too: its chip is 'q:' followed by what was searched.
+  // A link to a moment in a class ("?t=44"): that class's card offers to play from there.
+  const sharedAt = useSharedMoment(startId || '');
+  const moment = (id: string) => (id === startId ? sharedAt : 0);
   const labelOf = (id: string) => (id === TODAY ? (newToday ? 'New today' : 'Newest') : id === 'my:following' ? 'Following' : id.startsWith('q:') ? `“${id.slice(2)}”` : timely.find((x) => x.id === id)?.label || id);
   // Hidden teachers stay out of the feed, unless someone opens one of their classes directly.
   const cards = useMemo(() => {
@@ -226,7 +229,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const today = new Date();
   const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
   const erubUp = data.erub.filter((e) => e.fresh && erubLabel(e).good);
-  const topics = ['For You', ...(topic === TODAY ? [TODAY] : []), ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.map((x) => x.id), ...data.topics];
+  const topics = ['For You', ...(topic === TODAY ? [TODAY] : []), ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.filter((x) => !sameAsSearch(x.label, topic)).map((x) => x.id), ...data.topics];
   const current = p.cls && p.cls.id === active ? p : null;
 
   return (
@@ -280,7 +283,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                 {/* A stalled video: the help sits here, under the video and outside its frame, in place of the labels. */}
                 {isVideo && video === c.id && tube.trouble && <Trouble text="Having trouble playing this video?" onRetry={() => { setVideoPaused(false); asked.current = false; tube.retry(); }} href={tubeLink(c.youtubeId!)} where="YouTube" />}
                 <div className={'tags' + (isVideo && video === c.id && tube.trouble ? ' gone' : '')}>
-                  {!mine && prefs.positions[c.id] && <span className="tag new">CONTINUE · {clock(prefs.positions[c.id][0])}</span>}
+                  {!mine && moment(c.id) > 0 && <span className="tag new">▶ PLAY FROM {clock(moment(c.id))}</span>}
+                  {!mine && moment(c.id) > 0 && (prefs.positions[c.id]?.[0] || 0) > moment(c.id) + 5 && <button className="tag own" onClick={(e) => { e.stopPropagation(); p.play(c, prefs.positions[c.id][0]); }}>Resume at {clock(prefs.positions[c.id][0])}</button>}
+                  {!mine && !moment(c.id) && prefs.positions[c.id] && <span className="tag new">CONTINUE · {clock(prefs.positions[c.id][0])}</span>}
                   {prefs.heard?.[c.id] && <span className="tag heard">✓ {c.kind === 'video' ? 'WATCHED' : 'HEARD'}</span>}
                   {daysAgo(c.date) <= 0 && !prefs.heard?.[c.id] && <span className="tag new">NEW TODAY</span>}
                   <Badge c={c} />
@@ -310,7 +315,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                 <div className={'scrub' + (mine ? '' : ' idle')}>
                   {!mine && <button className="scrub-cover" aria-label="Play" onClick={tap} />}
                   <button disabled={!mine} onClick={() => p.skip(-15)} aria-label="Back 15 seconds">−15</button>
-                  <span className="scrub-time">{clock(mine ? p.time : prefs.positions[c.id]?.[0] || 0)}</span>
+                  <span className="scrub-time">{clock(mine ? p.time : moment(c.id) || prefs.positions[c.id]?.[0] || 0)}</span>
                   <input type="range" disabled={!mine} aria-label="Position in class" min={0} max={Math.max(1, Math.floor((mine && p.duration) || c.durationSec))} value={Math.floor(mine ? p.time : prefs.positions[c.id]?.[0] || 0)} onChange={(e) => p.seek(Number(e.target.value))} />
                   <span className="scrub-time">{clock((mine && p.duration) || c.durationSec)}</span>
                   <button disabled={!mine} onClick={() => p.skip(30)} aria-label="Forward 30 seconds">+30</button>

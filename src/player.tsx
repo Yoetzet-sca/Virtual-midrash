@@ -1,7 +1,7 @@
 // One audio player for the whole app. Audio streams straight from the teacher's own feed link.
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { ClassItem, Teacher } from './types';
-import { learn, getPrefs, setPrefs, savePosition, markHeard, shared } from './store';
+import { learn, getPrefs, setPrefs, savePosition, markHeard, shared, setShared } from './store';
 import { track, listened } from './analytics';
 import { markGone, reallyGone } from './gone';
 
@@ -117,7 +117,7 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
       setCls(c); setTime(0); setDuration(c.durationSec || 0);
       // Opened from a link to a moment in this class: start there (once). Otherwise, where this person left off.
       const moment = shared.id === c.id && shared.at > 0 ? shared.at : 0;
-      if (moment) { shared.id = ''; shared.at = 0; }
+      if (shared.id === c.id) setShared('', 0); // used once; choosing your own place instead also puts it away
       resumeAt.current = at ?? (moment || getPrefs().positions[c.id]?.[0] || 0);
       lastSaved.current = resumeAt.current;
       if (resumeAt.current) setTime(resumeAt.current);

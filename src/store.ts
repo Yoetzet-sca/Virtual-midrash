@@ -71,6 +71,14 @@ export function markHeard(id: string, on = true) {
 // A link that opens a class part-way in ("…?t=760"). It is held here, not saved: someone's own place in the class is
 // only replaced once they press play on the shared moment.
 export const shared = { id: '', at: 0 };
+const sharedSubs = new Set<() => void>();
+let sharedV = 0;
+export function setShared(id: string, at: number) { shared.id = id; shared.at = at; sharedV++; sharedSubs.forEach((f) => f()); }
+// The moment a link asked for, for this class, until it has been played (0 when there is none).
+export function useSharedMoment(id: string): number {
+  useSyncExternalStore((f) => { sharedSubs.add(f); return () => sharedSubs.delete(f); }, () => sharedV);
+  return shared.id === id && shared.at > 0 ? shared.at : 0;
+}
 
 export function savePosition(id: string, seconds: number | null) {
   setPrefs((p) => {

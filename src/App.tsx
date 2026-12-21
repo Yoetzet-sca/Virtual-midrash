@@ -17,7 +17,7 @@ import { ICal, IHeart, IHome, ISaved, ISearch } from './icons';
 import { MiniPlayer, FullPlayer } from './playerui';
 import { ShareSheet } from './share';
 import { setBusy, startUpdates } from './update';
-import { shared } from './store';
+import { setShared } from './store';
 import { NONE, TODAY, setFilters } from './filters';
 
 // Someone who arrives on a link to one class (from WhatsApp, say) goes straight to that class. The welcome, with its
@@ -25,7 +25,7 @@ import { NONE, TODAY, setFilters } from './filters';
 const cameForAClass = /^#\/class\//.test(location.hash);
 // A link can ask for a class to start part-way in ("…?t=760"): pressing play on that class starts there.
 const linked = /^#\/class\/([^?]+)\?t=(\d+)/.exec(location.hash);
-if (linked) { try { shared.id = decodeURIComponent(linked[1]); shared.at = Number(linked[2]); } catch { /* a bad link: open the class from the start */ } history.replaceState(null, '', location.pathname + location.search + '#/class/' + linked[1]); }
+if (linked) { try { setShared(decodeURIComponent(linked[1]), Number(linked[2])); } catch { /* a bad link: open the class from the start */ } history.replaceState(null, '', location.pathname + location.search + '#/class/' + linked[1]); }
 startUpdates();
 import { HomeList } from './screens/Home';
 import { newFromFollowed } from './util';

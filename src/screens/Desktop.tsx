@@ -4,11 +4,11 @@ import { openShare } from '../share';
 import { NONE, TODAY, activeChips, activeCount, applyFilters, setFilters, todays, useFilters } from '../filters';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { AppData, ClassItem, Teacher } from '../types';
-import { usePrefs, setPrefs, toggleIn, learn, markHeard } from '../store';
+import { usePrefs, setPrefs, toggleIn, learn, markHeard, useSharedMoment } from '../store';
 import { usePlayer } from '../player';
 import { Avatar, Badge, erubLabel, go } from '../ui';
 import { classShare, clock, matchesTopic, minutes, newFromFollowed, rank, shareLink, sized, when, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
-import { matches } from '../search';
+import { matches, sameAsSearch } from '../search';
 import { ICal, IHeart, IHome, IPause, IPeople, IPlay, ISave, ISaved, ISearch, IShare, IInfo, IGift } from '../icons';
 import { kept, keep, useKeptScroll } from '../keep';
 import { useTimely } from '../timely';
@@ -220,7 +220,7 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
   const ranked = useMemo(() => rank(data, prefs).filter((c) => !prefs.hidden.includes(c.teacherId)), [data, prefs.hidden, prefs.following.length]); // eslint-disable-line react-hooks/exhaustive-deps
   const newest = useMemo(() => todays(ranked), [ranked]);
   const labelOf = (id: string) => (id === TODAY ? (newest.any ? 'New today' : 'Newest') : id === 'my:following' ? 'Following' : id.startsWith('q:') ? `“${id.slice(2)}”` : timely.find((x) => x.id === id)?.label || id);
-  const chips = ['For You', ...(topic === TODAY ? [TODAY] : []), ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.map((x) => x.id), ...data.topics];
+  const chips = ['For You', ...(topic === TODAY ? [TODAY] : []), ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.filter((x) => !sameAsSearch(x.label, topic)).map((x) => x.id), ...data.topics];
   const filters = useFilters();
   const unfiltered = useMemo(() => {
     if (topic.startsWith('q:')) return findClasses(data, topic.slice(2)).filter((c) => !prefs.hidden.includes(c.teacherId));
@@ -328,6 +328,7 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
   useEffect(() => { const k = (e: KeyboardEvent) => e.key === 'Escape' && onClose(); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, [onClose]);
   // Picking another class under "More from…" shows it from the top, not from where the last one was scrolled to.
   const back = useRef<HTMLDivElement>(null);
+  const moment = useSharedMoment(id), own = prefs.positions[id]?.[0] || 0;
   useEffect(() => { back.current?.scrollTo({ top: 0 }); }, [id]);
   if (!c) return (
     <div className="d-back" onClick={onClose}><div className="d-panel" role="dialog" onClick={(e) => e.stopPropagation()}>
@@ -365,7 +366,9 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
             <button className={'follow' + (following ? ' on' : '')} aria-pressed={following} onClick={() => setPrefs({ following: toggleIn(prefs.following, c.teacherId) })}>{following ? 'Following' : '+ Follow'}</button>
           </div>
           <div className="d-acts">
-            {c.kind === 'audio' && !c.spotify && <button className="btn" onClick={() => p.toggle(c)}>{mine && p.playing ? <><IPause size={18} /> Pause</> : <><IPlay size={18} /> {prefs.positions[c.id] && !mine ? 'Continue' : 'Play'}</>}</button>}
+            {c.kind === 'audio' && !c.spotify && <button className="btn" onClick={() => p.toggle(c)}>{mine && p.playing ? <><IPause size={18} /> Pause</> : <><IPlay size={18} /> {moment && !mine ? `Play from ${clock(moment)}` : prefs.positions[c.id] && !mine ? 'Continue' : 'Play'}</>}</button>}
+            {/* Opened from a link to a moment, by someone who had already listened further: their own place is one tap away. */}
+            {c.kind === 'audio' && !c.spotify && moment > 0 && !mine && own > moment + 5 && <button className="textlink d-own" onClick={() => p.play(c, own)}>or resume at {clock(own)}</button>}
             <button className={'d-act' + (liked ? ' hot' : '')} aria-pressed={liked} onClick={() => { if (!liked) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3); setPrefs({ liked: toggleIn(prefs.liked, c.id) }); }}><IHeart size={20} fill={liked ? 'currentColor' : 'none'} />{liked ? 'Liked' : 'Like'} on Kol SCA</button>
             <button className="d-act" aria-pressed={saved} title="Find it later under My Classes" onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={20} fill={saved ? 'currentColor' : 'none'} />{saved ? 'Saved' : 'Save'} to Kol SCA</button>
             <button className="d-act" onClick={() => openShare(c)}><IShare size={20} />{note || 'Share class'}</button>
