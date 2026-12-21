@@ -34,7 +34,7 @@ const MAX_CLASSES = Number(process.env.AI_MAX_CLASSES || 20);
 // saved. AI_REFEREE=1: every finished summary is also judged by the usual full-strength checker, for comparison.
 const WRITE_THINKING = process.env.AI_WRITE_THINKING || '', CHECK_LITE = process.env.AI_CHECK_LITE === '1', DRY = process.env.AI_DRY === '1', REFEREE = process.env.AI_REFEREE === '1';
 const used = {}; // tokens by role and model
-const tally = (role, model, u = {}) => { const k = `${role} · ${model}`; const t = used[k] || (used[k] = { calls: 0, input: 0, output: 0, thinking: 0 }); t.calls++; t.input += u.promptTokenCount || 0; t.output += u.candidatesTokenCount || 0; t.thinking += u.thoughtsTokenCount || 0; };
+const tally = (role, model, u = {}) => { const k = `${role} · ${model}`; const t = used[k] || (used[k] = { calls: 0, input: 0, output: 0, thinking: 0, cached: 0 }); t.calls++; t.cached += u.cachedContentTokenCount || 0; t.input += u.promptTokenCount || 0; t.output += u.candidatesTokenCount || 0; t.thinking += u.thoughtsTokenCount || 0; };
 const MAX_MINUTES = Number(process.env.AI_MAX_MINUTES || (FAST ? 6000 : 600));
 const ONLY_UNDER_MIN = Number(process.env.AI_ONLY_UNDER_MINUTES || 75);
 const TOTAL_CAP = Number(process.env.AI_TOTAL_CAP || 0); // stop once this many classes have summaries in all (0 = no cap)
@@ -327,6 +327,6 @@ for (const c of stoppedByGemini ? [] : videos) {
   }
 }
 await rm(new URL('.ai-tmp/', root), { recursive: true, force: true });
-if (Object.keys(used).length) { console.log('\nGemini tokens this run (role · model: calls, input, output, of which thinking):'); for (const [k, t] of Object.entries(used).sort()) console.log(`  TOKENS ${k}: ${t.calls} calls, ${t.input} in, ${t.output + t.thinking} out, ${t.thinking} thinking`); }
+if (Object.keys(used).length) { console.log('\nGemini tokens this run (role · model: calls, input, output, of which thinking, input billed at the repeat rate):'); for (const [k, t] of Object.entries(used).sort()) console.log(`  TOKENS ${k}: ${t.calls} calls, ${t.input} in, ${t.output + t.thinking} out, ${t.thinking} thinking, ${t.cached} cached`); }
 if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `waiting=${todo.length - done}\nfast=${FAST && done > 0 && !stoppedByGemini ? 1 : 0}\n`, { flag: 'a' });
 console.log(`\nDone this run: ${done} classes (${minutes} minutes transcribed) and ${videosDone} videos. Still waiting: ${todo.length - done} classes, ${videos.length - videosDone} videos.`);

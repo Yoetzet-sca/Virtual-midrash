@@ -91,7 +91,18 @@ export function unsupported(written, transcript, alsoAllowed = '') {
 // ---- The meaning check ----------------------------------------------------------------------------
 // A second, separate request: given the transcript and what was written about it, list anything written that the
 // transcript does not support. Wording is not its business (the word check above handles that); substance is.
-export const checkPrompt = ({ title, transcript, summary, parts }) => `You are checking a short description of a recorded Torah class against the transcript of that class. The transcript was made by speech-recognition software, so Hebrew words and names are often misspelled.
+// Every request about a class opens with exactly the same text: this line and the transcript. The transcript is by far
+// the longest part, and a class needs several requests (a first attempt, usually a second, then the check). Google
+// bills a repeated opening at a fraction of the usual price, so what differs between requests comes after it.
+const lead = (transcript) => `TRANSCRIPT of a recorded Torah class, made by speech-recognition software. Time marks in square brackets like [12:30] are minutes:seconds from the start.
+
+${transcript}
+
+END OF TRANSCRIPT
+
+`;
+
+export const checkPrompt = ({ title, transcript, summary, parts }) => `${lead(transcript)}You are checking a short description of this recorded Torah class against the transcript above. The transcript was made by speech-recognition software, so Hebrew words and names are often misspelled.
 
 Your only job is to find statements in the description that the transcript does not support. Flag:
 - a person, book, source, law, custom, story, date or number that does not come up in the transcript;
@@ -107,10 +118,7 @@ Class title: ${title}
 
 Description to check:
 ${summary}
-${parts.length ? `Parts of the class, as listed: ${parts.join(' | ')}` : ''}
-
-Transcript:
-${transcript}`;
+${parts.length ? `Parts of the class, as listed: ${parts.join(' | ')}` : ''}`;
 
 export function parseCheck(reply) {
   const s = String(reply), a = s.indexOf('{'), b = s.lastIndexOf('}');
@@ -121,9 +129,9 @@ export function parseCheck(reply) {
   return { claims: list(o.unsupported, 8), badParts: list(o.bad_parts, 12) };
 }
 
-export const summaryPrompt = ({ title, teacher, minutes, transcript, redo = '', fix = [] }) => `You are helping a synagogue community organization index recorded Torah classes so people can find them.
+export const summaryPrompt = ({ title, teacher, minutes, transcript, redo = '', fix = [] }) => `${lead(transcript)}You are helping a synagogue community organization index recorded Torah classes so people can find them.
 
-Below is an automatic transcript of a class, with time marks in square brackets like [12:30] (minutes:seconds from the start). It was made by speech-recognition software, so Hebrew and Aramaic words, names of rabbis and names of books are often misspelled or garbled. Use the title and context to work out what was meant.
+Above is an automatic transcript of a class, with time marks in square brackets like [12:30] (minutes:seconds from the start). It was made by speech-recognition software, so Hebrew and Aramaic words, names of rabbis and names of books are often misspelled or garbled. Use the title and context to work out what was meant.
 
 Class title: ${title}
 Teacher: ${teacher || 'not known — see the title and the recording'}
@@ -131,7 +139,7 @@ Length: about ${minutes} minutes
 
 Wording, for everything you write: use the names this community uses, which are the ones the teacher uses in the class. The books of the Torah are Beresheet, Shemot, Vayikra, Bemidbar and Debarim, never Genesis, Exodus, Leviticus, Numbers or Deuteronomy; likewise Yehoshua, Shofetim, Shemuel, Melachim, Yeshayahu, Yirmiyahu, Yehezkel, Tehillim, Mishle, Iyob, Rut, Eicha, Kohelet rather than Joshua, Judges, Samuel, Kings, Isaiah, Jeremiah, Ezekiel, Psalms, Proverbs, Job, Ruth, Lamentations, Ecclesiastes. Tractates are spelled Berachot, Erubim, Pesahim, Beisah, Yebamot, Baba Kamma, Baba Metzia, Baba Batra, Shebuot, Abodah Zarah, Zebahim, Menahot, Hullin, Bechorot, Arachin. Holidays are Pesah, Shabuot, Sukkot, Shemini Aseret, Simhat Torah, Hanukkah, Tish'a BeAb. Weekly portions are spelled as in: Beresheet, Noah, Lech Lecha, Hayei Sara, Toledot, Vayesse, Vayishlah, Vayesheb, Mikess, Vayehi, Beshalah, Teruma, Tessave, Ki Tisa, Pekudei, Sav, Mesora, Aharei Mot, Behukotai, Behaalotekha, Shelah, Korah, Hukat, Pinehas, Debarim, Vaethanan, Ekeb, Shofetim, Ki Tesse, Ki Tabo, Nissabim. Say Hashem, Parasha, Bet HaMikdash, Berit. Call people what the teacher calls them (Abraham Abinu or Avraham Avinu, Moshe Rabbenu). Do not introduce English or academic terms the teacher did not use.
 
-The most important rule: report only what is said in this transcript. Every source, person, book, chapter, law, story and idea you mention must be one the teacher actually speaks about in the recording, named with the teacher's own word for it. Do not add background, context, explanations, sources or conclusions from your own knowledge, even if they are correct and even if they would make the summary clearer. Do not guess at what a garbled passage "probably" covers; leave it out. A shorter summary that is entirely from the transcript is better than a fuller one that is not.
+The most important rule: report only what is said in the transcript above. Every source, person, book, chapter, law, story and idea you mention must be one the teacher actually speaks about in the recording, named with the teacher's own word for it. Do not add background, context, explanations, sources or conclusions from your own knowledge, even if they are correct and even if they would make the summary clearer. Do not guess at what a garbled passage "probably" covers; leave it out. A shorter summary that is entirely from the transcript is better than a fuller one that is not.
 ${redo ? `\nYour previous attempt used these words, which are not found in the transcript: ${redo}. Write it again without anything the teacher did not say.\n` : ''}${fix.length ? `\nA reviewer compared your previous attempt with the transcript and found these statements are not supported by it:\n${fix.map((x) => '- ' + x).join('\n')}\nWrite it again with those removed or corrected, and add nothing new in their place.\n` : ''}
 Reply with one JSON object and nothing else, with these keys:
 - "summary": 2 to 3 plain sentences (same spelling rules as below) saying what this class covers, written for someone deciding whether to listen. ${teacher ? `Begin with the teacher, as "${shortName(teacher)} ..." (for example "${shortName(teacher)} goes through ...").` : `Begin with the speaker's name if the title or the recording itself says who is teaching (for example "Rabbi Cohen goes through ..."); if it does not, begin "This class ...". Never begin with the name of the organization.`} Describe the topics; do not give halakhic rulings or conclusions as fact.
@@ -139,7 +147,4 @@ Reply with one JSON object and nothing else, with these keys:
 - "questions": 3 to 6 questions, in everyday language, that a person might ask and that this class addresses.
 - "topic": exactly one of ${TOPICS.map((x) => `"${x}"`).join(', ')}, or null if none fits. Use "Daf Yomi" only for a class going through a page of Gemara as part of the daily daf; other Talmud classes are "Gemara". Practical law is "Halakha".
 - "chapters": 3 to 10 parts of the class, in order, each {"at": the time mark where that part begins, copied from the transcript (for example "12:30"), "title": a short plain title for that part (under 60 characters), "about": a few key words for what is discussed there}. The first part starts where the teaching starts.
-- "quality": "good", or "poor" if the transcript is too garbled or too short to summarize with confidence.
-
-Transcript:
-${transcript}`;
+- "quality": "good", or "poor" if the transcript is too garbled or too short to summarize with confidence.`;
