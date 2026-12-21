@@ -93,7 +93,6 @@ function Schedule({ data }: { data: AppData }) {
       </div>}
       {notices.map((n, i) => (
         <div key={i}>
-          {n.dedication && <div className="dedication"><span className="label">{day.key === today ? 'TODAY’S' : 'THE DAY’S'} CLASSES ARE DEDICATED</span><b>{n.dedication}</b></div>}
           {n.text && <div className="notice">{n.text}</div>}
         </div>
       ))}
@@ -132,7 +131,6 @@ export function Week({ data, place = '', pickTopic }: { data: AppData; place?: s
       <div className="head"><div><h1>This Week</h1><p className="muted">What’s new, and what’s coming up</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
       {notices.map((n, i) => (
         <div key={i}>
-          {n.dedication && <div className="dedication"><span className="label">TODAY’S CLASSES ARE DEDICATED</span><b>{n.dedication}</b></div>}
           {n.text && <div className="notice">{n.text}</div>}
         </div>
       ))}

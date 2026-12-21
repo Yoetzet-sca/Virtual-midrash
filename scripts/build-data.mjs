@@ -470,7 +470,7 @@ const weekTab = ((await staffTab('week')) || []).filter((r) => r.title && (dayOf
   const from = isoDate(r.from), through = isoDate(r.through) || from; // no last date: that one day only
   return { day: dayOf(r.day) || dayFromDate(from), time: r.time, teacherId: t?.id || '', teacherName: t ? '' : r.teacher, title: r.title, mode: modeOf(r.mode), location: r.location, from, through };
 });
-const noticeTab = ((await staffTab('notices')) || []).map((n) => ({ date: isoDate(n.date), text: n.text, dedication: n.dedication }));
+const noticeTab = ((await staffTab('notices')) || []).map((n) => ({ date: isoDate(n.date), text: n.text }));
 const weeklyRows = weekTab.length ? weekTab : await sheetOr('SHEET_SCHEDULE_URL', sched.weekly);
 const noticeRows = noticeTab.length ? noticeTab : await sheetOr('SHEET_NOTICES_URL', sched.notices);
 const secret = (v) => {
@@ -486,7 +486,8 @@ const schedule = {
     // Zoom links and home addresses never go out in the clear.
     lockedZoom: secret(r.zoomUrl), lockedAddress: secret(r.privateAddress),
   })),
-  notices: noticeRows.filter((n) => n.date).map((n) => ({ date: n.date, text: n.text || '', dedication: n.dedication || '' })),
+  // Announcements only. Dedications are not shown: the classes are the teachers' own, not the SCA's to dedicate.
+  notices: noticeRows.filter((n) => n.date && n.text).map((n) => ({ date: n.date, text: n.text })),
 };
 
 // ---- Community resources ------------------------------------------------------

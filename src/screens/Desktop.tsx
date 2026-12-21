@@ -257,7 +257,6 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
 
   const today = new Date();
   const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
-  const dedication = data.schedule.notices.find((x) => x.date === todayKey && x.dedication)?.dedication;
   // The row of circles along the top: teachers in the order they last posted, the ones you follow first.
   const people = useMemo(() => {
     const seen = new Set<string>(); const out: { t: Teacher; fresh: boolean }[] = [];
@@ -303,7 +302,6 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
           </>}
       </div>
       <aside className="d-rail">
-        {dedication && <a className="ded d-ded" href="#/give"><span>Today’s learning is dedicated</span><b>{dedication}</b></a>}
         {going.length > 0 && <section>
           <h2 className="d-rail-h">Pick up where you left off</h2>
           {going.map((c) => <a key={c.id} className="d-rail-row" href={'#/class/' + encodeURIComponent(c.id)}><Avatar t={teacher(c.teacherId)} size={40} /><span><b>{c.title}</b><small>{teacher(c.teacherId)?.name} · at {clock(prefs.positions[c.id][0])}</small></span></a>)}

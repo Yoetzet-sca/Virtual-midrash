@@ -9,7 +9,7 @@ export const STAFF_TABS = {
   week: { tab: 'App - This Week', columns: { day: 'Day', time: 'Time', teacher: 'Teacher', title: 'Class', mode: 'Zoom / In person / Both', location: 'Location', from: 'First date', through: 'Last date', note: 'Note' }, needs: ['title'] },
   instagram: { tab: 'App - Instagram', columns: { link: 'Instagram link', teacher: 'Teacher', title: 'Title', date: 'Date', note: 'Note' }, needs: ['link', 'teacher'] },
   feeds: { tab: 'App - Spotify feeds', columns: { teacher: 'Teacher', show: 'Show', spotify: 'Spotify link', feed: 'Feed link', status: 'Status', note: 'Note' }, needs: ['show', 'spotify'] },
-  notices: { tab: 'App - Notices', columns: { date: 'Date', text: 'Announcement', dedication: 'Dedication', note: 'Note' }, needs: ['date', 'text'] },
+  notices: { tab: 'App - Notices', columns: { date: 'Date', text: 'Announcement', note: 'Note' }, needs: ['date', 'text'] },
 };
 
 // Rows of one tab, keyed the build's way. Returns null when the text is not that tab at all — Google hands back the

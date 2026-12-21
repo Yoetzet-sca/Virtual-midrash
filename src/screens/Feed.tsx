@@ -223,16 +223,14 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
     if (!prefs.liked.includes(c.id)) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3);
     setPrefs({ liked: toggleIn(prefs.liked, c.id) });
   };
-  // Today's dedication (from the Notices tab) shows on the feed and leads to Give.
   const today = new Date();
   const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
-  const dedication = data.schedule.notices.find((n) => n.date === todayKey && n.dedication)?.dedication;
   const erubUp = data.erub.filter((e) => e.fresh && erubLabel(e).good);
   const topics = ['For You', ...(topic === TODAY ? [TODAY] : []), ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.map((x) => x.id), ...data.topics];
   const current = p.cls && p.cls.id === active ? p : null;
 
   return (
-    <div className={'feed' + (dedication ? ' has-ded' : '')} data-count={columns.reduce((n, col) => n + col.list.length, 0)}>
+    <div className="feed" data-count={columns.reduce((n, col) => n + col.list.length, 0)}>
       <div className="feed-x" ref={scroller}>
         {columns.map((col, ci) => (
           <div className="feed-col" key={col.teacherId} data-col={ci}>
@@ -391,7 +389,6 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
             ...(t === 'my:following' && topic === t ? [<a key="edit" className="chip outline" href="#/saved">Edit teachers</a>] : []),
           ])}
         </div>
-        {dedication && <a className="ded" href="#/give"><span>Today’s learning is dedicated</span><b>{dedication}</b></a>}
       </header>
       {columns.length > 1 && <div className="feed-dots" aria-hidden="true">{columns.slice(0, 12).map((col, i) => <span key={col.teacherId} className={i === activeCol ? 'on' : ''} />)}</div>}
       {current && <div className="feed-progress" style={{ width: `${(current.duration ? current.time / current.duration : 0) * 100}%` }} />}
