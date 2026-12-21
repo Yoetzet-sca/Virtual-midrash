@@ -53,7 +53,8 @@ const need = (c) => (c.teacherId === 'sca' ? VERSION + 2 : VERSION);
 // Who is teaching: the teacher the class is filed under, or for an SCA-channel video the name the video itself gives.
 // A show's own episodes (its hosts, or a guest who is not one of our teachers) have no teacher to name.
 const isShow = (id) => !!data.teachers.find((t) => t.id === id)?.show;
-const speakerOf = (c, tx) => (c.teacherId === 'sca' ? tx.speaker || '' : isShow(c.teacherId) ? '' : teacherName(c.teacherId));
+// A class given by two teachers together names neither in its summary: the recording does not say who is speaking when.
+const speakerOf = (c, tx) => (c.teacherId === 'sca' ? tx.speaker || '' : isShow(c.teacherId) || c.also?.length ? '' : teacherName(c.teacherId));
 // A series with several presenters (Minhag of the Week): the video step's guess at which of them is speaking was wrong
 // about half the time when checked against the old site's records, so it is never used. The presenter comes from the
 // old site or from staff; until then the class stays under the SCA and its summary names no one.

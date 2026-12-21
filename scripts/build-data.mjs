@@ -145,26 +145,34 @@ for (const t of teachers) {
     // A show with many speakers ("Hukat Balak: Rabbi Joey Soffer"): an episode is also filed under the teacher its title
     // names, when it names exactly one of ours. Two guests together, a guest who is not on our list, or a name the SCA
     // has said not to match, leave the episode with the show alone. Never a guess.
-    const guestOf = (title) => {
-      if (!t.show) return null;
-      if ((t.show.skip || []).some((n) => title.toLowerCase().includes(n.toLowerCase()))) return null;
-      let who = (title.includes(':') ? title.slice(title.indexOf(':') + 1) : title).split(/\s+on\s+/i)[0];
-      if (/&|\band\b|,/i.test(who)) return null;
-      for (const [said, ours] of Object.entries(t.show.aliases || {})) who = who.replace(new RegExp(said, 'i'), ours);
-      return whoIs(who);
+    // Returns the teachers of ours that the title names, in the order named. Two guests together ("Rabbi Albert &
+    // Yoetzet Yaffa Setton") gives both; a couple sharing a family name is read as such.
+    const guestsOf = (title) => {
+      if (!t.show) return [];
+      const who = (title.includes(':') ? title.slice(title.indexOf(':') + 1) : title).split(/\s+on\s+|—|–|\s-\s/i)[0];
+      const parts = who.split(/\s*(?:&|,|\band\b)\s*/i).map((x) => x.trim()).filter(Boolean);
+      const family = (parts[parts.length - 1] || '').split(/\s+/).pop() || '';
+      const ids = [];
+      for (let part of parts) {
+        if ((t.show.skip || []).some((n) => part.toLowerCase().includes(n.toLowerCase()))) continue;
+        for (const [said, ours] of Object.entries(t.show.aliases || {})) part = part.replace(new RegExp(said, 'i'), ours);
+        const id = whoIs(part) || (parts.length > 1 && !part.toLowerCase().endsWith(family.toLowerCase()) ? whoIs(`${part} ${family}`) : null);
+        if (id && !ids.includes(id)) ids.push(id);
+      }
+      return ids;
     };
     let credited = 0;
     for (const it of feed.items.slice(0, settings.maxClassesPerTeacher || Infinity)) {
-      const guest = guestOf(it.title);
+      const [guest, ...others] = guestsOf(it.title);
       if (guest) credited++;
       classes.push({
-        id: `${t.id}:${it.guid}`, teacherId: guest || t.id, ...(t.show ? { show: t.id } : {}), title: it.title, date: it.date, durationSec: it.durationSec,
+        id: `${t.id}:${it.guid}`, teacherId: guest || t.id, ...(t.show ? { show: t.id } : {}), ...(others.length ? { also: others } : {}), title: it.title, date: it.date, durationSec: it.durationSec,
         audioUrl: it.audioUrl, image: it.image && it.image !== feed.image ? it.image : '', link: it.link,
         topic: topicFor(it.title, t.defaultTopic || null), kind: 'audio',
       });
     }
     console.log(`✓ ${t.name}: ${feed.items.length} classes`);
-    if (t.show) { const by = new Map(); for (const c of classes) if (c.show === t.id && c.teacherId !== t.id) by.set(c.teacherId, (by.get(c.teacherId) || 0) + 1); console.log(`  Also filed under the teacher named in the title: ${credited} of ${feed.items.length} — ${[...by].map(([id, n]) => `${teachers.find((x) => x.id === id)?.name} ${n}`).join(' · ')}`); console.log(`  With the show only: ${classes.filter((c) => c.show === t.id && c.teacherId === t.id).map((c) => c.title).join(' | ').slice(0, 1500)}`); }
+    if (t.show) { const by = new Map(); for (const c of classes) if (c.show === t.id && c.teacherId !== t.id) for (const id of [c.teacherId, ...(c.also || [])]) by.set(id, (by.get(id) || 0) + 1); console.log(`  Also filed under the teacher named in the title: ${credited} of ${feed.items.length} — ${[...by].map(([id, n]) => `${teachers.find((x) => x.id === id)?.name} ${n}`).join(' · ')}`); console.log(`  Under two or more teachers: ${classes.filter((c) => c.show === t.id && c.also).map((c) => `${c.title.slice(0, 60)} → ${[c.teacherId, ...c.also].map((id) => teachers.find((x) => x.id === id)?.name).join(' + ')}`).join(' | ') || 'none'}`); console.log(`  With the show only: ${classes.filter((c) => c.show === t.id && c.teacherId === t.id).map((c) => c.title).join(' | ').slice(0, 1500)}`); }
   } catch (e) {
     warnings.push(`Feed failed for ${t.name}: ${e.message}`);
     console.warn(`! ${t.name}: ${e.message}`);

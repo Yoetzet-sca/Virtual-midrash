@@ -14,7 +14,7 @@ export function TeacherPage({ data, id }: { data: AppData; id: string }) {
   const t = data.teachers.find((x) => x.id === id);
   if (!t) return <div className="page"><h1>Teacher not found</h1><a className="btn" href="#/explore">Browse teachers</a></div>;
   // A show's page lists every episode, including the ones that are also filed under the guest who gave them.
-  const classes = data.classes.filter((c) => c.teacherId === id || c.show === id);
+  const classes = data.classes.filter((c) => c.teacherId === id || c.show === id || c.also?.includes(id));
   const topics = ['All', ...data.topics.filter((k) => classes.some((c) => c.topic === k))];
   const shown = classes.filter((c) => topic === 'All' || matchesTopic(c.topic, topic));
   const live = data.schedule.weekly.filter((w) => w.teacherId === id);
