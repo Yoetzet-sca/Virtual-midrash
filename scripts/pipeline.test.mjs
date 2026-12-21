@@ -221,7 +221,7 @@ test('AI step: search words and reading the model reply', () => {
   assert.equal(timedTranscript([{ start: 0, text: 'a' }, { start: 20, text: 'b' }, { start: 50, text: 'c' }, { start: 3725, text: 'd' }]), '[0:00] a b \n[0:50] c \n[62:05] d');
   assert.throws(() => parseModelJson('sorry, I cannot'));
   assert.throws(() => parseModelJson('{"subjects":[]}'));
-  assert.match(summaryPrompt({ title: 'T', teacher: 'R', minutes: 5, transcript: 'hello' }), /^TRANSCRIPT of a recorded Torah class[^\n]*\n\nhello\n\nEND OF TRANSCRIPT\n\n[\s\S]*Class title: T/);
+  assert.match(summaryPrompt({ title: 'T', teacher: 'R', minutes: 5, transcript: 'hello' }), /Class title: T[\s\S]*Transcript:\nhello$/);
 });
 
 test('ask a question: finds the class by what was said, and the part to jump to', () => {
@@ -258,7 +258,7 @@ test('AI summaries are checked against the transcript', () => {
   const prompt = summaryPrompt({ title: 'T', teacher: 'Rabbi Joey Soffer', minutes: 5, transcript: 'hello', redo: 'genesis, cosmos' });
   assert.match(prompt, /Begin with the teacher, as "Rabbi Soffer \.\.\."/);
   assert.match(prompt, /not found in the transcript: genesis, cosmos\./);
-  assert.match(prompt, /^TRANSCRIPT [^\n]*\n\nhello\n\nEND OF TRANSCRIPT\n\n/);
+  assert.match(prompt, /Transcript:\nhello$/);
 });
 
 test('a transcript with time marks is read back into timed pieces', () => {
@@ -350,9 +350,7 @@ test('meaning check: prompt and reading the reply', async () => {
   const { checkPrompt, parseCheck, summaryPrompt: sp, unsupported: un } = await import('./lib/ai-text.mjs');
   const pr = checkPrompt({ title: 'T', transcript: '[0:00] hello', summary: 'Rabbi X says Y.', parts: ['Intro', 'End'] });
   assert.match(pr, /Description to check:\nRabbi X says Y\.\nParts of the class, as listed: Intro \| End/);
-  assert.match(pr, /^TRANSCRIPT [^\n]*\n\n\[0:00\] hello\n\nEND OF TRANSCRIPT\n\n/);
-  // Both kinds of request open with exactly the same text, which is what earns the lower price on repeats.
-  assert.equal(pr.slice(0, pr.indexOf('END OF TRANSCRIPT') + 20), summaryPrompt({ title: 'T', teacher: 'R', minutes: 5, transcript: '[0:00] hello' }).slice(0, pr.indexOf('END OF TRANSCRIPT') + 20));
+  assert.match(pr, /Transcript:\n\[0:00\] hello$/);
   assert.deepEqual(parseCheck('```json\n{"unsupported": []}\n```'), { claims: [], badParts: [] });
   assert.deepEqual(parseCheck('{"unsupported": ["\\"cites the Rambam\\" - the Rambam is not mentioned", ""], "bad_parts": ["Conclusion and Rental Homes"]}'), { claims: ['"cites the Rambam" - the Rambam is not mentioned'], badParts: ['Conclusion and Rental Homes'] });
   assert.throws(() => parseCheck('looks fine to me'));
