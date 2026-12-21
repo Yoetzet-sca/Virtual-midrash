@@ -32,9 +32,8 @@ export function TeacherPage({ data, id }: { data: AppData; id: string }) {
         )}
         {t.title && <p className="italic">{t.title}</p>}
         {t.bio && <p className="muted">{t.bio}</p>}
-        <div className="two">
-          <button className={'btn' + (following ? ' ghost' : '')} aria-pressed={following} onClick={() => setPrefs({ following: toggleIn(prefs.following, id) })}>{following ? 'Following' : '+ Follow'}</button>
-          <a className="btn ghost" href={'#/give/sponsor/' + t.id}>Sponsor a class</a>
+        <div>
+          <button className={'btn wide' + (following ? ' ghost' : '')} aria-pressed={following} onClick={() => setPrefs({ following: toggleIn(prefs.following, id) })}>{following ? 'Following' : '+ Follow'}</button>
         </div>
 {hidden
           ? <div className="notice spread"><span>Hidden from your feed.</span><button className="btn small" onClick={() => setPrefs({ hidden: prefs.hidden.filter((x) => x !== id) })}>Show again</button></div>
