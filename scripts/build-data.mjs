@@ -62,7 +62,9 @@ const teachers = (await sheetOr('SHEET_TEACHERS_URL', await json('content/teache
 
 // Staff edits from the sheet: a new teacher, a changed title, bio, photo or podcast, or a teacher to hide.
 const slugName = (name) => name.toLowerCase().replace(/\b(rabbi|mrs|ms|mr|dr)\b\.?/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const hiddenTeachers = applyTeacherEdits(teachers, await staffTab('teachers'), samePerson, slugName);
+// Teachers to leave out of the app, with all their classes: those marked Hide in the sheet, and those the SCA has
+// asked to remove (settings.hiddenTeachers).
+const hiddenTeachers = [...applyTeacherEdits(teachers, await staffTab('teachers'), samePerson, slugName), ...(settings.hiddenTeachers || [])];
 
 // ---- The SCA's full list of rabbis and teachers (content/roster.json, from virtualmidrash.com) --------------------
 // Used for two things: headshots and titles for the teachers above, and knowing exactly who a video's title names.
@@ -487,6 +489,7 @@ const search = [];
   const gone = new Set(teachers.filter((t) => hiddenTeachers.some((n) => samePerson(t.name, n))).map((t) => t.id));
   if (gone.size) {
     const kept = classes.filter((c) => !gone.has(c.teacherId));
+    for (const c of kept) if (c.also) { c.also = c.also.filter((id) => !gone.has(id)); if (!c.also.length) delete c.also; }
     console.log(`✓ Hidden by staff: ${gone.size} teachers and their ${classes.length - kept.length} classes`);
     classes.splice(0, classes.length, ...kept);
     teachers.splice(0, teachers.length, ...teachers.filter((t) => !gone.has(t.id)));
