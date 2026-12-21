@@ -149,8 +149,8 @@ for (const t of teachers) {
     // Yoetzet Yaffa Setton") gives both; a couple sharing a family name is read as such.
     const guestsOf = (title) => {
       if (!t.show) return [];
-      const who = (title.includes(':') ? title.slice(title.indexOf(':') + 1) : title).split(/\s+on\s+|—|–|\s-\s/i)[0];
-      const parts = who.split(/\s*(?:&|,|\band\b)\s*/i).map((x) => x.trim()).filter(Boolean);
+      const who = (title.includes(':') ? title.slice(title.indexOf(':') + 1) : title).split(/\s+on\s+|—|–|\s-\s|,/i)[0]; // what follows a comma is the subject ("…, Tribute to Rabbi X"), not a speaker
+      const parts = who.split(/\s*(?:&|\band\b)\s*/i).map((x) => x.trim()).filter(Boolean);
       const family = (parts[parts.length - 1] || '').split(/\s+/).pop() || '';
       const ids = [];
       for (let part of parts) {
