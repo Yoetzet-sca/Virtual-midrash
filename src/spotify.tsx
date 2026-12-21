@@ -23,6 +23,14 @@ const loadApi = () => api || (api = new Promise<Api>((ok, fail) => {
   setTimeout(() => fail(new Error('slow')), 12000);
 }));
 
+// So the tap that opens a Spotify class can also start it: phones only let sound start as part of a tap, and by the
+// time a player has loaded the tap is over. A player that was got ready ahead of time is started through here, in the
+// tap itself; one still loading is started the moment it is ready (which a phone may refuse, leaving the play button).
+const ready = new Map<string, { start: () => void; pause: () => void }>();
+const wanted = new Set<string>();
+export function startSpotify(id: string) { const k = ready.get(id); if (k) k.start(); else wanted.add(id); }
+export function pauseSpotify(id: string) { wanted.delete(id); ready.get(id)?.pause(); }
+
 export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teacher; className?: string }) {
   const p = usePlayer();
   const box = useRef<HTMLDivElement>(null);
@@ -93,6 +101,14 @@ export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teac
     setAsked(Date.now());
     if (started.current) k.resume(); else k.play();
   };
+  const toggleNow = useRef(toggle); toggleNow.current = toggle;
+  const playingNow = useRef(playing); playingNow.current = playing;
+  useEffect(() => {
+    if (state !== 'ready') return;
+    ready.set(c.id, { start: () => { if (!playingNow.current) toggleNow.current(); }, pause: () => { try { ctl.current?.pause(); } catch { /* gone */ } } });
+    if (wanted.delete(c.id)) toggleNow.current();
+    return () => { ready.delete(c.id); };
+  }, [state, c.id]);
   const seek = (to: number) => { const s = Math.max(0, Math.min(length ? length - 1 : to, to)); setPos(s); ctl.current?.seek(Math.floor(s)); };
   return (
     <div ref={box} className={'spot-player ' + className}>

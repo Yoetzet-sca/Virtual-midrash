@@ -903,3 +903,5 @@ button.panel.live { border: 0; }
 
 .tag.own { background: transparent; border: 1px solid rgba(255,255,255,.55); color: var(--white); font: inherit; font-size: 11px; font-weight: 700; letter-spacing: .04em; cursor: pointer; pointer-events: auto; min-height: 30px; }
 .d-own { align-self: center; font-size: 13px; }
+
+.sheet-back.warm { visibility: hidden; pointer-events: none; } /* a Spotify player being got ready behind the scenes */

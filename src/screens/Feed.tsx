@@ -4,7 +4,7 @@ import type { AppData, ClassItem } from '../types';
 import { usePrefs, getPrefs, setPrefs, toggleIn, learn, markHeard, useSharedMoment } from '../store';
 import { usePlayer } from '../player';
 import { Avatar, Badge, erubLabel, go } from '../ui';
-import { SpotifyPlayer } from '../spotify';
+import { SpotifyPlayer, pauseSpotify, startSpotify } from '../spotify';
 import { NONE, TODAY, activeCount, applyFilters, continuing, setFilters, todays, useFilters } from '../filters';
 import { IX } from '../icons';
 import { ViewToggle } from './Home';
@@ -37,6 +37,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   // it there and then. (iPhones only let a video start as part of a tap; a player that is still loading when the tap
   // lands does not start, which used to mean tapping two or three times.)
   const [warm, setWarm] = useState('');
+  const [warmSp, setWarmSp] = useState(''); // the same for a Spotify class on screen
   const tube = useTube(video || warm, undefined, !!video);
   const asked = useRef(false); // Play was sent to the player as part of the tap
   const frame = tube.frame;
@@ -213,8 +214,10 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   }, [active]);
 
   useEffect(() => {
-    setWarm('');
+    setWarm(''); setWarmSp('');
     const c = cards.find((x) => x.id === active);
+    const data_saver = (navigator as unknown as { connection?: { saveData?: boolean } }).connection?.saveData;
+    if (c && c.spotify && !c.audioUrl && !data_saver) { const t = setTimeout(() => setWarmSp(c.id), 500); return () => clearTimeout(t); }
     if (!c || c.kind !== 'video' || !c.youtubeId || (navigator as unknown as { connection?: { saveData?: boolean } }).connection?.saveData) return;
     const t = setTimeout(() => setWarm(c.id), 500); // not while swiping past
     return () => clearTimeout(t);
@@ -247,7 +250,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
           const isVideo = c.kind === 'video' && !!c.youtubeId;
           const isInsta = !!c.instagram || !!c.spotify;
           const tap = () => {
-            if (isInsta) { p.pause(); setVideo(''); setInsta(c.id); }
+            if (isInsta) { p.pause(); setVideo(''); setInsta(c.id); if (c.spotify) startSpotify(c.id); } // a Spotify class starts with this same tap
             else if (!isVideo) { started.current = Date.now(); p.toggle(c); }
             else if (video === c.id) toggleVideo(); // already open: the whole screen pauses and resumes it
             else {
@@ -398,14 +401,16 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
       {columns.length > 1 && <div className="feed-dots" aria-hidden="true">{columns.slice(0, 12).map((col, i) => <span key={col.teacherId} className={i === activeCol ? 'on' : ''} />)}</div>}
       {current && <div className="feed-progress" style={{ width: `${(current.duration ? current.time / current.duration : 0) * 100}%` }} />}
       {toast && <div className="toast" role="status">{toast}</div>}
-      {insta && (() => {
-        // Instagram videos play in Instagram's own player, opened over the feed.
-        const c = data.classes.find((x) => x.id === insta);
+      {(insta || warmSp) && (() => {
+        // Instagram videos play in Instagram's own player, opened over the feed. A Spotify class's player is got ready,
+        // out of sight, while its card is on screen, so that the tap on "Listen here" can start it.
+        const c = data.classes.find((x) => x.id === (insta || warmSp));
         if (!c || !embedSrc(c)) return null;
+        const shut = () => { if (c.spotify) pauseSpotify(c.id); setInsta(''); };
         return (
-          <div className="sheet-back" onClick={() => setInsta('')}>
+          <div key={c.id} className={'sheet-back' + (insta ? '' : ' warm')} aria-hidden={!insta} onClick={shut}>
             <div className={'sheet insta-sheet' + (c.spotify ? ' spot' : '')} role="dialog" aria-label={c.title} onClick={(e) => e.stopPropagation()}>
-              <div className="spread"><b className="insta-title">{c.title}</b><button className="btn small ghost" onClick={() => setInsta('')}>Close</button></div>
+              <div className="spread">{c.spotify ? <span /> : <b className="insta-title">{c.title}</b>}<button className="btn small ghost" onClick={shut}>Close</button></div>
               {c.spotify ? <SpotifyPlayer c={c} t={teacher(c.teacherId)} /> : <Embed c={c} t={teacher(c.teacherId)} tall />}
               <div className="label kol-label">IN KOL SCA</div>
               <KolActs c={c} t={teacher(c.teacherId)} />
