@@ -44,7 +44,9 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   const needle = q.trim();
   const slow = useDeferredValue(needle);
   // The AI search index is only fetched once someone starts typing.
-  const [index, setIndex] = useState<SearchEntry[] | null>(null);
+  // Once fetched it is kept for the visit, so coming back to a search shows its results at once, not a loading state.
+  const [index, setIndexNow] = useState<SearchEntry[] | null>(() => kept<SearchEntry[] | null>('explore:index', null));
+  const setIndex = (v: SearchEntry[] | null) => { keep('explore:index', v); setIndexNow(v); };
   const [indexFailed, setIndexFailed] = useState(false);
   const [tries, setTries] = useState(0);
   const typing = !!needle;

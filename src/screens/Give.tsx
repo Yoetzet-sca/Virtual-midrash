@@ -47,7 +47,8 @@ export function Give({ data, place = '' }: { data: AppData; place?: string }) {
   const sponsorMail = mail('Sponsor a class', ['I’d like to sponsor a class on Kol SCA.', '', `Class: ${cls || 'Any class — please choose for me'}`, dedication && `Dedication: ${dedication}`, '', ...contact]);
   const pledgeMail = mail('Pledge to the SCA', ['I’d like to make a pledge to the SCA.', '', `Amount: $${amount.trim()}`, '', ...contact, '', 'Please contact me to arrange payment.']);
   const hasContact = name.trim() && phone.trim() && /^\S+@\S+\.\S+$/.test(email.trim());
-  const pick = (k: typeof kind) => { setKind(k); setShowForm(false); };
+  // The address follows the tab, so a link copied from here (or Back) leads to the tab that was showing.
+  const pick = (k: typeof kind) => { setKind(k); setShowForm(false); history.replaceState(null, '', '#/give' + (k === 'donate' ? '' : '/' + k)); };
 
   return (
     <div className="page">
