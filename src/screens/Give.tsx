@@ -42,7 +42,8 @@ export function Give({ data, place = '' }: { data: AppData; place?: string }) {
 
   const mail = (subject: string, lines: string[]) => `mailto:${data.links.officeEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.filter(Boolean).join('\n'))}`;
   const contact = [`Name: ${name.trim()}`, `Phone: ${phone.trim()}`, `Email: ${email.trim()}`];
-  const pledgeMail = mail('Pledge to the SCA', ['I’d like to make a pledge to the SCA.', '', `Amount: $${amount.trim()}`, '', ...contact, '', 'Please contact me to arrange payment.']);
+  // The office reads this cold: the subject and first line say where it came from and what it is.
+  const pledgeMail = mail('Kol SCA pledge' + (amount.trim() ? ` — $${amount.trim()}` : ''), ['This pledge was made on Kol SCA (kolsca.com), the SCA’s Torah classes app, from its Give page.', '', 'I’d like to make a pledge to the Sephardic Community Alliance.', '', `Amount: $${amount.trim()}`, '', ...contact, '', 'Please contact me to arrange payment.', '', 'Sent from the Pledge form on Kol SCA.']);
   const hasContact = name.trim() && phone.trim() && /^\S+@\S+\.\S+$/.test(email.trim());
   // The address follows the tab, so a link copied from here (or Back) leads to the tab that was showing.
   const pick = (k: typeof kind) => { setKind(k); history.replaceState(null, '', '#/give' + (k === 'donate' ? '' : '/' + k)); };
