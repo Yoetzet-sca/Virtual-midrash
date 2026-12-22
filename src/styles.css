@@ -908,3 +908,8 @@ button.panel.live { border: 0; }
 
 .avatar.none { background: #12335c; }
 .avatar img.tree { inset: 9%; width: 82%; height: 82%; object-fit: contain; }
+
+/* On a teacher's photo the play button sits in the corner, clear of the face. (The whole picture still plays on a
+   tap.) Video thumbnails keep theirs in the middle, where people expect it. */
+.card-photo:not(.video) .card-play { align-items: flex-end; justify-content: flex-start; padding: 12px; } /* bottom left: the Like and Save column is on the right */
+.card-photo:not(.video) .card-play .disc { width: 56px; height: 56px; border: 0; background: var(--orange); color: #0b2540; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35); }
