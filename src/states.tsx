@@ -78,6 +78,7 @@ export function useTube(id: string, onEnded?: () => void, wanted = true) {
   useEffect(() => {
     setPhase('wait'); setSlow(false);
     if (!open) return;
+    let capsOff = false;
     const on = (e: MessageEvent) => {
       if (!/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin) || typeof e.data !== 'string' || e.source !== frame.current?.contentWindow) return;
       try {
@@ -85,6 +86,14 @@ export function useTube(id: string, onEnded?: () => void, wanted = true) {
         if (d?.event === 'onError') { setPhase('error'); return; }
         const s = d?.info?.playerState;
         if (s === 1 || s === 2) { setPhase('play'); setSlow(false); }
+        // Captions start switched off. YouTube turns them on by itself for some viewers (a muted phone, or their own
+        // YouTube setting), and they then sit on top of anything in the lower part of the picture, such as a
+        // dedication. Done once, as the video first plays, so someone who turns captions on with the CC button keeps them.
+        if (s === 1 && !capsOff) {
+          capsOff = true;
+          const w = frame.current?.contentWindow;
+          for (const m of ['captions', 'cc']) w?.postMessage(JSON.stringify({ event: 'command', func: 'unloadModule', args: [m] }), '*');
+        }
         else if (typeof s === 'number') setPhase((was) => (was === 'wait' ? 'ready' : was));
         if (s === 0) ended.current?.();
       } catch { /* not a player message */ }
