@@ -24,7 +24,7 @@ export function when(iso: string, now = new Date()) {
   const d = daysAgo(iso, now);
   if (d <= 0) return 'Today';
   if (d === 1) return 'Yesterday';
-  if (d < 7) return `${d} days ago`;
+  // Everything older is a plain date. ("6 days ago" beside "Dec 17" read as two different kinds of thing.)
   return new Date(iso).toLocaleDateString(undefined, { month: 'short', day: 'numeric', year: d > 300 ? 'numeric' : undefined });
 }
 export const initials = (name: string) => {

@@ -249,13 +249,24 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
 
   const today = new Date();
   const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
-  // The row of circles along the top: teachers in the order they last posted, the ones you follow first.
-  const people = useMemo(() => {
-    const seen = new Set<string>(); const out: { t: Teacher; fresh: boolean }[] = [];
-    for (const c of data.classes) { if (seen.has(c.teacherId)) continue; seen.add(c.teacherId); const t = teacher(c.teacherId); if (t && t.id !== 'sca' && !prefs.hidden.includes(t.id)) out.push({ t, fresh: Date.now() - new Date(c.date).getTime() < 3 * 86400000 }); if (out.length >= 40) break; }
-    return out.sort((a, b) => Number(prefs.following.includes(b.t.id)) - Number(prefs.following.includes(a.t.id))).slice(0, 24);
-  }, [data.classes, teacher, prefs.hidden, prefs.following]);
-  const suggested = people.filter((x) => !prefs.following.includes(x.t.id)).slice(0, 6);
+  // The row of circles along the top has its own job, so it never repeats the list on the right.
+  //   Following someone: it is "Teachers you follow", whoever posted last first, with a dot on anyone with a class
+  //   newer than your last look at My Classes. The list on the right suggests people you do not follow.
+  //   Following no one yet: it is the teachers who posted most recently, and the list on the right carries on from
+  //   where the row stops, so the same face is never in both.
+  const followsAny = prefs.following.length > 0;
+  const { people, suggested } = useMemo(() => {
+    const since = prefs.seenAt || new Date(new Date(data.generatedAt).getTime() - 3 * 86400000).toISOString();
+    const seen = new Set<string>(); const all: { t: Teacher; fresh: boolean; mine: boolean }[] = [];
+    for (const c of data.classes) { // newest first, so the first class met for a teacher is their latest
+      if (seen.has(c.teacherId)) continue; seen.add(c.teacherId);
+      const t = teacher(c.teacherId); if (!t || t.id === 'sca' || prefs.hidden.includes(t.id)) continue;
+      const mine = prefs.following.includes(t.id);
+      all.push({ t, mine, fresh: mine ? c.date > since : Date.now() - new Date(c.date).getTime() < 3 * 86400000 });
+    }
+    const others = all.filter((x) => !x.mine);
+    return followsAny ? { people: all.filter((x) => x.mine), suggested: others.slice(0, 6) } : { people: others.slice(0, 24), suggested: others.slice(24, 30) };
+  }, [data.classes, data.generatedAt, teacher, prefs.hidden, prefs.following, prefs.seenAt, followsAny]);
   const going = Object.entries(prefs.positions).sort((a, b) => b[1][1] - a[1][1]).map(([id]) => data.classes.find((c) => c.id === id)).filter(Boolean).slice(0, 3) as ClassItem[];
   const searching = topic.startsWith('q:');
 
@@ -268,7 +279,8 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
           <input ref={box} value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search or ask a question" aria-label="Search classes" />
           {typed && <button type="button" className="textlink" onClick={() => { setTyped(''); if (searching) setTopic('For You'); }}>Clear</button>}
         </form>
-        <Scroller className="d-stories">{people.map(({ t, fresh }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? 'fresh' : ''} aria-label={t.name + (fresh ? ', posted recently' : '')}><span className="d-ring"><Avatar t={t} size={66} /></span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</Scroller>
+        <div className="label d-stories-h">{followsAny ? 'TEACHERS YOU FOLLOW' : 'POSTED RECENTLY'}</div>
+        <Scroller className="d-stories">{people.map(({ t, fresh, mine }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? (mine ? 'fresh new' : 'fresh') : ''} aria-label={t.name + (fresh ? (mine ? ', has a new class' : ', posted recently') : '')}><span className="d-ring"><Avatar t={t} size={66} />{fresh && mine && <span className="d-new" aria-hidden="true" />}</span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</Scroller>
         <Scroller className="chips scroll d-chips">{chips.map((t) => <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => { setTopic(t); if (!t.startsWith('q:')) setTyped(''); }}>{labelOf(t)}</button>)}</Scroller>
         {filtering && <div className="chips wrap d-filters" role="group" aria-label="Filters that are on">
           {activeChips(filters).map((x) => <button key={x.label} className="chip on small" onClick={() => setFilters(x.off)} aria-label={`Remove filter: ${x.label}`}>{x.label} ×</button>)}
