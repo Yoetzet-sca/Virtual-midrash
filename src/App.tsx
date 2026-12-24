@@ -1,4 +1,4 @@
-import { Component, useEffect, useMemo, useRef, useState } from 'react';
+import { Component, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { useGone } from './gone';
 import type { ReactNode } from 'react';
 import type { AppData, ClassItem } from './types';
@@ -52,7 +52,12 @@ const TABS = [
 
 function Shell({ data }: { data: AppData }) {
   const prefs = usePrefs();
-  const hash = useHash();
+  // The address changes the moment a tab is tapped. The bottom bar follows that at once; the page itself follows a
+  // beat later if the phone is busy drawing it. Before, the bar and the page changed together, so on a busy phone a tap
+  // seemed to do nothing for a few seconds (the address had changed, the screen had not). Drawing the page this way can
+  // also be interrupted, so a second tap is not stuck behind the first.
+  const hashNow = useHash();
+  const hash = useDeferredValue(hashNow);
   const [topic, setTopic] = useState('For You');
   const [route, ...rest] = hash.split('/');
   const arg = rest.length ? decodeURIComponent(rest.join('/')) : undefined;
@@ -110,8 +115,10 @@ function Shell({ data }: { data: AppData }) {
   const isFeed = (route === '' && !asList) || route === 'class';
   const tab = isFeed || asList || route === 'privacy' ? '' : route === 'teacher' ? 'explore' : route === 'reader' || route === 'resources' ? 'week' : route;
   const fresh = newFromFollowed(data, prefs).length;
+  const routeNow = hashNow.split('/')[0];
+  const tabNow = routeNow === '' || routeNow === 'class' || routeNow === 'privacy' ? '' : routeNow === 'teacher' ? 'explore' : routeNow === 'reader' || routeNow === 'resources' ? 'week' : routeNow;
   return (
-    <div className="shell">
+    <div className={'shell' + (hashNow !== hash ? ' turning' : '')}>
       {/* A new page gets a fresh scrolling area, so it opens at its top and never at wherever the last page was left. */}
       <main key={isFeed ? 'feed' : asList ? 'list' : route + '/' + (arg || '')} className={isFeed ? 'main feed-main' : 'main'}>
         {isFeed && <Feed data={data} startId={route === 'class' ? arg : undefined} topic={topic} setTopic={setTopic} />}
@@ -121,7 +128,7 @@ function Shell({ data }: { data: AppData }) {
       {!isFeed && <MiniPlayer data={data} />}
       {!isFeed && <InstallPrompt />}
       <nav className="nav">
-        {TABS.map((t) => <a key={t.id} href={'#/' + t.id} className={t.id === tab ? 'on' : ''} aria-current={t.id === tab ? 'page' : undefined}>{<t.icon />}{t.label}{t.id === 'saved' && fresh > 0 && <span className="nav-dot" aria-label={`${fresh} new from teachers you follow`}>{fresh > 9 ? '9+' : fresh}</span>}</a>)}
+        {TABS.map((t) => <a key={t.id} href={'#/' + t.id} className={t.id === tabNow ? 'on' : ''} aria-current={t.id === tabNow ? 'page' : undefined}>{<t.icon />}{t.label}{t.id === 'saved' && fresh > 0 && <span className="nav-dot" aria-label={`${fresh} new from teachers you follow`}>{fresh > 9 ? '9+' : fresh}</span>}</a>)}
       </nav>
       {!isFeed && <FullPlayer data={data} />}
       <ShareSheet data={data} />
