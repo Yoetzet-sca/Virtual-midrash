@@ -7,6 +7,7 @@
 //      The full transcripts go to ai-transcripts/ (kept in the job's private cache, not in the repository).
 //
 // It stops cleanly when a service says "slow down" (rate limit); the next run carries on from there.
+import { AsyncLocalStorage } from 'node:async_hooks';
 import { readFile, writeFile, mkdir, rm, stat } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { execFile } from 'node:child_process';
@@ -34,6 +35,19 @@ const MAX_CLASSES = Number(process.env.AI_MAX_CLASSES || 20);
 // saved. AI_REFEREE=1: every finished summary is also judged by the usual full-strength checker, for comparison.
 const WRITE_THINKING = process.env.AI_WRITE_THINKING || '', CHECK_LITE = process.env.AI_CHECK_LITE === '1', DRY = process.env.AI_DRY === '1', REFEREE = process.env.AI_REFEREE === '1';
 const used = {}; // tokens by role and model
+// Half price. Google runs the same model for half the cost when the answer may take minutes instead of seconds ("flex").
+// AI_FLEX=1 asks for that. AI_RUSH_SINCE=2026-11-24 is the exception: classes dated on or after that day are done first
+// and at the full-price, quick service, so the newest classes get their summaries right away.
+const FLEX = process.env.AI_FLEX === '1', RUSH_SINCE = /^\d{4}-\d\d-\d\d$/.test(process.env.AI_RUSH_SINCE || '') ? process.env.AI_RUSH_SINCE : '';
+const rushed = (c) => !!RUSH_SINCE && (c.date || '').slice(0, 10) >= RUSH_SINCE;
+const lane = new AsyncLocalStorage(); // which service the class being worked on right now goes to
+// A run has two hours on GitHub and saves its work at the end, so it must end by itself well before that: no new class
+// is started after AI_WALL_MINUTES, and a class still waiting on Gemini twenty minutes later is left for the next run
+// (its transcript is kept, so nothing is paid for twice).
+const START = Date.now(), WALL = Number(process.env.AI_WALL_MINUTES || 75);
+const ranFor = () => (Date.now() - START) / 60000;
+class OutOfTime extends Error {}
+let warnedTier = false;
 const tally = (role, model, u = {}) => { const k = `${role} · ${model}`; const t = used[k] || (used[k] = { calls: 0, input: 0, output: 0, thinking: 0 }); t.calls++; t.input += u.promptTokenCount || 0; t.output += u.candidatesTokenCount || 0; t.thinking += u.thoughtsTokenCount || 0; };
 const MAX_MINUTES = Number(process.env.AI_MAX_MINUTES || (FAST ? 6000 : 600));
 const ONLY_UNDER_MIN = Number(process.env.AI_ONLY_UNDER_MINUTES || 75);
@@ -81,12 +95,13 @@ try {
   if (a.holiday && (new Date(a.holiday.date) - Date.now()) / 86400000 <= 42) soon.push({ name: a.holiday.name, tier: 2 });
   console.log(`Doing first: classes on ${soon.map((s) => s.name).join(', ') || 'nothing in particular'}.`);
 } catch (e) { console.log(`(could not read the calendar, so going newest first: ${e.message})`); }
-const tierOf = (c) => (existsSync(txFile(c)) ? 0 : soon.find((s) => titleNames(c.title, s.name))?.tier ?? 3);
+const tierOf = (c) => (rushed(c) ? -1 : existsSync(txFile(c)) ? 0 : soon.find((s) => titleNames(c.title, s.name))?.tier ?? 3);
 const queue = [];
-for (const tier of [0, 1, 2, 3]) {
+for (const tier of [-1, 0, 1, 2, 3]) {
   const byTeacher = new Map();
   for (const c of todo) if (tierOf(c) === tier) { if (!byTeacher.has(c.teacherId)) byTeacher.set(c.teacherId, []); byTeacher.get(c.teacherId).push(c); }
   const size = [...byTeacher.values()].reduce((n, l) => n + l.length, 0);
+  if (tier === -1 && size) console.log(`  ${size} waiting classes are from ${RUSH_SINCE} or later: first, at the quick full-price service.`);
   if (tier > 0 && tier < 3 && size) console.log(`  ${size} waiting classes match ${tier === 1 ? 'the perasha' : 'the holiday'}.`);
   for (let i = 0, added = 0; added < size; i++) for (const list of byTeacher.values()) if (list[i]) { queue.push(list[i]); added++; }
 }
@@ -198,19 +213,33 @@ async function checkMeaning(c, tx, ai, { referee = false } = {}) {
 
 // One request to Gemini, trying its models in turn. `accept` turns the reply into the result, or throws to try the next model.
 async function gemini(parts, accept, { json = true, seconds = 90, extra = {}, notFirst = '', lite = false, think = '', role = 'other' } = {}) {
-  const body = { contents: [{ role: 'user', parts }], generationConfig: { temperature: 0.2, ...(json ? { responseMimeType: 'application/json' } : {}), ...(think ? { thinkingConfig: { thinkingLevel: think } } : {}), ...extra } };
+  const flex = !!lane.getStore()?.flex;
+  if (flex) { seconds = 600; role += ' (half price)'; }
+  const body = { ...(flex ? { service_tier: 'flex' } : {}), contents: [{ role: 'user', parts }], generationConfig: { temperature: 0.2, ...(json ? { responseMimeType: 'application/json' } : {}), ...(think ? { thinkingConfig: { thinkingLevel: think } } : {}), ...extra } };
   let last = 'no model available';
   const order = [...(await geminiModels())];
   if (notFirst && order.length > 1 && order[0] === notFirst) order.push(order.shift()); // a checker should not be the writer when another model is on hand
   if (lite) order.sort((a, b) => /lite/.test(b) - /lite/.test(a)); // the Lite models first, newest first
   for (const model of order) {
     let r;
-    try {
-      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'x-goog-api-key': GEMINI, 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(seconds * 1000) });
-    } catch (e) { last = `${model}: no answer in ${seconds} seconds`; console.log(`  (${last}; trying the next model)`); drop(model); continue; }
+    // The half-price service answers "busy" (503 or 429) when it has no room, and never falls back to full price by
+    // itself: the same model is asked again after a wait, three times, before the class is left for the next run.
+    for (let attempt = 0; ; attempt++) {
+      const left = (WALL + 22 - ranFor()) * 60;
+      if (flex && left < 30) throw new OutOfTime('this run is out of time');
+      const wait = flex ? Math.min(seconds, left) : seconds;
+      try {
+        r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, { method: 'POST', headers: { 'x-goog-api-key': GEMINI, 'content-type': 'application/json' }, body: JSON.stringify(body), signal: AbortSignal.timeout(wait * 1000) });
+      } catch (e) { r = null; }
+      if (!flex || attempt >= 3 || (r && r.status !== 503 && r.status !== 429)) break;
+      await new Promise((ok) => setTimeout(ok, [20, 60, 150][attempt] * 1000));
+    }
+    if (!r) { last = `${model}: no answer in ${seconds} seconds`; console.log(`  (${last}${flex ? '' : '; trying the next model'})`); if (flex) throw new SlowDown(`Gemini half-price service did not answer: ${last}`); drop(model); continue; }
+    if (flex && (r.status === 503 || r.status === 429)) throw new SlowDown(`Gemini half-price service is busy (${r.status}); the next run carries on.`);
     if (r.ok) {
       const j = await r.json();
       tally(role, model, j.usageMetadata);
+      if (flex && j.usageMetadata?.serviceTier && j.usageMetadata.serviceTier !== 'flex' && !warnedTier) { warnedTier = true; console.log(`  ! Asked for the half-price service but was served "${j.usageMetadata.serviceTier}": this run may be billed at full price.`); }
       const text = j.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
       try { const out = accept(text, model); if (models && !lite) models = [model, ...models.filter((m) => m !== model)]; /* ask the one that answered first next time */ return out; } catch (e) { last = `${model}: ${e.message}`; console.log(`  (${last})`); continue; }
     }
@@ -258,14 +287,14 @@ let done = 0, minutes = 0, failed = 0, groqResting = false, stoppedByGemini = fa
 // Several classes are worked on at once (AI_PARALLEL, four by default with paid transcription): each waits mostly on
 // the services, so this is several times quicker for the same cost. A class is counted when it is started, so the run
 // never begins more than its limit.
-const PARALLEL = Math.max(1, Number(process.env.AI_PARALLEL || (FAST ? 4 : 1)));
-let next = 0, started = 0, stop = false;
+const PARALLEL = Math.max(1, Number(process.env.AI_PARALLEL || (FLEX ? 12 : FAST ? 4 : 1))); // the half-price service is slow to answer, so more classes wait on it at once
+let next = 0, started = 0, stop = false, outOfTime = 0;
 async function work() {
   while (!stop && next < queue.length) {
     const c = queue[next++];
-    await (async () => {
+    await lane.run({ flex: FLEX && !rushed(c) }, async () => {
       started++;
-      if (stop || started > MAX_CLASSES || minutes >= MAX_MINUTES || (TOTAL_CAP && already + done >= TOTAL_CAP)) { stop = true; return; }
+      if (stop || ranFor() >= WALL || started > MAX_CLASSES || minutes >= MAX_MINUTES || (TOTAL_CAP && already + done >= TOTAL_CAP)) { stop = true; return; }
       if (groqResting && !existsSync(txFile(c))) return; // only finish ones already transcribed
       const mins = Math.round(c.durationSec / 60);
       try {
@@ -287,13 +316,14 @@ async function work() {
         console.log(`  Parts: ${ai.chapters.map((x) => `${Math.floor(x.at / 60)}:${String(x.at % 60).padStart(2, '0')} ${x.title}`).join(' | ')}`);
         console.log(`  Transcript opens: ${tx.text.slice(0, 220).replace(/\s+/g, ' ')}…`);
       } catch (e) {
+        if (e instanceof OutOfTime) { stop = true; outOfTime++; return; }
         if (e instanceof SlowDown && /^(Groq|Transcription)/.test(e.message) && !groqResting) { groqResting = true; console.log(`\n⏸ Transcription paused — ${e.message}`); return; }
         if (e instanceof SlowDown) { stoppedByGemini = true; console.log(`\n⏸ Stopping for now — ${e.message}`); stop = true; return; }
         failed++;
         console.log(`\n! ${teacherName(c.teacherId)} — ${c.title}: ${e.message}`);
         if (failed >= 6) { console.log('Too many failures; stopping.'); stop = true; }
       }
-    })();
+    });
   }
 }
 await Promise.all(Array.from({ length: PARALLEL }, work));
@@ -303,17 +333,17 @@ const MAX_VIDEOS = Number(process.env.AI_MAX_VIDEOS || 3);
 // alone, instead of being sent to every model again on every run.
 const noneFile = new URL('content/ai-none.json', root);
 const none = existsSync(noneFile) ? JSON.parse(await readFile(noneFile, 'utf8')) : {};
-const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c) && !none[c.id]);
+const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c) && !none[c.id]).sort((a, b) => rushed(b) - rushed(a)); // the newest (rushed) ones first
 let videosDone = 0;
 if (videos.length && !stoppedByGemini) console.log(`\n${videos.length} videos waiting; this run will try up to ${MAX_VIDEOS}.`);
 for (const c of stoppedByGemini ? [] : videos) {
-  if (videosDone >= MAX_VIDEOS) break;
+  if (videosDone >= MAX_VIDEOS || ranFor() >= WALL) break;
   try {
     let tx = existsSync(txFile(c)) ? JSON.parse(await readFile(txFile(c), 'utf8')) : null;
     if (tx && tx.speaker === undefined) tx = null; // made before the speaker's name was recorded
     if (tx) tx.speaker = presenter(c, tx.speaker);
     if (!tx) { tx = await transcribeVideo(c); tx.speaker = presenter(c, tx.speaker); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); }
-    const ai = await summarize(c, tx);
+    const ai = await lane.run({ flex: FLEX && !rushed(c) }, () => summarize(c, tx));
     await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: '', speaker: tx.speaker || '', made: new Date().toISOString().slice(0, 10), by: `gemini (video) + ${ai.model}` }, null, 1));
     videosDone++;
     console.log(`\n✓ VIDEO ${speakerOf(c, tx) || 'speaker not named'} — ${c.title} (about ${Math.round(lengthOf(c, tx) / 60)} min, ${tx.text.split(/\s+/).length} words, ${ai.model}${ai.quality === 'poor' ? ', marked POOR' : ''})`);
@@ -325,11 +355,13 @@ for (const c of stoppedByGemini ? [] : videos) {
     console.log(`  Transcript opens: ${tx.text.slice(0, 220).replace(/\s+/g, ' ')}…`);
   } catch (e) {
     console.log(`\n! VIDEO ${c.title}: ${e.message}`);
-    if (e instanceof SlowDown) break;
+    if (e instanceof SlowDown || e instanceof OutOfTime) break;
     if (/transcript came back too short/.test(e.message)) { none[c.id] = { title: c.title, why: 'almost no speech', noted: new Date().toISOString().slice(0, 10) }; await writeFile(noneFile, JSON.stringify(none, null, 1) + '\n'); }
   }
 }
 await rm(new URL('.ai-tmp/', root), { recursive: true, force: true });
 if (Object.keys(used).length) { console.log('\nGemini tokens this run (role · model: calls, input, output, of which thinking):'); for (const [k, t] of Object.entries(used).sort()) console.log(`  TOKENS ${k}: ${t.calls} calls, ${t.input} in, ${t.output + t.thinking} out, ${t.thinking} thinking`); }
 if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `waiting=${todo.length - done}\nfast=${FAST && done > 0 && !stoppedByGemini ? 1 : 0}\n`, { flag: 'a' });
+if (outOfTime) console.log(`\n${outOfTime} classes were still waiting on the half-price service when the run's time was up; they are first in line next run.`);
+if (FLEX) console.log(`Service: half price${RUSH_SINCE ? `, except classes from ${RUSH_SINCE} on (full price, done first)` : ''}. The run took ${Math.round(ranFor())} minutes.`);
 console.log(`\nDone this run: ${done} classes (${minutes} minutes transcribed) and ${videosDone} videos. Still waiting: ${todo.length - done} classes, ${videos.length - videosDone} videos.`);

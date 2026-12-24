@@ -55,7 +55,11 @@ jobs:
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
       - name: Transcribe and summarize
         id: ai
-        run: node scripts/ai.mjs
+        # Half price: while the file .github/ai-flex exists, summaries are asked for at Gemini's half-price service.
+        # A date in that file (2026-11-24) means classes from that day on are done first, at full price and full speed.
+        run: |
+          if [ -f .github/ai-flex ]; then export AI_FLEX=1; export AI_RUSH_SINCE="$(tr -d ' \n\r' < .github/ai-flex)"; fi
+          node scripts/ai.mjs
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
