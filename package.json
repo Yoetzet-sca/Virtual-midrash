@@ -11,6 +11,7 @@
     "test": "esbuild src/search.ts --format=esm --log-level=warning --outfile=scripts/.search.mjs && esbuild src/ask.ts --bundle --format=esm --log-level=warning --outfile=scripts/.ask.mjs && node --test scripts/pipeline.test.mjs"
   },
   "dependencies": {
+    "pdfjs-dist": "^3.11.174",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },

@@ -1,3 +1,4 @@
+import { openDoc } from './reader';
 import { useEffect, useState } from 'react';
 import type { AppData, ClassItem, Erub, Teacher, Doc } from './types';
 import { usePrefs, setPrefs, toggleIn } from './store';
@@ -145,14 +146,15 @@ export function ErubCard({ erub, compact = false }: { erub: Erub[]; compact?: bo
   );
 }
 
-// A written piece (PDF). Opens in the phone's own PDF viewer.
+// A written piece (PDF). It opens in the app's own reader, over the screen you are on. One the site has no copy of
+// (it could not be fetched when the site was built) still opens from where it lives, in a new tab.
 export function DocRow({ d, teacher }: { d: Doc; teacher?: Teacher }) {
-  return (
-    <a className="row doc" href={d.url} target="_blank" rel="noreferrer">
-      <span className="row-play doc-mark">PDF</span>
-      <span className="row-text"><span className="row-title">{d.title}</span><span className="row-meta">{[teacher?.name, 'To read', d.date && when(d.date + 'T12:00:00Z')].filter(Boolean).join(' · ')}</span></span>
-    </a>
-  );
+  const inner = <>
+    <span className="row-play doc-mark">PDF</span>
+    <span className="row-text"><span className="row-title">{d.title}</span><span className="row-meta">{[teacher?.name, 'To read', d.date && when(d.date + 'T12:00:00Z')].filter(Boolean).join(' · ')}</span></span>
+  </>;
+  if (!d.file) return <a className="row doc" href={d.url} target="_blank" rel="noreferrer">{inner}</a>;
+  return <button className="row doc" onClick={() => openDoc({ title: d.title, by: teacher?.name, file: d.file!, url: d.url })}>{inner}</button>;
 }
 
 // The build someone is running, small and out of the way: the first thing to ask for when something looks out of date.

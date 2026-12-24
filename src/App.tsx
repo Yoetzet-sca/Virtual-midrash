@@ -16,6 +16,7 @@ import { Privacy } from './screens/Privacy';
 import { ICal, IHeart, IHome, ISaved, ISearch } from './icons';
 import { MiniPlayer, FullPlayer } from './playerui';
 import { ShareSheet } from './share';
+import { DocReader } from './reader';
 import { setBusy, startUpdates } from './update';
 import { setShared } from './store';
 import { NONE, TODAY, setFilters } from './filters';
@@ -99,6 +100,7 @@ function Shell({ data }: { data: AppData }) {
         <PlayerBar data={data} />
         {route === 'class' && <ClassPanel data={data} id={arg || ''} onClose={() => (under.current ? history.back() : go('/'))} />}
         <ShareSheet data={data} />
+      <DocReader />
         {offline && <div className="offline" role="status">You’re offline. Classes will play again when you’re back online.</div>}
       </div>
     );
@@ -123,6 +125,7 @@ function Shell({ data }: { data: AppData }) {
       </nav>
       {!isFeed && <FullPlayer data={data} />}
       <ShareSheet data={data} />
+      <DocReader />
       {offline && <div className="offline" role="status">You’re offline. Classes will play again when you’re back online.</div>}
     </div>
   );

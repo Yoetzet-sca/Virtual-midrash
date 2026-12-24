@@ -59,6 +59,18 @@ jobs:
           git commit -q -m "Saved by the update: $(git diff --cached --name-only | wc -l) files"
           git pull -q --rebase || true
           git push -q || echo "Could not save headshots this time; the next update will try again."
+      # Written pieces (PDFs) are kept on their own branch so the main one stays small, and published with the site.
+      - name: Keep the written pieces with the site
+        run: |
+          git config user.name "Virtual Midrash bot"
+          git config user.email "noreply@github.com"
+          if git fetch -q origin docs-store:docs-store 2>/dev/null; then git worktree add -q /tmp/docs-store docs-store; else git worktree add -q --orphan -b docs-store /tmp/docs-store; fi
+          node scripts/docs.mjs /tmp/docs-store
+          cd /tmp/docs-store
+          git add -A
+          if git diff --cached --quiet; then echo "No new written pieces."; exit 0; fi
+          git commit -q -m "Written pieces: $(git diff --cached --name-only | wc -l) saved"
+          git push -q origin docs-store || echo "Could not save the written pieces this time; the next update will try again."
       - run: npm run build
         env:
           SITE_URL: ${{ vars.SITE_URL }}

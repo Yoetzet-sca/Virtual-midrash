@@ -8,7 +8,7 @@ export type Notice = { date: string; text: string };
 export type Erub = { id: string; name: string; short: string; url: string; status: 'up' | 'down' | 'checked' | 'unknown'; date: string | null; fresh: boolean };
 export type Resource = { category: string; name: string; area: string; note: string; open?: boolean; phone?: string; email?: string; lockedPhone: string; lockedEmail?: string };
 export type Shortcuts = { daf: Record<string, { tractate: string; page: number }>; perasha: { name: string; search: string[]; shabbat: string; ends?: string | null } | null; perashaNext?: { name: string; search: string[]; shabbat: string } | null; holiday: { name: string; date: string; search?: string[] } | null };
-export type Doc = { id: string; teacherId: string; title: string; date: string; url: string };
+export type Doc = { id: string; teacherId: string; title: string; date: string; url: string; file?: string }; // file: the site's own copy, read in the app
 export type AppData = {
   reader?: { label: string; pieces: number }; // the weekly Shabbat Reader, when an issue is out
   olderFailed?: boolean; // the older classes could not be fetched: searches say so and offer to try again
