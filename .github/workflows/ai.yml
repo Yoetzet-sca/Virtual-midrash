@@ -37,7 +37,7 @@ jobs:
       - name: Install ffmpeg
         run: command -v ffmpeg >/dev/null || (sudo apt-get update -qq || true; sudo apt-get install -y -qq ffmpeg)
       # Full transcripts are kept in this private cache, not in the public repository.
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         with:
           path: ai-transcripts
           key: ai-transcripts-${{ github.run_id }}
@@ -70,18 +70,35 @@ jobs:
           AI_MAX_CLASSES: ${{ inputs.max_classes || vars.AI_MAX_CLASSES || '100' }}
           # 0 = no cap: work through the whole library, a couple of hours of audio per hourly run.
           AI_TOTAL_CAP: ${{ vars.AI_TOTAL_CAP || '0' }}
+      # Transcripts are put back in the private cache whatever happened above, so nothing is transcribed (and paid for) twice.
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: ai-transcripts
+          key: ai-transcripts-${{ github.run_id }}
       - name: Save the summaries
+        if: always()
         run: |
           git config user.name "Virtual Midrash bot"
           git config user.email "noreply@github.com"
-          git add content/ai
-          if [ -f content/ai-none.json ]; then git add content/ai-none.json; fi
-          if git diff --cached --quiet; then echo "Nothing new to save."; exit 0; fi
-          git commit -q -m "AI summaries: $(git diff --cached --name-only | wc -l) classes"
-          # The class list step leaves other files changed in this copy; they are set aside so the pull can happen.
-          # (Without this a run that overlapped any other change to the site failed here and lost its summaries.)
-          git pull -q --rebase --autostash || { git rebase --abort 2>/dev/null; git pull -q --no-rebase --autostash -X ours; }
-          git push -q || { sleep 20; git pull -q --rebase --autostash && git push -q; }
+          # This run's summaries are lifted out, the copy is brought level with the site as it is now, and they are put
+          # back on top. Done this way nothing else that changed meanwhile can clash with them: twice a run's work was
+          # lost here to such a clash, after it had been paid for.
+          git status --porcelain content/ai content/ai-none.json | cut -c4- > /tmp/ai-files
+          if [ ! -s /tmp/ai-files ]; then echo "Nothing new to save."; exit 0; fi
+          n=$(grep -c 'content/ai/' /tmp/ai-files || true)
+          tar cf /tmp/ai-out.tar -T /tmp/ai-files
+          saved=0
+          for try in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main && git clean -fdq content/ai || { sleep 15; continue; }
+            tar xf /tmp/ai-out.tar
+            git add content/ai; if [ -f content/ai-none.json ]; then git add content/ai-none.json; fi
+            if git diff --cached --quiet; then echo "Already saved."; saved=1; break; fi
+            git commit -q -m "AI summaries: $n classes"
+            if git push -q; then saved=1; break; fi
+            echo "Push did not go through (try $try); trying again."; sleep $((try * 10))
+          done
+          if [ "$saved" != 1 ]; then echo "::error::The summaries could not be saved after five tries."; exit 1; fi
           gh workflow run update.yml || echo "Could not start the publish job; it will pick these up on its next scheduled run."
         env:
           GH_TOKEN: ${{ github.token }}
@@ -90,7 +107,7 @@ jobs:
       # With paid transcription there is no hourly allowance to wait out: while runs keep finishing classes, the next
       # one starts after two minutes. On the free allowance, or once a service asks to slow down, it waits 50.
       - name: Start the next run
-        if: ${{ steps.ai.outputs.waiting != '0' && steps.ai.outputs.waiting != '' && vars.AI_PAUSE != '1' }}
+        if: ${{ always() && steps.ai.outputs.waiting != '0' && steps.ai.outputs.waiting != '' && vars.AI_PAUSE != '1' }}
         run: |
           # The quick chain is on only while the file .github/ai-fast exists (remove it to go back to hourly).
           if [ "${{ steps.ai.outputs.fast }}" = "1" ] && [ -f .github/ai-fast ]; then sleep 120; else sleep 3000; fi
