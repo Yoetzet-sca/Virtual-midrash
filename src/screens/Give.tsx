@@ -47,10 +47,29 @@ export function Give({ data, place = '' }: { data: AppData; place?: string }) {
   const pledgeMail = mail('Kol SCA pledge' + (amount.trim() ? ` — $${amount.trim()}` : ''), ['This pledge was made on Kol SCA (kolsca.com), the SCA’s Torah classes app, from its Give page.', '', 'I’d like to make a pledge to the Sephardic Community Alliance.', '', `Amount: $${amount.trim()}`, '', ...contact, '', 'Please contact me to arrange payment.', '', 'Sent from the Pledge form on Kol SCA.']);
   const hasContact = name.trim() && phone.trim() && /^\S+@\S+\.\S+$/.test(email.trim());
   // The address follows the tab, so a link copied from here (or Back) leads to the tab that was showing.
+  // The donation form is someone else's code and, as it draws itself, can pull the page down to it, so the heading
+  // above was on screen for Pledge and gone for Donate. For a moment after opening or switching, the page is held at
+  // the top unless the person scrolls, taps or types.
+  const top = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    let el: HTMLElement | null = top.current;
+    while (el && !/auto|scroll/.test(getComputedStyle(el).overflowY)) el = el.parentElement;
+    const sc = el || document.scrollingElement as HTMLElement | null;
+    if (!sc) return;
+    sc.scrollTop = 0;
+    let held = true;
+    const keep = () => { if (held && sc.scrollTop !== 0) sc.scrollTop = 0; };
+    const free = () => { held = false; };
+    sc.addEventListener('scroll', keep);
+    const acts = ['wheel', 'touchstart', 'pointerdown', 'keydown'] as const;
+    acts.forEach((a) => addEventListener(a, free, { passive: true, capture: true }));
+    const t = setTimeout(free, 3000);
+    return () => { clearTimeout(t); sc.removeEventListener('scroll', keep); acts.forEach((a) => removeEventListener(a, free, { capture: true })); };
+  }, [kind]);
   const pick = (k: typeof kind) => { setKind(k); history.replaceState(null, '', '#/give' + (k === 'donate' ? '' : '/' + k)); };
 
   return (
-    <div className="page give">
+    <div className="page give" ref={top}>
       <img className="give-logo" src="./brand/sca-primary-white.png" alt="Sephardic Community Alliance" />
       <div><h1 className="big">Keep the Torah flowing</h1><p className="muted">Your gift supports the SCA and keeps Kol SCA free for the whole community.</p></div>
       <div className="seg">

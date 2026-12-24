@@ -33,6 +33,9 @@ function AnswerCard({ c, teacher, a }: { c: ClassItem; teacher?: Teacher; a: Ans
   );
 }
 
+let words: Promise<unknown[]> | null = null;
+const searchWords = () => words || (words = fetch('./data/search.json').then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).then((j) => (Array.isArray(j) ? j : [])).catch((e) => { words = null; throw e; }));
+
 export function Explore({ data, place: startPlace, pickTopic }: { data: AppData; place?: string; pickTopic: (t: string) => void }) {
   // The search and the school or shul chosen are remembered, so Back from a teacher or a class returns to them.
   const [q, setQ] = useState(() => kept('explore:q', ''));
@@ -50,14 +53,14 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   const [indexFailed, setIndexFailed] = useState(false);
   const [tries, setTries] = useState(0);
   const typing = !!needle;
+  // The words to search (every summary and topic) are a separate file. It is fetched as soon as this screen opens, not
+  // at the first letter typed, and kept for the rest of the visit: the first search used to wait seconds for it.
   useEffect(() => {
-    if (!typing || index || indexFailed) return;
+    if (index || indexFailed) return;
     let live = true;
-    fetch('./data/search.json').then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
-      .then((j) => live && setIndex(Array.isArray(j) ? j : []))
-      .catch(() => live && setIndexFailed(true));
+    searchWords().then((j) => live && setIndex(j)).catch(() => live && setIndexFailed(true));
     return () => { live = false; };
-  }, [typing, index, indexFailed, tries]);
+  }, [index, indexFailed, tries]);
   const box = useRef<HTMLInputElement>(null);
   useKeptScroll('explore', index ? 1 : 0);
   const bySid = useMemo(() => new Map(data.classes.map((c) => [c.sid, c])), [data]);
