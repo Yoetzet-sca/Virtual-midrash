@@ -134,14 +134,6 @@ function Post({ c, t, open, setOpen, covered }: { c: ClassItem; t?: Teacher; ope
   const sum = useRef<HTMLParagraphElement>(null);
   const [clipped, setClipped] = useState(false);
   useEffect(() => { const el = sum.current; if (el && !more) setClipped(el.scrollHeight > el.clientHeight + 2); }, [c.summary, more]);
-  // A click inside Instagram's frame can't be seen from here, but the page losing focus to that frame can: the class
-  // playing in the bar stops so the two don't talk over each other.
-  useEffect(() => {
-    if (!embedSrc(c)) return;
-    const f = () => setTimeout(() => { if (document.activeElement === insta.current) { p.pause(); setOpen(''); } }, 0);
-    addEventListener('blur', f);
-    return () => removeEventListener('blur', f);
-  }, [c.instagram, c.spotify, p, setOpen]);
   const mine = p.cls?.id === c.id;
   const playing = mine && p.playing;
   const isVideo = c.kind === 'video';

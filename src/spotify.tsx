@@ -10,6 +10,8 @@ import { markHeard } from './store';
 import { clock, minutes } from './util';
 import { IPause, IPlay } from './icons';
 import { Trouble } from './states';
+import { claim, onOther } from './solo';
+import { soloId } from './solo';
 
 type Controller = { play: () => void; pause: () => void; resume: () => void; togglePlay: () => void; seek: (s: number) => void; destroy: () => void; addListener: (e: string, f: (e: { data: { isPaused: boolean; isBuffering: boolean; duration: number; position: number } }) => void) => void };
 type Api = { createController: (el: HTMLElement, o: { uri: string; width: string; height: number }, cb: (c: Controller) => void) => void };
@@ -45,6 +47,10 @@ export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teac
   const [dur, setDur] = useState(0);
   const [n, setN] = useState(0);
   const started = useRef(false);
+  // One thing plays at a time: this says when it starts, and pauses when anything else does.
+  const solo = useRef(''); if (!solo.current) solo.current = soloId('sp');
+  const sounding = useRef(false);
+  useEffect(() => onOther(solo.current, () => { if (sounding.current) ctl.current?.pause(); }), []);
   useEffect(() => {
     const el = box.current;
     if (!el || seen) return;
@@ -68,6 +74,8 @@ export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teac
           if (!live) return;
           const d = e.data;
           setState('ready'); setPlaying(!d.isPaused); setPos(d.position / 1000); if (d.duration > 0) setDur(d.duration / 1000);
+          if (!d.isPaused && !sounding.current) claim(solo.current);
+          sounding.current = !d.isPaused;
           if (!d.isPaused) started.current = true;
           // The real class played to its last half minute counts as heard (a 30-second preview does not).
           if (d.duration > 120000 && d.position >= d.duration - 30000) markHeard(c.id);

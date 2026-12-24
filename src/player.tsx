@@ -1,4 +1,5 @@
 // One audio player for the whole app. Audio streams straight from the teacher's own feed link.
+import { claim, onOther } from './solo';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { ClassItem, Teacher } from './types';
 import { learn, getPrefs, setPrefs, savePosition, markHeard, shared, setShared } from './store';
@@ -40,6 +41,9 @@ export function PlayerProvider({ teachers, classes, children }: { teachers: Teac
     a.preload = 'none';
     audio.current = a;
     const on = (e: string, f: () => void) => a.addEventListener(e, f);
+    // One thing plays at a time: the app's own audio says when it starts, and pauses when a video or Spotify does.
+    on('play', () => claim('bar'));
+    onOther('bar', () => { if (!a.paused) a.pause(); });
     on('play', () => setPlaying(true));
     on('pause', () => { setPlaying(false); const c = clsRef.current; if (c && a.currentTime > 5 && !a.ended) savePosition(c.id, a.currentTime); });
     on('ended', () => {

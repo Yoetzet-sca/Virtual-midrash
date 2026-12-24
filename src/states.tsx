@@ -1,6 +1,7 @@
 // The in-between states every screen shares: still loading, nothing found, something failed. And the frames for
 // classes that play in someone else's player (YouTube, Instagram, Spotify), which each need their own loading and
 // "this isn't playing" states because the app cannot see inside those players.
+import { claim, onOther, soloId } from './solo';
 import { openShare } from './share';
 import { useEffect, useRef, useState } from 'react';
 import type { ClassItem, Teacher } from './types';
@@ -79,6 +80,9 @@ export function useTube(id: string, onEnded?: () => void, wanted = true) {
     setPhase('wait'); setSlow(false);
     if (!open) return;
     let capsOff = false;
+    // One thing plays at a time: this video says when it starts, and pauses when anything else does.
+    const me = soloId('yt'); let was = 0;
+    const quiet = onOther(me, () => frame.current?.contentWindow?.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }), '*'));
     const on = (e: MessageEvent) => {
       if (!/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin) || typeof e.data !== 'string' || e.source !== frame.current?.contentWindow) return;
       try {
@@ -86,6 +90,7 @@ export function useTube(id: string, onEnded?: () => void, wanted = true) {
         if (d?.event === 'onError') { setPhase('error'); return; }
         const s = d?.info?.playerState;
         if (s === 1 || s === 2) { setPhase('play'); setSlow(false); }
+        if (typeof s === 'number') { if (s === 1 && was !== 1) claim(me); was = s; }
         // Captions start switched off. YouTube turns them on by itself for some viewers (a muted phone, or their own
         // YouTube setting), and they then sit on top of anything in the lower part of the picture, such as a
         // dedication. Done once, as the video first plays, so someone who turns captions on with the CC button keeps them.
@@ -99,7 +104,7 @@ export function useTube(id: string, onEnded?: () => void, wanted = true) {
       } catch { /* not a player message */ }
     };
     addEventListener('message', on);
-    return () => removeEventListener('message', on);
+    return () => { quiet(); removeEventListener('message', on); };
   }, [id, n]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     setSlow(false);
@@ -149,6 +154,26 @@ export function Embed({ c, t, className = '', tall = false, frameRef, off = fals
   const [preview, setPreview] = useState(false);
   const [n, setN] = useState(0);
   const where = c.spotify ? 'Spotify' : 'Instagram';
+  // Instagram's player cannot be asked anything, and a click inside its frame cannot be seen from here. What can be
+  // seen is the keyboard focus moving into that frame, which is what a click on its play button does: that counts as
+  // "this started". (A window 'blur' is not enough: going from YouTube's frame to this one never fires it.) And the only
+  // way to stop it when something else starts is to load its player afresh.
+  const solo = useRef(''); if (!solo.current) solo.current = soloId('ig');
+  const going = useRef(false);
+  useEffect(() => {
+    if (c.spotify || !loaded || off) return;
+    let inside = false;
+    const look = () => {
+      const now = !!frame.current && document.activeElement === frame.current;
+      if (now && !inside) { going.current = true; claim(solo.current); }
+      inside = now;
+    };
+    const t = setInterval(look, 300);
+    const soon = () => setTimeout(look, 0);
+    addEventListener('blur', soon);
+    const quiet = onOther(solo.current, () => { if (going.current) { going.current = false; setN((x) => x + 1); } });
+    return () => { clearInterval(t); removeEventListener('blur', soon); quiet(); };
+  }, [c.spotify, loaded, off, frame, n]);
   useEffect(() => {
     const el = box.current;
     if (!el || seen) return;
