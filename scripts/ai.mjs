@@ -47,6 +47,7 @@ const lane = new AsyncLocalStorage(); // which service the class being worked on
 const START = Date.now(), WALL = Number(process.env.AI_WALL_MINUTES || 75);
 const ranFor = () => (Date.now() - START) / 60000;
 class OutOfTime extends Error {}
+class TooShort extends Error {} // a video with next to no speech: no further model is asked
 class Busy extends Error {} // the half-price service had no room for this one request
 let warnedTier = false;
 const tally = (role, model, u = {}) => { const k = `${role} · ${model}`; const t = used[k] || (used[k] = { calls: 0, input: 0, output: 0, thinking: 0 }); t.calls++; t.input += u.promptTokenCount || 0; t.output += u.candidatesTokenCount || 0; t.thinking += u.thoughtsTokenCount || 0; };
@@ -222,7 +223,12 @@ async function gemini(parts, accept, { json = true, seconds = 90, extra = {}, no
   if (flex) { seconds = 600; role += ' (half price)'; }
   const body = { ...(flex ? { service_tier: 'flex' } : {}), contents: [{ role: 'user', parts }], generationConfig: { temperature: 0.2, ...(json ? { responseMimeType: 'application/json' } : {}), ...(think ? { thinkingConfig: { thinkingLevel: think } } : {}), ...extra } };
   let last = 'no model available';
-  const order = [...(await geminiModels())];
+  // Who is asked. The writer, the checker and the transcriber are full-strength models only, newest first, and never more
+  // than the top three: a Lite model once answered a two-minute clip the others turned down, was then put first in line,
+  // and wrote real summaries (15 of them) before this was caught. Lite models are used only when asked for by name.
+  const every = [...(await geminiModels())];
+  const full = every.filter((m) => !/lite/.test(m)).slice(0, 3);
+  const order = lite ? every : (full.length ? full : every);
   if (notFirst && order.length > 1 && order[0] === notFirst) order.push(order.shift()); // a checker should not be the writer when another model is on hand
   if (lite) order.sort((a, b) => /lite/.test(b) - /lite/.test(a)); // the Lite models first, newest first
   for (const model of order) {
@@ -239,14 +245,14 @@ async function gemini(parts, accept, { json = true, seconds = 90, extra = {}, no
       if (!flex || attempt >= 3 || (r && r.status !== 503 && r.status !== 429)) break;
       await new Promise((ok) => setTimeout(ok, [20, 60, 150][attempt] * 1000));
     }
-    if (!r) { last = `${model}: no answer in ${seconds} seconds`; console.log(`  (${last}${flex ? '' : '; trying the next model'})`); if (flex) throw new Busy(`the half-price service did not answer (${last})`); drop(model); continue; }
+    if (!r) { last = `${model}: no answer in ${seconds} seconds`; console.log(`  (${last}${flex ? '' : '; trying the next model'})`); if (flex) throw new Busy(`the half-price service did not answer (${last})`); continue; } // one slow answer is not a reason to give up on the best model for the rest of the run
     if (flex && (r.status === 503 || r.status === 429)) throw new Busy(`the half-price service is busy (${r.status})`);
     if (r.ok) {
       const j = await r.json();
       tally(role, model, j.usageMetadata);
       if (flex && j.usageMetadata?.serviceTier && j.usageMetadata.serviceTier !== 'flex' && !warnedTier) { warnedTier = true; console.log(`  ! Asked for the half-price service but was served "${j.usageMetadata.serviceTier}": this run may be billed at full price.`); }
       const text = j.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('') || '';
-      try { const out = accept(text, model); if (models && !lite) models = [model, ...models.filter((m) => m !== model)]; /* ask the one that answered first next time */ return out; } catch (e) { last = `${model}: ${e.message}`; console.log(`  (${last})`); continue; }
+      try { return accept(text, model); } catch (e) { last = `${model}: ${e.message}`; console.log(`  (${last})`); if (e instanceof TooShort) throw new Error(`Gemini: ${last}`); continue; }
     }
     last = `${model} ${r.status}: ${(await r.text()).replace(/\s+/g, ' ').slice(0, 160)}`;
     console.log(`  (${last})`);
@@ -276,10 +282,11 @@ async function transcribeVideo(c) {
   const ask = `Transcribe the speech in this video word for word, in the language spoken. Do not summarize, tidy, translate or add anything; write what is said. Begin a new line about every 45 seconds, and start each line with the time in the video in square brackets, like [0:00] or [12:30]. Before the transcript, write one line: "SPEAKER: " followed by the name of the person teaching, but only if the video shows the name in writing (a title card or caption) or the name is said aloud; otherwise write "SPEAKER: unknown". Never work out who it is from how a person looks. ${hint} After that line, reply with the transcript only.`;
   // Sound is what matters here, so the picture is sampled sparsely to keep the request small.
   const parts = [{ fileData: { fileUri: `https://www.youtube.com/watch?v=${c.youtubeId}` }, videoMetadata: { fps: 0.1 } }, { text: ask }];
+  let shortTries = 0;
   return gemini(parts, (text) => {
     const segments = parseTimedTranscript(text);
     const words = segments.reduce((n, s) => n + s.text.split(/\s+/).length, 0);
-    if (segments.length < 3 || words < 150) throw new Error(`the transcript came back too short (${words} words)`);
+    if (segments.length < 3 || words < 150) { if (++shortTries >= 2) throw new TooShort(`the transcript came back too short (${words} words)`); throw new Error(`the transcript came back too short (${words} words)`); }
     const named = (text.match(/^\s*SPEAKER:\s*(.+)$/m)?.[1] || '').trim();
     const speaker = /^unknown\b|^n\/?a$|^none$/i.test(named) ? '' : named.slice(0, 60);
     return { text: segments.map((s) => s.text).join(' '), language: '', segments, by: 'gemini', speaker };
@@ -308,7 +315,7 @@ async function work() {
         if (!tx) { tx = await transcribe(c); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); minutes += mins; }
         const ai = await summarize(c, tx);
         if (REFEREE) { try { const ref = await checkMeaning(c, tx, ai, { referee: true }); ai.referee = ref.claims.length ? 'FAILED — ' + ref.claims.join(' / ') : 'passed'; } catch (e) { ai.referee = 'could not run: ' + e.message; } }
-        if (!DRY) await writeFile(aiFile(c), JSON.stringify({ v: need(c), tries: triesOf(c) + 1, id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `${FAST ? "deepinfra" : "groq"} whisper + ${ai.model}` }, null, 1));
+        if (!DRY) await writeFile(aiFile(c), JSON.stringify({ v: need(c), tries: triesOf(c) + 1, model: ai.model, id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `${FAST ? "deepinfra" : "groq"} whisper + ${ai.model}` }, null, 1));
         done++; busyRow = 0;
         console.log(`\n✓ ${teacherName(c.teacherId)} — ${c.title} (${mins} min, ${tx.text.split(/\s+/).length} words${tx.sentMb ? ', sent ' + tx.sentMb + ' MB' : ''}, ${ai.model}${ai.quality === 'poor' ? ', marked POOR' : ''})`);
         console.log(`  Summary: ${ai.summary}`);
@@ -343,7 +350,7 @@ const MAX_VIDEOS = Number(process.env.AI_MAX_VIDEOS ?? (FLEX ? 60 : 3)), VIDEO_L
 // alone, instead of being sent to every model again on every run.
 const noneFile = new URL('content/ai-none.json', root);
 const none = existsSync(noneFile) ? JSON.parse(await readFile(noneFile, 'utf8')) : {};
-const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c) && !none[c.id]).sort((a, b) => rushed(b) - rushed(a)); // the newest (rushed) ones first
+const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c) && !none[c.id] && !(c.durationSec > 0 && c.durationSec < 100)) // under about a minute and a half there is too little said to summarize.sort((a, b) => rushed(b) - rushed(a)); // the newest (rushed) ones first
 let videosDone = 0;
 if (videos.length && !stoppedByGemini) console.log(`\n${videos.length} videos waiting; this run will try up to ${MAX_VIDEOS}.`);
 let vNext = 0, vStarted = 0, vStop = stoppedByGemini;
@@ -356,7 +363,7 @@ const videoLane = async () => { while (!vStop && vNext < videos.length) {
     if (tx) tx.speaker = presenter(c, tx.speaker);
     if (!tx) { tx = await lane.run({ flex: FLEX && !rushed(c) }, () => transcribeVideo(c)); tx.speaker = presenter(c, tx.speaker); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); }
     const ai = await lane.run({ flex: FLEX && !rushed(c) }, () => summarize(c, tx));
-    await writeFile(aiFile(c), JSON.stringify({ v: need(c), tries: triesOf(c) + 1, id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: '', speaker: tx.speaker || '', made: new Date().toISOString().slice(0, 10), by: `gemini (video) + ${ai.model}` }, null, 1));
+    await writeFile(aiFile(c), JSON.stringify({ v: need(c), tries: triesOf(c) + 1, model: ai.model, id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: '', speaker: tx.speaker || '', made: new Date().toISOString().slice(0, 10), by: `gemini (video) + ${ai.model}` }, null, 1));
     videosDone++;
     console.log(`\n✓ VIDEO ${speakerOf(c, tx) || 'speaker not named'} — ${c.title} (about ${Math.round(lengthOf(c, tx) / 60)} min, ${tx.text.split(/\s+/).length} words, ${ai.model}${ai.quality === 'poor' ? ', marked POOR' : ''})`);
     console.log(`  Summary: ${ai.summary}`);
