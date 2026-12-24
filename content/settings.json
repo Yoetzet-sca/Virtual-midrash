@@ -1,6 +1,8 @@
 {
   "newsletterUrl": "",
-  "hiddenTeachers": ["Rabbi Moses Haber"],
+  "hiddenTeachers": [
+    "Rabbi Moses Haber"
+  ],
   "giveLivelyUrl": "https://secure.givelively.org/donate/sephardic-community-alliance/kol-sca",
   "officeEmail": "info@scaupdates.org",
   "resourceCategories": [
@@ -25,17 +27,20 @@
     {
       "url": "https://www.youtube.com/@rabbiurilati",
       "channelId": "",
-      "teacherId": "uri-lati"
+      "teacherId": "uri-lati",
+      "aiSummaries": true
     },
     {
       "url": "https://www.youtube.com/@RabbiDavidTawil",
       "channelId": "",
-      "teacherId": "david-tawil"
+      "teacherId": "david-tawil",
+      "aiSummaries": true
     },
     {
       "url": "https://www.youtube.com/@RabbiDweck",
       "channelId": "",
-      "teacherId": "joseph-dweck"
+      "teacherId": "joseph-dweck",
+      "aiSummaries": true
     }
   ],
   "maxVideosPerChannel": 15,

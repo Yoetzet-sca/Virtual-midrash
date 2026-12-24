@@ -278,7 +278,7 @@ async function transcribeVideo(c) {
     const named = (text.match(/^\s*SPEAKER:\s*(.+)$/m)?.[1] || '').trim();
     const speaker = /^unknown\b|^n\/?a$|^none$/i.test(named) ? '' : named.slice(0, 60);
     return { text: segments.map((s) => s.text).join(' '), language: '', segments, by: 'gemini', speaker };
-  }, { json: false, seconds: 420, extra: { mediaResolution: 'MEDIA_RESOLUTION_LOW', maxOutputTokens: 60000 } });
+  }, { json: false, role: 'video transcript', seconds: 420, extra: { mediaResolution: 'MEDIA_RESOLUTION_LOW', maxOutputTokens: 60000 } });
 }
 
 const already = todoAll - todo.length;
@@ -328,7 +328,9 @@ async function work() {
 }
 await Promise.all(Array.from({ length: PARALLEL }, work));
 // ---- Videos (YouTube channels marked "aiSummaries" in content/settings.json) --------------------
-const MAX_VIDEOS = Number(process.env.AI_MAX_VIDEOS || 3);
+// Videos are transcribed by Gemini straight from YouTube, one request each. On the half-price service several are
+// worked on at once and a run takes many more, so a whole channel's videos do not take weeks.
+const MAX_VIDEOS = Number(process.env.AI_MAX_VIDEOS ?? (FLEX ? 60 : 3)), VIDEO_LANES = FLEX ? 6 : 1;
 // Videos with next to no speech (a montage, a recap with music) cannot be summarized. They are noted once and left
 // alone, instead of being sent to every model again on every run.
 const noneFile = new URL('content/ai-none.json', root);
@@ -336,13 +338,15 @@ const none = existsSync(noneFile) ? JSON.parse(await readFile(noneFile, 'utf8'))
 const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c) && !none[c.id]).sort((a, b) => rushed(b) - rushed(a)); // the newest (rushed) ones first
 let videosDone = 0;
 if (videos.length && !stoppedByGemini) console.log(`\n${videos.length} videos waiting; this run will try up to ${MAX_VIDEOS}.`);
-for (const c of stoppedByGemini ? [] : videos) {
-  if (videosDone >= MAX_VIDEOS || ranFor() >= WALL) break;
+let vNext = 0, vStarted = 0, vStop = stoppedByGemini;
+const videoLane = async () => { while (!vStop && vNext < videos.length) {
+  const c = videos[vNext++];
+  if (++vStarted > MAX_VIDEOS || ranFor() >= WALL) { vStop = true; break; }
   try {
     let tx = existsSync(txFile(c)) ? JSON.parse(await readFile(txFile(c), 'utf8')) : null;
     if (tx && tx.speaker === undefined) tx = null; // made before the speaker's name was recorded
     if (tx) tx.speaker = presenter(c, tx.speaker);
-    if (!tx) { tx = await transcribeVideo(c); tx.speaker = presenter(c, tx.speaker); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); }
+    if (!tx) { tx = await lane.run({ flex: FLEX && !rushed(c) }, () => transcribeVideo(c)); tx.speaker = presenter(c, tx.speaker); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); }
     const ai = await lane.run({ flex: FLEX && !rushed(c) }, () => summarize(c, tx));
     await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: '', speaker: tx.speaker || '', made: new Date().toISOString().slice(0, 10), by: `gemini (video) + ${ai.model}` }, null, 1));
     videosDone++;
@@ -355,10 +359,11 @@ for (const c of stoppedByGemini ? [] : videos) {
     console.log(`  Transcript opens: ${tx.text.slice(0, 220).replace(/\s+/g, ' ')}…`);
   } catch (e) {
     console.log(`\n! VIDEO ${c.title}: ${e.message}`);
-    if (e instanceof SlowDown || e instanceof OutOfTime) break;
+    if (e instanceof SlowDown || e instanceof OutOfTime) { vStop = true; break; }
     if (/transcript came back too short/.test(e.message)) { none[c.id] = { title: c.title, why: 'almost no speech', noted: new Date().toISOString().slice(0, 10) }; await writeFile(noneFile, JSON.stringify(none, null, 1) + '\n'); }
   }
-}
+} };
+await Promise.all(Array.from({ length: VIDEO_LANES }, videoLane));
 await rm(new URL('.ai-tmp/', root), { recursive: true, force: true });
 if (Object.keys(used).length) { console.log('\nGemini tokens this run (role · model: calls, input, output, of which thinking):'); for (const [k, t] of Object.entries(used).sort()) console.log(`  TOKENS ${k}: ${t.calls} calls, ${t.input} in, ${t.output + t.thinking} out, ${t.thinking} thinking`); }
 if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `waiting=${todo.length - done}\nfast=${FAST && done > 0 && !stoppedByGemini ? 1 : 0}\n`, { flag: 'a' });
