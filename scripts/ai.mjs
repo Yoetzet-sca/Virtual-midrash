@@ -102,16 +102,26 @@ try {
   console.log(`Doing first: classes on ${soon.map((s) => s.name).join(', ') || 'nothing in particular'}.`);
 } catch (e) { console.log(`(could not read the calendar, so going newest first: ${e.message})`); }
 const tierOf = (c) => (rushed(c) ? -1 : existsSync(txFile(c)) ? 0 : soon.find((s) => titleNames(c.title, s.name))?.tier ?? 3);
-const queue = [];
+// The order of the whole catch-up, when the SCA has set one (AI_AUDIO_FIRST_SINCE and AI_VIDEO_SINCE, as dates):
+//   1. audio classes from that first date on;  2. videos from the video date on;  3. the older audio classes.
+// Videos older than the video date wait until that date is changed. A stage is finished for a run once everything in
+// it has been tried in that run, so a few classes that keep failing cannot hold up the next stage for ever.
+const DATE = /^\d{4}-\d\d-\d\d$/;
+const AUDIO_FIRST = DATE.test(process.env.AI_AUDIO_FIRST_SINCE || '') ? process.env.AI_AUDIO_FIRST_SINCE : '';
+const VIDEO_SINCE = DATE.test(process.env.AI_VIDEO_SINCE || '') ? process.env.AI_VIDEO_SINCE : '';
+const firstStage = (c) => !AUDIO_FIRST || rushed(c) || (c.date || '').slice(0, 10) >= AUDIO_FIRST;
+let queue = [];
+const later = []; // stage 3
 for (const tier of [-1, 0, 1, 2, 3]) {
   const byTeacher = new Map();
   for (const c of todo) if (tierOf(c) === tier) { if (!byTeacher.has(c.teacherId)) byTeacher.set(c.teacherId, []); byTeacher.get(c.teacherId).push(c); }
   const size = [...byTeacher.values()].reduce((n, l) => n + l.length, 0);
   if (tier === -1 && size) console.log(`  ${size} waiting classes are from ${RUSH_SINCE} or later: first, at the quick full-price service.`);
   if (tier > 0 && tier < 3 && size) console.log(`  ${size} waiting classes match ${tier === 1 ? 'the perasha' : 'the holiday'}.`);
-  for (let i = 0, added = 0; added < size; i++) for (const list of byTeacher.values()) if (list[i]) { queue.push(list[i]); added++; }
+  for (let i = 0, added = 0; added < size; i++) for (const list of byTeacher.values()) if (list[i]) { (firstStage(list[i]) ? queue : later).push(list[i]); added++; }
 }
 console.log(`${todo.length} classes waiting; this run will try up to ${MAX_CLASSES} (or ${MAX_MINUTES} minutes of audio).`);
+if (AUDIO_FIRST) console.log(`  Order: ${queue.length} audio classes from ${AUDIO_FIRST} on come first; then videos${VIDEO_SINCE ? ' from ' + VIDEO_SINCE + ' on' : ''}; then the ${later.length} older audio classes.`);
 
 class SlowDown extends Error {}
 // A spoken class runs well over a hundred words a minute. A transcript with fewer than forty a minute for a class of
@@ -342,18 +352,19 @@ async function work() {
   }
 }
 await Promise.all(Array.from({ length: PARALLEL }, work));
+const stageOneDone = !stop && next >= queue.length; // everything in the first stage was tried this run
 // ---- Videos (YouTube channels marked "aiSummaries" in content/settings.json) --------------------
 // Videos are transcribed by Gemini straight from YouTube, one request each. On the half-price service several are
 // worked on at once and a run takes many more, so a whole channel's videos do not take weeks.
-const MAX_VIDEOS = Number(process.env.AI_MAX_VIDEOS ?? (FLEX ? 60 : 3)), VIDEO_LANES = FLEX ? 6 : 1;
+const MAX_VIDEOS = Number(process.env.AI_MAX_VIDEOS ?? (FLEX ? (started <= 10 ? 120 : 60) : 3)), VIDEO_LANES = FLEX ? 6 : 1; // a run with almost no audio left to do gives its time to videos
 // Videos with next to no speech (a montage, a recap with music) cannot be summarized. They are noted once and left
 // alone, instead of being sent to every model again on every run.
 const noneFile = new URL('content/ai-none.json', root);
 const none = existsSync(noneFile) ? JSON.parse(await readFile(noneFile, 'utf8')) : {};
-const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c) && !none[c.id] && !(c.durationSec > 0 && c.durationSec < 100)) // under about a minute and a half there is too little said to summarize.sort((a, b) => rushed(b) - rushed(a)); // the newest (rushed) ones first
+const videos = data.classes.filter((c) => c.kind === 'video' && c.ai && c.youtubeId && c.sid && !upToDate(c) && !none[c.id] && !(c.durationSec > 0 && c.durationSec < 100) && (!VIDEO_SINCE || rushed(c) || (c.date || '').slice(0, 10) >= VIDEO_SINCE)).sort((a, b) => rushed(b) - rushed(a) || (b.date || '').localeCompare(a.date || '')); // the newest first. (Under about a minute and a half there is too little said to summarize.)
 let videosDone = 0;
 if (videos.length && !stoppedByGemini) console.log(`\n${videos.length} videos waiting; this run will try up to ${MAX_VIDEOS}.`);
-let vNext = 0, vStarted = 0, vStop = stoppedByGemini;
+let vNext = 0, vStarted = 0, vStop = stoppedByGemini || (!!AUDIO_FIRST && !stageOneDone); // videos wait for the first stage of audio
 const videoLane = async () => { while (!vStop && vNext < videos.length) {
   const c = videos[vNext++];
   if (++vStarted > MAX_VIDEOS || ranFor() >= WALL) { vStop = true; break; }
@@ -380,9 +391,15 @@ const videoLane = async () => { while (!vStop && vNext < videos.length) {
   }
 } };
 await Promise.all(Array.from({ length: VIDEO_LANES }, videoLane));
+// Stage 3: the older audio classes, once the videos have all been tried.
+if (AUDIO_FIRST && stageOneDone && !vStop && vNext >= videos.length && later.length && !stoppedByGemini) {
+  console.log(`\nThe newer audio classes and the videos have been tried; going on to the ${later.length} older audio classes.`);
+  queue = later; next = 0;
+  await Promise.all(Array.from({ length: PARALLEL }, work));
+}
 await rm(new URL('.ai-tmp/', root), { recursive: true, force: true });
 if (Object.keys(used).length) { console.log('\nGemini tokens this run (role · model: calls, input, output, of which thinking):'); for (const [k, t] of Object.entries(used).sort()) console.log(`  TOKENS ${k}: ${t.calls} calls, ${t.input} in, ${t.output + t.thinking} out, ${t.thinking} thinking`); }
-if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `waiting=${todo.length - done}\nfast=${FAST && done > 0 && !stoppedByGemini ? 1 : 0}\n`, { flag: 'a' });
+if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `waiting=${todo.length - done + videos.length - videosDone}\nfast=${FAST && done + videosDone > 0 && !stoppedByGemini ? 1 : 0}\n`, { flag: 'a' });
 if (busy) console.log(`\n${busy} classes were left for the next run because the half-price service was busy.`);
 if (outOfTime) console.log(`\n${outOfTime} classes were still waiting on the half-price service when the run's time was up; they are first in line next run.`);
 if (FLEX) console.log(`Service: half price${RUSH_SINCE ? `, except classes from ${RUSH_SINCE} on (full price, done first)` : ''}. The run took ${Math.round(ranFor())} minutes.`);

@@ -59,6 +59,9 @@ jobs:
         # A date in that file (2026-11-24) means classes from that day on are done first, at full price and full speed.
         run: |
           if [ -f .github/ai-flex ]; then export AI_FLEX=1; export AI_RUSH_SINCE="$(tr -d ' \n\r' < .github/ai-flex)"; fi
+          # The order of the catch-up: the file .github/ai-order holds two dates, "audio=2021-12-24 video=2024-12-24".
+          # Audio classes from the first date come first, then videos from the second date, then the older audio.
+          if [ -f .github/ai-order ]; then export AI_AUDIO_FIRST_SINCE="$(grep -o 'audio=[0-9-]*' .github/ai-order | cut -d= -f2)"; export AI_VIDEO_SINCE="$(grep -o 'video=[0-9-]*' .github/ai-order | cut -d= -f2)"; fi
           node scripts/ai.mjs
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
