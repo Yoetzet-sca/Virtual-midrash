@@ -268,7 +268,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
               <div className="card-shade" />
               <button className="card-tap" aria-label={playing ? 'Pause' : 'Play'} onClick={tap} />
               <div className="card-stage">
-                <div className={'card-photo' + (isVideo ? ' video' : '')}>
+                <div className={'card-photo' + (isVideo ? ' video' : c.image ? ' art' : ' face')}>
                   <span>{isVideo ? '' : initials(t?.name || '')}</span>
                   {img && <img src={sized(img, 500)} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none'; }} />}
                   {isVideo && (video === c.id || warm === c.id) && <iframe key={c.id + tube.n} ref={frame} className={video !== c.id || tube.phase === 'wait' ? 'wait' : ''} tabIndex={video === c.id ? 0 : -1} aria-hidden={video !== c.id} title={c.title} src={tubeSrc(c.youtubeId!, true, false)} allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen onLoad={tube.hello} />}
@@ -300,10 +300,12 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                   <button className={'card-sum' + (c.title.length > 55 ? ' one' : '')} onClick={() => setAbout(c.id)} aria-label="AI summary of this class. Open to read it all.">
                     {/* iPhones ignore a line limit set on a button itself, so the limit sits on this inner span. */}
                     <span className="card-sum-text"><span className="ai-tag">AI summary</span>{c.summary}</span>
+                    <span className="card-sum-more" aria-hidden="true">More</span>
                   </button>
                 )}
                 <div className="card-by">
-                  <a href={'#/teacher/' + c.teacherId}>{t?.name}</a>
+                  {/* When the picture above is the class's own artwork or a video, the teacher's face goes beside the name. */}
+                  <a href={'#/teacher/' + c.teacherId}>{(isVideo || !!c.image) && <Avatar t={t} size={30} />}{t?.name}</a>
                   <button className={'follow' + (prefs.following.includes(c.teacherId) ? ' on' : '')} aria-pressed={prefs.following.includes(c.teacherId)}
                     onPointerDown={() => holdStart(c.teacherId)} onPointerUp={holdEnd} onPointerLeave={holdEnd} onPointerCancel={holdEnd} onContextMenu={(e) => e.preventDefault()}
                     onClick={() => { if (hold.current.fired) { hold.current.fired = false; return; } setPrefs({ following: toggleIn(prefs.following, c.teacherId) }); }}>
@@ -341,7 +343,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                   </div>
                 );
               })()}
-              <div className={'rail' + (isVideo ? ' no-who' : '')}>
+              <div className={'rail' + (isVideo || c.image ? ' no-who' : '')}>
                 <a className="rail-who" href={'#/teacher/' + c.teacherId} aria-label={t?.name + ' page'}><Avatar t={t} size={52} ring /></a>
                 <button onClick={() => like(c)} aria-pressed={prefs.liked.includes(c.id)} title="Like on Kol SCA" className={prefs.liked.includes(c.id) ? 'hot' : ''}>
                   <IHeart size={30} fill={prefs.liked.includes(c.id) ? 'currentColor' : 'none'} />{prefs.liked.includes(c.id) ? 'Liked' : 'Like'}
