@@ -1011,3 +1011,13 @@ button.panel.live { border: 0; }
   -webkit-mask-position: top, bottom; mask-position: top, bottom; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
 .card-sum.one .card-sum-text { max-height: 1.4em; }
 @media (max-height: 700px) { .card-sum-text { max-height: 1.4em; } }
+
+/* Search results in Explore are a third kind of card (class, AI summary, parts): the playing outline goes round all of it too. */
+@supports selector(:has(*)) {
+  .answer { position: relative; }
+  .answer:has(.crow.on)::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1.5px var(--orange); pointer-events: none; }
+  .answer .crow.on { box-shadow: none; }
+  .answer .row-box:has(> .crow.on)::after { content: none; }
+}
+.answer-sum.clamp > span { max-height: 2.9em; }
+.answer-sum.clamp.open > span { max-height: none; }
