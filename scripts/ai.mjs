@@ -47,6 +47,7 @@ const lane = new AsyncLocalStorage(); // which service the class being worked on
 const START = Date.now(), WALL = Number(process.env.AI_WALL_MINUTES || 75);
 const ranFor = () => (Date.now() - START) / 60000;
 class OutOfTime extends Error {}
+class Busy extends Error {} // the half-price service had no room for this one request
 let warnedTier = false;
 const tally = (role, model, u = {}) => { const k = `${role} · ${model}`; const t = used[k] || (used[k] = { calls: 0, input: 0, output: 0, thinking: 0 }); t.calls++; t.input += u.promptTokenCount || 0; t.output += u.candidatesTokenCount || 0; t.thinking += u.thoughtsTokenCount || 0; };
 const MAX_MINUTES = Number(process.env.AI_MAX_MINUTES || (FAST ? 6000 : 600));
@@ -74,7 +75,11 @@ const speakerOf = (c, tx) => (c.teacherId === 'sca' ? tx.speaker || '' : isShow(
 // old site or from staff; until then the class stays under the SCA and its summary names no one.
 const seriesOf = (c) => (settings.videoSeries || []).find((s) => c.title.toLowerCase().includes(s.titleHas.toLowerCase()));
 const presenter = (c, name) => (seriesOf(c) ? '' : name || '');
-const upToDate = (c) => { try { const f = JSON.parse(readFileSync(aiFile(c), 'utf8')); return (f.v || 1) >= need(c) && (f.speaker || '') === presenter(c, f.speaker); } catch { return false; } };
+// A summary that failed its check is hidden in the app. It gets one more try (most of the old failures were written
+// under earlier instructions; the transcript is kept, so the second try costs only the writing). `tries` records it,
+// so a class that fails twice is left alone for good.
+const triesOf = (c) => { try { const f = JSON.parse(readFileSync(aiFile(c), 'utf8')); return f.tries || 1; } catch { return 0; } };
+const upToDate = (c) => { try { const f = JSON.parse(readFileSync(aiFile(c), 'utf8')); if (f.quality === 'poor' && (f.tries || 1) < 2) return false; return (f.v || 1) >= need(c) && (f.speaker || '') === presenter(c, f.speaker); } catch { return false; } };
 const txFile = (c) => new URL(`ai-transcripts/${c.sid}.json`, root);
 
 // Take turns between teachers, newest first, so a small run covers a mix.
@@ -234,8 +239,8 @@ async function gemini(parts, accept, { json = true, seconds = 90, extra = {}, no
       if (!flex || attempt >= 3 || (r && r.status !== 503 && r.status !== 429)) break;
       await new Promise((ok) => setTimeout(ok, [20, 60, 150][attempt] * 1000));
     }
-    if (!r) { last = `${model}: no answer in ${seconds} seconds`; console.log(`  (${last}${flex ? '' : '; trying the next model'})`); if (flex) throw new SlowDown(`Gemini half-price service did not answer: ${last}`); drop(model); continue; }
-    if (flex && (r.status === 503 || r.status === 429)) throw new SlowDown(`Gemini half-price service is busy (${r.status}); the next run carries on.`);
+    if (!r) { last = `${model}: no answer in ${seconds} seconds`; console.log(`  (${last}${flex ? '' : '; trying the next model'})`); if (flex) throw new Busy(`the half-price service did not answer (${last})`); drop(model); continue; }
+    if (flex && (r.status === 503 || r.status === 429)) throw new Busy(`the half-price service is busy (${r.status})`);
     if (r.ok) {
       const j = await r.json();
       tally(role, model, j.usageMetadata);
@@ -288,7 +293,7 @@ let done = 0, minutes = 0, failed = 0, groqResting = false, stoppedByGemini = fa
 // the services, so this is several times quicker for the same cost. A class is counted when it is started, so the run
 // never begins more than its limit.
 const PARALLEL = Math.max(1, Number(process.env.AI_PARALLEL || (FLEX ? 12 : FAST ? 4 : 1))); // the half-price service is slow to answer, so more classes wait on it at once
-let next = 0, started = 0, stop = false, outOfTime = 0;
+let next = 0, started = 0, stop = false, outOfTime = 0, busy = 0, busyRow = 0;
 async function work() {
   while (!stop && next < queue.length) {
     const c = queue[next++];
@@ -303,8 +308,8 @@ async function work() {
         if (!tx) { tx = await transcribe(c); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); minutes += mins; }
         const ai = await summarize(c, tx);
         if (REFEREE) { try { const ref = await checkMeaning(c, tx, ai, { referee: true }); ai.referee = ref.claims.length ? 'FAILED — ' + ref.claims.join(' / ') : 'passed'; } catch (e) { ai.referee = 'could not run: ' + e.message; } }
-        if (!DRY) await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `${FAST ? "deepinfra" : "groq"} whisper + ${ai.model}` }, null, 1));
-        done++;
+        if (!DRY) await writeFile(aiFile(c), JSON.stringify({ v: need(c), tries: triesOf(c) + 1, id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: tx.language, made: new Date().toISOString().slice(0, 10), by: `${FAST ? "deepinfra" : "groq"} whisper + ${ai.model}` }, null, 1));
+        done++; busyRow = 0;
         console.log(`\n✓ ${teacherName(c.teacherId)} — ${c.title} (${mins} min, ${tx.text.split(/\s+/).length} words${tx.sentMb ? ', sent ' + tx.sentMb + ' MB' : ''}, ${ai.model}${ai.quality === 'poor' ? ', marked POOR' : ''})`);
         console.log(`  Summary: ${ai.summary}`);
         console.log(`  Subjects: ${ai.subjects.join('; ')}`);
@@ -317,6 +322,9 @@ async function work() {
         console.log(`  Transcript opens: ${tx.text.slice(0, 220).replace(/\s+/g, ' ')}…`);
       } catch (e) {
         if (e instanceof OutOfTime) { stop = true; outOfTime++; return; }
+        // Busy is about one request, not the whole service: this class is left for the next run (its transcript is kept)
+        // and the others carry on. Only a long streak of them ends the run early.
+        if (e instanceof Busy) { busy++; busyRow++; console.log(`\n… ${c.title}: ${e.message}; left for the next run.`); if (busyRow >= 10) { console.log('The half-price service is busy for everything right now; ending this run.'); stop = true; } return; }
         if (e instanceof SlowDown && /^(Groq|Transcription)/.test(e.message) && !groqResting) { groqResting = true; console.log(`\n⏸ Transcription paused — ${e.message}`); return; }
         if (e instanceof SlowDown) { stoppedByGemini = true; console.log(`\n⏸ Stopping for now — ${e.message}`); stop = true; return; }
         failed++;
@@ -348,7 +356,7 @@ const videoLane = async () => { while (!vStop && vNext < videos.length) {
     if (tx) tx.speaker = presenter(c, tx.speaker);
     if (!tx) { tx = await lane.run({ flex: FLEX && !rushed(c) }, () => transcribeVideo(c)); tx.speaker = presenter(c, tx.speaker); await writeFile(txFile(c), JSON.stringify({ id: c.id, title: c.title, ...tx })); }
     const ai = await lane.run({ flex: FLEX && !rushed(c) }, () => summarize(c, tx));
-    await writeFile(aiFile(c), JSON.stringify({ v: need(c), id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: '', speaker: tx.speaker || '', made: new Date().toISOString().slice(0, 10), by: `gemini (video) + ${ai.model}` }, null, 1));
+    await writeFile(aiFile(c), JSON.stringify({ v: need(c), tries: triesOf(c) + 1, id: c.id, title: c.title, topic: ai.topic, chapters: ai.chapters, unsupported: ai.unsupported, claims: ai.claims, summary: ai.summary, subjects: ai.subjects, questions: ai.questions, quality: ai.quality, terms: searchTerms(tx.text).join(' '), words: tx.text.split(/\s+/).length, language: '', speaker: tx.speaker || '', made: new Date().toISOString().slice(0, 10), by: `gemini (video) + ${ai.model}` }, null, 1));
     videosDone++;
     console.log(`\n✓ VIDEO ${speakerOf(c, tx) || 'speaker not named'} — ${c.title} (about ${Math.round(lengthOf(c, tx) / 60)} min, ${tx.text.split(/\s+/).length} words, ${ai.model}${ai.quality === 'poor' ? ', marked POOR' : ''})`);
     console.log(`  Summary: ${ai.summary}`);
@@ -359,6 +367,7 @@ const videoLane = async () => { while (!vStop && vNext < videos.length) {
     console.log(`  Transcript opens: ${tx.text.slice(0, 220).replace(/\s+/g, ' ')}…`);
   } catch (e) {
     console.log(`\n! VIDEO ${c.title}: ${e.message}`);
+    if (e instanceof Busy) { busy++; continue; }
     if (e instanceof SlowDown || e instanceof OutOfTime) { vStop = true; break; }
     if (/transcript came back too short/.test(e.message)) { none[c.id] = { title: c.title, why: 'almost no speech', noted: new Date().toISOString().slice(0, 10) }; await writeFile(noneFile, JSON.stringify(none, null, 1) + '\n'); }
   }
@@ -367,6 +376,7 @@ await Promise.all(Array.from({ length: VIDEO_LANES }, videoLane));
 await rm(new URL('.ai-tmp/', root), { recursive: true, force: true });
 if (Object.keys(used).length) { console.log('\nGemini tokens this run (role · model: calls, input, output, of which thinking):'); for (const [k, t] of Object.entries(used).sort()) console.log(`  TOKENS ${k}: ${t.calls} calls, ${t.input} in, ${t.output + t.thinking} out, ${t.thinking} thinking`); }
 if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `waiting=${todo.length - done}\nfast=${FAST && done > 0 && !stoppedByGemini ? 1 : 0}\n`, { flag: 'a' });
+if (busy) console.log(`\n${busy} classes were left for the next run because the half-price service was busy.`);
 if (outOfTime) console.log(`\n${outOfTime} classes were still waiting on the half-price service when the run's time was up; they are first in line next run.`);
 if (FLEX) console.log(`Service: half price${RUSH_SINCE ? `, except classes from ${RUSH_SINCE} on (full price, done first)` : ''}. The run took ${Math.round(ranFor())} minutes.`);
 console.log(`\nDone this run: ${done} classes (${minutes} minutes transcribed) and ${videosDone} videos. Still waiting: ${todo.length - done} classes, ${videos.length - videosDone} videos.`);

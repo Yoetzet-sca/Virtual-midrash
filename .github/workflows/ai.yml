@@ -75,8 +75,10 @@ jobs:
           if [ -f content/ai-none.json ]; then git add content/ai-none.json; fi
           if git diff --cached --quiet; then echo "Nothing new to save."; exit 0; fi
           git commit -q -m "AI summaries: $(git diff --cached --name-only | wc -l) classes"
-          git pull -q --rebase
-          git push -q
+          # The class list step leaves other files changed in this copy; they are set aside so the pull can happen.
+          # (Without this a run that overlapped any other change to the site failed here and lost its summaries.)
+          git pull -q --rebase --autostash || { git rebase --abort 2>/dev/null; git pull -q --no-rebase --autostash -X ours; }
+          git push -q || { sleep 20; git pull -q --rebase --autostash && git push -q; }
           gh workflow run update.yml || echo "Could not start the publish job; it will pick these up on its next scheduled run."
         env:
           GH_TOKEN: ${{ github.token }}
