@@ -67,7 +67,25 @@ def cut_out(bgr, cx, cy, fw):
     rim = (hsv[..., 0] >= 4) & (hsv[..., 0] <= 16) & (hsv[..., 1] > 160) & (hsv[..., 2] > 190)
     edge = keep - cv2.erode(keep, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3 * k, 3 * k)))
     alpha[cv2.dilate((rim & (edge > 0)).astype(np.uint8), np.ones((5, 5), np.uint8)) > 0] = 0
-    return alpha
+    return whole_head(alpha, cx, cy, fw)
+
+
+def whole_head(alpha, cx, cy, fw):
+    """A bright patch of skin (a sunlit temple, the rim of an ear, a shine on the forehead) can be taken for background,
+    which leaves a white speck or a bite out of the face. Around the head, holes inside the person are filled and small
+    bites at the outline are closed up, so the face is kept whole. Hair further out and the shoulders are left as cut."""
+    h, w = alpha.shape
+    solid = (alpha > 0.5).astype(np.uint8)
+    r = max(3, int(fw * 0.07)) | 1
+    closed = cv2.morphologyEx(solid, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1, 2 * r + 1)))
+    # anything the outline now encloses is inside the person
+    pad = cv2.copyMakeBorder(closed, 1, 1, 1, 1, cv2.BORDER_CONSTANT, value=0)
+    cv2.floodFill(pad, np.zeros((h + 4, w + 4), np.uint8), (0, 0), 2)
+    inside = (pad[1:-1, 1:-1] != 2).astype(np.uint8)
+    near = np.zeros((h, w), np.uint8)
+    near[max(0, int(cy - 0.95 * fw)):min(h, int(cy + 0.8 * fw)), max(0, int(cx - 0.9 * fw)):min(w, int(cx + 0.9 * fw))] = 1
+    core = cv2.erode(inside, np.ones((3, 3), np.uint8)) & near
+    return np.where(core > 0, 1.0, alpha).astype(np.float32)
 
 
 def restyle(img):
