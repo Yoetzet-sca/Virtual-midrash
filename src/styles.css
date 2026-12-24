@@ -954,3 +954,28 @@ button.panel.live { border: 0; }
 .d-main .page.give .field.tight input::placeholder { color: transparent; } /* the label above already says it */
 .d-menu a { white-space: nowrap; }
 .reader-btn.text { width: auto; padding: 0 10px; font-size: 13px; white-space: nowrap; }
+
+/* My Classes: where you are and "Remove" sit inside the class's own card, at its foot, not floating above it. */
+.rowbox { background: var(--panel); border-radius: 14px; }
+.rowbox > .row { background: transparent; }
+.d-page .rowbox > .row:hover { background: transparent; }
+.rowfoot { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 34px; padding: 0 6px 4px 12px; border-top: 1px solid rgba(169, 203, 234, 0.14); margin: 0 10px; font-size: 12.5px; color: var(--sky); }
+.rowfoot .row-remove { font-weight: 600; font-size: 12.5px; color: var(--soft); opacity: 0.85; padding: 8px 4px 8px 16px; min-height: 34px; }
+.rowfoot .row-remove:hover { opacity: 1; text-decoration: underline; }
+/* One Follow button everywhere: the outlined pill. */
+.d-post-head .follow, .d-rail-row .follow { margin-left: auto; }
+/* A computer's audio post: the frame around the round portrait was nearly twice the portrait's height. */
+.d-post-media.audio { aspect-ratio: auto; height: 264px; }
+/* Explore on a computer: schools and shuls in one row, with "Show all". On a phone the row scrolls, so no button. */
+.places-all { display: none; }
+.d-page .places { display: flex; align-items: flex-start; gap: 8px; }
+.d-page .places > .chips { flex: 1; min-width: 0; }
+.d-page .places:not(.all) > .chips, .d-page .places:not(.all) > .chips.scroll, .d-page .places:not(.all) > .chips.bleed { flex-wrap: nowrap; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent); }
+.d-page .places:not(.all) > .chips > .chip { flex: none; }
+.d-page .places-all { display: inline-flex; flex: none; white-space: nowrap; }
+/* Filters on a computer: a wider sheet, so the chips take fewer rows and the last one (Sort) is not cut off. */
+@media (min-width: 900px) { .sheet.filters { max-width: 640px; } }
+/* The right-hand lists: a teacher's place may take two lines, not be cut to "Yeshivah …". */
+.d-rail-row small { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; font-size: 12.5px; line-height: 1.3; }
+/* The class window: a little more air between its buttons. */
+.d-acts { gap: 10px 12px; }

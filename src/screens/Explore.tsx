@@ -61,6 +61,7 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
     searchWords().then((j) => live && setIndex(j)).catch(() => live && setIndexFailed(true));
     return () => { live = false; };
   }, [index, indexFailed, tries]);
+  const [allPlaces, setAllPlaces] = useState(false);
   const box = useRef<HTMLInputElement>(null);
   useKeptScroll('explore', index ? 1 : 0);
   const bySid = useMemo(() => new Map(data.classes.map((c) => [c.sid, c])), [data]);
@@ -163,7 +164,12 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
           <div className="chips wrap">{data.topics.map((t) => <button key={t} className="chip" onClick={() => pickTopic(t)}>{t === 'Daf Yomi' ? 'Gemara › Daf Yomi' : t}</button>)}</div>
 
           <div className="label">RABBIS &amp; TEACHERS · BY SCHOOL OR SHUL</div>
-          <div className="chips scroll bleed">{places.map((pl) => <button key={pl} className={'chip' + (pl === place ? ' on' : '')} aria-pressed={pl === place} onClick={() => setPlace(pl)}>{pl}</button>)}</div>
+          {/* On a phone this row scrolls sideways. On a computer it wrapped into seven rows and pushed the teachers off
+              the screen, so there it is one row with a way to open the rest; the chosen one is always in view. */}
+          <div className={'places' + (allPlaces ? ' all' : '')}>
+            <div className="chips scroll bleed">{(allPlaces ? places : [...places].sort((a, b) => Number(b === place) - Number(a === place))).map((pl) => <button key={pl} className={'chip' + (pl === place ? ' on' : '')} aria-pressed={pl === place} onClick={() => setPlace(pl)}>{pl}</button>)}</div>
+            <button className="chip outline places-all" aria-expanded={allPlaces} onClick={() => setAllPlaces(!allPlaces)}>{allPlaces ? 'Show fewer' : `Show all ${places.length}`}</button>
+          </div>
           <div className={'people' + (teachers.length <= 4 ? ' one' : '')}>{teachers.map((t) => <a key={t.id} className="person" href={'#/teacher/' + t.id}><Avatar t={t} /><span>{t.name}</span></a>)}</div>
 
           <a className="panel live" href="#/resources"><span><strong>Community Resources</strong><span className="muted small">{resourceLine(data)}</span></span><span aria-hidden="true">›</span></a>

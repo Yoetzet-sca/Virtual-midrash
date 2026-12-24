@@ -28,7 +28,7 @@ export function Library({ data }: { data: AppData }) {
     <>
       <div className="label">{title}</div>
       {list.length === 0 ? <p className="muted small">{empty}</p> : (
-        <div className="rows">{list.map((c) => <div key={c.id}>{(note || remove) && <div className="muted tiny rownote"><span>{note ? note(c) : ''}</span>{remove && <button className="row-remove" onClick={() => remove(c)} aria-label={'Remove ' + c.title + ' from this list'}>Remove</button>}</div>}<ClassRow c={c} teacher={teacher(c.teacherId)} /></div>)}</div>
+        <div className="rows">{list.map((c) => <div key={c.id} className={note || remove ? 'rowbox' : ''}><ClassRow c={c} teacher={teacher(c.teacherId)} />{(note || remove) && <div className="rowfoot"><span>{note ? note(c) : ''}</span>{remove && <button className="row-remove" onClick={() => remove(c)} aria-label={'Remove ' + c.title + ' from this list'}>Remove</button>}</div>}</div>)}</div>
       )}
     </>
   );

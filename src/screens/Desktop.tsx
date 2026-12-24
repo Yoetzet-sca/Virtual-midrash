@@ -150,7 +150,7 @@ function Post({ c, t, open, setOpen, covered }: { c: ClassItem; t?: Teacher; ope
     <article className="d-post">
       <header className="d-post-head">
         <a href={'#/teacher/' + c.teacherId} className="d-post-who"><Avatar t={t} size={42} /><span><b>{t?.name}</b><small>{[when(c.date), c.topic].filter(Boolean).join(' · ')}</small></span></a>
-        {!following && <button className="d-post-follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, c.teacherId) })}>Follow</button>}
+        {!following && <button className="follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, c.teacherId) })}>+ Follow</button>}
       </header>
       {/* Instagram's player only starts from a click inside its own frame, so it is on the page from the start: one click plays it. */}
       {embedSrc(c)
@@ -300,7 +300,7 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
         </section>}
         {suggested.length > 0 && <section>
           <div className="d-rail-h spread"><h2>Teachers to follow</h2><a href="#/explore">See all</a></div>
-          {suggested.map(({ t }) => <div key={t.id} className="d-rail-row"><a href={'#/teacher/' + t.id} tabIndex={-1} aria-hidden="true"><Avatar t={t} size={40} /></a><a href={'#/teacher/' + t.id}><b>{t.name}</b><small>{t.title ? t.title.split(' · ')[0] : 'Posted recently'}</small></a><button className="d-post-follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, t.id) })}>Follow</button></div>)}
+          {suggested.map(({ t }) => <div key={t.id} className="d-rail-row"><a href={'#/teacher/' + t.id} tabIndex={-1} aria-hidden="true"><Avatar t={t} size={40} /></a><a href={'#/teacher/' + t.id}><b>{t.name}</b><small>{t.title ? t.title.split(' · ')[0] : 'Posted recently'}</small></a><button className="follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, t.id) })}>+ Follow</button></div>)}
         </section>}
         <p className="muted tiny">Kol SCA · Sephardic Community Alliance</p>
       </aside>

@@ -13,7 +13,7 @@ import { existsSync } from 'node:fs';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { readFileSync } from 'node:fs';
-import { searchTerms, parseModelJson, summaryPrompt, timedTranscript, parseTimedTranscript, unsupported, titleNames, checkPrompt, parseCheck } from './lib/ai-text.mjs';
+import { searchTerms, parseModelJson, summaryPrompt, timedTranscript, parseTimedTranscript, unsupported, titleNames, checkPrompt, parseCheck, KNOWN_NAMES } from './lib/ai-text.mjs';
 import { weekInfo } from './lib/calendar.mjs';
 import { samePerson } from './lib/youtube.mjs';
 
@@ -179,7 +179,7 @@ const drop = (model) => { if (models) models = models.filter((m) => m !== model)
 //      it is saved as not fit to show, and the app shows no summary for that class.
 async function summarize(c, tx) {
   const shown = (ai) => [ai.summary, ...ai.chapters.map((x) => x.title)].join(' ');
-  const allowed = `${c.title} ${teacherName(c.teacherId)} ${tx.speaker || ''}`;
+  const allowed = `${c.title} ${teacherName(c.teacherId)} ${tx.speaker || ''} ${KNOWN_NAMES.join(' ')}`;
   const words = (ai) => { ai.unsupported = unsupported(shown(ai), tx.text, allowed); return ai; };
   let best = words(await askGemini(c, tx));
   if (best.unsupported.length) {
