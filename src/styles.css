@@ -1041,3 +1041,22 @@ button.panel.live { border: 0; }
 .card-sum { position: relative; }
 .card-sum-text { -webkit-mask-image: linear-gradient(#000, #000), linear-gradient(90deg, #000 calc(100% - 96px), transparent calc(100% - 50px)); mask-image: linear-gradient(#000, #000), linear-gradient(90deg, #000 calc(100% - 96px), transparent calc(100% - 50px)); }
 .card-sum-more { position: absolute; right: 0; bottom: 0; line-height: 1.4; font-weight: 700; color: var(--sky); text-decoration: underline; text-underline-offset: 2px; }
+
+/* ---- From the phone recording, December 24 -------------------------------------------------------------------------- */
+/* Give with the mini player up: the logo and the line under the heading step aside, so the form and its Donate button
+   still fit above the player without scrolling. */
+.main:has(+ .mini) .page.give .give-logo, .main:has(+ .mini) .page.give h1.big + .muted { display: none; }
+.main:has(+ .mini) .page.give { padding-bottom: 8px; }
+/* The donation form while Pledge is showing: kept laid out, off to the side, so it is not drawn again on coming back. */
+.give-donate[hidden] { display: flex; position: absolute; left: -300vw; width: 100%; visibility: hidden; pointer-events: none; }
+.gl-help.quiet { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--soft); }
+/* Onboarding: the Start button leaves while a teacher's name is being typed. */
+.welcome.typing .welcome-foot { display: none; }
+/* A video card: a little narrower on short screens, so the Like and Save column is clear of its corner. */
+.card-photo.video { width: min(calc(100% - 28px), 460px, calc((100vh - 566px) * 16 / 9)); }
+/* The way out under Instagram's and Spotify's players is there for when it is needed, and quiet otherwise. */
+.embed-help { font-size: 12px; opacity: 0.62; }
+.embed-help a { text-decoration: underline; }
+.gl-help.quiet { color: #3a5068; }
+.gl-help.quiet .spin { border-color: rgba(11, 37, 64, 0.2); border-top-color: var(--ink); }
+@media (max-height: 760px) { .rail { gap: 6px; } }

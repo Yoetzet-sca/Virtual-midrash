@@ -8,6 +8,10 @@ function GiveLivelyForm({ url }: { url: string }) {
   const slug = (url.split('/donate/')[1] || '').split(/[?#]/)[0].replace(/\/+$/, '');
   // Once the form has drawn itself, the "Form not showing?" line has done its job and steps aside.
   const [drawn, setDrawn] = useState(false);
+  // The form takes a second or two to arrive. Until it has had a fair chance, say it is loading; only after that offer
+  // the way round ("Form not showing?"), which used to flash up on every visit.
+  const [late, setLate] = useState(false);
+  useEffect(() => { const t = setTimeout(() => setLate(true), 7000); return () => clearTimeout(t); }, []);
   useEffect(() => {
     const el = box.current; if (!el) return;
     const seen = () => { if (el.querySelector('iframe, form, input, button')) setDrawn(true); };
@@ -24,7 +28,8 @@ function GiveLivelyForm({ url }: { url: string }) {
   return (
     <div className="gl-wrap">
       <div ref={box} id="give-lively-widget" className="gl-simple-donation-widget" />
-      {!drawn && <p className="gl-help">Form not showing? <a href={url} target="_blank" rel="noreferrer">Open the donation page</a></p>}
+      {!drawn && !late && <p className="gl-help quiet" role="status"><span className="spin small" aria-hidden="true" /> Loading the donation form…</p>}
+      {!drawn && late && <p className="gl-help">Form not showing? <a href={url} target="_blank" rel="noreferrer">Open the donation page</a></p>}
     </div>
   );
 }
