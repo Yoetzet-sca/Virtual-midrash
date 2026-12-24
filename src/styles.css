@@ -1021,3 +1021,11 @@ button.panel.live { border: 0; }
 }
 .answer-sum.clamp > span { max-height: 2.9em; }
 .answer-sum.clamp.open > span { max-height: none; }
+
+/* The reader's Share on a computer: a small menu under the button, the same two choices as a class's Share. */
+.reader-share { position: relative; flex: none; }
+.reader-menu { position: absolute; right: 0; top: 48px; z-index: 3; width: 230px; display: flex; flex-direction: column; gap: 8px; padding: 10px; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45); }
+/* A collapsed AI summary says there is more with "…" at the start of the Read more line (the text above ends on a whole word). */
+.row-sum:not(.open) .row-sum-more::before, .answer-sum.clamp:not(.open) > b::before { content: '… '; }
+/* A teacher's page on a computer: Follow is a button, not a bar across the whole page. */
+.d-page .t-follow .btn.wide { width: auto; min-width: 200px; padding: 0 28px; }

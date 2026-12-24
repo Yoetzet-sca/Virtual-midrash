@@ -77,9 +77,10 @@ export function DocReader() {
   const [zoom, setZoom] = useState(0);
   const [n, setN] = useState(0);
   const [copied, setCopied] = useState(false);
+  const [menu, setMenu] = useState(false);
   const close = useRef<HTMLButtonElement>(null);
   useEffect(() => {
-    setPdf(null); setState('wait'); setZoom(0);
+    setPdf(null); setState('wait'); setZoom(0); setMenu(false);
     if (!d) return;
     let live = true; let got: Pdf | null = null;
     const slow = setTimeout(() => live && setState((s) => (s === 'wait' ? 'failed' : s)), 25000);
@@ -97,11 +98,14 @@ export function DocReader() {
   }, [d, n]);
   if (!d) return null;
   const full = new URL(d.file, location.href).href;
-  // Phones have their own share sheet. A computer's browser usually has none, so there the link is copied.
+  // Phones have their own share sheet. A computer's browser usually has none, so there a small menu offers the same
+  // two ways the class Share sheet does: WhatsApp, or copy the link.
+  const text = [d.title, d.by].filter(Boolean).join(' — ');
   const share = async () => {
-    if (typeof navigator.share === 'function') { try { await navigator.share({ title: d.title, text: [d.title, d.by].filter(Boolean).join(' — '), url: full }); } catch { /* closed without sharing */ } return; }
-    try { await navigator.clipboard.writeText(full); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { window.open('https://wa.me/?text=' + encodeURIComponent(`${d.title}\n${full}`), '_blank', 'noopener'); }
+    if (typeof navigator.share === 'function') { try { await navigator.share({ title: d.title, text, url: full }); } catch { /* closed without sharing */ } return; }
+    setMenu((m) => !m);
   };
+  const copy = async () => { try { await navigator.clipboard.writeText(full); setCopied(true); setTimeout(() => { setCopied(false); setMenu(false); }, 1200); } catch { setCopied(false); } };
   return (
     <div className="reader-back" onClick={shut}>
       <div className="reader" role="dialog" aria-modal="true" aria-label={d.title} onClick={(e) => e.stopPropagation()}>
@@ -109,7 +113,13 @@ export function DocReader() {
           <button ref={close} className="reader-btn" onClick={shut} aria-label="Close and go back"><IX size={22} /></button>
           <span className="reader-title"><b>{d.title}</b>{d.by && <small>{d.by}{pdf ? ` · ${pdf.numPages} ${pdf.numPages === 1 ? 'page' : 'pages'}` : ''}</small>}</span>
           {state === 'ready' && <button className="reader-btn text" onClick={() => setZoom((z) => (z + 1) % ZOOMS.length)} aria-label={zoom === ZOOMS.length - 1 ? 'Back to normal size' : 'Make the page larger'}>{zoom === ZOOMS.length - 1 ? 'A−' : 'A+'}</button>}
-          <button className={'reader-btn' + (copied ? ' text' : '')} onClick={share} aria-label="Share this piece">{copied ? <span role="status">Link copied ✓</span> : <IShare size={20} />}</button>
+          <span className="reader-share">
+            <button className="reader-btn" onClick={share} aria-label="Share this piece" aria-expanded={menu}><IShare size={20} /></button>
+            {menu && <span className="reader-menu" role="menu">
+              <a role="menuitem" className="btn wide wa" href={'https://wa.me/?text=' + encodeURIComponent(`${text}\n${full}`)} target="_blank" rel="noreferrer" onClick={() => setTimeout(() => setMenu(false), 300)}>Send on WhatsApp</a>
+              <button role="menuitem" className="btn wide ghost" onClick={copy}>{copied ? 'Link copied ✓' : 'Copy link'}</button>
+            </span>}
+          </span>
         </header>
         <div className="reader-pages">
           {state === 'wait' && <div className="reader-note" role="status"><span className="spin" aria-hidden="true" /><p>Opening “{d.title}”…</p></div>}

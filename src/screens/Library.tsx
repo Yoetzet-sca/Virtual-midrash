@@ -17,7 +17,8 @@ export function Library({ data }: { data: AppData }) {
   const byId = new Map(data.classes.map((c) => [c.id, c]));
   const pick = (ids: string[]) => ids.map((id) => byId.get(id)).filter(Boolean) as ClassItem[];
   const teacher = (id: string) => data.teachers.find((t) => t.id === id);
-  const inProgress = pick(Object.entries(prefs.positions).sort((a, b) => b[1][1] - a[1][1]).map((e) => e[0]));
+  // A class marked heard is in the Heard list; playing it again does not also put it back under Continue Listening.
+  const inProgress = pick(Object.entries(prefs.positions).filter((e) => !prefs.heard?.[e[0]]).sort((a, b) => b[1][1] - a[1][1]).map((e) => e[0]));
   const saved = pick([...prefs.saved].reverse());
   const liked = pick([...prefs.liked].reverse());
   // Finished classes, most recent first (the newest 40 are listed).

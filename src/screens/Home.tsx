@@ -43,11 +43,11 @@ export function FilterSheet({ data, base, reading = 0, onClose }: { data: AppDat
           <div className="chips wrap">{LENGTHS.map(([id, label]) => chip(label, f.length.includes(id), () => flip('length', id), '', reads))}</div>
           <div className="label">SHOW</div>
           <div className="chips wrap">{SHOWS.map(([id, label]) => chip(label, f.show.includes(id), () => flip('show', id), '', reads && id !== 'follow'))}
-          {reads && <p className="muted small flush">Length, Not played, In progress and Saved apply to classes, not to written pieces.</p>}</div>
+          {reads && <p className="muted small flush">Length, Not played, In progress, Saved and sorting by length apply to classes, not to written pieces.</p>}</div>
           <div className="label">TOPIC</div>
           <div className="chips wrap">{data.topics.map((t) => chip(t, f.topic === t, () => setFilters({ topic: f.topic === t ? '' : t })))}</div>
           <div className="label">SORT</div>
-          <div className="chips wrap">{SORTS.map(([id, label]) => chip(label, f.sort === id, () => setFilters({ sort: id })))}</div>
+          <div className="chips wrap">{SORTS.map(([id, label]) => chip(label, f.sort === id, () => setFilters({ sort: id }), '', reads && id !== 'recent'))}</div>
         </div>
         <button className="btn wide" onClick={onClose}>Show {n.toLocaleString()} {f.format === 'reading' ? (n === 1 ? 'piece to read' : 'pieces to read') : n === 1 ? 'class' : 'classes'}</button>
       </div>

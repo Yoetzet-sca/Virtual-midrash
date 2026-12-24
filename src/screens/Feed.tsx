@@ -18,7 +18,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const prefs = usePrefs();
   const p = usePlayer();
   // With no class asked for, open on the class this person was last in the middle of.
-  const [resumeId] = useState(() => Object.entries(getPrefs().positions).sort((a, b) => b[1][1] - a[1][1])[0]?.[0]);
+  const [resumeId] = useState(() => { const p = getPrefs(); return Object.entries(p.positions).filter((e) => !p.heard?.[e[0]]).sort((a, b) => b[1][1] - a[1][1])[0]?.[0]; });
   const startId = linkId ?? (data.classes.some((c) => c.id === resumeId) ? resumeId : undefined);
   const scroller = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState('');

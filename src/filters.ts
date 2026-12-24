@@ -47,14 +47,14 @@ export function applyFilters(list: ClassItem[], f: Filters, prefs: Prefs): Class
 export function continuing(classes: ClassItem[], prefs: Prefs): ClassItem[] {
   const byId = new Map(classes.map((c) => [c.id, c]));
   return Object.entries(prefs.positions).sort((a, b) => b[1][1] - a[1][1])
-    .map(([id, [at]]) => { const c = byId.get(id); return c && c.kind === 'audio' && c.audioUrl && at >= 30 && (!c.durationSec || at < c.durationSec * 0.95) ? c : null; })
+    .map(([id, [at]]) => { const c = byId.get(id); return c && !prefs.heard?.[id] && c.kind === 'audio' && c.audioUrl && at >= 30 && (!c.durationSec || at < c.durationSec * 0.95) ? c : null; })
     .filter(Boolean).slice(0, 10) as ClassItem[];
 }
 
 // Written pieces have no length and cannot be saved or played, so of the filters only "Teachers I follow" applies to them.
 export const filterDocs = <T extends { teacherId: string }>(docs: T[], f: Filters, prefs: Prefs): T[] => (f.show.includes('follow') ? docs.filter((d) => prefs.following.includes(d.teacherId)) : docs);
 // Choosing Reading drops the filters that are about classes only, so none is left working unseen on a list it cannot apply to.
-export const pickFormat = (id: Filters['format']) => setFilters(id === 'reading' ? { format: id, length: [], show: state.show.filter((x) => x === 'follow') } : { format: id });
+export const pickFormat = (id: Filters['format']) => setFilters(id === 'reading' ? { format: id, length: [], sort: 'recent', show: state.show.filter((x) => x === 'follow') } : { format: id }); // written pieces have no length to sort by
 
 // "Today's new recordings": the classes posted today (this device's date), newest first. None yet today: the newest thirty.
 export const TODAY = 'new:today';

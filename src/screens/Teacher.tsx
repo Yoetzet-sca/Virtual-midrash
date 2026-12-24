@@ -33,7 +33,7 @@ export function TeacherPage({ data, id }: { data: AppData; id: string }) {
         )}
         {t.title && <p className="italic">{t.title}</p>}
         {t.bio && <p className="muted">{t.bio}</p>}
-        <div>
+        <div className="t-follow">
           <button className={'btn wide' + (following ? ' ghost' : '')} aria-pressed={following} onClick={() => setPrefs({ following: toggleIn(prefs.following, id) })}>{following ? 'Following' : '+ Follow'}</button>
         </div>
 {hidden

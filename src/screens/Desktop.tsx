@@ -190,7 +190,7 @@ function Post({ c, t, open, setOpen, covered }: { c: ClassItem; t?: Teacher; ope
       <div className="d-post-text">
         <h2 className="d-post-h"><a className="d-post-title" href={link}>{c.title}</a></h2>
         {c.summary && <p ref={sum} className={'d-post-sum' + (more ? ' open' : '')}><span className="ai-tag">AI summary</span>{c.summary}</p>}
-        {c.summary && (clipped || more) && <button className="d-post-more" aria-expanded={more} onClick={() => setMore(!more)}>{more ? 'Show less' : 'Read more'}</button>}
+        {c.summary && (clipped || more) && <button className="d-post-more" aria-expanded={more} onClick={() => setMore(!more)}>{more ? 'Show less' : '… Read more'}</button>}
         {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
       </div>
     </article>
@@ -267,7 +267,7 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
     const others = all.filter((x) => !x.mine);
     return followsAny ? { people: all.filter((x) => x.mine), suggested: others.slice(0, 6) } : { people: others.slice(0, 24), suggested: others.slice(24, 30) };
   }, [data.classes, data.generatedAt, teacher, prefs.hidden, prefs.following, prefs.seenAt, followsAny]);
-  const going = Object.entries(prefs.positions).sort((a, b) => b[1][1] - a[1][1]).map(([id]) => data.classes.find((c) => c.id === id)).filter(Boolean).slice(0, 3) as ClassItem[];
+  const going = Object.entries(prefs.positions).filter((e) => !prefs.heard?.[e[0]]).sort((a, b) => b[1][1] - a[1][1]).map(([id]) => data.classes.find((c) => c.id === id)).filter(Boolean).slice(0, 3) as ClassItem[];
   const searching = topic.startsWith('q:');
 
   return (
