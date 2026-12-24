@@ -986,3 +986,28 @@ button.panel.live { border: 0; }
 .d-new { position: absolute; right: 1px; top: 1px; width: 15px; height: 15px; border-radius: 50%; background: var(--orange); border: 3px solid var(--ink); }
 /* My Classes: the quiet line saying what order a list is in. */
 .sortnote { margin: -10px 0 -4px; }
+
+/* The orange outline on the class that is playing goes round the whole card, summary and footer included. It used to
+   wrap only the top part and cut across the card above the AI summary. */
+@supports selector(:has(*)) {
+  .row-box, .rowbox { position: relative; }
+  /* Drawn on top of the card, so a hovered row's lighter background cannot cover part of it. */
+  .row-box:has(> .crow.on)::after, .rowbox:has(.crow.on)::after { content: ''; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 1.5px var(--orange); pointer-events: none; }
+  .row-box > .crow.on, .rowbox > .crow.on { box-shadow: none; }
+  .rowbox .row-box:has(> .crow.on)::after { content: none; }
+}
+/* A two-line preview ends at a whole word. (The browser's own "…" cuts mid-word: "this passage t…".) The lines are cut
+   by height instead, and "Read more" under them says there is more. */
+.row-sum-text, .d-post-sum, .answer-sum.clamp > span { display: block; -webkit-line-clamp: unset; overflow: hidden; }
+.row-sum-text { max-height: 2.9em; }
+.row-sum.open .row-sum-text { max-height: none; }
+.d-post-sum { max-height: 3em; }
+.d-post-sum.open { max-height: none; }
+.answer-sum.clamp > span { max-height: calc(2 * 1.5em); }
+/* The feed card has no "Read more" (a tap opens the whole summary), so its last line fades out at the right instead. */
+.card-sum-text { display: block; -webkit-line-clamp: unset; overflow: hidden; max-height: 2.8em;
+  -webkit-mask-image: linear-gradient(#000, #000), linear-gradient(90deg, #000 60%, transparent 97%); mask-image: linear-gradient(#000, #000), linear-gradient(90deg, #000 60%, transparent 97%);
+  -webkit-mask-size: 100% calc(100% - 1.4em), 100% 1.4em; mask-size: 100% calc(100% - 1.4em), 100% 1.4em;
+  -webkit-mask-position: top, bottom; mask-position: top, bottom; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.card-sum.one .card-sum-text { max-height: 1.4em; }
+@media (max-height: 700px) { .card-sum-text { max-height: 1.4em; } }
