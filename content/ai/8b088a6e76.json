@@ -1,67 +1,63 @@
 {
  "v": 6,
+ "tries": 2,
  "id": "richard-tobias:bd527fdc-79c2-4c62-8774-24902a67e10f",
  "title": "Unpacking Midrash - Vayehi Episode 4",
  "topic": "Parasha",
  "chapters": [
   {
    "at": 0,
-   "title": "Introduction to the Midrash in Parashat Vayehi",
-   "about": "Yaakov's words to Yosef on his deathbed regarding Shechem"
+   "title": "Yaakov Gives Shechem to Yosef",
+   "about": "Yaakov's deathbed words to Yosef and the question of his sword and bow"
   },
   {
    "at": 111,
-   "title": "Sword and bow as tefillah and bakashot",
-   "about": "Midrashic interpretations of Yaakov's weapons"
+   "title": "Sword and Bow as Prayer",
+   "about": "Midrashic interpretation of sword and bow as Tefilla and Bakashot"
   },
   {
    "at": 160,
-   "title": "The battle and the test of strength",
-   "about": "Yaakov and his sons behind the gate"
+   "title": "The Battle and the Test at the Gate",
+   "about": "Midrash of the nations attacking, Naftali and Yehuda, and the closed gate"
   },
   {
    "at": 266,
-   "title": "The power of tefillah and physical might",
-   "about": "Combining prayer with physical action and the IDF"
+   "title": "Balancing Physical Strength and Tefilla",
+   "about": "The essential role of Tefilla alongside physical defense and the army"
   }
  ],
  "unsupported": [
-  "concerning",
-  "statement",
-  "taking",
-  "interprets",
-  "action",
-  "work",
+  "represent",
+  "rather",
+  "alone",
+  "highlights",
+  "military",
+  "strength",
   "test",
-  "strength"
+  "balancing"
  ],
- "claims": [
-  "\"Rabbi Tobias explores a Midrash from Parashat Vayehi concerning Yaakov's statement about taking Shechem with his sword and bow.\" - The transcript does not mention a Rabbi Tobias; the speaker does not identify himself by this name."
- ],
- "summary": "Rabbi Tobias explores a Midrash from Parashat Vayehi concerning Yaakov's statement about taking Shechem with his sword and bow. He discusses how the Midrash interprets these weapons as prayer and how physical action and tefillah work together.",
+ "claims": [],
+ "summary": "This class examines a Midrash on Parashat Vayehi regarding Yaakov giving the portion of Shechem to Yosef. It explores the teaching that Yaakov's sword and bow represent Tefilla and Bakashot rather than physical weaponry alone. The discussion highlights the balance between military strength and continuous prayer to Hashem.",
  "subjects": [
   "Parashat Vayehi",
-  "Sefer Bereshit",
-  "Yaakov",
-  "Yosef",
-  "Dinah",
+  "Parashat Vayishlah",
+  "Sefer Beresheet",
+  "Yaakov and Yosef",
+  "Dinah in Shechem",
   "Shimon and Levi",
-  "Emori",
-  "Parashat Vayishlach",
-  "Tefillah",
-  "Bakashot",
-  "HaKadosh Baruch Hu"
+  "Sword and bow as Tefilla",
+  "Power of Tefilla"
  ],
  "questions": [
-  "What does it mean when Yaakov says he took Shechem with his sword and bow?",
-  "How does the Midrash explain Yaakov's role in the conflict over Shechem compared to Shimon and Levi?",
-  "What lesson does Yaakov teach his sons about the power of tefillah versus physical strength?",
-  "How do tefillah and physical defense work together according to the class?"
+  "Why does Yaakov say he took Shechem with his sword and bow when he was not involved in the fighting?",
+  "How does the Midrash interpret the sword and bow mentioned by Yaakov?",
+  "What test did Yaakov give his sons at the gate after the battle with the surrounding nations?",
+  "How should the Jewish people balance military action with prayer?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "yaakov tefillah bow shechem sword midrash need day people pray prayed sons power yosef baruch hakadosh killed should able bakashot closed course didnt emori every fight guys hes jewish land levi means olam put shimon single story together took abducted along avinu back battle beautiful borei break brothers cant charbi clearly continues die done door enemies eretz giving holding hope kaf kol nothing open opportunity parashat pasuk powerful saying side soldiers strong take time tool venaphtali victory writes yehuda yisrael achad achecha acher acknowledged afterwards ahead alef alehem aliyat already amad amru ani areas arms army around asa asher ask asks atasaken atatiru avotechem bakasha bcharbi bcharbob beat behind bekashti bereshit bet beyond bkashhti bore bothered brings brother build came cannot captive charbo chimet concludes continue conversation create crossroads dachafu dad daughter deathbed didn dina dinah dont doors dvar echad eighth elecha elohim empedic end episode etchem etzel everlasting everyone family fighting find first forget fought gap gate gathered gave gidrash grabbing great greatest hagar hands happened hashem hashivatim hineenu holicham horgam idf immediately interesting involved kamtsu kashhto kenegdo ketefa kill koloi kulam lakakhti leachar lekacha libanav lies mediterranean meet memchet men mighty milchama milchan mimachem miyad moving murder nasad nata nid obviously occasion often olamar old otem overwhelming panashat pasu pasukim peace physically portion prayers praying pshat pulled push pushing raped read reading recognized reconciliation referred relationship remember requests return rise risrael sea seem sefer sha shaal shamaim shivatim shouldn showing significant sivivotav solid speak stating stronger successful surrounded surrounding taken talking tam tefillot telling tevet thank three threw times today truly try trying tvacha twelve ubkashti unbeatable underestimate understand unpacking vaishlach vani vaya vayechi vayishlach vayom vechi vehargu vehem veimo vhashib violence vkashto war weapon whereby wield win without wonderful yacholta yoter",
  "words": 1144,
  "language": "English",
- "made": "2026-12-13",
- "by": "groq whisper + gemini-3.5-flash-lite"
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.7-flash"
 }

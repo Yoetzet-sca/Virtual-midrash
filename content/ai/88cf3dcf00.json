@@ -1,69 +1,71 @@
 {
  "v": 6,
+ "tries": 2,
  "id": "old:4286",
  "title": "Moed- Shabbat-1-2: Before Minha on a Weekday",
  "topic": "Mishna",
  "chapters": [
   {
    "at": 1,
-   "title": "Mishna Shabbat Perek 1",
-   "about": "samukh lehashekh before Shabbat"
+   "title": "Ereb Shabbat and Samukh LaHashekhah",
+   "about": "Mishna Shabbat, Ereb Shabbat, samukh lahashekhah"
+  },
+  {
+   "at": 48,
+   "title": "The Tailor Before Shabbat",
+   "about": "Tailor going out close to Shabbat"
   },
   {
    "at": 98,
-   "title": "Rabbi Yehuda and Rabbi Meir",
-   "about": "opinions derekh omanuto"
-  },
-  {
-   "at": 148,
-   "title": "Reading by Candlelight",
-   "about": "ve'lo yefaleh Or HaNer"
+   "title": "Rabbi Meir and Rabbi Yehuda",
+   "about": "Rabbi Yehuda, Rabbi Meir, patur abal asur"
   },
   {
    "at": 228,
-   "title": "The Hazan Teaching Children",
-   "about": "hazan melamed tinokot tilting candle"
+   "title": "Candlelight and the Melamed Tinokot",
+   "about": "Hazan, melamed tinokot, reading, tilting a candle"
   },
   {
    "at": 314,
-   "title": "Safeguards to Prevent Sin",
-   "about": "eating together safeguard sin Mishna"
+   "title": "Safeguards Against Sin",
+   "about": "Eating together, making a safeguard to prevent sin"
   }
  ],
  "unsupported": [
-  "studies",
-  "perek",
-  "guidelines",
-  "near",
-  "flame",
-  "without",
-  "directly",
-  "concern",
   "concerning",
-  "prevent",
-  "yehuda",
+  "activities",
+  "tailor",
+  "rule",
+  "melamed",
+  "establishing",
+  "people",
+  "ereb",
+  "samukh",
+  "lahashekhah",
   "meir"
  ],
  "claims": [],
- "summary": "Rabbi Tawil studies Mishna Shabbat Perek 1, focusing on guidelines before Shabbat and near the light of a candle. He discusses whether a hazan who teaches children may show them where to read by the flame without reading directly, due to concern about tilting the candle. He also explains the safeguard at the end of the Mishna concerning who may eat together to prevent sin.",
+ "summary": "Rabbi Tawil examines a Mishna in Shabbat concerning activities close to Shabbat, such as a tailor going out before the day begins. He explains the rule regarding reading by the light of a candle and how a melamed tinokot teaches children. He also discusses establishing safeguards so people do not come to sin.",
  "subjects": [
-  "Mishna Shabbat Perek 1",
+  "Mishna Shabbat",
+  "Samukh lahashekhah",
+  "Tailor going out before Shabbat",
   "Rabbi Yehuda and Rabbi Meir",
-  "Or HaNer",
-  "Tilting a candle on Shabbat",
-  "Hazan teaching children",
-  "Safeguards against sin",
-  "Rules of eating together"
+  "Reading by Or HaNer",
+  "Tilting the candle on Shabbat",
+  "Melamed tinokot and the hazan",
+  "Safeguards against sin"
  ],
  "questions": [
-  "Can a teacher of children show them where to read in front of a candle on Shabbat?",
-  "Why is someone not allowed to read directly in front of the light of a candle?",
-  "What safeguard does the Mishna teach regarding who may eat together?"
+  "What is the rule regarding a tailor going out close to Shabbat?",
+  "Can a hazan show children how to read in front of the candle light?",
+  "Why is there a concern about tilting a candle on Shabbat?",
+  "Why does the Mishna establish safeguards so people do not sin?"
  ],
  "quality": "poor",
  "terms": "eat together brought candle cannot jbz pym read tilt אבל הוא יקרא מוך able according afraid around atinokot behind called certain chazan children close cohabitate come concept connected continuing difference dont end even following front getting hachazan halakha haner hecha hekhan himself home husband koreim korim lights make mishna mishnah need ner normally oshe person roe rules safeguard shabbat show sin standing stay still thats themselves tinokot vein whats whos wife worry במחתו חשך יני יפלה כליו משנה שבת",
  "words": 361,
  "language": "fa",
- "made": "2026-12-20",
- "by": "deepinfra whisper + gemini-3.7-flash"
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.8-flash"
 }

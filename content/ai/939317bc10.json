@@ -1,80 +1,59 @@
 {
  "v": 6,
+ "tries": 2,
  "id": "richard-tobias:57f4f078-ac67-492b-b791-059c49282f03",
  "title": "Unpacking Midrash - Vayehi Episode 2",
  "topic": "Parasha",
  "chapters": [
   {
    "at": 0,
-   "title": "Introduction to the Pasuk",
-   "about": "Yaakov blessing Menashe and Ephraim in Parashat Vayehi"
-  },
-  {
-   "at": 56,
-   "title": "The meaning of V'yidgu",
-   "about": "Analyzing the choice of the word V'yidgu instead of standard multiplication"
+   "title": "Blessing Menashe and Ephraim",
+   "about": "Yaakov, Yosef, Menashe, Ephraim, HaMalakh HaGoel"
   },
   {
    "at": 107,
-   "title": "The Midrashic comparison to fish",
-   "about": "How fish react to new rain despite living in water"
+   "title": "The Midrash on Fish and Rain",
+   "about": "Midrash, fish, rain, water, thirst"
   },
   {
-   "at": 159,
-   "title": "Applying the lesson to Torah",
-   "about": "Maintaining excitement for Torah study"
+   "at": 211,
+   "title": "Torah Compared to Water",
+   "about": "Torah, debar hadash, hidush, excitement"
   },
   {
-   "at": 318,
-   "title": "Practical application for families",
-   "about": "Blessing children and daily Torah engagement"
+   "at": 270,
+   "title": "The Greatness of the Jewish People",
+   "about": "numbers, Torah, blessing children every Friday night"
   }
  ],
  "unsupported": [
-  "interpretation",
-  "comparison",
-  "emphasizing",
-  "importance",
-  "maintaining",
-  "study",
-  "regardless",
-  "level",
-  "knowledge",
-  "reflection",
-  "serves",
-  "model",
-  "parents",
-  "inspire",
-  "engage",
-  "daily",
-  "applying",
-  "application",
-  "families"
+  "bestows",
+  "illustrating",
+  "comes"
  ],
- "claims": [
-  "\"The class concludes with a reflection on how this blessing serves as a model for parents to inspire their children to engage with Torah daily.\" - The speaker mentions blessing children and learning every day, but doesn't frame the blessing as a model for parents to inspire children beyond the blessing itself."
- ],
- "summary": "Rabbi Tobias explores the Midrashic interpretation of the word V'yidgu in Parashat Vayehi, where Yaakov blesses the sons of Yosef. He explains the comparison between the Jewish people and fish, emphasizing the importance of maintaining excitement and thirst for Torah study regardless of one's level of knowledge. The class concludes with a reflection on how this blessing serves as a model for parents to inspire their children to engage with Torah daily.",
+ "claims": [],
+ "summary": "Rabbi Tobias examines the blessing Yaakov bestows upon the sons of Yosef in Parashat Vayehi, focusing on the word V'yidgu. He explains a Midrash comparing the Jewish people to fish that drink rain with thirst, illustrating excitement when hearing something new in Torah. He explains that Jewish greatness comes not from numbers, but from Torah and excitement for it.",
  "subjects": [
   "Parashat Vayehi",
-  "Sefer Bereshit",
-  "Yaakov Abinu",
-  "Menashe and Ephraim",
-  "Midrash",
-  "Torah as water",
-  "Blessing children",
-  "Chidush in Torah"
+  "Sefer Beresheet",
+  "Yaakov blessing Menashe and Ephraim",
+  "Yosef",
+  "HaMalakh HaGoel",
+  "V'yidgu larov",
+  "Midrash on fish and rainwater",
+  "Torah compared to water",
+  "Excitement for Torah study"
  ],
  "questions": [
-  "Why does the Torah use the word V'yidgu to describe the multiplication of the Jewish people?",
-  "What is the connection between fish and the Jewish people's relationship with Torah?",
-  "How can we ensure that Torah study does not become mundane?",
-  "What is the significance of the blessing Yaakov gave to Menashe and Ephraim?"
+  "Why does Yaakov say V'yidgu instead of V'yirbu when blessing the sons of Yosef?",
+  "How does the Midrash compare the thirst of fish for rain to the Jewish people's thirst for Torah?",
+  "Where does the power and greatness of the Jewish people come from according to Rabbi Tobias?",
+  "What message should parents keep in mind when reciting HaMalakh HaGoel to their children?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "should torah day new life though water every excited people jewish world live midrash multiply never avraham even fish great pasuk saying bless children drink grow land permeates whole word yitzchak yosef avotai falls greatness heard ideas number numbers tora tremendous use yaakov aliyah bed bemaim braha case earth famous fathers find friday god haaretz haelohim hear hope idea infuse inspiration learn love minutes move nation night parashat part perhaps pesukim power put rain shehem single sons taam theyre theyve thirst thoughts throughout time whenever yvarechet achat across ahead angel bad batorah beautiful becomes behem bekelev bekeref beliefs bereshit betzimaon blesses bothered boys brilliance bshem call chadash change chidush choose class compared conquers continue conversation daaf dag demadagim doesn doesnt dont drop drops dvar end ephraim ever everyone excitement excites fantastic first five gedelim getting gidelim gishamim give giving goel grandchildren gularov hagam hagoei hakom halalu hamalach hamalakha hanearim haroei hasharita hashemosh havatam hayom hayomar hayosef hazei hearing hem hes hours impact influence kachem kemat kevan kmi korah lamayim lands larov last learned lechua led lefana levi literally literature lotimi maala major makes maymi means megishamim mehagishamim mehem memchet menashe meodi merova mikablim mikom mil mishula mitparekhim motivate moved mra mundane name namely names nearim nikraim normal numerous ocean otah otim otimikora parallel perek philosophies piece point rabim read ready redeemed rest second seen sefer shehen shehim shekulam shel shelo shemi sheyurede shomim short sixth sky sometimes song speech still strange taamaymi taamu taste tasted tevet thirsty tipa today tona twofold unpacking upon values vayechi vehem verbiage vgidlim vrabbim vshem vtocha vyid vyidgu vyidgularov vyikare walked writes yisrael yivarechet yizhak",
  "words": 1067,
  "language": "English",
- "made": "2026-12-13",
- "by": "groq whisper + gemini-3.1-flash-lite"
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.8-flash"
 }

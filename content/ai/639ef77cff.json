@@ -1,5 +1,6 @@
 {
  "v": 6,
+ "tries": 2,
  "id": "avi-harari:tag:soundcloud,2010:tracks/2441054208",
  "title": "Wearing the Shoes of Someone Who Passed Away",
  "topic": "Halakha",
@@ -7,75 +8,61 @@
   {
    "at": 0,
    "title": "Introduction and Sefer Hasidim",
-   "about": "Questions about using or giving away clothing and shoes of a deceased person and reference to Sefer Hasidim."
-  },
-  {
-   "at": 52,
-   "title": "Sefer Hasidim on Dangerous Sedaka",
-   "about": "Rabbi Uda Hasid's statement about not giving items of danger as Sedaka."
+   "about": "clothing and shoes of a niftar, Rabbi Uda Hasid, Sefer Hasidim"
   },
   {
    "at": 147,
-   "title": "Customs in Baghdad and Remez in Debarim",
-   "about": "Customs cited by the Ben Ish Hai, Hacham Ovadia Yosef, and a textual hint in Debarim noted by Rabbi Chaim Kanievsky."
+   "title": "Practices in Baghdad and Remez in Debarim",
+   "about": "Rabbi Ovadia Samech, Hakham Ovadia Yosef, Rabbi Chaim Kanievsky, Ta Dikra"
   },
   {
-   "at": 260,
-   "title": "Gemara in Masekhet Hullin",
-   "about": "Talmudic passage in Masekhet Hullin 94a concerning leather from an unslaughtered dead animal."
+   "at": 313,
+   "title": "Gemara Hullin and Snake Poison",
+   "about": "Masechet Hullin, leather from dead animals, misleading and danger"
   },
   {
    "at": 412,
-   "title": "Rabbi Moshe Feinstein on Contagious Disease",
-   "about": "Explanation linking the concern to contagious disease and whether sanitizing or timing of wear affects the ruling."
+   "title": "Rabbi Moshe Feinstein and Contagious Disease",
+   "about": "Igrot Moshe, Rabbi Tzvi Pesach Frank, Gesher Ha'ayim, laundering shoes"
   },
   {
-   "at": 569,
-   "title": "Gemara in Masekhet Berachot on Dreams",
-   "about": "Talmudic discussion in Masekhet Berachot 57b regarding dreams of a deceased person taking shoes."
+   "at": 519,
+   "title": "Hakham Ovadia Yosef and Gemara Berachot",
+   "about": "Hazon Ovadia, Masechet Berachot, dreams about shoes, bad omens"
   },
   {
    "at": 669,
-   "title": "Leather Shoes, Slippers, and Giving Sedaka",
-   "about": "Distinctions for non-leather shoes and slippers according to Rabbi Moshe Sternbach and practical guidance on giving items as Sedaka."
+   "title": "Leather Shoes vs Non-Leather Shoes",
+   "about": "Rabbi Moshe Sternbach, slippers, giving clothing to sedaka"
   }
  ],
  "unsupported": [
-  "custom",
-  "halakhic",
-  "textual",
-  "hint",
-  "talmudic",
-  "passages",
-  "offered",
-  "footwear",
-  "customs"
+  "rules",
+  "garments"
  ],
- "claims": [
-  "“Rabbi Moshe Sternbach regarding contagious disease and non-leather footwear” - Rabbi Sternbach is only cited regarding non-leather footwear and slippers, not contagious disease."
- ],
- "summary": "Rabbi Harari examines the custom and halakhic discussions concerning whether one may wear or give away the clothing and shoes of someone who passed away. He reviews sources beginning with Sefer Hasidim, a textual hint in Debarim noted by Rabbi Chaim Kanievsky, and Talmudic passages in Masekhet Hullin and Masekhet Berachot. He also addresses explanations offered by Rabbi Moshe Feinstein, Hacham Ovadia Yosef, and Rabbi Moshe Sternbach regarding contagious disease and non-leather footwear.",
+ "claims": [],
+ "summary": "Rabbi Harari discusses the minhag and rules regarding wearing or giving away the clothing and shoes of a person who passed away. He examines sources from Sefer Hasidim, Masechet Hullin, Masechet Berachot, Hakham Ovadia Yosef, and Rabbi Moshe Feinstein. He explains the different interpretations of danger, leather shoes, and giving these garments to sedaka.",
  "subjects": [
-  "Sefer Hasidim of Rabbi Uda Hasid",
-  "Shoes and clothing of a deceased person",
-  "Remez in Debarim on clothing versus shoes",
-  "Masekhet Hullin 94a on shoes from a dead animal",
-  "Contagious disease explanation of Rabbi Moshe Feinstein",
-  "Rulings of Hacham Ovadia Yosef",
-  "Masekhet Berachot 57b on dreams about shoes",
-  "Leather shoes and slippers in Halakha"
+  "Sefer Hasidim and Rabbi Uda Hasid",
+  "Giving shoes or clothing of a niftar to sedaka",
+  "Hakham Ovadia Yosef on shoes of a deceased person",
+  "Rabbi Chaim Kanievsky and Ta Dikra",
+  "Masechet Hullin on leather from animals that died",
+  "Rabbi Moshe Feinstein in Igrot Moshe",
+  "Masechet Berachot on dreams about shoes of a deceased person",
+  "Rabbi Tzvi Pesach Frank in Gesher Ha'ayim",
+  "Rabbi Moshe Sternbach in Teshuvot VeHanhagot"
  ],
  "questions": [
-  "What is the source in Sefer Hasidim regarding the shoes of a deceased person?",
-  "What textual hint in Debarim does Rabbi Chaim Kanievsky point to regarding clothing and shoes?",
-  "How does a passage in Masekhet Hullin about leather from a dead animal relate to this topic?",
-  "Why does Rabbi Moshe Feinstein suggest that concern over shoes relates to contagious disease?",
-  "Does the custom regarding shoes of a deceased person apply to non-leather footwear or slippers?"
+  "Can a person wear or give away shoes that belonged to a family member who passed away?",
+  "What does Sefer Hasidim say about giving dangerous things to sedaka?",
+  "How do Hakham Ovadia Yosef and Rabbi Moshe Feinstein explain the source of danger regarding shoes of a niftar?",
+  "Does the concern about wearing shoes of a person who passed away apply to non-leather shoes or slippers?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "shoes person clothing away rabbi dont leather passed theres hasidim sefer should wearing animal contagious individual thats youre bad disease regards theyre dangerous give moshe time wear gemara rationale apply came certain dream even feinstein killed logic pasuk practice reason shouldnt words book cant died family make meant mentioned nervous omen others people probably shoe simlotekhem situation whats yosef afterwards alternatively careful cleaned comes connected death explains fear given halakha heard hes home likewise means might misleading niftar ovadia plural poison potential problem question sakana sell set sick siman situations statement still suggestion talks whatsoever writes 12th allowed already amen applicable associated baghdad baruch called century certainly chaim circumstances conversation course dalet danger day dead different dikra double embedded entirely example following forth forward found friend getting gimau great hacham hard interpretation issue jews kanievsky knowing life long longer matter mealechem members met minhag nonetheless opposed owned page papa part passing permitted pesach point poskim purposefully put quite raglecha rashi rav referring remez reminds scrupulous sedaka sense slaughtered slippers sourcing specifically suggest suggested taf taking tell tidings toshibot try turn type tzedakah use vadya whether without wore wouldnt written wrote 13th according achirin adam adherence adhering adonai ahelik alayim alf alluding almost among amru another anyone anyway apparently applies approach appropriate arbaim argue argues around ashkenaz asimandalid asked asking assumption attempted authorities avelut aware baalta bahem baleta balu bamidbar baolech bar based bedavar beireinu believe ben beraita berakhot bezei bnai books breakfast bring brings brought bsakin buy cannot carefully caused chabah check chesedek chet chilakav circumstance class clear comfortable coming concern conclude consensus contrast cut dafsa daphnun deal dedicated depths describes desert destroy devarim didnt difference discussed diseases distinguish diverges doesn dom dust earlier else enashim end endeavoring esh essence etchem everyone expansive explained extend eyes famous father feature feel feet felt forbidden frank future gemaad general generations german germany gesher gifting gimal giving good grandson haayim hachayim hadei hagimal hakadosh halakhot hale halik hamutbet hanati hand haomech hasandal hasid hasideh hazon head held helek hilchot holding hook hospital hulina human igrot ill ilui imparted importantly individuals inherit inheriting instead irrespective isnt ive jewish kabbalah kafav kalif kama kamocha katan kedeh kippur kitanot known kofiod koflamit last lastly latetotam laundered leabedam leani least leechad leodam lhatichot listen loalenu locked look lost love lreakha luck maaseh made mainstay maseche masechet masoret matters may meal mealraglecha meaning member mention metah min minan minhagen mipiash moments mornings move movement mystic mystical mysticism naalechem nagot name nation natural nature need neilat never news next niore nishmat nishmatos nitenu nizharim nobody notify number nundal omer opinion ovadian pass passes peedalit perek period pesachim pevav pieces pious place pointed points poor pose preceded presumption prominent provided putting quote rabbis rabit raglechem rationalize real reality reasoning reasons recorded related rid righteous saif samech sandal sanitize saw secondly sedaqah segment segulan selling settles shana share sheasu shel shelo shemua shi shin sickness significant significantly simon singular small smile snake specific sror started sternbach story stronger suggests table tah take talk talking tavshin therefore theyve though thought times torah tragic trickery tries truth tshelot tzvi uda ulechotram understand unfortunate used vah veahavta veamen vlo vnaalcha voodoo vrasa walking wanted wash wasnt ways weaker weve whatever widely withhold within world worn wrap write wrong yaasea yabi yabia years yikashilu yisrael yom yorede yourself zayin zefer",
  "words": 2592,
  "language": "English",
- "made": "2026-11-20",
- "by": "groq whisper + gemini-3.5-flash"
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.6-flash"
 }
