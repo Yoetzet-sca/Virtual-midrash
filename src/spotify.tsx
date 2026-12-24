@@ -95,7 +95,8 @@ export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teac
     const timer = setTimeout(() => setUnlocked(true), 3000);
     return () => clearTimeout(timer);
   }, [asked, playing]);
-  useEffect(() => { if (playing) setUnlocked(false); }, [playing]);
+  // Once it is playing, the press that asked for it is finished business (so a pause and a quick second play both count).
+  useEffect(() => { if (playing) { setUnlocked(false); setAsked(0); } }, [playing]);
   const length = (dur > 0 ? dur : 0) || c.durationSec;
   // Spotify plays about a minute to anyone not signed in to Spotify in this browser. When what it loaded is that short
   // and the class is longer, say so plainly rather than let the class seem to end early.
@@ -123,7 +124,7 @@ export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teac
       <div className="spot-main">
         <Avatar t={t} size={56} />
         <div className="spot-text"><b>{c.title}</b><small>{t?.name}</small></div>
-        <button className="spot-play" disabled={state !== 'ready'} onClick={toggle} aria-label={(playing ? 'Pause ' : 'Play ') + c.title}>{state === 'wait' || starting ? <span className="spin small" /> : playing ? <IPause size={24} /> : <IPlay size={24} />}</button>
+        <button className="spot-play" disabled={state !== 'ready'} onClick={toggle} aria-label={(playing ? 'Pause ' : 'Play ') + c.title}>{state === 'wait' || starting ? <span className="spin small" /> : playing ? <IPause size={20} /> : <IPlay size={20} />}</button>
       </div>
       <div className="spot-line">
         <button disabled={state !== 'ready'} onClick={() => seek(pos - 15)} aria-label="Back 15 seconds">−15</button>
@@ -135,8 +136,10 @@ export function SpotifyPlayer({ c, t, className = '' }: { c: ClassItem; t?: Teac
       {unlocked && !playing && <p className="spot-note" role="status">Press play once on Spotify’s player below. After that these buttons work.</p>}
       {preview && <Trouble text={`Spotify plays only the first ${Math.round(dur)} seconds here unless you are signed in to Spotify in this browser.`} href={c.link} where="Spotify" />}
       {state === 'failed' && <Trouble text="Spotify’s player is not loading." onRetry={() => setN(n + 1)} href={c.link} where="Spotify" />}
-      {/* Spotify's player: visible, so it is clear where the class comes from, but not pressable unless it has to be. */}
-      <div className={'spot-frame' + (unlocked ? ' open' : '')} aria-hidden={unlocked ? undefined : true}><div ref={holder} /></div>
+      {/* Spotify's player, at full strength: it is what plays. Two play buttons on one card must not be a guess, so a
+          press anywhere on Spotify's player does what our button does. (Our press is passed on because Spotify's links
+          would otherwise open Spotify.) When a browser insists the press land on Spotify itself, it is let through. */}
+      <div className={'spot-frame' + (unlocked ? ' open' : '')} aria-hidden={unlocked ? undefined : true} onClick={unlocked ? undefined : toggle}><div ref={holder} /></div>
       <p className="spot-by muted small">{playing ? 'Playing from Spotify' : 'Available on Spotify'} · <a href={c.link} target="_blank" rel="noreferrer">Open in Spotify</a></p>
     </div>
   );

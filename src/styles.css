@@ -934,3 +934,9 @@ button.panel.live { border: 0; }
 .reader-note .spin { border-color: rgba(11, 37, 64, 0.2); border-top-color: var(--ink); }
 .reader-end { text-align: center; padding: 6px 0 0; }
 @media (min-width: 900px) { .reader { margin: 24px 0; height: calc(100% - 48px); border-radius: 14px; overflow: hidden; } .reader-head { padding: 8px 12px; } }
+
+/* Spotify cards: Spotify's own player is the main thing to press; ours is the quieter second way to do the same. */
+.spot-frame { pointer-events: auto; opacity: 1; cursor: pointer; }
+.spot-frame:not(.open) iframe, .spot-frame:not(.open) > div { pointer-events: none; }
+.spot-play { width: 48px; height: 48px; background: transparent; color: var(--white); border: 2px solid var(--sky); }
+.spot-play:disabled { background: transparent; border-color: var(--navy); color: var(--sky); }
