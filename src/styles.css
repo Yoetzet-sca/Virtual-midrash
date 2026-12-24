@@ -940,3 +940,17 @@ button.panel.live { border: 0; }
 .spot-frame:not(.open) iframe, .spot-frame:not(.open) > div { pointer-events: none; }
 .spot-play { width: 48px; height: 48px; background: transparent; color: var(--white); border: 2px solid var(--sky); }
 .spot-play:disabled { background: transparent; border-color: var(--navy); color: var(--sky); }
+
+/* ---- Tidying from the December review ----------------------------------------------------------------------------- */
+/* On a computer the Privacy link lives in the sidebar on every page, so the in-page copies are for phones only. */
+.d-main .only-phone { display: none; }
+.d-side > .tiny.on { text-decoration: none; color: var(--white); font-weight: 700; }
+/* Give on a computer: the SCA mark is already at the top of the sidebar; and the page does not shift sideways when
+   one tab is long enough to need a scrollbar and the other is not. */
+.d-main .give-logo { display: none; }
+.d-main { scrollbar-gutter: stable; }
+.give-donate { display: flex; flex-direction: column; gap: 10px; }
+.give-donate[hidden] { display: none; }
+.d-main .page.give .field.tight input::placeholder { color: transparent; } /* the label above already says it */
+.d-menu a { white-space: nowrap; }
+.reader-btn.text { width: auto; padding: 0 10px; font-size: 13px; white-space: nowrap; }

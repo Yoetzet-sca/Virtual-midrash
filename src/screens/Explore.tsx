@@ -166,7 +166,7 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
           <div className="chips scroll bleed">{places.map((pl) => <button key={pl} className={'chip' + (pl === place ? ' on' : '')} aria-pressed={pl === place} onClick={() => setPlace(pl)}>{pl}</button>)}</div>
           <div className={'people' + (teachers.length <= 4 ? ' one' : '')}>{teachers.map((t) => <a key={t.id} className="person" href={'#/teacher/' + t.id}><Avatar t={t} /><span>{t.name}</span></a>)}</div>
 
-          <a className="panel live" href="#/resources"><span><strong>Community resources</strong><span className="muted small">{resourceLine(data)}</span></span><span aria-hidden="true">›</span></a>
+          <a className="panel live" href="#/resources"><span><strong>Community Resources</strong><span className="muted small">{resourceLine(data)}</span></span><span aria-hidden="true">›</span></a>
 
           {!filtering && newest}
         </>

@@ -29,6 +29,7 @@ function GiveLivelyForm({ url }: { url: string }) {
   );
 }
 
+const GIVE_LOGO_H = 243; // the logo file is 900 by 365: saying so up front keeps the page from jumping when it loads
 const DAYS: Record<string, string> = { Sun: 'Sundays', Mon: 'Mondays', Tue: 'Tuesdays', Wed: 'Wednesdays', Thu: 'Thursdays', Fri: 'Fridays', Sat: 'Saturdays' };
 
 // `place` is what follows #/give/ in the address: "pledge" opens the Pledge tab.
@@ -36,6 +37,8 @@ const DAYS: Record<string, string> = { Sun: 'Sundays', Mon: 'Mondays', Tue: 'Tue
 // not paid for by the SCA, so sponsoring one is not ours to offer.)
 export function Give({ data, place = '' }: { data: AppData; place?: string }) {
   const [kind, setKind] = useState<'donate' | 'pledge'>(place.split('/')[0] === 'pledge' ? 'pledge' : 'donate');
+  const [seenDonate, setSeenDonate] = useState(kind === 'donate');
+  useEffect(() => { if (kind === 'donate') setSeenDonate(true); }, [kind]);
   const [amount, setAmount] = useState('');
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
@@ -70,17 +73,19 @@ export function Give({ data, place = '' }: { data: AppData; place?: string }) {
 
   return (
     <div className="page give" ref={top}>
-      <img className="give-logo" src="./brand/sca-primary-white.png" alt="Sephardic Community Alliance" />
+      <img className="give-logo" src="./brand/sca-primary-white.png" alt="Sephardic Community Alliance" width={600} height={GIVE_LOGO_H} />
       <div><h1 className="big">Keep the Torah flowing</h1><p className="muted">Your gift supports the SCA and keeps Kol SCA free for the whole community.</p></div>
       <div className="seg">
         <button className={kind === 'donate' ? 'on' : ''} aria-pressed={kind === 'donate'} onClick={() => pick('donate')}>Donate</button>
         <button className={kind === 'pledge' ? 'on' : ''} aria-pressed={kind === 'pledge'} onClick={() => pick('pledge')}>Pledge</button>
       </div>
 
-      {kind === 'donate' && <><GiveLivelyForm url={data.links.giveLively} /><p className="muted small center">Card, Apple Pay or Google Pay · Tax receipt by email</p></>}
+      {/* The donation form stays on the page while Pledge is showing (only hidden), so coming back to Donate does not
+          load it again from nothing. It is first put there when Donate is first opened. */}
+      {seenDonate && <div hidden={kind !== 'donate'} className="give-donate"><GiveLivelyForm url={data.links.giveLively} /><p className="muted small center">Card, Apple Pay or Google Pay · Tax receipt by email</p></div>}
 
       {kind === 'pledge' && <>
-        <div className="field"><label htmlFor="g-amount">Pledge amount <span className="muted">· pay later</span></label>
+        <div className="field"><label htmlFor="g-amount">Pledge amount</label>
           <div className="money"><span>$</span><input id="g-amount" inputMode="decimal" value={amount} onChange={(e) => setAmount(e.target.value.replace(/[^\d.,]/g, ''))} placeholder="0" /></div>
         </div>
         <div className="field tight"><label htmlFor="g-name">Your name</label><input id="g-name" placeholder="Your name" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} /></div>
@@ -89,7 +94,7 @@ export function Give({ data, place = '' }: { data: AppData; place?: string }) {
         <a className={'btn wide' + (hasContact && amount.trim() ? '' : ' off')} aria-disabled={!(hasContact && amount.trim())} href={hasContact && amount.trim() ? pledgeMail : undefined}>Prepare pledge email</a>
         <p className="muted small center">{hasContact ? 'Opens an email to the SCA office with these details. Press send, and the office will contact you to arrange payment.' : 'Pledge now and pay later. Add your name, phone and email so the SCA office can reach you.'}</p>
       </>}
-      <p className="muted small center"><a href="#/privacy">Privacy &amp; terms</a></p>
+      <p className="muted small center only-phone"><a href="#/privacy">Privacy &amp; terms</a></p>
     </div>
   );
 }

@@ -36,7 +36,7 @@ export function Library({ data }: { data: AppData }) {
     <div className="page">
       <div className="head"><div><h1>My Classes</h1><p className="muted">Kept on this device</p></div><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
       {prefs.following.length > 0 && <Section title="NEW FROM TEACHERS YOU FOLLOW" list={fresh} empty="Nothing new since you last looked. New classes from teachers you follow will show here." />}
-      <Section title="CONTINUE LISTENING" list={inProgress} empty="Classes you start and don’t finish will wait for you here." note={(c) => `You’re ${clock(prefs.positions[c.id][0])} in`} remove={forget} />
+      <Section title="CONTINUE LISTENING" list={inProgress} empty="Classes you start and don’t finish will wait for you here." note={(c) => `Continue · ${clock(prefs.positions[c.id][0])}`} remove={forget} />
       <Section title="SAVED" list={saved} empty="Press Save (the bookmark) on a class to keep it here." remove={(c) => setPrefs({ saved: prefs.saved.filter((x) => x !== c.id) })} />
       {heard.length > 0 && <Section title={`HEARD · ${Object.keys(prefs.heard || {}).length}`} list={heard} empty="" remove={(c) => markHeard(c.id, false)} />}
       <Section title="LIKED" list={liked} empty="Classes you like show up here." remove={(c) => setPrefs({ liked: prefs.liked.filter((x) => x !== c.id) })} />
@@ -65,7 +65,7 @@ export function Library({ data }: { data: AppData }) {
         ? <div className="notice"><p>Reset everything on this device? This clears your topics, follows, hidden teachers, likes, saved classes and your place in each class. It can’t be undone.</p>
             <div className="two" style={{ marginTop: 10 }}><button className="btn small" onClick={() => { setPrefs({ topics: [], following: [], hidden: [], liked: [], saved: [], positions: {}, learned: {}, onboarded: false }); setAsk(false); }}>Yes, reset</button><button className="btn small ghost" onClick={() => setAsk(false)}>Cancel</button></div></div>
         : <button className="textlink" onClick={() => setAsk(true)}>Reset everything</button>}
-      <p className="muted small" style={{ marginTop: 18 }}><a href="#/privacy">Privacy &amp; terms</a></p>
+      <p className="muted small only-phone" style={{ marginTop: 18 }}><a href="#/privacy">Privacy &amp; terms</a></p>
       <Version />
     </div>
   );

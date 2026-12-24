@@ -146,7 +146,7 @@ export function Week({ data, place = '', pickTopic }: { data: AppData; place?: s
           <span><span className="label light">LIVE CLASSES</span><b>Scheduled classes</b><span className="muted small">{live.length} in the next seven days · next: {live[0].d.key === today ? 'today' : live[0].d.name} {live[0].w.time}, {live[0].w.title}</span></span><IChevron />
         </a>
       )}
-      <div className="label">NEW THIS WEEK{total ? ' · ' + total.toLocaleString() + (total === 1 ? ' CLASS' : ' CLASSES') : ''}</div>
+      <div className="label">NEW CLASSES{total ? ' · ' + total.toLocaleString() : ''}</div>
       {total === 0 && <p className="muted">Nothing new in the last seven days. <a href="#/">See the newest classes</a>.</p>}
       {week.map((g) => {
         const all = open.includes(g.key), shown = all ? g.list : g.list.slice(0, 3);
@@ -165,7 +165,7 @@ export function Week({ data, place = '', pickTopic }: { data: AppData; place?: s
         </a>
       )}
       {data.erub.length > 0 && <ErubCard erub={data.erub} />}
-      <a className="panel live" href="#/resources"><span><strong>Community resources</strong><span className="muted small">{resourceLine(data)}</span></span><span aria-hidden="true">›</span></a>
+      <a className="panel live" href="#/resources"><span><strong>Community Resources</strong><span className="muted small">{resourceLine(data)}</span></span><span aria-hidden="true">›</span></a>
       {data.links.newsletter && (
         <a className="panel live blue" href={data.links.newsletter} target="_blank" rel="noreferrer">
           <span><span className="label light">EVERY FRIDAY</span><b>Read this week’s newsletter</b></span><IChevron />

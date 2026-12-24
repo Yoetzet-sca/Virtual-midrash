@@ -33,7 +33,7 @@ export function Privacy({ data }: { data: AppData }) {
       <h2 className="sub">AI summaries</h2>
       <p>Some classes show a short description marked “AI summary”, and can be found by asking a question. These are produced by software from the public recording: the recording is transcribed and summarized using services from DeepInfra and Google. Nothing about you is involved. A summary is a guide to what a class covers. It can contain mistakes, it is not the teacher’s own wording, and it is not a halakhic ruling. For the teaching itself, listen to the class.</p>
 
-      <h2 className="sub">Community resources</h2>
+      <h2 className="sub">Community Resources</h2>
       <p>The people and organizations listed under Resources are listed by the SCA with contact details meant to be shared with the community. To be added, changed or removed, write to <a href={'mailto:' + email}>{email}</a>.</p>
 
       <h2 className="sub">Terms of use</h2>

@@ -11,7 +11,8 @@ export function minutes(sec: number) {
 }
 // How long a class is, for a label. Under a quarter of an hour the exact time is given (4:33 and not 5 min), so a
 // class listed as under five minutes visibly is; longer ones round to minutes.
-export const lengthOf = (sec: number) => (!sec ? '' : sec < 900 ? clock(sec) : minutes(sec));
+// One way of saying how long a class is, everywhere: "11 min", "1 hr 5 min". (Short ones used to read 10:40 beside "46 min".)
+export const lengthOf = (sec: number) => (!sec ? '' : minutes(sec));
 export const clock = (sec: number) => {
   const s = Math.max(0, Math.floor(sec || 0));
   const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), r = s % 60;

@@ -76,6 +76,7 @@ export function DocReader() {
   const [state, setState] = useState<'wait' | 'ready' | 'failed'>('wait');
   const [zoom, setZoom] = useState(0);
   const [n, setN] = useState(0);
+  const [copied, setCopied] = useState(false);
   const close = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     setPdf(null); setState('wait'); setZoom(0);
@@ -96,7 +97,11 @@ export function DocReader() {
   }, [d, n]);
   if (!d) return null;
   const full = new URL(d.file, location.href).href;
-  const share = async () => { try { await navigator.share({ title: d.title, text: [d.title, d.by].filter(Boolean).join(' — '), url: full }); } catch { /* closed without sharing */ } };
+  // Phones have their own share sheet. A computer's browser usually has none, so there the link is copied.
+  const share = async () => {
+    if (typeof navigator.share === 'function') { try { await navigator.share({ title: d.title, text: [d.title, d.by].filter(Boolean).join(' — '), url: full }); } catch { /* closed without sharing */ } return; }
+    try { await navigator.clipboard.writeText(full); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { window.open('https://wa.me/?text=' + encodeURIComponent(`${d.title}\n${full}`), '_blank', 'noopener'); }
+  };
   return (
     <div className="reader-back" onClick={shut}>
       <div className="reader" role="dialog" aria-modal="true" aria-label={d.title} onClick={(e) => e.stopPropagation()}>
@@ -104,7 +109,7 @@ export function DocReader() {
           <button ref={close} className="reader-btn" onClick={shut} aria-label="Close and go back"><IX size={22} /></button>
           <span className="reader-title"><b>{d.title}</b>{d.by && <small>{d.by}{pdf ? ` · ${pdf.numPages} ${pdf.numPages === 1 ? 'page' : 'pages'}` : ''}</small>}</span>
           {state === 'ready' && <button className="reader-btn text" onClick={() => setZoom((z) => (z + 1) % ZOOMS.length)} aria-label={zoom === ZOOMS.length - 1 ? 'Back to normal size' : 'Make the page larger'}>{zoom === ZOOMS.length - 1 ? 'A−' : 'A+'}</button>}
-          {typeof navigator.share === 'function' && <button className="reader-btn" onClick={share} aria-label="Share this piece"><IShare size={20} /></button>}
+          <button className={'reader-btn' + (copied ? ' text' : '')} onClick={share} aria-label="Share this piece">{copied ? <span role="status">Link copied ✓</span> : <IShare size={20} />}</button>
         </header>
         <div className="reader-pages">
           {state === 'wait' && <div className="reader-note" role="status"><span className="spin" aria-hidden="true" /><p>Opening “{d.title}”…</p></div>}

@@ -52,7 +52,7 @@ export function Sidebar({ data, tab }: { data: AppData; tab: string }) {
       </>}
       <span className="grow" />
       {erubUp.length > 0 && <a className="erub-pill d-erub" href="#/week"><span className="dot good" />ERUB {erubUp.length === data.erub.length ? 'UP' : erubUp[0].short.toUpperCase() + ' UP'}</a>}
-      <a className="muted tiny" href="#/privacy">Privacy</a>
+      <a className={'muted tiny' + (tab === 'privacy' ? ' on' : '')} href="#/privacy" aria-current={tab === 'privacy' ? 'page' : undefined}>Privacy &amp; terms</a>
     </aside>
   );
 }
@@ -265,7 +265,7 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
         <h1 className="sr-only">Kol SCA: Torah classes from the Sephardic Community Alliance</h1>
         <form className="d-search" role="search" onSubmit={(e) => { e.preventDefault(); const q = typed.trim(); setTopic(q ? 'q:' + q : 'For You'); }}>
           <ISearch size={20} />
-          <input ref={box} value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search classes, teachers, topics…" aria-label="Search classes" />
+          <input ref={box} value={typed} onChange={(e) => setTyped(e.target.value)} placeholder="Search or ask a question" aria-label="Search classes" />
           {typed && <button type="button" className="textlink" onClick={() => { setTyped(''); if (searching) setTopic('For You'); }}>Clear</button>}
         </form>
         <Scroller className="d-stories">{people.map(({ t, fresh }) => <a key={t.id} href={'#/teacher/' + t.id} className={fresh ? 'fresh' : ''} aria-label={t.name + (fresh ? ', posted recently' : '')}><span className="d-ring"><Avatar t={t} size={66} /></span><span>{t.name.replace(/^(Rabbi Dr\.|Rabbi|Mrs\.|Mr\.|Ms\.|Dr\.) /, '')}</span></a>)}</Scroller>
@@ -295,14 +295,14 @@ export function DesktopHome({ data, topic, setTopic, openClass = '' }: { data: A
       </div>
       <aside className="d-rail">
         {going.length > 0 && <section>
-          <h2 className="d-rail-h">Pick up where you left off</h2>
-          {going.map((c) => <a key={c.id} className="d-rail-row" href={'#/class/' + encodeURIComponent(c.id)}><Avatar t={teacher(c.teacherId)} size={40} /><span><b>{c.title}</b><small>{teacher(c.teacherId)?.name} · at {clock(prefs.positions[c.id][0])}</small></span></a>)}
+          <h2 className="d-rail-h">Continue listening</h2>
+          {going.map((c) => <a key={c.id} className="d-rail-row" href={'#/class/' + encodeURIComponent(c.id)}><Avatar t={teacher(c.teacherId)} size={40} /><span><b>{c.title}</b><small>{teacher(c.teacherId)?.name} · Continue · {clock(prefs.positions[c.id][0])}</small></span></a>)}
         </section>}
         {suggested.length > 0 && <section>
           <div className="d-rail-h spread"><h2>Teachers to follow</h2><a href="#/explore">See all</a></div>
           {suggested.map(({ t }) => <div key={t.id} className="d-rail-row"><a href={'#/teacher/' + t.id} tabIndex={-1} aria-hidden="true"><Avatar t={t} size={40} /></a><a href={'#/teacher/' + t.id}><b>{t.name}</b><small>{t.title ? t.title.split(' · ')[0] : 'Posted recently'}</small></a><button className="d-post-follow" onClick={() => setPrefs({ following: toggleIn(prefs.following, t.id) })}>Follow</button></div>)}
         </section>}
-        <p className="muted tiny">Kol SCA · Sephardic Community Alliance · <a href="#/give">Give</a> · <a href="#/privacy">Privacy</a></p>
+        <p className="muted tiny">Kol SCA · Sephardic Community Alliance</p>
       </aside>
     </div>
   );
@@ -360,13 +360,13 @@ export function ClassPanel({ data, id, onClose }: { data: AppData; id: string; o
             <button className={'follow' + (following ? ' on' : '')} aria-pressed={following} onClick={() => setPrefs({ following: toggleIn(prefs.following, c.teacherId) })}>{following ? 'Following' : '+ Follow'}</button>
           </div>
           <div className="d-acts">
-            {c.kind === 'audio' && !c.spotify && <button className="btn" onClick={() => p.toggle(c)}>{mine && p.playing ? <><IPause size={18} /> Pause</> : <><IPlay size={18} /> {moment && !mine ? `Play from ${clock(moment)}` : prefs.positions[c.id] && !mine ? 'Continue' : 'Play'}</>}</button>}
+            {c.kind === 'audio' && !c.spotify && <button className="btn" onClick={() => p.toggle(c)}>{mine && p.playing ? <><IPause size={18} /> Pause</> : <><IPlay size={18} /> {moment && !mine ? `Play from ${clock(moment)}` : prefs.positions[c.id] && !mine ? `Continue · ${clock(prefs.positions[c.id][0])}` : 'Play'}</>}</button>}
             {/* Opened from a link to a moment, by someone who had already listened further: their own place is one tap away. */}
             {c.kind === 'audio' && !c.spotify && moment > 0 && !mine && own > moment + 5 && <button className="textlink d-own" onClick={() => p.play(c, own)}>or resume at {clock(own)}</button>}
             <button className={'d-act' + (liked ? ' hot' : '')} aria-pressed={liked} onClick={() => { if (!liked) learn(['t:' + c.teacherId, c.topic && 'k:' + c.topic], 3); setPrefs({ liked: toggleIn(prefs.liked, c.id) }); }}><IHeart size={20} fill={liked ? 'currentColor' : 'none'} />{liked ? 'Liked' : 'Like'} on Kol SCA</button>
             <button className="d-act" aria-pressed={saved} title="Find it later under My Classes" onClick={() => setPrefs({ saved: toggleIn(prefs.saved, c.id) })}><ISave size={20} fill={saved ? 'currentColor' : 'none'} />{saved ? 'Saved' : 'Save'} to Kol SCA</button>
             <button className="d-act" onClick={() => openShare(c)}><IShare size={20} />{note || 'Share class'}</button>
-            <button className={'d-act' + (heard ? ' done' : '')} aria-pressed={heard} onClick={() => markHeard(c.id, !heard)}>{heard ? `✓ ${word[0].toUpperCase() + word.slice(1)} · clear` : `Mark as ${word}`}</button>
+            <button className={'d-act' + (heard ? ' done' : '')} aria-pressed={heard} onClick={() => markHeard(c.id, !heard)}>{heard ? `✓ ${word[0].toUpperCase() + word.slice(1)} · clear` : `✓ Mark as ${word}`}</button>
             {(c.instagram || c.spotify || isTube) && <a className="d-act" href={isTube ? tubeLink(c.youtubeId!) : c.link} target="_blank" rel="noreferrer">Open in {c.spotify ? 'Spotify' : c.instagram ? 'Instagram' : 'YouTube'}</a>}
           </div>
           {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
