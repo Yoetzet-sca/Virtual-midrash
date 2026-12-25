@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:733b76a2-5a85-4961-b1d1-5f5518e3e417",
+ "title": "Unpacking Midrash Perashat Behar Behukotai Episode 1 - Counting Towards What?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Shemitah and Yovel in Parashat Behar",
+   "about": "Shemitah, Yovel, cycles of seven years, Vayikra"
+  },
+  {
+   "at": 47,
+   "title": "A Midrash on Counting the Years",
+   "about": "Midrash, counting Shemitah years, Omer, individual counting"
+  },
+  {
+   "at": 145,
+   "title": "The Bet Din Counting the Cycles",
+   "about": "Bet Din, Ra'avad, Rosh, keeping track of Yovel"
+  },
+  {
+   "at": 200,
+   "title": "Counting and Living in the Present",
+   "about": "always counting, enjoying the present, Shabuot, Matan Torah"
+  }
+ ],
+ "unsupported": [
+  "omer",
+  "encourages",
+  "listeners",
+  "instead"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Behar regarding who counts the cycles of Shemitah toward the Yovel year. He explains that the Bet Din counts the years on behalf of the people, just as individuals count the days of the Omer. He then encourages listeners to live in the present moment instead of always looking ahead to the next thing.",
+ "subjects": [
+  "Parashat Behar",
+  "Shemitah and Yovel",
+  "Counting the Omer",
+  "Bet Din",
+  "The Ra'avad and the Rosh",
+  "Living in the present",
+  "Shabuot and Matan Torah"
+ ],
+ "questions": [
+  "Does each individual person have to count the years of Shemitah towards Yovel?",
+  "Who counts the seven-year cycles towards the Yovel year?",
+  "How did the Bet Din keep track of the cycles of Shemitah?",
+  "What lesson does the teacher draw about living in the present moment?"
+ ],
+ "quality": "good",
+ "terms": "towards counting seven year count moment next years midrash cycles days enjoy every forget new person counts day happening pasuk present saying seems shavuot shemitah thank torah vacation always beginning bet bible break cycle din ever everybody fact great highlight holiday hope important individual keep leave leaving lecha life live make meaning months nominated often parashah ravad should significant thats times track week weeks whats yovel yovil 21st 49th 50th 7th accordingly actual ahead already another anticipating asks bchukotay begin beha behalf behar body buy car concept concepts course culminate discusses dont double earth embrace end engage enjoying entering everyone fantastic feasible firat first fleeting focuses forward gone ground haomed highlighting house idea individuals iphone iyar kinds land last laws learn learned lives living looking manageable matan may mitzvot never omar omed omen ovel parashat parashiyot people piece reavad relies responsible rest rosh sefirah shavua sifr six soil spent step stop summer surrounding take tamul taoramit tells thanksgiving theres time today tomorrow touch tov true try vaikra whatever whether wonder wrong wrote yavil yovell",
+ "words": 837,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

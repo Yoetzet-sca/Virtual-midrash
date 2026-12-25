@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5kQRd1VfI7nA4XDK5Pm2f7",
+ "title": "4:22- The Trial After the Vedict",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Warnings of Judgment and the Next World",
+   "about": "final stop, judgment, Hafetz Hayim, Kelalot in Behukotai and Ki Tabo"
+  },
+  {
+   "at": 94,
+   "title": "Reckoning Based on Personal Levels",
+   "about": "hakol lefi haheshbon, rabbi and cab driver story, hesed, percentages"
+  },
+  {
+   "at": 378,
+   "title": "Rewarding the Struggle and Small Wins",
+   "about": "battling temptation, process vs result, momentum, phone-free zone"
+  },
+  {
+   "at": 613,
+   "title": "The Trial After the Verdict",
+   "about": "din veheshbon, Vilna Gaon, mida keneged mida, mercy and forgiveness"
+  }
+ ],
+ "unsupported": [
+  "statement",
+  "four",
+  "twenty",
+  "effort",
+  "rather",
+  "spiritual",
+  "shares",
+  "insight",
+  "reflects"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains the statement from chapter four, Mishna twenty-two that all is according to the reckoning. He discusses how Hashem judges personal effort and struggle rather than only the final result, and how small wins create momentum in spiritual life. He also shares the Vilna Gaon's insight on having a second trial after the verdict that reflects how a person treats others with forgiveness and mercy.",
+ "subjects": [
+  "Mishna chapter 4 Mishna 22",
+  "Hakol lefi haheshbon",
+  "Din veHeshbon",
+  "The Hafetz Hayim on Kelalot",
+  "The Vilna Gaon on judgment",
+  "Parashat Behukotai and Ki Tabo",
+  "Personal effort and struggles",
+  "Mida keneged mida",
+  "Mercy and forgiveness"
+ ],
+ "questions": [
+  "What does the Mishna mean when it says that all is according to the reckoning?",
+  "Why does the Mishna mention judgment before accounting in the phrase Din veHeshbon?",
+  "Does a person receive reward for struggling against temptation even if they fail at the end?",
+  "How does the way someone forgives others affect their judgment in Shamaim?"
+ ],
+ "quality": "good",
+ "terms": "guy giving mishnah person thank hes dont hashem people rabbi thats theres another trial doesnt give minutes never remember should theyre cab driver easy even first guilty hakol judge life means phone sometimes treat verdict world youre always better everyone eyes good gotta idea judged momentum next still usually whats accounting away battle birthday bowl come comes end ended exact fail failed final forget guys heavens however ill kelalot laughter lefi level line naturally nothing reckoning second shabbat shul small someone sudden trying vip waiting warning win youve able according against aliyah alone angels baruch based believe cant chapter cheshbon deen die dien din dinner doctor failing fight five foolish friday gets goes golem hakadosh hard hashems holding hours inform israeli judging knows make marriage mercy midah night online pass passed patient pay put reward rewarded shamaim shamayim stand straight struggling toll torah understand vilna whos wifes works worry wrong account accountant accounts acted addicted addiction advantage affect afraid alive already amen angel back bad barabbah battling bechukotai betweens bkhashbon bon bonn book born bread bribed bridge build calculate calculates called came capable cast chafetz chaim chance chesed clearly coming commandments compared completion confronted connect connects conscience considered convincing course cravings create crushing cuts deal deed deeper definition depressed didnt different double drove earlier earth else entire eventually everybody excuse explain extend famous favoritism fear feels fighter fighting find fine finish folk foot forgive forgiveness forgiving found free front full gave gest getting god guards hachesbon haheshbon hako hakolefiah happens hero heshbonh heshvon hishbon hitting hopefully human husbands ifiyah ignore ignores important income iniquity interact ishbon joke judgment kavor keep khashbon kheshbon kidding kitabo knegen laws leave lefiach less levels lfiah listen look losing loves making masechet mechanical merciful michael mind missionary money morning mother moti name opposite order passes patiently personal please poof powerful process punch question rabbis rabotai reality recorded regular repaid result results saying scare seder shalim shema shermin side sign simple sin singing sitting sleep slighted smart sobering speech spoke standing start started starting stay step stop struggle succumbing sure table tai taken takes talking team temptation tempted ten tennis test themselves thinks though three time today try used valuable vcheshbon vedat vichyis wall warned warnings wasnt watch weg weigh whatever whole winning wins words worlds wrapping write yisrael yourself zone",
+ "words": 2039,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

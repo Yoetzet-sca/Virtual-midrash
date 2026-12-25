@@ -1,0 +1,90 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:1dd7b4e3-ab92-4274-a264-2ac272e3f196",
+ "title": "Unpacking Midrash Perashat Beha’alotekha Episode 3 - Don’t Look",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Remembering the Food of Egypt",
+   "about": "Bene Yisrael complaining about Egyptian food"
+  },
+  {
+   "at": 49,
+   "title": "The Midrash on the Five Foods",
+   "about": "Rabbi Shimon questioning the taste of the man"
+  },
+  {
+   "at": 99,
+   "title": "The Parable of the King and the Mentor",
+   "about": "king hiring a teacher to monitor his son's diet"
+  },
+  {
+   "at": 206,
+   "title": "Taste Versus Physical Appearance",
+   "about": "the man tasting like food but not looking like it"
+  },
+  {
+   "at": 315,
+   "title": "Engaging the World with Our Eyes",
+   "about": "how sight leads people to judge things as subpar"
+  },
+  {
+   "at": 412,
+   "title": "The Lesson of the Spies and Sensory Perception",
+   "about": "Parashat Shelah, the spies, and relying on all senses"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "bene",
+  "nature",
+  "parable",
+  "showing",
+  "visually",
+  "specific",
+  "draws",
+  "broader",
+  "danger",
+  "relying",
+  "solely",
+  "sight",
+  "connecting",
+  "attitude",
+  "shelah",
+  "versus",
+  "physical",
+  "appearance",
+  "sensory",
+  "perception"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a Midrash on Parashat Behaalotekha concerning the complaints of Bene Yisrael about the foods they ate in Egypt and the nature of the man. He explains the parable of the king and his son's mentor, showing that the man could taste like any food but did not visually look like the five specific items. He draws a broader lesson on the danger of relying solely on sight, connecting their attitude to the spies in Parashat Shelah.",
+ "subjects": [
+  "Parashat Behaalotekha",
+  "complaints of Bene Yisrael",
+  "the man",
+  "Rabbi Shimon",
+  "five foods from Egypt",
+  "parable of the king and the mentor",
+  "engaging the world through sight",
+  "the spies",
+  "Parashat Shelah",
+  "Lo taturu ahare lebabkhem ve'ahare enekhem"
+ ],
+ "questions": [
+  "Why did Bene Yisrael complain about the foods of Egypt if the man could taste like anything?",
+  "Why did the man not take on the visual appearance of the five foods mentioned in Egypt?",
+  "What lesson does the Midrash's parable of the king and the mentor teach?",
+  "How does our reliance on sight distort our judgment of what we experience?",
+  "How does the complaint about the food in the desert connect to the spies in Parashat Shelah?"
+ ],
+ "quality": "good",
+ "terms": "look taste wanted items midrash man five world milkshake cant even eyes doesnt engage exactly remember asks based complaining dont eat egypt onions thats couldnt cucumber day except fact healthy item jewish parashat people pizza point steak though wouldnt able amount bad better cannot chem come compared continue ela food getting happened hope however make must past provide rabbi rabbis saying senses shimon spies subpar sure tasted teacher therefore theyre turn wants 15th achare afford ahead alef allowing almost answer anticipated around asar asher astray ate attention automatically becomes beenehem behaalotichah benor bitzalim bnai bodei bore bottom chachamin chatsir child chinam chutz close comfort complains conversation count cucumbers dad dbab delete desire didnt difference domeh drink eats else end ene engaging enough everyone exact expectations famous find fish fondly foods form found free garlic good great hadaga halalu haminim happen hayu hes highlight highlights hires honey idea illness including incredible inevitably intrinsically itself junk king kishoim learn lech led leeks lemadavar less line listen listening literally lme long looked looking looks lord makes mar mashal meal meaning melons mentor message met minds missed missing mitsrayim mitzrayim moment moshe next nike nochal olam otherwise parasha pasuk pasuke paying pedagog periker peshat pests plague possibly powerful prelude presented problem qualitatively question read reason rest roim sense serve shalom shape shem shilach should shumim sitting sivan sneakers son speak strict support supposed take taturu tells thank theres time today together told trying ulam understanding unpacking vadam vassar vatichim veachare vechamisha virtue wafer wasnt watch ways whatever whats whether whole winded yisrael youll youre zacharinu",
+ "words": 1229,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

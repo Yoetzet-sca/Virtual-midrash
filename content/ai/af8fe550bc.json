@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:276e4f72-d2c2-4005-9be1-cfb532eabe8e",
+ "title": "Unpacking Midrash Aharei Mot Kedoshim Episode 5 - To Be Holy Part 3",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ingredients of Holiness",
+   "about": "Kedoshim Tiheyu and the definition of holiness"
+  },
+  {
+   "at": 46,
+   "title": "Gossip and Standing on Another's Blood",
+   "about": "Pasuk juxtaposition of rehilut and dam re'echa"
+  },
+  {
+   "at": 95,
+   "title": "The Midrash on Revealing Secrets",
+   "about": "Kisui hasod and the gravity of breaking confidence"
+  },
+  {
+   "at": 146,
+   "title": "Loyalty, Trust, and Building Relationships",
+   "about": "Resisting gossip and honoring confidential trust"
+  },
+  {
+   "at": 273,
+   "title": "Human Relationships and Connecting with Hashem",
+   "about": "Holiness through integrity and building relationships"
+  }
+ ],
+ "unsupported": [
+  "prohibition",
+  "idly",
+  "breaking",
+  "treated",
+  "akin",
+  "underscoring",
+  "critical",
+  "importance",
+  "cultivating",
+  "essential",
+  "connecting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the Torah's definition of holiness through a Midrash on Parashat Kedoshim regarding the prohibition against spreading gossip and standing idly by another's blood. He explains how breaking confidence and revealing secrets is treated as a grave sin akin to bloodshed, underscoring the critical importance of loyalty and trust. He concludes that cultivating integrity and trust in relationships with other people is an essential ingredient for being holy and connecting with Hashem.",
+ "subjects": [
+  "Parashat Kedoshim",
+  "Kedoshim Tiheyu",
+  "Prohibition of spreading gossip",
+  "Lo Taamod Al Dam Reecha",
+  "Midrash on Parashat Kedoshim",
+  "Kisui Hasod",
+  "Loyalty and trust",
+  "Ingredients of holiness"
+ ],
+ "questions": [
+  "Why does the Torah juxtapose the prohibition of gossip with the command not to stand by your neighbor's blood?",
+  "How does the Midrash explain the severity of revealing someone's secret?",
+  "What role do loyalty and confidentiality play in achieving holiness?",
+  "How does maintaining trust in human relationships connect to one's relationship with Hashem?"
+ ],
+ "quality": "good",
+ "terms": "gossip people friend holiness blood midrash pasuk person stand information loyalty put relationships spread tell trust another ingredient kedoshim make mission somebody someone statement though together truth build building built cant concept concepts dont even friends gets good grave hear heard ingredients integrity jewish juxtaposed means relationship secrets shabbat should standing take today true 11th acharei action adam adds ahead amongst anybody anyone ask asks baamecha baruch bearer began business causes certainly clearly confidence confidential conversation couple crime danger day days death deaths definition didnt difficult discussing ela elech else etez everyone exactly find first gadol getting great hakadosh hashem hasod help holds holy hope human important interesting itself iyad jew juice justice kadosh keep kisui kmem lashes last lends listening literally live look makes making might mix mod moment murdered need negative number oppose opposition parashat parashiyot pazook phrase powerful precedence rachil reads reason reecha result reveals revered righteousness saying secret shalom sheneyman show sin situation spotlight spreading spreads suffer sure surround taamot takes talked talking tehiyu tells thats therefore torah trample tremendously trying understanding unpacking upon violates violation wait watching weekend whos wonderful wrap writer",
+ "words": 733,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

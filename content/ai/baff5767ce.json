@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2393658363",
+ "title": "Haazinu Rashi 1",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sky and Earth as Witnesses",
+   "about": "Moshe Rabbeinu, Rashi, Brit, eternal witnesses, Shema"
+  },
+  {
+   "at": 157,
+   "title": "Torah Compared to Rain and Dew",
+   "about": "Matar, tal, seirim, revivim, desheh, esev, Torah giving life"
+  },
+  {
+   "at": 420,
+   "title": "Responding to Hashem's Name",
+   "about": "Ki Shem Hashem ekra, Masekhet Ta'anit, Kohanim, Kippur"
+  },
+  {
+   "at": 510,
+   "title": "Hashem's Actions and Din Emet",
+   "about": "Hatsur tamim paolo, din, reward in Olam Haba, Saddikim"
+  },
+  {
+   "at": 660,
+   "title": "Am Naval Velo Hakham",
+   "about": "Ikkesh uptaltol, Hashem as Father and Master, Kohanim and Melachim"
+  }
+ ],
+ "unsupported": [
+  "foolishness",
+  "turning",
+  "compared"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer begins Parashat Hazinu by explaining Rashi on the first section of Perek 32. He discusses why Moshe Rabbeinu chooses the sky and the earth as eternal witnesses to the Brit, and how the Torah brings life like rain and dew. He also addresses responding when Hashem's Name is called, Hashem's fair judgment, and the foolishness of turning away from the Father who established the nation.",
+ "subjects": [
+  "Parashat Hazinu",
+  "Moshe Rabbeinu",
+  "Witnesses to the Brit",
+  "Torah compared to rain and dew",
+  "Responding to Hashem's Name",
+  "Birkat Kohanim in Masekhet Ta'anit",
+  "Reward for Saddikim in Olam Haba",
+  "Am Naval Velo Hakham"
+ ],
+ "questions": [
+  "Why did Moshe Rabbeinu choose the sky and the earth as witnesses?",
+  "Why is the Torah compared to rain and dew?",
+  "What is the source for answering when Hashem's Name is called?",
+  "How does Hashem fairly reward Saddikim and deal with a Rasha?",
+  "Why does the text refer to the people as an 'am naval velo hakham'?"
+ ],
+ "quality": "good",
+ "terms": "thats youre come rain god hes give hashem means name call even torah actions dont earth good stop different doesnt every everyone land listen pasuk rashi should theres word wrong yisrael around back bring dew drip grass morning nothing sky therefore witnesses annoying bnai day edim emunah esef established forgot gives grow haazinu hashems imrati judgment kohanim leolam makes meaning mikem parashat people perfect prayer rains respond reward saying source tal tamim though worry yield against ala arrows barakah bent better bivim blade blessings bnei called children created crooked desheh desher done dumb english esav fair fall fine gods ground halo happens hashamayim head hear israel kaasher kanecha katal kippur kisirim letter life loved matar middle money nation naval night ones oto paid paulo penalize person power properly raindrops raining rely righteous sadiq shamayim smart take theyre tizal today trustworthy types understand whatever whoevers wind wine wont 21st 3rd abba abel ability able absolutely accepted acquired adetz adonai agdil ale alehim aleph allow allows anger angry answer antur arof arrow asha atifa attend avel avicha away baadetz bahem bank barab based basis beautiful bedin behave behaving behim belashon beloved berachot beruch beshetef betishma beyerek bible bifneichem blame blends blessing blow blows boh bok bracha bright bringing brings brit cant car carry chacham chance chayid chayim child chooses choosing chose chosen comes complete contexts covenant covers create dalit deeper delaying depending derachav desert deserve deshe didnt die died difficulties din dinah dinner drips edeshev ekra else elu emet end enough eshev eternal everythings existence explain father field find first fishy fits follow following forever forth foundation french fruit full furthermore future gaining gave getting gift giving godlin grace green haaretz hacham haidut hakol hare hasilaim hasur hazeshe hazinu hip huavicha human humevih hunter idea ikesh ill iman improper imrefi interest ire jew kamatadachi kamatar kashat kayimim keep kematara kepetil khirvivim kichol kids kol krach lamidbet lashon leficha lekah lekhii lessons lhaazin lisrael litzayit lkhi look lord love loves lshmoa lying made make massechah master matches matre matzikim mechuseh mekat mekifin melachim messed minute minutes mishamesh mishnah mishpat mitzvot moist moshe nebiim need never nevertheless next nice olam old omeh opposites owns packages paolo pathway pay payback payment penalized penalty perek pierce place poetic pointy pounding problem produce pronounce pronounced proper ptol purpose put rabbeinu raise realize realizing remember remove responds revivim rivivim rock roveh ruined saddikim season seeds seel seirim selected sense september servant sevivot shaani shabbatim shalem shamaim shani shayitaitu shea shei shem shema shenatati shichet shuhayim sidkatam sitziot sleeping sound species spoiled spreads stalk start statements statuses straight strand strict strong stubborn stupid successful supposed taanit taaretz talking talks talui teaching teachings teeth temple testify testimony tigbil time tishma tol tom ton tov towel transgressing try understanding united unjust upsetting uzot vaadabbera vasharhu vavke veggie velo veod vkhirvivim vyashar wake warning weasel weeks whats whos winds witness wonder words wound yaarov yachini yard yashi yer yishmael yudke zayim zoi אחרי בכל בסיס וכאן מיני",
+ "words": 1967,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

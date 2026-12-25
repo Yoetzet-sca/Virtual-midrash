@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:ba84f1cf-bc92-4a0c-8639-c6612a9b9fc5",
+ "title": "Unpacking Midrash Perashat Emor Episode 3 - Patterns",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Korbanot of the Holidays in Parashat Emor",
+   "about": "Pesukim in Perek Kaf Gimel and holiday Korbanot"
+  },
+  {
+   "at": 58,
+   "title": "Midrash on Shabbat and Holiday Korbanot",
+   "about": "Korban of Shabbat offered first in the Bet HaMikdash"
+  },
+  {
+   "at": 115,
+   "title": "Tadir Ve'eno Tadir Tadir Kodem",
+   "about": "Halakhic rule that the more frequent misva happens first"
+  },
+  {
+   "at": 172,
+   "title": "Halakhic Examples: Hanukkah and Torah Reading",
+   "about": "Havdala before Hanukkah lighting and weekly Parasha reading"
+  },
+  {
+   "at": 220,
+   "title": "Structure and the Value of Routines",
+   "about": "Why routines keep people structured, safe, and productive"
+  }
+ ],
+ "unsupported": [
+  "verses",
+  "reflects",
+  "calm"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines verses in Parashat Emor and a Midrash on offering Korbanot when a holiday falls out on Shabbat. He explains the rule of tadir ve'eno tadir tadir kodem using examples like Havdala on Hanukkah and reading the weekly Parasha. He then reflects on how routines give people structure, keeping them feeling safe, productive, and calm.",
+ "subjects": [
+  "Parashat Emor",
+  "Korbanot in the Bet HaMikdash",
+  "Shabbat and holidays",
+  "Tadir ve'eno tadir tadir kodem",
+  "Havdala and Hanukkah candles",
+  "Reading the Parasha of the week",
+  "Structure and routines"
+ ],
+ "questions": [
+  "Which korban is offered first when a holiday falls on Shabbat?",
+  "What does the rule of tadir ve'eno tadir tadir kodem mean in Halakha?",
+  "Why is Havdala recited before lighting Hanukkah candles on Saturday night?",
+  "Why does the weekly Parasha reading precede a special holiday reading?",
+  "What philosophical value do routines provide in daily life?"
+ ],
+ "quality": "good",
+ "terms": "shabbat first routines tadir korbanot important should special day every happens holidays midrash read bring even holiday people always beit besides comes concept hanukkah havdalah keep keeps kodem lighting night parashah pesukim routine saturday today week year discusses feeling generally halakha half hamikdash hashem hope korban lamed lesson look may might multiple mundane offer offered override parashat pattern rule single sticking structure teach though veeno 16th addition ahead allowed alls answer anxious appropriate arenas back bounds bringing calendar call candles case check chet coincide come continue continuing conversation couple different dime ela emor essentially everyone example excluding external fall falls feel fell fire frequent frequently game gifts gimel give given giving great halacha halachic hamikda happen highlighted highlights hold home impeding imposing iyad jewish kaf kept known kohanim laws learned life light lines make mentioned mitzvot move necessarily nervous nonetheless normal note occasion opposed overwhelmed parasha particular patterns pedeq perform pertaining philosophical philosophically point practice precedence productive reason regularly rules safe seat second seemingly seems set shabbatot start stick structured suspended take takes talked telling theres thrive time times together torah unpacking vein whatever whichever wonderful yesterday zayin",
+ "words": 817,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

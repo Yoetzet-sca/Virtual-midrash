@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:7b7fc055-9981-4324-ad1f-08e30106c226",
+ "title": "Unpacking Midrash Tazria Messorah Episode 4 - Dead or Alive",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Double Parasha and Yom HaAsma'ut",
+   "about": "Parashat Tazria and Mesora, Yom HaAsma'ut"
+  },
+  {
+   "at": 47,
+   "title": "The Purification of the Leper",
+   "about": "two birds, cedar, scarlet, hyssop, sprinkling blood"
+  },
+  {
+   "at": 147,
+   "title": "Midrash on the Two Birds",
+   "about": "why slaughter one bird, Teshubah and Tzara'at"
+  },
+  {
+   "at": 239,
+   "title": "Life or Death in the Process",
+   "about": "arrogance, Lashon HaRa, materialism, doing Teshubah"
+  },
+  {
+   "at": 344,
+   "title": "Learning from Life Episodes",
+   "about": "sickness, business loss, permanent change"
+  },
+  {
+   "at": 443,
+   "title": "Writing Down Reflections",
+   "about": "remembering lessons, doing Teshubah the right way"
+  }
+ ],
+ "unsupported": [
+  "sent",
+  "must",
+  "leads",
+  "sins",
+  "death"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the purification of the person with Tzara'at in Parashat Mesora, focusing on the two birds taken by the Kohen. He discusses a Midrash explaining why one bird is slaughtered and the other is sent to fly away. He explains that one must learn from difficult episodes and do Teshubah so the process leads to life rather than going back to old sins.",
+ "subjects": [
+  "Parashat Mesora",
+  "Purification of the leper",
+  "Two birds, cedar, scarlet, and hyssop",
+  "Midrash on the two birds",
+  "Teshubah",
+  "Lashon HaRa, arrogance, and materialism",
+  "Learning from life challenges"
+ ],
+ "questions": [
+  "What items does the Kohen command a person with Tzara'at to take for purification?",
+  "Why is one bird slaughtered and the other sent away to fly off?",
+  "What sins are mentioned as causes of Tzara'at?",
+  "How can a person avoid going back to old ways after recovering from an illness or challenge?"
+ ],
+ "quality": "good",
+ "terms": "bird process back change learn person come dead dont life parasha away fact fly birds gets learning leper live may point youre blood challenge day entire happen happened happens important lesson send shabbat thank tishubah went weve yom yourself answer branch business cedar celebrated detailed dip discussed either episode essentially fashion goes happening iyad kill killing kohen leprosy made mentioned mitzorah moment move never opportunity ourselves piece promise proper question real scarlet slaughter tahor take tazriyat teshuvah tzipor water ways week weeks whatever whole wont yesterday youll able act actual ahead alecha although approach around arrival arrogance asks aspect azit based becomes becoming better brande broken camp case celebrating chag changes chaya chayot chete children chosen chozeret class commands concept creep dalid didnt die differently difficult discusses discussion disease donated done double earlier earthen ela enjoyed episodes esoteric everyone fall feet felt fifth follows forget forward fourth give good grandchildren haasmaut haatmaut haatsmaut hanon hara hazen healthy heart hehorot hissef honor hope hyssop idea incident instead items jog killed kishem lachzor lamitaher lashon laws learned lekach lelambdenum letting lip living location look loses major make materialism meaning medinat message midrash mixture monday money month need normal obstacle old onto original parashat partially particular perak permanent perspective philosophical positive powerful prey promised pure purification pursuit put questions quickly rather read recover reflect reflected reflecting reflections relationship remember remind repairs running seems sending service shah shalom sick sinned sinning slaughtered solon someone spending sprinkle start summed supposed symbolic symbolism symbolize symbolized symbolizes taken teach teshubah therefore theyre three tishuvah today told tomorrow took translated translation tsarat tuesday tzaraat tziporim understood usually velakach violate vshilach vtziva weekend werent whats wise wishing wonderful write wrong yichola yisrael yud",
+ "words": 1212,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

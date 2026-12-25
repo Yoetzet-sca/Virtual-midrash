@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6TsBQHnUSnU9fPo4UbuVBZ",
+ "title": "5:2 - The first 10 generations of mankind",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ten generations from Adam to Noah",
+   "about": "reading the names of the ten generations from Beresheet"
+  },
+  {
+   "at": 90,
+   "title": "Torah is not a history book",
+   "about": "dinosaurs, animals, and the unrecorded years of Moshe Rabbenu"
+  },
+  {
+   "at": 183,
+   "title": "Torah as a book of instructions",
+   "about": "instructions about man, temptation, and sin"
+  },
+  {
+   "at": 276,
+   "title": "Hashem is patient with the wicked",
+   "about": "Erekh Apayim, idolatry, the Mabul, and hizuk in Galut"
+  },
+  {
+   "at": 368,
+   "title": "Why the flood came after ten generations",
+   "about": "questions on Hashem's justice and the end of patience"
+  }
+ ],
+ "unsupported": [
+  "shows",
+  "came"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains Mishna 5:2, which discusses the ten generations from Adam to Noah. He explains that the Torah is a book of instructions about man and not a history book. He shows that the Torah lists these generations to teach about Hashem's patience before bringing the flood.",
+ "subjects": [
+  "Mishna 5:2",
+  "Ten generations from Adam to Noah",
+  "The purpose of the Torah",
+  "Moshe Rabbenu",
+  "Midrash about Moshe Rabbenu in Cush",
+  "Erekh Apayim",
+  "The generation of the Mabul",
+  "Hizuk in Galut"
+ ],
+ "questions": [
+  "Why does the Torah list the ten generations from Adam to Noah if it is not a history book?",
+  "What kind of book is the Torah if it is not about history?",
+  "What does the Mishna teach about Hashem's patience with the wicked?",
+  "What does the Midrash say about the life of Moshe Rabbenu before age eighty?"
+ ],
+ "quality": "good",
+ "terms": "torah book generations hashem history ten dont god noah adam patient doesnt look thats patience question thank generation good happened hes man sees should theres today come dinosaurs etc future knows life lists mishnah open people reason sometimes son speak supposed time africa amen animals answer apaim asara baruch became chapter chodesh decided dorot erech find first guy historically ill justice leader leaves mentioned midrashim moshe ran run section shit spent talk talks tell telling tells tomorrow tov wicked wonder youre 10th according aceh adnouah advisor age alihem already always animal anonah avirah away bankrupt become bereshit biggest bless bring brought camp canaan cant case cat coming continue cup cush decades decision descendants deserve dog egyptian either emotional emotions end enemies enosh eventually everyone explicitly fell figure finally finished flood follows food full galut general gives hakadosh hanokh heavens heres hevi hits hizukh holy idols incorrect infinite inn instruction instructions interested inverisheets irrelevant jewish kadosh kama kill king kings lamech leaders leave lefanav legend lehodia leolam lesson library lose mabul mahalal make married math meamabuul meeting men mercy metushelah midrash morning next nothing number paruch perashah perfect person provoking punished queen quickly quote rabbeinu rabotei read reasons second served sin smite start starting stuff sudden teach temptation thought till try understand understanding unquote upsetting wasnt weeks welcome went wheres world worse wow writes wrong wrote years yered youll",
+ "words": 1091,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

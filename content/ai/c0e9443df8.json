@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:87d7e66c-02b7-4e78-a5b9-b1d3a94e792e",
+ "title": "Unpacking Midrash Perashat Emor Episode 1 - Mind the Body",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Laws of Kohanim in Parashat Emor",
+   "about": "tum'at Kohen blemishes and marriage"
+  },
+  {
+   "at": 57,
+   "title": "Midrash on Emor Ve'amarta",
+   "about": "multiple forms of amar in the pasuk"
+  },
+  {
+   "at": 149,
+   "title": "The Exception of Met Misva",
+   "about": "commandment for a Kohen to bury a met misva"
+  },
+  {
+   "at": 195,
+   "title": "Reverence for the Deceased",
+   "about": "proper burial and hostages in Eretz Yisrael"
+  },
+  {
+   "at": 250,
+   "title": "Respect for the Body",
+   "about": "health exercise and the gift of the body for the neshama"
+  }
+ ],
+ "unsupported": [
+  "highlights",
+  "emphasizes"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on the opening of Parashat Emor regarding why words of speech appear multiple times to the Kohanim. He explains how the exception of a met misva highlights reverence and dignity for the deceased. From this, he emphasizes treating the body with respect as a gift from HaKadosh Baruch Hu that encases the neshama.",
+ "subjects": [
+  "Parashat Emor",
+  "Tum'at Kohanim",
+  "Met misva",
+  "Rabbi Yohanan",
+  "Rabbi Shimon bar Yohai",
+  "Dignity for the dead",
+  "Respect for the body",
+  "Hostages in Eretz Yisrael"
+ ],
+ "questions": [
+  "Why does the opening pasuk of Parashat Emor use multiple words of speech?",
+  "When is a Kohen commanded to bury a dead body?",
+  "What is a met misva?",
+  "How does honoring the deceased relate to respecting one's own body?"
+ ],
+ "quality": "good",
+ "terms": "body kohen allowed dead bury become amar day laws times bodies deceased dignity eloh give kohanim met midrash mitzvah reverence theres vayomer word youre alive baruch certain come emor gift hakadosh hostages life neshama respect thats time today aharon baamira back bothered cant careful else even exception fact healthy hope moshe opens parashah proper properly put putting rabbi regarding rule second take tameh tamer tell three told treat twice understand veamarta without 14th ahead alehim already amosheh amount anybody anyone appears arashel asks baam bar beamav begin ben blemishes bnei borei breathing bshem burial burying calling care caught challenge children close command commanded commandment continue course damaging derived details dignified discuss discussing distance dont earlier eat eating ela elo emora encase engage eretz every everyone exercise families fantastic fashion first forth gave giving goes great hakom happens hashem health hes hizakek host however important impure interact investing iyad jewish killed kom koranim lahidhahresh lakohani later learn liadcha limitations lnefesh long maat magnificent mahu mamoshe marry may meaning mnaron multiple need negotiating new note noted obligated olam opportunity overindulge pamin panashah parasha parashat particularly pasuk people permission person pick pleasures prohibited prohibition rai repetition return rishona sarich several shavua shenemar shimon shiniya shoresh should shtei someone sometimes speak speaks special still substances takes talk tamehmet term terms therefore theyre toll torah tov treating tremendous true trying tumat ultimately unpacking upon various vayom vayomed veamar veamartaalehem wants ways week whenever whereby whether whole whos within wonderful yisrael yitama yochai yohanan",
+ "words": 1003,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

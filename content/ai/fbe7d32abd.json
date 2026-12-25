@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:4d03f598-b64c-4731-8716-c1ac6f8bce5e",
+ "title": "Ḥullin 108 - Milk Fell Into a Meat Stew",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Milk Falling on Meat in a Stew",
+   "about": "drop of milk meat pot taste nullification"
+  },
+  {
+   "at": 169,
+   "title": "Taste Without Substance",
+   "about": "Abaye Rava ta'amo lo mamasho novelty"
+  },
+  {
+   "at": 510,
+   "title": "Meat Becoming a Source of Prohibition",
+   "about": "Rav min bemino lo batil nevela"
+  },
+  {
+   "at": 862,
+   "title": "Gravy Thickness and Nullification",
+   "about": "thick gravy thin gravy Ravina Rabbi Yehuda"
+  },
+  {
+   "at": 922,
+   "title": "Squeezing Out Absorbed Milk",
+   "about": "ifshar lesohato Rav Shemuel Rabbi Yohanan"
+  },
+  {
+   "at": 1329,
+   "title": "Half a Kezayit of Meat and Milk",
+   "about": "half kezayit eating cooking lashes Rav Levi"
+  },
+  {
+   "at": 1681,
+   "title": "Disagreement on Stirring and Covering the Pot",
+   "about": "Baraita Rabbi Yehuda Hakhamim Rebbe"
+  },
+  {
+   "at": 2210,
+   "title": "Mixing at the Beginning and End",
+   "about": "stirring vigorously Rabbi Yehuda Rebbe"
+  }
+ ],
+ "unsupported": [
+  "nullification"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the case of a drop of milk falling onto a piece of meat in a pot of stew. He discusses whether taste without substance is prohibited by the Torah and whether meat that absorbed milk can be squeezed out to become permitted. He also explores opinions of Amoraim and Tanna'im about mixing, covering, and nullification in mixtures of the same kind.",
+ "subjects": [
+  "Basar Behalav",
+  "Ta'amo lo mamasho",
+  "Min bemino lo batil",
+  "Ifshar lesohato",
+  "Piece of meat becoming nevela",
+  "Half a kezayit of meat and milk",
+  "Rav and Shemuel",
+  "Rabbi Yehuda and Hakhamim"
+ ],
+ "questions": [
+  "What happens when a drop of milk falls on a piece of meat in a stew?",
+  "Is prohibited taste without substance forbidden by the Torah?",
+  "Can meat return to being permitted if the absorbed milk is squeezed out?",
+  "Does a person receive lashes for cooking half a kezayit of meat with half a kezayit of milk?",
+  "How does stirring or covering the pot change the status of the meat?"
+ ],
+ "quality": "good",
+ "terms": "meat milk prohibited piece taste thats even rav pot permitted together becomes mix theres half rest cooked itself falls case didnt min pieces cooking youre cook dont drop kosher give however nevelah prohibition therefore according cover first liable means remains inside make mixing enough entire fell gravy become mishnah mixed should since source squeeze throughout agree bmino fact lashes mixture rabbi remove spread whole zayt amount back beginning beudah boiling original talking theyre uda doesnt eat eating interpretation mino onto opinion part ravah substance sufficient though gives goes good makes must nevertheless non times true altogether answer basa combine comes else end hachamim immediately kezaita learn rather sense went whether absorbed ate chidush come compared different disagrees distinction expel follow full gets huda item join kezait matter mixes nevela news nullified nullify put question ravahs regarding remain side status stew still stuff take themselves torah type water words wring asur batel batil bechalav bihuda chalav consider derive disagreeing dish eventually explain follows halav halfway hanasi kezayit levi long machloket meaning measure mede might nasi necessarily new normal novelty ones point principle prohibitions rebihudah start statement sufficiently thinks time turn vigorously yudah yudha zait zeit abayah able absorb absorbs add although amar amay amen among assume bada baraita bavell became begin bemino beminon berotev bishulo biudah biyuda came certainly chachamim chidushu combined cooks count covered covering creates dairy depends either flavor hakhamim hasizayit hes himself hundred ilay ingredient instead jew judge kasavad kazait loke look mamasho mdeorayta midrabanan mim need never noten opposite orayta others particular place prohibit quote ravina reb rebiyud saw second separate similar slowly small sof son soon started starts stayed stirring taamo tabith tam tiniest turns understand unlike vlo yehuda yehudah youd abaye achilato actuality adan afagav afterwards agreement agrees alav allowed along amad amai amazing amoraim analyze animal anonymous another answered anywhere argues around ashab ask asked asra ava avada bad badaita bala barayta barilai basah basal basar basat basav basavach based beehudah beforehand behind benefiting better bmatitin boil braitha bsheno bulk cannot cant cases chain chami chance chatichat chunks clear combination combo complex conclusion considered controversy cool decide definitely definition deleka deoraitah derech dinafal dinfal disagreement discuss douche drink drops echalav edible ene eno entity equals erase estimate every expand expanded expands expels explained explaining fall ferbidit fine floating following food formulation forth fourth general generation generations generis giving glowing goat gufa hachalah hachamayzkinan hachinameh hadar haidush halab halabala hamim hanging hasochato haticha hatichot held hot hotter hudas idea ifshar imparts including indeed independently issue jews judging juice kach kelal keshem keshig kid kilayim kinayich kzayit laika larger lava law lealava least left leh letoch linen liquid listen lives lots lsuchat made mai mamash manage marie masavech mashao material matters minot mixtures molecule morazut mothers mushed mutar nasit nebelah nebera needs nevelahu novel nullifies object occur olive orabanan order otherwise outside palat palit particularly people pishul plus prefer primary problem process proof prove raka rava ravas ravs raw reaction rebi reconcile reject rejecting rejection related return rishakish saying seconds seem seems separated separately shal shalos shel sheloke shemuel shenafal shimon shouldnt significant simply single situation sochatom somehow someone somewhat somewhere sounds sources spices squeezing stage standard stay step sticking stir stirs stop subject substances sui talked tamo tanah tanaim taneh tanya teaches thick thin thousand three till tiny told took understanding unkosher vayitzmar vechalav vechen velevi view volume vsamar vsiliko whatever whenever whos without wont wool wouldnt yochanan yohanan yora youll yudhas zayat zayit",
+ "words": 6272,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

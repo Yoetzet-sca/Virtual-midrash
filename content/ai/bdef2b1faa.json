@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:c1b4315a-5be4-4047-b4e4-7caa638feef1",
+ "title": "Ḥullin 112 - Blood = Wine of the Meat",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Salt and Vinegar Placed Near Kutach",
+   "about": "kutach dairy salt vinegar dissolving taste"
+  },
+  {
+   "at": 225,
+   "title": "A Bird Falling into Kutach",
+   "about": "cold bird kutach salting boiling absorption"
+  },
+  {
+   "at": 412,
+   "title": "Cutting Roasted Meat Over Bread",
+   "about": "roasted meat bread blood knife pressure Shemuel"
+  },
+  {
+   "at": 659,
+   "title": "Trays Under Roasting Meat",
+   "about": "roasting drippings smoke fat coals salt"
+  },
+  {
+   "at": 959,
+   "title": "Salting Fish and Birds Together",
+   "about": "fish birds salting perforated vessel blood absorption"
+  },
+  {
+   "at": 1197,
+   "title": "Salting Kosher Meat with Non-Kosher Meat",
+   "about": "terefa kosher meat salting juices Rava"
+  },
+  {
+   "at": 1437,
+   "title": "Kosher and Non-Kosher Fish in a Baraita",
+   "about": "Baraita kosher fish non-kosher fish salted"
+  }
+ ],
+ "unsupported": [
+  "talmudic",
+  "near"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines talmudic discussions from Masekhet Hullin on the transfer of tastes between dairy and meat, such as placing salt or vinegar next to kutach and a bird that fell into kutach. He analyzes rules about cutting roasted meat over bread and catching drippings under roasting meat. He also addresses salting fish with birds as well as salting kosher meat with non-kosher meat.",
+ "subjects": [
+  "Placing salt or vinegar next to kutach",
+  "Bird falling into cold kutach",
+  "Salting considered like boiling",
+  "Cutting roasted meat over bread",
+  "Hamar de-basar (wine of meat)",
+  "Catching drippings under roasting meat",
+  "Salting fish and birds together",
+  "Perforated vessel for salting",
+  "Salting kosher meat with terefa meat",
+  "Kosher and non-kosher fish in a Baraita"
+ ],
+ "questions": [
+  "Why may one place a jug of vinegar next to kutach but not a jug of salt?",
+  "What is done if a cold bird falls into a jug of kutach?",
+  "Why did Shemuel throw away bread that had roasted meat cut over it?",
+  "When is one permitted to place a tray under roasting meat to catch the drippings?",
+  "What happens when fish and birds are salted together in a perforated vessel?",
+  "Can kosher meat absorb forbidden tastes when salted together with non-kosher meat?"
+ ],
+ "quality": "good",
+ "terms": "blood kosher salted meat thats salt case fish prohibited permitted non put absorb even dairy bread therefore youre comes theres rav salting talking tray bird problem taste goes top fat roasted birds cold first nachman shemuel together coming onto second should whatever eat next red stuff though vinegar answer kutach piece reading since yogurt different expelling make rest still terefa vessel baraita become cant coals doesnt dont fell gravy holes hot inside law name pressure read tell theyre whats absorbed bring catch cutting didnt good however infer jug juice juices question rava roasting take wash able allowed amar around bottom braita challenge come cut dish drippings else emitting liquid looks means perforated point pot process putting ravuna realize regarding rule salty sense smoke squeeze takes transfer wouldnt asked assume cases conformity cooked cooking cracks fact falling fine floor gets give hamisefa longer makes need pay people possible proof quart quote raw regular skin someone son spices starts stick substance tameh thinks thought tilt use veofot wont worry afilo against amad animal another argue asheh asireh asur back basad beginning better boiling breitah certainly clause collect commentary cook dagim derasha difference drained entire everyone fall finished fire fully gave gone halakha hes himself ibik ill item itll knife kutakh layer lele line lumps making meluchim menukav mistake mita moves open order outside part perforations person place purpose rapa ravah ravahs redness remains resha roast sefa shareh shawarma shenehem soft somewhat sure thank theyll third throw time whole wine wise words youll absolute accept according achad achile actual add adding addressed adonai afraid ala ale aleha alich alone amen amount answers anybody anymore anyway applied asher ask assuming asudin attendant authored away barayta barbecue baruch basar based bavell became becomes begin blade bloody bottle brought called cannot cause causes challenged challenges chatach chennina chin clear clearly close continue couldnt crawly creepy currency definitely delicate demilcha desefa details disgusting dissolve dissolved dissolves dog dollars done drains draws dripping drop easily edible emitted end enough except exerts expel expelled expels explained explaining extra falls farther father feeding fill finish fires flavor float floating food foods forbidden gently gives great grossed haabav halamai hamal hamipashronia happens hard hashem hashta hat hatemea heat hechidame help heres hold huda huge icah idea ilaa imzeh includes indication isnt itself jew jewish joke joking kadatech kadile kalbe kamcha kebab kilitach kinena knowledge knows kol korad lchit learned leesor lehat leokhla leolam liked likely lines liquids lkikash maliyach manichin mar mare marinated matataa matkif matter may measure meluchin mention mibaya middle might mikilal milk minutes mishemed misheta mistabera mix mluchin moldy mother mothers moza mumit necessary neh nevertheless nothing nothings obvious obviously ofot opens opposite origin paid pan parallelism particular parts pasheronia peel pesach pinpoint placing pour preserves product prominent push quickly quoted rab rato reason reasons reddish referring reisha reject relates remain remove removed removing residue reveal rises ruling runny sal salacha salary saw saying shadi shaker shamae sharp sheanom shebov shechuta sheikhle shelehen shemelechan shenah shish shouldnt side simply siran slant smoking smooth soften softer soldiers solution soon sound sounds splash spot start stay stayed stopped stops store story street stringency strong stylistic sufficiently tafeh tafel tahol taking talks tameim tanah taom tashem tastes tasting tasty teach teaches techul temeim tereshash thick thin thousand tibe tim told took topic touch true truth umay underneath understand unkosher unpreferated unsalted upright used vafiluach veamen vedil vedotvan vekipa vtame vtameh wait washing weigh wonder word yahib yet yishareh young zeh zutara",
+ "words": 5228,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

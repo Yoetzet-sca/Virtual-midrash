@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:bb3b64d6-32c4-4da4-a5a7-c2c7a721ff03",
+ "title": "Unpacking Midrash Perashat Emor Episode 2 - Shema Yisrael",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Parashat Emor and the Chagim",
+   "about": "Kohanim, holidays, work on six days, Shabbat"
+  },
+  {
+   "at": 45,
+   "title": "The Midrash on Shema and Work",
+   "about": "reading Shema twice a day, working versus learning day and night"
+  },
+  {
+   "at": 151,
+   "title": "The Imperative to Work and Limud Torah",
+   "about": "making a parnasa, family support, bare minimum of learning Torah"
+  },
+  {
+   "at": 196,
+   "title": "Understanding the Words of Shema",
+   "about": "paying attention, 13 principles of faith, Hashem's oneness, free will"
+  }
+ ],
+ "unsupported": [
+  "urges",
+  "listeners",
+  "found"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Parashat Emor about reading Shema morning and night. He explains how saying Shema fulfills the minimum obligation of learning Torah for a person working to make a parnasa. He urges listeners to understand and reflect on the words and fundamental principles found in Shema.",
+ "subjects": [
+  "Parashat Emor",
+  "Reading Shema morning and night",
+  "Working six days",
+  "Learning Torah day and night",
+  "Parnasa and supporting a family",
+  "Kobei Itim LaTorah",
+  "13 principles of faith",
+  "Hashem's oneness and free will"
+ ],
+ "questions": [
+  "Why did Hakhamim institute saying Shema in the morning and at night?",
+  "How can a person fulfill learning Torah day and night while working six days a week?",
+  "What does saying Shema accomplish for a person who has little time to learn Torah?",
+  "What fundamental principles are found in Shema?"
+ ],
+ "quality": "good",
+ "terms": "day torah shema midrash every saying should understand work night read twice make principles talking days discusses everybody food kohanim learn least morning pasuk put single table time answers asks dont end faith fundamental haaitim hashem holidays hope imperative incumbent jewish kovei latorah laws learning limud need number obligation part people person question second seventh six today understands words 15th ability ahead allowed amor anybody anyone arbiid areas assuming attention baranasa bare baruch begin bode cant case chagim challenge challenges continue contradicting conversation count counted credence deep deepest difficulties dwelling easy effort embedded engage engaged engaging entire essentially everyone fact family famous first foundational free fulfill fulfilling fulfillment fulfills gita give great hakadosh hashems hazeh holy hourly important iyad judaism jump kino kriyat learned leave lives living magnificent mahit making mantra might mind minimum mitzvah money mood mouth necessarily never obstacles olam oneness opening opportunity otherwise panasha paranasah parashah parashat paying pekha peripheral pertaining pesukim places points precepts punishment putting reading recognizing reflect reward section seem seems sefer shabbat shakhariit sit speak speeding stressful support sure talked talks tefillah tell tells teshimah thats therefore theres though tied translation unpack unpacking upon valayla variety vea ways yahadut yamush yesterday youre yumman",
+ "words": 883,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

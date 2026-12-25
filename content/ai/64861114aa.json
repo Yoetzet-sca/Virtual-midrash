@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:1b2715b9-ab14-42b5-ad65-48dfbda7fb1e",
+ "title": "Unpacking Midrash Aharei Mot Kedoshim Episode 2 - Mirroring God",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Opening Pesukim of Parashat Kedoshim",
+   "about": "Parashat Kedoshim and what it means to become holy"
+  },
+  {
+   "at": 49,
+   "title": "The Midrash Questions Equating Holiness",
+   "about": "how the Pasuk compares Hashem's holiness with the nation"
+  },
+  {
+   "at": 103,
+   "title": "Hashem's Love and Calling the Nation Holy",
+   "about": "Hashem's supreme holiness and dwelling among the Jewish people"
+  },
+  {
+   "at": 221,
+   "title": "Ambassadors and Representation of Bore Olam",
+   "about": "how the world relates to God through the Jewish people"
+  },
+  {
+   "at": 267,
+   "title": "Mirroring Hashem to the World",
+   "about": "responsibility and privilege of sanctifying Hashem"
+  }
+ ],
+ "unsupported": [
+  "designates",
+  "actions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the opening of Parashat Kedoshim, which questions how the holiness of the Jewish people can be equated with the holiness of Hashem. He explains that Hashem calls the Jewish people holy out of deep love and designates them as representatives of Bore Olam. He notes that the actions of the Jewish people mirror Hashem to the world, creating a responsibility to sanctify His name.",
+ "subjects": [
+  "Parashat Kedoshim",
+  "Kedoshim Tiheyu",
+  "Holiness of Hashem",
+  "Midrash on Parashat Kedoshim",
+  "Hashem's love for the Jewish people",
+  "Representation of Bore Olam",
+  "Mirroring God to the world",
+  "Sanctifying Hashem"
+ ],
+ "questions": [
+  "Why does the Pasuk seem to equate the holiness of the Jewish people with Hashem's holiness?",
+  "What reason does the Midrash give for Hashem calling the Jewish people holy?",
+  "How do the Jewish people act as ambassadors for Bore Olam in the world?",
+  "Why does the world's perception of God depend on the actions of the Jewish people?"
+ ],
+ "quality": "good",
+ "terms": "holy people world god hashem jewish holiness midrash olam pasuk though borei certain equating relate sanctity should tremendous create day hashems kedoshim make means need perception almost asks become bore cant discuss doesnt even hope kadosh level love moshe parasha parashat privilege responsibility sanctify sense throne act aharemot ahead ambassador amongst aniyah based believe ben calls concept concepts continue conversation creates deep described description different discussed discussion dont dwell effect eighth entire entirety equates essentially everyone expression eyes fact fantastic framework framing fundamental grander great happening indicative iyad jam jumping kiddusha kiddushim laws looking looks meaning mimashekarim minain mirrored mission name nation nothing occasion omar opening packed paralleling parashah pasukh pasukim perspective pesukim precepts question quoting reach represent representation representative rest rise saying seem seemingly sentence show speak statement surround take task temul thank thats therefore time tiyukit today understand understanding unpacking vehicle view views ways weeds wholly yesterday yon",
+ "words": 759,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

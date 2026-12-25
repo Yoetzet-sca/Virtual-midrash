@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:261f5ebf-c746-42a5-b6e1-eb61586c3c76",
+ "title": "Unpacking Midrash Aharei Mot Kedoshim Episode 4 - To Be Holy Part 2",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Judging with Righteousness in Kedoshim",
+   "about": "Verse forbidding twisting justice or favoring rich or poor"
+  },
+  {
+   "at": 93,
+   "title": "Treatment of Litigants in Judgment",
+   "about": "Allowing time to tell a story and sitting versus standing"
+  },
+  {
+   "at": 140,
+   "title": "Preventing Biases in the Mind",
+   "about": "How procedures stop biases from forming subconsciously"
+  },
+  {
+   "at": 201,
+   "title": "Being Kadosh and Upholding Emet",
+   "about": "Absolute truth and serving as an ambassador of HaKadosh Baruch Hu"
+  }
+ ],
+ "unsupported": [
+  "verse",
+  "instructing",
+  "rather",
+  "treated",
+  "prevent",
+  "uphold",
+  "treatment",
+  "preventing",
+  "upholding"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a verse in Parashat Kedoshim instructing judges to judge with righteousness rather than favoring the poor or rich. He reviews details from the Midrash regarding how litigants must be treated, including courtroom time and whether they are sitting down or standing up. He explains that these laws prevent subconscious biases so a person can be kadosh and uphold emet as an ambassador of HaKadosh Baruch Hu.",
+ "subjects": [
+  "Parashat Kedoshim",
+  "Judging with righteousness",
+  "Midrash on courtroom procedure",
+  "Litigants sitting down and standing up",
+  "Preventing subconscious bias",
+  "Being kadosh",
+  "Emet",
+  "HaKadosh Baruch Hu"
+ ],
+ "questions": [
+  "What does the Torah mean when it says to judge with righteousness?",
+  "Why must a judge allow each litigant the same time to present a case?",
+  "Why is one litigant not permitted to sit while the other stands?",
+  "How does avoiding bias in a courtroom relate to being kadosh?"
+ ],
+ "quality": "good",
+ "terms": "even sitting big deal guy justice law litigant standing created day dont field person playing should sit though biases give human judge judgment kadosh laws midrash shouldnt talking theyre youre beings bias come create emet favor holy hope kedoshim mind mitzvah must need recognize representative sanctified somebody sometimes start today torah understand 10th absolute ahead along amar amazing ambassador another asks away baruch boreolan bottom certain chance comes concept conclusion continue conversation court courtroom creates creating delineates details didnt discussing doesnt done double dynamic energy enough every everybody everyone expanded expound fashion fine first focusing framework general gets getting given great hakadosh haremot hear heard idea included intention judging kept larger later lifnei line literally litigants live logically look lotiten means mete michshol minutes move nisan nonetheless obviously order parashah parashat parashiyot pasuk pasukim people point poor power precept problem psyche put rich righteous righteously righteousness saying second sits soapbox stands started status stay step story subconsciously supposed system talk talked talks tell testimony theme theres time truth turn twist uda umbrella unpacking ved whats whos within world yesterday",
+ "words": 772,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

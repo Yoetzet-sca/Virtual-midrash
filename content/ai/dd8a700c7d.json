@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2379630324",
+ "title": "The \"Sandak\" (2)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sourcing and Definition of the Sandak",
+   "about": "Midrashim, Abraham Avinu, Yosef, and who is usually named as sandak"
+  },
+  {
+   "at": 116,
+   "title": "Non-Observant Grandfathers and Kibbud Ab Va'em",
+   "about": "Rama, Or Zarua, Rabbi Moshe Sternbuch, and Hashuke Hemed"
+  },
+  {
+   "at": 351,
+   "title": "Berakhot from the Sandak",
+   "about": "Tradition in Halab, Rabbi Nahum, and Rabbi Chaim Kanievsky"
+  },
+  {
+   "at": 461,
+   "title": "Sources and Explanations for Sandak Berakhot",
+   "about": "Rabbi Chaim Palachi, Maharil, Ketoret, and Berit Milah as an et ratson"
+  },
+  {
+   "at": 642,
+   "title": "Practical Balance at the Se'udah",
+   "about": "Long lines, personal memories, and enjoying the se'udah"
+  }
+ ],
+ "unsupported": [
+  "situations",
+  "keeping",
+  "definition",
+  "vaem"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses questions about who should be a sandak at a Berit Milah, including situations where a grandfather is not observant of Torah and misvot. He examines the practice of a sandak giving berakhot after the Berit Milah and looks at explanations and traditions related to this custom. He also discusses keeping this practice balanced so people can eat and enjoy the se'udah.",
+ "subjects": [
+  "Sandak at Berit Milah",
+  "Or Zarua on yoter tob and sadiq",
+  "Kibbud ab va'em",
+  "Rabbi Moshe Sternbuch",
+  "Rabbi Yitzchak Zilberstein in Hashuke Hemed",
+  "Berakhot from the sandak",
+  "Rabbi Chaim Kanievsky",
+  "Customs of Halab",
+  "Rabbi Chaim Palachi in Hayim BaYad",
+  "Maharil and Mizbe'ah HaKetoret",
+  "Et ratson at Berit Milah"
+ ],
+ "questions": [
+  "What should a family do if a grandfather who would be sandak is not observant of Torah and misvot?",
+  "Where did the practice of a sandak giving berakhot come from?",
+  "Did the community of Halab have a tradition of receiving berakhot from a sandak?",
+  "Why does the Maharil compare the sandak to one who brings ketoret?",
+  "How does Rabbi Harari recommend balancing sandak berakhot with the se'udah?"
+ ],
+ "quality": "good",
+ "terms": "sandak should milah time berachot individual thats berit people person rabbi regards didnt dont father giving ketoret several terms whos appropriate even sadiq tob yoter baby baruch fact first moment theres torah circumstance class find hakadosh means others parents question reason righteousness siman speaking words afterwards ago amen anyone asked berakhot bishat certainly chaim children concept day enjoy foremost future grandchildren grandfather hes honor idea interestingly kibud last maharil mentioned might mitzvah mohel nahum observant order partake position ramah shomer sources weeks able abraham adonai asking avinu bad berachah berakot berakotah book books briefly came cant certain child clear come developed discussion doesnt done eastern eliyahu emotion enjoying every filled gave generally generations give halab hanavi havaim highest holding itrason kanievsky later law likened likewise looking maktir menasheh mention merit middle mila minority misfot misvot moments myself need observance part past pasuk positivity potential prayer presence present raised rama receive resh reshmeim respect result saw sense seudah shabbat significant sometimes sourcing suggested suggests talked targumim tell themselves theyre together told tradition traditional tzadik wanting yaakov years yod yosef youll youre ability accept acceptance accepted according achar addressed akashamer alef aleph always among angle appearance appraise appropriateness aruch ask assume avaim aware away ayin baal babies babys balancing bayad beautiful became bechananyam become believe ben beracha berakhah best birkei birth biyom biyoma bnei boys breakfast brooklyn careful caution central chair chavir chupa cite cites citing coming commentary community context continue conversation course critical custom cutting daftet daled daughter deal dealing decades decide dedicated defy demaholata demanded determine different doubling earnestly easiest eat effect emotions ends energy ensure entering envisioning ephraim esav ethics everyone exactly expected experience explain explanations family far fashion feel feels feet finished flock food forth found full fundamentally gemara gimau gives gonozha good goodness gotten granddaughter grandfathers great grew guess haberit hadashim hadlakat hakamim hakdarat hand harm hashem hashuke hatan head hemed hilchot himself hold holds honestly hours hundred imo importance individuals influence intensity intentions island issues itll jewish kala kasim kav kavana kiddushah kivyacho knowledge known knows kohen leadam least legs leolam level lhazor life lines literally long looks machim maintain make masechet masse matter may memory midrashim mikarot minds minhag mishnah mivatel mizbacha morality mornings moshe nachat namesake necessarily neirot never nice none nothing observed observing oftentimes opportunity opposed orzarua orzaruah palachi parent partial party perek pious points posgim potentially practical practice prefer pretty principle prolific questioned quoting ratzon react read records reference referred related religious remember remind renowned resounding response return rich run sadaq saif salota samech samecheh sarah search second security seek send sendkaut set settle settled shalita shometurah shulchan shulchanan significance significantly since sits somehow someone source speak spoke spread staten steadfast sternbuch still suggestions sundack supporting talk talmud targum teaching tefilot tehillim tells though thought thoughts threatening thwart try turn ubal ulehader ultimately understands unhappy upon upstairs vcharot verech verit versed view virit vyesh werent whatever whats whoever whole world writes wrote yaancha yell yeshiva yikabel yisraels yitzchak yitzhak yoma yonatan yotetov yourself youth zarua zichut zikhot zilberstein ziman",
+ "words": 2269,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

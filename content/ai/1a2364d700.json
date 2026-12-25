@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:d5caeee2-7caf-4142-8c25-e46d99d00b4b",
+ "title": "Korach w/ Linda Cohen",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Questioning in Judaism and Korach",
+   "about": "questioning l'shem shamayim Korach arguments for truth"
+  },
+  {
+   "at": 147,
+   "title": "The Words Opening the Parasha",
+   "about": "Vayikach Korach Moshe Kayin and Hevel seeking power"
+  },
+  {
+   "at": 293,
+   "title": "Moshe and the Teaching of Rabbi Jonathan Sacks",
+   "about": "Rabbi Jonathan Sacks claims against Moshe kehuna"
+  },
+  {
+   "at": 389,
+   "title": "Misrayim and the Fallout of the Meraglim",
+   "about": "milk and honey 40 years in the desert meraglim"
+  },
+  {
+   "at": 534,
+   "title": "The Earth Opening, Plague, and Aharon's Staff",
+   "about": "swallowed earth plague ketoret staff blossoming almonds"
+  },
+  {
+   "at": 679,
+   "title": "Emunah and Perspective",
+   "about": "accepting Hashem emunah perspective seeing Hashem"
+  }
+ ],
+ "unsupported": [
+  "challenged",
+  "pursuing",
+  "rather",
+  "complaints",
+  "meraglim",
+  "reflect",
+  "fallout",
+  "staff"
+ ],
+ "claims": [],
+ "summary": "Linda and Robin discuss Parashat Korach, examining why Korach challenged Moshe and how questioning in Judaism is encouraged when pursuing truth rather than personal power. They look at the complaints about Misrayim after the meraglim, as well as how the community reacted when the earth swallowed Korach. They also reflect on emunah, accepting what Hashem decides, and choosing our perspective.",
+ "subjects": [
+  "Parashat Korach",
+  "Korach and Moshe",
+  "Questioning l'shem shamayim",
+  "Rabbi Jonathan Sacks",
+  "Misrayim described as a land flowing with milk and honey",
+  "The aftermath of the meraglim",
+  "The earth swallowing Korach",
+  "The plague and ketoret",
+  "Aharon's staff blossoming with almonds",
+  "Emunah and perspective"
+ ],
+ "questions": [
+  "What is the difference between questioning l'shem shamayim and questioning for selfish reasons?",
+  "What did Rabbi Jonathan Sacks say about deciphering what someone really wants in an argument?",
+  "Why did Korach's followers describe Misrayim as a land flowing with milk and honey?",
+  "How did the people react after Korach and his followers were swallowed by the earth?",
+  "How should a person's emunah guide their perspective when things do not go as desired?"
+ ],
+ "quality": "good",
+ "terms": "hashem moshe youre thats answer dont everyone saying parasha question theres choice theyre weeks coming else korach people tell wasnt against back clearly hes israel questioning reading thank wanted wants week yourself didnt good hashems hmm knowledge next parashat pursuit put story wrong bad clear crazy desert doesnt encouraged end even getting ground happens isnt land last line make night perspective place point power reason robin sad swallowed taking torah whats whole words able accept arguing arguments beautiful better bnai brought cant certain comes congregation cool day death decide described describing die different earth enough feel flowing guys hands hittory honey ignore joined judaism kain karach kaurach keep killed legitimate lives look looking lord makes milk mitzrayim motives nation need ooh part rabbi raising reality shabbat shalom somebody stand start starts talking terms three told true try trying understand wedding welcome went within years actual adabnei adult affecting ago aharon aleinu aligned almonds almost always ambiguous andrews another anthonys anythings anywhere argument armor arms ask atem aviram aware badly begin beginning behind believe bemidbar best bitterness black blossoms book bring brings broken brokenness bunch call care character choose chosen class come community continue conversation corban crew david describe discusses discussion egypt elet emunah ended ends entire ever every eyes far favorite fight find first focus follow fueling gam gathered generation give gives gosh greater guitar hadak haelitano hamat hamitem happen happened hard hate heal hear hevel hishtarer holy honor hopefully hoping humble iharon initial insight interesting james kala karaks kedoshim keem kehuna khalav knife knowing knows kodak kol korok koroks lahamitenu language learn leaves lechem linda living loophole loses lshem maklokets medaglims meeret met mind moshai mosheh move never neymar notes open opened opens opinion opinions outcome padasha pals panashat parashas parashiot partied passage passuk person plague planse podcast possible pray promised protein psychological purpose questions rav react rebellion refresh regular relatable religion result ricky rile riled rising ronnie ronnies rule sacks samatha search seem selfish sense shall shape shemaim shocked should shout showed shows situations slaves sorry sound speaking started starting status stephanie sticks still stood supposed sure surface take talk talks tara tarrad tatan tells theyll though thought thoughts tishtarer today tough tracy truth tune twist ulam understanding upon use utvash values vanessa vayikach vayikahalu vayomer veelenu view villain walk ways whatever works wrote yisrael zvat",
+ "words": 2127,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

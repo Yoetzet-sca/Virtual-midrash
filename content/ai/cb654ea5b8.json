@@ -1,0 +1,92 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2391713175",
+ "title": "Nitzavim Rashi 2",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Grammar of Zeh and Zot in the Torah",
+   "about": "Rashi, Sefer Torah, masculine and feminine, ta'amim"
+  },
+  {
+   "at": 256,
+   "title": "The Desolation of the Land and Mark Twain",
+   "about": "Dor aharon, foreign nations, Sedom, desolation"
+  },
+  {
+   "at": 428,
+   "title": "Exile and False Gods",
+   "about": "Idolatry, Onkelos translation, curses, expulsion from land"
+  },
+  {
+   "at": 587,
+   "title": "Hanistarot Vehaniglot and Communal Punishment",
+   "about": "Hidden sins versus public sins, individual liability"
+  },
+  {
+   "at": 735,
+   "title": "Har Gerizim, Har Ebal, and Mutual Responsibility",
+   "about": "Arebut, crossing the Yarden, role of witnesses, Bet Din"
+  },
+  {
+   "at": 879,
+   "title": "Teshuba in Exile and Ingathering of Exiles",
+   "about": "Rambam on Mashiach, teshuba, returning to Eretz Yisrael"
+  }
+ ],
+ "unsupported": [
+  "alongside",
+  "commentary",
+  "grammatical",
+  "masculine",
+  "feminine",
+  "references",
+  "desolation",
+  "community",
+  "mutual",
+  "sins",
+  "gerizim",
+  "ebal",
+  "contrasting",
+  "transgressions",
+  "exile",
+  "role",
+  "grammar",
+  "false",
+  "hanistarot",
+  "communal",
+  "exiles"
+ ],
+ "claims": [],
+ "summary": "The teacher examines verses in Parashat Nissabim alongside the commentary of Rashi, focusing on grammatical distinctions between masculine and feminine references to the Sefer Torah and the desolation witnessed by future generations. The class discusses the community's mutual responsibility as guarantors for public sins following the covenant at Har Gerizim and Har Ebal, contrasting secret and exposed transgressions. Finally, the discussion addresses the promise of teshuba in exile and Hashem's personal role in gathering the Jewish people back to their land.",
+ "subjects": [
+  "Parashat Nissabim",
+  "Rashi",
+  "Sefer Torah",
+  "Ta'amim",
+  "Mark Twain",
+  "Onkelos",
+  "Har Gerizim and Har Ebal",
+  "Mutual responsibility (arebut)",
+  "Hanistarot vehaniglot",
+  "Rambam",
+  "Teshuba",
+  "Ingathering of the exiles"
+ ],
+ "questions": [
+  "Why does the Torah alternate between the masculine 'zeh' and feminine 'zot' when referring to the Sefer Torah?",
+  "What will foreign nations say when observing the destruction and desolation of the Land of Israel?",
+  "What is the difference in communal liability between secret sins and public transgressions?",
+  "At what historical point did the Jewish people become responsible as guarantors for each other's actions?",
+  "How does Rashi explain the phrasing of 'veshav Hashem' regarding the ingathering of the exiles?"
+ ],
+ "quality": "good",
+ "terms": "thats torah youre back dont god bring hes come hashem pasuk means good sefer theyre whats guy ones didnt eretz happen look place public therefore word gods guys happens make person rashi saw theres yisrael always better curses different happened israel land part people read responsibility talking already anger away book chalak children covenant day end goyim guarantor nation penalize saying shes tarha thrown verb whos witnesses world zeh zot amru bnei call came care carry comes destruction doesnt earth even every exposed give hazel jews job justice left million parashat pay sedom start teach tell telling wherever witness youve 1800s accepted another answer ashi based big bringing brought calling chosen covering depending destroyed earlier echokah eloheinu especially ever everyone face famous far father fault fine finish first follows front guarantee hand haniglot hatorah hazer holy idea ignore illogical initiated interesting ish kadosh keep khaf lahem last letaltel light listen luck meaning mitzvot name need next nofel normal nothing notice noun pause penalties places portion proof pull regard remove requirements shav source split spread sure swamps taamim take teaching teshuva teshuvah today took twain use used uses vayit went weve worship yad yesterday yet 18th 31st abednego absolutely accept acharav achered across aderimah adj adonai aharon akhalot alecha aleph alf almost alot amar amisayel among angry ariv around ashkenazi atnach august author aval avruweta awesome azzeh bacharu bar barishonah baruch baruchu basukah bed beginning behind berit besepher bet beth betim betin bitzrayim blessings bnai bokar borrower bracha breaking brings broken brutal bsefi cafe cant capitalized case causing chose christians cities cloth column coming commandments complaint compromised convert corners correct couldnt cover crossed dain decided derashah derech devukim dikduk directly disaster dispersed distinction divided divukim done door dots drosch eleha eloah else elses elul entire erot everybody evil exactly fair fall familiar fast female fester find fire follow following foods forefathers foreign forward fulfill future gadol galut gather generations given gives giving goes gomer goy goyah grace grow haatha hadekizim haedin haival han hazod hazot heshiv hibdilo hidden hiding high himself history hold house ill imagine inheritance inheriting intervention isha issue ist judge judged judges kabbalah kach kan kayom kekhol ketargumo ketuvah khalot kilalah kill kitubah knows kol kolagoyim ladanay ladona ladonai lahorot lama lamed lashim lashon lat later lazeh leaders learned learning leraah letters letting lfichach lifetime lines listening loanashit looks love maarich major makkah makot malaria male manah mark mashiach matter meanings mechori mentioned meoto mercy mess mete midst mikol mind mnei money morning mosheth move musad muslims nachala names nations netuna nimsa nitzavim nochrim number obligation onkelos oto outside page parasha pasukah patsuk paul pen penal penalized penalty persons pisukh plant power prevent price problem problems proofs proper properly prosecute psukim punches punish purush rabim rambam rasheed reason referring regular remember removed repeat require responsible rough rules salt scenes secret seen sefe seil sent separate serifah shambles sharafei sheaf shehen shesha shifte shortest should show shum sicknesses sifit situation sizes someone stopped stubborn sulfur supposed swapping taameen taata tafha tafhani tafhat talks tarabim tarcha targumo technically tenalefani three time together tough tov transgressing translate translates translation true trying tyebo tzevet tzlepah unkilus uproot using usually vachem vayet vea veshav vhayaki vhu vshum vtaltilinun wanna watching ways weeds weeks whatsoever wheres wholeheartedly words writing written yaanshu yafeh yahid yardin yavu years yenuah yep yesh yifra youll zachar zelazel zer zip",
+ "words": 2994,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

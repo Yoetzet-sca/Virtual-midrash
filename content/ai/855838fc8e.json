@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4y6MV9lXNpUUD3nXmvTRDA",
+ "title": "4:22- Give me tools",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Chapter 4, Mishna 22 and Creation",
+   "about": "Mishna text, Boreh versus Yotser, creation from nothing"
+  },
+  {
+   "at": 144,
+   "title": "Stages of Man's Creation in the Midrash",
+   "about": "Midrash, dust, water, Neshama, evolution of man"
+  },
+  {
+   "at": 283,
+   "title": "Light Emerging from Darkness",
+   "about": "Yotser or, difficulty and success, Yosef in prison"
+  },
+  {
+   "at": 377,
+   "title": "Understanding the Judgment of the Living",
+   "about": "Ha-hayim ladun, Hu atid ladun, judgment after death"
+  },
+  {
+   "at": 426,
+   "title": "The Purpose of Judgment on Rosh Hashanah",
+   "about": "Rosh Hashanah, receiving tools for the year, the Rambam"
+  },
+  {
+   "at": 704,
+   "title": "Looking Forward to the Coming Year",
+   "about": "Future plans, Elul, Tishre, Yom Kippur, prayer"
+  },
+  {
+   "at": 840,
+   "title": "Daily Judgment and Hardships as Berakhot",
+   "about": "Masekhet Rosh Hashanah, daily judgment, health and money"
+  }
+ ],
+ "unsupported": [
+  "terms",
+  "determines",
+  "circumstances",
+  "receives",
+  "bring",
+  "purpose",
+  "forward",
+  "hardships",
+  "berakhot"
+ ],
+ "claims": [],
+ "summary": "This class analyzes chapter 4, Mishna 22, examining the difference between the terms Boreh and Yotser and what it means that the living are judged. It explains that the judgment on Rosh Hashanah determines what tools and circumstances a person receives for the upcoming year. The discussion also addresses how life's difficulties can bring a person closer to Hashem.",
+ "subjects": [
+  "Chapter 4, Mishna 22",
+  "Boreh and Yotser",
+  "Creation of man in the Midrash",
+  "Yosef in prison",
+  "Judgment on Rosh Hashanah",
+  "The Rambam",
+  "Masekhet Rosh Hashanah",
+  "Tools to serve Hashem"
+ ],
+ "questions": [
+  "What is the difference between Boreh and Yotser?",
+  "What does it mean that the living are judged in chapter 4, Mishna 22?",
+  "Why are people judged every year on Rosh Hashanah instead of just once after death?",
+  "How can difficulties and hardships in life be seen as a berakha?"
+ ],
+ "quality": "good",
+ "terms": "good learn year give rosh thats youre hashanah need should hashem nothing judge money god judged come day hes judgment life man people person die dont eyes time today created first last living theres whats bore create didnt end light sorry boreh cant closer death difference different every guy health help helping ladun means mishnah second stage thank work back better boiler broken busy darkness dead difficulty earth excuse great judging kids kippur lives look love midrash past performance punishment sales success takes talk took tools torah wants yearly able adam address already ask away bad became become carpenter company creating creator dealing deen either else even giving gods hard hayim headaches hear hour later least make married morning myself neshama news office often ones please put reading referring roshana salahlana saying sick simultaneously somehow table understand without world yesterday yotser yotzer abor according added alive always amazing amen animal answer anyone asking atid bara based beracha bereshit best birth blew boredom boss brain bringing brought build buy cannot card cell cer challenges chapter child children china coffee coming concept continue continuing conversation correct creation daily dark date decided design designs died difficulties doctors doesnt don doom echayot eden ego elohim elul emerged employees etc eventually evolution evolved evolves excel existed explains eyesight family feed figure final find finished fix forget four fourth free front fulfill future gave gehenna given goes gosech goshech guess habba half hametim happening hatlaqah hayah healthy helped home hook hope hosea hosech hospitals house huatid hub hubaadin hued idea ill indictment infused interesting jail jewish jobs judaism kindness knew knows kol leave libido lidon live looked made makes making masyakha matter meaning men mevin middot mind mishnas mission moments morgan motion moved moving needed nefesh neshamah new next night nihilo nishamah nonsense opened opinion orr osho pause peace perception perform phone pings plans porsche portion prakash prayer problem punch question quickly rabbi raise rambam read real reality realize remember review russian satisfy saul science scientists scroll secretary seer sees seh sends ser settle shabbat shama shamayim shame shammayim shouldnt simple single sit solve somewhere soul space spoke spreadsheet stages stands starting still stop strong stuck supposed taamid tai take technically tell thee theyre third three ties tishrif tomorrow travel tree truth try trying twice ulam ultimately umatsata umay understands upcoming use used using verbs viceroy wait waste water wife wonder wood woods words working works wrote yagata yeshiva yet yocer yod yom yosef yoter yotir yotse yotsea yotseir yotsera yourself youve zero zoli",
+ "words": 2357,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

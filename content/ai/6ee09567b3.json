@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2392477704",
+ "title": "Nitzavim Rashi 3",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Return from Galut and Blessings",
+   "about": "teshuvah in Galut and heart circumcision"
+  },
+  {
+   "at": 224,
+   "title": "Torah Is Not in Heaven",
+   "about": "Misvot are close, oral and written Torah"
+  },
+  {
+   "at": 438,
+   "title": "Life, Good, Death, and Evil",
+   "about": "examining verses on life, death, and reward"
+  },
+  {
+   "at": 651,
+   "title": "The Prayer of Rabbi's Maidservant",
+   "about": "Gemara story about suffering on deathbed"
+  },
+  {
+   "at": 876,
+   "title": "Heaven and Earth as Witnesses",
+   "about": "why Moshe summoned heaven and earth"
+  },
+  {
+   "at": 1100,
+   "title": "The Lesson from the Sun and Earth",
+   "about": "creation following Hashem without reward"
+  },
+  {
+   "at": 1203,
+   "title": "Clinging to Hashem and Emulating His Ways",
+   "about": "consuming fire and selecting life"
+  }
+ ],
+ "unsupported": [
+  "passage",
+  "maidservant",
+  "illness"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines verses in Parashat Nissabim with Rashi, focusing on the return from Galut, the closeness of the Torah, and the call to follow the path of life and goodness. He explores why heaven and earth serve as witnesses and analyzes a passage from the Gemara regarding emulating Hashem and the prayer of the maidservant of Rabbi during his illness.",
+ "subjects": [
+  "Parashat Nissabim",
+  "Rashi",
+  "Teshuvah in Galut",
+  "Torah shebikhtab and Torah shebe'al peh",
+  "The maidservant of Rabbi Yehuda HaNasi",
+  "Heaven and earth as witnesses",
+  "Emulating Hashem's ways",
+  "Hillel and the convert"
+ ],
+ "questions": [
+  "Why does the Torah say that the Misva is not in heaven or across the sea?",
+  "What is the meaning of blessings being granted letovah?",
+  "Why did Moshe Rabbenu call upon heaven and earth to stand as witnesses?",
+  "How can a human being cling to Hashem according to the Gemara?",
+  "What story does the Gemara relate regarding prayer during intense suffering?"
+ ],
+ "quality": "good",
+ "terms": "youre thats good dont hes world chayim life hashem should theres tov torah talking give listen look means saying moshe apple baruch rashi story sun telling always bad cant choose doesnt first kaddosh keep mavet orange people place plant point supposed away back chaim cling close come covered depends four heart hope land love make mavit need pasuk praying rabbis read reward still today true wants whatever witnesses absolutely alive bring created die earth far fine follow god guy head ill last live manas matthew mind minute mitzvot morning next placing put question rabbeinu shemaim sky stopped tachtonim take tell teshuvah thank whos according adam adonai anymore around ask ayom barley bchol beficha ben blessed call cause chachamim change children clean coming commanding connected correct curses death depending difficult elecha enemies every exactly explanation fighting forefathers forever friends gala galut gemara gods grew grow haitabashamaiim happen heaven hidden long messed months multiply national natsrah never notice order page pain pick piece play plenty pointing pray process receive rest roof screaming sea seems sefer separate serve shaman side society son start statement suffering tashuv tefillah theyre took toran tremendous ubevavecha vatetet vav waiting ways whats wheat whole within without wondrous word worse yehidat yonim zohin 19th 1st able absolve against agony agree ahead ala align allah allowed aloi already amen amma animals another anybody aoved appreciate arabin argue aris ashelema aside asked asking assistant atah baasayadecha barachah barakah barakha bashamaiim bazook bchukotah bed bee beezat bekhtav besefer best bet betray bichayim big blanket blessing blue bokit book bow bracha bringing brings brit brother bsfer bshema build business bzeh calculate called came cases categories certain chapters chase chukim coma considered consuming continuation continue continuing convert couldnt course cover cross crying cycle davka day deathbed define destroyed dev didnt direct disagree distorted drive east echa eishem elu emechah emphasized emphasizing emulate euthanistic even everybody everyone evil excuse excuses explain eye fake figure filah find finish finished fire flip forth front ger giant gimel gmanah goes goodness gotta great ground guys habibi hachayim hakadosh halei hama hamabit hand happily happy hara haraah haram hard hashanah hatob hatorah hayere hayita hazeh hazid heavens high hillel hospital housekeeper hus implication improved inherit intense interact interacts interesting isnt itself joy judaism jump karove korbanot kula laasoto laava lachem lamed lameda lankulo lead learn learning least lecha lefanecha lefnet letovah levavicha light listening lives living lkhabiro lmakom logic loud making manah maniyot mazzeh meaning mekhuset meod mevrayam milah minamizrach mishavika mishlele mishnud mitzvah mitzvotah mosque mouth mufle nashi natati near nechokah netna nice niflet nitzavim noise nurse omeam ones onto opinion opportunity output overpower paper parashat part passed pasu path peace pedro pelaim pele perak perush pluck pointed polish prayer preempt proactive probably promised proved published punishment puranot purpose push pushed rabbi raih rashis ratof reason reeh reference remember remove repair return rifu rise room rosh rough sacrifice san sason saw scenario schermann seeds september shahar sham shamaim shamayim shech sheilu shema shmur sin slash somebody someone sometimes sorry sources special spoke stand started starts staying stop stops suffer suns sunset syllable taabedun taloi teach tetvav tevahim therefore thousand threw throwing time told ton tree trying turn tzera tzvot ubealpeh uchol ulu understand use veatov velo vid vimtasera vir visit vkitubah vot vravita vta warned wasnt watch went whipped wholeheartedly win wipe wiping wise wonder worries worry worship written wrong wrote years yedah yesterday yet yisrael youll youve zot וחיית ומשפטיו ורבית לשמון מחוקותיו מצוות מצוותיו תקיפת",
+ "words": 2990,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,88 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:33f99d33-a99d-45ef-8439-07263cc620c0",
+ "title": "Ḥullin 113 - No Prohibition to Cook Unkosher Meat and Milk",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Salting and Washing Meat",
+   "about": "Rav Huna, slaughterhouse washing, coarse salt, intestines"
+  },
+  {
+   "at": 134,
+   "title": "Salting Portions and Breaking the Neck",
+   "about": "Salting pieces together, blood absorption, stealing by weight"
+  },
+  {
+   "at": 314,
+   "title": "Mishna on Bird Meat and Cheese",
+   "about": "Bird meat and cheese on a table, de'orayta versus de'rabanan"
+  },
+  {
+   "at": 434,
+   "title": "Kosher and Non-Kosher Species with Milk",
+   "about": "Behemah tehora, non-kosher species, deer, Rabbi Akiva"
+  },
+  {
+   "at": 614,
+   "title": "Rabbi Yose HaGalili on Nevela and Birds",
+   "about": "Linking nevela to meat and milk, mother's milk, birds"
+  },
+  {
+   "at": 725,
+   "title": "Deriving Other Animals from Gedi",
+   "about": "Gedi ha'izim, Yehuda, Ya'aqob and Rivka in Beresheet"
+  },
+  {
+   "at": 1023,
+   "title": "Shemuel's Derivations from Gedi",
+   "about": "Heleb, nevela, fetus, blood, placenta, male milk"
+  },
+  {
+   "at": 1203,
+   "title": "Counting the Derivations and Isur Hal Al Isur",
+   "about": "Repeating gedi, blood and placenta exclusions, terumah"
+  }
+ ],
+ "unsupported": [
+  "tractate",
+  "concerns",
+  "remaining",
+  "verses",
+  "mentioning",
+  "take",
+  "effect",
+  "portions",
+  "yose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains laws of salting meat from Tractate Hullin, including the steps of washing and salting and concerns about blood remaining inside. The class then examines Mishnaic sources regarding meat and milk, analyzing which animal species are included under the Torah prohibition and how verses mentioning a kid are derived. It also addresses statements of Shemuel on whether one prohibition can take effect over another prohibition.",
+ "subjects": [
+  "Hullin",
+  "Salting meat and washing blood",
+  "Stealing weight from blood inside meat",
+  "Basar behalav",
+  "Behemah tehora and behemah temea",
+  "Rabbi Akiva on bird meat and milk",
+  "Rabbi Yose HaGalili on nevela and milk",
+  "Gedi ha'izim verses in Beresheet",
+  "Shemuel on gedi and behalav imo",
+  "Isur hal al isur"
+ ],
+ "questions": [
+  "What order of washing and salting is required to remove blood from meat?",
+  "Why is it forbidden to cook meat with milk from a kosher animal but not from a non-kosher species?",
+  "Does the Torah prohibition of meat and milk apply to wild animals or birds according to Rabbi Akiva and Rabbi Yose HaGalili?",
+  "How does the Gemara derive that the word gedi applies to cows and sheep, not only young goats?",
+  "Can a prohibition of meat and milk apply to fat or an animal that is already nevela?"
+ ],
+ "quality": "good",
+ "terms": "milk meat kosher blood gedi animal prohibition prohibited apply pasuk thats torah therefore behemah means comes non shemuel even goat goats rabbi salt cook dont gidi species three eat isur nevelah specifically already another haizim mishnah theres wash applies gdi general learn meaning opinion people place since stealing together word youre akiva amar bird birds chaya exclude imo piece shechita times violate young absorbed inside make mothers nevela places selling should someone twice answer chilev doesnt eating haya include kid law mid neck need paradigm part permitted problem rav regarding rizim salting sheep six statement table teach teaches term thinks time top use according bchalev cheese chicken come contexts dam definition desecrated didnt different domesticated elazad excludes fat fetus first food forbidden galilee hal heavy himself intestines izim lehosieta limbs lrabot name next placenta second sent tameh temeah weight words yehuda asks bachalav basar behalav benefit big bone break buy cant case cases chaleb coming considered cooked cooking cow cows dairy damar defined deodayta deorayta derivation die dies difference disagrees eats ela emitting every extra fact follow follows gdayi gediya gemara hayah heh hes however huna included infer last lifeblood limit limiting long lotavashel making male may melamedin meshashia neemar pound prohibitions question rebbe repeated saying sense side slaughterhouse specifies still tehora tehorah terumah theyre type umediech understand unless vessel washed yosea absorb addresses agree agrees akar akiba aleman alemeemar although altogether always answers anytime ask assume assuming asu attached azad baal baalmahu baat bachalev baraita basad basah basic bchalav bchilev bechalav become becomes bemashmah besad better biyose bother brashit breaks brought bvnei cannot certainly chaiya chal chalev chidush coarse colon context contradiction count dea dead death dechanta deer defines defining definitely demiet derabanan derives desecrates deserve died disagreeing discussion dressing either else emaa emar emitted enter everywhere example exception explains explanation figure filopara fine fits gdaye gedihu gets gideon gives growth hagalili haidia hakoma hanich happens hatam heres hold holes includes inclusive ingredients integral interesting itima kama kan kasabash kenadi kera keshah ketiveh kids kill kira kol kom lav laws lead learned leave leman lenient levashel liable life lines link liquid lotemeshel machazikim maik mammals matter meant meayim mediach mehad merely meshel meta metah methodology mileh mina minahaneh mioteh mishum mistake molech mother nafke nahar neme nevertheless number obviously oneself orot otherwise outstanding pasukim pematitatana penalty perforated perhaps pieces pirasha placing point possible produce proper put putting quoting rather ravuna read rebiyosei rechamana reconcile rectum repeating rivka robbing roll rule salted saw secretion seem seemingly seems sell separate setama shake shalil sheasu shemamina shen shena shilya skins slaughter small sometimes specify specifying spiral splits stabbing stam statements staying stays step suggests tahor talking tamer tanakama tanakamah tanakh targema taught teacher tebashel teko telling temea tereh teruma tevashel thereby tirumah tochilu true umavliyadambevarim umeayah umeetubo umeta umolech unanswered usual vehalav velelef veshelianame vhadra violates violating vrachel vshane wanted wants washing ways whatever whenever whole without worry wrong yaaqob yishlach אומר",
+ "words": 3370,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

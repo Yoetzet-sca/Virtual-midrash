@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2385679446",
+ "title": "Saying \"Shalom Alekhem\" on Friday Night (1)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Saying Shalom Aleichem on Friday night",
+   "about": "Kol Yaakov Sidur, ministering angels, Shalom Aleichem passages"
+  },
+  {
+   "at": 103,
+   "title": "The beraitah of the two angels",
+   "about": "Rabbi Yosef Bar Yehuda, table set, positive and negative angels"
+  },
+  {
+   "at": 209,
+   "title": "The difficulty with Barekhuni LeShalom",
+   "about": "Keter Rosh, Rav Chaim Volozhiner, the Vilna Gaon, free choice of angels"
+  },
+  {
+   "at": 327,
+   "title": "Defenses of Barekhuni LeShalom",
+   "about": "Masekhet Sanhedrin, Rashi, Rav Moshe Feinstein, Harambam's principles"
+  },
+  {
+   "at": 446,
+   "title": "The question on Besetekhem LeShalom",
+   "about": "Ya'avet, Hatam Sofer, Mahasit HaShekel, the Hida in Mahazik Berakha"
+  },
+  {
+   "at": 581,
+   "title": "Beshibtekhem LeShalom",
+   "about": "Dwelling in peace, Sephardic inclusion, angels staying"
+  },
+  {
+   "at": 646,
+   "title": "Maharas Hiyut on the meaning of angels",
+   "about": "Maharas Hiyut, Harambam in Hilkhot Mezuzah, tefillin, sesit, mezuzah, good deeds"
+  }
+ ],
+ "unsupported": [
+  "connecting",
+  "beshibtekhem"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the practice of saying Shalom Aleichem to the ministering angels on Friday night before Kiddush. He addresses questions raised about asking angels for a blessing in Barekhuni LeShalom and saying Besetekhem LeShalom upon their departure. He also presents an explanation from Maharas Hiyut connecting the angels in the Talmud to a person's own misvot and positive deeds.",
+ "subjects": [
+  "Shalom Aleichem on Friday night",
+  "Two ministering angels accompanying from Knis",
+  "Barekhuni LeShalom",
+  "Rav Chaim Volozhiner and the Vilna Gaon",
+  "Rav Moshe Feinstein on asking angels for a blessing",
+  "Besetekhem LeShalom",
+  "Beshibtekhem LeShalom",
+  "The Hida in Mahazik Berakha",
+  "Maharas Hiyut on angels and misvot",
+  "The Rambam in Hilkhot Mezuzah"
+ ],
+ "questions": [
+  "Why do we turn to angels and say Barekhuni LeShalom if angels do not have free choice?",
+  "Why does the song say Besetekhem LeShalom if we want the angels to stay in our home?",
+  "What is the meaning and background of saying Beshibtekhem LeShalom?",
+  "How does Maharas Hiyut explain the positive and negative angels that accompany a person home on Friday night?"
+ ],
+ "quality": "good",
+ "terms": "angels should home statement dont friday blessing night shalom malach positive lshalom peace saying set thats turning aleichem rabbi theres turn yaakov angel bless btseitechem gemara malachim prayer request sidur youre appropriate barechuni baruch bshiftichem cant come forth means ministering ourselves passage rav shabbat speaking theyre years according against amen another appropriately beraitah book brought context deeds departure description feinstein first following furthermore hang harambam inappropriate job knis least leshalom life maintain mezuzah mitzvot moment moshe need negative pause per person point practice rab respect return shouldnt sit skipped suggests talmud tell truth understand yeshiva ability agents ago appreciate arrives ashkenazim assist atah begin besetichem bet bring bringing candle chaim chairs chetah conversation couldnt didnt doesnt dwell either everyone foremost gimau greet haddevil halacha hard hen hiyut issue kicking kiddush leave lit maharas make mention mercy might mindset name next nice parentheses part perspective place praying question quickly rabbis rashi remember reminders requesting resh role samech sending sense sephardic several siman sitting situated situation skip statements suggestion supposed table take task tefilin tob torah tovim ultimately upon vav velozhener verses week whats yod yohanan accede accompany accompanying addressed aharonim aheret aid always amdin among amru amudvet angelic angles apparently arm around arrival aruch ashkenazi aside ask asking assistance assisting assists assume assumption attempting avinu bad bam bar barechun barikuni basis beal beautiful bechira bed beings believe bend beracha besetecha beshiftichem better bevoecha bishiv bizroo boachem bothered bshiftahim call camp camps capability chaos choice circumstance cites commentaries commentary communities conception conceptual conclude concludes conduit conjuring continues conversations countries course craziness created dechem defend defense demands depart depict depth describes descriptions details dialogue difficulty discuss done earlier eastern easy emdin empirik enemies entirety entrance escort escorting even every example explaining explains fact factual faith family famous fell fifth finds focus foes freedom fulfill fulfilling full gaon garment generally getting give giving gord great greater greeting guess hachamim hachanim hachidan hakadosh hakol hamalachim harah haram hasharet hashekel hashem hatam havent head heaven help helps hes hilchot holiness hope house household hundred hundreds imagination imagine impossible inclination inclusion indeed individual inform informants inotvav inshallah inspire intermediary interpreted invite inwardly isnt israel itll ive jared kach kete koho kol korho last lastly later legends legs levi literally logic longer look looking maasei maasim machasit maharat mahazik makes malachi man maran masechet meal meamessinet meant memdalid mentioned mentions middle mivilna moments mount necessary needs nights nishalom notion omer onei ones onset others otomilahato outside page passages passed pasuk peaceful philosophy piyut pointing positivity posture pray precedence preparations presence previous principles proper put questioning questions quote raomer rason rather rationale reading ready reason recently records regards regular remind reminding removing repeat reside respond responds returning rosh sanctity sanhedrin saving second seems sensitively sheteh sheyesh shiv shmatzilin shulchan siddur side similar sin sinful sing sinning sissit sofer somebody sometimes somewhat song sounds speak specific spent start stay still straightforward strength strengthening summer sure swoop talked techeh tefillah tefillin telling terms themselves theological therefore thinking thought three threefold time times today together tonight tosef tov traditional trouble true try understanding understood unless unprepared unquote verosho visit vracha wait wayne wearing weeks welcome whatever whos without wont words world writes wrong wrongfully yaavet yehi yehu yehuda yeshub yosef yourself zahiyot",
+ "words": 2438,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

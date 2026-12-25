@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:a1fba53f-4311-48f4-abe5-b7902a5ebc51",
+ "title": "Unpacking Midrash Perashat Emor episode 4 - Day 1",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Four Minim in Parashat Emor",
+   "about": "pesukim on Sukkot, the four species, taking them on the first day"
+  },
+  {
+   "at": 48,
+   "title": "The Midrash's Question on Day One",
+   "about": "why the pasuk says day one instead of the fifteenth day of Tishri"
+  },
+  {
+   "at": 97,
+   "title": "Hag HaAsif and Reinvesting in Torah",
+   "about": "the summer harvest, parnasa, and shifting focus to Torah on Sukkot"
+  },
+  {
+   "at": 249,
+   "title": "Making Today a New Day One",
+   "about": "moving past old obstacles, starting fresh, and choosing personal change"
+  }
+ ],
+ "unsupported": [
+  "commandment",
+  "refers",
+  "instead",
+  "fifteenth",
+  "completion",
+  "renewed",
+  "dedication",
+  "study",
+  "draws",
+  "personal",
+  "serve",
+  "overcome",
+  "past",
+  "positive",
+  "making"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Parashat Emor regarding the commandment to take the four minim on the first day of Sukkot. He discusses why the Torah refers to the holiday as \"day one\" instead of the fifteenth of the month, explaining how the completion of the harvest allows for renewed dedication to Torah study. He then draws a personal lesson on how any day can serve as a \"day one\" to start fresh, overcome past obstacles, and make positive changes.",
+ "subjects": [
+  "Parashat Emor",
+  "Sukkot",
+  "Arba'a Minim",
+  "Bayom Harishon",
+  "Hag HaAsif",
+  "Parnasa and the harvest season",
+  "Torah study after the harvest",
+  "Starting fresh and personal renewal"
+ ],
+ "questions": [
+  "Why does the Torah describe the start of Sukkot as \"day one\" if it begins on the fifteenth of Tishri?",
+  "How does the Midrash connect the conclusion of the harvest season with Torah study?",
+  "What lesson does the Midrash's view of \"day one\" offer for someone feeling stuck in old habits?",
+  "How can a person use the concept of Sukkot to create a fresh start in their daily life?"
+ ],
+ "quality": "good",
+ "terms": "day today midrash new should sukkot first take holiday yourself 15th always asks four make pasuk season torah cant change dont harvesting jewish opportunity parnasah point tadir theres 17th basic begin beginning behind busy couldnt days done else great happen hashem hope invest involved minim needed people produce pshat saying second seven shabbat shake thats understanding adunayah ahead aina amim answers arava aside ask baanav baarbe bringing calendar called case caught celebrate chag chagim challenge chance come concept continue conversation creating currently dealing discuss discusses eam emor end entering etzadar etzavot everyone famously fantastic field focus forgetting forward free fresh haasif hadas half happy harishon high holidays ikhem indeed ingathering inside inspiration intents invested investing ithnea iyad iyar kapot kavtem ken khtham kodem korbanot lachem last leaf learning lesson long lula mark marks may meaning mentioned might mind months moving nahal nonetheless obstacle parasha parashat pashuk perhaps pesukim planting pull purposes putting question quo rainy referred regarding relationship rezul shibat simple species start status stuck stuff summer sure talked talking teach temarim text therefore thought three time tishri try trying turn understand unpacking usma vayom vedrog veers venture whatever wonderful work year yesterday yourselves ביום הראשון",
+ "words": 837,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

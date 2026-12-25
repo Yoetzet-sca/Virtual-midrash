@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2380328859",
+ "title": "Drinking From Beverages Sold in Glass Bottles",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Glass Bottles and Tebilat Kelim",
+   "about": "Snapple bottles, root beer, Masekhet Abodah Zarah, Parashat Matot"
+  },
+  {
+   "at": 128,
+   "title": "Biblical or Rabbinic Obligation",
+   "about": "Shulhan Arukh, Rambam, glass utensils, prohibition of usage"
+  },
+  {
+   "at": 248,
+   "title": "Rabbi Herschel Schechter on Pouring into a Cup",
+   "about": "drinking directly, kleh tashmish, pouring into cups"
+  },
+  {
+   "at": 353,
+   "title": "Mindset of the Purchaser",
+   "about": "Peri Tebu'a, Helkat Yaakov, Rabbi Asher Weiss, acquiring the beverage"
+  },
+  {
+   "at": 475,
+   "title": "Intention of the Producer",
+   "about": "Rabbi Moshe Feinstein, soda producers, selling drinks versus utensils"
+  },
+  {
+   "at": 592,
+   "title": "Partnership and Lack of Purpose",
+   "about": "Rabbi Yechiel Yaakov Weinberg, non-Jew partnership, to'elet for immersion"
+  },
+  {
+   "at": 701,
+   "title": "Hazon Ish and Opening the Bottle",
+   "about": "Tzitz Eliezer, Hazon Ish, opening sealed bottles, creating a keli"
+  },
+  {
+   "at": 902,
+   "title": "Practical Conclusions on Drinking and Reusing",
+   "about": "drinking directly, reusing glass bottles, Halakha lema'aseh"
+  }
+ ],
+ "unsupported": [
+  "laws",
+  "preferred",
+  "lack"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether one may drink directly from store-bought glass bottles, such as root beer or soda, without first immersing them in a mikveh. He reviews the laws of tebilat kelim from Masekhet Abodah Zarah and examines several halakhic views regarding whether the bottle is considered a utensil bought from a non-Jew. He also considers whether opening the bottle creates the utensil or if pouring the drink into a cup is preferred.",
+ "subjects": [
+  "Tebilat Kelim for glass bottles",
+  "Masekhet Abodah Zarah",
+  "Shulhan Arukh Siman 120",
+  "Rabbi Herschel Schechter",
+  "Rabbi Moshe Feinstein",
+  "Rabbi Asher Weiss",
+  "Helkat Yaakov and Peri Tebu'a",
+  "Rabbi Yechiel Yaakov Weinberg",
+  "Tzitz Eliezer and the Hazon Ish",
+  "Drinking directly versus pouring into a cup"
+ ],
+ "questions": [
+  "Is a person permitted to drink directly from a glass bottle without immersing it in a mikveh?",
+  "Why did Rabbi Herschel Schechter tell students to pour Snapple into a cup?",
+  "What is the halakhic status of tebilat kelim for glass utensils?",
+  "How does the Hazon Ish view opening a sealed bottle of soda or beer?",
+  "Does buying a drink mean that a person acquires the glass bottle as a utensil?"
+ ],
+ "quality": "good",
+ "terms": "utensil glass youre bottles beer bottle using dont regards directly jew kelim non snapple thats even need possession drinking root circumstance drink maintain question rabbi tevilat use wasnt beverage immersing made people theres afterwards alternatively day issue means obligation purpose shohan torah age aruch buying cup instead jews matter pour produced purchaser rabbinic save shabbat siman thinking todays utensils akin another based conversion difficult eli end first forth halakha hes immerse immersed immersion mention mentioned mindset name never open opened position production relevant selling seltzer sold son take theyre time yaakov already approach approaches believe cant certainly claim clear coke company course dealing deesh didnt different dipped eliezer entirely fact five foremost four gemara give great havent hazonish individuals intention item longer makes might mishnah morning needs number person planned plastic point probably problem put realize reused second showing somewhat speak sri status talking tashmish today together turn university unless usage wanted wine yeshiva according affected ago always back background biblical book brief called case cents certain considered context created creative dafain dignified dispute doesnt dweck effect example explains food full happened home ill imagine interested itself knife kofkaf last level lips long maaseh maintains make making mentions moment nothing onset opposed partnership per period plan posek poskim potentially process producers provided purchase purchased removed reuse schechter set several severe shach sheelot should similar sitting soda specifically still straw strict suggests table talmud tefillah tevilah though trying understand understanding usable violation week weinberger werent whatever whats whether words wouldnt yet youve actual addressed adhere adonai aleph allowed alongside alternative although amen amongst amut angle angles animal answer appropriate argue argues argument arise arises arrived asher ask asking assume avodah avoid avraham away bam baruch became becoming behalf bet biased bought briefly bring bringing brought buy came care careful centers challenge charge cheaper choice cites class clay clever coca cola comes coming contention contrasting convert cool couch couching counts crazy creating critical crowd dafin dalit davodah davut debate dedicated deem dekochavim deodam derived device difference dip direction directions dishwasher done draw dwecks easily eating else enough explicit extension find following forgot framing fridge fulfill furthermore generally gerut getting glitz good goyim guess halachic half haram hard hazaran hazon healthy heder hei helik helikbet helkat herschel heth historically honor hope household hushed ice idea initial initially intents ish jewish kaf kafdav karlet keli kidding kleh kof koftet lastly least lenient less lhalacha look machlok mahmir maintained maintaining masech masechet maseich matot meal meant medium met metal metals midrabanana mikveh milk minha mitzvah mordechai moreover myself nafkamina nature needed needing new nonetheless normal obligations obsolete ones opening opportunity opposite others ourselves owned parashat part partial permitted pesach pesukim piri place planning positions possible pouring preparation prii problematic produce producer producing prohibition prohibitions proof punchline purchasing purposed purposes putting qualification qualify quantified quantify quoted quoting raised ramifications ramosha rare rather reality realized realizing reasons receptacle refill remembered removing rendezvous repeating result retroactively reusable reusing rishonim saif saifi samech saying sealed sense serve sets seuda shaq sheelotu short show shows significance since sisse sit slaughtering snap sodostream solve someones sourcing speaking special spilling stam standard stating staying stop storage story stringent strong studied suggested suspense syrian taken taking tea tell tenuous terms teshbot tevoa thank thankfully thought tishubot tivila tivilay tivua toelet told took translates tremendous tshuvot type tzitz tzitzeliezer ultimately upon used usually veamen veheter vheter voice voldenberg voss walked water weeks weiss whos without wont work world worry writes years yechiel yehuda yerushalman yerushalmi yeshaya yisrael yisru yisur yisuvaheter yod youd youll zarah zaran",
+ "words": 3164,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

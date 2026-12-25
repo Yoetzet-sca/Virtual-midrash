@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2393655144",
+ "title": "Vayelech Rashi 2",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Song of Ha'azinu as Testimony",
+   "about": "Ha'azinu testimony Torah forgotten"
+  },
+  {
+   "at": 193,
+   "title": "Hashem Commands Yehoshua",
+   "about": "Yehoshua land Moshe"
+  },
+  {
+   "at": 284,
+   "title": "Putting the Sefer by the Aron",
+   "about": "Aron Leviim Luhot shelf tefahim"
+  },
+  {
+   "at": 427,
+   "title": "Gathering the Elders and the Trumpets",
+   "about": "hasosrot trumpets elders Shamayim Aretz"
+  },
+  {
+   "at": 531,
+   "title": "The Days of Yehoshua",
+   "about": "after death Yehoshua student"
+  }
+ ],
+ "unsupported": [
+  "closing",
+  "pesukim",
+  "blown",
+  "assemble",
+  "nation",
+  "verse",
+  "refers",
+  "death",
+  "putting",
+  "days"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer reviews the closing pesukim of Parashat Vayelech with Rashi, focusing on the song of Ha'azinu and the promise that Torah will not be forgotten. He discusses Moshe commanding the Leviim to put the sefer next to the Aron, as well as why trumpets were not blown to assemble the nation. He also explains Moshe addressing the elders and how the verse refers to Yehoshua when speaking of Moshe's death.",
+ "subjects": [
+  "Parashat Vayelech",
+  "Rashi",
+  "Song of Ha'azinu",
+  "Aron and Luhot",
+  "Yehoshua bin Nun",
+  "Hasosrot",
+  "Leviim",
+  "Shamayim and Aretz"
+ ],
+ "questions": [
+  "Why was the song of Ha'azinu given as a testimony for B'nai Yisrael?",
+  "Where was the sefer put in relation to the Aron?",
+  "Why were trumpets not blown to assemble the people on Moshe's final day?",
+  "Why did B'nai Yisrael remain faithful during the lifetime of Yehoshua?"
+ ],
+ "quality": "good",
+ "terms": "yisrael theyre aaron bnai moshe haazinu hashem land lord next thats yeshua youre bring didnt put alive back guys happen hes inside meriah rashi six three told top anetz anger day die gather luchot page path people saying sefer shammai shira side song square talking testimony trumpets witnesses wrote yahushua yehoshua yesterday amur bad baruch big bnei calculations call created cube end good happens hayom hear higher interesting ive look mahluk means nebuah never passage pasuk pet promised question rabbi shamayim should standing start still stopped stubborn student take theres time torah use used vayisav vtaaretz whats worship youll 21st 3rd actions adati afanav aida alav aleph alf allowed amar amen angered antahash anyway appointing aretz aron asalika ase asher attached avonai away bam barit batra bchatzotzot bed beezat bin bokitob brought calculate called came cant carrying china comes coming commanded commandment commended covenant daled dead decide deep derich destructive devil died dies difficult directly doesnt dollar dont earth eat edge elai elders elul essence even ever fat feels find flat flowing forefathers forget forgot forgotten fully god gods goes golf grow guess haadonai haaviv hachmei hakadosh hands hatam hazrot head hich history hold holech honey house ill israel isuni kahal kahat kegopo kilu king klapesh laid last later learn least leave lecha lemala letter leviim levim lfish lhakil life lolam lukot lying make man mathematical meaning mekan milk mitzad morning moshah mouth musav near nechlekubo neemar neshama neymar nice night normally numah nun obviously officers offspring ones opinion order ose oto outside parashat periklam physically pizaro placed point problems promise rabbeinu raised ready rebel refoah remember room sabbath sail sallai satiated sayol second september shaladam shamor shelf shemaim shitalmido shot sideways sixth size sorry speak starts strong sufe sunni sure tachim taku talks taught teach tefachim tell themselves therefore tishkak today transgressed treti tribes troubles truth turn type vayilich veamen versus vlo voice warn warned week went whatever whole whos word wow write writes yavod yetzir yimei yitzro yourself youve yud",
+ "words": 1489,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

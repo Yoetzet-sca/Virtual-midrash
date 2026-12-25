@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6Skyu44mAuNiB6Hw8RJKnk",
+ "title": "5:3- Testing Testing",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Avraham Avinu and the Ten Tests",
+   "about": "Pirkei Avot 5:3, why Avraham is called Avinu, passing tests on to descendants"
+  },
+  {
+   "at": 142,
+   "title": "Why Does Hashem Test Man?",
+   "about": "Knowing theory versus action, world of Asiyah, potential into reality"
+  },
+  {
+   "at": 278,
+   "title": "The Concealment of Elohim in a Test",
+   "about": "The name Elohim, Netivot Shalom on isolation and lack of clarity during tests"
+  },
+  {
+   "at": 510,
+   "title": "Serving in Darkness and Ahava Sheteleyah BaDavar",
+   "about": "Conditional love, Meshekh Hokhma on the Seder in galut, serving like the moon"
+  },
+  {
+   "at": 829,
+   "title": "\"Ve'amad Bekulam\": Standing in Prayer",
+   "about": "Netivot Shalom on Tefila as the key to passing trials, asking Hashem for help"
+  },
+  {
+   "at": 967,
+   "title": "Adversity as an Opportunity for Elevation",
+   "about": "Nisayon from the root nes, breaking or breaking records, growing from challenge"
+  }
+ ],
+ "unsupported": [
+  "context",
+  "isolation",
+  "interprets",
+  "spiritual",
+  "elevation",
+  "sheteleyah"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi discusses the Mishna in Pirkei Avot regarding the ten tests of Avraham Avinu and why he is specifically referred to as our father in this context. He examines why Hashem tests people, the feeling of concealment and isolation during a nisayon, and how the Netivot Shalom interprets \"ve'amad bekulam\" as turning to Tefila. The class also explores teachings from the Meshekh Hokhma on serving Hashem in darkness and using adversity for spiritual elevation.",
+ "subjects": [
+  "Pirkei Avot 5:3",
+  "Avraham Avinu",
+  "Ten tests (Asara Nisyonot)",
+  "Purpose of tests",
+  "Name Elohim vs Yud-Keh-Vav-Keh",
+  "Netivot Shalom",
+  "Ahava Sheteleyah BaDavar",
+  "Meshekh Hokhma",
+  "Tefila during adversity"
+ ],
+ "questions": [
+  "Why does the Mishna refer to Avraham as \"Avinu\" specifically when mentioning his ten tests?",
+  "Why does Hashem test human beings if He already knows what they will do?",
+  "Why does the Torah use the Divine name Elohim when describing the test of Avraham?",
+  "How does the Netivot Shalom explain the phrase \"ve'amad bekulam\"?",
+  "What is the connection between a nisayon (test) and being elevated?"
+ ],
+ "quality": "good",
+ "terms": "test hashem thank thats youre love hes abraham theres elohim feel tested passed should avinu help pass person tests whats avraham look moon shalom ask didnt doesnt dont guy mishnah pray theyre world alone easy end even gone greatness jew people ten come davar day different father feeling generations god knows loved make maror means never second seder serve time able ahmad always amen answer better cant conceptually gemara happens interesting judge kaddish names night nisa opportunity pesach philosophy physical religion someone stronger supposed tester theory use waiting yaakov ago ahava aliyah apply believe break called capable challenge character clarity clear closer columbus coming committed david death deep every example explains facts failing fall far finally food fulfill genes give given goes good grow helping hiding historical idea inspiration isaac kain keh learned learning living looks marcus matzah mistakes money name need netivot nisaat noah notes others pasuk patele please potential prayed previous progress question rabotai raise remember renata robert shines show side sometimes spouse stood sun talk tell telling truth try vate vha wasnt without years yud achieving action actualizing adversity afterwards ahavah ahu akhidah akiva alava aliyat allah almost along already altar although amidah anochi answered anti arhava around asara asiyah assistance ava avedo avot azarqa baba back bad badavar baddavar banner baruch bat bayom beautiful become bereft bereshit besa best bezat bigger bright bubble call came care carefully challenges change child children chochmah class clearly climb closeness color colors comes comfortable commit concealment connected connection correct corruption counselor counts covid creator crumble dabbling darkness davir decide dedicated deeper definition divorce divorced dollar dumbledore eat eda ela ele elements elevate epigenetics esau esav everyone excuse explained explaining face fact fades family fanecha features fed feels files first fiv floor flying follow forever forget fulfilling galut galutz geriz great guess hadavar haggadah hailokim hallmark hand happen happy hard harder hasteir hasteira hava hear hebrew hevete historically history hmm hogwarts hole honest house ideas immoral integrity isolated item ive kabbalah karma keep key kids kill knew kol konam kosher kulam laasot lack last lava learn leave left legs leilunish lesson lived longer lord loving mabool malka marti masa masah mashaah matter matz maximizing maya meheem meshach meshachokma middot millie million minute mitzvah morning moshe munahim murray nara nasa nashamah nasot necessarily needy neshama nesionot ness netivots next nice nisavrahim nisayon nith nothing often open outsider palaga panay parasha part pavur persecution personal peshashem pick pirkei pit pocket point pointing praise prayer praying pull qurban raham random read reading real realize records referring religious remedy remembering reminding represents results retzon sacrificed salve saseemus saying sayon seek self semitism shamah shavua shine shmaya shoot shul simply siyata siyatadish son specifically spons sponsored stand start starting staying steal stephen still strength studied study studying sudden sunny sure table take tale talking tavurze tefillah tela tells testing three tiluya timeless tluya today todays touching tov tragedy translate turn tzaddiki ultimately unbelievable underestimate unlike upset used usually values vatela vav vavke veamad vekollam vino vshalom vyyehavizhaq waai walk ways weeks welcome wheres whos wife woman wont words worse wouldnt wow yeshiva yitzchak yourself youve zelo בכולן ועמד",
+ "words": 2619,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

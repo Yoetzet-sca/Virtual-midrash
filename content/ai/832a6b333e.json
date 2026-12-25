@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:5722bb02-3d66-4462-b436-d8c0a7c95b1f",
+ "title": "Ḥullin 109 - Udderly Delicious",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Drop of Milk on Meat in a Pot",
+   "about": "efshar lesohoto and min bemino"
+  },
+  {
+   "at": 898,
+   "title": "Mishna: Rules for the Udder and the Heart",
+   "about": "kehal milk and lev blood"
+  },
+  {
+   "at": 1066,
+   "title": "Rav on Eating an Udder Cooked with Milk",
+   "about": "eno over alav and bedi'avad"
+  },
+  {
+   "at": 1484,
+   "title": "Milk in the Udder Compared to the Stomach",
+   "about": "mother's udder and nursing calf keva"
+  },
+  {
+   "at": 1547,
+   "title": "Cutting the Udder Lengthwise and Widthwise",
+   "about": "Rabbi Yehuda and Rabbi Elazar"
+  },
+  {
+   "at": 1617,
+   "title": "Yalta on Permitted Equivalents for Prohibitions",
+   "about": "liver shibuta and yebama"
+  },
+  {
+   "at": 1850,
+   "title": "Roasting an Udder for Yalta",
+   "about": "roasting on a spit and boiling"
+  }
+ ],
+ "unsupported": [
+  "returns",
+  "treated",
+  "shares",
+  "story",
+  "requesting",
+  "equivalents"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explores the Gemara's discussion regarding a drop of milk falling onto meat in a pot, examining whether squeezed-out milk returns to being permitted. He then analyzes the rules for cooking an udder and a heart, including whether milk inside an udder is treated like meat or milk. Finally, he shares the story of Yalta requesting from Rav Nachman a permitted taste similar to meat and milk.",
+ "subjects": [
+  "Drop of milk falling into a pot of meat",
+  "Efshar lesohoto",
+  "Min bemino and bitul",
+  "Rules of cooking an udder (kehal)",
+  "Removing blood from the heart (lev)",
+  "Milk found in the stomach of a nursing calf",
+  "Yalta and Rav Nachman",
+  "Permitted equivalents for prohibited things",
+  "Roasting an udder on a spit"
+ ],
+ "questions": [
+  "What happens if a drop of milk falls on a piece of meat sticking out of a cooking pot?",
+  "How must an udder be handled before it is cooked or roasted?",
+  "What are some permitted foods and relationships that resemble prohibited ones?",
+  "How did Rav Nachman satisfy Yalta's desire to taste meat and milk together?"
+ ],
+ "quality": "good",
+ "terms": "milk prohibited thats permitted cut meat case mix piece even eat first udder cooked open remove inside theres agree blood mishnah heart pot chachamim rav whole youre make prohibition still however law rabbi should torah yehuda agrees beginning didnt dont rabbis rebi therefore violate becomes end time doesnt lecha mixing utter whether another cooking nasi never rabbanan taste according against avad else fact machloket mixed nevelah regarding stomach allowed answer cook explain gets goes kosher language means sense yudha alav animal asur become bidi braita calf came challenge cover gemara makes mim min point proof remain resha ribi salt since talking tastes tehillah though version words afterwards baraita bimino bmino cant considered covering drop entire falls fell fish half husband mother nachman necessarily part pieces previous roast sacks sefa similar stuff techila throughout together verdict wife yalta absorbed agreed ahead already ask banan bdiavad bleeding byodah cannot chance chileb compared covered damtohad difference diffuse efshal eno eshet essence eventually every follow follows hes itself least left level lining long measure mentioned nullified ones opinion parallelism parts rest roasting saw shes smooth sochato spit sufficient support take themselves told true uda went wring yudah able across adayot alive around aviv avnachman azar back barayta became behemah biudah biyuda bminah body boiling boy bring chefs circumstances come comes conclusion count day debi derebanan different discuss efshar enough everybody fat feeling fine fit gathered girl hanasi heres immediately jewish kerao koro liver lsochhato machlok middodabanan name need next nida non order others person pooled pork pulled pumping ravs rebbe rebiyudah remains ruling seems shebi shibuta squeeze step supposed sure theyre use wait wall wants week weeks whereas woman yesterday yifatar yudana 40th 80th abanan abizera absorb ach actual address adinda adonai adultery agreement ala allow although amad amadur amaleh amar amen amra amre analyze anantanan animals anymore apply areb arguing asabekhalah asi attendant automatically bainan baitah banana baruch batel batil bdi becoming bediavad beudah bihuda bikad birth bitul bizera blata bnai boil brain breitah brother brothers bsera bshlamet called care carefully cause cells certain chachamims chazir children coals codified collected compare compares comparing complicated concluded consistent covers cuts cutting dabanan dada danasi daoraitah definitely delah deoraita dereita derive desire diavad dies diffused dilute divorced dodaita drank echul either elazad elsewhere ended enoover examples explaining explains fall falling fila find followed following food forever found general generally giruta gives good goya gravy hacha haisura halaba halavo halev happens hashem hasochato herself himself hua ifshar ikah interpretation interpreted ish isnt kachle kamash karet katane kechal keva kirat kisa kod kohotel kribi kula laavad labatil lamb later learn learned leave lechatechila lengthwise leolam letabacher liquid loom lots lshamaaeh lsochato luckily made maika malan man marav married mashmalan matitinhi matter miavad mid middodaita midir midrabanan mishnahs mitzvah mixes mocha mosi mosietamo motat mothers muscle must mutar nasis nevela nier noaber noah nobody normal nothing nullify nursing obed obviously onto opinions opposite organ organs original otherwise particularly period permanent phraseology pick prepare preserve pressure pretty principles prisoner problem procedures punishment question rabbana read reading reb rebiyu remedy removing require requires sacrificed sake salting saying scenario second sefah separate separated sharp shebishelot shechita sheh sheleba shelo shetiva shi shouldnt sifah simple sister smash smush sohato somebody someones sounds special specifically spread spreads squeezed stage stake sticking stirring stringency stringent stuck style suckling sugyah summarizing talk tameh tanah teaches teaching tear technically tha thinks times tivaereb tongue totally types understand understanding vaana veamen veasur veha ver veralav versions vetachob vhaa view violation viuda vmino vraita war warp ways whatever whos widthwise wont woof worry yehudah yet yevama yibum youd young yudahs yudan yudhas zivi",
+ "words": 5221,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

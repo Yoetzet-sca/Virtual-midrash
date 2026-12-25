@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:c450c2ea-b350-43a9-8a12-9c4b03cabd7c",
+ "title": "Naso: Linda Cohen on Nazir",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Parashat Naso and Nazir",
+   "about": "parasha overview, Nazir restrictions, grape products, hair, impurity"
+  },
+  {
+   "at": 95,
+   "title": "Juxtaposition of Sotah and Nazir",
+   "about": "Rashi, Rabbenu Bahya, seeing the Sotah, taking a vow of Nezirut"
+  },
+  {
+   "at": 298,
+   "title": "Desensitization and Taking Extreme Measures",
+   "about": "normalizing bad behavior, protecting oneself, spiritual awareness"
+  },
+  {
+   "at": 680,
+   "title": "Parallels to Sara'at and Lashon Hara",
+   "about": "isolation, psychological impact of Lashon Hara, reality perception"
+  },
+  {
+   "at": 825,
+   "title": "The Mystery of the Nazir's Korban Hatat",
+   "about": "Bemidbar, Korban Hatat, sin of the soul, missing the mark"
+  },
+  {
+   "at": 1056,
+   "title": "The Rambam and the Golden Mean",
+   "about": "Hilkhot De'ot, avoiding extremes, temporary measures versus balanced living"
+  },
+  {
+   "at": 1398,
+   "title": "Applying the Balance to Life and Community",
+   "about": "avoiding judgment, seeing people as individuals, finding balance"
+  }
+ ],
+ "unsupported": [
+  "degradation",
+  "requires",
+  "desensitization",
+  "values",
+  "must",
+  "referencing",
+  "asceticism",
+  "importance",
+  "juxtaposition",
+  "mystery"
+ ],
+ "claims": [],
+ "summary": "Linda Cohen examines why the laws of the Nazir follow the section of the Sotah in Parashat Naso, drawing on commentaries from Rashi and Rabbenu Bahya. She and her co-hosts discuss how witnessing spiritual degradation requires taking measures against desensitization and protecting one's personal values. The discussion then explores why a Nazir must bring a Korban Hatat at the end of their term, referencing the Rambam regarding asceticism and the importance of living in the golden mean.",
+ "subjects": [
+  "Parashat Naso",
+  "Nazir",
+  "Sotah",
+  "Rashi",
+  "Rabbenu Bahya",
+  "the Rambam",
+  "Korban Hatat",
+  "The golden mean",
+  "Lashon Hara",
+  "Sara'at"
+ ],
+ "questions": [
+  "Why does the Torah place the laws of the Nazir immediately following the section of the Sotah?",
+  "How does witnessing negative behavior desensitize a person, and how can one counteract it?",
+  "Why is a Nazir required to bring a Korban Hatat after successfully completing their term of Nezirut?",
+  "How does the Rambam view extremism and abstaining from worldly pleasures?"
+ ],
+ "quality": "good",
+ "terms": "dont youre saying extreme theres life become back take thats nazir korban person hashem need somebody bring didnt feel golden middle people process saw sin time azir cant chata even happen rashi relationship should side sure torah wine day living make supposed thank upon week whole case doesnt focus hes isnt live pleasure question refrain someone thinking able always another committing control drinking find guys hair happening himself lives mrs obviously point sees shes shouldnt spiritual still talk talks themselves though ways wouldnt yourself affect affected away balance beautiful becoming bringing brings brought community cool cut different end every everyone first give happens ill impacts linda makes negatively next parasha parashat rabbi reality sarah seeing sotah stay step three try wants whatever world 11th adam adultery affects allah amount answer apply aspect aware azeer background bad ben big boxes bye came car change chatat chattat clear come crash dedicated desensitized drink easier effect enough everybody exactly explodes external extra extremes extremism factors grade guess guilty happened hara hard hashan hmm horrible idea immorality impact important individually interesting isaiah isha jamal kohen kotban lashon last letting look making manifestation means message might miss month needs normalize normalized part personally perspective physical place podcast posing put rambam rashis reaction read reason result robin ronnie sada sarat serious shabbat shalom shatat sitting sota steps stuff talking teacher thought throughout today used view welcome whos years ability absent abstain accuse addict affecting agree alav aleph alice allowed alright anishasotash anne anyway aristotle arrow asked asleep associate aussie avodah balanced bargiat basis beautifully became becomes beda beginning behavior berkha beta blessing bow brain brief butt central chachupiti changed characteristics chathat chazal cheated child clarification class climax club cohen columbia comes coming commentary commit committed common compacted complete confess connect considered conversation courageous course covers curveballs cutting dead decide decisions dedicates deeper definitely derech deriving deserves deterrent differently direct discusses downfall downsides draw drawn drinks dweck either else emotional english enjoy episode eric ethical evidence examples explode eyes ezra face fact failings fall families far feels felt fetched finding finish focused focusing follow following foreign forgot four funny gemara gets giving goal goes good gpt grapes gruesome guy hakadar hakam halacha halakha hanafish hanefesh harad haran hashanah hat head headed hear heard hedri helfo hello helped helps hosts hypothesis hypothetical image imagine implanted indulge inside insight instagram internalize interpretation interpreted interpreting involved ishaan ishaar ishasa israel ive jam jamel job jobs joined josh judge kapala keep khata khatah khatat kid kimmel kohanim korfan kratah kurban lashan lashara laws lead leads learn learned lenny lesson level listen listened listeners long looked love luchat maasher man manipulate mark marsh measures meeting mental mikdash mishnetora mishon misses mitzvah moon move myself name nasa nassau nebuchadnezzar needed nefesh negative negativity never nishat nizidut normalizing note notes numb offering often opposite order ota ourselves outright overcome overview packed pains parallels parish pasukir perekvav period phone physicality pichas pickleball plan potential power praise pregnant pretty pride priest probably proceeding program progress promoting protect pull pulling punishment purpose pushing putting rabbeinu rambams random rani rania ranis reading realize recordings redeeming reel refrained refraining religiously remember remind repair repent reset responsibility rest rosh ryans sadaats sata satya sauta scale scrolling second segments separate separates separating set sex shah shahara shine shocked shooting shop shout sides similar sinner smart somebodys sometimes somewhere sotana soul sparked speak speaking spoke spontaneously stamp start state status stop straight stray straying strength strive suddenly sulta sum surroundings takes taking tame tameh target tas tell telling temple temporary tend teo terms test thanks thinks third thoughts throng times together toolmate topic topics true trying tumor tuned unless vamibar vchipair wait walk water weeks whats whoever wife witness woman wondering work wow wrong yay year yesterday",
+ "words": 3777,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

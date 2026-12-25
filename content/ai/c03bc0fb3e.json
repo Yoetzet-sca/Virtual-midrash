@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6sZ1QWrKPi1cf7aSLnGg3z",
+ "title": "4:22- Life and Death",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Pirkei Abot 4:22 and Life Cycles",
+   "about": "Pirkei Abot text, stages of life and death, balance"
+  },
+  {
+   "at": 142,
+   "title": "The Transition to Olam Haba",
+   "about": "fetus analogy, elevation of the soul, Olam Haba"
+  },
+  {
+   "at": 234,
+   "title": "Confronting the Painful Reality of Death",
+   "about": "facing emotions, avoiding numbness, living in reality"
+  },
+  {
+   "at": 326,
+   "title": "The Purpose of Shiva and Mourning",
+   "about": "Kohelet, sitting on the floor, Avraham Avinu weeping"
+  },
+  {
+   "at": 465,
+   "title": "Halakha versus Denial in Burial",
+   "about": "unresolved grief, Jewish burial vs wakes, facing loss"
+  },
+  {
+   "at": 649,
+   "title": "The Role of a Comforter",
+   "about": "helping mourners feel grief, avoiding forced cheer"
+  },
+  {
+   "at": 694,
+   "title": "Avraham Avinu and Balanced Grief",
+   "about": "small kaf, prohibition against excessive grief, Tehiyat HaMetim"
+  }
+ ],
+ "unsupported": [
+  "abot",
+  "emotional",
+  "honest",
+  "maintaining",
+  "laws",
+  "avoiding",
+  "cycles",
+  "transition",
+  "purpose",
+  "versus",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi analyzes the teaching in Pirkei Abot 4:22 that those who are born will die and those who are dead will be brought back to life. He explores how this Mishna teaches emotional equilibrium, requiring a person to confront the painful reality of death through honest mourning while maintaining emunah in the world to come. He also discusses the laws of Shiva, the proper way to comfort mourners, and the Torah's balance between experiencing grief and avoiding excessive mourning.",
+ "subjects": [
+  "Pirkei Abot 4:22",
+  "Hayiludim lamut",
+  "Olam Haba",
+  "Sitting Shiva",
+  "Comforting mourners",
+  "Avraham Avinu mourning Sara",
+  "Kohelet on a time to mourn",
+  "Halakha of burial versus denial",
+  "Tehiyat HaMetim",
+  "Emotional processing of grief"
+ ],
+ "questions": [
+  "What does Pirkei Abot mean by stating that those who are born are destined to die?",
+  "Why does the Torah mandate mourning if we believe in the world to come?",
+  "What is the comforter's true role when visiting a Shiva house?",
+  "Why does Halakha reject practices like putting makeup on the deceased?",
+  "How does Avraham Avinu demonstrate the proper balance in mourning?"
+ ],
+ "quality": "good",
+ "terms": "dead mourn person theres dont life hes death feeling guy able reality world theyre youre cry mishnah supposed alive another help come doesnt escape faster mourning simple sit stage time whos allowed back believe cant coming didnt die emunah lamud may someone sometimes thank thats try words abraham afterwards always avinu avraham away born burial certain cried dies different dress express feel feelings floor food good halakha hayyilodim important keep level live need next people rabbis saying should shouldnt still themselves true whats amazing balance cetera dance day days denial emotions enter etc eventually existence full goyim greater happening house hurts idea interesting job lack lamut later living make morning move never opposite ourselves part passes realize remember reminds sad seven start sudden take teaching tell terms trying use wife within witness womb worry aboreh acknowledge adjust adon aet aid allow already amount anger angry answer apply arrogant articulate author avod badin balanced beautiful become beginning better birth bitachon body book break broken brought brushes burn bury called calm came cemetery chapter clears closer code comfort comforter concept confront correct course cover crazy creator cut deem designer discerner diyao dua either elevating encounter end ends equilibrium even excess experiencing family far favor feels fetus final flip forcing four friends gave genius giving god grief guys haba habiro half hamelech happen happens happy hashem haylodim hayotay hayy hayya hayyiludim headed healing healthy helps hisein huh huwa ikrihukur imagine inside itchy jealous jolly judge judged kaddish kadis kohelet kohen lachayot lady learn least leave leda ledao lehodia lespod levadao levkota lie limit livada looking loved lsara makeup making metim mevin mirror mishna money months mourner moved moving needs nonsense numb often olam omer ones otay pain painful parent pastu pay perception persons pirkei place point points process properly pull put quoted quotes rabbi rear reason rejected relationship relax remain reminding requires respect rest rope sarah sefroud sham shame shavah shiva shlomo shueos shuhu sibling side silly six skipped small sorry soul sound squeeze stings stinks stop studying succeed successful sure taking talk talking tattoo techiyat telling thinking thinks thoughts throat tight till today torah torahs tough truth ultimately uncontrollably unresolved unsaid upset used vhametim view vyavu wake walk wanted warning wheres wholly without wrong yourself",
+ "words": 1892,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

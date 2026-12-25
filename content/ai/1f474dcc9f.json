@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:dd2aef6c-41a2-47f8-a2f9-a853f7481845",
+ "title": "Unpacking Midrash Yom Ha’Asmaut 5785 - Israel in our Hearts",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Celebrating Yom Ha'asmaut on Gimel Iyar",
+   "about": "Moving Yom Ha'asmaut to Thursday to prevent Shabbat violations"
+  },
+  {
+   "at": 53,
+   "title": "Moshe Rabbenu Pleading in Parashat Vaethanan",
+   "about": "Moshe Rabbenu asking Hashem for permission to enter the land"
+  },
+  {
+   "at": 146,
+   "title": "Midrash Debarim Rabbah on Yosef and Moshe",
+   "about": "Acknowledging the land and burial in Eretz Yisrael"
+  },
+  {
+   "at": 241,
+   "title": "Benot Yitro and Moshe Rabbenu",
+   "about": "The daughters of Yitro calling Moshe an Egyptian man"
+  },
+  {
+   "at": 340,
+   "title": "The Miracle of Medinat Yisrael",
+   "about": "Recognizing Jewish identity, singing, and thanking Hashem"
+  }
+ ],
+ "unsupported": [
+  "date",
+  "shifted",
+  "debarim",
+  "burial",
+  "connects",
+  "gratitude"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the celebration of Yom Ha'asmaut and the reason the date was shifted from Shabbat to Thursday. He examines a Midrash in Debarim Rabbah comparing Yosef and Moshe Rabbenu regarding burial in Eretz Yisrael. He connects this lesson to Jewish identity and gratitude for the existence of Medinat Yisrael.",
+ "subjects": [
+  "Yom Ha'asmaut",
+  "Parashat Vaethanan",
+  "Debarim Rabbah",
+  "Moshe Rabbenu",
+  "Yosef HaSaddik",
+  "Benot Yitro",
+  "Parashat Shemot",
+  "Shechem",
+  "Parashat Hukat",
+  "Medinat Yisrael"
+ ],
+ "questions": [
+  "Why was the celebration of Yom Ha'asmaut shifted from Shabbat to Thursday?",
+  "What explanation does Debarim Rabbah provide for why Yosef was buried in Eretz Yisrael while Moshe Rabbenu was not?",
+  "How did Yosef show that he acknowledged his land while living in Egypt?",
+  "What did the daughters of Yitro say about Moshe Rabbenu when returning home?"
+ ],
+ "quality": "good",
+ "terms": "israel land yisrael buried moshe yosef eretz hashem people should egypt jewish today beratzo celebrate man rabbeinu recognize yom able acknowledged amar bones day didnt gift given haatzmaut hearts jew medinat midrash olam take thank years acknowledge back baruch beginning borei brought earth egyptian heart holy home however identity jews might minds miracle never nkbar pleading promise retain rock shabbat shechem spirit state therefore thousands veins yesterday yitro achher actual already although always amazing answers anymore asah atzmaut away baratow baratzoh bargaining beit belong belonged benot bereshit blood borah brenda calendar call came celebrating celebration celebratory chag chet children chodah classes coming command conversation correct country courses current dance daughters days decided defending defends destined die difficult discuss discussed divani doesnt early edivarim eloha elohim else elsewhere eno ensisil essentially even everyone existence fact fair fascinating fashion father feeding following forgot forward fulfilling gimel givirito god grandchildren great greatest hadonai hakadosh happened happy hasadik hast hayes hazikaron heard heiyar hes hevi history hit honor hope incredible instead ish israeli israelite ivri iyar kadosh kafar ketzad kidnapped knew lanu later leading lefanaf levi line live lived made masters may medina men minayin mitzanaim mitzvot moment move moving mrabbat nagila nikbar occasions omeret omrot panashat parashat part passed pasuk perashat pesukim pleas please podcast powerful prior proper protecting pshat puts rabbein raised read rebbe request reu safety sake sameach saul saved second sefer sefet sheep shehoda shell shelohoda shemot shepherds shoulders showed significance significant sing someone soul speaking sponsored spukat stolen talking tavar teach thats theyre thou throughout thursday time tiskele took torat true unbelievable understand vetchanan violation vnispecha weeks wife wonderful word world yosefs youre zehayom zochay",
+ "words": 1068,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

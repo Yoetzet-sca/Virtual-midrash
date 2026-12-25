@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "richard-tobias:a6a888af-2cc2-47ef-83eb-6ed3bf916e2e",
  "title": "Unpacking Midrash Perashat Shelah Episode 5 - Life Vest Inside",
@@ -8,61 +8,40 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Introduction to Sisit in Parashat Shelah",
-   "about": "Midrash in Parashat Shelah and remembering the misvot and miracles of Bore Olam"
+   "title": "The Misva of Sisit in Parashat Shelah",
+   "about": "sisit, remembrance, Parashat Shelah"
   },
   {
    "at": 45,
-   "title": "The Parable of the Drowning Man",
-   "about": "Midrashic parable of a ship captain throwing a rope to a drowning passenger"
-  },
-  {
-   "at": 90,
-   "title": "Sisit as a Lifeline from Bore Olam",
-   "about": "Understanding sisit as a divine lifeline to remember one's identity and the misvot"
+   "title": "The Midrash of the Boat Captain and the Rope",
+   "about": "Midrash, sea, captain, drowning, rope"
   },
   {
    "at": 140,
-   "title": "Holding onto the Strings Amid Distractions",
-   "about": "Viewing the sisit as a life vest while navigating a world full of distractions"
-  },
-  {
-   "at": 185,
-   "title": "Remaining Grounded through the Misva",
-   "about": "Moving past robotic observance and grabbing hold of the misva to be saved"
+   "title": "Sisit as a Lifeline from Bore Olam",
+   "about": "lifeline, life vest, holding strings, world of distraction"
   }
  ],
  "unsupported": [
-  "concerning",
-  "parable",
-  "rescue",
-  "encourages",
-  "individuals",
-  "remain",
-  "amidst",
-  "amid",
-  "remaining"
+  "shares",
+  "gives"
  ],
- "claims": [
-  "Rabbi Tobias discusses a Midrash on Parashat Shelah concerning the misva of sisit.: Rabbi Tobias is not mentioned in the transcript."
- ],
- "summary": "Rabbi Tobias discusses a Midrash on Parashat Shelah concerning the misva of sisit. He explains a parable comparing the strings of sisit to a lifeline thrown by Bore Olam to rescue someone drowning at sea. This reminder encourages individuals to hold onto the misvot and remain grounded amidst the distractions of the world.",
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the misva of sisit in Parashat Shelah. He shares an image comparing sisit to a lifeline or life vest thrown by a boat captain to someone drowning in the sea. Rabbi Tobias explains that Bore Olam gives the misvot to remind us who we are and pull us out of a world of distraction.",
  "subjects": [
   "Parashat Shelah",
-  "Misva of sisit",
-  "Midrash on remembering the misvot",
-  "Parable of the boat captain and the drowning person",
-  "Sisit as a lifeline",
-  "Overcoming worldly distractions",
+  "Misva of Sisit",
+  "Midrash",
+  "Remembering the Misvot",
+  "Lifeline",
   "Bore Olam"
  ],
  "questions": [
-  "How does the Midrash compare the misva of sisit to a life vest?",
-  "What should a person keep in mind when holding the strings of the sisit?",
-  "How can the misva of sisit help a person stay grounded amidst distractions?",
-  "What is the significance of sisit serving as a remembrance for all the misvot?"
+  "What does the Midrash compare the misva of sisit to?",
+  "Why does Bore Olam give us the misva of sisit?",
+  "How can holding the strings of sisit save someone from drowning in a world of distraction?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "remember youre tzitzit life mitzvot should beautiful drowning lifeline grab midrash saying world distraction hes image olam onto shabbat vest ahead boat bode compared day dont drown hashem hold holding hope mitzvah remembrance rope saved shalom sign sitsi someone stand strings throwing throws today understand 24th able antithetical around azidurim became believe bore borei bring captain continue conversation culminate device discussing discussion easy elham enjoy even everyone fact follows grabbing grounded hachevel hand hands hatayim holy hoshit incredible indeed journey kabarnit keeps later line living mah mahadavardomeh make mashal meaning miracles mitzvahat next osham paragraph parashat people pick pull remind ring robotics save saving sea sending shaideri shelah shelo shem sivan sorry started sure taken talked theres thoughts thrown tossed tries unpacking venitsoli water wear wearing week weekend whos words writes yaabuiu yatam yesterday zokri",
  "words": 567,
  "language": "en",

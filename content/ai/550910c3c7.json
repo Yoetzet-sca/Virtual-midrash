@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:44fc9e49-82b4-4d82-aa9f-8a78c1baaacb",
+ "title": "Shavuot Special w/ Rabbi Moses Hidary",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Extra Time on Yom Tov and the Conflicting Psukim",
+   "about": "Gemara debate, dividing Yom Tov between Hashem and personal time, Aceret"
+  },
+  {
+   "at": 190,
+   "title": "The Rule to Eat on Shabuot",
+   "about": "All rabbis agreeing that Shabuot requires eating, seudah, Wagyu beef"
+  },
+  {
+   "at": 378,
+   "title": "Korbanot and the View of Body and Soul",
+   "about": "Sefat Emet, korban olah, korban shelamim, non-Jews bringing offerings"
+  },
+  {
+   "at": 526,
+   "title": "Elevating the Physical Body at Matan Torah",
+   "about": "Receiving the Torah, gam haguf hitkadesh, seudat berit mila, siyum"
+  },
+  {
+   "at": 763,
+   "title": "Finding Kedusha in Daily Life",
+   "about": "Helping children with homework, abodah of Hashem, surrounding culture"
+  },
+  {
+   "at": 1006,
+   "title": "Ben Adam LaHabero and Ben Adam LaMakom",
+   "about": "Two sides of the luchot, learning Torah versus treating people nicely"
+  }
+ ],
+ "unsupported": [
+  "citing",
+  "sefat",
+  "emet",
+  "rule"
+ ],
+ "claims": [],
+ "summary": "Rabbi Moses Hidary explores the discussion in the Gemara regarding how one should divide extra time on Yom Tov between Hashem and physical enjoyment. Citing the Sefat Emet, he explains why all rabbis agree that one must eat a meal and indulge the physical body on Shabuot. He shows that receiving the Torah allows Jewish people to elevate physical eating and actions into expressions of kedusha.",
+ "subjects": [
+  "Dividing time on Yom Tov",
+  "Gemara on lakhem and la-Hashem",
+  "The meal on Shabuot",
+  "Sefat Emet",
+  "Body and soul relationship",
+  "Korban olah and Korban shelamim",
+  "Matan Torah",
+  "Kedusha in physical actions",
+  "the Rambam",
+  "Ben Adam LaHabero and Ben Adam LaMakom"
+ ],
+ "questions": [
+  "What does the Gemara teach about how to spend extra time on Yom Tov?",
+  "Why does every opinion in the Gemara agree that one must eat a meal on Shabuot?",
+  "Why can non-Jews only bring a korban olah to the Bet HaMikdash?",
+  "How does the Jewish understanding of body and soul differ from other viewpoints?",
+  "How can physical actions like eating a meal be an expression of kedusha?"
+ ],
+ "quality": "good",
+ "terms": "physical day spiritual people shavuot thats time body theres soul should torah even extra learn spirituality korban rabbi everyone idea nice saying youre eat meal tov yom eating hashem whole believe dont entity find gemara new separate back bring comes food good home learning make part pesukim question spend table thank theyre whatever world beautiful burnt come connected different emphasis entities feel goyim great guys half holidays holy kiddushah linda opinion option seems sure take totally type week whats actions adam called cant coming completely confine days definitely devoted difference done eaten every god jews kadosh korbanot lachem live look message must night place shul side steak tell though thought together types wife work year yehudim able act advancing affect affected afterlife agrees allowed another approach attached bed ben best class compartment course deals divide drink easier easy either elevate else emanates enjoy equals expression family fathom focus form giving goof guy hear high holiday homework ill important inside judaism line lost lunch middle mitzvah mkdash nature need neshama next nothing number pasuk physicality places pleasure plus praying rabbis rambam ramifications realm reconcile regular relates save shows sides single siudah sometimes specifically still study tells therefore try unbelievable understand welcome yet yourself abodah accomplish aceret across activity acts add advantage affects age ago agreeing ahad ahead almost always among amount amounts angels anywhere apply approaches appropriate around ask average azharot background bad baruch became become beef begs beit big bknesset bmidrash breakfast brit brought bulk business buy bye came center certain chachiyo chag charged chavoie choose christian circling classes cohen combines combo components comprised compromise concept conflict connect connection consumed consuming corban counterintuitive country create customs cut deal debate deotav dessert die dies directions disagree discussion distinct distractions dive door dream drinking dweck effect eglat elevated enjoying equal essence ever everybody exact example excited expect exposed expressed extent extras fact fan fast figured first forget friday friends full fundamental gam general generally getting gevara give glance grade gratitude grown guess guessing guf hakadosh halacha halakha hamikdash hang happens haq hard havent hazal hazar hearing heavy hello helping hes hit hittery hold holds homogenous honored hope host hot hybrid ideal ideas included incredible indicate indications indulge intention interconnected interesting internet interruption jewish joined joseph kadesh kedusha keep kid kids kitchen knicks knowing kodban koranim korbanoth korbanula kuf kulal ladder last lean less lhavaroah life lives living long love luchot made makom manifest manifestation matan matter means meant meditation meet mekubah merged metliyaakov milah mityaakov mixture mizbeach mizbeah moses move myself nap needs news nimshach nobody nowadays offer olah opposite others owners parashat partake parush pay perception permeates person pesach pesuk phones physically plant plug podcast politics position power powerful pray prayer probably professional psukim pulling purely put putting puzzling quick qurban rate read real reason receive recommendations relationship religion religions religiously remain remember requests rest road room running runs sahtan samana scale school season secular self semach send separated separating serfite serpidah service set seudah shabbat shalom share shem sheva shlamim short shouldnt show siddhaa sit sitting siyum society spare speak spirits spiritually sports stark starting starts stay strictly subtle sukkot supposed surroundings symbolizes taken taliagma talk talking tap tefilah tefillah tend terms thinks throughout tiltah times tons touch towards tremendous trying understanding unlike use used usually vachachiyo vshalom wagyu wait watch weekend whether wine within without won wondering word working write yaakovs years yeshiva yomtov youve",
+ "words": 3376,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

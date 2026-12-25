@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0w6eAJEmA0wj3Bkq42QT4R",
+ "title": "5:1 - Don’t ruin the world",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Creation Through Ten Utterances",
+   "about": "Pirkei Avot 5:1, why Hashem created in steps"
+  },
+  {
+   "at": 139,
+   "title": "The Hierarchy of Creation",
+   "about": "domem, vegetation, animals, and the role of man"
+  },
+  {
+   "at": 279,
+   "title": "Yom HaShishi and Shabuot",
+   "about": "Syrian custom on Friday, sixth of Sivan, proposal analogy"
+  },
+  {
+   "at": 465,
+   "title": "Paro, the Ten Plagues, and Ten Sefirot",
+   "about": "undoing creation, ten plagues, Maharal, Sefirot"
+  },
+  {
+   "at": 650,
+   "title": "Rebuilding Through the Ten Commandments",
+   "about": "Mishna on punishing the wicked, receiving Torah"
+  },
+  {
+   "at": 785,
+   "title": "Sustaining the World with Torah Values",
+   "about": "Dor HaMabul, modern culture, family, Shabbat"
+  }
+ ],
+ "unsupported": [
+  "rather",
+  "single",
+  "statement",
+  "placed",
+  "protect",
+  "upon"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi teaches Pirkei Avot chapter 5, explaining why the world was created through ten utterances rather than a single statement. He discusses how humanity was placed at the top of creation with the responsibility to protect the world rather than ruin it. He relates these ten utterances to the ten plagues brought upon Paro, the ten Sefirot, and the Ten Commandments given on the sixth day of Sivan.",
+ "subjects": [
+  "Pirkei Avot 5:1",
+  "Asara Ma'amarot (Ten utterances of creation)",
+  "Hierarchy of creation",
+  "Yom HaShishi and the sixth of Sivan",
+  "Paro and the ten plagues",
+  "Ten Sefirot",
+  "The Maharal on plagues and utterances",
+  "Ten Commandments",
+  "Dor HaMabul",
+  "Preserving the world (Le'ovdah Uleshomrah)"
+ ],
+ "questions": [
+  "Why did Hashem choose to create the world through ten utterances instead of one?",
+  "What is the connection between the phrase Yom HaShishi and the sixth day of Sivan?",
+  "How do the ten plagues in Misraim correspond to the ten utterances of creation?",
+  "How do the Ten Commandments help sustain and rebuild the world?"
+ ],
+ "quality": "good",
+ "terms": "world ten torah hashem theres dont created day thank man sixth destroy doesnt garbage higher japan today chapter first idea made theyre values win yom beautiful commandments kids live look people plagues propose seven should society thats animals children create democrats eat happens last means mishnah number ones paro receive sefirot speak take told utterances vegetation whats whole whos work animal back brings call corrupted creation destroys different end enjoy even example family guy jewish kill leave maamarot perfect person plague policies purpose put self someone three waiting woman years zero able adam always another baasara big bina blood brand bring brought care chance corner corresponds country covid culture desert diapers didnt divided earth ego emotional every everyones factory famous feet firstborn follow friday future games generation giving good hashishi hashishif ill intellectual interesting keep keter latest left love mabul marriage men mess misinformed misraim mistake nature negative new obligation open politically power precise producing saw shortcut sidurim sir sometimes special spoke stages step tell temperature time times traits truth ultimately undid unfortunately utterance vahyi view vote youre accepted accurate addiction adult ago akadosh allows almost amarot amen amul ancient arab arabs arafat asara atati avot baby bag balance baruch beginning begins bereshit best better bezat binah biological bless bokr bomb border borders bottles breath building burn carefully chaos characters chesed chochma chod choice chokhmah chokmah city claims clean closer come continue continues correspond creates cups custom days deals deeds defeat democrat democratic designed destroyed destructive detailed developed died diplomacy discipline dolmim done door drive drives egyptian either else emotions ends engineered erev especially etiquette everyday everyone exact excitement excuse explain explained explaining far fifth find finds finished fireworks flood following food forced forth four fourth freeze friends fruits fully furthest gave general generated gevura gibura girl give given glitch glitches god gods goes government goyim hall hamishii handmade harmony hashishih heard hes hesed hierarchy hinen hires history hmm holding house human hunger illegals imagine important inanimate intellectuals interacts interested issue italian ive jumbotron justify kabbalah kabbalist kavod keys late later lazy liberal life lifeline lifestyle limiting literally living lord maamar maamarat maharal mahloketaharunim make making makots malchut mamash marry may mercy messed midor mom money morning myth netzah never nevraha next night nivraha nothing numbers objects offered often olam old omaro opposite outdated pakorot park parking parks party paruch past pending peresit persons pharaoh pick piece pirashaa pirkei pirol plants plastic play population prayer preserve pretty pride primitive problem production proposing psycho pull punish pursue rabbi rabbis rabotai random rashaim rational real realize rebuild rebuilding recipe relate remind responsibility revii rings ruined safe sefirots sense sex shabbat shalishi shani shavuat shishi sivan six skipped slip sold somewhere sorry spiritual spot stage stays steal steps straight street study studying stupid subservient succeed sudden sun supposed sure surprise sustaining syrian syrians system tafaret tailor talking telling tenth theyll thirst throw tiferet till todays tov true try ulam umat unbelievable unchecked understand undoing unless vavol vayere vayiboker vehad venues video videos wants ways weeks wicked within worlds wrap written yesod youll",
+ "words": 2495,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
