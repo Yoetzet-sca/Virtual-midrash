@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:39f3aca0-8a1c-443e-89f8-3dc5205a51b7",
+ "title": "Unpacking Midrash Megillat Esther Episode 2 - Esther’s Struggle",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 49,
+   "title": "Esther and the Seven Maidens",
+   "about": "Megillat Esther Perek Bet and the Gemara on the maidens assigned to Esther"
+  },
+  {
+   "at": 95,
+   "title": "Keeping Shabbat and Kashrut",
+   "about": "Rava on counting the days of the week and Rabbinic views on Esther's food"
+  },
+  {
+   "at": 149,
+   "title": "Retaining Identity in the Harem",
+   "about": "Hakhamim questioning how Esther remained true to who she was in the palace"
+  },
+  {
+   "at": 263,
+   "title": "Staying Dedicated to Jewish Identity Today",
+   "about": "Difficult situations outside the community and drawing strength from Esther"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "used",
+  "went"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a Midrash on Megillat Esther concerning Esther in the harem of Achashverosh. He explains the opinions of the Hakhamim on how she used seven maidens to keep track of Shabbat and what food she ate. He describes how she went to great lengths to retain her Jewish identity while not revealing who she was.",
+ "subjects": [
+  "Megillat Esther Perek Bet",
+  "Seven maidens of Esther",
+  "Keeping track of Shabbat",
+  "Achashverosh and the harem",
+  "Opinions of Rava, Rav, Shmuel, and Rabbi Yohanan",
+  "Kashrut and food in the palace",
+  "Retaining Jewish identity"
+ ],
+ "questions": [
+  "How did Esther keep track of Shabbat in the harem of Achashverosh?",
+  "What did the Hakhamim say about the food Esther was served in the palace?",
+  "How did Esther retain her Jewish identity without revealing who she was?",
+  "What inspiration can people draw from Esther when facing difficult situations today?"
+ ],
+ "quality": "good",
+ "terms": "jewish identity shabbat today accommodations people retain seven shes ested food came chachamim day esther harem knew kosher maiden maidens midrash theyre time eat furthest gemara hope keep keeping megillah middle pasuk tell track upgraded achashverosh asking beautiful beauty bet cant care changed continue despite didnt discusses fact feat fed finally gave girl great hadef hafif kashrut laying lengths lose make order pageant place pork rav read revealing rinds should situation take testament text tremendous true trying use vegetables wants willing woman wondering writes 10th absolutely adar afi afraid ahead aleph allows although ama amad amarava amazing amor applauded applause appointed arise ask assigned awe bare based bernie better boondocks breaks bshaa buyer caught cezarava character children class clearly come committed completely concept conversation couple david deal dedicated delicacy difficulties discuss discussing easy eating echila elaine engagement estet everyone eyes fantastic faring fascinating favor find following foreign forever forth found fruit gain give goes good happening hes hiding highlight highlighting hosts icon ideas identified imagine impossible inasmuch inspiration interesting jerry joey kept kinds knows last leader looking lord lost lunch mabruk machayi maintain maintenance masecha meeting megillat mgilant miles mind minutes monday mutslachat myself nearly nobody nonetheless nowhere opinion ourselves particularly pedic perek perhaps pidek pieces placed point possibly problem promiscuity public purim question rabbi rather remembering replace rest restaurant rochelle round salient scenario second semachot shehe shibi shirk shmuel shul sight soda somebody sometimes sponsored stay steeped struggle struggling sunday supposed tahara tet thank thats theres thought throughout tova towards truly tuesday turn unkosher unpacking upgrades vashti walmart weekend weeks whats wife world yehudi yohanan yomel youre",
+ "words": 1135,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:3f0322b5-0a4f-452e-a07d-c684c641f8e8",
+ "title": "Unpacking Midrash Perashat Tesaveh/Zakhor Episode 5 - Identity Crisis",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Reading Parashat Zakhor Before Purim",
+   "about": "Parashat Zakhor, Sefer Debarim, Parashat Ki Tesse, Amalek"
+  },
+  {
+   "at": 48,
+   "title": "The Pasuk of Vayizanev Becha",
+   "about": "Vayizanev Becha, tail, stragglers, Midrash"
+  },
+  {
+   "at": 96,
+   "title": "The Midrash on Amalek's Strategy",
+   "about": "Midrash, Brit, sky, identity"
+  },
+  {
+   "at": 160,
+   "title": "Amalek as an Idea and Philosophy",
+   "about": "Brit with Bore Olam, Korban Pesah, assimilation"
+  },
+  {
+   "at": 206,
+   "title": "Remembering Identity and Resisting Acculturation",
+   "about": "Bore Olam, fear of identity, pariah, acculturation"
+  },
+  {
+   "at": 273,
+   "title": "Preserving Identity in Misrayim",
+   "about": "names, clothing, language, standing strong"
+  }
+ ],
+ "unsupported": [
+  "cites",
+  "keeping",
+  "protected",
+  "resisting",
+  "preserving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the pasuk of Vayizanev Becha in Parashat Zakhor, which is read before Purim from Sefer Debarim. He explores the strategy of Amalek as a philosophy that tries to make the Jewish people shirk their identity and assimilate. He also cites a Midrash about how keeping their names, clothing, and language protected the nation in Misrayim.",
+ "subjects": [
+  "Parashat Zakhor",
+  "Amalek",
+  "Midrash on Vayizanev Becha",
+  "Sefer Debarim",
+  "Purim",
+  "Parashat Ki Tesse",
+  "Korban Pesah",
+  "Names, clothing, and language in Misrayim"
+ ],
+ "questions": [
+  "What does the Midrash explain about the word Vayizanev in Parashat Zakhor?",
+  "How does Rabbi Tobias explain the philosophy and strategy of Amalek?",
+  "According to the Midrash, what three things saved the nation while in Misrayim?",
+  "Why does Bore Olam instruct the Jewish people to remember what Amalek did?"
+ ],
+ "quality": "good",
+ "terms": "people amalek identity jewish came back brit midrash parashat tail give iconic milah mitzvah nation remember strategy strong olam torah zachor borei day didnt end lose matter should stand today trying asks attacked born choose chose days else every everybody fear feel forget hope influence make making move pasuk philosophy read saying second vaizanev wanted wonderful word zanav acculturate acculturation adar afraid ahead allowed amaleki around asalecha asher assimilate attack attacking attention became becha become bore boy children clearly clothing concept continue conversation course cower culture cut cutting deoraita discussed dont dvarim egypt eight ela ever everyone fact famous finish focus foreskin found god happened hear heck held hes hika hit hold idea instill integral integrity israel kept known korban language last leaving left mahu makat meaning means men millennia min mitzanaim mitzrayim names necessarily needed never odcha officially otherwise pariah part particular persevere person pesach pesukim portray possibility power proud purim reading reads saved sefer series shirk shunned single sixth skin sky stragglers strike succumb survived symbolic tetzaveh theres thousands threshold threw throughout tired tried ttzeh turn uncomfortable understand understood unpacking upon using vayizanev weak weary week whatever worthy years yourself zachoret",
+ "words": 894,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

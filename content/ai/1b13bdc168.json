@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:0b399dab-8de8-47da-802c-ea3a34408c17",
+ "title": "Unpacking Midrash Perashat Vayakhel Episode 2 - Don’t Wait, Initiate",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Donations to the Mishkan and the Precious Stones",
+   "about": "Parashat Vayakhel Midrash donations Mishkan Nesiim precious stones"
+  },
+  {
+   "at": 53,
+   "title": "The Nesiim Are Insulted by the Invitation",
+   "about": "Moshe Rabbeinu global invitation Nesiim insulted"
+  },
+  {
+   "at": 98,
+   "title": "Donations Arrive Quickly and Moshe Rabbeinu Stops Them",
+   "about": "quick donations people donate Moshe Rabbeinu stops them"
+  },
+  {
+   "at": 152,
+   "title": "Donating for the Clothing of the Kohen Gadol",
+   "about": "Nesiim clothing of the Kohen Gadol stones"
+  },
+  {
+   "at": 198,
+   "title": "A Letter Missing from the Word Nesiim",
+   "about": "Hashem letter missing Nesiim laziness Korbanot"
+  },
+  {
+   "at": 273,
+   "title": "Taking Initiative and Not Waiting to Be Asked",
+   "about": "life lesson proactive leaders taking initiative communal needs"
+  }
+ ],
+ "unsupported": [
+  "felt",
+  "offered",
+  "structure",
+  "shares",
+  "rather",
+  "honor"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Vayakhel about the donations given for the Mishkan. He explains how the Nesiim felt insulted when Moshe Rabbeinu offered a global invitation instead of asking them personally, which led them to wait until it was too late to donate to the structure. He also shares a practical life lesson about being proactive and taking initiative rather than waiting for personal honor.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "Midrash",
+  "Donations to the Mishkan",
+  "Moshe Rabbeinu",
+  "The Nesiim",
+  "Clothing of the Kohen Gadol",
+  "Missing letter in Nesiim",
+  "Taking initiative"
+ ],
+ "questions": [
+  "Why were the Nesiim insulted when Moshe Rabbeinu asked for donations to the Mishkan?",
+  "Why did the Nesiim donate stones for the clothing of the Kohen Gadol?",
+  "Why is the word Nesiim written missing a letter in the Pasuk?",
+  "What life lesson does Rabbi Tobias draw about taking initiative rather than waiting to be asked?"
+ ],
+ "quality": "good",
+ "terms": "give everybody need dont initiative nisiim wait didnt donations day donation midrash mishkan princes take already come wants asked donate donated getting lesson message missing moshe pasuk proactive quick reflect should stones stop theres towards word abraham anymore ask avneh came chance clothing else fact famous feel gadol gave hope instead insulted invitation involved kohen letter letters personally put question specifically theyre today true upset wanted werent 17th absolute adar ahead amara amount answers arrives asks back baruch brought building cant chaser children class clear closing comes coming communal continue conversation days discuss doors eddie encountered erwin especially everyone ezra fantastic getter given giving glean global great ground happening happy hashem hero heviyu important invited kadosh ketiva korbanot laifod lam late lazy leaders learn learned life liilui make memory milim move name nishmato opportunity panascha parashat part passionate passionately pedestal perek personal point precious principle probably quickly rabbein rabbeinu read reason responded salient save saved sheken shoam show since somebody somewhere son sponsored stand statement stepping stood sure susan taking thats therefore together took torah tremendous understand unpacking vayakel veet velachoshin vhanisiyim weeks writes written yod youre zayin",
+ "words": 812,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

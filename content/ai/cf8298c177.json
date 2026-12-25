@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:e3d18b17-8a67-4fc8-acec-d02e5aa6fd70",
+ "title": "Unpacking Midrash Perashat Ki Tissah Episode 2 - God’s Glory",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Purim and Chet HaEgel",
+   "about": "Introduction, Purim, conversation following Chet HaEgel"
+  },
+  {
+   "at": 49,
+   "title": "Moshe Asks to See Hashem",
+   "about": "Moshe, revealing God, Ki Lo Yir'ani Ha'adam V'chai"
+  },
+  {
+   "at": 94,
+   "title": "Midrash of the Caesar and Rabbi Yehoshua",
+   "about": "Caesar, Rabbi Yehoshua, revealing Borei Olam"
+  },
+  {
+   "at": 188,
+   "title": "Staring at the Sun",
+   "about": "Looking at the sun, burning eyes, power of God"
+  },
+  {
+   "at": 237,
+   "title": "Faith, Miracles, and Trust",
+   "about": "Belief through Torah and intellect, human mind, trust"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "emphasizing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores the conversation between Moshe and Hashem following the sin of Chet HaEgel. He shares a Midrash where Rabbi Yehoshua tells a Caesar to look at the sun to explain why human beings cannot see HaKadosh Baruch Hu and live. Rabbi Tobias explains that people cannot grasp how God works, emphasizing trust and faith in Borei Olam.",
+ "subjects": [
+  "Chet HaEgel",
+  "Moshe Rabbenu",
+  "Rabbi Yehoshua and the Caesar",
+  "The mashal of the sun",
+  "Ki Lo Yir'ani Ha'adam V'chai",
+  "Believing through Torah and intellect",
+  "Trust in HaKadosh Baruch Hu"
+ ],
+ "questions": [
+  "Why did Hashem tell Moshe that no man can see Him and live?",
+  "What mashal did Rabbi Yehoshua share with the Caesar about the sun?",
+  "Why does HaKadosh Baruch Hu not reveal Himself periodically to the world?",
+  "How do people come to believe in Hashem rather than through open miracles?"
+ ],
+ "quality": "good",
+ "terms": "god understand believe hashem moshe dont cannot cant lord people caesar conversation grasp back baruch midrash questions sun burn fraction hakadosh man rabbi world youre amad answered answers borei come eyes great himself hope human live look makes nobody overtaxing parasha power purim reveal saying shabbat stare theres works yeshua yoshua ahead amal ask chet consider course created day discuss doesnt life light mashal mind miracles number olam overwhelming pasuk show sometimes thats today torah trust weekend wonderful abi able accept adol alehen alone always amash amen ammar another answer answering anybody asking asks baarit bar bashana begin bottom brain bshemesh caesars calling celebrate celebratory chalirot clear close comes completely conclusion connection creation culminate dal decisions die divine edu elo emato end enter enu epanai estir ever everyone expected explain explanation faith famous festive first following full fully gets give grandeur haadam haberiot haege haegel hagadosh hashim head hes highlights hindsight holistake house ideas imagine intellect iru jewish kadesh kilo kitisa knowing levitate line listening majority make master medeber miah middle mif migilat miracle mishuah naolam necha need ngleshteh open opening oshua outside overpowering paamim parashat pazug pcha perhaps periodically pesukim possibly protecting prove pulls put rabbeinu radar random raviyah read realize respect revere ridiculous river sameach sense shalom shamayim shed sheds sin son speck spot staring take tell telling thank thousand time together took towards ulam understanding universe unpacking upon utahe valama variables vayom vchai vlo wanted watching week weeks wrap year yesh yirani yishvoz yomar youll yourself yud",
+ "words": 1223,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
