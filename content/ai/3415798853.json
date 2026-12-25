@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:103df9dc-4d88-497e-9990-3b59baf0f847",
+ "title": "Unpacking Midrash Perashat Vayakhel Episode 1 - It’s Never Too Late",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Opening of Parashat Vayakhel",
+   "about": "Vayakhel Moshe, Midrash, Sefer Shemot"
+  },
+  {
+   "at": 95,
+   "title": "Offsetting Chet HaEgel with the Mishkan",
+   "about": "Mishkan, kapara, golden calf, Aharon"
+  },
+  {
+   "at": 197,
+   "title": "Parallel Words and Moshe Rabbenu",
+   "about": "gold, leadership of Moshe Rabbenu, channelling energy"
+  },
+  {
+   "at": 329,
+   "title": "Never Too Far Gone from Hashem",
+   "about": "Har Sinai, idol worship, connection to Hashem, coming back"
+  }
+ ],
+ "unsupported": [
+  "donations",
+  "highlights"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the opening of Parashat Vayakhel that compares Moshe Rabbenu gathering the Jewish people to the gathering at the sin of Chet HaEgel. He explains how donations of gold for the Mishkan offset the gold given for the golden calf. He highlights lessons about great leadership and how a person is never too far gone to turn around and come back to Hashem.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "Sefer Shemot",
+  "Moshe Rabbenu",
+  "Chet HaEgel",
+  "the Mishkan",
+  "Aharon",
+  "Kapara",
+  "Leadership"
+ ],
+ "questions": [
+  "Why does the Torah use the verb Vayakhel when Moshe Rabbenu gathers the Jewish people?",
+  "How does the Mishkan offset the sin of the golden calf?",
+  "What does Moshe Rabbenu teach about great leadership?",
+  "Can a person ever be too far gone to turn back to Hashem?"
+ ],
+ "quality": "good",
+ "terms": "moshe people jewish hashem rabbeinu words midrash back chet come congregation pasuk sin torah used gathering gold haegel offset together word wrong able direction gathered great himself idols opportunity parasha using vayakel verb verbiage weeks worship abraham aharon always another around become calf completely course different egil essentially find flipping following gather golden head idea kapara leader leadership long make mishkan move never new opens revealed saying sever standing theres time towards use vayakil willing yourself aaron acknowledge admit adonai against amara amending anyone anywhere baruch bat beautiful begin bilibotam bilshon bold borei bringing bshaar building case catalyst chance channel class clear collect collecting coming commanded compromise connection couldnt create creation davan davar day donated driven eddie else end energy erwin everyone ezra face famous far figure flip follows foot forgiveness forward gathers give given giving god gone gotten haegev hakadosh happen happened happening harun hasinai hattiva healing heard hes hikdim hope idol ilui improve inspire kahal kan katub kehehacham knows lama last latvim learn lessons lord maaseya maharsinai masheenu matan meaning meaningly means meeting memory mikdash mikramot miyadehah mountain multiple negotiation nimsa nishmato nothing nowhere number occasions offer offsetting olam opening opposite parallel parashah parashat peh person peshat place play point propose refer reflected reign sefer shavuatob shavuot shemot shene sherem sheremar show showing shubi solom son speaking sponsored spot statement still susan taken taking tavo testament theyre throughout ties tov trying turn tzadikim understand uses utikhapeira vayakhel vayakhir veasu versus week work worshipping write writes yakel youre zeusa",
+ "words": 983,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

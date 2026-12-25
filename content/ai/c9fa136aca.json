@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2464108020",
+ "title": "Eating Fish on Shabbat",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A Large Fish at Se'udah Shelishit",
+   "about": "Bet Knesset Se'udah Shelishit Parashat Vayehi"
+  },
+  {
+   "at": 67,
+   "title": "Kol Ha'okhel Dag and Rabbi Yosef Messas",
+   "about": "saying Din Gehennam fish prices Mayim Hayim"
+  },
+  {
+   "at": 189,
+   "title": "Oneg Shabbat in Masekhet Shabbat",
+   "about": "Gemara Oneg Shabbat dagim gedolim Rava Yosef Mokir Shabbat"
+  },
+  {
+   "at": 304,
+   "title": "The Magen Abraham on Personal Nature",
+   "about": "Rambam Shulhan Arukh Magen Abraham Tikkune Shabbat"
+  },
+  {
+   "at": 403,
+   "title": "Shulhan Arukh HaRav on the Nature of the Misva",
+   "about": "Kuntres Aharon Bet Hillel misva deoraita Yeshayahu"
+  },
+  {
+   "at": 521,
+   "title": "Fish at Se'udah Shelishit in Kabbalah",
+   "about": "Or HaYashar Sefer Haredim Baal HaTanya Torah Or"
+  },
+  {
+   "at": 632,
+   "title": "Conclusions on the Minhag of Eating Fish",
+   "about": "poskim fresh fish price hikes eating according to nature"
+  }
+ ],
+ "unsupported": [
+  "texts"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the practice of eating fish on Shabbat and whether it is a minhag or halakha. He discusses sources from the Torah, the Gemara in Masekhet Shabbat, and Kabbalistic texts concerning fish at the meals, including Se'udah Shelishit. Rabbi Harari also reviews the perspectives of the Magen Abraham, the Shulhan Arukh HaRav, and Rabbi Yosef Messas on eating fish.",
+ "subjects": [
+  "Eating fish on Shabbat",
+  "Se'udah Shelishit",
+  "Oneg Shabbat in Masekhet Shabbat",
+  "Yosef Mokir Shabbat",
+  "Rabbi Yosef Messas in Mayim Hayim",
+  "Magen Abraham on eating according to one's nature",
+  "Shulhan Arukh HaRav",
+  "Kabbalistic sources on fish",
+  "Parashat Vayehi"
+ ],
+ "questions": [
+  "Is there a halakha or minhag to eat fish on Shabbat?",
+  "Why do some sources connect eating fish specifically to Se'udah Shelishit?",
+  "What does the Gemara in Masekhet Shabbat say about eating fish for Oneg Shabbat?",
+  "How did Rabbi Yosef Messas view the obsession with buying fish for Shabbat?",
+  "Must someone eat fish on Shabbat if they do not like it?"
+ ],
+ "quality": "good",
+ "terms": "fish shabbat eating meals regards even people although minhag yosef shlishit should statement dont theres torah abraham appropriate dag gemara large mention significant sources time traditional writes day eat food known make mentions seodah seuda three wrote back beit beyond eaten fact felt gimal goes great halakha individual jewish knesset magin means mentioned mitzvah mystical nitzol oneg person practice repeat repeated saw sefer served specifically thats theyll today words youre yourself according ago among aruch ash baruch beings blessing bountiful brief buy circumstances community continues copied course dalit days defines dish every fancy first follows foods foremost furthermore good guidelines hashabbat honor importance jews kabbalistic knis kol lead life lishit meal meat mokir moment need notwithstanding observed onig onik otherwise pasuk per poskim preparation preparing prices rabbi resh saying seemed sehuda seod seudah shabeh shelishit shibuta shilishit shohan significance siman situation six small someone sourcing standpoint story talmud tells terms truth tuna upon used week went yeshaiah absolute accessible adonai afterwards ala aleph almost amazing amen another anyone approached around associated away baal baby based basis batei beautiful becoming beets beginning berit best bet better biblical big bimeir biyom bkeriv blessed book born boundaries boy breach breakfast brought buying carried case certain chaim cherishing chet class close cohn comes commentary communities competition concerned confines costs creation custom cutthroat dalet dedicated defined delicacies delight delivered derive didnt diminishing din discuss doesnt easily eats effectively either elaborate elishit elsewhere emoraim erev everybody everyone example examples excuse expensive experience explicitly extent eyes family famous fekarat find fine five focus focuses forcing four fresh garlic gedolim gehenam gemaras general gima gimara gimau grand grandchildren grounding gul haarav haaretz hakadosh halacha hamutbet hanavkov haochil happened harambam haredim haron harov hasidic hatanya hayashav heads heard helek hiking hilel hold honored honoring human important include indispensable inland isnt itll kabbalah karat knessiot knew knows kofiod kuntresa lamit lefit level likewise live made magan magian magnificent maim maintained malach maran masechet matter matters may mayhi mbet meaneg meaning mesa mesas messing meza midag middag mideoraita midrashim mikubalim milah mimbet mindset mitzvot mornings morocco mystics nathan nature necessity needs nickname non nonetheless note nothing obsessed ochel often onset open opinion others papiers parashat partake passage passionate performance perk perspective peru place played potential pretty prevent prominent punchline punishment purchasing pushing quoted quotes rashi rava ravah read real reason recently remember result ridiculous role sarah save saved search seder seek seen sell selling sense seodash serve seven shouldnt shulchan shulchanaluch shumin sivan smaller son sons sorts source space speak special stated statements steadfast stop stores strict suggest summarize supposed table talks taste teeming tell therefore theyre thought throughout tibaol tikkun tikkuni together told tomorrow took turn ukharav understanding upheld urvu valued vayahid veamen veolam vidagim viid wasnt ways whats wide wine withheld work wouldnt wrong yaakov yeshaayat yod yom youll",
+ "words": 1923,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
