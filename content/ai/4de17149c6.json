@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7voskTQh4KZ0z24UA21kd5",
+ "title": "Rabbi Moshe Tobal – How Teshuvah Works | Weekly Parasha",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Teshuvah for murder and adultery",
+   "about": "murder, marriage to a Kohen, divorce"
+  },
+  {
+   "at": 143,
+   "title": "Interrupting Torah study",
+   "about": "Gemara, Yom Kippur, asking mehilah"
+  },
+  {
+   "at": 233,
+   "title": "Example of a missed flight",
+   "about": "missing a vacation and missing a misva"
+  },
+  {
+   "at": 315,
+   "title": "Rosh Hashanah judgments",
+   "about": "chances to do misvot and asking mehilah"
+  }
+ ],
+ "unsupported": [
+  "interrupts",
+  "must",
+  "interrupting",
+  "study"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses how teshuvah and mehilah work when someone kills another person or interrupts their Torah learning. He explains that judgments made on Rosh Hashanah set how many misvot someone has chances to do that year. A person must ask mehilah because he chose to be the one who executes that plan.",
+ "subjects": [
+  "Teshuvah",
+  "Mehilah on Yom Kippur",
+  "Aberot ben adam lehabero",
+  "Judgments on Rosh Hashanah",
+  "Disrupting Torah learning",
+  "Adultery and divorce",
+  "Marriage to a Kohen",
+  "Chances to do misvot"
+ ],
+ "questions": [
+  "How can a person do teshuvah if he murdered someone?",
+  "Why can someone ask mehilah for interrupting another person's Torah learning?",
+  "What judgments are decided on Rosh Hashanah regarding misvot?",
+  "Why does someone need forgiveness if an event was going to happen anyway?"
+ ],
+ "quality": "good",
+ "terms": "guy hes saying thats person youre ever missed someone dead exactly forever good made miss mitzvah wife chances dont family flight guys means problem question theres vacation year another answer around chose comes day example give ill missing mitzvot shes supposed teach understand words anyways apologize ask asking away ben cant catch different divorce even execute filah five gang happen hashanah hey kid killed kohen married mechilah minutes need obviously paid plan played rabbis rape rosh separate someones sorry spoke stops teaches teshuvah thank wanted work world 9am adam adultery against airport amen anyway assured averot back bad ball beautiful behind beruch booked brick buddy chazal chesh choosing coming community crazy cunzi destroyed didnt divorced doesnt egzar else emily enjoy father feel flights forgive game games gashmiot gemara goes happens hareh hazal hear help helps husband idea imagine instead jack joe judgments kids killing kippur knows kohenet lay learned learning least lechaverot life luck matter meaning michael mochel moms money murdered nah name nationality next nitruchiyot nitzchiyot nitzit niyot people place plane play playing possible problems procure puts rashad realize rest ruined running sac saw shabbat shebin since sir soul sudden sword take talk talking tell theyre tishuva took torah trip trips trying tyson vacations vshalom whats whole yisrael yisraelite yom zokhet",
+ "words": 1160,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

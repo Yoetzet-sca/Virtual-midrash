@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0OWlx3TY0ndXqXlAPjkQHN",
+ "title": "Rabbi David Semah – Perasha Korah | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 45,
+   "title": "Waiting Until the Morning",
+   "about": "Moshe telling Korah to wait for tomorrow"
+  },
+  {
+   "at": 141,
+   "title": "Rashi on Drunkenness in Conflict",
+   "about": "waiting a day and pulling back when upset"
+  },
+  {
+   "at": 330,
+   "title": "The Ketoret and the One Kohen Gadol",
+   "about": "fire pans, Ketoret, and Nadab and Abihu"
+  },
+  {
+   "at": 555,
+   "title": "Walking Away from Korah",
+   "about": "Seforno on Moshe's merit and the power of Torah"
+  }
+ ],
+ "unsupported": [
+  "citing",
+  "need",
+  "instructing",
+  "show",
+  "earth"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah explains why Moshe Rabbenu told Korah to wait until the morning, citing Rashi that people in a conflict are like drunk and need to wait a day before speaking. He discusses Moshe instructing Korah and his followers to bring Ketoret to show whom Hashem chooses as the one Kohen Gadol. He also notes Seforno on why Moshe had to walk away from Korah so that his merit of Torah would not protect him from the earth opening up.",
+ "subjects": [
+  "Perashat Korah",
+  "Moshe Rabbenu and Korah",
+  "Waiting until morning",
+  "Rashi on drunkenness in conflict",
+  "Pulling back during disagreement",
+  "Ketoret and the one Kohen Gadol",
+  "Nadab and Abihu",
+  "Seforno on Moshe walking away from Korah"
+ ],
+ "questions": [
+  "Why did Moshe Rabbenu tell Korah to wait until tomorrow morning?",
+  "What does Rashi explain about people being like drunk during a conflict?",
+  "Why did Moshe use Ketoret to reveal whom Hashem chose as Kohen Gadol?",
+  "Why was Moshe told to walk away from Korah before the ground opened up?"
+ ],
+ "quality": "good",
+ "terms": "moshe dont god wait guy thats youre korach tomorrow drunk read tells book holy rabbeinu theres time back day ketorah play pull serve talk torah around bring cant die different gadol house life morning next rabbi son start vote went whole face hes interesting kohen man mistake parasha played told upset use whats 19th adato ago ahad away chief chooses comes crazy dear died echad everybody fact goes guys happens hear heart ill important india indicator june ketoret kids law listen lord merit nadav never original people perspective pick point powerful prayer protect put rashi sometimes speak take talking telling theyre thinking vkhol walk wrong aaron able alehem alone already altar america anymore anyways approach argument ariel aron asks asu atah bad bahem bakhtot beat belief believe ben best betokho big bor bought bunch care careful catolic caused caution cell chavrusah chose churches color come common conflict cope couldnt damage dangerous days defines deity destroy determination differently disagreement discussion diva drunken eat else esh even everybodys eyes falls family favor feels fine fire first fit flavors float forget front gets getting give gods good goyim ground guitar hachayvivam hadol hakadosh half handle happened hard hashem haters heads heard hears home ibadilumiket infuriate intent involved ketod ketorite khu kill korah korban lachem laharot lanuh learning leave lefanaf lesson level lightning listened literally logic look machroke made make messages moxera must myself nachon natom negotiate nesifu night normal nothing office officer old open opponents panav parashat party pelo pen person phone piece plays power pray priests push quickly ready recalculate recording regrets represents rightfully robert saphon saw sees send sense service shichrut shichrutu shul siforna simmer sitting sky sleep someone someones speaking stand standing statement table tarsad taught thatll today took top toret trick trying turn turned turns umizbeach unique unite unreal upheaval uses utinu van vlo vsimu vyipol vyishma waited weapon week weeks werent wife wifes wild wish wow yod yoda youll zot",
+ "words": 1671,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

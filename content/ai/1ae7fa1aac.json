@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:m63i6xr3e",
+ "title": "Parasha Toldot: Yitzhak's Prayer & Zechut Avot",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yitzhak's Tefillah in Perashat Toledot",
+   "about": "Yitzhak Rivka prayer children barren"
+  },
+  {
+   "at": 92,
+   "title": "Rashi on Saddik Ben Saddik",
+   "about": "Rashi tefillah saddik ben saddik lineage"
+  },
+  {
+   "at": 140,
+   "title": "Question on the Level of a Baal Teshubah",
+   "about": "Rabbi Dessler baal teshubah saddik gamur"
+  },
+  {
+   "at": 232,
+   "title": "The Parable of the Man in the Cave",
+   "about": "cave sunlight exposure habit"
+  },
+  {
+   "at": 327,
+   "title": "Molding a Path in Serving Hashem",
+   "about": "going through motions Avraham Yitzhak hesed gebura"
+  },
+  {
+   "at": 468,
+   "title": "Renewing Misvot Through Learning",
+   "about": "mitzvat anashim melumada tefillah perush hamilim"
+  }
+ ],
+ "unsupported": [
+  "rather",
+  "insight",
+  "cited",
+  "leaving",
+  "dark",
+  "suggests",
+  "action",
+  "merely",
+  "renewing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses why Hashem answered the tefillah of Yitzhak rather than Rivka in Perashat Toledot. He explains an insight cited by Rabbi Dessler comparing a saddik ben saddik to a baal teshubah through the parable of a person leaving a dark cave. He suggests that learning about a misva can bring new life and feeling to an action when someone is merely going through the motions.",
+ "subjects": [
+  "Perashat Toledot",
+  "Tefillat Saddik Ben Saddik",
+  "Rashi",
+  "Rabbi Dessler",
+  "Baal Teshubah",
+  "Avraham Avinu and Yitzhak Avinu",
+  "Hesed and Gebura",
+  "Mitzvat Anashim Melumada",
+  "Perush HaMilim"
+ ],
+ "questions": [
+  "Why did Hashem answer Yitzhak's prayer instead of Rivka's prayer?",
+  "How does Rabbi Dessler explain the comparison between a saddik ben saddik and a baal teshubah?",
+  "What is the parable of the man who spent two weeks in a cave?",
+  "How did Yitzhak avoid merely going through the motions of his father's service?",
+  "How can a person bring new life and fire to a misva that has become routine?"
+ ],
+ "quality": "good",
+ "terms": "tzaddik hes life person ben father someone yitzchak hashem motions new always greater mitzvah ourselves pray son sun tefillah answered became cant chesed day fire good learn thats therefore weeks able abraham amidah avinu bin even every guy habit never people prayed sadiq shul sometimes theres went youre aspect become cave come comes concept course didnt doesnt explains exposed gemara grew lack make outside parasha rabbi rashi though time torah tzadik wasnt whereas whole years yitzhak baal begins bring cloudy dry esav everyone explanation feel finally fresh give goes growing hasnt house ill imagine imahot inanov inspired interesting learned learning level lineage lives lucky means minutes mountain necessarily path pick praying prays question rasha reason recharge refresh regular saying seen sees service single teshubah thank tifila twice used weve yaakov yourself ability adults allah almost along already amida anashim areas ask author avim avinus avot avraham baby back barren becomes beginning believe best betuel big black blinded blinding born bottle bright brings broke brother button bye called car carving chachs chak chaka children chut chutavot class climbed comparable considered continue continuously couldnt crazy crisis crying daltesh daughter death deaths deep deny desler devil different difficulty dont drive easier egypt enjoyment entered enthusiasm everybody existence experienced explain eyes famous feeling feels fell figure finish first gadol gamut gets gibura gives god gone great greatness grow guys hamilim hands heard help higher himself hit hitler hour inject inspiration inspiring inyan isnt job join kill knew knows last lasts law learns levkas light longer look lord made madvah making married meaning melumada middah midlife millionaire miracles miss missing mitzvat molded monkey mother myth night nothing obvious old opposite page parashah parashat part perfect perspective phone piercing pirush pitch prayer pregnant problem puts rabbis rashah ravka realize rebka recreated reinvigorates religious reload reviewing rivka rivkas room sadeket saw scary seemingly serve serving shabbat shalom shocking shouldnt shu shubba shuvah siddhartha silah sitting smart somebody speaking stand stands start suit sunny tashubah tefilat tells teshuv tested thought toledot top totally tried true truly truth twins unfortunately velo vino wants week whats whos wife wonderful words yarkob year yitzchaks youd youve zadekhet zichut zohar zokha במקום השם ויאטר ישובה עומדים שבעלת",
+ "words": 1798,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

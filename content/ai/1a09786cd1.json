@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:sa7c5mq2k",
+ "title": "שבת מלכתא · פרק א-1",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction to Helek Bet",
+   "about": "Sefer Shabbat Malketa, Rabbi Shimshon Pincus, Malkhut Shamayim"
+  },
+  {
+   "at": 46,
+   "title": "Why Resting Commemorates Creation",
+   "about": "zekher lema'aseh Beresheet, resting versus building"
+  },
+  {
+   "at": 137,
+   "title": "Creation Yesh Me'ayin and Emuna",
+   "about": "creation from nothing, foundation of Emuna"
+  },
+  {
+   "at": 187,
+   "title": "The Oneness of Hashem",
+   "about": "Yahid U'Meyuhad, En Od Milbado, Hashem's uniqueness"
+  },
+  {
+   "at": 281,
+   "title": "Examining the Source of Creation",
+   "about": "finding the root of existence, nature of reality"
+  },
+  {
+   "at": 373,
+   "title": "Reality as the Manifestation of Hashem's Will",
+   "about": "Asara Ma'amarot, Tehillim, Hashem sustaining the world"
+  },
+  {
+   "at": 465,
+   "title": "Hidush HaOlam and Shabbat",
+   "about": "creation from nothing, unity of Hashem, purpose of Shabbat"
+  }
+ ],
+ "unsupported": [
+  "true",
+  "requires",
+  "shows",
+  "independent",
+  "continuous",
+  "sustained"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explores why Shabbat is commemorated through resting rather than through an act of building. He explains that true Emuna requires believing that Hashem created the world Yesh Me'ayin, meaning from absolute nothingness, which shows that no independent reality exists outside of Hashem. He details how all of existence is the continuous manifestation of Hashem's will, sustained at every moment by His word.",
+ "subjects": [
+  "Sefer Shabbat Malketa",
+  "Rabbi Shimshon Pincus",
+  "Zekher Lema'aseh Beresheet",
+  "Yesh Me'ayin",
+  "Yehud Hashem",
+  "Asara Ma'amarot",
+  "Tehillim",
+  "Hidush HaOlam",
+  "Ratson Hashem"
+ ],
+ "questions": [
+  "Why does resting on Shabbat commemorate creation rather than building something?",
+  "What does it mean that Hashem is one, or Yahid U'Meyuhad?",
+  "Why is the belief in creation Yesh Me'ayin essential to Emuna?",
+  "How does the ongoing existence of the world depend on Hashem's word?"
+ ],
+ "quality": "good",
+ "terms": "hashem world nothing created shabbat wood concept creation exists reality theres understand believe hashems number thats besides building means back beer real word built called comes commemorate commemoration doesnt exactly example fake goes heavens need order rule shem whats absolutely begin believing ben bet build builds bye chalak chayim chidush class continue core discussing drinking else emunah exist gmegam guy however keep make malchut manifestation meayim morning new oneness original properly rabbi rabbis rest root shalom shema should simple talk therefore weve yesh zero aleph always amitit answer appropriate asara asherah ask azad bar baraka based batteries begins believers binded book break burj burn burns buys call came cease chemically chilak come commandment concepts continuing day days describes difference discern donated drinks dubai efer emunat engineered etc ever everybody existence experience explain explained explains fact finishes forever foundation gamut giant gmirya god good haolam heat heating heaven hes himself idea imagine interesting intertwined islam israel khalifa labado learning look looks maamarat made makoro malkita man meant mekor mentioned meyuchad mirya mitziut moment munat name next nitchadesh nowadays odmi olefeb opposite ourselves outside partner piece pincas preexistent proper question rather ratzon reason remember rested resting revealed royalty rude rufua run saab scene seem sees seventh shamayim shamiin shorsho since sits six somebody source speak stands starting statements step stop sultana sum talks tehillim tgashmut till times todays together totally try understanding uniqueness vivian walks welcome whos without wonderful words yachid yehud zekher בראשית למעשה",
+ "words": 1264,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

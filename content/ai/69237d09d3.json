@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4BPfRc0vxvkwReAO7rsqUR",
+ "title": "Daily Mishna #81: Peah 4:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Farmer Attendance for Peah Collection",
+   "about": "Baal Habayit farmer present avoiding accusations"
+  },
+  {
+   "at": 53,
+   "title": "Three Collection Times of Day",
+   "about": "morning noon Minha nursing mothers children elderly"
+  },
+  {
+   "at": 145,
+   "title": "Rabban Gamliel on Setting Times",
+   "about": "minimum times adding times looking for work"
+  },
+  {
+   "at": 242,
+   "title": "Rabbi Akiva on Exact Times",
+   "about": "unfair advantage trickery poor relatives"
+  },
+  {
+   "at": 294,
+   "title": "The Praiseworthy Method of Bet Named",
+   "about": "Bet Named rope rows of grain harvest season"
+  }
+ ],
+ "unsupported": [
+  "left",
+  "help",
+  "method"
+ ],
+ "claims": [],
+ "summary": "This class explains Mishna Peah 4:5 regarding the three daily times set for collecting Peah in the field. It discusses why the farmer had to be present, the reasons Hakhamim instituted morning, noon, and Minha shifts for nursing mothers, children, and the elderly, and the views of Rabban Gamliel and Rabbi Akiva about adding times. It also describes how the farmers of Bet Named left Peah along each row of grain to help the poor throughout the harvest.",
+ "subjects": [
+  "Mishna Peah 4:5",
+  "Three daily times for Peah",
+  "Presence of the Baal Habayit",
+  "Nursing mothers, children, and the elderly",
+  "Rabban Gamliel",
+  "Rabbi Akiva",
+  "Looking for a job",
+  "Field rows in Bet Named"
+ ],
+ "questions": [
+  "Why was the Baal Habayit required to be present when the poor collected Peah?",
+  "Which three times of the day did Hakhamim institute for collecting Peah?",
+  "Why were morning, noon, and Minha chosen for different groups of poor people?",
+  "How did Rabban Gamliel and Rabbi Akiva differ about adding collection times?",
+  "What method did the farmers of Bet Named use to leave Peah throughout the season?"
+ ],
+ "quality": "good",
+ "terms": "time people times poor collect end row field leave order three farmer make peah ability allowed children collecting day hachamim hes morning set certain church collected every harvest home job season situation sunset sure theres wanted add bet come convenient enable farm generally instituted minimum named pea piece rope single tell therefore without able adding afternoon amount avoid baal cant care definitely different entire friends gamaliel groups habayit happen last later look mishnah never noon nursing part person put rabbi rabbis small take throughout tinokot took unfair usually wait whole within work 60th abayot accusations advantage akiva akival another appearances around arrive arrived attendance available babies back bartender bayom beginning beneficial came cane cared caught chasot chatzot collection commentaries concept corner couldnt days detail details didnt differently distance dont earlier early elder even exact farmers finishes first gamlielomer gather give giving gone grain hachamin hakams hakhabim hakhamim halakhic harvesting hatzot hit hold hurt instead jobs knew lastly late lbi leaving limited longer looking made making mincha minha mishna moments mothers move need night noontime noticed number nurse opposite owner pad pay period permitted persons place power praised praiseworthy produce promote property rabban reason record relatives rows running sad saying schedule seems select selected setting shahar shifts since situations sleep slept smoothly somebodys someone square stole struggle sustenance swiftly taken talking thats till town trickery unfortunately unique vietnam voluntary walk walked watch watching woman wouldnt young youre zekinin",
+ "words": 1262,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
