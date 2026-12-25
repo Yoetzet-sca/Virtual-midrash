@@ -228,7 +228,9 @@
     "show": {
       "about": "A show with many speakers. An episode is also filed under a teacher when its title names that teacher, alone. 'aliases' are other spellings the show uses for someone on our list; 'skip' are names in titles that must not be matched to anyone (SCA's decision).",
       "aliases": {},
-      "skip": []
+      "skip": [
+        "Ezra Labaton"
+      ]
     }
   },
   {
@@ -323,6 +325,66 @@
     "bio": "",
     "photo": "",
     "affiliations": [],
+    "feed": "",
+    "defaultTopic": ""
+  },
+  {
+    "id": "tanchum-gold",
+    "name": "Rabbi Tanchum Gold",
+    "title": "Yeshivat Moreshet Yerushalayim",
+    "bio": "",
+    "photo": "",
+    "affiliations": [
+      "Yeshivat Moreshet Yerushalayim"
+    ],
+    "feed": "",
+    "defaultTopic": ""
+  },
+  {
+    "id": "yitzhak-mirsky",
+    "name": "Rabbi Yitzhak Mirsky",
+    "title": "Yeshivat Moreshet Yerushalayim",
+    "bio": "",
+    "photo": "",
+    "affiliations": [
+      "Yeshivat Moreshet Yerushalayim"
+    ],
+    "feed": "",
+    "defaultTopic": ""
+  },
+  {
+    "id": "moshe-tobal",
+    "name": "Rabbi Moshe Tobal",
+    "title": "Magen David of West Deal",
+    "bio": "",
+    "photo": "",
+    "affiliations": [
+      "Magen David of West Deal"
+    ],
+    "feed": "",
+    "defaultTopic": ""
+  },
+  {
+    "id": "moses-hidary",
+    "name": "Rabbi Moses Hidary",
+    "title": "Magen David of West Deal",
+    "bio": "",
+    "photo": "",
+    "affiliations": [
+      "Magen David of West Deal"
+    ],
+    "feed": "",
+    "defaultTopic": ""
+  },
+  {
+    "id": "david-semah",
+    "name": "Rabbi David Semah",
+    "title": "Magen David of West Deal",
+    "bio": "",
+    "photo": "",
+    "affiliations": [
+      "Magen David of West Deal"
+    ],
     "feed": "",
     "defaultTopic": ""
   }

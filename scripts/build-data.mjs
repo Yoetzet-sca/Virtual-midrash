@@ -87,6 +87,34 @@ function welcome(id) {
   return id;
 }
 const whoIs = (text) => welcome(teacherForTitle(text, people));
+const spokenBy = new Map(); // show → speaker named in an episode's title, for the log
+// A show with many speakers: the teachers of ours that an episode's title names, in the order named. The speaker is
+// read from what follows a colon ("Hukat Balak: Rabbi Joey Soffer") and, failing that, from the start of a title that
+// opens with a name ("R' Harold Sutton on Vayechi: …", "Rabbi Ike Hanon – Pesahim 55b"). Never a guess: a name that is
+// not on our list, or one the SCA has said not to match, leaves the episode with the show.
+const speakersIn = (t, title) => {
+  if (!t.show) return [];
+  const tidy = String(title).replace(/\bR['’]\s*/g, 'Rabbi ');
+  const cut = (x) => x.split(/\s+on\s+|—|–|\s-\s|-\s|,|\|/i)[0]; // what follows a comma or dash is the subject, not a speaker
+  const tries = [];
+  if (tidy.includes(':')) tries.push(cut(tidy.slice(tidy.indexOf(':') + 1)));
+  if (/^\s*(Rabbi|Rav|Hacham|Hakham|Mrs?\.?|Ms\.?|Dr\.?|Yoetzet|Rabbanit)\s/i.test(tidy)) tries.push(cut(tidy.split(':')[0]));
+  if (!tries.length) tries.push(cut(tidy));
+  for (const who of tries) {
+    const parts = who.split(/\s*(?:&|\band\b)\s*/i).map((x) => x.trim()).filter(Boolean);
+    const family = (parts[parts.length - 1] || '').split(/\s+/).pop() || '';
+    const ids = [];
+    for (let part of parts) {
+      if ((t.show.skip || []).some((n) => part.toLowerCase().includes(n.toLowerCase()))) continue;
+      for (const [said, ours] of Object.entries(t.show.aliases || {})) part = part.replace(new RegExp(said, 'i'), ours);
+      const id = whoIs(part) || (parts.length > 1 && !part.toLowerCase().endsWith(family.toLowerCase()) ? whoIs(`${part} ${family}`) : null);
+      if (id && id !== t.id && !ids.includes(id)) ids.push(id);
+    }
+    if (ids.length) return ids;
+  }
+  return [];
+};
+
 // A full name exactly as the old site has it ("Mr. Joey Mosseri") → that person. Group names ("Panel Discussion") match nobody.
 const whoNamed = (name) => welcome((people.find((x) => x.name === name) || people.find((x) => samePerson(x.name, name)))?.id || null);
 
@@ -149,20 +177,7 @@ for (const t of teachers) {
     // has said not to match, leave the episode with the show alone. Never a guess.
     // Returns the teachers of ours that the title names, in the order named. Two guests together ("Rabbi Albert &
     // Yoetzet Yaffa Setton") gives both; a couple sharing a family name is read as such.
-    const guestsOf = (title) => {
-      if (!t.show) return [];
-      const who = (title.includes(':') ? title.slice(title.indexOf(':') + 1) : title).split(/\s+on\s+|—|–|\s-\s|,/i)[0]; // what follows a comma is the subject ("…, Tribute to Rabbi X"), not a speaker
-      const parts = who.split(/\s*(?:&|\band\b)\s*/i).map((x) => x.trim()).filter(Boolean);
-      const family = (parts[parts.length - 1] || '').split(/\s+/).pop() || '';
-      const ids = [];
-      for (let part of parts) {
-        if ((t.show.skip || []).some((n) => part.toLowerCase().includes(n.toLowerCase()))) continue;
-        for (const [said, ours] of Object.entries(t.show.aliases || {})) part = part.replace(new RegExp(said, 'i'), ours);
-        const id = whoIs(part) || (parts.length > 1 && !part.toLowerCase().endsWith(family.toLowerCase()) ? whoIs(`${part} ${family}`) : null);
-        if (id && !ids.includes(id)) ids.push(id);
-      }
-      return ids;
-    };
+    const guestsOf = (title) => speakersIn(t, title);
     let credited = 0;
     for (const it of feed.items.slice(0, settings.maxClassesPerTeacher || Infinity)) {
       const [guest, ...others] = guestsOf(it.title);
@@ -520,7 +535,9 @@ const docs = [];
         // With the audio file in hand the class plays in the app's own player; without it, in Spotify's.
         const audioUrl = fd.audio[e.id] || '';
         if (audioUrl) ownAudio++; else spotifyOnly++;
-        classes.push({ id: `sp:${e.id}`, teacherId: t.id, title: e.title, date: e.date, durationSec: e.durationSec, audioUrl, ...(audioUrl ? {} : { spotify: e.id }), image: '', link: e.link, topic: topicFor(e.title, null) || topicFor(show.name, t.defaultTopic || null), kind: 'audio' });
+        const [guest, ...others] = speakersIn(t, e.title); // on a show with many speakers, the one the title names
+        if (guest) spokenBy.set(`${t.name} → ${teachers.find((x) => x.id === guest)?.name}`, (spokenBy.get(`${t.name} → ${teachers.find((x) => x.id === guest)?.name}`) || 0) + 1);
+        classes.push({ id: `sp:${e.id}`, teacherId: guest || t.id, ...(t.show ? { show: t.id } : {}), ...(others.length ? { also: others } : {}), title: e.title, date: e.date, durationSec: e.durationSec, audioUrl, ...(audioUrl ? {} : { spotify: e.id }), image: '', link: e.link, topic: topicFor(e.title, null) || topicFor(show.name, t.defaultTopic || null), kind: 'audio' });
         added++;
       }
       console.log(`✓ ${t.name}: ${added} episodes on Spotify ("${show.name.trim()}")${same ? ` — ${same} left out, already in the app, e.g. ${pairs.join('; ')}` : ''}`);
@@ -584,6 +601,7 @@ for (const c of classes) c.topic = topicName(c.topic);
 // A short, link-safe id for each class's share page.
 for (const c of classes) c.sid = sidOf(c.id);
 
+if (spokenBy.size) console.log(`  Spotify shows, filed under the speaker named in the title: ${[...spokenBy].map(([k, n]) => `${k} ${n}`).join(' · ')}`);
 // ---- Weekly schedule --------------------------------------------------------
 const nyDay = (offset = 0) => new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date(now.getTime() + offset * 86400000));
 const code = process.env.COMMUNITY_CODE || '';
