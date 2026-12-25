@@ -10,10 +10,21 @@ import { openDoc } from '../reader';
 
 const bare = (name: string) => name.replace(/\b(Rabbi|Mrs|Ms|Mr|Dr)\b\.?/g, ' ').replace(/A[”"]H/g, ' ').replace(/\s+/g, ' ').trim();
 
+// The same file name the headshot step gives a person's photo (scripts/photos.mjs): their name without its title.
+const photoOf = (name: string) => './people/n-' + name.toLowerCase().replace(/\b(rabbi|mrs|ms|mr|dr)\b\.?/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') + '-s3.jpg';
+
+// A writer who teaches in the app has their photo there. A writer who does not may still have a headshot from the SCA,
+// saved under their exact name; if there is none, their initials.
 function Face({ name, t, size }: { name: string; t?: Teacher; size: number }) {
-  if (t) return <Avatar t={t} size={size} />;
+  const [bad, setBad] = useState(false);
+  if (t?.photo) return <Avatar t={t} size={size} />;
   const w = bare(name).split(' ').filter((x) => /^[A-Za-z]/.test(x));
-  return <span className="avatar r-initials" style={{ width: size, height: size, fontSize: size * 0.36 }} aria-hidden="true">{w.length ? (w[0][0] + w[w.length - 1][0]).toUpperCase() : ''}</span>;
+  return (
+    <span className="avatar r-initials" style={{ width: size, height: size, fontSize: size * 0.36 }} aria-hidden="true">
+      {w.length ? (w[0][0] + w[w.length - 1][0]).toUpperCase() : ''}
+      {!bad && <img src={photoOf(name)} alt="" loading="lazy" onError={() => setBad(true)} />}
+    </span>
+  );
 }
 
 export function Reader({ data }: { data: AppData }) {
