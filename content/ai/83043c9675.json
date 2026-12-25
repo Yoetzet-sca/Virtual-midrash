@@ -1,94 +1,78 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "joey-soffer:tag:soundcloud,2010:tracks/2396681964",
  "title": "Hulin daf 131",
  "topic": "Daf Yomi",
  "chapters": [
   {
-   "at": 0,
-   "title": "Grain Seized for Government Debt",
-   "about": "Obligation to separate ma'aser when produce is seized to satisfy debt."
+   "at": 45,
+   "title": "Grain Taken for Government Debt",
+   "about": "taxes silo maaser debt benefit"
   },
   {
    "at": 238,
-   "title": "Purchasing Innards from a Butcher",
-   "about": "Responsibility for the keba when buying innards in bulk versus by weight."
+   "title": "Purchasing Cow Innards from a Butcher",
+   "about": "butcher zeroa lehayayim keba weight sale"
   },
   {
    "at": 547,
-   "title": "Gifts Considered Kohanic Assets",
-   "about": "Nine gifts of Kehuna and how Kohanim may use them for transactions."
+   "title": "Nine Private Assets of the Kohen",
+   "about": "teruma chala gifts buying items"
   },
   {
    "at": 707,
-   "title": "Status of Levi'im Regarding Matanot",
-   "about": "Investigating whether Levi'im are categorized as Am and obligated in gifts."
+   "title": "A Levi Taking Gifts and Rav's Rule",
+   "about": "Rav Levi Am obligation to give"
   },
   {
-   "at": 853,
+   "at": 878,
    "title": "Gifts of the Vineyard and Field",
-   "about": "Laws of peret, ololot, shikheha, and peah left for the poor."
-  },
-  {
-   "at": 1474,
-   "title": "Tobat Hana'ah and Ma'aser Ani",
-   "about": "Owner discretion in Ma'aser Ani compared to gifts left in the field."
+   "about": "peah ololot peret shikheha tovat hanaah"
   },
   {
    "at": 1780,
-   "title": "Obligations Between Levi'im and Kohanim",
-   "about": "Analyzing whether gifts are collected from a Levi to give to a Kohen."
-  },
-  {
-   "at": 1878,
-   "title": "Ezra's Enactment on Ma'aser Rishon",
-   "about": "The penalty instituted by Ezra regarding Ma'aser Rishon and the Levi'im."
+   "title": "Giving Gifts from Levi to Kohen",
+   "about": "Maaseh Rishon Ezra Reshit HaGez"
   },
   {
    "at": 2324,
-   "title": "Slaughtering for Kohanim, Levi'im, and Gentiles",
-   "about": "Liability for matanot depending on who owns the slaughtered animal."
+   "title": "Slaughtering for a Kohen or Levi",
+   "about": "baraita slaughter goy Levi Am"
+  },
+  {
+   "at": 2430,
+   "title": "Yom HaKippurim and Leviyim as Am",
+   "about": "Yom HaKippurim kapara pasuk am hakahal"
   }
  ],
  "unsupported": [
-  "talmudic",
-  "agricultural",
-  "portions",
-  "scenarios",
-  "seized",
-  "satisfy",
-  "cases",
-  "consideration",
-  "classified",
-  "enactment",
-  "gentiles"
+  "laws",
+  "rule"
  ],
- "claims": [
-  "Rabbi Soffer reviews Talmudic discussions concerning agricultural gifts and the Kohanic portions of slaughtered animals.: The transcript does not mention Rabbi Soffer."
- ],
- "summary": "Rabbi Soffer reviews Talmudic discussions concerning agricultural gifts and the Kohanic portions of slaughtered animals. The class examines scenarios where grain is seized by the government to satisfy a debt, as well as cases where animal innards are purchased from a butcher by weight or fixed price. Consideration is also given to whether Levi'im are classified as Am and obligated in giving the zeroa, lehayayim, and keba, along with Ezra's enactment regarding Ma'aser Rishon.",
+ "claims": [],
+ "summary": "Rabbi Soffer examines the laws of gifts to the Kohanim and Leviyim when produce or animals are damaged, sold, or taken by the government for taxes. He explains who must give the zeroa, lehayayim, and keba when buying cow parts by weight or in full. He also analyzes whether Leviyim fall under the category of Am regarding the requirement to give matanot.",
  "subjects": [
-  "Matanot Kehuna",
+  "Matnot Kehuna",
   "Zeroa, lehayayim, and keba",
-  "Grain seized for government debt",
-  "Purchasing meat and innards from a butcher",
-  "Gifts of the vineyard: peret, ololot, shikheha, and peah",
-  "Tobat hana'ah",
-  "Ma'aser Ani",
-  "Whether Levi'im are categorized as Am",
-  "Ezra's enactment regarding Ma'aser Rishon",
-  "Reishit HaGez"
+  "Produce taken for government tax debt",
+  "Purchasing animal parts by weight",
+  "Nine gifts as private assets of the Kohen",
+  "Tovat hana'ah and Ma'aser Ani",
+  "Ezra's penalty on the Leviyim",
+  "Reshit HaGez",
+  "Whether Leviyim are called Am",
+  "Yom HaKippurim kapara"
  ],
  "questions": [
-  "Does a person have to separate ma'aser if the government seized their grain silo to cover a debt?",
-  "Who is responsible for giving the keba to the Kohen when animal innards are purchased from a butcher?",
-  "Which agricultural gifts allow the owner discretion through tobat hana'ah?",
-  "Are Levi'im obligated to give zeroa, lehayayim, and keba when slaughtering their own animals?",
-  "How did Ezra's historical enactment affect the collection and distribution of Ma'aser Rishon?"
+  "Why must a farmer give ma'aser from other produce if the government took grain to cover unpaid taxes?",
+  "Who is obligated to give the zeroa, lehayayim, and keba when a customer buys innards from a butcher?",
+  "In what ways are the nine gifts considered the private assets of the Kohen?",
+  "Why does Rav question whether Leviyim are required to give gifts from animals they slaughter?",
+  "How does the text of Yom HaKippurim indicate whether Leviyim are included in the term Am HaKahal?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "give kohen levi thats dont youre ani take hes doesnt maasir away pay question theyre obligation cant money keep means rashi even matanot field guy saying tell whatever back leave maaseh butcher maase part talking yisrael fine good should terumah therefore acharecha allah around bought himself leviim matnot patur sure weight allowed another first force maaser make obligated pea price rav taking thank though time whats yechaper bad buy came didnt enough four gift israel lines meaning peah read second slaughtered sorry took animal assets ate baratah call claim clearly debt different ezra fruit gifts giving government ill ishon look maaset man middle mine pasuk person place rishon sell taken theres tirumah told wheres year zroa apparently baraita barayta belongs benefit buying called chayav come comes decide elu finish forgot goy grapes house inside isur keba kebaah kegon moziin must negotiated otan paying penalty point private problem shichichah someone still tanah taxes three top understand use vineyard benefiting cash chiyuv damaged eat either else fall front gathering getting gez grab grabbing guys hakodesh ikruam included inference keeps keuna kiva lagar leket levis levites line maser matter mikohen miss misupak negotiate none olives ones owner peret produce regular responsibility separate sheen shop sold source supposed taazov takana tanaah tovah true try velo wasnt week whole whose without yet zohar able adan alma amar amount animals answer arm armed atanaah azra baalim bakiva baycheni became bekidushah beto betok blood care case casino category chala choice collect coming connected conversation corner cow cycle damager davar davash day definitely deliver door dough eight ela end entitled every exactly explain extra fact finished follows food full gamar gave general gives gohan gone great guess halacha happens idach including infer insides institute items ive kapara kemashmao kid kiddushah kirin knowingly kohi kol last lechaim lechaya level levim libi living long lord lost maasad maasair machlok made masor mazik mekdash might min mizbeach moed muzhar next nine nobody normally obviously ololot others ovei owe owed owns page paid peer people pick prove purchaser qunah rabbinical ravs reduce reducing referring regarding remember required requirements rest rishit sade safek seems sense separated shani shechicha shelo shema shemitah shenayim side silo slaves small somewhere sprinkling statement tahbot takes talks tanaka taqana tashimah teruma today topic tov tovat tovatana trees tumat tumotu turumot uprooting used val veachomish vkipar vkivah wait werent white whos word wouldnt yadam yesh zroah 26th 8th aam abba accept account achher adding adonai afkan aggressive agis ago ahead ain aint akiva ala ale alivim allot along alright ama amalek amalohu amen ametchelet aminit amr anish anu anymore anyone anyway arent arzichem aser ashi asir asking asset assuming assumption avadim avin azabin azarot azayomir azivak azoshichichah azov backwards baed baer bah bahen bar baraitah baraitan baruch based bdayonin bealim bechobo becomes bed behemto bemishkal bequetzlecha bequetzlechem better bible biblical biela bikurim bilah bilevi bill bin bkeba bkeva bkhtav bkibah bkiva body bottom break breaking btivuah budget business canaan carry chal challenge challenges chataf chatip chattif chavim chayab che cheshire chidush children chol chotim cinomat clan clomar cluster coin collecting collections concerned connection considered correct crewman daaveh damage damaging dami days deal debts deciding define dehainu dekhtiv dekulan demai depends destroy detana developed devraya die died dihktiv dika din donate donations done double easy eaten eating echal ehih elevated elhammikhtafnami ella elul emkeva emma equivalent eri etanayim etive everyone everyones exact example existing explanation extract far farmer fat father fatumi federal fell fend fields fifth fill five fixed flamid focus following footnote fruits fur gather gathered gevna giv glory gmonah god goes gon grains grandson gzara gzashava haa hachaim hagez hahu hakahal hakippurim haklal hakohanim hala halakha ham hametchalech hana hanaa hanala hand haotsi haper haqohen harishon harsh hashem hashokhet hatam hatinokot hayav hazroa hazroh hefker hem hen heres hey holding idea iikruam imagine include innards instituted intestines inventory investors itot itself jersey joey judgment kadosh kahal kal kanas kaparaf katef kebaa kedushah kegona kehunah kehunats ketubah ketzirecha keva kevaz kgon khatif khayam kibah kibba kibs kidushah kihuna king kings kippur kirim kiruna kishayuh kitzir knockout kodesh kodeshim kofinoto kohanic kohanim kohavim kohem koran ktani ktibbe kuchavim kulan kulim lab labaalin lachayem lahalan lakachemeno lakohen lalevi land lasir later latet law lawyer lax lchaim lchayam lchayayim leani learn learned learning lechai lechayi left leke lekepea leketh lekohen lelevi lemai lemivi leolam les leta leviah levii levita levite leviyim levy libby liby licket liens likohen lisrael list listening livaah lives livy livyim lkedushah lmishkal local loomistayayadu loshaklinan loss lotobin low maas maasera maasev mahal mahaser mai maini maish makes mamon manana manaz marah masihet master masters matanatais matnatah mehaiveh mehatan mesopaka mesupak metanya mgdash miadah miamar michiel midahim miha mihat mikdash mikhtaf milevi mimeno minayhu minneh minute misaf mishhtar misupah miyado mizayit moayim molichin mood morning motive motsim motziin motzim moussa moziinoto muat mutsin myanmar myself nadavs name narrow natal nation necessarily need needs netina new nihu nishseh nope nothing oel offset olulot ome open openly opinion orchard otah otam outlier oveko overly owes pagan pahal parts passuk patron pause peashichichah penet per period perit personal piece places pocket poor pot pre present priests prior probably procured properly psukim puck pull pulled purchase purchased put puts qanim quayim quickly qun quna quoted quran rabbi rabs rafafah rashida rather ravidibar reference regardless regita reishit reishita repoed rights rishitagis ruined sacred send sending separation september shaliyah shalosh shaniatam shava shear shearings sheb shebaelan shebeilan shechecha shehu sheikhapeah sheikhikhah shekichah shekikah shekin sheldon shelech shenot shit shochet shoe shohet sin since sixth slaughter slaughterer slaughtering slaughters sloring slurring sochet somebody son sounds specific specify standing starts status staying stolen stop stopped store street stuff supak taama taamah tail takanah talk tanya tashema tashim techale technically tefaer teksuol telaket temahal ten tenuma tepaer tepare terms terquanim terumat test tevat tevil third thought tibiru tilumah timon tiruma tirumat tishah tobat toby together togges torah touch tovatanaah trading transfer transferred treat tree trying tsilika turma tzadicha ule umainihu umat una undeveloped unported vachomer value vchipit veafilu vechala veinami vekiva vekol velager veod vepea veqbal vesh visrael vkevar vlefnim vol vshakhtha vtanad vtanya vtvesvech walking walks wants warning ways wazi wed weve wheat whoever wide wife wont words working wrong yad yale yall yavim yeh yerushalayim yom youve zabrana zayt zeh zerah zeruah zetecha zethecha zhechal zinavecha zlefnai zoh zorah zroha zura אותו אני ואפילו מוצינו מידו שביסיום",
  "words": 7015,
  "language": "en",

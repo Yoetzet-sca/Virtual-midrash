@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3g8MWYpraL2b7wfencS26V",
+ "title": "5:5- I’m Uncomfortable",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Miracle of Space in Jerusalem",
+   "about": "Ten miracles in the Bet HaMikdash and lack of complaints about space in Jerusalem"
+  },
+  {
+   "at": 93,
+   "title": "Inconvenience, Sisit, and Wall Street",
+   "about": "Complaining about sisit while wearing a suit for buyers"
+  },
+  {
+   "at": 184,
+   "title": "Complaints in Marriage and the Sukkah",
+   "about": "Driving to Deal, cold weather in the sukkah versus a football game"
+  },
+  {
+   "at": 276,
+   "title": "Complaints as Justifications",
+   "about": "Why complaints follow decisions, and a rabbi's question to a student who left"
+  },
+  {
+   "at": 367,
+   "title": "Gemara on Love and the Edge of a Sword",
+   "about": "How love creates room, and sleeping on the edge of a sword"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "attitudes",
+  "toward",
+  "shows",
+  "arise",
+  "fades",
+  "rather",
+  "cause",
+  "discomfort"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi analyzes the teaching from Chapter 5, Mishna 5 that no one in Jerusalem ever said that it was too tight for them. He explains that inconvenience does not bother someone who has love for what they do, comparing this to attitudes toward sisit, the sukkah, and marriage. He shows that complaints arise after love fades rather than being the true cause of discomfort.",
+ "subjects": [
+  "Chapter 5, Mishna 5",
+  "Miracles in the Bet HaMikdash",
+  "Complaints and crowdedness in Jerusalem",
+  "Love and inconvenience",
+  "Wearing sisit versus a suit and tie",
+  "Driving to Deal in courtship and marriage",
+  "Cold weather in the sukkah",
+  "Gemara on love and the edge of a sword"
+ ],
+ "questions": [
+  "Why did nobody complain that Jerusalem was too tight?",
+  "Why might someone tolerate freezing cold at a football game but feel uncomfortable in a sukkah?",
+  "How does love change a person's experience of crowded or tight places?",
+  "What does the Gemara say about a husband and wife being able to sleep on the edge of a sword?"
+ ],
+ "quality": "good",
+ "terms": "person theres love never rabbi complained doesnt tight wear happy miracles drive guys jerusalem life miracle room space spacious suit theyre tie always beautiful became complain complaining crowded deal didnt dont find first questions shul sudden whats able answer bed bigger bother come comes complains complaint decided easier enough ever excuses fact football freezing game getting god guy hard ill involved leave look loves minus mishnah months packed saw secret sit sometimes somewhere stop student sukkah thank thats times uncomfortable wife wow youre accommodations although annoy annoys become becomes beit bless bow breakfast buyer buyers came car chapter city context courtship daily dan dating day decides deciding degrees derich different discuss earlier edge eight even every exact example excited extra eyes famous fast five forward found garden gemara gets girl give good gotta grateful hadged hamikdash happened happens hashem head heart hell hes hours inconvenience indeed indicator interesting jeans justifications language later layer led less lifestyle liha lucky madison makomaze marriage matter middle mind mitztair morning open otayi parents part patud pesach prakavot presence problem program pumped question questioned rabbis rabotai rationalizations read realize reason ridiculous saying scene seats second setting shabbat shirt shirts sick side six size sound sounds square standing starting story street sword tell temperature ten thanksgiving thick today true truth tzitzit understand understands unlike wall wanted wasnt went werent whos wouldnt years youll",
+ "words": 1058,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

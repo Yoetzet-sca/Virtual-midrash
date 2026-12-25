@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:f328fe65-d9c4-46a4-8ee9-cdf494eba358",
+ "title": "Ki Tavoh: Ronald Benun on the Blessings and Curses",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Word Totals in the Blessings and Curses",
+   "about": "1300 words, chapter 28, 8000th word"
+  },
+  {
+   "at": 249,
+   "title": "Curses Quoting Earlier Misvot in Debarim",
+   "about": "Rabbi Sassoon, mishlah yadekha, internal references"
+  },
+  {
+   "at": 622,
+   "title": "The Dove in Noah and the Curse of Exile",
+   "about": "manoah lekaf raglekha, dove metaphor, eight people in teba"
+  },
+  {
+   "at": 917,
+   "title": "Prophetic Style and Hyperlinks of the Hakhamim",
+   "about": "Hakhamim, hyperlinks, Mosheh Rabbenu, Tehillim"
+  }
+ ],
+ "unsupported": [
+  "totals",
+  "points",
+  "description",
+  "verbal",
+  "links",
+  "across",
+  "scripture"
+ ],
+ "claims": [],
+ "summary": "Ronald Benun discusses the blessings and curses in chapter 28 of Debarim, examining exact word totals such as 1,300 words in that section. He explains how curses directly quote phrases from earlier misvot in Debarim, such as the work of one's hands, and points out a parallel between the description of exile and the dove in the story of Noah. He also addresses how the Hakhamim understood these verbal links across Scripture as hyperlinks.",
+ "subjects": [
+  "Word totals in chapter 28",
+  "Blessings and curses in Debarim",
+  "Rabbi Sassoon",
+  "Mishlah yadekha",
+  "The dove in the story of Noah",
+  "Eight people in the Teba",
+  "Prophetic writing and hyperlinks",
+  "Hakhamim and verbal parallels"
+ ],
+ "questions": [
+  "How many words are found in the blessings and curses of chapter 28?",
+  "How do the curses in Debarim quote language from earlier misvot?",
+  "What phrase connects the curse of exile to the dove in the story of Noah?",
+  "Why does Ronald Benun compare phrases cited by the Hakhamim to hyperlinks?"
+ ],
+ "quality": "good",
+ "terms": "words thats dont theres youll chapter great word youre back devarim end interesting place always expression law numbers people story three verse course exactly flood forth goes good ill mitzvah noah read remember statement time using another beginning blessings call correct eight even everybody example exile find gas itll look made nation occurs parashat person pretty references referring take talking tanaka tell text thank yadecha aback ago air anymore approach asyafdiyot aware bad based basket bchol berakha blessed blessing bring cant care curse curses definitely dove failings familiar first found fully give god hands happen happens heftara hyperlinks important information internal ive kealot last leglei listening long lord metaphor midrash missing mshtlach nations noach opening phrase phrases piece planet podcast prevalent punishment quote quoted quotes refer reference rep representing resha rest result ronnie saying second series shabbat shalom similar specific still strong structurally structure taken talk telling terrible therefore theyre third tibaah ties today told torah used uses water whats wont yadcha yonah 000th 1200s 28th abadcha abbatah abenu accident according account action actions adana adatta adonai adunayin afternoon agree alayakem alayitakayat alif allah alluded already amazing amen amount amunay anyway aotechah arecha aretz arrested artika arut asher ashev avaline away baaretz backtracking backwood bahrain bar bariket barim baruch beat become bed behold beishayaka bekul benin bereshi better beyashit biddy bkhol bless bmareh boarded bringing building business cabinet calling calor careful centers cha change clean clear clearly closer come comes common company computer conception constantly content contrary conversation correlation country couple covenantal crisscrossing cute days dealing deuteronomy devahim devaim devalue didnt directly discovered double earlier eat ekhanashe endeavor entendre episode equivalent eruv eshugam event exacting exaggeration except expectations expressions extent ezea far feelings feet fetched field finished finishes flimsily flimsy fnei fought front functions game games gash gave given gods goyim grandfather grandpa hadeecha hakami hakamin hakanim halavut half halona hamehira hamehumar haminu harim hashem hashkifa hatab hayom hayomazer hayona heiomazea hell hello hes high himself hinting hisham hundred hyperlink idea ideas imagery indicate intellectual introductory ita itself itzvaavin jewish joyous kaf kele kerala kerlot kesar khera king kiralot kiraoids knows kur lamika land language large later learned lecha lend limits listen literally local lod longing lort maalecha maasei mahalika mahir maka make making man manawah mare maria matza mayin meavanoah mehgeri mehmet meksea mentioned mepnei midah midrashim might min minute mishlah misogynia miss mitzvot moshe moshes move mshtlachyatchem muschid mushachakecha nahim natural navis needy never north nshlah observation offer omi open opened outgrowth outstanding parallel parasha particular passu peace period places plenty proper properly prophetic purpose quantify quickly quoting rabbi rahit rapim reason referencing referential refers reglecha relates remembering repeat represent roa ronald sacrifices samatha sassoon scatter season section seeing segments self sends serve server seva shades shamoim shape shapes shared shehloya shema shemil shenatata shenishpah shira shit shor shortcomings should simple site solidly sons speak speech spiritual spot start starts starving statements store striving strongly suffering surrounding symbolism taavutenu talked tanakh taorib taseh tavo teban tebaq tehilim tereh tereya theyll thirteen thought throughout tied tim times tis took touched tremendous tzabat tzhecha tzikha uberakha ubkol ulimah ultimate uma umish understood upholding usmachtem vachaltem vahim valedictory valid vareem vasamecha vayiftah vayishalah vcha veefi veetzal vehi vhayitem vihuvita violation vkhaf vkohol vneon vsamachtah wanted wants warning wasnt welcome went whole wife window wise within without wives wonderful work worked world wow wrap writing yaboshet yaseh yasor yateh yavadim yavarin years yebarecha yet yishalach yitroi yitzhav yivadecha yom yor yosea yulha yunad yunami zabtani",
+ "words": 2526,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
