@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:51135adb-9196-4b26-a69f-a256212e9034",
+ "title": "Vayehi: Berakhah— A Wish, Fate, or Something More?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Berakhot in Parashat Vayehi",
+   "about": "concept of berakhah, Yaakov blessing his sons"
+  },
+  {
+   "at": 50,
+   "title": "Yaakov Prioritizing Ephraim over Menashe",
+   "about": "crossing hands, Yosef's objection, favoritism"
+  },
+  {
+   "at": 343,
+   "title": "Blessing as Cultivating Potential",
+   "about": "natural talents, encouragement, agency versus fate"
+  },
+  {
+   "at": 490,
+   "title": "Rabbi Jonathan Sacks on Human Agency",
+   "about": "departure of nebu'ah, free will, subjects not objects"
+  },
+  {
+   "at": 658,
+   "title": "Rebukes as Berakhot: Reuven, Shimon, and Levi",
+   "about": "Rashi and Ibn Ezra, rebuke as trajectory correction"
+  },
+  {
+   "at": 921,
+   "title": "Personal Growth and Guiding Others",
+   "about": "parenting, blind spots, separating character traits from identity"
+  }
+ ],
+ "unsupported": [
+  "prioritize",
+  "considered",
+  "speakers",
+  "identifying",
+  "highlighting",
+  "individuals",
+  "shape",
+  "prioritizing",
+  "cultivating",
+  "growth",
+  "guiding"
+ ],
+ "claims": [],
+ "summary": "This class examines the concept of a berakhah in Parashat Vayehi, beginning with Yaakov crossing his hands to prioritize Ephraim over Menashe. It explores how Rabbi Jonathan Sacks explains human agency after Yaakov's nebu'ah departs, as well as how Rashi and Ibn Ezra address whether the rebukes of Reuven, Shimon, and Levi can be considered blessings. The speakers suggest that a berakhah serves as empowerment by identifying character strengths or highlighting blind spots so individuals can shape their own trajectory.",
+ "subjects": [
+  "Parashat Vayehi",
+  "Yaakov blessing Ephraim and Menashe",
+  "Nature of a Berakhah",
+  "Rabbi Jonathan Sacks on prophecy and free will",
+  "Rashi and Ibn Ezra on rebukes as blessings",
+  "Reuven, Shimon, and Levi",
+  "Character traits and personal growth"
+ ],
+ "questions": [
+  "Why did Yaakov place his right hand on Ephraim instead of Menashe?",
+  "Is a berakhah a foretelling of fate, a wish, or something else?",
+  "Why did Yaakov lose his nebu'ah right before addressing his sons?",
+  "How can Yaakov's rebukes of Reuven, Shimon, and Levi be considered a berakhah?",
+  "How can pointing out someone's weaknesses serve as a blessing?"
+ ],
+ "quality": "good",
+ "terms": "yaakov ephraim future hes thats great menashe even greater saying people tell become sons understand beracha blessing give pasuk question traits certain come dont good hand make nation necessarily whats youre asher doesnt hands happen important kids menasheh prophecy start strengths telling theyre though told yaakovs answer berachah blesses different fate father first focus gave greatest idea left levi ourselves person potential rabbi rashi read sees shimon weeks yosef yosefs back barakah beginning berachot berakot better bless bring cant curse either favoritism gives headed help life next older parashat positive purpose puts rebuking reuven set stone trajectory tribe usually vshimu work wrong younger address afterwards anger answers attention avihem away berakha berakhat bichor big blessed bnai brothers calling careful change children concept continue dealing definitely destined efraim esav everyone exactly ezra fact foresee foretelling gather himself human ibn ill last latch line look makes might natural ones parasha path pick point power probably put questions receive recognizing referring reinforcement removed repetition respond ryan sack section sense shabbat shalom should someone sometimes succeed success sure talent talk theres together trait tries wanted weaknesses wealth whos yakov abba abilities ability according accounts act acted acting actual addresses afraid agency agree align anyway apply arena argue around aru assemble assures avikhen aware bacharit bad barachah barachot based bear bearing beautiful becoming beds befall beings believes benachai beneficial berachat berachor bereshit bilha blind bothered brachot brings brother brotherly brought build building call called case cases cause challenging character close comes coming concern confident confuses confusing conscious couldnt crosses curb cursing days decide detach didnt discuss divir drill due dying efrain emily emotions employs encourage encouragement ends entails entire ephraims episode equally etchem events ever experience explanation eyes faith falls familiar family famous famously far feelings feels figure fine fit flipped flow forbid form forward found free friends front futures getting giber god goes grandchildren growing haamim haatsfu half happening hearken heart hedge hei hey home hope hopefully however huel impact implication implications implies impulsive impulsivity initiate inside insufficient jacob journey lachem lahem language layem lead leads leaves led less limelight listen live lives looking looks lost loved may meant menashev mention mepharshim message mnasheh modern moment myself nebuah necessary need negative nice nothing numerous objects often ogre onto opposed options order parenting parnasa parts pedagogy peraka period personality pesha pesuk pesukim pitch place podcast points prestigious proclivities prominent psychology putting qatsu raise rapam reading reality reason rebukes receiving refocus remained remove repurpose reserved resolve responsibility reven reverse reversed reverses rivalry role sachs sacks seeing seems seen sefer self separate served serves shekinah shouldnt sibling sides sign sleeping slight somewhat sound special specific split spots started still stop story strength strengthens struggle subconsciously subjects suggest suited switching take taken takes talented talents talking talks tells tendencies terms therefore thinking thought thoughts throughout time today topic torah tremendous true truth try trying typically tzu unresponsively valuable vayechi veagida verachat verahah vizot vvarechotam vzod weird welcome went weve whole wish word words world worse wouldnt yet yikab yikra yisrael yourself",
+ "words": 2829,
+ "language": "en",
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

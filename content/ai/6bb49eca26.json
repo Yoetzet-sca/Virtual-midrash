@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:16d78f02-3066-4e98-b5a7-570bf380c90f",
+ "title": "Lekh Lekha: Rabbi Joe Dweck, Tribute to Rabbi Raymond Harari ZS\"L",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tribute to Rabbi Raymond Harari",
+   "about": "Rabbi Raymond Harari, mentorship, community, Flatbush"
+  },
+  {
+   "at": 248,
+   "title": "The Meaning of Lech Lecha and Rashi",
+   "about": "Lech Lecha, Avraham Avinu, Rashi, letovatcha"
+  },
+  {
+   "at": 405,
+   "title": "Chesed and Understanding Oneself",
+   "about": "Chesed, Mishle, self-awareness, Hillel HaZaken"
+  },
+  {
+   "at": 568,
+   "title": "Carl Jung and Individuation",
+   "about": "Individuation, Carl Jung, reaching personal potential"
+  },
+  {
+   "at": 786,
+   "title": "Humility and Self-Care",
+   "about": "C.S. Lewis, humility, boundaries, Maase Avot Siman LaBanim"
+  },
+  {
+   "at": 884,
+   "title": "Free Choice and God's Charge",
+   "about": "Higher authority, freedom, command, Avraham Avinu"
+  },
+  {
+   "at": 1098,
+   "title": "Practical Steps: Journaling and Self-Care",
+   "about": "Journaling, life timeline, self-care, Torah study, misvot"
+  }
+ ],
+ "unsupported": [
+  "citing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dweck begins by honoring Rabbi Raymond Harari and remembering his mentorship and teaching in the community. He discusses the opening words of Parashat Lech Lecha to Avraham Avinu, citing Rashi to explain why Chesed and personal growth begin with self-awareness and individuation. He also answers questions from the podcast hosts regarding free choice under God's charge and shares practical steps, including journaling and self-care.",
+ "subjects": [
+  "Rabbi Raymond Harari",
+  "Parashat Lech Lecha",
+  "Avraham Avinu",
+  "Rashi on Lech Lecha",
+  "Chesed and Sefer Mishle",
+  "Hillel HaZaken",
+  "Carl Jung on individuation",
+  "C.S. Lewis on humility",
+  "Maase Avot Siman LaBanim",
+  "Journaling and self-care"
+ ],
+ "questions": [
+  "Why does the Torah say \"Lech Lecha\" rather than just \"Lech\" or \"Lech Li\"?",
+  "How does doing Chesed for others connect to first caring for oneself?",
+  "What does Carl Jung's idea of individuation add to understanding Avraham Avinu's journey?",
+  "How does a person exercise individuality while listening to a command from God?",
+  "What practical exercises does Rabbi Dweck recommend to help a person become aware of their own thoughts and life?"
+ ],
+ "quality": "good",
+ "terms": "god abraham first thank people rabbi thats important ourselves avraham dont torah yourself begin person question another essentially good lech need podcast saying should ultimately best course experience theres thinking able care come great ill leave others recognize sense significant thoughts genuinely hes idea lecha look major means might mind self simple support sure terms words world baruch beautiful community greatest guys help humility learn life listen loss negative outside regards relationship source speak start tremendous valuable without word youre accept always assume awareness big certainly chesed comes coming deal difficult directive done elements even everyone find forth guy hakadosh hear individuation itself later less looking myself nechama otherwise place positive potential rashi religious remember robin ronnie set sometimes study take theyve time whole whos work years adults appreciated aspect assumes authority bring brings cant capacity charge connection conscious continue day development dweck eat else embellish engage events families family filter free freedom freud friend growth hand hashem head himself honor honored hope huge human individual individuate ish jewish jews journal journey learned letovatcha lewis linda line listening local love make matriarchs matter meaningful nice ones oneself opposed paradigm parasha part path pleasure practitioner purposes reaching room run safe school seems selves share simply sleep started steps students suppose takes teachings theyre together towards treat ultimate understanding used weeks whats wont wrong young ability abinu abivim abrahams absolutely abstract act admission advice affected age ages alkenyas allow although amazed amidah anyone anyway apart around ask atah available avi avinu avot avram away axiom banim bar beautifully becoming beda beginning behind beings believe benign bereshit better bigger boundaries brilliant brit brother build business came cannot captures carl cases cautions changing charging children choice chooses christianity chunk city cling close closest cohen colleague comfortable command commanding confused congregants constant constantly courage covenant created creating creation creations creator credit dear delving destiny determine developed dewey different differently direction doesnt easily educated effective either elegant element emma encourage end endeavor engaged engagement english enjoyment enough entire episodes ever everybody exactly exaggerate exercising existence experienced experiences explained expression externals extrapolate extremely face father favorite feed feel fine flatbush fledged follow forefather forefathers foundation foundational frame frankly friendship full fullest fundamental gemara general generalizing generally generations gentleness genuine getting giving golden gomel gradual grateful greater hachamim happy harari hararis harri harry hasid hateful havent hazards heard helpful higher highest himidz hmm hold holy home homeland homogenous honestly hosts indeed individuality individuals initial initiation instances instead intents interesting issues joey joined journaling jung kadosh kai ken kids kindness kinds knowing lands language large last learning lechaz lenafsho lessons levels licha lies lih litmus lives living long loves luck maasei man material may meet meeting mention mentioning mentor mentorship midrashim milah minutes mishle mitzvot mother move movement movie moving necessarily never nobody none nonetheless nothing observe obsessed occupational openness opens opportunity origin owe padasha painful paradigms paradoxical parashah parashat participate partnership pasuk pasukh patriarchs perhaps period play plot possibility possibly powerful practical practice pretty price private proper properly psychoanalysis psychoanalyst put putting raymond read ready reality realm reasons recognizing refrain relatively remarkable removes responsible result rooting rule seize sensitive sensitivity separateness served service settings shahrir shalom shaped signed simana similar sit situation skin slipping societies society someone soon split spouse starting steady step still story strength student studying suggest suggesting suggestion system taken taking talk talking task taught teachers teaches tell telling tells tenor test text theme therefore thought thousands three threw thrilled throughout timeline today told tough trajectories travel true try trying understand unto useful utterance van vein version versions vicky wait wanted ways welcome weve whether wife wisdom working yahdood yehi yet youve zichouder",
+ "words": 3904,
+ "language": "en",
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

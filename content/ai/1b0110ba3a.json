@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3rmGBbbeqvv59nCBEKW0R8",
+ "title": "Erubin Perek 8 Mishna 7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Amat Hamayim in a Hatser",
+   "about": "stream running through a hatser, filling water on Shabbat"
+  },
+  {
+   "at": 158,
+   "title": "Separating Inside and Outside Water",
+   "about": "needing a specific mehitsa to divide the water"
+  },
+  {
+   "at": 205,
+   "title": "A Wall Above the Water",
+   "about": "opinion of Rabbi Yehuda regarding a kotel on top"
+  },
+  {
+   "at": 295,
+   "title": "The Story of Avel and Tsipori",
+   "about": "proof brought by Rabbi Yehuda from the zekenim"
+  },
+  {
+   "at": 392,
+   "title": "The Shiur of Ten and Four",
+   "about": "whether the water was ten deep or four wide"
+  },
+  {
+   "at": 438,
+   "title": "The Halakha Like the Tanna Kamma",
+   "about": "concluding ruling following the Hakhamim"
+  }
+ ],
+ "unsupported": [
+  "serves",
+  "brought",
+  "concerning",
+  "four",
+  "tanna"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tawil explains Erubim Perek 8 Mishna 7 regarding an amat hamayim running through a hatser. He discusses whether one may fill water on Shabbat and whether a divider or wall above serves as a mehitsa. He also reviews a story brought by Rabbi Yehuda concerning the zekenim between Avel and Tsipori.",
+ "subjects": [
+  "Mishna Erubim",
+  "Amat Hamayim",
+  "Hatser",
+  "Filling water on Shabbat",
+  "Mehitsa of ten tefahim",
+  "Rabbi Yehuda",
+  "Tanna Kamma",
+  "Avel and Tsipori"
+ ],
+ "questions": [
+  "May one fill water on Shabbat from an amat hamayim running through a hatser?",
+  "Does a wall above the water count as a mehitsa according to Rabbi Yehuda?",
+  "Why did the zekenim permit filling water in the case from Avel to Tsipori?",
+  "Is the Halakha according to Rabbi Yehuda or the Tanna Kamma?"
+ ],
+ "quality": "good",
+ "terms": "evet bir water icin izlediginiz ederim tesekkur sey theres yehuda amat hamaim ben boylece dont kahati need proof rabbi selik wall yerler case dagda diyor hamayim hes klar kotel make mechitza mehizod read shiur should top went abiyahudah actual ama amar amok asara avel baka bakt big bshabat courtyard dag degil didnt doesnt exactly giving hachamim hayaya inside karmeliyit look mehita mehitsa mehitzot mehizah mishnah namah outside point river running sag saying separate seyu shabbat shilohaya specific stream sure thats var wasnt yine youre zda zekinim 10e 210de aama accounts allowed almas altyaz amad amayim api arba arbaa arbaan arzabat asula atman aver averia bachacerot back bahsettigi bak bamajitza barakalanayla baturura bchatserot beamaj bechacer bed begalil begemara beli bevrayta bringing bulim cal chacer chatsed cok come coming considered create cutting deal dedin deep deeper denigrisal deva different divider egimken elohim eruvim even eyle fast fill filmin first flows furrow gabah gemara gemerah genisah give gives goes hachacer hahamim halakha hama hamad hamayin hariyahukullah hashov hatahton hediye help hemena hendikere hitiru homoida imnasir incident international izlelerle kan karmedit karmele karnevit katsel kedei kenisa kersiyle ketan knew kog konu kortel koyim kremi kutuz lachatzer lakacer lakaleek lemsekha lmalami lmayim maaseh mahitso mahittim meavel mechitsa mechitsaa mechizan mechubelet mechudahed mehane mentioned merhitsa meritas meshud mimalein minu misum misyon miyuhedet mutlaya muvah natural nimshach nizah orgna overet overflowing paige part passing people pereghet persons picture put rabiudah racham rakav rather reason rebiyudah recognition redsele rsutu saamru sbir seal seamat second sein selichi senarsta separation serh seriflerine shealgaba shebechacer shebechut shehi sheho sheken shel shemechuz shenny show sikoria simdi smaller spots statement story sut tanakhama tarabi tefahim teferi ten terebin theyre though tidon tizyon topic trying tsipori tzipori ubeyets usessed ustu veama veknisa velo velomishum veneh veuvra veyetsiya voar vsabbat whats wider width worried yachid yehudaa yemeye yetziya yetziyah yetziyem yihsav zayn zeynepa",
+ "words": 989,
+ "language": "tr",
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

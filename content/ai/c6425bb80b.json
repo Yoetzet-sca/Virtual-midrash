@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4280",
+ "title": "Zeraim- Demai-1-1: Leniencies of Certain Demai Fruits",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "What Demai Is and Which Tithes to Separate",
+   "about": "Demai, Terumat Ma'aser, Ma'aser Sheni, Rambam"
+  },
+  {
+   "at": 153,
+   "title": "Why Ma'aser Rishon and Ma'aser Ani Are Not Given",
+   "about": "Monetary rules, Levi, Ani, Tevel, mitah bide shamayim"
+  },
+  {
+   "at": 247,
+   "title": "Yohanan Kohen Gadol and Teruma Gedola",
+   "about": "Yohanan Kohen Gadol, Teruma Gedola check across Israel"
+  },
+  {
+   "at": 358,
+   "title": "Mishna 1: Lenient Fruits That Are Hefker",
+   "about": "Hakalim shebaDemai, hefker, shittin, rimin, uzrarin"
+  },
+  {
+   "at": 502,
+   "title": "Items in Yehuda: Og, Vinegar, and Coriander",
+   "about": "Yehuda, og, hometz from wine sediment, kuzbar"
+  },
+  {
+   "at": 610,
+   "title": "Safek Sefeka for Hefker Produce",
+   "about": "Two sefekot, safek sefeka, ruling of Hakhamim"
+  },
+  {
+   "at": 721,
+   "title": "Rabbi Yehuda's View and Final Halakha",
+   "about": "Rabbi Yehuda, tufra, Shikmona, gardens, Halakha"
+  }
+ ],
+ "unsupported": [
+  "opens",
+  "coriander"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem opens Masekhet Demai by explaining what Demai is and which tithes one separates from it based on the Rambam. He reviews the list of fruits in the first Mishna that are patur from Demai because they are usually hefker. He also discusses the rule of safek sefeka and the view of Rabbi Yehuda.",
+ "subjects": [
+  "Mishna Demai",
+  "The Rambam",
+  "Terumat Ma'aser",
+  "Ma'aser Sheni",
+  "Yohanan Kohen Gadol",
+  "Tevel",
+  "Hefker produce",
+  "Safek sefeka",
+  "Rabbi Yehuda"
+ ],
+ "questions": [
+  "What does the word Demai mean?",
+  "Which tithes must a person separate from Demai?",
+  "Why did Yohanan Kohen Gadol not require separating Teruma Gedola from Demai?",
+  "Why are certain wild fruits patur from Demai?",
+  "How does safek sefeka apply to produce that might be hefker?",
+  "What exceptions does Rabbi Yehuda mention regarding these fruits?"
+ ],
+ "quality": "good",
+ "terms": "maasir thats fruits give first separate dont need sure levi comes kohen taken theyre fruit hefker maase obligated person prove rishon take ani eat given mishnah sefek vinegar yehuda demai dimai fig make may produce shittin three type arent demay dmai goes law laws masechet meaning mentioned patur therefore theres wasnt wild youre assume called except explain figs found gdulah general guess introduction jump mind needs owner people planted points safeq sefekah sefekot separated shani sheni tell tevel thank tirumah trumah wine years youll yourself ahead asrot based binot bottom came come continue death dimei discuss doesnt eating efker efkir even every everybody everyone exactly explained fear gave gidullah hakalim hanban haram hefkir hefqir hometz house important instituted items itself jerusalem kuzbar leniencies lenient maasid maasrat maasrot mai masrat mekel mina money next obligate often ones original produces quick rebbe remember rimin saying scared sheba shikma shikmona should still themselves though time tirumot tluma today tree trees truma trumotum tulumult turumot usually uzrarin werent whats year yehudah yirushalmi able according adacha addition afkir already always amishnah andemai anee animal apples apply area asarot aside backyard bam barrel begufnan belongs best betim bnotshuch break caper care certain chumrah clarify class client consider continues crab cracked dates deirch delai depending deserts deshamayim die dill diman dufra dushra earlier eaten efeket either ends eretz everythings explains extract fact fall firstly footnotes foremost gadol gardens generally gets givana god gopran grave grows gufnan hachamim halakhah halakhic hamasurot hanabah hayav hayyav hazakah heaven hes huda impossible inside involved israel issue isur jujube jujubi kapachs knew known knows korean kosher kulot language latin least leave left leniency levies levite liable list listed literally looked maaseri maasor maasroth maasurat made makes maserah mass mention meqea mesut metakir mikhail mikre mine misrutafot mitavi mitavidah mitzvah monetary motha motu mountains must nisbah nishon palm part patul pedek persons peturot phrase picked piece place plant point principle principles promote pseudomaltimizer punishment put quasi question rabbi rabbinic rather reddish regular require required rimesh rule rules saffek samaria saw second sefakot sent sentiment separates separating shammayim shamur shittimah shon shri shuach similar slide solution someones sorry speak speaking speaks special split state status study sumac supposed swap taking talmud tamra teanim territory theyll throat throughout tidumat tilumot times tipped tiramotum tiruma tirumagidolah tithed told total town translation translations traveled try trying tufra tulumot turumat twice types ubnot unusually used vegetable vegetables vrimin vshemron weenie welcome whatever white whoever whole willing windy wines word words wouldnt yishon yisrael yohanan השיטים פתורות",
+ "words": 2293,
+ "language": "en",
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:0207f51a-aa5b-4da5-adca-2c38d284b102",
+ "title": "Vayera: Esther Hidary on the Journey Toward Spiritual Independence",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 35,
+   "title": "Signs, Wonders, and Plagues",
+   "about": "terms for the Makot and whether the Jewish people needed them"
+  },
+  {
+   "at": 265,
+   "title": "Miracles and Faith in the Torah",
+   "about": "short-lived miracles and the beauty of the natural order"
+  },
+  {
+   "at": 372,
+   "title": "God in Time and History",
+   "about": "El Shaddai, Yud-Kei-Vav-Kei, and recognizing God in daily life"
+  },
+  {
+   "at": 575,
+   "title": "Leaving the Mentality of Egypt",
+   "about": "the desert generation, Matan Torah, and Egyptian values"
+  },
+  {
+   "at": 867,
+   "title": "Walking the Path of Halakha",
+   "about": "the man in the Midbar and the ongoing journey of Torah"
+  },
+  {
+   "at": 1071,
+   "title": "Free Will and Human Choice",
+   "about": "Par'o losing free will and choosing between blessing and curse"
+  }
+ ],
+ "unsupported": [
+  "relying",
+  "within",
+  "daily",
+  "central",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Mrs. Hidary discusses the Makot and wonders in Egypt, questioning whether relying on miracles to build faith is short-lived. She examines the idea of recognizing God within the natural order and daily life rather than wishing for supernatural signs. She also explores the struggle of the desert generation and the central role of free will in walking the path of the Torah.",
+ "subjects": [
+  "The ten Makot and wonders in Egypt",
+  "Miracles and the natural order",
+  "Hardening the heart of Par'o",
+  "El Shaddai and Yud-Kei-Vav-Kei",
+  "Mentality of slavery and freedom",
+  "The man and the slav in the Midbar",
+  "Halakha as an ongoing path",
+  "Free will and human choice"
+ ],
+ "questions": [
+  "Why did the Jewish people need signs and wonders to leave Egypt?",
+  "Why does building faith through miracles tend to be short-lived in the Torah?",
+  "How can a person recognize God in the ordinary natural world without needing miracles?",
+  "What is the role of free will and personal choice in following the Torah?"
+ ],
+ "quality": "good",
+ "terms": "torah god thats miraculous time jews weeks thank end human live need people beings dont order parasha path signs youre egypt means theres wonders world feel parashat should sign believe day difficult egyptians even fact hashem hes lives moment moshe take themselves back choice desert entire every guys heart hope itself murky natural paro saying still truth word work based beautiful belief comes connection constantly deeper different doesnt egyptian embrace existence food forget free gods good help idea jewish keeps leave lived living lost magic makot mom name needed opposite parashah plague point question ronnie shouldnt spiritual stories talking telling theyre throughout times used walk whether ability act answer ask avraham becoming beginning build building came cave clearly convince deeply describing desire developing direct elevated enslavement events everybody exist extricate first foundation front general generation generations goes guess guide halakha happen hard helps himself history initially interacting judaism last life listen man mentality messy mind miracle mofet ordinary part perfect pesach philosophy plagues primarily rabbis read reality reason robin seeing seek seems sense shabbat society somebody sorcerers studying supposed talk teaching thinking thoughts true use utopia wall weird welcome whats without wonderful worked wouldnt wrong yaakov yitzhak youve able accept accomplish according account activities add agree almost already alteration altering always analyzing anes another appreciate approach around asking authenticity authority awaken away bad banner become beda benevolent blessings bnai bodies books built call called cannot cant capable ceases ceasing certainly charge chet choose climb clouds cohen combined come commentator community complaining completely concept connect conversations couldnt created current curses cycle decision deepen desires destination didnt dig divine done dying earlier easier eating edits effective either else embracing emergence enacting encounter encouraging engage entering environment especially establish esther everyone exactly exciting exile exited extent externalities faith falling famous fathers fed feed feeling fighting figure filled five focus follow forcing forever foundationally freedom frequently fundamental fundamentally future gave give given gives giving goal great growing guest haegel hamishach hand happened happens hardened hardening hardens harshest hear hello henry hierarchies hittery honestly hopes horrified hosts humanity idealistic ill imitate immortality implications important induce initial inside insisting instance instead instinct interact interaction interesting interpretations intervention invested involvement jew joined joining justice kidnap kindness knows koshis later law leapdick learned learning left legacy lifespan lifestyle linda listeners literal locked long looking love lucky made magifa majority makah make makes making manifest matan matantara meaningful meaningless meat mentioned mercy message messages midbad million minds misses mission mitzrayim modern moments monumental moses mothet mshea mummify myself narrative nation navigate necessarily necessity ness nest never next nicely notion observance older ooh open oppressed overturned pages paros patterns paving peers perfectly performs phase phrased physical plagued plot podcast power powerful praying prays presenting probably problematic process prominent promise prove pull punishments push put putting rabbi rather real receiving recognizing recount recourse refine reflects refused reject religion reluctance reminding reminds removal renegotiate repetition resonates rest revealed righteousness ron rules sarah saw scared scary seded seem sending shaddai shaken shalom shes shift short show shows shutting significant sing sky slav slave somehow someone songs speaking standing start started story struggle struggling stubborn stubbornness stuck subverted sudden suffer superficial supernatural sure surface surrounded system systems taavah takes tanakh teachers tell tells ten term thanks till today took tools torahs tortured tries truly trying tuning ultimately understand understanding undertones unpack utopian values vavkei vayera vayura walking wandering wants ways weaned week whereas whole wishing womb women wonder wondrous worry worst wrenched year years yeshua yisrael yosef youd yourself yourselves yudkei",
+ "words": 3061,
+ "language": "en",
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

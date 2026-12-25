@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:09a8966f-7e33-4f68-8d6f-0d456ba40dc4",
+ "title": "Unpacking Midrash Perashat Balak Episode 5 - Why Are You Screaming?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction and the Three Weeks",
+   "about": "Tammuz, Shiva Asar B'Tammuz, Bet HaMikdash"
+  },
+  {
+   "at": 50,
+   "title": "Bil'am and the Blessings",
+   "about": "Borei Olam, curses turned into blessings"
+  },
+  {
+   "at": 101,
+   "title": "Midrash Tanhuma on Raising the Voice",
+   "about": "Moshe Rabbenu, Bil'am, loud voice"
+  },
+  {
+   "at": 154,
+   "title": "Why Bil'am Screamed His Blessings",
+   "about": "Kol gadol, Ayin Hara, evil intent"
+  },
+  {
+   "at": 268,
+   "title": "Life Lesson on Speaking with Tranquility",
+   "about": "Valid points, lowering voice, peaceful tone"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "softly",
+  "shares",
+  "personal",
+  "tanhuma"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Parashat Balak concerning why Bil'am raised his voice when blessing the Jewish people instead of speaking softly like Moshe Rabbenu. He explains that Bil'am screamed so others would hear and bring an Ayin Hara upon them. Rabbi Tobias also shares a personal lesson about why screaming does not make an argument valid, noting that sadikim speak with tranquility and in a peaceful tone.",
+ "subjects": [
+  "Parashat Balak",
+  "Bil'am",
+  "Moshe Rabbenu",
+  "Midrash Tanhuma",
+  "Ayin Hara",
+  "Raising one's voice",
+  "Shilamo",
+  "Shiva Asar B'Tammuz"
+ ],
+ "questions": [
+  "Why did Bil'am raise his voice when he blessed the Jewish people?",
+  "How was Bil'am trying to bring an Ayin Hara upon the Jewish people?",
+  "How does the way Bil'am spoke differ from how Moshe Rabbenu blessed the people?",
+  "What lesson does Rabbi Tobias share about speaking with tranquility rather than screaming?"
+ ],
+ "quality": "good",
+ "terms": "people blessing jewish voice curse point trying valid bilam cursing raised saying speak wanted become bless borei bring curses day even hear make midrash pasuk raise raising screaming wasnt words amazing ayin benahad bilaam bitan blessings course doesnt dont end exactly feel figure gestures hes hope khumah kinds lesson life merit negate nonetheless olam scream shabbat sunday three throw tries true unpack vaisah voices weekend weeks within wonderful 15th abbenum able abrachashar ahead allow alls ammar argument asad baelele bahen balak barach based bav begin ben bet better biracha bkol blesses btammuz bvarchin came case clearly come coming concept conversation culminate destruction either ela else ends everybody everyone evil exercise expresses fight frustration gadol gimel give god hamikdash hamitzharim hand hands haomot happens hara harah harasha hashim heated inasmuch instead instinct interesting intimidated israel itll kach kalel kav keday kolo learn learning loud lower maberachot mahu making man manipulated manipulating matter may meaning meaningful meant meikaro mibarchan mif mohshemum morning mourning mouth need nosai note omasher opening opposite originally panashah parashah parashat peaceful pedeh perhaps period places praying purposely putting rabbis rather realized received recognized remember reminder response righteous rishut sazir screamed shalom sheyishmio shilamo shiva show shows sit someone sometimes started strategy stronger successful take tammuz tchil telling thats theatrics theyre time times tisha today together tone top towards tranquility turns tzadikim ulam understand unpacking upon used using vhayam vizot vyakhnisu weve work worship yelled yelling yerushalayim zayin zveracha",
+ "words": 938,
+ "language": "en",
+ "made": "2026-12-24",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
