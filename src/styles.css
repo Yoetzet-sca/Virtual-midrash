@@ -1089,3 +1089,7 @@ button.panel.live { border: 0; }
 @keyframes coach-left { 50% { transform: translateX(-4px); } }
 @keyframes coach-right { 50% { transform: translateX(4px); } }
 @media (prefers-reduced-motion: reduce) { .coach, .coach-pic i { animation: none !important; } }
+
+/* The feed's top row: "Audio only" is a small round switch (it opens out to say so when it is on), which leaves room for
+   this week's parasha and today's daf beside For You. */
+.chip.audio-toggle { flex: none; min-width: 46px; padding: 0 13px; justify-content: center; gap: 6px; }

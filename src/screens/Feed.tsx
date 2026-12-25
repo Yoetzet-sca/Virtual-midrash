@@ -231,7 +231,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const today = new Date();
   const todayKey = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
   const erubUp = data.erub.filter((e) => e.fresh && erubLabel(e).good);
-  const topics = ['For You', ...(topic === TODAY ? [TODAY] : []), ...(prefs.following.length ? ['my:following'] : []), ...(topic.startsWith('q:') ? [topic] : []), ...timely.filter((x) => !sameAsSearch(x.label, topic)).map((x) => x.id), ...data.topics];
+  // This week's parasha, today's daf and a coming holiday sit straight after For You, where they can be seen without
+  // scrolling the row: they are what changes week to week, and were hidden off to the right.
+  const topics = ['For You', ...(topic.startsWith('q:') ? [topic] : []), ...timely.filter((x) => !sameAsSearch(x.label, topic)).map((x) => x.id).sort((a, b) => WEEK_ORDER.indexOf(a) - WEEK_ORDER.indexOf(b)), ...(topic === TODAY ? [TODAY] : []), ...(prefs.following.length ? ['my:following'] : []), ...data.topics];
   const current = p.cls && p.cls.id === active ? p : null;
 
   return (
@@ -390,10 +392,10 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
         </div>
         <div className="chips scroll">
           {/* One tap each, for the car: only classes that simply play, and straight back into the last one. */}
-          <button className={'chip' + (audioOnly ? ' on' : '')} aria-pressed={audioOnly} onClick={() => setFilters({ format: audioOnly ? 'all' : 'audio' })}><IWave size={16} />Audio only</button>
+          <button className={'chip audio-toggle' + (audioOnly ? ' on' : '')} aria-pressed={audioOnly} aria-label="Audio only" title="Audio only" onClick={() => setFilters({ format: audioOnly ? 'all' : 'audio' })}><IWave size={18} />{audioOnly && <span>Audio only</span>}</button>
           {others > 0 && <button className="chip on" onClick={() => setFilters(audioOnly ? { ...NONE, format: 'audio' } : NONE)} aria-label={`${others} more ${others === 1 ? 'filter is' : 'filters are'} on. Remove.`}>{others} {others === 1 ? 'filter' : 'filters'}<IX size={14} /></button>}
           {topics.flatMap((t) => [
-            <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => setTopic(t)}>{labelOf(t)}</button>,
+            <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => setTopic(t)}>{labelOf(t).replace(/^Today’s daf: /, 'Daf: ')}</button>,
             // While looking at only the teachers you follow, the way to change who that is sits right beside it.
             ...(t === 'my:following' && topic === t ? [<a key="edit" className="chip outline" href="#/saved">Edit teachers</a>] : []),
           ])}
@@ -477,6 +479,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
     </div>
   );
 }
+
+// Parasha, then the daf, then a coming holiday.
+const WEEK_ORDER = ['wk:perasha', 'wk:daf', 'wk:holiday'];
 
 // The first time the feed is seen: how it moves, in one picture, over the first card. One tap (or the button) and it
 // is gone for good. A feed that goes two ways is the one thing here people cannot guess.
