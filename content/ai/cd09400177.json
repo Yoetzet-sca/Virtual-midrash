@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1BNIyXm769VtOvpal4tgjS",
+ "title": "Rabbi Joseph Dana – Berachot 23b | Weekday Gemara #371",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Walking before a meal to use the bathroom",
+   "about": "Walking forty amot before a set meal to avoid bathroom embarrassment"
+  },
+  {
+   "at": 429,
+   "title": "Taking off tefillin before a meal",
+   "about": "Removing tefillin before wine, and returning them for Birkat HaMazon"
+  },
+  {
+   "at": 574,
+   "title": "Bundling tefillin with coins in a handkerchief",
+   "about": "Whether coins can share a bag or sudar with tefillin"
+  },
+  {
+   "at": 892,
+   "title": "Hazmana and designating items for holiness",
+   "about": "Rav Chisda and Abaye on whether designation alone creates holiness"
+  },
+  {
+   "at": 1088,
+   "title": "Placing tefillin under one's head",
+   "about": "Guarding tefillin while sleeping and the prohibition of placing at the feet"
+  },
+  {
+   "at": 1411,
+   "title": "Guarding tefillin when a wife is present",
+   "about": "Resolving contradictions regarding Shemuel and protecting tefillin under a pillow"
+  }
+ ],
+ "unsupported": [
+  "avoid",
+  "dispute"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explores Gemara Berachot 23b regarding walking before a set meal to use the bathroom and avoid embarrassment. He discusses the dispute over removing tefillin before drinking wine at a meal and putting them back on for Birkat HaMazon. He also examines whether coins may be placed in a handkerchief designated for tefillin and how to guard tefillin under a pillow while sleeping.",
+ "subjects": [
+  "Berachot 23b",
+  "Walking before a seudat keva",
+  "Bathroom etiquette before a meal",
+  "Removing tefillin before a meal",
+  "Birkat HaMazon",
+  "Tefillin and coins in a sudar",
+  "Hazmana (designation of holiness)",
+  "Abaye on designating burial shrouds",
+  "Placing tefillin under a pillow",
+  "Shemuel on guarding tefillin",
+  "Shulhan Arukh on tefillin in a bedroom"
+ ],
+ "questions": [
+  "Why does the Gemara advise walking back and forth before a set meal?",
+  "At what point in a meal does someone take off and put back on their tefillin?",
+  "Can a person keep money or coins in the same bag as their tefillin?",
+  "Does designating an item for a holy purpose make it holy before it is used?",
+  "Is a person allowed to place tefillin under their pillow while sleeping to keep them safe?"
+ ],
+ "quality": "good",
+ "terms": "youre put allowed tefillin thats head hes meal designated even walk together bathroom wife walking bag give guy putting theyre use back exactly abaye deal good used designating dont never sure take times cant designate didnt four gemara holy leave next person pillow talking theres though time wants bed cover handkerchief hold last line money opinion protection rashi saying shemuel alone alright amar amot around asur bags bet closet coins covers definitely different doesnt etiquette holiness night people question restaurant room second set seudah somebody tells whatever whats work according agree becomes breakfast burial contradiction feet first forth goes hour items left less long look means moves moving multiple mutar need page permitted point problem rabbi ready real remember shrouds sit sitting snack someone somewhere spoke start steal sudden tefilav tefilin ten teva whole word wow wrapped writes adam adif afterwards against allow along amud another asara ashi ava bayit become bekat believe bizayon body bring carta charles come considered couldnt days difficulty directly disgrace dots drinks eat end enough following forward game gimel guys hamazon hand happen heres holds home hundred ill intimate kaf keep keva kiddushin kilumar knocked kol korachah kuracha learn leture life lying middle minute mix moment must near niknas number opposite peace plastic possess protected puts rashid read regular sabbe shalosh show sleeps sorry status stick sudar table takes talk tefakim thank therefore theyd tie top total uftah utensil wallet week werent worried abayes abba abbas abiyin able adzhiotziem afraid agonized akom allah always amazon amort anxiety aqah arbaamoz arguing arm arrives aruch ask asked azur bahen bayali beazameh bedroom beg ben benachah berkat better bhechah bidhiava bigger bihaya bihiyah bizlayon bmashu bottles bottom brayta break bright bundle bursts cabot called cannon cannot car cartoons cause certain change chisda cholet clear close comes components continue continues contradicting conversation corner correct couples covered daft day deamar degradation delech dinner disgraced done double drawer drive drunk ear earlier ears else elsewhere embarrassing embarrassment emil evidence except excuse exercise exercising exposed eyes fatah field figure finashin food forest friday fucked gaboa gets getting gotta guard hag hai halakha hanula happier hayam hazmana hear heard heg high higher himself holding hop hostel hotel house ich ima imagine imo innate inside insult ironically ishtar jeffreys journey karleketet keba kefilav kefilin keshiteh kevili khazmana knockout laheim language lashon lav learns least ledge lehshamesh lehu lines lme lnaturin location longer lower lunch maazan main make marat margilotav marim maroon massaging matters mbizyonek meals mechalek mechitsah mehalech men menaklahu meraa mesa metive mice mile miltahi min minhay mitatoi mixed miyuhad miyya move moyaniyakadam muzhara myself myth namok nan nanturin natar neged nervous normally obviously ohegvahem olet onto open ordeal otav otherwise outside panicked part pashut peamin pefilin perfect pets pevlimin phone piece place pouring prior prohibitive proper protect protecting public pull punch purell purpose push questioning quick quickly quotes rabbis rav reading redeemed removes rivi roll roshul rough safe salve sarbe scared segues serves serving sews sheena sheeni shekidushah shem shema sheyesh shiloh shimilatam shopping short shotar should shroud shulchan shulhanahu similar sleep slow sol sold somebodys someones sore sounds spare specifically spot starts steak stealing stolen stomach sudara sufficient sukhya supposed supreme sweep taat tahat tashri teaching teculine tefahim tell temple teran tesh test tetilav thought thoughts thousand tifeline tiffanys tiffini tikhlin tool toys travel truth try tve type uses using value vaseudah veafraksutov vegetables vehu vizayon vsaudat wasnt wearing whenever white wide wild wine words world worse wrong yaniach yishtakim yishtoimok yitzhak youll yourself zman",
+ "words": 3728,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

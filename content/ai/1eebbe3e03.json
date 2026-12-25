@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:j6bctmqyz",
+ "title": "שבת מלכתא · פרק ו -3",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shabbat and the Berakha of Shalom",
+   "about": "malchut of Hashem, segula for shalom"
+  },
+  {
+   "at": 61,
+   "title": "Refuah on Shabbat and Hadlakat Nerot",
+   "about": "Gemara Shabbat, sick person tefillah, Kiddush"
+  },
+  {
+   "at": 124,
+   "title": "Shabbat Candles Before Hanukkah Candles",
+   "about": "Pirsume Nisa, shalom bayit, seeing in the home"
+  },
+  {
+   "at": 174,
+   "title": "Standing in Front of the King in Mishle",
+   "about": "king's honor, Shekhinah resting, quarrels becoming batel"
+  },
+  {
+   "at": 229,
+   "title": "Shekhinah Between Ish and Isha",
+   "about": "husband and wife, becoming a Yehudi, nation"
+  },
+  {
+   "at": 291,
+   "title": "Why We Say Shabbat Shalom",
+   "about": "Melech entering the world, tension settling, one goal"
+  }
+ ],
+ "unsupported": [
+  "removes",
+  "arguments",
+  "isha"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains the concept of shalom on Shabbat and why Shabbat is a segula for peace. He discusses how lighting Shabbat candles comes before Kiddush and Hanukkah candles for shalom bayit. He also describes how standing in front of the Melech and the Shekhinah removes personal arguments between a husband and wife.",
+ "subjects": [
+  "Shabbat and the berakha of shalom",
+  "Hadlakat Nerot and Shalom Bayit",
+  "Shabbat candles versus Kiddush",
+  "Shabbat candles versus Hanukkah candles",
+  "Praying for a sick person on Shabbat",
+  "Mishle on standing before a king",
+  "Shekhinah between Ish and Isha"
+ ],
+ "questions": [
+  "Why do Shabbat candles come before Kiddush wine or Hanukkah candles?",
+  "What does the Gemara say about praying for a sick person on Shabbat?",
+  "How does standing in front of the Melech remove household arguments?",
+  "Why do people greet each other with Shabbat Shalom?"
+ ],
+ "quality": "good",
+ "terms": "shabbat shalom theres candles world comes shekhinah become king youre honor thats becomes front goal nation part peace people come concept hashem nothing rests therefore together wanted around cant couch day demands dont eye first gemara great hanukkah hashems husband mercy money new rabbis rachel reason rest seat sets side speak sudden wife almost among amongst apart bait batel benihem beracha berakha bigger brings call calms change chazal class close connecting considered creatures cry degree differences different else ends enters everybody explanation face fall far fight food glory good greater greatness hadlakat halakha home important instead ish kerobah kiddush kings kingship kodesh lavoh lighting living main malchut means melech mentioned merit miracle mishle morning moving name nerot nisa number order page pasuk person piece pirsume pray publicizing pulling puzzle quarrel real recover refuah reuben royalty seeing segula settles shemaon sick sifat sigula simple someone special standing starting subjects take teach team tefillah tell tells tension theyre time tiny today trip turns ubein upon versus vrefua welcome whole wonderful words working yehudi yehudin yisha zero",
+ "words": 804,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:5pdrhrzdd",
+ "title": "VID-20261112-WA0000",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Torah Scroll for the Community",
+   "about": "purchasing a Torah scroll"
+  },
+  {
+   "at": 47,
+   "title": "Bringing a Scroll to a Synagogue",
+   "about": "synagogue and community scroll"
+  },
+  {
+   "at": 96,
+   "title": "Opening a Synagogue and Sheheheyanu",
+   "about": "Hazan Rabbi Sheheheyanu"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "purchases",
+  "scroll",
+  "community",
+  "hazan",
+  "should",
+  "opening",
+  "synagogue",
+  "notes",
+  "sheheheyanu",
+  "situations",
+  "bringing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul discusses someone who purchases a Torah scroll for the community. He reviews what the Hazan or Rabbi should say when opening a new synagogue. He also notes questions regarding Sheheheyanu in these situations.",
+ "subjects": [
+  "Torah scroll for a congregation",
+  "Opening a synagogue",
+  "Sheheheyanu",
+  "Hazan",
+  "Sheli'ah Sibbur",
+  "Name of Hashem"
+ ],
+ "questions": [
+  "Does a person say Sheheheyanu when obtaining a Torah scroll for a community?",
+  "Who speaks on behalf of the congregation when opening a new synagogue?",
+  "What should a Hazan or Rabbi say with the Name of Hashem?"
+ ],
+ "quality": "poor",
+ "terms": "תודה הטוב רבה שבחורים תורה בית לדה שאני שבית שלא first אדם ברוך הוא המתי הרב השם ובית כאלה כנסה לבית מדרש נסה רוצה שאתה שחייאנו תשעת cases day dont good make need wine אופן איזה אני אתה בוסקים ביבי בלי ברחות ברכה ברכת ברכתתוב ברקת בשצי דדי דסבור דעותוביה הגבי הושכי הייתה הלוויץ הלכות המדצה המתיבו הקונה התוב התובה התשי ובארכו ובדל ובוסקים וברכו והמטיב והמציב ויברך וכבל וכך ומחמד ונגדים ונחלו ונערח וסטילן ועוד חודש חנסת יבואים יבראי יוכלם יונאי ימקבר ינות יעמוד יצרד כטוב כמו כנסת כנשאת כנשת כנת כשתבלו לברדורת לטובה למה לסיבור לסתורא לעשות מבית מבשו מדרשת מחלוקו מחלוקת מרכת מתריד נוקם נחו נחלכו נחשב נסו סבוע סולדה עוד עכשיו ענות פור צריך קארת רבותיי שאוסימנה שבחור שבחירה שביב שברה שבת שדמק שוודם שיזה שכם שלו שמה שצאי שקוד תבי תורא תורש תספק תעביר תקט תשמעת",
+ "words": 245,
+ "language": "he",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

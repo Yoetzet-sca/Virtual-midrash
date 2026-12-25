@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1Xy0FaG0JlJ4TeOvlWE0pM",
+ "title": "Rabbi David Semah – Perashah Shelach | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Style of the Yetzer",
+   "about": "spiritual test Yetzer impossible"
+  },
+  {
+   "at": 49,
+   "title": "Scouting the Land and Facing Amalek",
+   "about": "Moshe Eretz Yisrael Amalek"
+  },
+  {
+   "at": 159,
+   "title": "Why the Task Appeared Hard",
+   "about": "Yetzer resistance removal of test"
+  },
+  {
+   "at": 205,
+   "title": "The Hafetz Hayim and the Radin Student",
+   "about": "Hafetz Hayim Radin giving money"
+  },
+  {
+   "at": 252,
+   "title": "Adirei HaTorah and Breaking Through",
+   "about": "Lakewood perseverance Talmidei Hakhamim"
+  }
+ ],
+ "unsupported": [
+  "appear",
+  "wept",
+  "scouting",
+  "marched",
+  "told",
+  "shares",
+  "conversation",
+  "radin",
+  "giving",
+  "gathering",
+  "encourage",
+  "facing",
+  "appeared"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah explains how the Yetzer makes spiritual tests appear impossible, reviewing how the Jewish people wept after scouting the land and then marched up the mountain against Amalek once told they could not go. He shares a conversation between the Hafetz Hayim and a student from Radin about giving money. Rabbi Semah notes the Adirei HaTorah gathering in Lakewood to encourage perseverance in spiritual work for future generations.",
+ "subjects": [
+  "The technique of the Yetzer",
+  "Eretz Yisrael",
+  "Moshe",
+  "War against Amalek",
+  "The Hafetz Hayim",
+  "Radin Yeshiva",
+  "Adirei HaTorah gathering in Lakewood",
+  "Talmidei Hakhamim"
+ ],
+ "questions": [
+  "Why did the people want to climb the mountain only after God told them they could not go?",
+  "How does the Yetzer make spiritual tests look impossible?",
+  "What did the Hafetz Hayim teach a former student who struggled to give money?",
+  "What lesson does the gathering of Adirei HaTorah teach about perseverance in spirituality?"
+ ],
+ "quality": "good",
+ "terms": "test youre dont guys impossible cant god land chaim destroyed give people start tell thats yetzirah arena kolel money moshe open yeshiva 12th against back break brian chafet comes conquer destroy didnt done double easy eretz hand happens hard ill jewish jews june looks make man mans message must rabbi robert spirituality story strong success telling theres today tribe trust understand went year yetzahara aaron adirei ahead almost always amalek answer anymore arenas broke built came care caution chafetz chafez challenge changed check child children closed collect come component couldnt created cry crying day door eats enemy every felt fighting finish first fist fortified friday future gave generation generations gods goes good guy hachanim hakurman harah health hes interesting intimidated israel kamideh kept kid knows koch kurman laid lakewood lasoon lechar left light listen long longer look lost made makes member might mission moment morning mountain myself nashim need needs nervous new ochel ones opinion packed parasha parashat pasuk perseverance person positions possible pullback purpose rad ready rebi retreat saying second seem shilach shouldnt side sitting someone spiritual starting student style succeed sudden sukkot sure tahara take tara task technique tehran tells thank thinking times torah voice wage waiting war weak wealthy whapping win word works wow yair yeh yesterday yetahara yisrael yitzhara yosheveha",
+ "words": 927,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

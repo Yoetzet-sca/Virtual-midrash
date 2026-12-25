@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5M1WADHVatfCkQS86CxTqw",
+ "title": "Daily Mishna #80: Peah 4:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Open Competition for Peah",
+   "about": "Baal Habayit, field, competition for food"
+  },
+  {
+   "at": 49,
+   "title": "Tools Not Allowed for Peah",
+   "about": "Gezerot, sickles, kardom, spades, shovels"
+  },
+  {
+   "at": 111,
+   "title": "Protecting People from Harm",
+   "about": "metal tools, tight spaces, unintentional harm"
+  }
+ ],
+ "unsupported": [
+  "taking",
+  "spaces"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 4:4 and how people took Peah through open competition in the field. It explains why Hakhamim made gezerot to protect people from hitting each other while taking Peah in tight spaces. The class details why Hakhamim did not allow sickles, shovels, or other dangerous metal tools when taking food from the ground.",
+ "subjects": [
+  "Mishna Peah 4:4",
+  "Peah in an open field",
+  "Baal Habayit",
+  "Gezerot of Hakhamim",
+  "Sickles and knives",
+  "Kardom, spade, or shovel",
+  "Dangerous metal tools"
+ ],
+ "questions": [
+  "Why was Peah taken through open competition in the field?",
+  "Why did Hakhamim step in to protect people competing for Peah?",
+  "Which tools did Hakhamim disallow when taking Peah?",
+  "Why were metal tools like sickles and spades not allowed for Peah?"
+ ],
+ "quality": "good",
+ "terms": "peah people allowed may situation order pea field hurt open sickle theyre whoever ability certain dig fact ground hachami hakamim hit hitting mishnah paya small somebody therefore took tools unfortunately werent youre another baal back ban became bekardumot bible came collected collecting comment competing competition dangerous days deep didnt disallow eat else especially example fighting food forbid friend getting gezerot give god guy habayit hand harm hold hurting intentional kardom kedeh knife location made make meaning metal mistake nervous nobody okrin onions otah poor potatoes preference protect reap reaped reehu sad scary shelo shovel situations someone spade strong sure testy thats tight together tool type unchaotic unintentionally use veen violent vying whether yakuish",
+ "words": 404,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

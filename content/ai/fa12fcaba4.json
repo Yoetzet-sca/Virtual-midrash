@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:la8wx4fvq",
+ "title": "Moshe's Prophecy",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Moshe Rabbeinu and Yehoshua",
+   "about": "Moshe Rabbeinu prophecy Yehoshua panim el panim the Rambam"
+  },
+  {
+   "at": 134,
+   "title": "Rabbi Yitzhak Arama on the Contrast",
+   "about": "Rabbi Yitzhak Arama Machaneh Ohel Nevi'im"
+  },
+  {
+   "at": 194,
+   "title": "Physical Effects of Prophecy",
+   "about": "exhaustion speaking with Hashem Machaneh Yehoshua"
+  },
+  {
+   "at": 266,
+   "title": "Recuperating in the Ohel",
+   "about": "Yehoshua recuperation Zekinim Moshe Rabbeinu"
+  }
+ ],
+ "unsupported": [
+  "without",
+  "remain",
+  "effects"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani examines Moshe Rabbeinu's prophecy in contrast with Yehoshua and other Nevi'im based on the teaching of Rabbi Yitzhak Arama. He discusses how Moshe spoke to Hashem panim el panim and went back to the Machaneh without being physically depleted. He also explains why Yehoshua needed to remain in the Ohel to recuperate after experiencing prophecy.",
+ "subjects": [
+  "Rabbi Yitzhak Arama",
+  "Prophecy of Moshe Rabbeinu",
+  "Yehoshua",
+  "Panim el panim",
+  "The Rambam in Yesodei HaTorah",
+  "Going back to the Machaneh",
+  "Lo yamish mitoch haOhel",
+  "Physical exhaustion of Nevi'im"
+ ],
+ "questions": [
+  "How was the prophecy of Moshe Rabbeinu different from that of other Nevi'im?",
+  "What does it mean that Hashem spoke to Moshe panim el panim?",
+  "Why did Yehoshua remain in the Ohel instead of going back to the Machaneh?",
+  "How does Rabbi Yitzhak Arama explain the contrast between Moshe Rabbeinu and Yehoshua?"
+ ],
+ "quality": "good",
+ "terms": "moshe yehoshua pasuk able back machaneh prophecy rabbeinu hes people nebuah panim receive neviim person speak arama describing experience god greatness look rabbi contrast energy hashem immediately intense learning level nebua ohel usually went yitzchak yitzhak always another aware case constantly drain end face famous hamachaneh introducing leader learn part physical place rather recuperate serve speaking telling thats torah unique vshav wow according akedad alav amongst analyze aram attached attributes beginning benu binun bitoch bshaa capacity certainly clock cognizant coming compare completely contrasted conversation daber daunting day dedicated depleted describes diligent direct drains elinene emphasized especially even eventually exhausted experienced experiencing explains friend friends game gashmiut goes hanamam haoha haohel hello hope important insight introduced introduction ish jewish kaashei kitisa kohotav kol later lazuz learned learns leave lokoach lshaar lshub mahaneh malach meshalim mito miyad mostly naar nathan navi needed needs next nitpateilu oilanu others parashat parashiot pekude phrase physically rabbeinus rabin ramoshera reehu regard regular rest riddles share shav sheken shelo shikre shishorea short should speaks spoke stand strong study table teach thank throw today transfer tremble tuning umsharetoh understand understood uniqueness using vayakel vdiber veakedad vemoshe veshav week werent whats yamish yeshua yizhak yosudei youre zabulani zekinim",
+ "words": 910,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

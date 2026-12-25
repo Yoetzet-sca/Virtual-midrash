@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2337274706",
+ "title": "Tefilah Facing a Window",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Praying in a Room with Windows",
+   "about": "Berachot 31a Daniel Rashi kavana"
+  },
+  {
+   "at": 128,
+   "title": "Direction of Yerushalayim and Yebamot",
+   "about": "Shulhan Arukh Rambam Yebamot 105b eyes downward"
+  },
+  {
+   "at": 248,
+   "title": "Mahari Abu Hab on Looking for Inspiration",
+   "about": "Bet Yosef Mahari Abu Hab eyes downward vs looking up"
+  },
+  {
+   "at": 371,
+   "title": "Rabbi Abraham Isaac Kook on the Outside World",
+   "about": "Ein Ayah connection to society responsibilities"
+  },
+  {
+   "at": 423,
+   "title": "Rabbi Yehuda Amital and Yeshivat Har Etzion",
+   "about": "Aron Kodesh large windows external focus"
+  },
+  {
+   "at": 544,
+   "title": "Skylights and the Ruling of Kesef Mishneh",
+   "about": "skylight home vs Bet Midrash congregation inspiration"
+  }
+ ],
+ "unsupported": [
+  "commentators",
+  "conflicts",
+  "person",
+  "community",
+  "ruling"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the teaching in Masekhet Berachot that one should pray in a room with windows. He explains how Rashi, Bet Yosef citing Mahari Abu Hab, and other commentators address the purpose of windows and whether looking out conflicts with keeping one's eyes downward. He also discusses an explanation from Rabbi Abraham Isaac Kook on how windows keep a person connected to the outside community during tefillah.",
+ "subjects": [
+  "Masekhet Berachot 31a",
+  "Masekhet Yebamot 105b",
+  "Sefer Daniel",
+  "Rashi",
+  "the Rambam (Maimonides)",
+  "Shulhan Arukh",
+  "Bet Yosef",
+  "Mahari Abu Hab",
+  "Rabbi Abraham Isaac Kook",
+  "Rabbi Yehuda Amital",
+  "Kesef Mishneh",
+  "Kavana in tefillah"
+ ],
+ "questions": [
+  "Why does the Gemara say one should pray in a room with windows?",
+  "How can a person have windows for tefillah if the eyes must look downward?",
+  "Does a skylight fulfill the idea of having windows in a place of prayer?",
+  "What did Rabbi Abraham Isaac Kook explain about windows connecting prayer to the outside world?",
+  "Why did Rabbi Yehuda Amital want large windows in the Bet Midrash of Yeshivat Har Etzion?"
+ ],
+ "quality": "good",
+ "terms": "windows window tefillah should eyes gemara rashi yonah direction theres youre look place according dont rabbeinu thats writes yerushalayim bet clear needs connectedness focused heavens home kavana light masechet mind rabbenu rather regards talking true abu aruch cites contrast daniel different doesnt following hand inspiration looking mahari ones order outside pasuk pray prayer praying purpose rabbi reasons statement statements world yosef yourself air alef although amazing angle approach baruch basis bateh beit berachot certain conclude conducive context contradiction copied distracted downward energy established facing hab hakadosh ideal inspire inspired inspires intention knesset knessiot lost means natural need nonetheless normative open others people proper quotes remind reminding respect result rise room shulchan sight skylight specifically sufficient suggests tell thinking though together told transfixed wall whats words yeshivat yevamot youd youve aaron abraham accordance actions adaf adam adamant aflamidale age aid along alternative alternatively amar amarah amital amod amut another arent ask aspect attention authentic aya baraba batei bbait beaten bechiyah bed better big book build builders building built canessa capacity capitalize care carefully circumstance comes coming complete congregation congregational connected consistent constant constantly contradictory conversation cook cooks course daf daily damut deen demand didnt differences difficult difficulty east encourage encouragement end environment essence establishment ever excitement exist existence explain explaining explains explanation explicitly externally factor feature first foremost found founders full gazing gone good great greater hakohen halonot ham harambam haretzion hashlamat hatefilah heights high hoq inbuilt influence inspirational intentionality internally interpret interpretations interpreting invalidate israel ive jolt kavanah keep kept kesef kodesh kofhe kook lamed lamedale language leidran leolam likewise lines logic lose made maintain make masaket massechit matter meaning mechaven mentioned mishneh mitrashot mizrah morning motion name nature necessary neither none noted noyonah oli part passion pasu pasukim pesukim places plans powerful practical practiced probably prompted properly question rabbis ralph rationale rav read reality realization realize realized realizing referring responsibilities responsibility rising sadihe saw second seemingly seems sefer sense separate set shehneemar sholchan shouldnt shyish significant siman speak speaking spiritual square still stronger students suffice supposed surrounded take terms three throughout time times tipi track transcending truly truth turn understand understanding unfortunately unique vision vracha wandering wasnt within wouldnt written yehuda yitpallel yitzhak zichron zikhu",
+ "words": 1589,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
