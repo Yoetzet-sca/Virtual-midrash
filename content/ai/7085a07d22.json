@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:c9918142-36cc-4685-99d2-0ac745ab59c4",
+ "title": "Unpacking Midrash Perashat Mishpatim episode 2 - Make It Relevant",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The phrase Asher Tasim Lifnehem",
+   "about": "Opening question on placing the rules before them"
+  },
+  {
+   "at": 94,
+   "title": "Learning until words are on the tongue",
+   "about": "Midrash on teaching laws multiple times"
+  },
+  {
+   "at": 159,
+   "title": "Placing Torah like a set table",
+   "about": "Midrash requiring clear understanding over rote recitation"
+  },
+  {
+   "at": 216,
+   "title": "Making Torah relevant",
+   "about": "Torah as a living guide for daily life"
+  },
+  {
+   "at": 329,
+   "title": "Explaining the why of misvot",
+   "about": "Engaging intellect and logic to explain the reasons for laws"
+  }
+ ],
+ "unsupported": [
+  "setting",
+  "requires",
+  "rather",
+  "recite",
+  "highlights",
+  "matter"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the phrase Asher Tasim Lifnehem in Parashat Mishpatim, which compares teaching Torah to setting a table. He explains that teaching Torah requires making the rules clear and completely understood rather than having students recite words they do not understand. He highlights that parents and teachers must explain why the misvot matter and make Torah relevant to daily life.",
+ "subjects": [
+  "Parashat Mishpatim",
+  "Asher Tasim Lifnehem",
+  "Setting a table like a Shulhan Arukh",
+  "Sefer Vayikra",
+  "Teaching Torah multiple times",
+  "Having Torah on the tip of the tongue",
+  "Explaining the why of misvot",
+  "Torah as a living guide"
+ ],
+ "questions": [
+  "Why does Parashat Mishpatim use the phrase \"that you should place before them\"?",
+  "What does the Midrash mean by comparing Torah instruction to a set table?",
+  "How should parents and teachers present misvot to their children?",
+  "Why is it important to teach the reasons and logic of the Torah rather than just the rules?"
+ ],
+ "quality": "good",
+ "terms": "should rules pasuk place torah understand midrash dont make cannot day must relevant teaching theyre children giving laws learn anymore asks clear document every meaning people repeating saying speak students sure time times tip today transform used youre able asher bothered breathing conversation hope important jewish life lives lomar means mishpatim need number odd parashah parashat particularly repeat tamu tassim teach tongue truly understood weeks 19th achat ago ahead ala amartalahem anonymously answer answers applicable apply archaic arkem aruch atah ayikra back best bet better birurim bnei bound buried case categorically chas child class classroom comes completely concept connecting conscious continue convey course daat daily deliver deny discussed divrea doesnt edin educators elsewhere embrace esau everybody everyone excited fact fantastic four front gets give given grasp great guides half hashem hem honor horet implies importantly inasmuch incorrect information instruct instruction intellect keinyan kireya kishulchan law layiyu learned lesson letter lifnehem lifnehim lifnei list living logic look looked looking looks makes making mamash mara meaningful memorize mitzvah mitzvot moment moshe mouths multiple mumuvanim namely naseh nothing old open opening opens order paham parasha parents part persons phrase placed precept prior quote rabbis reads regurgitating relevance repeated responsibility rule second seemingly seems sefer sense set sever sharpen shenei sheyiyu shivat shouldnt since single sponsored standing student table talking task tell tells thank though three tiskele tongues truth trying umimei unpacking use vav vayikra veloshonin vlamidah vshalom words yacholem years yesterday yidroim",
+ "words": 1123,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
