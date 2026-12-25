@@ -305,6 +305,40 @@ for (const src of settings.drive || []) {
   } catch (e) { console.log(`  ! Drive folder for ${src.teacherId}: ${String(e.message).split('\n')[0]}`); }
 }
 
+// ---- A shul's own site of recordings (content/settings.json → shulSites), added with the shul's agreement -----------
+// The site's "Shiurim" page reads this list; the app reads the same one. Each recording stays on the shul's site and
+// plays from there. A rabbi already on our list (exact name) keeps his page; any other rabbi the shul lists gets one.
+for (const src of settings.shulSites || []) {
+  try {
+    const origin = new URL(src.api).origin; const found = [];
+    for (let page = 1, pages = 1; page <= pages && page <= 200; page++) {
+      const res = await fetch(`${src.api}?sort=newest&limit=40&page=${page}`, { signal: AbortSignal.timeout(30000) });
+      if (!res.ok) throw new Error(`${res.status}`);
+      const j = await res.json();
+      pages = Number(j.pages) || 1;
+      const list = Array.isArray(j) ? j : j.items || j.shiurim || j.data || j.results || Object.values(j).find(Array.isArray) || [];
+      if (!list.length) break;
+      found.push(...list);
+    }
+    const norm = (x) => String(x).toLowerCase().replace(/[^a-z0-9\u0590-\u05ff]+/g, ' ').trim();
+    const have = new Set(classes.map((c) => `${c.teacherId}|${norm(c.title)}`));
+    let added = 0, same = 0; const by = new Map();
+    for (const it of found) {
+      const r = typeof it.rabbi === 'string' ? JSON.parse(it.rabbi) : it.rabbi;
+      const name = String(r?.name || '').trim(), when = String(it.recorded_at || it.created_at || '').slice(0, 10);
+      if (!/^Rabbi /.test(name) || !it.title || !it.audio_url || !/^\d{4}-\d{2}-\d{2}$/.test(when) || it.published === false) continue;
+      let t = teachers.find((x) => x.name === name);
+      if (!t) { t = { id: String(r.slug || name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''), name, title: src.name, bio: '', photo: '', affiliations: [src.name], feed: '', podcastName: '', defaultTopic: '' }; if (teachers.some((x) => x.id === t.id)) t.id = `${src.id}-${t.id}`; teachers.push(t); }
+      if (have.has(`${t.id}|${norm(it.title)}`)) { same++; continue; }
+      const cat = typeof it.category === 'string' ? it.category : it.category?.name || '';
+      classes.push({ id: `${src.id}:${it.id}`, teacherId: t.id, title: String(it.title).trim(), date: `${when}T12:00:00.000Z`, durationSec: Number(it.duration_sec) || 0, audioUrl: new URL(it.audio_url, origin).href, image: '', link: `${origin}/browse`,
+        topic: topicFor(it.title, /parasha|perasha/i.test(cat) ? 'Perasha' : /halach|halakh/i.test(cat) ? 'Halakha' : null), kind: 'audio' });
+      added++; by.set(name, (by.get(name) || 0) + 1);
+    }
+    console.log(`✓ ${src.name} site: ${added} recordings (of ${found.length} listed${same ? `; ${same} already in the app` : ''}) — ${[...by].map(([n, c]) => `${n} ${c}`).join(' · ')}`);
+  } catch (e) { console.log(`  ! ${src.name} site: could not be read (${String(e.message).split('\n')[0]}); its recordings are missing from this update`); }
+}
+
 // ---- The old site's own archive ---------------------------------------------------------------------
 const docs = [];
 {

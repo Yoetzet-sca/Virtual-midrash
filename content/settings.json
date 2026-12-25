@@ -293,5 +293,12 @@
       "topic": "Mishna",
       "prefix": "Mishna"
     }
+  ],
+  "shulSites": [
+    {
+      "id": "by",
+      "name": "Bnei Yitzhak",
+      "api": "https://bneiyitzhak.com/api/shiurim"
+    }
   ]
 }
