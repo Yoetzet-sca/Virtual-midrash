@@ -1099,10 +1099,11 @@ button.panel.live { border: 0; }
 .card-play .disc, .video-tap .disc, .card-photo.face .card-play .disc { width: 60px; height: 60px; border: 0; background: var(--orange); color: #0b2540; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4); }
 
 /* Shabbat Reader: whole newsletters, one card per shul */
-.r-letters { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+.r-letters { display: flex; flex-direction: column; gap: 10px; margin: 26px 0 8px; }
 .r-letter { background: var(--panel); border-radius: 14px; padding: 4px 4px 4px 0; display: flex; flex-direction: column; }
 .r-letter > button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 64px; padding: 10px 12px 10px 16px; background: none; border: 0; text-align: left; color: inherit; }
 .r-letter > button > span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .r-letter b { font-size: 16px; } .r-letter small { color: var(--soft); font-size: 13px; line-height: 1.35; }
 .r-letter .r-inside { color: var(--sky); }
 .r-letter > a { padding: 0 16px 12px; font-size: 14px; }
+.r-text sup { font-size: 0.7em; line-height: 0; }

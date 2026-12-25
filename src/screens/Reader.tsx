@@ -56,21 +56,6 @@ export function Reader({ data }: { data: AppData }) {
           <p>{issue.label}</p>
         </div>
 
-        {!!issue.letters?.length && (
-          <section className="r-letters r-hide" aria-label="This week’s newsletters">
-            <div className="label">THIS WEEK’S NEWSLETTERS</div>
-            {issue.letters.map((l) => (
-              <div key={l.shul} className="r-letter">
-                <button onClick={() => (l.file ? openDoc({ title: l.shul, by: l.title, file: l.file, url: l.url }) : window.open(l.url, '_blank', 'noopener'))}>
-                  <span><b>{l.shul}</b><small>{l.title}</small>{!!l.inside?.length && <small className="r-inside">{l.inside.join(' · ')}</small>}{!l.file && <small>Opens on the shul’s own site</small>}</span>
-                  <IChevron />
-                </button>
-                {(l.more || []).map((m) => <a key={m.url} className="textlink" href={m.url} target="_blank" rel="noopener">{m.label} ↗</a>)}
-              </div>
-            ))}
-          </section>
-        )}
-
         {writers.length > 0 && <section className="r-pick r-hide" aria-label="Choose your writers">
           <div className="spread"><div className="label">CHOOSE YOUR WRITERS</div><span className="row-gap"><button className="textlink" onClick={() => set(writers, true)}>All</button><button className="textlink" onClick={() => set(writers, false)}>None</button></span></div>
           {issue.sections.map((s) => {
@@ -96,7 +81,21 @@ export function Reader({ data }: { data: AppData }) {
           {mine.map((s) => <section key={s.name}><h2>{s.name}</h2>{s.pieces.map((p) => piece(p, s.name))}</section>)}
           {(issue.closing || []).map((s) => <section key={s.name}><h2>{s.name}</h2>{s.pieces.map((p) => piece(p))}</section>)}
         </div>
-        <p className="r-credit">Each newsletter is shown as its shul sent it. Sephardic Community Alliance · kolsca.com</p>
+        {!!issue.letters?.length && (
+          <section className="r-letters r-hide" aria-label="Newsletters not in this reader">
+            <div className="label">ALSO THIS WEEK</div>
+            {issue.letters.map((l) => (
+              <div key={l.shul} className="r-letter">
+                <button onClick={() => (l.file ? openDoc({ title: l.shul, by: l.title, file: l.file, url: l.url }) : window.open(l.url, '_blank', 'noopener'))}>
+                  <span><b>{l.shul}</b><small>{l.title}</small>{!!l.inside?.length && <small className="r-inside">{l.inside.join(' · ')}</small>}{!l.file && <small>Opens on the shul’s own site</small>}</span>
+                  <IChevron />
+                </button>
+                {(l.more || []).map((m) => <a key={m.url} className="textlink" href={m.url} target="_blank" rel="noopener">{m.label} ↗</a>)}
+              </div>
+            ))}
+          </section>
+        )}
+        <p className="r-credit">Each piece is reproduced as its shul printed it. Sephardic Community Alliance · kolsca.com</p>
       </div>
     </div>
   );
