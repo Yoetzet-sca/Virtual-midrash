@@ -392,7 +392,9 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
           {/* One tap each, for the car: only classes that simply play, and straight back into the last one. */}
           <button className={'chip' + (audioOnly ? ' on' : '')} aria-pressed={audioOnly} onClick={() => setFilters({ format: audioOnly ? 'all' : 'audio' })}><IWave size={16} />Audio only</button>
           {others > 0 && <button className="chip on" onClick={() => setFilters(audioOnly ? { ...NONE, format: 'audio' } : NONE)} aria-label={`${others} more ${others === 1 ? 'filter is' : 'filters are'} on. Remove.`}>{others} {others === 1 ? 'filter' : 'filters'}<IX size={14} /></button>}
-          {resume && <button className="chip" onClick={() => { p.play(resume); go('/class/' + encodeURIComponent(resume.id)); }} aria-label={'Continue ' + resume.title}><IPlay size={14} />Continue</button>}
+          {/* Shown only once you have swiped away from that class: while it is the card on screen (the feed opens on it), the
+              button would point at what is already in front of you. */}
+          {resume && resume.id !== active && <button className="chip" onClick={() => { p.play(resume); go('/class/' + encodeURIComponent(resume.id)); }} aria-label={'Continue ' + resume.title}><IPlay size={14} />Continue</button>}
           {topics.flatMap((t) => [
             <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => setTopic(t)}>{labelOf(t)}</button>,
             // While looking at only the teachers you follow, the way to change who that is sits right beside it.
