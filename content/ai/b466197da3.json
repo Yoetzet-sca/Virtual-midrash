@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:c80d8f6f-51af-4903-9d97-521d6f9729b1",
+ "title": "Unpacking Midrash Perashat Mishpatim Episode 6 - Intellectual Combat",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "End of Parashat Mishpatim and the Call to Moshe",
+   "about": "pasuk in Perek 24, tablets of stone, Moshe Rabbenu"
+  },
+  {
+   "at": 95,
+   "title": "The Midrash on the Missing Vav in Lehorotam",
+   "about": "spelling of lehorotam, hint of machloket among Hakhamim"
+  },
+  {
+   "at": 144,
+   "title": "The Positive Purpose of Machloket and Intellectual Combat",
+   "about": "search for truth, arguments in Jewish legal system"
+  },
+  {
+   "at": 196,
+   "title": "Why Torah Shebe'al Peh Keeps Torah Alive",
+   "about": "written law, oral law, coffee table book, passing to children"
+  }
+ ],
+ "unsupported": [
+  "letter",
+  "among",
+  "across",
+  "call",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on a pasuk at the end of Parashat Mishpatim where Hashem tells Moshe Rabbenu to come up the mountain. He discusses why the word lehorotam is spelled with a missing letter vav, which hints to future machloket among the Hakhamim. He explains how intellectual combat, discussion, and Torah Shebe'al Peh keep the Torah alive across generations.",
+ "subjects": [
+  "Parashat Mishpatim",
+  "Moshe Rabbenu on the mountain",
+  "Midrash on the word lehorotam",
+  "Missing letter vav in lehorotam",
+  "Machloket among the Hakhamim",
+  "Intellectual combat in Torah",
+  "Torah Shebikhtav and Torah Shebe'al Peh",
+  "Passing down oral law to children"
+ ],
+ "questions": [
+  "Why is the word lehorotam spelled with a missing vav at the end of Parashat Mishpatim?",
+  "What did Hashem hint to Moshe Rabbenu about future arguments among the Hakhamim?",
+  "Why was the oral law not written down in a single book for everyone?",
+  "How does intellectual combat help keep the Torah alive?"
+ ],
+ "quality": "good",
+ "terms": "torah theres moshe people jewish thats olam word combat giving intellectual law teach alive argument bore come day end future generation hashem horotam keeps machloket means midrash mountain nothing rabbeinu shabbat amongst amount bet book borei complete conversation discussing discussion education fact find gave hope important inasmuch incredible lehorotam look missing negative never next pasuk positive process put rabbis read taught tremendous truth understand vav wants wrote 23rd able adonai ahead although anonymously answer argue arguing aseret asks avad baked beautiful beauty become bothered bring bshemotam case chachamim challenging chetah children class close coffee coming constantly course days didnt different differently directions discuss donated dont egel ela else engage enter even eventually everyone exactly exploration explore exploring faith fathers final following give gives god good great hakadosh happen hasbushalom haser hashir hatiberot hes hint history honor horaa ideas imply invited involved itself judaism katavti kavdal ketiv last laws layers learn leave legal life meantime memorized minds mipnei mishpatim mitzvot mosheh move need nights nikteva open oral page panasha paper parasha parashat parents part paruchu passing pasuket peder peh perpetuated perpetuation pervades piece politics problem reason reasons resonated revealing saying search seek seems shabaal shalom shebikhtav shelema sheramaz should sin societal sometimes sons spelled stone symbolize system table tablets talk talking teaching tell teva thank therefore theyre throughout today top turn unearthing unfortunately unification universal universality upon vayom veen vekach vlama weekend weeks words worry wrap write written xerabeno yod",
+ "words": 968,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

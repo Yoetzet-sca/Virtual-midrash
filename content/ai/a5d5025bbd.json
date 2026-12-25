@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:6d57ea1e-2802-4950-8b98-05678fe5b413",
+ "title": "Unpacking Midrash Perashat Terumah Episode 6 - Nothing’s Holy Anymore",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Interior of the Mishkan and the Aron",
+   "about": "Rosh Hodesh Adar greetings, the contents of the Aron, and the boundary of the Kodesh HaKodashim."
+  },
+  {
+   "at": 96,
+   "title": "The Midrash on the Word \"Lachem\"",
+   "about": "Examining why the curtain separates \"for you\" and protecting people from gazing at the Shekhina."
+  },
+  {
+   "at": 193,
+   "title": "Drawing Lines and the Erosion of Taboos",
+   "about": "Lessons in establishing boundaries and observing the loss of sanctity in culture and conversation."
+  },
+  {
+   "at": 307,
+   "title": "Preserving Sanctity to Sustain Society",
+   "about": "Why rules, boundaries, and holiness are necessary for dignity, society, and divine presence."
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "significance",
+  "specifying",
+  "partition",
+  "reflects",
+  "modern",
+  "erosion",
+  "necessity",
+  "maintaining",
+  "sacred",
+  "limits",
+  "interior",
+  "aron",
+  "preserving",
+  "sustain"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Teruma concerning the Parokhet that separated the Kodesh from the Kodesh HaKodashim in the Mishkan. He explains the significance of the Torah specifying that this partition was placed \"for you\" rather than for Hashem's sake. Drawing from this teaching, he reflects on the modern erosion of boundaries and taboos, discussing the necessity of maintaining sacred limits in personal life and society.",
+ "subjects": [
+  "Parashat Teruma",
+  "The Mishkan",
+  "Kodesh HaKodashim",
+  "The Aron and the Luchot",
+  "The Parokhet",
+  "Midrash on the word Lachem",
+  "Parashat Ki Tisa",
+  "Boundaries and sanctity in modern society"
+ ],
+ "questions": [
+  "What items were placed inside the Aron within the Kodesh HaKodashim?",
+  "Why does the Torah specify that the Parokhet separates between the areas \"for you\"?",
+  "What danger was averted by placing the Parokhet before the Shekhina?",
+  "How does the Midrash regarding the Parokhet apply to drawing boundaries in daily life?",
+  "What societal consequences does Rabbi Tobias identify when taboos and boundaries are abandoned?"
+ ],
+ "quality": "good",
+ "terms": "cant kodesh left holy need theres curtain lines saying hakodeshim make nothing olam people put sanctified aaron anymore borei hashem live taboo whats wonderful conversation draw lachem look man midrash never parashat pasuk remain separation should society thats today word adar allowed almost area back broken chodesh completely course crossed day die dont hakadosh holies holiness hope important inside life line mishkan order parochet practice reason sake school separate set shabbat television telling thank used acceptable accepted ahead amant amar ani anonymous anonymously answers around ask asks baruch behind besorot bezat bishvili bothered boundaries break bunei cannot care category certain class common complete continue conversations cross current curtains didnt dignity discuss discussed discussing doesnt drawn dwell encouraged everyday everyone exist exposed eyes fact find follows found functioning gadot given glance gone good hakippurim honor jar kittisa kohanim kohen kurin learning lesson listening luchot marbim mentioned message misheh month moshe mundane nation nekhnaas occurring omer parent parents paruch paruchelahavdalah person place podcast portrayed rabbi rather relationships remains reside rest rosh sanctity sanctuary sand sections senet sense separated separating sets shekinah side sitting sponsored still students taasu take talked teachers tells teruma tirumah together topic tov tovot towards trespass trespassed turn tzin understand vessels viewed wearing week weeks window words world wrap writes yom youre zimcha הפרוחת הקרסים ונתת תחת",
+ "words": 1021,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

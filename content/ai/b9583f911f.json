@@ -1,0 +1,91 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2360433254",
+ "title": "\"Lehem Mishneh\"",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Origins of Lehem Mishneh in the Manna",
+   "about": "Gemara Shabbat, Parashat Beshalah, double portion of manna"
+  },
+  {
+   "at": 102,
+   "title": "Kedusha and the Distinctiveness of Shabbat",
+   "about": "Midrash Beresheet Rabbah, Rashi on Kedoshim, preparation before Shabbat"
+  },
+  {
+   "at": 151,
+   "title": "Two Loaves Versus Twelve Loaves",
+   "about": "Two loaves vs Arizal's custom of twelve loaves"
+  },
+  {
+   "at": 206,
+   "title": "Breaking One Loaf or Both",
+   "about": "Rav Kahana, Rabbi Zera, Rashi's explanation of honoring Shabbat"
+  },
+  {
+   "at": 320,
+   "title": "Halakhic Rulings of Rav Hai Gaon and Shulhan Arukh",
+   "about": "Rashba, Rav Hai Gaon, Shulhan Arukh quoting the Rambam, bottom loaf"
+  },
+  {
+   "at": 393,
+   "title": "Biblical Obligation or MidDerabbanan",
+   "about": "Taz, Arukh HaShulhan, Kolbo vs Ritva, Meiri, Mishna Berura"
+  },
+  {
+   "at": 442,
+   "title": "Approaching the Shabbat Meal",
+   "about": "Kavod for Shabbat, expanding the experience, summary"
+  }
+ ],
+ "unsupported": [
+  "origin",
+  "significance",
+  "connecting",
+  "beshalah",
+  "symbolic",
+  "halakhic",
+  "debate",
+  "loaf",
+  "considered",
+  "requirement",
+  "enactment",
+  "origins",
+  "versus",
+  "rulings",
+  "obligation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explains the origin and significance of Lehem Mishneh at the Shabbat table, connecting the two loaves to the double portion of manna described in Parashat Beshalah. He explores the symbolic distinction of Shabbat through Berakha and Kedusha, as well as the halakhic debate on whether to slice one loaf or both. Finally, he examines whether having Lehem Mishneh is considered a biblical requirement or an enactment midDerabbanan.",
+ "subjects": [
+  "Lehem Mishneh",
+  "Parashat Beshalah",
+  "Manna double portion",
+  "Masekhet Shabbat",
+  "Rashi",
+  "The Rambam",
+  "Shulhan Arukh",
+  "Rav Hai Gaon",
+  "Taz",
+  "Arukh HaShulhan",
+  "Mishna Berura",
+  "Min HaTorah or MidDerabbanan"
+ ],
+ "questions": [
+  "Why do we place two loaves of bread on the table for Shabbat meals?",
+  "What is the deeper message behind the double portion of manna on Erev Shabbat?",
+  "Why do some follow the custom of having twelve loaves instead of two?",
+  "Should a person break and eat from one loaf of Lehem Mishneh or from both?",
+  "Is the obligation of Lehem Mishneh considered min HaTorah or midDerabbanan?"
+ ],
+ "quality": "good",
+ "terms": "shabbat bread portion double loaves gemara theres eat need rav statement torah lechem thats youre break make mishneh regards breaking days different first mitzvah siman twelve amen fact kikarot large matter meal means pita rashba rashi aruch berachah breads day dispute eating food haigaon halacha man meals min mishnah person pick rabbi resh second separate shohan today used writes according aleph another approach approaches asher ayin bosea bottom certain daff daled designates distinct enough erev every experience fell following friday gather goes haigon halakha holiness important instead interpretation kahana kiddushah kidoshim masechet midrash name nothing number omer parashat picked practice prepared reports sanctification saw sheruteh supposed tell thinking true understanding understands wed words wrong yod youve zera aba abbanan ability able adam akuleh already alternatively always amar amarav amod arizal assume assumption ayindalad ayn backward baruchu basa beforehand beginning beracha berachav berachot bereshit berran beshabbat biblically big binding bodies boseah brads bring broke chet chovah clear collecting coming commentary complement concept conversation copies dalet david dealing deeper derasha describes designating dont earlier eaten either elsewhere emer emoraim essence eve everyone exactly expanding explained explains expressing falling family feeling find fkof fledged foods foremost forth full fully gathered general generally golet haarayot hakadosh halot halots harambam hashivi hava havabasaa hayav hazena head hes honor imagines interestingly kabod kaf katan kavod kedushah keti ketu kidushah kof kolbo kula lagul lametet lech lefzoa level likewise literally maintaining maintains majority meant measurement mechabed mehran melacha mentioned mentions midir miiri mikubalim minds mindset minhag misunderstand mit needs neshama nice night notion ochez oftentimes omerim onset open opposed order others pasuf pasuk per perek picking pieces pirushim produce producing quote quotes quoting rabbah rabbanan rabi rashis rather reisha remind rishonim ritva saif sanctity secret seem seems shete sheteh should shows significant single sit size slice speaking specifically statements stretching suggest summarize sure table taf tahtona take taking talking talks taz tchitiv tehen tells throughout time tradition turn ultimately varech veta vshalach vyado watched week whats whole word yitera yodza yom youll zayin zegel zerab",
+ "words": 1469,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
