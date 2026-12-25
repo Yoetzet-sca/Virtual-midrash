@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "joey-soffer:tag:soundcloud,2010:tracks/2373868775",
  "title": "Eruvin Daf 85",
@@ -8,76 +8,61 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Domains within Ten Tefahim",
-   "about": "porches, elevation levels, Abaye, shared rights"
+   "title": "Domains Within Ten Tefahim and a Roof Ladder",
+   "about": "roof ladder porch Reshut HaRabim Abaye"
   },
   {
-   "at": 108,
-   "title": "Roof Adjacent to the Public Domain",
-   "about": "gag, fixed ladder, reshut harabbim, aliyah"
+   "at": 701,
+   "title": "Well Between Two Hatserot and Use Through the Air",
+   "about": "bor hatserot zis Rav Shemuel derekh avir"
   },
   {
-   "at": 755,
-   "title": "Well Between Two Courtyards",
-   "about": "bor ben shete hatserot, projecting ledge, heker"
-  },
-  {
-   "at": 1087,
-   "title": "Usage Through the Air",
-   "about": "Rab and Shemuel, air access, domain restrictions"
-  },
-  {
-   "at": 2031,
-   "title": "Houses Separated by Three Ruins",
-   "about": "horbot, tripod formation, zerika and shilshul"
+   "at": 1985,
+   "title": "Three Destroyed Houses Between Two Inhabited Homes",
+   "about": "horbot houses hatsuba Rav"
   },
   {
    "at": 2994,
    "title": "Mishna on Locations for an Erub",
-   "about": "aksadra, mirpeset, bet sha'ar, storage rooms"
+   "about": "Mishna erub achsadra porch storage rooms"
   },
   {
-   "at": 3331,
-   "title": "Using Meal Bread for an Erub or Shituf",
-   "about": "bread on the table, erube hatserot, shituf mebo'ot"
+   "at": 3091,
+   "title": "Erub Hatserot, Shituf Mebo'ot, and Table Bread",
+   "about": "bet sha'ar shituf mebo'ot erub hatserot bread"
   }
  ],
  "unsupported": [
+  "masekhet",
   "erubim",
-  "usage",
   "situated",
-  "courtyards",
-  "physical",
-  "partitions",
-  "affect",
+  "forbidden",
+  "halakhic",
+  "status",
+  "permitted",
   "erub",
-  "public",
-  "ruins"
+  "homes"
  ],
- "claims": [
-  "\"Rabbi Soffer\": the teacher is not named in the transcript."
- ],
- "summary": "Rabbi Soffer goes through the Gemara on Erubim Daf 85, focusing on shared usage between adjacent domains and a well situated between two courtyards. The lesson explores how physical access, ladders, and partitions affect carrying rights on Shabbat. It also covers the Mishna regarding the valid locations for placing an erub or a shituf.",
+ "claims": [],
+ "summary": "This class analyzes the Gemara in Masekhet Erubim regarding domains situated within ten tefahim of each other and whether access through the air causes an area to be forbidden. It examines the halakhic status of a well between two hatserot, three destroyed houses between inhabited properties, and the permitted locations for placing an erub and a shituf mebo'ot.",
  "subjects": [
-  "Erubim Daf 85",
-  "Gag hasamukh lireshut harabbim",
-  "Sulam kabua and sulam arai",
-  "Bor ben shete hatserot",
-  "Tashmish derekh awir",
-  "Rab and Shemuel",
-  "Three ruined houses (horbot)",
-  "Placing an erub in an aksadra or mirpeset",
-  "Bet sha'ar",
-  "Shituf mebo'ot and erube hatserot"
+  "Masekhet Erubim Daf 85",
+  "Domains within ten tefahim",
+  "Carrying between a roof and a porch",
+  "A well between two hatserot",
+  "Use through the air (derekh avir)",
+  "Three destroyed houses (horbot)",
+  "Layout of a hatsuba",
+  "Valid locations for an erub",
+  "Shituf mebo'ot"
  ],
  "questions": [
-  "What kind of ladder is required between an upper story and a lower roof to permit carrying?",
-  "How can neighbors draw water on Shabbat from a well situated between two separate courtyards?",
-  "What is the difference of opinion between Rab and Shemuel regarding access through the air?",
-  "Can an erub be validly deposited in a porch, gatehouse, or storage shed?",
-  "Under what conditions can bread prepared on Friday afternoon serve as an erub or a shituf?"
+  "Does access to an area through the air create a prohibition between two domains?",
+  "What permits drawing water from a well situated between two hatserot?",
+  "How does the arrangement of destroyed houses between two homes affect carrying rights?",
+  "Where are an erub hatserot and a shituf mebo'ot permitted to be placed?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "thats use air rav youre saying theres need roof throw area case house put lower amar porch statement asur shmuel doesnt theyre cant dont therefore even people wall water houses level situation upper look tell used balcony hes three away ladder make since end proof guy middle minute person reason rights side yehuda four osir rishut talking allowed next oser place question rashi yesterday abayir domain eruv fine gag ill line shemuel able access avir good hat high mine mishnah smaller using whats within arabim back big bottom bucket come hole means problem shul though versus wants window against another bet coming front holds itself mavoi rabbim shil should story told different domains equal first fixed idea ledge less levels lines might nobody opinion rabbi reach sulam technically treat walls whole aliyah alleyway answer asara aver behind bigger boy comes deoraita diachid didnt ends fact fahim fence higher hold kom land learned lives mechitzot near ones rest rule shaar shabbat shilshul shituf someone steps support take tashmish telling ten thank time top true valid according adjacent apparently around ashi ashish baratah ben bita bor bye chachamin claim destroyed eno eru father fix gave gets guys hatserot hear heker inhabited makom must opening opposite otherwise page petach places prove putting raab rabi read real remember shes shmuels sidewalk sin sorry step still table talk tarebin throwing understand whatsoever wouldnt abaye abayit abim adam address anymore aray aziz baal balconies bar board boat bread came cannot carry chaser chaterot close comp concept confuse derive dilma else exactly except harabim hard heavy hello join letting logic man matter mavoy meal mirpeset mutar name open osef oseh part paruts petah picture placed possible ptur rab requiring rishwet sachim saw second shih shmur shrutan shruti shtei shuk small source staircase start started storage straight sure surrounded tarabim tarebim tefachim tells temporary tent tepachim test thought tour tzachim wasnt without word work yosef zirika 4x4 abayirs abbeinot afilu ala alav alley allowing alma already ama amen anyway arabin areas aser asked attached attaching azar baba beginning bible biel bring call carmelite carrying chatzerov children churbah churva concerned dahak dalit deal definitive derech deserted difficult discussing easier eid either ella enough exception exclusive exist fachim fadabdini figure find finished five fourth gagas gemara general gives gotta ground haba hadade harder hashim hatser hayakhid heart heres holba horba horbats huna hurvas intense intent iruv isuot kanya kavua keep kevan lax legs location looking love low maaporet made making mavoj men merpeset mishum needs new nice nothing number observing ocean offense opens period permanent point porches private property puts quoting rabbiru rabbuna rashid ravuna reaches reed relationship require richie rika rishwit roshu row rules scarf seems serenity seven shall shanihacha sheamru sheanihacha sheet shittuf show showing shushul sides simple sit skipped sleeping somewhere soon soul stay stick sticks sudden suit takhim takim taking talked tanya temim tentachim terms theyll thinking third tried tripod trying tufa underneath upitcha walk wanted watched wave wide world yadah yatib yav zedekah zedika zerika zerikah zhe zhu abayeh abba abnachman acharet achim achmur act adatka adir adonai afternoon ago agree aharet ahem ahvelay aideh aint aitim aksadrah akshadra ali alihem allow almost alo alone altogether always amal amaler amarab amend amot amu amut animals anybody anytime aotzerot arabims armor asadana ascribe ashram ask asurot atal ati austere automatically avmarah azhar babar bait bakar balma barashila barata barayka barn basur bayil bayit bayr bbishil bchaah bear beasara bechol bego beholder beit bench berav bereshut beronav besmokha best bez bezalash bezalika bezrika bilo bilran bishil bishnah blocking blocks blow bmekom bnai bnehen bnha boh bonapinyan border boris born borsh boto boundary bpeh bricks bride brought business buy card cards care cause cement chachamim chains chajit chanami chani chaserot chat chatsuba chatzay chatzel chatzers chatzes chatzinot chidush child chitona chituf cholbas choose chorba churbahs churbas church chutz ciddo clearer column conference construction contributed cool correct costs course crushed cut dainu dali darsham daughters david davidi davka dealing dechulah deen definition dekai delu depending dezriqah dichamed dider directly disagrees discussion disease dividing diyudin doc door doorways drav draw drop dropped easy eat eba eel eker ela elegant elite elses eluchat elvis emahareze emma encloses entertain entertaining equating eruvo eruvudu etzel eusa every everybodys exceptions exercise explained explaining explanation extension fair fakhib fakim fall far feheker fill filling filot fit fits floor following friday friends fsek fucking gagatimu gamur gat gatehouse gav gavoa gemaras generally getting geviha giffel give giving gizana gmar goal god goes grain haamar habanan hacer hach hachi hadar hadarsham hakob halves hammer hanakha hand haoseh happened happens happy haravim hasamuch hashtayim hasimuchin hataan hatay hatsirot hattic havero havr havsik hayom heard heaven hecha height hekerwat hilkach himself hiruv hit hiwa holbas holding horbat horbath horbaths horvaz hot hualid huda husband idar identity important ina individual inside interesting inuv irub iruf irut isnt issue item ive izheh jimongous joins jug kaam kabbalah kabua kadam kafka kai kakulehai kamiliti kamishpah kar karmelit katan kaved kavuain kayme kebira keen kehatsuba ketija key khurvas kid kiha kil king kinnegev kishu kishuraa kishwira kivan kivander knock knocked koshu kotel kovain kpetach kulta kumta kurbas laam lab laemcai lahatirot lai laolahem larger last lasui latuya lavi lea lead leading learn learning least leave leelo lehad leitit lend letter lezeh light list live load lohamish lomintar long longer looked looks lord lowering lrishuit lukamidirab lze lzrok machlok mafsaket magpesib mahmir mala mamoi manasur manat manichin marah marat masimuchot material mayhem meaning meboot mechatfim mechitah mehecha mehen memash meniyach mentioning meshutana mevoot midleahad midteahad mimaler min mind mirah mirpetit misavalt misayelah mishtamshim miss mission misubim misubin mizil mkidash mokach mokler money mor morning moutan move mufleget mura mutal mutarin muthar muttar muza nabi nafdim nafil nahman namihahi namir nanasur narrow necessarily neither nereshuita nifl nijmanah nine nishriot nope normally notenet observe obviously oclock oderich okimna onto openings openly opposed oraita order osaid osean oseed oseel oseer oseid oseil osev oshid osser outfit overlapping override owner owns pacha pachim papa papalabha paroch past peda peh pehe penicillation pentach perudot petachin pettah petun pirusot pituchino plane platform play please pointed pointing portico possibility prayer present process properly provide proving push qualifying quoted raa rabah rabb rabbeir rabbimi rabbinical rabud raised rao rashis ravanal reasoning recorded regilina region regular relief removable rented requirement requires residents richies rise rishuyot rishwati roadmap rob room rosh ruf ruse sai sakhim samukh sava save screw separated set setup shaamu shabbats shadow sham shani shanoela shaped share shared shari shavir shawl shayum sheeha sheen sheenu sheets shel shell shelo shem shenayim sherehemi shetuf shibimaboi shichut shidi shiduf shift shilshu shimon shimuel shishah shit shiteuf shittu shmaata shnehim shnei shop shouldnt shows shriqa shtaheah shtai shtehen shu shub shulchan shulshul shushu shut shuu sifina similar simukhin site sitting six sleep sleeps slightly smooth smut somebody somkhina son space spachim sport sports starting store straw street strong student sudra sue sulaan summer supports sur sword taama tachim tadabim taechid takes talit tana tapir tarav tarikh tarikhaleh tashmishna tashmush tashvish team teltum tenant terot tesak teta teven themselves theyve throws tifakhim tikkun tikshili tiny tip today todays tone took torah total totally triangle truth try turban twist tziru tzmir uda udashmuel undileted unique upset",
  "words": 9877,
  "language": "en",

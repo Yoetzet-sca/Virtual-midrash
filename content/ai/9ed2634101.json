@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1NbtMu0ElLqC7cUooMA7nu",
+ "title": "Daily Mishna #98: Peah 6:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Agreements Between Bet Shammai and Bet Hillel",
+   "about": "Bet Shammai, Bet Hillel, harvesting rows"
+  },
+  {
+   "at": 48,
+   "title": "A Corner Bundle Next to Another Row",
+   "about": "unharvested bundle, rows, shikha"
+  },
+  {
+   "at": 103,
+   "title": "A Bundle Picked Up to Bring to the City",
+   "about": "carrying home, forgetting in the field, intention"
+  }
+ ],
+ "unsupported": [
+  "produce",
+  "scenario",
+  "involving",
+  "aligns",
+  "followed"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Peah 6:3, focusing on two cases where Bet Shammai and Bet Hillel agree that produce left behind is not considered forgotten. It explores a scenario involving an unharvested bundle in the corner of a field that aligns with another row, followed by a case where a farmer picks up a bundle with the intention of bringing it home before leaving it behind.",
+ "subjects": [
+  "Masekhet Peah 6:3",
+  "Bet Shammai and Bet Hillel",
+  "Laws of Shikha",
+  "Harvesting rows in a field",
+  "Bundle left in the corner",
+  "HaOmed SheKenegdo Mochiach",
+  "Picking up produce to bring home"
+ ],
+ "questions": [
+  "Under what circumstances do Bet Shammai and Bet Hillel agree that produce is not shikha?",
+  "How does the direction of harvesting rows affect whether a corner bundle is considered shikha?",
+  "What is the rule when a farmer lifts a bundle intending to bring it to his city but leaves it in the field?"
+ ],
+ "quality": "good",
+ "terms": "bundle bottom left row considered mishnah beit corner farmer harvesting home north shecha south agree bring didnt different east field picked shammai sheikha west another bet bundles case cases forgot harvest leave planning rows since thats therefore wanted afterwards agrees answers apply back becomes behind betel beti carried certain city collected collecting connected continues diagram disagreed discussed doesnt dont downwards ear entire even everyone forget forgotten gimel goes graph hands haomed help hidden hillel hold ill intention item keneg laws massechet matter mind mochiach mochiyach modim moment next number obvious omed opposed order outcome pea perek person picture previous probably put question send sheen shekinegdo shemay shichah shikha start taken talk ten thank though time top vav vishnah wasnt whole yil",
+ "words": 458,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

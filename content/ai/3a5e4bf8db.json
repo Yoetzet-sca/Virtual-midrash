@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2352492875",
+ "title": "Women & Tefilat Musaf",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction: Women and Tefilat Musaf",
+   "about": "Perashat Pinehas Korban Musaf Tefilat Musaf obligation"
+  },
+  {
+   "at": 96,
+   "title": "The Tzlach on Musaf as Non-Petitionary Prayer",
+   "about": "Tzlach Masekhet Berachot rahamim berakha levatala"
+  },
+  {
+   "at": 213,
+   "title": "Rabbi Akiva Eger and Amude Or",
+   "about": "shekalim communal sacrifices atonement kapara"
+  },
+  {
+   "at": 313,
+   "title": "Musaf as an Obligation of Shabbat",
+   "about": "Rabbi Yosef Shaul Natanzon Kiddush hekesh"
+  },
+  {
+   "at": 422,
+   "title": "Hakham Abasha'ul and Hakham Ovadia Yosef",
+   "about": "Mishna Berura Rambam Yabia Omer eating before Musaf"
+  },
+  {
+   "at": 555,
+   "title": "Review of the Halakhic Views",
+   "about": "summary of opinions Tzlach Akiva Eger atonement Sephardic practice"
+  }
+ ],
+ "unsupported": [
+  "arguments",
+  "connects",
+  "sanctity"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether women are obligated in Tefilat Musaf or can pray it on Shabbat and holidays. He explains different arguments from the Aharonim, including the Tzlach, Rabbi Akiva Eger, the Amude Or, and Rabbi Yosef Shaul Natanzon, regarding how Musaf connects to the Korban Musaf and to the sanctity of Shabbat. He then explains the views of Mishna Berura, Hakham Abasha'ul, and Hakham Ovadia Yosef on women praying Musaf.",
+ "subjects": [
+  "Tefilat Musaf for women",
+  "Korban Musaf in Perashat Pinehas",
+  "Tzlach on Masekhet Berachot",
+  "Rabbi Akiva Eger on communal sacrifices",
+  "Amude Or on atonement for women",
+  "Rabbi Yosef Shaul Natanzon on Shabbat obligations",
+  "Kiddush and Havdala obligation",
+  "Hakham Ovadia Yosef in Yabia Omer",
+  "Hakham Abasha'ul on Rambam",
+  "Mishna Berura on the dispute"
+ ],
+ "questions": [
+  "Are women obligated in Tefilat Musaf like they are in daily prayer?",
+  "Why did the Tzlach argue that women are exempt from Tefilat Musaf?",
+  "How did Rabbi Akiva Eger view women's connection to communal sacrifices and Musaf?",
+  "Why did Rabbi Yosef Shaul Natanzon compare Tefilat Musaf to Kiddush on Shabbat?",
+  "What did Hakham Ovadia Yosef conclude about women praying Musaf?"
+ ],
+ "quality": "good",
+ "terms": "musaf women obligated tefillah theyre korban thats part rabbi shabbat time conversation kiddush gemara mercy positive pray tefilat akiva beracha bound dispute eger even example exempt matter suggests whether commanded considered course different explicitly maintained might mitzvot never past position prayer regards rishonim saying shahrit siman since theres tzlach werent words ago allowed authorities based berachah berachot bet comes days didnt eating felt finish great involved levatala likewise lulav maintains men mention mentioned mitzvah musa musab opinion place praying question request sacrifice sephardic sit torah according addressed aleph although amongst apply arbit atonement beit bihaz book brought century changed commentary core earlier eat expansive explains financially find fundamentally gelanda give giving goes good hacham halacha holidays imagine inappropriate issue later linked logic masech medieval mikdash mincha mishnah mosaf needs nonetheless opposition order outside parallel parashat per perhaps pnechas point prague purchase rabbis reason representing responsible rosh sacrifices seems set sets sheilot shouldnt states tefillot today understand understood week writes years yosef 18th 19th abashaul abbas actions add adiyah affect agreed aharonim albeit allow amud amude amudeor animals anyone apkavav approach argue arose around aruch atone ayin bakive bashaul became ben berachal berura bottom call cannot cant chacham chambensyona chodesh clarified clear clearer coming command commands commentators communal concluded connection copied couldnt dachkaf day deal decisors depend describe described describes desert detailing determined directly disagreed disputed distinguish doesnt dont drink early egan elum encouraged end enslah entire everyone excluded explicit extension fashion following follows four funding game gemaras general halachic halak halakha halambam hamikdash hamudbet hand harm havdalah hayah hear hekesh helek hezkelanda hodesh homes however hundred ibatala impression indeed inherent instead interestingly jaime jewish kapara kavtet kiddushin kiryat knesset kohanim kovvav lahalacha lamaase left levatalah life ligor line litsyon lnefesh look looked mandated masechev maseich matters may means meeshiv melachan mentions message mind mishkan mishnati morning mudal musach muzaff natanzon nation need needed nice novelty nunhe obligate obligation obligations omechelik opened opportune ovadia page pages pan passages performance person petition pick places poschim practice prayed prescriptions presents prohibitive purposed qualitatively quibble rahamim ramah rationale read reading reasoning related represented resolved respect responsibilities retracted reversed sacrificed several shachrit shaul sheelot sheelototoshibot sheelotu shekalim shoeelu shohan shor should simanzayin siun siyon sourcing special stark stood sukkah summarize superseded talk talmud tefillat teshubot tet tetzlach tevilat tfilat therefore thought tiniana tishbot truth tshvot tushbot vahem vav vesivan violate visivanu vsivanu wasnt weeks weigh weighed whereas whos without write yabiyah yeshiv youll youre",
+ "words": 1990,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
