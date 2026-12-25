@@ -1,0 +1,86 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2365762943",
+ "title": "Talmud Torah on Tishah Be-Av & Its Eve",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 24,
+   "title": "The Prohibition of Torah Study for an Avel and on Tish'a BeAb",
+   "about": "beraita in Masekhet Ta'anit, restrictions of mourning, permitted texts"
+  },
+  {
+   "at": 151,
+   "title": "Rationales of Rashi and the Maharsha",
+   "about": "Torah gladdening the heart, distraction from mourning, Bet HaMikdash"
+  },
+  {
+   "at": 201,
+   "title": "The Beur Halakha's Observation",
+   "about": "the Hafetz Hayim, Talmud Yerushalmi, wasting time on fast days"
+  },
+  {
+   "at": 356,
+   "title": "The Rama's Ruling on Erev Tish'a BeAb Midday",
+   "about": "custom from Hasot, Sefer HaMinhagim, Maharil, Magen Abraham"
+  },
+  {
+   "at": 475,
+   "title": "Disputing Views and Sephardic Authorities",
+   "about": "Vilna Gaon, Ma'amar Mordekhai, Hakham Ben Sion Abba Shaul, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 584,
+   "title": "Practical Guidance for Erev Tish'a BeAb",
+   "about": "maintaining regular Torah study, preparing for the fast, not wasting time"
+  }
+ ],
+ "unsupported": [
+  "against",
+  "beab",
+  "connection",
+  "offered",
+  "commentators",
+  "custom",
+  "recorded",
+  "rama",
+  "restricting",
+  "outlines",
+  "differing",
+  "perspectives",
+  "among",
+  "later",
+  "halakhic",
+  "observation",
+  "ruling",
+  "guidance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the prohibition against Torah study on Tish'a BeAb and its connection to the laws of mourning, exploring the rationales offered by rabbinic commentators. He discusses the custom recorded by the Rama restricting regular study from midday on Erev Tish'a BeAb. He also outlines differing perspectives among later halakhic authorities, including Sephardic poskim, regarding Torah study on the eve of the fast.",
+ "subjects": [
+  "Tish'a BeAb",
+  "Talmud Torah",
+  "Laws of an avel",
+  "Rashi",
+  "Maharsha",
+  "Rama",
+  "The Hafetz Hayim",
+  "Mishna Berura",
+  "Hakham Ben Sion Abba Shaul",
+  "Hakham Ovadia Yosef"
+ ],
+ "questions": [
+  "Why is Torah study restricted for a mourner and on Tish'a BeAb?",
+  "What sentiment did the Hafetz Hayim express in Beur Halakha regarding Torah study on Tish'a BeAb?",
+  "What is the source and rationale for the custom to limit study from midday on Erev Tish'a BeAb?",
+  "How do Sephardic authorities rule on studying Torah on the afternoon of Erev Tish'a BeAb?"
+ ],
+ "quality": "good",
+ "terms": "torah study day today regards words forbidden learning reason should talmud youre beraitah dont end matters practice statement studying thats time another ben focused following midday shabbat theres although doesnt eat even mentioned mordechai permitted rabbis ramah specifically tomorrow tshabah wasting avelut children comes concludes days gemara hola immerse list minhag mishnah moed mourning nun onward quotes rationale school serious somber texts theyre ways yerushalmi able adonai alas already alternatively amar amen ancient applicable apply appropriate avel away bathing bav book braitah cancel certain cites class college difficult distracting drink earlier erev fact focus follow gimal gladdens goes hacham halacha hamiktash hayim hayom heart however important individual instead kinot known least lenient mentions moments moshe mourner navel ourselves ovadia permit prohibition prohibitions rabbi rabbinical rashi restrictions sephardic seven shabab shabav shoes significance siman solemn spend spending submissive talk throughout tisha try waste week whos writes yourself abashaul abraham abstaining activities address adults akin aleph always ample amud aruch ashkenazic ashot ask asked asu asur author aveil avell avoid avradin ayon bad balash barah baruch bchol begins beit bet better beur bishimcha bold braw breakfast brings bsabbat call chabab chaimra cholban concentration contrast crazy darkei dealing dedicate dedicated describes different disagreed disputed distraction dura early eating either else emotion entertain entirely everyone exists expansively explain explains explicitly family fast fearful feel felt first focusing follows fond foremost forward gaon generally german geshachah gimau good great grounds guidelines habayt hadasha hafez hakam haki hakohen happiness happy hashem hasot hasotayom havelut hazon hele helev hes hesechadat hiram ikha immersing immersions inappropriate initial insignificant inspiration involved isaac itself jew judaism karmi keshachah ketubim kol lamed language late laws leather leave leaves life lihimana limud litzion lives long longer loss love magin maharil maharsha maharshal masyakit matter may mechasot medieval meir melakha member men mention merry mesamechilev mibilna midway might minds minhagim misammeh missing moreover mornings moving narbat nation natural needs negative nevim night nishmato nonetheless nonsensical obligated oftentimes page pasuk people pidin piqudei place planning points portions posick positive poski potentially practicality precaution prepare presented pretty proceed programs prohibited prohibitive properly provide purpose question quoting rabbanan raim rationalizing rav rebim rebuilding regardless regular relevant rephrase resh respect result rights run saw second sefer seh setting shabear shalom shohan shouldnt sir sleeping someone sotu speaking started stated statements states still studies suggest supposed taanit taaniyot tachkof take talking tanur tavkov terms teulim therefore thinking though tihi tishabat tonight tradition traditional train tshabbav tshabbeav turar turner upheld uttar vav veamen veelach veil veirif veolam vnahagu water wearing whatever wither women word working worship wow wrongful wrote yesh yeshana yesharim yet yisrael yisraelich yosef young zion zions zvarim",
+ "words": 1803,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

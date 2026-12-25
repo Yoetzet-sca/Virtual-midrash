@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:03859b5f-5637-4a15-9e06-40962b2f222d",
+ "title": "Unpacking Midrash Haggadah 5785 Episode 2 - Dare to be Different",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ma Nishtana and the Four Questions",
+   "about": "Haggadah second paragraph and asking four questions"
+  },
+  {
+   "at": 49,
+   "title": "Being Uncommon in Jewish History",
+   "about": "Why tonight is different and doing things differently"
+  },
+  {
+   "at": 106,
+   "title": "Redemption from Egypt and Staying Different",
+   "about": "Names language and clothing in Egypt"
+  },
+  {
+   "at": 156,
+   "title": "Looking Through a Different Lens",
+   "about": "Kosher food Shabbat and connecting to HaKadosh Baruch Hu"
+  },
+  {
+   "at": 202,
+   "title": "Mamlekhet Kohanim and 4,000 Years",
+   "about": "Holiness being separate and staying alive"
+  }
+ ],
+ "unsupported": [
+  "command",
+  "kingdom",
+  "observing",
+  "redemption"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the paragraph of Ma Nishtana in the Haggadah and the four questions asked by children. He explains that doing things differently and being uncommon has kept the Jewish people alive throughout history, beginning in Egypt where they kept their names, language, and clothing. He connects this to the Torah command to be a holy nation and a kingdom of kohanim with unique ways of eating, observing Shabbat, and living.",
+ "subjects": [
+  "Haggadah",
+  "Ma Nishtana",
+  "Four questions",
+  "Matsa and maror",
+  "Redemption from Egypt",
+  "Keeping Jewish names, language, and clothing",
+  "Mamlekhet Kohanim Vegoi Kadosh",
+  "Shabbat observance"
+ ],
+ "questions": [
+  "What message does the opening of Ma Nishtana convey about Jewish history?",
+  "Why did the Jewish people merit to be redeemed from Egypt according to the Midrash?",
+  "How does the Torah instruct the Jewish people to be uncommon in daily life?",
+  "What does it mean to be a Mamlekhet Kohanim Vegoi Kadosh?"
+ ],
+ "quality": "good",
+ "terms": "different tonight paragraph world able jewish approach eat else everybody freedom life look nights torah uncommon ben borei certain come commentary day differently egypt ester evening haggadah held journey lens manishtana meal midrash need olam people perhaps slaves stay survive tells thank today towards unique ways week whole years accomplish affliction alive ambassadors ask asks aspects bar baruch bat began beginning bread car certainly children class clothing concept conducted connect continue conversation culture days despite destroy differences dip discussed donated drive due easy eats egyptian entire everyone fact family famous first focus focused focusing four gone great hakadosh halach halayla halelot hazemi hence history holiday holy hope intimacy introduction izzy kadosh kept knew kohanim kol language lean lemitzvot line loving maaniah maanishtana major make mamlechet manish maror matzah memory mesh moment move movies mozaesh names nations needed night ninth nisan opened opening opens opposed ourselves particularly per pesach point prescribes preservation questions rachel reason reasons redeemed regards religion representatives rest rosa saturday second separate seven shabbat shama sitting spouse statement sunday take taken talk talking tanah time tizkul true trying tuesday unafraid unpacking usually vgoi view weeks weve whatever whenever yesterday yitzchak youre zoom",
+ "words": 720,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

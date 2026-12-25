@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2378804414",
+ "title": "Inheritance 36",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Story of Isur Giora and Rav Meri",
+   "about": "Isur Giora, Rav Meri, conversion, money in Rava's house"
+  },
+  {
+   "at": 144,
+   "title": "Rava considers methods of transfer",
+   "about": "hefker, inheritance, Matnat Shekhib Mera, barter, land"
+  },
+  {
+   "at": 379,
+   "title": "Ma'amad Sheloshtan and Odita",
+   "about": "Ma'amad Sheloshtan, Odita, witnesses, Rava's reaction"
+  },
+  {
+   "at": 567,
+   "title": "Why Mitzva Lekayem Dibre HaMet was omitted",
+   "about": "conditions for Mitzva Lekayem Dibre HaMet"
+  },
+  {
+   "at": 758,
+   "title": "Mother's wish to be buried in Israel",
+   "about": "deathbed instruction, danger of travel, fulfilling dead person's words"
+  }
+ ],
+ "unsupported": [
+  "ways",
+  "considered",
+  "buried",
+  "omitted"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer reviews the story of Isur Giora, who wants to transfer money in Rava's house to his son Rav Meri. He explains why different ways of transferring money are considered, including Ma'amad Sheloshtan and Odita. He also discusses whether a son must follow his mother's deathbed wish to be buried in Israel when the journey is dangerous.",
+ "subjects": [
+  "Isur Giora and Rav Meri",
+  "Rava and the twelve thousand zuz",
+  "Hefker property of a convert",
+  "Matnat Shekhib Mera",
+  "Halifin and coins",
+  "Ma'amad Sheloshtan",
+  "Odita before witnesses",
+  "Mitzva Lekayem Dibre HaMet",
+  "Burying a parent in Israel"
+ ],
+ "questions": [
+  "How can a convert transfer money to a son born after conversion?",
+  "Why can coins not be acquired through barter?",
+  "How does an Odita allow money to be transferred?",
+  "What are the conditions for Mitzva Lekayem Dibre HaMet?",
+  "Must a son follow his mother's wish to be buried in Israel if the journey is dangerous?"
+ ],
+ "quality": "good",
+ "terms": "money hes give thats kid person house rav wants come didnt guy mitzvah rava away problem already born doesnt esau first fulfill ravah son barter cash converted gift israel isur listen story tell theres theyre transfer trying wishes youre another apparently case children criteria deathbed die directly edward kids knows list mother owns question should take whoever acquire comes conceived convert dangerous dead dont finish front given good heres himself holding ive meri passes phone possession related scenario space started three time told try whats without witnesses work works yeshiva yisrael able allowed amar angry anymore asked assets become bed beginning belongs bepanav big call cant car chalifin coins concept definitely even everybody father figure friday gets getting goy halachically halakha hand happened heritor hey ibe inheritance inheritor isnt jew key land laws leave lord lou maamad make mary mine moneys must object odita opinion ownerless page party passed pay people possibility power probably purchase rabbis rahmet raped ravas receive remember safe saying somebody sorry stand steal stop sure talking telling tells therefore thinking third together town trade unusual wasnt whatever 10th 26th abba abbas abbed aboy abrahamian absolutely accepted acha achakach acquired acquiring adhachy admit admitted advance agree agrees along amarabha amet amin amit anu asher asks august ayaro ayem bad badavar badly ballot banana barahel bari bartering bayabasha bayam becomes beer begin behali beloks belong ben bireh bksara boat brav brehamit bringing brings bury businessman buy bye calculation calculations called calls came cannot captive care caused celak chat column commandment commitment common continue conversations converting counts creates daughter daughters daval davas days definition different divre dollars door drawer duh eekah either elehem else end ended enough esther explained explicit explicitly extreme follow forgetting fulfilled gayer gifted giora girls giving goes government guard guess guys hakadim hakam halachah halachai halakhot halen hamit happening haqqira harafahs hava hefker heichi hell horatoshelobikdushah hundred ibn icarus idea ika ill ilna imo infuse inheritors instructed instructions instructor intentions iqpid isu isus journey kadeem kamig kayedib kayim kayyem keep kenyan kinds knock lachayim lad lahani last learning leinche letotoshelobikdushahavah lichu likaber line lines living lkeim look loss loud luckily luke machloket made manasas married marrying matanah matbeah matkifa matnat matveah means medhi men mentioned mere merininu meshichah met methods mishubadim missing mitzvala mitzvat morning mothers motives myth naafak narrator nashi necessary needs nekna never new next nikninu niskar nitzvah nobody notice objective obligated obligation okam omega option otsmotea outside owes owner part parties pick pini place point poskimnel possible potentially preempt pregnant present problems prophets put rab rabba rabbah rabmeri ravazad ravmeri ravostock ready reason regular rehmet relations requirement respond retroactively reuvena roads robert scenarios second secure sedeli serve serves seven shakana shallach share shash shchimira shehla sheim sheloshtan shenit shimila shioshtan ship shmuel shmuels sick sicker siftah sin someone somewhere spot standing start statement stopped sword system taantar table taken tamich taught thank theyll thoughts today tomorrow topic torah tosfa totskot totswot travel turn ubeer umaf unfortunately use velkino velodeh vena verbal verbally verets vlametim vracono wanted wed weve whenever wherever white whole whos within wont world wow write written yal yargishu yerusha yerushahi yesh yisaviyo yisur young youth zemim zuzeh zuzes zuzhe",
+ "words": 2765,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

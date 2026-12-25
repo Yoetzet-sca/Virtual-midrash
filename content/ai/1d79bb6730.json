@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:2cba5547-c576-47fb-84b0-396127c143e8",
+ "title": "Unpacking Midrash Perashat Vayakhel Episode 3 - Buy In",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Betzalel and the Mishkan",
+   "about": "Betzalel, Mishkan, Perek Lamed He, Re'u"
+  },
+  {
+   "at": 52,
+   "title": "Midrash on Appointing a Leader",
+   "about": "Midrash, Rabbi Yitzhak, parnas al hatzibur, congregation"
+  },
+  {
+   "at": 101,
+   "title": "Hashem and Moshe Ask the Jewish People",
+   "about": "Moshe, Hashem, Betzalel, Jewish people's response"
+  },
+  {
+   "at": 169,
+   "title": "The Salient Lesson of Buy-In",
+   "about": "leadership, buy-in, imposing decisions, push back"
+  }
+ ],
+ "unsupported": [
+  "told",
+  "moving",
+  "highlights",
+  "getting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Vayakhel regarding the appointment of Betzalel as builder of the Mishkan. He explains how Hashem told Moshe to ask the Jewish people if Betzalel was acceptable to them before moving forward. Rabbi Tobias highlights the leadership lesson of getting buy-in so people feel part of the process instead of having decisions imposed upon them.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "Betzalel ben Uri",
+  "Building of the Mishkan",
+  "Appointing a leader over a congregation",
+  "Agreement of the congregation",
+  "Midrash on Shemot Perek 35",
+  "Getting buy-in from a group"
+ ],
+ "questions": [
+  "Why did Moshe tell the Jewish people to look at who Hashem called upon to build the Mishkan?",
+  "What rule does the Midrash cite about appointing a leader over a congregation?",
+  "Why did Hashem tell Moshe to ask the Jewish people about Betzalel if Hashem wanted him?",
+  "What leadership lesson does Rabbi Tobias draw about the need for buy-in when making decisions for a group?"
+ ],
+ "quality": "good",
+ "terms": "hes moshe guy decision good hashem people architect buy dont jewish youre back look midrash mishkan amar ask btzalel course day lead lechem might need saying son without yisrael abraham adonai agreement amad appoint appointed ben bshem called chosen congregation decide elohim everybody everyone god hope hur nonetheless pasuk person process pushing question reu tell upon uri went yehudah 18th acceptable adar afatik ahead aholiyav alecha amaru another answers approval asking atzibur baruchu batzibur become behalf bene best betzalel bitzalel bizhak borei bothered bshelel build builder buying class clear comfortable construction continue conversation crime different eddie ele embrace erwin even ezra fantastic feel forward give great group hagun halach happened heres imkennim important impose imposed instead interpretation itll kara kera knowing lachim lakadosh lamerhe large leader least lesson liilui likes limoshe maamidin made make making man manager mar matei matter may mayom meaning meant memory message move nice nishmato obvious odd olam parashat parnasal part partner perek point push read risk rudeu run sake salient sending sheney should shoving smoother sponsored stamp susan tagged tells thats theres thinks though throats today top torah translate tribe truth unpacking vayakil veamar vtzalel ways weeks work writes",
+ "words": 783,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

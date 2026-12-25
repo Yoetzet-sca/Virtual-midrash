@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:f00706fc-0ca8-4c0b-9b8b-bfb3f30cee7a",
+ "title": "Unpacking Midrash Megillat Esther Episode 3 - The Enemy You Know",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 48,
+   "title": "Haman's Proposal to Ahashverosh",
+   "about": "Haman, Ahashverosh, decree against the Jews"
+  },
+  {
+   "at": 94,
+   "title": "The Mashal of the Mound and the Ditch",
+   "about": "Gemara Megilla 14a, field, dirt, ditch"
+  },
+  {
+   "at": 196,
+   "title": "Ahashverosh Playing Dumb",
+   "about": "Ahashverosh, Haman, mutual plans, Rosh Katan"
+  },
+  {
+   "at": 242,
+   "title": "The Vocal Enemy versus the Silent Enemy",
+   "about": "vocal hatred, silent enemies, pretending to be friends"
+  },
+  {
+   "at": 354,
+   "title": "Mordechai's Warning and Bitahon",
+   "about": "Mordechai, Esther, history, Borei Olam"
+  }
+ ],
+ "unsupported": [
+  "cited",
+  "plot",
+  "emphasizes",
+  "reality",
+  "recognizing",
+  "proposal",
+  "versus",
+  "warning",
+  "bitahon"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash cited in the Gemara in Megilla about Ahashverosh and Haman, compared to two men with a ditch and a mound of dirt in their fields. He explains how Ahashverosh played dumb while holding the same hatred as Haman, letting Haman carry out the plot. He emphasizes Mordechai's awareness of this reality and the lesson of recognizing enemies who pretend to be friends.",
+ "subjects": [
+  "Megillat Esther",
+  "Gemara Megilla 14a",
+  "Ahashverosh and Haman",
+  "Mordechai",
+  "Purim",
+  "The mound and the ditch",
+  "Enemies of the Jewish people",
+  "Bitahon in Borei Olam"
+ ],
+ "questions": [
+  "What does the Gemara's story of the mound and the ditch teach about Ahashverosh and Haman?",
+  "Did Ahashverosh understand Haman's plan against the Jewish people?",
+  "Why was Ahashverosh considered more dangerous than Haman?",
+  "What did Mordechai realize about Ahashverosh's role in the decree?",
+  "What lesson does the Midrash offer about enemies who act friendly?"
+ ],
+ "quality": "good",
+ "terms": "enemy haman ditch hes people dirt jewish midrash owner thats exactly mound field fill rid vocal give needs plan plays whos willing ahashverosh cannot care day doesnt dont gemara hashverosh highlight knows men trying unfortunately wanted baal continue conversation deep else enemies esther even friend hafif hamans happy hates himself holes hope identify ill khashverosh kill knew learned lesson mind pay point pretends take theyre though time today using wants weve whatever whole without 11th abilities according achash achashverosh actions adar afraid agree agreeing agrees ahadef ahash ahashuerus ahasuerus ahead aleph amad amar amur animosity anybody around aware back baruch bernie besides best biggest borei bowing bring brought bury cant chachamim characters chashverosh children claims class clear clearly closer come compared daa daaf davar david days decides decree dham dig dirty discussed discussing dumb elaine empire engagement enough ester estetis eventually every everybodys everyone faith far fifth following follows fooled free fully gaps generation goes great guy hadef hakadosh hands happening harem haritz hate hatel hatred havau heart hearts highlights history hold holding hole honor idea identifies identity important inch inside jerry jews joey katan knife least lemah letting loud lyamim make man masecha mashal matzilenu mechor meet middle migila migilat mistake miyadam moradichai mordecai move mutslachat nachat neutral nizdavgu nonetheless obliterate oblivious obvious often olam omeh paddock painting particularly picture piddick pile plans plead politics power presents purim put reader reading realize reason repeated responds retain rishel rooftops rosh samachot screaming second seems seen sell sharpest shed should side silent smile sometimes somewhere sponsored stab struggle sure text thank themselves therefore theres third threats tilcha times tool turn unabashed unaware understand understanding understands understood unknowing unpacking vague vedosh verosh villain villains vshaat washing weeks whats wonderful work works world worry writes wrote yesterday yiddalad zeetilzeh",
+ "words": 1199,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

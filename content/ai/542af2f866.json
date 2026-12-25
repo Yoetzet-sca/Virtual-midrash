@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2380281834",
+ "title": "Inheritance 38",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Civil Wills and Non-Torah Inheritors",
+   "about": "civil will asset distribution and mechila"
+  },
+  {
+   "at": 121,
+   "title": "Opinions of Rabbenu Tam on Instructions",
+   "about": "ba'inan mishulash and instructions to an executor"
+  },
+  {
+   "at": 365,
+   "title": "The Authority of an Apotropos",
+   "about": "executor holding estate assets before probate"
+  },
+  {
+   "at": 704,
+   "title": "Torah Inheritors Not Objecting to Distribution",
+   "about": "mechila when Torah inheritors do not complain"
+  },
+  {
+   "at": 896,
+   "title": "The Case from the Ahiezer",
+   "about": "handwritten will trustee widow orphans and charity"
+  }
+ ],
+ "unsupported": [
+  "nothing",
+  "rule",
+  "role",
+  "concerning",
+  "must",
+  "tenth",
+  "authority"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines whether people who received money through a civil will may keep it when the Torah inheritors said nothing during the distribution of the estate. He explores the rule of Misva L'kayem Dibre HaMet according to Rabbenu Tam and the role of an apotropos holding the assets. He also presents a question from the Ahiezer concerning a widow left as trustee for young orphans who must decide whether to give one tenth of the estate to charity.",
+ "subjects": [
+  "Misva L'kayem Dibre HaMet",
+  "Rabbenu Tam",
+  "Civil wills and distribution of assets",
+  "Apotropos and estate executors",
+  "Yorashim and mechila",
+  "Ahiezer on charitable gifts in a will",
+  "Rights of orphans and a widow"
+ ],
+ "questions": [
+  "Can someone keep money received from a civil will if they are not an inheritor according to the Torah?",
+  "What did Rabbenu Tam rule regarding the obligation to carry out instructions left by a dying person?",
+  "Does an apotropos have control over estate property before it passes through probate?",
+  "Must a widow give one tenth of an estate to charity when her young orphans need the money?"
+ ],
+ "quality": "good",
+ "terms": "thats assets person question theyre away already dont instructions mitzvah people scenario trustee give hes need didnt distributed inheritors money opinion fulfill passed shes asking even somebody torah wrote allowed husband keep take theres youre back control death far inheritance law mochel obligation possession saying sounds time wife charity exactly executor happens next passes probate therefore third told case complain guy least left non obviously opinions party rabbi wants ability accepted appointed asked carry daughter distribution doesnt effect estate everyone finished given handwriting kids land lawyer made middle never nobody plumber still supposed themselves tomorrow transfer try upon usually whats works yet according address answer answered ask came charge church civil come comes coming dad dead deal distribute dying else execute executed executive family fight finish first found getting giving hamet happened help hold holding include instruct instructed item knew later long make meaning means orphans owns page piece post precedence put rabbeinu reason received request second side someone start whos widowed witness write years yep yesterday yoshe young 12th 29th able absolute accept achieve achiezer alive almana along altogether always america amit amount amri anymore apostrophe apotroposite arent ashis assume august ayensha bainan based bechor behanach behetnaim beinyan believe beyond big bnotard bring bringing bzim call cannot cant category chasad chodesh choice claim claimed claims clear coin commanded complaining complaints concept considered conversation court damages day deammet debts decided deen deir deliver desheela desk detali devere difference different discounting discussing divir divre done double echad elul ends erev especially everybody fact facto falling fantastic follow follows forget four gave goes gone good great hakimli halacha hamed hand hanidon happen harishonah hasnt hayotzer healthy helped heralds heres herod himself hmm honor hopefully husbands inherit inside intended joined kahim kamim kan kayim ken keym kick knows laws ledinah letters likely line lkeim lshitat maaser majority making mashmaa mccord mechayim messengers met might mikkel milomar mimela mine minority mishulash mistaken mitnaged mizeh mochil morning needed none object obligated ones oraitah order ourselves part particular partys pass pertinent pious place potter power prefer presented proof pun purpose questions rabenotam raising ram real requirements rest rights rosh scenarios seems sell shaliyach share shearich shecholkim shitote shittah sholom shuvah signs since small son stop struggling sued super tams technically telling thank theft though thought three tied today tom toms transferred transferring treat true understand valakim veen versus vim vraimet walk wall went whole widow wishes within word words work world wouldnt writing written yershim yetomim yorashim לדברים שבצדכת",
+ "words": 2891,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

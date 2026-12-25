@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:afd538fd-da18-4698-bed4-1643da6bae3e",
+ "title": "Unpacking Midrash Megillat Esther episode 4 - Imminent Threat",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Midrash on Megillat Esther",
+   "about": "Adar, dedication, Megillat Esther Perek 3"
+  },
+  {
+   "at": 49,
+   "title": "Ahashverosh Hands His Ring to Haman",
+   "about": "King removes his ring, decree against the Jews"
+  },
+  {
+   "at": 103,
+   "title": "Rabbi Abba on the Nevi'im and the Ring",
+   "about": "48 male prophets, 7 female prophets, Teshubah"
+  },
+  {
+   "at": 195,
+   "title": "Waiting for a Clear and Present Danger",
+   "about": "Jewish response to warnings, Bore Olam, Torah and Misvot"
+  },
+  {
+   "at": 249,
+   "title": "Learning the Lesson from the Purim Story",
+   "about": "Bet HaMikdash, Hanukkah, being together, ending the cycle"
+  }
+ ],
+ "unsupported": [
+  "bring",
+  "urges",
+  "community",
+  "facing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a teaching from the Gemara on Megillat Esther regarding the removal of the ring of Ahashverosh. He discusses the statement of Rabbi Abba that the king handing his ring to Haman did more to bring the Jewish people to Teshubah than 48 male prophets and 7 female prophets. He urges the community to follow the Torah and get together before facing a clear and present danger.",
+ "subjects": [
+  "Megillat Esther Perek 3",
+  "Removal of the king's ring",
+  "Rabbi Abba",
+  "48 Nevi'im and 7 Neviot",
+  "Teshubah",
+  "Ahashverosh and Haman",
+  "Torah and Misvot",
+  "Purim"
+ ],
+ "questions": [
+  "What did Rabbi Abba teach about the removal of the king's ring in Megillat Esther?",
+  "Why did the edict of Ahashverosh move the Jewish people to Teshubah when the Nevi'im could not?",
+  "What lesson does the Purim story offer about being unified before danger arrives?"
+ ],
+ "quality": "good",
+ "terms": "people jewish ring better midrash neviim following together clear danger different present torah continue continued day edict god haman king removal sign story teshubah times unify adar ahashverosh another beth board bore come destroy destroyed didnt dont end even everyone getting gimal greater hadef hafif hand himself history hope inspire kings limutav listen megillah mitzvot olam page pasuk perek point prophets removed removes should telling theres time tried unfortunately unified unless wait wants ways words yesterday 12th 13th abba actual agag agaghi agrees ahead aleph ampatash amur anticipations asara ash attack back bar beg bernie beshaah brought catalyst change children class clearly continuing conversation convince cycle dachid dalet david decree descendant destruction dictator discussed elaine empire engagement enjoy essentially ester exactly fact female figure follow fully gave gemara gives great hachziratan hachzirum hamittash hanukkah happen hater hes highlighting honor humbling ignore immediately imminent inspiring instance invite jerry jews joey keep kill lahim learned lyisrael make male masecha megillat men merit migilat minan mind motivate move moved mutzlahat nabiyeim nabiyeot navi never nonetheless overturn particular peregima periods permanent pesukim place plead possibly purim raviy read reality realize rochelle saying shekula shnitnabu signet simcha sinning speak sponsored state tabat tells terms teshuvah thank threat threatening throughout today todays tova truly unifying unpacking use vei wanted weeks went wish women wonderful word work writes yehudim yod yotar",
+ "words": 868,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

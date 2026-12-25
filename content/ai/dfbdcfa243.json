@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2364317330",
+ "title": "Washing Yourself During \"Shavua She-Hal Bo\"",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rambam and Tur on Bathing",
+   "about": "Rambam Hilkhot Ta'aniyot, bathhouses, Tur, Terumat HaDeshen"
+  },
+  {
+   "at": 201,
+   "title": "The View of Shulhan Arukh",
+   "about": "Siman 551, hot and cold water, silence of Maran"
+  },
+  {
+   "at": 253,
+   "title": "Hakham Ben Sion on Bathing and Exceptions",
+   "about": "Or LeSion, washing body parts, bad smell, dirt"
+  },
+  {
+   "at": 350,
+   "title": "Ben Ish Hai and Customs in Baghdad",
+   "about": "Baghdad custom, nine days, Joseph Molkho"
+  },
+  {
+   "at": 443,
+   "title": "Rulings of Contemporary Poskim",
+   "about": "Istinis, Rabbi Moshe Feinstein, Shevet HaLevi, Salmat Hayim"
+  },
+  {
+   "at": 562,
+   "title": "Hakham Ovadia Yosef and Practical Guidance",
+   "about": "Rabbi Mazuz, Hakham Ovadia Yosef, lukewarm water, short showers"
+  }
+ ],
+ "unsupported": [
+  "rulings",
+  "remove",
+  "odor",
+  "exceptions",
+  "guidance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari reviews the halakhot and customs of washing during the week in which the fast falls. He analyzes views from the Rambam, the Tur, the Shulhan Arukh, and Hakham Ben Sion regarding bathing in hot and cold water. He also presents rulings from contemporary poskim on taking quick showers with lukewarm water to remove sweat and odor.",
+ "subjects": [
+  "Bathing during Shavua She-Hal Bo",
+  "The Rambam on bathhouses",
+  "The Tur and the Terumat HaDeshen",
+  "Shulhan Arukh Siman 551",
+  "Hakham Ben Sion on cold water",
+  "Ben Ish Hai on the custom in Baghdad",
+  "Rabbi Moshe Feinstein",
+  "Hakham Ovadia Yosef on showers"
+ ],
+ "questions": [
+  "What did the Rambam write about entering a bathhouse during the week of the fast?",
+  "Does the Shulhan Arukh differentiate between washing with hot water and cold water?",
+  "Under what conditions did Hakham Ben Sion permit washing body parts?",
+  "What did Rabbi Moshe Feinstein rule regarding yeshiva students taking showers in the heat?",
+  "What did Hakham Ovadia Yosef tell Rabbi Mazuz regarding taking a shower?"
+ ],
+ "quality": "good",
+ "terms": "bathing water cold even words hot shabbat writes should aruch practice shower week means year youre yourself amen bathe certainly clear days doesnt forbidden hadesh israel maran matter may rabbi shavua shohan specifically terumat thats bad ben certain mentioned order people quotes relevant shehalbot siman yosef abstain among beginning beit body book dont experience feel first generally harambam hes imagine month nun person regards seems shulchan smell speaking take theres thursday tur according aleph allowed already american angle another ashkenazic aware bathhouses bet chabav chaim chodesh circumstances clean coming custom dalet difficult distinction distinguish either enter entering entirely find full haram hat heat houses indeed jews khambenzion least lehiterachetz lukewarm maintain might minhag mordechi moshe nine notes objective others page poskim post quoting resh respect room rosh scheme sephardic shabav shailot shavuot shechalbot shorter shouldnt showers smells somewhat sorry sweat tell theyre turmat used vshavua whats whether whole world yisrael zayin zero abandon abi absolutely abstaining actual adeshin afterwards age alava alef alternatively although anyway apparently appropriate arbach area argue arlech arm around asked attention author avotenu ayin back baghdad bam bami barely baruch based basing bath bathhouse bav berachot beteren beyond bilvad bir bnei bodily bracha breakfast bruises cant case cases chabab chacham chairs chambenzion che cite cites citing class clearly closer coldness comes contemporary context continued continues course daftetzae daily daunting day dedicated define deholam derhos didnt different difficulty diminish diminished discomfort dispute distanced distancing distinguishing done earlier easier easy eat eben egrot ele eli enjoy entire exactly exceptionally explicitly face fact falls fashion fast father feinstein felt filth flies following forefathers foremost fulfill furthermore future ground grounding grounds guess haal hachayim hadad hadashin hadnt haezer haezri hagin haim halakha halakhot halbal halegdalet halevich ham hametzion hamiktash hand hangover harambaam havent hayim hazemar head heard hilkot himself hiram historically hodesh hold ilui including instead interested ironically irrespective ish ishaim israeli istinis iti jew joseph karim katav kavzayin kham khamben kof lamidbet language last leave lee legs lesion likewise lines live lmar louder lrchot make matzdiach mazuz meaning meat menhag mention mentions merchat merchatz merosh mishnah moed molchot moment morning mornings mother mourn move mut mutali mutar nahagoo name necessary night nimnain nishmat nishmatos nonetheless normally north often oftentimes oli open opportunity osner outcome ovadia pain panav parashat parents parts past pause pay perek perekhev permit permitted plans pleasant pleasure potentially pretty provided purpose quantify raavya rabbinic rabia raitsarambam rakhlab rare rather rav reality realize reason rechitah rechitzah referring reflect rehitzah remaining remember result roches saif salmat saturday seem separate severity shabab shalman shalmei shalom shavuosh shechalbo sheen shehalbo shelo shevet showering shyavor sighting silence sion siyon slew soap sofia sometimes sonen speaks sron statement stringent strong style suffering suggest summarize surrounding sweaty sweltering taanid taaniyot table taf takeaway takes talk talking tapkov task tavshin telling teshbot tetzayim tetzayin themselves three throughout tight time tisha tivarim today todays tradition travel truth turn type understanding unless use using vav veaf vlo vmayim vyish wash watch ways weeks werent wish wont works wrote yadav years yesh yeshivot yet yikansu yotet zamen zamenfeld zichron ziman zion zoh",
+ "words": 1856,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:c973edc1-865d-4486-a61d-9298c4d0cc85",
+ "title": "Unpacking Midrash Perashat Vayiqra Episode 2 - To Be Human",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction and the Korban in Parashat Vayikra",
+   "about": "Parashat Vayikra, Moshe, Jewish people, korban from cows or sheep"
+  },
+  {
+   "at": 47,
+   "title": "Why the Pasuk Uses Adam Instead of Ish",
+   "about": "Midrash on the word Adam, Adam HaRishon, one prohibition, making mistakes"
+  },
+  {
+   "at": 140,
+   "title": "Being Human and Learning from Mistakes",
+   "about": "Humanity, perfection, asking for forgiveness, improving"
+  },
+  {
+   "at": 186,
+   "title": "The Opening of the Ohel Moed",
+   "about": "Ohel Moed, doorway to forgiveness, repentance, Borei Olam"
+  }
+ ],
+ "unsupported": [
+  "brought",
+  "remains"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines two midrashim on the opening of Parashat Vayikra regarding a person who brings a korban. He discusses why the Torah uses the word Adam instead of Ish and connects it to the sin of Adam HaRishon. He also explains why the korban is brought to the opening of the Ohel Moed as a symbol that the door to forgiveness remains open.",
+ "subjects": [
+  "Parashat Vayikra",
+  "Korban",
+  "Adam HaRishon",
+  "The word Adam versus Ish",
+  "Ohel Moed",
+  "Forgiveness and repentance",
+  "Borei Olam",
+  "Making mistakes as humans"
+ ],
+ "questions": [
+  "Why does the Torah use the word Adam instead of Ish when discussing someone bringing a korban?",
+  "What does the sin of Adam HaRishon teach about human beings making mistakes?",
+  "Why is the korban brought to the opening of the Ohel Moed?",
+  "What can people do after making a mistake according to the Midrash?"
+ ],
+ "quality": "good",
+ "terms": "adam bring mistakes korban should fact midrash always lord pasuk day exposed harishon make ohel opening person doorway first forgiveness human humanity ish man mistake never new open sin sinned willing word animal asks baked beginning brings cake certainly closed continue entire hashem hope learn made moment moraen people perfect point prey prohibition second tell thank torah trying understand use uses wants without world writes admit ahead akriv amazing animals ask asking back ben borei bothered certain challenges class connect conversation cow created creation desire desires distractions door even everyone except fall falling following forward great guilt haadam hatoy highlight humanness ifnashem important improve improving instead jewish kemo kiddur lachato leaf leo leon lesson lide lomar loving making memory midrashim miken moed mored moshe moving negate next nisan nishmato nobody nobodys nonetheless obstacles olam opened opportunity parasha parashat pasukh petach pretty process put reason refer regine relationship remember remind reminiscent repentance sephed severed sheep shehidkhil specifically sponsored still successfully supposed symbolic symbolize tells term thats theres today together told tomorrow towel tree try turn type unable unpacking usually vayikra weeks yakriv yekheteh yerzeh youre",
+ "words": 744,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

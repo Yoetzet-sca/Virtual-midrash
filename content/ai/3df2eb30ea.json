@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:2d1423a1-9aa9-42b7-a9dc-190bc6b24265",
+ "title": "Unpacking Midrash Perashat Vayakhel Episode 4 - Morning Inspiration",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 23,
+   "title": "Daily Donations for the Mishkan",
+   "about": "Betzalel, Aholiav, morning donations"
+  },
+  {
+   "at": 63,
+   "title": "The Midrash on What Fell with the Man",
+   "about": "Rabbi Shemuel bar Nahmani, Rabbi Yonatan, gems"
+  },
+  {
+   "at": 154,
+   "title": "A Deeper Understanding of the Midrash",
+   "about": "symbolic meaning, divine providence, Borei Olam"
+  },
+  {
+   "at": 201,
+   "title": "Inspiration and the Drive to Give",
+   "about": "motivation, building the Mishkan, daily devotion"
+  }
+ ],
+ "unsupported": [
+  "brought",
+  "citing",
+  "witnessing",
+  "miracle",
+  "provided",
+  "renewed",
+  "awareness",
+  "motivating",
+  "continuously",
+  "deeper",
+  "understanding",
+  "drive"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Parashat Vayakhel regarding the donations brought every morning for the construction of the Mishkan. He examines the teaching of Rabbi Shemuel bar Nahmani citing Rabbi Yonatan that precious gems fell alongside the man each day. He explains that witnessing the daily miracle of the man provided renewed inspiration and awareness of divine providence, motivating the Jewish people to give continuously.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "Construction of the Mishkan",
+  "Betzalel and Aholiav",
+  "Daily donations for the Mishkan",
+  "The man (manna)",
+  "Rabbi Shemuel bar Nahmani",
+  "Rabbi Yonatan",
+  "Divine providence"
+ ],
+ "questions": [
+  "Why were donations for the Mishkan brought every morning?",
+  "What does the Midrash say fell from heaven along with the man?",
+  "How does Rabbi Tobias interpret the Midrash about precious stones falling daily?",
+  "What inspired the Jewish people to keep donating to the Mishkan?"
+ ],
+ "quality": "good",
+ "terms": "every morning midrash man day fell single donations falling theres precious stones baboket coming continue gems inspiration borei donating jewish olam part people sky trying abhi abraham aholayav amad bringing btzalel follows getting give ground happening hope idea jewels lead lives mishkan passion saw together torah understood woke 19th adad ahead along always amongst answers appointed architect architects asks assume bar bring build cant care case caused challenges charge class complaining construct construction conversation daily despite devotion didnt divine donated dont eat eddie erwin even eventually everyone ezra fact fall field food gima given giving god good great guiding house inspired interesting involved jewelry judaism keep lamervah leading learned leilui lesson light literally look matter may memory men money motivation nachmani necessarily nishmato obstacles opportunity pahashat parasha partner pashu pearls perek point powerful providence question read reason recognized seeing shedding shemuel should somebody son special sponsored start starting strange susan take taking tell tells thank theyre today took true unpacking vayakel wanted weeks wonderful yonatan",
+ "words": 758,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
