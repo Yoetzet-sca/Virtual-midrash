@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7ykC8f0pBRa9hX9SgW41jj",
+ "title": "Rabbi Joseph Dana – Berachot 25a | Weekday Gemara #374",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hand in a Bet Hakise and So'a on the Skin",
+   "about": "Rav Huna and Rav Hisda on Shema with so'a on skin or hand in bet hakise"
+  },
+  {
+   "at": 292,
+   "title": "A Bad Smell With a Source",
+   "about": "Rav Huna and Rav Hisda on four amot from the source or from where smell stops"
+  },
+  {
+   "at": 496,
+   "title": "Baraita on Different Types of So'a",
+   "about": "Baraita mentioning dogs, pigs, chickens, and domains of ten tefahim"
+  },
+  {
+   "at": 845,
+   "title": "Rava on Leather Tanning",
+   "about": "Rava explains when so'a smells bad enough to prohibit Shema"
+  },
+  {
+   "at": 1100,
+   "title": "Bad Smell With No Source",
+   "about": "Passing gas during Torah learning compared to Kiryat Shema"
+  },
+  {
+   "at": 1406,
+   "title": "So'a Moving By",
+   "about": "Abaye and Rava on Shema while so'a moves by and sara'at proof"
+  }
+ ],
+ "unsupported": [
+  "disputes",
+  "verses",
+  "asmotai",
+  "rule",
+  "must",
+  "types"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana examines Berachot 25a, analyzing disputes between Rav Huna and Rav Hisda on saying Shema when a person has so'a on his skin or his hand in a bet hakise. The discussion explores bad smells with a source, bad smells with no source such as passing gas, and whether a person may say Shema while so'a moves by. Rabbi Dana also reviews the verses Kol HaNeshama, Kol Asmotai, and the rule that your camp must be holy.",
+ "subjects": [
+  "Berachot 25a",
+  "Saying Shema with so'a on skin",
+  "Hand in a bet hakise",
+  "Rav Huna and Rav Hisda",
+  "Bad smell with a source",
+  "Passing gas during Torah learning and Shema",
+  "Tanning leather in so'a",
+  "So'a moving by",
+  "Abaye and Rava",
+  "Sara'at under a tree"
+ ],
+ "questions": [
+  "Can someone say Shema if his hand is in a bathroom?",
+  "How far must someone walk away from a bad smell that has a source before saying Shema?",
+  "Is a person allowed to continue learning Torah or saying Shema if someone passes gas?",
+  "What did Abaye learn from the halakhot of sara'at about so'a that moves by?",
+  "Why does Rava rule that a moving source of bad smell forbids saying Shema?"
+ ],
+ "quality": "good",
+ "terms": "shema smell dont youre bathroom walk theres allowed away thats rabbi went even problem saying guy learning rav torah around bad body hes whole four good long put still anymore different dog front learn leather tree words amot back holy moment passes people spot though camp cant gas laws look mouth next nose passing pure sarat sit source tefillah dirty hand huna kiryat praise saraat smells standing stops tameh therefore according alright amar behind belt cannot chisda come comes correct days doesnt domain done gives halakha head kol moving never number pass place potty prayer shirt side sleep suat theyre times together top turn used whatever whats youll adam asur bed bucket clear continue day exactly floor gemara god guess guys haneshama hashem hear higher horse ill level low min neshama night nother nowadays permissible person point second seeing seemingly shifts should sleeping soah somebody stop stopping truck walking wear world worse wow 6am abaye abayee allow area ashi aspects beautiful bebetakise became becomes behani besaro bottom breathe brown charlie chistah class color coming continues control deen definitely dependent disagrees dump dwelling else enough eyesight far finished garbage gathered give haim happened high hour human kaneged kavua learns left living lower make man mat mats mishnah need needs nice normal ones opposite oved part port porta proclaim rabbis rashi reach reaching reason regular saw skin sometimes stands stick stopped story support sure sustained take taking talking tamay tannery tanning tehalilya tells ten time toilet told transfer transferred transfers trash treating understand velazhin walks wants wearing word wouldnt yeshiva 7th abbas acham aharonim air aleph always amad amen amoth amulauf amur anayi ancient angling another answers arashim arba artenas ashir ask asked ava avenue baamot baelav barayta baruch bchalalah beeven benches besides better bible big biibud bizman bones boys braita breath brings brooklyn brushed buy cafe calling cantors cappuccino capricorn care case chair chairs chara chen chickens clean coffee combination commentaries commentated connect conscious consciously continuation covering cup darkan david deduce dehim deoraita depends desire dictive didnt difference dip distracted dorm dots dwells eat eating eight either email end ending energy equal equate everybody everyone everythings example examples excuses falls famous feet filled finger firemen first fisharayah fista fits fitting five flavor following forth friend gaat ganu garse gets gisda giving goes gone grade great haikar hains haka halacha haminu haniganu haorot happens hazir hazirim hey hilketa hilul hisna homeless hours house humrah ice ikar impure impurifies instead intended invalid invalidate issue item items itmar kabuah kafer kalatamotai keep kefilah kelavim kelyat kiddushah kiliyachima kiriach knowingly kriya kuln kviut lack lady lav law lean learned learnings lenient leolam leprosy letokhan lighter line lines loosely lose ltitan luckily maah machmir mahmir mahu mar marhikar marik mark math matnita matter meaning men middle midrash might minute miss momentarily morning moved munahat myself nah nahat nasty navas needed nefesh neshema neshima ohel ohil opinion order orot others outside owe park particular parties parts passage pasuk pause pauses peace peh permitted phrasing picture piece pieces pig pigs pizza places plan possibilities potentially prevalent probably prohibited prohibition pun puts quaking question rabah rabat radhunah rafuna ram rashis rather rava ravaz ravuna read rebunam reed regard rehra reich relaxing relevance respect river rock room sadaat sainat salah sandwich sarah seeming seems set seven sheet shenatan shes sheshat shiva shout shul shyesh sign situation six small soa sold someone son soul sounds specific specifically stationed stock stone street stuff supports supposed tafakim tajon takes talks tame tan teacher technical tefilah telling term terms test thank third thousand thrown tosafor tosfat transference translate tumah turned turning tzua unbearable understands using vaafal vachotam vaita valok veamen vechen vekore wait walked water whose wind woke work working writes wrong yadav yado yadomu yemara yosef zach",
+ "words": 4091,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1MgIdBYqwzk0LoFzlH7Nvz",
+ "title": "Rabbi Moshe Tobal – Sukkot | Weekly Parasha",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Tur on Sukkot in Nisan versus Fall",
+   "about": "Tur's question about the season, sunrooms, doing the misva leShem Shamayim"
+  },
+  {
+   "at": 53,
+   "title": "Ramchal on the Reality of Holidays",
+   "about": "Derech Hashem, holidays not being just a zecher, inspiration of Pesah, Purim, Hanukkah, and Sukkot"
+  },
+  {
+   "at": 116,
+   "title": "The Vilna Gaon on the Egel and Yom Kippur",
+   "about": "Losing the anane hakabod after the egel, Moshe on Yom Kippur, forgiveness"
+  },
+  {
+   "at": 224,
+   "title": "Collecting for the Mishkan and Sukkot",
+   "about": "Four days collecting gold and silver, Mishkan work, anane hakabod coming back"
+  },
+  {
+   "at": 273,
+   "title": "Hashem Dwelling in Each Jew",
+   "about": "Power of teshuba, veshafanti betokham, personal mishkan, sukkah"
+  }
+ ],
+ "unsupported": [
+  "kept",
+  "instead",
+  "klal",
+  "materials",
+  "worked",
+  "hakabod",
+  "highlights",
+  "versus",
+  "reality"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses why Sukkot is kept now instead of Nisan, presenting explanations from the Tur, the Ramchal, and the Vilna Gaon. He explains that after Klal Yisrael did teshuba on Yom Kippur for the egel, they collected materials and worked on the Mishkan, and the anane hakabod came back. He highlights how through teshuba, Hashem comes to dwell inside every Jew.",
+ "subjects": [
+  "Tur on Sukkot",
+  "the Ramchal in Derech Hashem",
+  "the Vilna Gaon",
+  "Anane Hakabod",
+  "Mishkan",
+  "Teshuba for the egel",
+  "Yom Kippur and forgiveness",
+  "Ve'asu li mikdash veshafanti betokham"
+ ],
+ "questions": [
+  "Why is Sukkot observed in the fall instead of in Nisan?",
+  "How does the Ramchal describe the power and reality of Jewish holidays?",
+  "What explanation does the Vilna Gaon provide regarding the anane hakabod?",
+  "How does the work on the Mishkan connect Yom Kippur to Sukkot?",
+  "What is the lesson of Hashem dwelling betokham instead of betokho?"
+ ],
+ "quality": "good",
+ "terms": "thats hashem kippur mishkan yom back every teshuvah make came day inspiration started holidays real single sukkot theres today torah zecher ananakavot betocham collecting holiday house makes people shem spoke went whatever able aminah beginning betochot building come coming days dechah doesnt dwell egel ekevod first hanan happened jew klai level luchot power presidents question sense shekinah shemayim should showing spring sukkah sunroom teach told tonight tour use amongst anana announce another answers anyone asks avis ayad become big body broke built busy certain chariot cherut closer connected copper deh derech different event ever explains fall famous forever forgiveness four galan give giving gold goyim grandmother hamechilat hamu hanukkah hasavat hegel himself however hugs inside israel itself jews kevot kivvarecha lashem leave left lesson made matan means mechilach menon merkava meshkan mishachati mitzrayim muta nevoah nice nigla nisan nistar nothing ones original ourselves outside person pesach philanagan planted proper properly protection purim rabbis ramchal reason rectifies regular remember salach school screens selichah shade shaniyot shavar shema shfaah show silver sitting spam supposed tap thanksgiving therefore time types tzirah ukot used uses vasuri vshachati wont world writes yeshua yimoveh yisrael youre yourself zarech zikaron zochet",
+ "words": 898,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1uEVnlqh7OxMUo0vymwT2K",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 16 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Individual Vidui and National Confession",
+   "about": "Vidui, confession of sins, Kippur, national confession"
+  },
+  {
+   "at": 68,
+   "title": "Galut, Repentance, and Redemption",
+   "about": "Galut, exile, returning to the land, repentance"
+  },
+  {
+   "at": 167,
+   "title": "Eliyahu and Hashem Hu HaElokim",
+   "about": "Eliyahu, Nebi'e HaBa'al, fire from heaven, Hashem Hu HaElohim"
+  }
+ ],
+ "unsupported": [
+  "recited",
+  "relates",
+  "background",
+  "habaal",
+  "emphasizes",
+  "realizing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the national confession recited in Selichot and how it relates to Galut and redemption. He explains the background of saying Hashem Hu HaElokim from the test arranged by Eliyahu against the Nebi'e HaBa'al. He also emphasizes that acknowledging Hashem as king means realizing He is in charge and listening to Him.",
+ "subjects": [
+  "Selichot",
+  "Vidui",
+  "National confession",
+  "Galut and redemption",
+  "Eliyahu",
+  "Nebi'e HaBa'al",
+  "Abodah Zarah",
+  "Hashem Hu HaElokim",
+  "Hashem Melekh"
+ ],
+ "questions": [
+  "What is the difference between the personal Vidui and the national confession in Selichot?",
+  "What does the national confession express about the cause of Galut?",
+  "What was the test that Eliyahu arranged against the Nebi'e HaBa'al?",
+  "What did the people say when fire came down from heaven for Eliyahu?",
+  "What does a person express by saying Hashem Hu HaElokim?"
+ ],
+ "quality": "good",
+ "terms": "hashem god thats kei nation confession fire sins therefore true goes saying continue day done eliyahu sacrifice vav yud baal bring charge comes elohim format gods good hualukim idea israel melech merit national offer ourselves pasuk people person redemption spoke test theyre times vidui weve zarah able acknowledgement acknowledging alech aleph alphabet amen amidah amudah ana arranges asked asks avodah back backdrop beezat behavior bet call caused challenged changed chatea come coming communities concept confessed conviction couple deep destroyed destruction devours effectively else end energy ensure essential essentially events exactly exclusion exiled eyes families foreigners front full galut goh guilty happened happens hazan heaven heavens hes hope hopefully hoping huelukim huge hypothetically improving independent individual individuals interesting internal keep king kippur land large lefanecha leolem light listen longer loyal make meaning meant mercy mind morning moving multiple need neither nevie nevieh new next nua obedient obviously opposed others part pashanu power pray prayer prays process properly put real recent recognition referring renouncing repeat repent repetition return seeing selichot sends sense should silent silly since sinned society speaking statement statements talk thank tissue try unfold vague veaid vinu whichever within words work working world worship worshipping yesterday yet yield yimloch yisrael",
+ "words": 712,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

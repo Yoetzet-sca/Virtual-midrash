@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:d78jm6h9w",
+ "title": "שבת מלכתא · פרק א-2",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 19,
+   "title": "The belief that the world existed before",
+   "about": "Aristotle, kadmon, Greeks as darkness, creation from nothing"
+  },
+  {
+   "at": 112,
+   "title": "The shadow mashal and Malki-Tsedek",
+   "about": "shadow mashal, Sefer HaAkedah, Malki-Tsedek, Koneh Shamayim"
+  },
+  {
+   "at": 271,
+   "title": "Avraham Avinu and changing nature",
+   "about": "prayer, Avraham Avinu above the stars, hidush gamur"
+  },
+  {
+   "at": 367,
+   "title": "Why Hashem stopped on Shabbat",
+   "about": "rest on Shabbat, stopping creation, Hashem's will"
+  },
+  {
+   "at": 465,
+   "title": "Shabbat as the root of emunah",
+   "about": "foundation of emunah, yesh me'ayin, prayer, Hashem's control"
+  }
+ ],
+ "unsupported": [
+  "denies",
+  "shown",
+  "bene"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the belief of Aristotle and the Greeks that the world was old and existed before, explaining why this denies that Hashem created everything from nothing. He explains how Avraham Avinu was shown that Hashem can change nature, and how resting on Shabbat shows that Hashem made the world by His will. He explains that Shabbat is the foundation of emunah and prayer for Bene Yisrael.",
+ "subjects": [
+  "Aristotle and the Greeks",
+  "Belief that the world is kadmon",
+  "Creation yesh me'ayin",
+  "Mashal of the shadow",
+  "Sefer HaAkedah",
+  "Malki-Tsedek and Avraham Avinu",
+  "Prayer and changing nature",
+  "Shabbat as the foundation of emunah"
+ ],
+ "questions": [
+  "What did Aristotle and the Greek thinkers believe about the creation of the world?",
+  "Why did Greek thinkers believe that prayer could not change anything?",
+  "What did Hashem show Avraham Avinu when taking him above the stars?",
+  "How does Hashem stopping creation on Shabbat show that the world was made from nothing?",
+  "Why is Shabbat considered the foundation of emunah for Bene Yisrael?"
+ ],
+ "quality": "good",
+ "terms": "hashem world change shabbat existed nothing created creation believe mistake stop came explains made stopped called avinu back believed didnt hashems shadow speak thats therefore whats able based cant comes concept explain fact moment old philosophers rabbi rest showed showing theyre abraham almost always aristotle avraham belief biggest chidush darkness day find foundation greeks haolam koneh long means mess midrash must next part people pieces prayer proof reality rooted sefer show stops table theres thought time told took understand wood wouldnt youre abyss according ago although amazing aristotles ashit baashir barakh beautiful beforehand believes believing beracha bnei boreh brand call cannot cause certain charity chatham chazal child chiyuvih come coming continues continuing controlled controls course create creates creator deniers discussing emunah enough exist existence exists face far first floor follows foolish galaxies gamut give gives god goes guy haakadah hakeda hasibah hes huyid ill imagine imunah inyan israel kadmo kadmon kawach keeping kefirah kephira knowing lechol left lives maasebet malchit mashal may meayin mechudash melech mentioned message met nations natural nature never new normal others owned owner penit person praying predestined promised rabbis rather real reason remember rested result roll savru sedek seventh sevet shalem shamayim shefa shefar shema shepherd shows sitting sofer someone standing stars started stopping tawas tehom tell thank torah true tzadakah vales varetz vchoshich velo wants waste weve whole wonderful wont word yassirat yemet yesh yeshmael yesod yim yitzhira yotzer",
+ "words": 1237,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

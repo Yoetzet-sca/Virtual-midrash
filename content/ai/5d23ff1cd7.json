@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2339124812",
+ "title": "Saying a Berakhah When Seeing a King or  President",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Berakhot on Jewish and Non-Jewish Kings",
+   "about": "Gemara Berachot, Shehalak and Shenatan, Kol Yaakov"
+  },
+  {
+   "at": 129,
+   "title": "Shehalak Versus Shenatan",
+   "about": "Bet Yosef, Rabbi David Abudarham, divine connection"
+  },
+  {
+   "at": 302,
+   "title": "Rav Sheshat and the Sadducee",
+   "about": "Rav Sheshat, seeing the king, Eliyahu Hanavi"
+  },
+  {
+   "at": 474,
+   "title": "Seeing a King Indirectly",
+   "about": "Birke Yosef, Rabbi Abraham Yitzhaki, Kaf HaHayim"
+  },
+  {
+   "at": 590,
+   "title": "Life and Death Authority: Radvaz and Shevet HaLevi",
+   "about": "Radvaz, ministers, pardons, Shevet HaLevi"
+  },
+  {
+   "at": 760,
+   "title": "Presidents, Elections, and Royal Garb",
+   "about": "Rav Sternbuch, Hakham Ovadia Yosef, democratic election"
+  },
+  {
+   "at": 936,
+   "title": "Seeing a Queen",
+   "about": "Queen of England, looking at women, Kol Yaakov Sidur"
+  }
+ ],
+ "unsupported": [
+  "criteria",
+  "elections",
+  "versus",
+  "indirectly"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the berakhot said upon seeing a Jewish king or a non-Jewish king based on the Gemara in Berachot. He explores how poskim address whether these blessings apply to a president of the United States or an English queen. He examines criteria such as life and death authority, democratic elections, pardons, and royal garb.",
+ "subjects": [
+  "Berachot 58a",
+  "Rabbi Yosef Karo in Bet Yosef",
+  "Story of Rav Sheshat",
+  "The Hida in Birke Yosef",
+  "Kaf HaHayim",
+  "Radvaz",
+  "Shevet HaLevi",
+  "Hakham Ovadia Yosef in Yehaveh Daat",
+  "Kol Yaakov Sidur"
+ ],
+ "questions": [
+  "What berakha is said when seeing a Jewish king versus a non-Jewish king?",
+  "Can a person say a berakha on a king without seeing him directly?",
+  "Does a democratically elected president have the halakhic status of a king?",
+  "What do poskim say about making a berakha upon seeing a queen?"
+ ],
+ "quality": "good",
+ "terms": "king thats make president jewish rabbi rav gemara baruch berachah honor regards seeing beracha kings non yosef ability others question youre even minister shehalak states another conversation dont hakadosh life shishat words berachot death first jews people queen sheshat should speak united upon whole writes berakha cant doesnt maran opposed person presidents resh respect situation theres whether world yisrael able abraham appropriate back david didnt difference foremost garb give giving hamashiach instead making melech poskim royal sadducee went without yaakov abu argues beit certain channel contrast decisions democratically dependent determine dharam elected explains fact fear gave god goes hachida halevi hes ill impeached interestingly kabod kol least legion look made mention mikvodo mind monarchy pardon past quotes radvaz reality result saying second shevet sidur significant siman sorts speaking talk talking youll abilities air although among amongst authority berkei blessing blind boat britain buckingham came care ceremony coming community considered control days debate description determined distinction distinguish divided egypt eliyahu eyes favor force four game gazing gimal good great halak hanavi haolam head himself house imagine individual inherited interesting issue kafdalid karo katan law living makheh man matter matters mentioned moment musa myself natan nations need old omer palace passing per pomp power present purposes questions rabbis radvas reason saif saw sense separate separated sheelotu shenatan shouldnt siduki similar story take teaches tells term teshubah though time today told troops turned turns ultimately umot understanding understands veto wearing white whos yitzchaki yitzhak 16th abedin according adam add additional adjudicate adonai afterwards age aharonim aleph allowance almost alnat alternatively always amen answer apply appreciating approach appropriately ara arent argue argument aruch ask atashem avadiyah avraham aware away basav bashi basketball begins behaving beheld believe ben berachav beraitah berakhah berakhot best bet better beyond blessed book breakfast broaden broader cadors carved cases century chacham chalak chariot checking child chiseled circumstance circumstances clearly close cold come comes command compared concludes connected considerable contemporary context conversations country course court courts covered creatures crown dafnu dalit danger day deal dealing decision decree deduce definition demands derive describe describes determinations determining differences dignitary dignity dinky disagree discuss disfavor dismiss dispute disqualify distinctions dividing divine done earlier easily eating effect egyptian either elcha emerge end england english enough entirely envisions eshkol essence every everybody everyone exact example excuse explained extent family feel feeling feels fire flow forget forth forward found front full fun fundamentally funnel generally gets gives glory gods government grandeur grant granted granting greatness haam haayim hahamvad haka halakha haleka hand happenstance haroeh hayat hayim helik hold honorable hope however humble identical inappropriate indeed inherit intents interested interpretation israel journey judge kabot kach kafahayim kafdalet kafdalib kafhet keri key kivyachol knew knowledge kulei lahalacha lamette land large lashon last leads leave lehavdil levi lireav lireyat literal literally lives looking lut maelstrom maintain malchei malchut mamad masech massecheh matanah meaning members mentions merit mhet might minds misunderstood monarch morning name names narrow necessary never none nothing nunhetamudalph obviously ochanan ohanan okenem olam ones open opens opinion page par paragraph parasha pardoning part pass pasuk physical pipeline porch post powers precede presence presents prism progresses prohibited prohibition proper put quickly quiet quite quoted quoting rabbenu rad rashi rather reading real realities realize realized rebi recently referring regardless remembers responsibility return rishonim robe sadibav sagan scaled scepter sefer sent sentencing separating several sheh shehach shehnatan shemu shemuel show shulchan significantly signing silent simple simply sitting sivan sky small sofer speedily spin stage statement stay sternbach sternbuch still straight strength strong summers supposed systems takes talmud tell terachot terms teshubot theyre thinking third throne thunderstorms todays together top topic torah touching town traditional tried true truth tumult turn tushivot type ufsi understand unless use vadya val vaz vazner veamen veodam visit visiting voice ways week weeks weighed whats whereas willing wind wisdom wish woman women word worldly wouldnt wrote year years yehavidah yesterday yireav yodah yosefs younger zayif zehut ziman zimra",
+ "words": 3243,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

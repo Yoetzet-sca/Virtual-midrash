@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:v6eygmhjv",
+ "title": "VID-20261118-WA0001",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rewards of Kibbud Ab VaEm",
+   "about": "Rabbenu Bahya in Kad HaKemah, success, and long life"
+  },
+  {
+   "at": 99,
+   "title": "Practical Duties for Honoring Parents",
+   "about": "Feeding, clothing, shopping, and medical care for parents"
+  },
+  {
+   "at": 153,
+   "title": "Miryam and the Multiplication of Time",
+   "about": "Miryam waiting for Moshe Rabbenu and reward from Hashem"
+  }
+ ],
+ "unsupported": [
+  "misva",
+  "kibbud",
+  "vaem",
+  "blessings",
+  "long",
+  "life",
+  "associated",
+  "outlines",
+  "responsibilities",
+  "involved",
+  "caring",
+  "parents",
+  "feeding",
+  "clothing",
+  "attending",
+  "medical",
+  "drawing",
+  "example",
+  "time",
+  "dedicated",
+  "richly",
+  "rewarded",
+  "rewards",
+  "duties",
+  "honoring",
+  "multiplication"
+ ],
+ "claims": [
+  "\"Rabbi Bassoul discusses the misva of Kibbud Ab VaEm and the blessings of success and long life associated with it.\": Rabbi Bassoul is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Bassoul discusses the misva of Kibbud Ab VaEm and the blessings of success and long life associated with it. He outlines practical responsibilities involved in caring for parents, including feeding, clothing, shopping, and attending to their medical needs. Drawing on the example of Miryam waiting for Moshe Rabbenu, he explains that time dedicated to parents is richly rewarded by Hashem.",
+ "subjects": [
+  "Kibbud Ab VaEm",
+  "Rabbenu Bahya",
+  "Kad HaKemah",
+  "Arikhut Yamim",
+  "Miryam",
+  "Moshe Rabbenu",
+  "Masekhet Sota"
+ ],
+ "questions": [
+  "What rewards are promised for fulfilling the misva of honoring parents?",
+  "What practical obligations are involved in caring for one's parents?",
+  "How does Hashem repay a person for the time they spend assisting their parents?"
+ ],
+ "quality": "poor",
+ "terms": "hashem need care take according brings closer day doctor gemara health make maryam mentioned moshe rabbeinu shopping should sick sure theyre value waited",
+ "words": 437,
+ "language": "ru",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:3zmfd9f6m",
+ "title": "VID-20261117-WA0005",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reward for Misvot and Kibbud Ab",
+   "about": "reward for misvot Kibbud Ab"
+  },
+  {
+   "at": 52,
+   "title": "Esab and the Honor Shown to Yishak",
+   "about": "Esab Yishak berakhot kavod"
+  },
+  {
+   "at": 100,
+   "title": "The Merit of Esab and Amalek",
+   "about": "Esab zehut Amalek"
+  },
+  {
+   "at": 148,
+   "title": "Fulfilling the Misva to Counter Amalek",
+   "about": "misva performance zehut Amalek"
+  }
+ ],
+ "unsupported": [
+  "misva",
+  "reward",
+  "granted",
+  "fulfillment",
+  "misvot",
+  "merit",
+  "acquired",
+  "esab",
+  "honoring",
+  "yishak",
+  "relationship",
+  "amalek",
+  "honor",
+  "shown",
+  "fulfilling",
+  "counter"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul addresses the misva of Kibbud Ab and how reward is granted for the fulfillment of misvot. He examines the merit acquired by Esab through honoring Yishak and discusses its relationship to Amalek.",
+ "subjects": [
+  "Kibbud Ab",
+  "Esab",
+  "Yishak",
+  "Hashem",
+  "Amalek",
+  "Berakhot"
+ ],
+ "questions": [
+  "How does Hashem reward the fulfillment of misvot?",
+  "What merit did Esab acquire through honoring Yishak?",
+  "How does the merit of Kibbud Ab relate to Amalek?"
+ ],
+ "quality": "poor",
+ "terms": "אומר anizhak blessing gave kavod הקב",
+ "words": 300,
+ "language": "ar",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

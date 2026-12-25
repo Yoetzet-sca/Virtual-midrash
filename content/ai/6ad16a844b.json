@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:32rXFBXY4FVE4QGuPLSyZ8",
+ "title": "Rabbi Ike Hanon – Pesahim 62b-63a, Which Intention Counts First? | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mulim and Arelim in the B'aita",
+   "about": "Mishnah order mulim arelim Rava"
+  },
+  {
+   "at": 47,
+   "title": "Tifos Leshon Rishon and Half and Half",
+   "about": "Rabbi Meir Reb Yoseh ola shelamim"
+  },
+  {
+   "at": 426,
+   "title": "Rava's Proof from Pigul of Time and Place",
+   "about": "pigul makom zeman Rabbi Yehuda"
+  },
+  {
+   "at": 864,
+   "title": "Abaye's Rebuttal on the Nature of Shechita",
+   "about": "shechita at the end simanim Abaye"
+  },
+  {
+   "at": 1246,
+   "title": "Rava's View on Shechita and Mixed Intentions",
+   "about": "Aharim end of shechita mulim arelim"
+  }
+ ],
+ "unsupported": [
+  "involving",
+  "rebuttal",
+  "nature"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon goes through a machloket between Rava and Abaye about what Rabbi Meir holds when someone says half and half from the outset. He looks at proofs involving an ola, a shelamim, and pigul with thoughts of the wrong time and place. He also brings the question of whether shechita is only at the end to explain intentions of mulim and arelim for a korban.",
+ "subjects": [
+  "Tifos leshon rishon",
+  "Machloket between Rabbi Meir and Reb Yoseh",
+  "Saying half and half from the outset",
+  "Designating an animal as an ola or shelamim",
+  "Proofs between Rava and Abaye",
+  "Pigul thoughts of time and place",
+  "Rabbi Yehuda and the Rabbanan on pigul",
+  "Whether shechita is only at the end",
+  "Simanim of the kane and veshet",
+  "Intentions of mulim and arelim"
+ ],
+ "questions": [
+  "Does Rabbi Meir hold that we only take the first thing when someone says half and half from the outset?",
+  "What happens if someone designates an animal as both an ola and a shelamim?",
+  "Can a korban become pigul if one also has an improper thought about the place?",
+  "Is shechita considered to take effect only at the end or from beginning to end?",
+  "Why does having the intention of arelim before mulim make a korban pasul according to Rava?"
+ ],
+ "quality": "good",
+ "terms": "first thats pigul half thought take case hes time saying rabbi theres chetzi end meir second hold youre even still arelim back cant machloket mulim ola thinking effect holds question shechita takes wrong animal beginning meaning abaye eat guy kosher different korban make outset person proof rava shekita cut fit gets last opinion pasul place another bring didnt doesnt enough kurban mind money mum must new order ravah thoughts trying allowed dont exchange good kazai kazaits long makes middle premeditated rashi ravaz rebim therefore try whats according aharim argues asked avah avodot based became become burning buy called care catch day designated eir else entirety factor goat haile instant kasher kazait keep lie live matter milliseconds mishnah multiple plug psul rabbanan rabbis reason rebbe rebimiir shlamim simanim since supposed sure tifos whole yehuda yerushalayim abayeh against along always answer approach arguing avarava bad bet beudah bimiir bimir bottom bringing came change changed come comes depends detector dibi dibibudah elim figure follow full gemara give gives hang horrible idea ignore intended itll ive kiddushat kidushat leshon lord lshechita lshon machshava made makom marriage meha mitzvah mixed move need next opinions outside psalm purpose put quoted reb redeem seems seen senior separate shofei should show somewhere start theyre three top trachea true trust uda understand unless unsure use wanted whoever within word world yeshna yesterday yishon yudah aarilim abaya abayah abayas abayezs abhimmi abiyah achim add adelim adem adi ahirim airelim alelim ali allow alma almost already alyam amad amount anymore anyway applied applies approaches areliyim arg argue art assume avivair avoda avodah baamum background bainan baita banan bar believe believes besof better big bimei bimeir bimiyas bite bnai bomb brought bshyman burned byudah call calling cannot category chal chatzera check chishev coming concepts concerned concludes considered convinced corbanot count counts cutting dad davai david deem deemed deit develop dichal die diikdim dilala dim disagree dvarim eaten eating echad eirs ended english enters esha esophagus eventually every everyone exactly example exclusive explaining explains explanation explicitly express fact fascinating feel finish finishes fires firing following follows food footnote forth fos funny gabe game garbage garden gazite getting given goes guys halves hamatir hamikdash hamudbet hamura hanging happen happens harchaah harina hatzi hay hayle hazevach hecha hey hilka hilkach hmm hola home house ill important improper incision inside instantaneous instead intent interesting introduces irov ishon isnt job junior kane kapaligribi karet karev kasavre kassav kavana kavanah kazayids kazites kedushat keribi keva khabura kihuna kill knife kohen korbanot korvan korvanot kuala kula laarelim lahayle larelim lashon leabaye leaning learn leekol leet lehma lema lemahar life limitation limited line look lshoshan lungs mach machlok machlokets machluch machshavot machshev magin mahfud mahshavot makhlok makshaba man mara mashava mashavot matir matunot means meashochet meat meirs mentioned mepaglin miklal millisecond mission mix moon moulin mtehila muleim mulin muliyim murah muse name nasser naturally nava neutral night nishon odah omar opt otveh page paka part pashtah pasur pchutz people permitted pet picks pipe point possible post potentially preceded problem process proofs psachim psal psalim psula putting quarterback quickly quote quoting qurban rabbanaan rabi ramification ravads ravahs read rebi rebibhuda rebibhudas rebimir redeeming referring regarding responded rishon room rshon rule saleh savar scroll seconds sell seman sentence service set shabah shachita shahul shakita shem shlame shlamin shnei shows sides significant siman slaughter small somebody somehow someway son soon sorry sounds spreads starts step stronger students substitute suga supper sutton svidaleh tafas tah takeaways taking tangent teaches tell thank thinks though throughout toh tomorrow torah towards tradition tried trip turning type udah ulin understander uphold upping vadzof variable veamar veanan vebe velo verbalize verbalizes veshet vgmar vhecha video votvei vzevach wallah walls wasnt waste week whereas whether whos windpipe works writes writing yargmarah year yesh yoseh yossam zeman zetim zimad",
+ "words": 3976,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

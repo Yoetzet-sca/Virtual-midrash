@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:dg7q3eej7",
+ "title": "VID-20261116-WA0002",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Respect and Fear of Father and Mother",
+   "about": "father, mother, respect, fear, Torah"
+  },
+  {
+   "at": 96,
+   "title": "Abraham Abinu and Terah in Perashat Noah",
+   "about": "Abraham Abinu, Terah, Haran, Rashi"
+  },
+  {
+   "at": 143,
+   "title": "Jacob Listening to His Parents",
+   "about": "Yishaq Abinu, Jacob, Haran, wife, reward"
+  }
+ ],
+ "unsupported": [
+  "speaks",
+  "place"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul speaks about respect and fear of parents in the Torah. He discusses why the Torah mentions the father first in one place and the mother first in another. He also explains proofs from Perashat Noah with Abraham Abinu and Terah, as well as Jacob listening to his parents.",
+ "subjects": [
+  "Kibbud Ab",
+  "Fear of parents",
+  "Perashat Noah",
+  "Abraham Abinu",
+  "Terah",
+  "Rashi",
+  "Yishaq Abinu",
+  "Jacob"
+ ],
+ "questions": [
+  "Why does the Torah mention the father first regarding respect but the mother first regarding fear?",
+  "Why does the Torah state that Terah died in Haran before Abraham Abinu left?",
+  "How did Jacob show respect to both parents when sent to Haran to find a wife?"
+ ],
+ "quality": "good",
+ "terms": "torah abraham father first mother good left look years ami big bod chavos jacob parents saying since telling thats time usually went wife abbaem abbotenu abino abinu able adi aem aemwoy always amen amin another around avikavet avvahem away baby behind biharan birakha boy broatsets buddha case church close comes count crowd darwin day dbiya difference din diner doesnt done dont dua eesh eid even everyone fathers fear fearing feed feeling foyedakis girl giving glima gone gumbh haq haran harang hear immu iraq ishiyamem jacobs jadish juti kabbed kabit katub kedoshim khalid khlip kibbut kibbutah kibudah kid kiddo kiyem knows large leaving life listen literally live long make man mecha mentioned mezbah noah oeskelhan old part passed perashat person phone pirashat proof prove pursuits put qibbutz raka ran rashid read refzim respect reward rights set shabbat shit show showing sorry specifically spoils still success supposed taa tahmahara talking tanyar tehrah tell therefore theres though tree und veyahudem vmecha whole yaduy yam yamu yesterday youre",
+ "words": 511,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

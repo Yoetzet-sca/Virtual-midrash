@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:gzam9vwsm",
+ "title": "Yehoshua: The Conquest of Jericho and the Falling Walls",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Perek Vav and the Siege of Yericho",
+   "about": "Yericho shut tight, warriors of Yericho, Hashem promising victory"
+  },
+  {
+   "at": 95,
+   "title": "The Commandment to Encircle Yericho",
+   "about": "Seven kohanim, shofarot, the Aron, circling for seven days"
+  },
+  {
+   "at": 284,
+   "title": "The Miracle of the Sinking Walls",
+   "about": "Walls sinking into the ground, square dimensions, Rahab's house"
+  },
+  {
+   "at": 430,
+   "title": "Marching in Silence around the City",
+   "about": "Command not to make a sound, Ralbag and Keli Yakar on silence"
+  },
+  {
+   "at": 635,
+   "title": "The Shouting, the Cherem, and the Spoils",
+   "about": "Shouting on the seventh day, cherem to Hashem, gold and silver"
+  },
+  {
+   "at": 943,
+   "title": "Rescuing Rahab and Her Family",
+   "about": "Fulfilling the oath to Rahab, the spies, Rahab marrying Yehoshua"
+  },
+  {
+   "at": 1207,
+   "title": "Yehoshua's Curse Against Rebuilding Yericho",
+   "about": "Curse on rebuilding, fulfillment by Hiel, reasons for permanent destruction"
+  }
+ ],
+ "unsupported": [
+  "detailing",
+  "bene",
+  "placed",
+  "upon",
+  "rescue",
+  "pronounced",
+  "siege",
+  "silence",
+  "shouting",
+  "spoils",
+  "rescuing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi begins Perek Vav of Sefer Yehoshua, detailing the encirclement of Yericho by Bene Israel and the sounding of the shofarot. He discusses the miraculous sinking of the city walls into the ground, the cherem placed upon the city, and the rescue of Rahab and her family. The class also examines the reasons why Yericho was made a cherem and the curse pronounced by Yehoshua upon anyone who rebuilds it.",
+ "subjects": [
+  "Sefer Yehoshua",
+  "Conquest of Yericho",
+  "Shofarot and the Aron",
+  "Sinking of the walls of Yericho",
+  "Saving Rahab and her family",
+  "Cherem on Yericho",
+  "The Ralbag",
+  "Curse against rebuilding Yericho"
+ ],
+ "questions": [
+  "Why did Bene Israel circle Yericho and blow the shofarot for seven days?",
+  "How did the walls of Yericho fall when the people shouted?",
+  "Why was Rahab spared from the destruction of Yericho?",
+  "Why was an absolute cherem placed on all the property in Yericho?",
+  "What curse did Yehoshua place on anyone who would rebuild Yericho?"
+ ],
+ "quality": "good",
+ "terms": "city people hashem shofar around wall went seven yeshua time explain day ground scream speak war yericho dont gemara made seventh should therefore bnai first save theres aaron blowing front kohanim rabbis reason aron interesting israel rahab allowed anyone called come concept destroyed didnt die different even gave goes good heard lord make never obviously quiet son swear times warriors yerichov blow bnei bring closed commanded ever exactly family given happened house however last life man married miracle person remain remember seems six spies started sunk surround take tells thats touch whats yehoshua yerushalmi back begins behind burn came cant chasid cherim coming considered continues cursed days died explained fall forever head hid kodesh learn lived must navi night noise oldest others sent shabbat theyre though totally walls wasnt whole woman yisrael youll able act adonai aleph alive already always bad bag based blew blown built business calls camp carried carry chiel clear conquered donation earlier end entire everybody exist explains explanations famous fell foolish give gold hecheia land live machloket malachi means melachim melt mentioned metals middle might morning nations nearim nothing ones perek promised put rachav rebuild rebuilds rely remembered remnants rest saved seam sees shofarites show silver somewhat soon spot still stop strong stuff supposed sure swallowed tell three told total tuesday use vav walk walked walking werent whatever whoever wont work wouldnt yahushua year young youngest aam achav acted adam add against ahab ameloks amen amongst amor andy anshei armored army atok attacked beautiful become began begin believed benefited besides bikurim booed booty bottom bowl breaking build call cardinal careful cause certain charm chatsi chayuv cherem chesed children chose circle class comes command commandment completely compromise conquer contact continue continued copper couldnt course cousin crumble curse dan danger daughter david destroy difference difficult disappear discussed discussion distance doesnt done donkeys drowning early earth echat effect eli else enter entered eretz every face familys fight find finished finishes fool forwarded fruits gad gates girl greatness guess guy hakafa hakafot hakarat happy harimah hariol hatzlachah hazona heaven hecheyah herem hes heshua high himself holy home honor hoshua icon inside integrated interested involved inyan iron israels ive jewish job kaashen keep keeps kids kifet kill killed kings kinnatan knew koanim koranians lachemet laha large later leave less liable lines locked long loud machanei mahasef makhloke making malakhim manashe march marry marrying masking matzliach meaning mebuah megillah mepharshim midrash minute miracles monday money mouth moved moving nabi name named near necessarily necessary nechshal next nice nishbatem normal oclock old ons opens opinion opinions opposed order originally otsar otzar outside paam part pasuk pedakim pedeck peep perakim peraqim perg perhaps physician pocket point priests promise question quite quran quranim raal rabbi rabbids rachab rachavs raised rambam raul ravax reasons rebuilding rechab remained respect responsibility reuben rfiharit river ruined running sala sank saw screamed second seemingly seferi send shafal shall shalom shavet sheep shepherds shetsiva shofars shop shoteh shuar sideways sin sink sins sister situation sleep sogeret somehow someones sounds specifically spoke spy square standing start sticking stones studying sugeret sunken surrounded taashem takua talking talos teruah threw throughout thrown tikia till tira tonight took travel tremendous true try trying type types ula understand vasevah vashofarot vatshor vayomer veuben veyyara vibes victory vidyucho wakes wanted watch welcome whos wide wiped womans women won wonderful yedichal yedichokh yedichor yedichosh yedichov yedihah yerichah yerichol yerichot yet yoshua youre zariz zell",
+ "words": 3301,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

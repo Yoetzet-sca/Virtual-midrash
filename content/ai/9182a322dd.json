@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1wsd5q8chHaRsKMWpMUnqa",
+ "title": "Daily Mishna #83: Peah 4:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Harvest and the Time of Obligation",
+   "about": "ownership, besha'at kesirah, obligations of Leket, Shikha, Peah"
+  },
+  {
+   "at": 46,
+   "title": "Consecrating and Redeeming Standing Produce",
+   "about": "donating to Bet HaMikdash, kama, redeeming, adding one-fifth"
+  },
+  {
+   "at": 101,
+   "title": "Donating Bundles After the Harvest",
+   "about": "harvested bundles, consecration, redemption, ownership at cutting"
+  },
+  {
+   "at": 155,
+   "title": "Produce Cut in the Possession of the Bet HaMikdash",
+   "about": "kama ufada omarin, exemption, ownership during harvest"
+  }
+ ],
+ "unsupported": [
+  "requirement",
+  "create",
+  "cases",
+  "impacts"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 4:7 and the requirement of ownership during harvesting to create obligations in Leket, Shikha, and Peah. It explores cases where a person donates a standing field or bundles of produce to the Bet HaMikdash and later redeems them. The discussion addresses how ownership at the moment of cutting impacts whether one is obligated or exempt from these misvot.",
+ "subjects": [
+  "Mishna Peah 4:7",
+  "Misvot of Leket, Shikha, and Peah",
+  "Besha'at kesirah (the harvest)",
+  "Donating to the Bet HaMikdash (Hekdesh)",
+  "Redeeming dedicated property and adding one-fifth",
+  "Standing crop (kama)",
+  "Bundles (omarin)",
+  "Ownership during cutting"
+ ],
+ "questions": [
+  "When during the harvest process do the obligations of Leket, Shikha, and Peah kick in?",
+  "What is the law if someone consecrates standing produce to the Bet HaMikdash and redeems it before cutting?",
+  "What occurs if bundles are donated to the Bet HaMikdash after harvest and then bought back?",
+  "Why is a field exempt from Leket, Shikha, and Peah if it is harvested while owned by the Bet HaMikdash?"
+ ],
+ "quality": "good",
+ "terms": "beit hamikdash back field hes donated obligated leket time bundles cut owned peah point still cutting redeemed harvesting hayav kama petura redeem standing add bundled buys continues cuts dollars eventually fifth happening harvest harvested hovata kick leave mishnah mitzvahs order owner person possession sanctified sheikha shicha since thousand ufada whole worth afterwards amount become bethan bishad bishnah bought bshaat concept consecrated controlling crop different doesnt donating donation entire exempt factor give giving happen happens hayata hekadesh hikdish himself idol keep ketzira kicked last later makdish mandals mikadosh mishraq mitzvot moment obligate obligation obligations omarin ownership pay pea price process produce purposes redeeming redeems scenario scenarios shaat shechae shekhan similar talk technical thats therefore theres took turned wants wasnt",
+ "words": 663,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1jNPvu1alut2C1sMQyZGMS",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 15 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Order of Vidui and Yud Gimel Midot",
+   "about": "weekday Tefilot versus Selichot and Kippur"
+  },
+  {
+   "at": 104,
+   "title": "Confession in the Teshuba Process",
+   "about": "Vidui before asking for forgiveness"
+  },
+  {
+   "at": 163,
+   "title": "Mending Relationships and the Rambam",
+   "about": "verbalizing regret to Hashem"
+  },
+  {
+   "at": 257,
+   "title": "The Aleph-Bet Format of Ashamnu",
+   "about": "Geonim, Masekhet Berakhot, and mentioning sins"
+  }
+ ],
+ "unsupported": [
+  "place",
+  "apologizing",
+  "restore",
+  "organized"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explains the prayer of Vidui and its place in Selichot and Kippur. He discusses why the Yud Gimel Midot come before confession, comparing verbal confession to apologizing to a friend to restore a relationship. He also explains the Rambam's view of confession and why Ashamnu is organized in an Aleph-Bet format.",
+ "subjects": [
+  "Vidui",
+  "Yud Gimel Midot",
+  "Teshuba",
+  "Tahanun",
+  "Ashamnu",
+  "the Rambam",
+  "Masekhet Berakhot",
+  "the Geonim"
+ ],
+ "questions": [
+  "Why do we say the Yud Gimel Midot before Vidui in Selichot?",
+  "Why must a person verbally confess instead of just regretting a sin in thought?",
+  "What did the Rambam teach about the Misva of Vidui in Teshuba?",
+  "Why is Ashamnu arranged according to the Aleph-Bet?"
+ ],
+ "quality": "good",
+ "terms": "confession hashem confess need sins weve teshuvah aleph done mercy person thats therefore throughout wrong anna ask daily different even first format highlight make reason times viduy whats asking basis better confessing day dont forgiveness four idea important kippur mention mitzvah sense show since add answer bet cannot come committed express friend gamal general gimel god good ive knows main mend midut multiple order paragraph process rahamim relationship silihot sin trying vidui wants yud abba accept according achot acknowledge act action actions added alphabet already ambal amidai amount arouse ashamnu ashkenazim asked attributes avod aware back baghadnu become beezat begins bekubalim ben ber care coming commit committing commonly completion composed concept connoting crowning crucial culmination dalet difference discussing dream earlier existed facility finished formulates forth forward front fully gazamnu gemara geunim goal gods happening hes hold hot however ideally identified importance indeed introduces keep keyboard known languages later lefe lkeinu long longer mahlouk masichet miduot morning necha normally obvious ordering original ourselves part pet point prayers primarily proceed reconnect recordings regret repeating sadiq salihot saying seems selichot serves shifarit should simple sinned sorry specific specifically stand start tahanun tahhanun taken talks tatav tavu tefilatinu terribly text three tifiloat time tomorrow verbalize viduyim vidwi ways weekday whereas whether without word words written yavur youre yudgim",
+ "words": 885,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

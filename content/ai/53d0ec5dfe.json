@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:x1sddpvph",
+ "title": "Rut, Perek 3",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Naomi's Plan for Rut and Boaz",
+   "about": "Naomi seeking rest for Rut, instructions for the threshing floor"
+  },
+  {
+   "at": 202,
+   "title": "Rashi on Rut's Discretion",
+   "about": "Rut dressing up after arriving, comparison to Yael, stealth at night"
+  },
+  {
+   "at": 299,
+   "title": "Rut's Request and Boaz's Response",
+   "about": "Boaz guarding his grain, Rut asking for protection, reciprocity of hesed"
+  },
+  {
+   "at": 458,
+   "title": "Rut as an Eshet Hayil",
+   "about": "Unique title in Tanakh, Shlomo HaMelech composing Mishle"
+  },
+  {
+   "at": 503,
+   "title": "The Closer Redeemer and Resisting Temptation",
+   "about": "A closer goel, Boaz's restraint, Masekhet Sanhedrin comparison to Yosef"
+  },
+  {
+   "at": 647,
+   "title": "The Six Barleys and Naomi's Counsel",
+   "about": "Gift of six barleys, Rut's return, Naomi's assessment and Ibn Ezra"
+  }
+ ],
+ "unsupported": [
+  "noble",
+  "character",
+  "recognition",
+  "restraint",
+  "obstacle",
+  "posed",
+  "discretion",
+  "request",
+  "response",
+  "counsel"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani analyzes the third perek of Rut, exploring Naomi's plan to send Rut to Boaz at the threshing floor. He discusses Boaz's noble character, his recognition of Rut as an Eshet Hayil, and his restraint in resisting temptation. He also examines the obstacle posed by a closer redeemer and the meaning of the gift of barley Boaz sends to Naomi.",
+ "subjects": [
+  "Naomi's plan for Rut",
+  "Rashi on Rut at the threshing floor",
+  "Boaz guarding the harvest",
+  "Rut as an Eshet Hayil",
+  "Mishle and Shlomo HaMelech",
+  "The closer redeemer",
+  "Boaz resisting temptation",
+  "Masekhet Sanhedrin on Boaz",
+  "The gift of six barleys",
+  "Ibn Ezra on divine decrees"
+ ],
+ "questions": [
+  "Why was Boaz sleeping outside on the threshing floor?",
+  "How does Rashi explain the order of Rut's actions before meeting Boaz?",
+  "Why is Rut described as an Eshet Hayil, and what is its connection to Mishle?",
+  "What obstacle prevented Boaz from marrying Rut right away?",
+  "How does the Gemara in Sanhedrin view Boaz's conduct with Rut at the threshing floor?",
+  "What was the significance of the six barleys Boaz gave to Rut?"
+ ],
+ "quality": "good",
+ "terms": "boaz ruth naomi field chapter doesnt pasuk chesed goes law shes back mother root find gave last plan quiet ruud six sleeping tells time woman first gives good makes man morning person put redeemer relationship should today word chayel come daughter eshet even feet goel home knows make miat next place probably provide rather redeem rut saw seorim side stealthily temptation thats told wants although amatecha ashe asking barley barleys birth biti bnei book city coming composed concerned dark dignity dont dress early efah fact fall feel food forefather found give given god great greater hamelech hamotah hard hes hope improper instructs intentions isha language makeup matter meaning menucha night old owe perfume poem problem proper reason recognize resists rest ruths seduce seduced shesh shlomo show shows sisra sleep still suggest sure take tamar tanakh thank therefore together vayomer wealth whatever wife wings wont words yisrael 19b able active admittedly advantage afecha afraid akharon aleha amar amount anoint anokhi another anyone appearance appropriate argue arguments around asa asher ashi ashir asks associated ata aurim balat bars bchatsi beit belachin benefit blesses boal borea breaks brilliantly bring build bumps care carried carry channels charged close closer commit connotations continuity contribution covered culture daughters david day dealt decides decrees deemed describes desperate devises didnt difficult difficulties done dressed drinking drinks eating eats eben egypt either elaborate elai else empty encounter enough entire everyone expected explains expresses ezra faithful family famous far faru feels finish finishes floor focuses follow foundation fruit fruitful gemara geula gift goren grain grandson hadavar haele hagorin haish halayla handed happened happy harishon harvest harvesting hasadik hasadiq hasteq hayom healthy heart heavens hold holds house idea imagine incredible individual insignificant instead instructions interested interesting intimately introduction ishaa kekhol kila kills kindness kol land lay lays leaving lie lies linguistic longer look looking lots magelotav manner manoach marriage married masechet material may measurement measures megillah men menchamotech menukha middle midservant min mind mirroring mishle mission moab moav naomis natan need newfound nigillat nobody nothing object obviously often olam opportune opportunity order orpat owes particularly party passive pasuket pasukvah people performing period persons pesukim picture pile planned points poor position potiphars pounds power praises praising product projection promiscuous proof prostitute protection proves pull puts question rashi read reaping receiver recognizes redeemed redeeming reference referred referring refers relative resisted resolved respect respond responds rich righteous rights riviti roots sanadrin second security seek seems sees self send sending sense several sexual sexually shachav shawl similarities sin since sit sky smart somehow someone soon specific specify spread stalks standing starts status stay steal stories strange stresses succumb surprise surprising swears switches tables takes taught tavo technical tell temptations term terut testifies teth theyre thief thieves thomas thought thoughts three threshing times tonight town treats trembled trend turned turns tzayin tzivata ubat ufarastach unbelievable uncomfortable uncover uncovers understand unfolding unique unit use used uses usual vada valat value vataas vataged vatarat vatigal vatolmeh vatomer vayashet vayavohair vhi vtavo vtishgav vtomer wait wakes walk wash wasnt watching wealthy went wheat whether whos winnowing wondering wouldnt yadaat yael yehuda yehudah yerekah yet yishkotaish yod yorbed yosef young youre yourself yusuf zion",
+ "words": 2009,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

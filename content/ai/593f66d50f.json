@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5fYthbICmNvUzGoPOPnKfH",
+ "title": "Hobot HaLebabot Episode 57",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 34,
+   "title": "Can Humility and Pride Coexist?",
+   "about": "Hobot HaLebabot, humility, pride, Moshe Rabbenu"
+  },
+  {
+   "at": 103,
+   "title": "Pride in Material Success",
+   "about": "financial achievements, power, condescension"
+  },
+  {
+   "at": 168,
+   "title": "Pride in Spiritual Growth",
+   "about": "spiritual pursuits, catalyst for change, Moshe Rabbenu"
+  },
+  {
+   "at": 315,
+   "title": "Rut as an Example of Humility and Drive",
+   "about": "Megillat Rut, Naomi, self-respect, Shabuot"
+  }
+ ],
+ "unsupported": [
+  "stemming",
+  "differs",
+  "accomplishments",
+  "motivate",
+  "points",
+  "alongside",
+  "clear"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the question from Hobot HaLebabot of whether humility and pride can coexist. He discusses how pride stemming from material achievement differs from pride in spiritual accomplishments, which can motivate further personal improvement. He points to Moshe Rabbenu and Rut from Megillat Rut as examples of humility alongside self-respect and clear goals.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Humility and pride",
+  "Moshe Rabbenu",
+  "Rut",
+  "Naomi",
+  "Megillat Rut",
+  "Shabuot",
+  "Spiritual growth"
+ ],
+ "questions": [
+  "Can a person feel pride and humility at the same time?",
+  "What distinguishes pride in spiritual growth from pride in material success?",
+  "How did Moshe Rabbenu balance great leadership with being humble?",
+  "What example does Rut set regarding modesty and self-confidence?"
+ ],
+ "quality": "good",
+ "terms": "pride humility coexist humble day look self success achieve achievements cannot fashion spiritual thank type achieved change end ever exactly great head knew myself others person rut sense today world able absolutely allows baruch become beginning better came catalyst certain chapter chavot condescending desire didnt discussed discussing example god growth hakadosh hope however improvement knows leads live man midah moshe nation needs people power proud pursuits question rabbeinu respect role shavuot sleep someone spirit stature talents time version week woman wonderful words abilities accomplished add ahead alan allowed ambassador answer antis asks authentic automatically became becoming believe best bet cant carries carry champions changes chovot class closest coexisting comes communicate conclude confidence constant death degrading deprecating deprecation destined different disrespect done dont driven drove earlier ego elevavot enter even everybody everyone exclusive exude exuding felt financial financially find found fourth gets goals goes greatest greatness halevavot halivavot hallorah healthy helene hey himself holiday honor human identifies important intangible intangibles itzvot jewish knowing kulim laurels lead leader lens level life lived long lut material materially means megilat message modest modesty months mora motion must mutually naomi necessarily need opposed owe paradigm part past perfect perhaps perseverance personal physical planet possible pushover rabbis raising read ready referring regards responsibility resting results robust sefer shavua shavuat shem should shows sivan sponsored stand story talking tenacious terms thanking thought thoughts throughout till torah tov traits treating treats truly types ultimate unbelievable unbelievably understood values verbalize walked wanting wants",
+ "words": 1021,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

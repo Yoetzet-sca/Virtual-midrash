@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7tqOpnbfB6aJAULpfFnJ2A",
+ "title": "Hobot HaLebabot Episode 58",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Har Sinai and the Requirement of Humility",
+   "about": "Hobot HaLebabot, Shabuot, Har Sinai chosen for its lowliness"
+  },
+  {
+   "at": 92,
+   "title": "Lessons from Sinai and the Burning Bush",
+   "about": "Pirke Abot, Moshe Rabbenu, the thorn bush and humility"
+  },
+  {
+   "at": 205,
+   "title": "Receiving the Torah in the Desert",
+   "about": "The vastness of the desert, recognizing human smallness"
+  },
+  {
+   "at": 300,
+   "title": "Torah Transcending Time and Place",
+   "about": "Unknown location of Har Sinai, Shabuot date not in the Torah"
+  },
+  {
+   "at": 407,
+   "title": "Approaching Shabuot as Humble Vessels",
+   "about": "Vastness of Torah, representing Hashem with humility"
+  }
+ ],
+ "unsupported": [
+  "connects",
+  "concept",
+  "taught",
+  "location",
+  "calendar",
+  "specified",
+  "requirement",
+  "receiving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias connects the concept of humility from Hobot HaLebabot to the holiday of Shabuot. He examines why the Torah was given on Har Sinai and in the desert, as well as the lesson of humility taught to Moshe Rabbenu at the burning bush. He also discusses why the exact location of Har Sinai and the calendar date of Shabuot are not specified in the Torah.",
+ "subjects": [
+  "Hobot HaLebabot on humility",
+  "Shabuot",
+  "Har Sinai as the smallest mountain",
+  "Moshe Rabbenu at the burning bush",
+  "The giving of the Torah in the desert",
+  "Pirke Abot on receiving Torah from Sinai",
+  "The unidentified location of Har Sinai",
+  "Torah transcending time and place"
+ ],
+ "questions": [
+  "Why was Har Sinai chosen as the mountain for the giving of the Torah?",
+  "What lesson did Hashem teach Moshe Rabbenu by appearing in a low thorn bush?",
+  "Why was the Torah given specifically in the desert?",
+  "Why is the exact geographical location of Har Sinai unknown today?",
+  "Why does the Torah not state an explicit calendar date for Shabuot?"
+ ],
+ "quality": "good",
+ "terms": "torah people place bush moshe point jewish representative humility olam sinai time borei cant desert hashem holiday need nothing should thorn able always chag date earth else everyone exactly fact given ground har history humbling idea least look low mountain mountains rabbeinu represent shavuot world approach baruch become better bore cannot certain day eternal every everybody gave greatest harsinai hashavuot hope humble itself last learn learned makes man mankind meaningful midrash moment naught revelation significant sivan specific telling thank thought transcends true achieve act add addition ahead alan amazing ambassador another answer anybody archaeological arrived ask asks authentic based beautiful beginning bet big bkaavot born burning came career celebrates certainly chaga chapter chavot chorev chose chosen class come compared concluded conclusion confirmed conquer corner counting course created days debate directions ego embark emet enjoy enjoys enter erev everywhere exists experience explain explained exude eye eyes famous far fifth finds found four frills generation giving great hakadosh halevavot happen happened hashabbat head helene honor identified identify incorporate ingredient ingredients initial initially journey kibel laws leader lessons life live lshanim mahorat main making matter mephashim message met mifashim mifrashim mishnah misinai mitzvot model months myth nation necessary nonetheless note obligated ocean open opens otherwise passed pine places pride question questionable rabbis rabot recognize region representatives role rose sameach sand shammah small smallest space spoke sponsored stand sure teach teaching tells testified thats therefore thinking tizkul tizkulu today tree tremendous tremendously truly truth trying ulam umisaru understand universe validated values vast vastness vav vehicle venture vessel walk wanted wants weve wonderful wont writes years yeshua yesterday yoshua youre",
+ "words": 1191,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

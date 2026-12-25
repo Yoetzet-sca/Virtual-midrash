@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5sERqs4OChc9x2sTZyTho0",
+ "title": "Rabbi David Semah – Nuggets on Perasha Matot–Masai | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 97,
+   "title": "Rashi on Recounting the Desert Encampments",
+   "about": "Parable of the king, recounting sins in the desert"
+  },
+  {
+   "at": 230,
+   "title": "The Midrash and Hakarat HaTob to the Desert",
+   "about": "Hashem showing Hakarat HaTob to lands of refuge"
+  },
+  {
+   "at": 341,
+   "title": "The Merit of Hosting a Talmid Hakham",
+   "about": "Reward for bringing Torah into the home, future return"
+  },
+  {
+   "at": 436,
+   "title": "The Zohar on the Future of Yerushalayim",
+   "about": "Nations conspiring against Yerushalayim and their downfall"
+  }
+ ],
+ "unsupported": [
+  "enumerates",
+  "mase",
+  "recalls",
+  "contrasting",
+  "highlights",
+  "toward",
+  "offered",
+  "shares",
+  "ultimate",
+  "talmid"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah explores why the Torah enumerates the journeys and encampments of the Jewish people in Perashat Mase. He discusses Rashi's explanation that this recounting recalls where the people had sinned, contrasting it with a Midrash that highlights Hashem's Hakarat HaTob toward the lands that offered refuge. He also shares a teaching from the Zohar regarding the future gathering of nations against Yerushalayim and their ultimate downfall.",
+ "subjects": [
+  "Perashat Mase",
+  "Rashi",
+  "Midrash",
+  "Hakarat HaTob",
+  "Desert encampments",
+  "Hosting a Talmid Hakham",
+  "Zohar",
+  "Future gathering against Yerushalayim"
+ ],
+ "questions": [
+  "Why does the Torah recount each place where the Jewish people camped in the desert?",
+  "How does Rashi explain the purpose of reviewing the desert journeys?",
+  "What does the Midrash teach about Hashem showing Hakarat HaTob to the desert lands?",
+  "What reward is discussed for hosting a Talmid Hakham in one's home?",
+  "What does the Zohar describe regarding the nations gathering against Yerushalayim in the future?"
+ ],
+ "quality": "good",
+ "terms": "places torah jews thats desert interesting against hashem theyre brings god lands place come midrash people piece rashi zohar shout sinned went another camped cant cured dirt goes hes indebted recount recounts return reward saw saying sick thank theres together whole 10th amazing back besides came cares child chok cold conspire deserts doesnt double ele end feel feels find future gets giving good header house jerusalem jewish july june maaseeh midash national need never reason remind someone spoken tidbit time wanted whats witness world wow yisrael youre 11th accepted almost alright amen answers anti apropos areas artist ate atidakadosh attached baal bad bank barhul baruch better birth bring bringing call called campings carry chacham comes cost crazy crying date dealing death deserted designated desolate destroy direction downfall drove eat encamp episodes eretz etzhokadahem every exert father fine friday front fuck gather give gizaha gods hakadosh hakalat hakarat hamala hamekumot happen happy hatob hazo heaven hech hecheh hey hitler hosts however imri interpretation iraq israel israels jesus journeyed kach kasha ken kiblaan kids kill king kiyoshanu kol laim landings laugh led lekach lemosheh letting lily live living look louis love masayah mass matot means mechira meneh merit meshach money morning murderers muslims nations neema next nyu object obviously opened opposite parable parasha parashat path power property put question quote quotes rage rap rashids read ready recorded recounted recounting red refuge rejoice revenge rick rule run saved semite sends shekiblu shem shes shot shots should shows sin sir sleeping son sorry soul sounds sprout stalin start still take takes talk tamil tell tells three today todays told traveled travelings trip trying tso tzad unite upset use walk war week weeks years yerushalayim yishanen yisuni yosha young yourself zachu zakhul zochet",
+ "words": 1252,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
