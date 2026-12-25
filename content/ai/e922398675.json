@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2396652381",
+ "title": "Megilah 32a (2)",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Kedusha of Luchot and Bimot",
+   "about": "Luchot, Bimot, Kedushat Bet HaKnesset, Rashi, Tosfot, Ritva"
+  },
+  {
+   "at": 477,
+   "title": "Halakhot of Rolling a Sefer Torah",
+   "about": "Gelilat Sefer Torah, positioning the tefer, rolling technique"
+  },
+  {
+   "at": 792,
+   "title": "The Reward of Gelila",
+   "about": "Hagadol shebahem golel, sakhar keneged kulam, Rabbi Joseph B. Soloveitchik (the Rav)"
+  },
+  {
+   "at": 1157,
+   "title": "Bat Kol and Nihush",
+   "about": "Hearing a Bat Kol, Parashat Kedoshim, Yeshayahu, Siman versus Nihush"
+  }
+ ],
+ "unsupported": [
+  "assigned",
+  "given",
+  "violates",
+  "distinguishing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines Gemara Megilah 32a, discussing the levels of Kedusha assigned to Luchot and Bimot according to Rashi, Tosfot, and the Ritva. He explains the Halakhot of rolling a Sefer Torah and the reward given to the person who rolls it. He also addresses whether listening to a Bat Kol violates the prohibition of Nihush, distinguishing between Nihush and a Siman.",
+ "subjects": [
+  "Gemara Megilah 32a",
+  "Kedusha of Luchot and Bimot",
+  "Rashi and Tosfot",
+  "Ritva",
+  "Hakhel",
+  "Gelilat Sefer Torah",
+  "Reward for Gelila",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Prohibition of Nihush",
+  "Bat Kol and Siman"
+ ],
+ "questions": [
+  "What level of Kedusha do Luchot and Bimot have?",
+  "How should an individual roll a Sefer Torah so it does not rip or fall?",
+  "Who receives the reward equal to all those who read from the Sefer Torah?",
+  "Does listening to a Bat Kol violate the prohibition of Nihush?",
+  "How do the commentators distinguish between Nihush and a Siman?"
+ ],
+ "quality": "good",
+ "terms": "torah thats sefer gemara people rashi read person should theres dont youre level part doesnt sefe luchot statement take hes referring bima certain golel kiddushah roll voice greatest make sense aruch masechet means point put ritva rolling scroll tosfot words ashkenazic books gets kedushah less reading together whos according bound cites common different even explains hear inside instead name nihush rabbi sometimes stitching talking tighten upon whats writes alternatively bimot black considered course difference end exactly heavenly imagine interesting knis language literally matters mishnah outside place refer refers siman sorts talmud top turn yerushalmi aaron area behind bet btorah cat certainly cloth context continues conversation either everyone fact final following four front gadol good hand idea interpretation isnt ive jilian kedusha knesset lectern left lines listen look lower meaning might number pasuk per permitted rather reason rip rishonim sanctity saw sides sitting someone speaking still table tell text today used wraps yet affiliated afterwards aleph aliyah amar amazing amud another apparently ashkenazim assisting baal based batkol beloved bimah brought called center ceremony citing coming cut day defined determining directly done earlier echo explain explained external facing fall fear gilean gileon gilila goes greater guy hagbaha hakel halacha halakhot haluchot happen hashanah hat havent heard heed hidush higher highest holiness imagining individual inner itself kaddish keep kiddo kids knees kodesh last line maftir makes man mehader mishamish morning never nice objective opinions order others outer outwardly parallel parashat physical picking places pole procedure prohibited purpose questions quoting rav realize regards relevant reward rolled rosh sachar sakhar saying sections separate seven shekaru shohan shot shtender side somewhat speak style suggest suggests talk tashmishet tefer tells ten theyre tightening time tosot trying vimah ways writing zerah 8th able accede act actions actual adjust afkamina age aharonim allowed already always ancient anyway approaches appropriate arai arent aron around arur asher assist assistance associated assume audible avzayin baaruch back barabbat baratah bat batei bateknesit batkola bava beautiful begins beit believe ben best beta betah better binding birra bizayon blank bomb booms brab brings business byoshua call canis ceremonial chacham chachmei charles child circumstance circumstances clear close code column columns commentator concept construct core corner couldnt counting cryptic dach dad daph darki deal debate define defines defining derasha derech described destroy devarim didnt die direction ears eat edge eefraim effectively else elsewhere emar envision ephraim everybody example exceptionally exist experienced ezra falls familiar famous far first fit focus foremost formerly full fully fundamentally game gelilat general german gilihan gililah gililat gilionei gimmick girsah give gleaning glimpse golelo ground growing haaruch haberit habimot hachamim hadbaha hagahot hagbah hagbahah hagbahat hagolel hagolelo hakneset haknesset happenstance happy haram hard hasefeh hazeh helping hem hideous hiding himalaya historical hold holding hope horayot host house hova idolaters imagined important impossible inherent instruction interpret interpretations involved inwardly ish ishoni issue issues italian itll jelian job judah kedoshim kedushat keneged ketuvot kiddusha king kippur klaf klav kneset known kof kol koreh kulam lamedayn lamidbet leading ledaf levi link lomdim longer looked looking lost loud luchotas madia mahen main maintain maintains makpid mark maseche matanah matta meal medieval medium megillanda mem metargiman metian middle milimuda mindful mindset mishamesh mistaken mitzvah moment momma money myself nahashu nathan need needs nervous nevoah nisur normal noteworthy nothing notice novelty nun often ohanan olifracha olim ones opinion opposed otherwise page pages parasha parent path perkyotet personal pick piece piresh portions positive post practical practice present process prohibition promote prophecy pull pulling qualifies question quickly raises rashid reasons remember removed rested resting result reverberation richest rolls runs salvechik saot scheme scrolls second seems seferat sefet sell separation september serves servicing serving several shaar shaarei shabbat shalom shebahem shebeotam sheet sheikreu shel shelemaala shene shes shifat shimusha shohanaruchs shouldnt show shown shulchan sifre significant simanim sit six slicing slimmer smaller somebody somikh sorcery sotan sounds specifically spread stand stated stitched studies study suggested sugiah sugya sugyah sure synagogues taking talit talked tamidah tamit tamud tashmish teaches telling tendency terms theory thighs though thought three tied todays told translator truth try tugir tur types tzorah ultimately understand understanding uphold use vayelich vayikra veamar vshilebindaf vshilemata vsiyonim walk walked wasnt week weeks whatever white whole wont wouldnt wrap wrapping wrote yadaati yakim year yeshayah yiddish yishonim yohanan yoter zephyr zichron",
+ "words": 3925,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

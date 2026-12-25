@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4266",
+ "title": "Zeraim- Berachot-1-2: The Children of Rabban Gamliel who Missed the Cutoff",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Rabban Gamliel and His Children",
+   "about": "Rabban Gamliel, Beit HaMishteh, reading Shema before dawn"
+  },
+  {
+   "at": 58,
+   "title": "The Rambam on Bet Mishte Hayayin",
+   "about": "Rambam, Kol Haramaz, wine, inability to say Shema"
+  },
+  {
+   "at": 104,
+   "title": "The Rif and Reading Until Dawn",
+   "about": "Rif, Ri Migash, drunk or sick, mutarim text"
+  }
+ ],
+ "unsupported": [
+  "involving",
+  "coming",
+  "still"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem discusses a story from Masechat Berachot involving the children of Rabban Gamliel coming back from a Beit HaMishteh. He examines why Rabban Gamliel told them they could still read Kriyat Shema before dawn, looking at explanations from the Rambam and the Rif.",
+ "subjects": [
+  "Masechat Berachot",
+  "Rabban Gamliel",
+  "the Rambam",
+  "the Rif",
+  "Kriyat Shema",
+  "Amud HaShahar",
+  "Beit HaMishteh"
+ ],
+ "questions": [
+  "What did Rabban Gamliel tell his children when they came back from the Beit HaMishteh?",
+  "Until what time did Rabban Gamliel say a person can read Kriyat Shema?",
+  "How does the Rambam explain the Beit HaMishteh mentioned in the Mishna?",
+  "What does the Rif say about someone who is drunk or sick missing the time to read Shema?"
+ ],
+ "quality": "good",
+ "terms": "shema allowed read came harambam mishnah person back children didnt kriyat someone bet dawn explaining explains house mutarim party rif thank time couldnt davka drunk earlier father gamliel hamishteh happened hayayin kiriyat learned liyel place rabangam rabbah speak thats told wasnt wine abba actual admired afraid aleph amun apply approach barachot barakhot beit bishat brought cannot case choleh claimed clarifies come deha dihak dont episode explanation focus followed girsah girseot god gom gores greatly hacham hakam haramaz harambaam hayavin hear holeh including jassi kiriach kiryat kul law laws limit maaseh masechat massechat mens mezid mishli mishte miss missed mom next order perak position power purposefully pushed rabbam rabban rambangamliya rehman remegas responded rifs salem saw seemingly shahar sheyashrikor shiat shikor shtarit sick since soleh spoke story strengthen student studying though together torah welcome whether words yet youll",
+ "words": 483,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

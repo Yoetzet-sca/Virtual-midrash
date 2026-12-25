@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4265",
+ "title": "Zeraim-Berachot-1-1: SHEMA: Timeframe for Shema in the Evenings",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Mishna Berachot 1:1 and Evening Shema",
+   "about": "Mishna text and start time"
+  },
+  {
+   "at": 47,
+   "title": "The End Times in the Mishna",
+   "about": "Mahloket on the final hour"
+  },
+  {
+   "at": 94,
+   "title": "Rabbi Yehuda HaNasi and the Written Law",
+   "about": "Torah Shebe'al Peh and Debarim"
+  },
+  {
+   "at": 190,
+   "title": "Why the Mishna Starts with Evening",
+   "about": "order of the pasuk"
+  },
+  {
+   "at": 241,
+   "title": "When a Kohen May Eat Teruma",
+   "about": "Vayikra nightfall and mikveh"
+  },
+  {
+   "at": 339,
+   "title": "The Rambam and the Dawn Sky",
+   "about": "Amud HaShahar and science"
+  },
+  {
+   "at": 393,
+   "title": "A Gader by the Hakhamim",
+   "about": "Hatzot and preventing sin"
+  },
+  {
+   "at": 443,
+   "title": "Comparing Pirush HaMishnah and Mishne Torah",
+   "about": "the Rambam and bedi'abad"
+  }
+ ],
+ "unsupported": [
+  "period",
+  "alongside",
+  "insights",
+  "times",
+  "written"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem examines the opening Mishna of Masekhet Berachot regarding the time frame for reading Kiryat Shema in the evening. He discusses when this period starts based on when a Kohen can eat Teruma, as well as the opinions of the Hakhamim and Rabban Gamliel for the end time. He also explores how the Rambam explains these views in Pirush HaMishnah and Mishne Torah alongside insights from the Vilna Gaon and Rabbi Yosef Karo.",
+ "subjects": [
+  "Mishna Berachot 1:1",
+  "Kiryat Shema at night",
+  "Teruma",
+  "Rabbi Yehuda HaNasi",
+  "the Rambam",
+  "the Vilna Gaon",
+  "Rabbi Yosef Karo",
+  "Hatzot and Amud HaShahar",
+  "Sefer Debarim",
+  "Sefer Vayikra"
+ ],
+ "questions": [
+  "From what point in the evening may one read Kiryat Shema?",
+  "Until what hour can Kiryat Shema be read according to the Hakhamim and Rabban Gamliel?",
+  "Why does the Mishna discuss the evening Shema before the morning Shema?",
+  "How does the Rambam present the Halakha in Pirush HaMishnah and Mishne Torah?"
+ ],
+ "quality": "good",
+ "terms": "mishnah shema time first night eat even kiryat read torah speaking speaks dawn frame nightfall third allowed hachamim light nasi open rabbi already amud bam bnai evenings explain haram harambam hatzot hes means midnight mishna note opening passed process science seemingly set side sunrise thats words additional always appears aravin baam back ban better brings chachamim comes day devarim didnt doesnt dont end ends entered explained four hand hashachar hours hungry introduction kodashim kohen korban kriyat law line long look mahloket may meaning missing necessarily obligation passage pasuk peh people person picks prevent quranim reach reader reading reads rebid seems sensitive shemaa sleep someone start still study talmud text thank though three twilight understand violating yezeh yosef 10pm abangam abangames able adam adha adler afterwards agav agrees aha ahead allow almost anyone approximately aram arbit argument ashmura ashmurah ashwurari associated assume assumes atai attention avadiyah ayizir baal baarawin babs bams barachot baratunar basic beauty became becomes bediavad behind beit berachot bidiabad biudah boundary bring buena cant certain chakar chamim chatsot chumash clarifies clarify codifies color com completes continue created dadet deal derech details dips disagrees discrepancy divide drive ear elah encyclopedia enter entire essence everyone explains ezekiel far farashim firstly flow following forward fulfilled gader gamlieh gamliil gijis glance god goes grah ground gugliel guiding haaviraz halakha halayla hamikdash hamim hamishnah hanan harambalm hashahar hashema hasot hatsi hatsot hell help high hold hour initial intends isnt jesse kafbet kam karo khorin kiraban kiri kiriak knowledge knows koanim kohabim koran kuchavim lachikit language later lay learn least leave legally liil literally loamru maam mahatok makes maran masechet maserchat meant meem mephashim middle mikveh miles min mind minutes mishnas mishneh mishraadad mitzvah mitzvot morning mornings moshes moving muda natan neban needs next niel niyah often omer omerim opens opinion order outside parenthetical pass passes passing pay pea perekvav perusha pest pick pirush pirusha places plays point post praise precisely presented principle prolonged prosaic proven proximity qodban question quote quoting rabangam rabban rabbeinu rays reason rebbe recycle reference references regard relating remember reshlamidhe response rise rolls sag saot sciences sefer sellem serve sets shabbat shahar shed sheva shialiya shorter shouldnt shubal shunad siman simple siudah sky sources speak speech starts statement story studying sukkim sun sunset tahara tahor tameh tara teach teaching tehran tell terminology theres throughout till tiruma today together torash trying turuma uda udaanasi udaya understanding understands understood vapors vayikra viewer violated vrede wake wakes water welcome whatever whole without works world writes yat yehuda yet yom",
+ "words": 1573,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

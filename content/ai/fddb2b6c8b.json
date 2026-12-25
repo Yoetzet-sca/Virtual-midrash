@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:74161b8f-6fd0-4cec-9a1d-db4879bef1d6",
+ "title": "Unpacking Midrash Perashat Korah Episode 4 - The Worst Crime?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Complaints Following the Ground Swallowing Korah",
+   "about": "Rosh Hodesh Tammuz, Korah's rebellion, and the people complaining to Moshe and Aaron"
+  },
+  {
+   "at": 46,
+   "title": "The Question of Why the Punishment Was Harsh",
+   "about": "Midrash asking why Korah's punishment was so harsh compared to other events"
+  },
+  {
+   "at": 92,
+   "title": "Borei Olam Overlooking Idol Worship and the Calf",
+   "about": "Three episodes in Tanakh, Chet HaEgel, Moshe praying, and building the Mishkan"
+  },
+  {
+   "at": 200,
+   "title": "Comparing Korah to the Golden Calf and the Spies",
+   "about": "Why the desert generation questioned the harsh response to Korah versus previous sins"
+  },
+  {
+   "at": 264,
+   "title": "The Danger of Causing Dissent and Disunity",
+   "about": "Why causing factions, infighting, and chaos is intolerable to Borei Olam"
+  }
+ ],
+ "unsupported": [
+  "reaction",
+  "followers",
+  "treated",
+  "highlights",
+  "responds",
+  "among",
+  "danger"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Korah regarding the reaction of the people after Korah and his followers were swallowed up by the ground. He discusses why Borei Olam treated the rebellion and dissent of Korah more harshly than the sin of the golden calf or the spies. The lesson highlights how Borei Olam responds to disunity, chaos, and infighting among the people.",
+ "subjects": [
+  "Parashat Korah",
+  "Rebellion of Korah",
+  "Chet HaEgel",
+  "Sin of the spies",
+  "Moshe and Aaron",
+  "Midrash on the punishment of Korah",
+  "Abodah Zarah and forgiveness",
+  "Building of the Mishkan",
+  "Dissent and disunity"
+ ],
+ "questions": [
+  "Why did the people complain to Moshe and Aaron after Korah was swallowed by the ground?",
+  "How does the Midrash explain why the punishment of Korah was so harsh?",
+  "In what instances was Borei Olam willing to overlook idol worship?",
+  "Why does Borei Olam treat rebellion and dissent differently than the golden calf or the spies?"
+ ],
+ "quality": "good",
+ "terms": "people korach olam punishment borei god midrash rebellion cause causing moshe willing dissent killed overlook against chodesh complained complaining crime day eyes fact harsh idols jewish purpose severe theyre three aaron amazing amongst anybody avodah bore continue crazy disunity earth else essentially ground hope huge important kad kill midbar month nonetheless parucho plague problem read rebel saying sin statement stay swallowed swallowing talked thats toe tov united weeks whose worse worship worshipped zara zarah ahead allowed anytime apart argument around assembly bad baruch based besorot bidora biggest bode bold bring build calf came cannot cant case caused chaos chet chou complain complaints consequence conversation course days deal desert didnt difficult dont egel egil episodes esqs even ever everyone examples extreme fabric factions filled find first followed following follows foot forgave forgives generation gives goes golden grabbing great greatest haegel hakadosh happened hem idol including infighting insight interesting keshiba kills kodachs kokach last leader lived maaseha machala machlupto makes man meaning men mikulan minds mishkan mountain namely nation nothing olams parasha parashah parashat particular particularly pasuk places plus point power protect pulling punished ramification rebelled relationship response root rosh save second shania shel sinned somebody spies spot tammuz tanakh telling thank theres today tolerated tovot ugedola unequivocally unified unpacking used vla wanted watching went weve word work worshipping wrap yisraeli youre",
+ "words": 819,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

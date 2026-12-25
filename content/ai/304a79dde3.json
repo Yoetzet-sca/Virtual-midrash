@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:0247120a-7b90-4709-af68-87ca084a334a",
+ "title": "Unpacking Midrash Perashat Korah Episode 1 - FABRICATED",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The opening of Parashat Korah",
+   "about": "Korach, Datan, Aviram, rebellion"
+  },
+  {
+   "at": 52,
+   "title": "What did Korach take?",
+   "about": "Midrashim on the opening words"
+  },
+  {
+   "at": 101,
+   "title": "Midrash of words",
+   "about": "taking words to convince followers"
+  },
+  {
+   "at": 148,
+   "title": "A bad transaction and the blue talit",
+   "about": "Resh Lakish, sesit, blue strings"
+  },
+  {
+   "at": 243,
+   "title": "Kayin and Hevel in Parashat Beresheet",
+   "about": "words left unsaid before murder"
+  },
+  {
+   "at": 294,
+   "title": "Korach took nothing",
+   "about": "Moshe Rabbenu, empty rebellion, life lesson"
+  }
+ ],
+ "unsupported": [
+  "story"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores the opening of Parashat Korah and asks what Korach took when he started his rebellion against Moshe Rabbenu. He reviews Midrashim suggesting words, a bad transaction, or a blue talit, alongside the story of Kayin and Hevel in Parashat Beresheet. He explains that Korach took nothing, teaching a life lesson about people who fabricate empty arguments out of ego.",
+ "subjects": [
+  "Parashat Korah",
+  "What Korach took",
+  "Laws of sesit",
+  "Moshe Rabbenu",
+  "Kayin and Hevel",
+  "Het HaEgel",
+  "Fabricated arguments"
+ ],
+ "questions": [
+  "Why does the Torah say Korach took, but does not name what he took?",
+  "What answers do the Midrashim give for what Korach took?",
+  "How does the story of Kayin and Hevel help explain the opening of Parashat Korah?",
+  "What life lesson can be learned from Korach fabricating an argument against Moshe Rabbenu?"
+ ],
+ "quality": "good",
+ "terms": "korach took moshe take rebellion against nothing argument words man rabbeinu doesnt midrashim warrant ben blue theres together cain cause course day happened hevel last life men midrash reason somebody string taking toe torah another back beginning bereshit complained god look parasha pasuk perhaps pick point son valid week air amazing answers arguments ask asked bnei brother continue convinced dont ela eliyav else empty end exactly exchange excuse famous fight first forgive gives halacha hope idols implies incident join kach kehat killed lakach leaves left levi looking making mans mifashim need next parashah parashat pelet pose purposely question reuven sefer sinned sometimes spies tell tells transaction trying use vaikach warranted weeks went word yisrael yitzhad ליטו 27th able acharav achiv action ahead aher along amar answer apparent argue asks aviram base begad bigger biktata blanks bmidbar cant carried case challenges chet children come comes complaints contrast conversation convince corners create damar datan demanded derogatorily destroy devarim discuss discusses done edi ego egypt enet eshlakish essentially everybody everyone examples excuses fabricate fashion field fights figure fill gain garment gave gedulei genealogy globally goal goes grasping great haedilot haegel happens hashem hes hevilvayakom highlight highlights idea important insight irrelevant judgment kain kayin kills kol laws leader learn leatzmo lesson made major matter meaning meat meshichat mideshim might mikach missing mitharashim month murder needy never new number offers open opens opinion others ourselves panashah passage people person phenomenon pin posed possibly process prove rabbis rakim rar reminds saying several shavua shemashach shoresh shoulders show sifir similar sin sitzit sivan smaller speak spoke start started statement step still straws suggest suggestions taken takes talit talked taught tchelet tear thats theyre thin today tov tribe tries trip true tzitzit unfolds unpack unpacking unwarranted used vaviram veon vstan vzatan wants water whatever whats white worship worshipped yitchim yom youll אחר דבר ועלח לצע לקחת מישתו",
+ "words": 1444,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

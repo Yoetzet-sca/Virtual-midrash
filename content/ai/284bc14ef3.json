@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0woG2l1hYCxXGN3mS3vgXa",
+ "title": "5:11 - 3 stages of Anger",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Four Temperaments in Mishna 5:11",
+   "about": "four temperaments anger and forgiving"
+  },
+  {
+   "at": 95,
+   "title": "The Three Stages of Anger",
+   "about": "feeling anger rage and grudge"
+  },
+  {
+   "at": 238,
+   "title": "Lo Tikom and Lo Titor",
+   "about": "Rambam on revenge and bearing a grudge"
+  },
+  {
+   "at": 380,
+   "title": "Yosef HaSaddik and Letting Go",
+   "about": "overcoming grudges and learning from Yosef"
+  },
+  {
+   "at": 473,
+   "title": "Rage and Abodah Zarah",
+   "about": "acting out anger and breaking objects"
+  },
+  {
+   "at": 567,
+   "title": "The Initial Feeling as a Reflex",
+   "about": "feeling upset and human reactions"
+  },
+  {
+   "at": 658,
+   "title": "Perspective and Judging Favorably",
+   "about": "parables context and kaf zekhut"
+  },
+  {
+   "at": 797,
+   "title": "Shabbat and Peace",
+   "about": "fire of anger and entering Shabbat with shalom"
+  }
+ ],
+ "unsupported": [
+  "responded",
+  "compared",
+  "shares",
+  "tikom",
+  "titor"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains Mishna 5:11 and examines three stages of anger: the initial feeling, rage, and holding a grudge. He discusses the Rambam on revenge, how Yosef responded to his brothers, and the teaching that anger is compared to Abodah Zarah. He also shares parables on gaining perspective and judging people favorably before Shabbat.",
+ "subjects": [
+  "Mishna 5:11",
+  "Four temperaments",
+  "Three stages of anger",
+  "Lo Tikom and Lo Titor",
+  "The Rambam on revenge",
+  "Yosef HaSaddik",
+  "Anger compared to Abodah Zarah",
+  "Judging favorably",
+  "Shabbat and the fire of anger"
+ ],
+ "questions": [
+  "What are the three stages of anger described by Rabbi Mizrahi?",
+  "What is the difference between taking revenge and bearing a grudge according to the Rambam?",
+  "Why is holding a grudge harmful to the person who carries it?",
+  "How did Yosef avoid holding a grudge against his brothers?",
+  "Why is rage compared to Abodah Zarah?",
+  "How can shifting perspective and judging favorably remove anger?"
+ ],
+ "quality": "good",
+ "terms": "thank angry anger feeling grudge guy car theres youre stage realize called gets holding someone upset didnt hashem person whats even hebrew hit rage always cant dont english feel give good help life nothing quickly step talking thats three doesnt fire forgive forgives hasid hes initial mind noah often revenge somebody tell victim whatever wrong yourself able amen aware beautiful best borrow bother bye cancer carry chairs changed context day diagnosed different door easily easy enter first forbidden four friend fuse giving god guys hard head heres hey hold huh insults invite kasha keys kids light look loses mishnah neighbor next number opposite people problem punching rabbis referring reflex remembering second shabbat should shouldnt somethings sorry speak spoke stages still temper theyre torah try word yesterday yosef act allowed alluding although another anyone ask attacked avodaz avoid away back backyard bad barely bearing benefit bhamatoh bible bless blessing bothers bottom break brothers brushed bsharao calm careful challenges chapter christ city coal comes coming constantly control cup cut dangers destroys difference disguise doubt ego else entitled esh everyones example examples explains fading farm father fault favorably five forbid fourth frustration fzedo gain gave getting goes gone great hakaf hapain happens hara hashabbat hashovey hatzadik health heart history holds home human hurt hurting hurts idolatry ilu imitating immediately insult job judge kaaz kicking kid kli knocking kodakor korea later laws lchoss lchoz lens letting line listening lists looks lord lose loss loti lotikol lotikon lotitor love lratsot lratzot matter mega middan million mishna money morning moves nasty netira never new nice night obviously offset onto opportunity order outweighs oved pacified parable party pasuk peace peaceful peoples performance personal personality perspective please possible prakavot pray put que rabotai rambam rare rashaa reach realizes relationships remember return rip ruined sad sadiq sell send shalom shirt short siddiquim silliness sir slamming sleep sold somehow sometimes soon state stay steps stole strategies studying sudden suffering suffers sure sweet tactic take talk tear temperaments tevaaru text thanks third thought thud time took tor tricky upsets usher vkashi walk walked wall wants wear week weight werent weve whoever whole won work world yatsah years yelling yet yom zekruh",
+ "words": 1673,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

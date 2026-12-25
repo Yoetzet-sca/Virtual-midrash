@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:d5f9a4bf-3978-4f57-b186-03d6bb6f1b97",
+ "title": "Korach: Rabbi Joey Faur on the Truth About Leadership",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Introduction to Parashat Korah",
+   "about": "podcast introduction, Korah's rebellion, Moshe Rabbeinu and the contest"
+  },
+  {
+   "at": 111,
+   "title": "Kedusha, Magic, and Korah's Claim",
+   "about": "Moshe Rabbeinu's perspective, segulot, magic, Korah's claim that all are kadosh"
+  },
+  {
+   "at": 343,
+   "title": "The Test of the Mahtot",
+   "about": "Moshe Rabbeinu offering the incense test, hierarchy of kedusha, leadership"
+  },
+  {
+   "at": 538,
+   "title": "The Impact of the Meraglim",
+   "about": "the spies dying for their opinion, Korah's anger, questioning Moshe Rabbeinu"
+  },
+  {
+   "at": 726,
+   "title": "Hashem Intervenes and the Earth Opens",
+   "about": "Hashem showing control, the earth swallowing Korah, fear of magic"
+  },
+  {
+   "at": 979,
+   "title": "Stopping the Magefa and the Mizbeah",
+   "about": "the plague, Aaron using fire from the mizbeah, unequivocal miracle"
+  },
+  {
+   "at": 1237,
+   "title": "Leaving the Egyptian Paradigm of Avodah Zarah",
+   "about": "Egypt kings controlling gods, Hashem controlling Moshe, Avodah Zarah"
+  }
+ ],
+ "unsupported": [
+  "episode",
+  "shaped",
+  "authority",
+  "struggled",
+  "abandon",
+  "rather",
+  "impact",
+  "stopping"
+ ],
+ "claims": [],
+ "summary": "Rabbi Joey Fa'ur examines the rebellion in Parashat Korah and the test of the mahtot. He explores how the episode of the Meraglim shaped Korah's claims about kedusha and authority. He explains why the people struggled to abandon the Egyptian idea of leaders controlling gods rather than Hashem being the true source of Moshe Rabbeinu's leadership.",
+ "subjects": [
+  "Parashat Korah",
+  "Moshe Rabbeinu",
+  "Het HaMeraglim",
+  "Mahtot and incense",
+  "Kedusha and magic",
+  "Aaron and the Kehuna",
+  "The Magefa",
+  "Avodah Zarah and Egypt"
+ ],
+ "questions": [
+  "Why did Moshe Rabbeinu test Korah with incense instead of simply telling him he was wrong?",
+  "How did the episode of the Meraglim influence Korah's arguments?",
+  "Why did the people suspect Moshe Rabbeinu was using magic to kill his opponents?",
+  "How did Aaron stop the magefa with fire from the mizbeah?",
+  "What Egyptian idea of rulers and gods did Bnei Yisrael struggle to leave behind?"
+ ],
+ "quality": "good",
+ "terms": "moshe leadership god korach thats magic controlling holy answer hashem people hes magical test kadosh moshes whos access argument leader should theres come control dont magifah rabbi take thank torah whats whole faur happens leaders rabbeinu source stop trying back certain comes establish mahtot perspective question youre able answering discussion doesnt every fact ground idea kedoshim kedushah killing opinion problem second shalom suddenly takes understand adato around bring context decide else everybody everyone gods ideas incense israel kiddushah killed korachs mission nation single understanding using aaron asking brought clear coming continue egypt end entire equal etc guys haran holiness hopefully incenses intervene intervenes ish jewish kiddusha korah makes open opens opponents ourselves podcast potentially power previous realizes saying sense shabbat still tells themselves theyre third time upon wants angry animals answers anyone ask based big close created crisis curious day eidah emma equals establishing everyones factor faita family fashion fire first forces framework fundamentally gets getting help instead interaction interesting isnt jews kedusha kills kodach look magefa make member meraglim mezbah miragelim necessarily new others outside paradigm parasha parashah parashat person point possible probably reality rebellion religions sharing shouldnt show solidify special stops story strengthen supposed taking talking tememi thinks took true try understood upset used uses wand weeks welcome werent whatever within work yisrael aarons according achdut across actual ada adat admonai against ago agree ahta aliyah allow allowed alon along alongside already among ananim anger ani animal another antiquity arguments arm artifact asher asherufim ashkenazi asked assuming assumption atan aviram avodah avunat away bad barash beach beat begin beginning beito believe berit bigger blame bmagifah bnai boker bottle bought breaking breaks brings buying came candid cant carrying case casualties caught caused chaare charge chas chaz choose chosen claiming claims clearly closes coincide collaboration collected comfort communal complain complicated concept conclusion confirmed congregation connecting consumes contest conversation coolest corahs couple cousin cross cutlers david dayan death deaths deciding decision deepened deepens deeper demagification dependent desert deserve deserves destroy didnt die died difference different direction disagreement disagrees discussing divinity dominance done driving earth eat edah elaborate elav elevated elohim elses emmas eres even ever everybodys everythings exactly example existed exit exiting exposed eyes face failed famous famously farm felt fight find flu followers former forth forward founder fundamental game generation gifts given goal grandfather great greatest guess guy hakorah halacha happen happened happening hara hard haron hasnt havukodat heard heres hidden hierarchy hits honest honored horizontal hows huge idf idol ikar ikat ikribu imagine important importantly incantations indeed information insert instance interdependent interested interpret involved issue itself joey jordan jose judaism kalabuzgash kehuna ketorah khan khartumim khora khoraf kid kiddush kiddushim kill king knows koach koran land lashon last laws leads least leave lens less lesson level leviim listen looking lord machlokot machtot machtov made magically magician magifa maguefa mahto making manhattan may meaning meaningless measure medagalim megan megillah memteh men mentality message might mincha mind mine miracle mizbeach moed moment moses moshea move mystical name namely nations nechaleot nechitzara nehoshet next nicest obviously odd onto operating orwell overlooking owed owns pans paratrooper paro part path pent perhaps persists perspectives phenomenal place places plague pleasure political porch possibility premise pretext pretty priesthood promised prophecy prophesizing proposed proprietary prove proved psukim ptehoel publishes punishment qaanim quick quite rabbinic rains raymond reaction read reading real rebellions receive recommend reconnaissance remember result resulted revolves ritual river rubbed sadic sake salem seeing seems segulot sends sent shah share shared shift sitting situation society somebody somehow sometimes somewhere song sorts sparked specific square started starts status structure successful summarize summary superstitions supposedly sure swallow swallows system talk tarashat taught teach tell telling therefore theyll thinking though thought thoughts told touches truly trust truth tsalamor tshelo tuma undermining unequivocal unfairly unless use usually vadabar vague value vested vkriv voice vteh vyodah wait warns wasnt watching ways week weve whereas wheres whether wisdom words works world worshiper wrong yaffe yahshua years yeshua yet yourself youve yuki zarah zavar zone",
+ "words": 3536,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

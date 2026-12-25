@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4264",
+ "title": "Zeraim Berachot- Introduction",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Division of Masekhet Berachot",
+   "about": "nine perakim, Keri'at Shema, Tefillah, Berakhot"
+  },
+  {
+   "at": 59,
+   "title": "Topics of Each Perek",
+   "about": "Kavanah, Tefillah times, meals, Bet Shammai and Bet Hillel"
+  },
+  {
+   "at": 164,
+   "title": "Topics in the First Perek",
+   "about": "Arvit, Shaharit, body position, Parashat Sisit"
+  },
+  {
+   "at": 215,
+   "title": "Goal of Mishna Study",
+   "about": "becoming Talmide Hakhamim, Rabbi Yehuda HaNasi, oral law"
+  },
+  {
+   "at": 265,
+   "title": "The Rambam and Pirush HaMishna",
+   "about": "Rambam's first work, Shmona Perakim, 13 principles of faith"
+  },
+  {
+   "at": 310,
+   "title": "Four Goals of Rambam's Pirush",
+   "about": "Perush HaMilim, introductory iyyun, concise Gemara, Halakha"
+  }
+ ],
+ "unsupported": [
+  "dividing",
+  "sections",
+  "guide",
+  "encourages",
+  "everyone",
+  "grow",
+  "division"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem introduces Masekhet Berachot by dividing its nine chapters into sections on Keri'at Shema, Tefillah, and various other Berakhot. He presents the four goals of the Rambam in his Pirush HaMishna, which serves as the guide for this study. He also encourages daily study of Tanakh and Mishna so that everyone can grow as Talmide Hakhamim.",
+ "subjects": [
+  "Masekhet Berachot",
+  "Keri'at Shema",
+  "Tefillah",
+  "the Rambam",
+  "Pirush HaMishna",
+  "Rabbi Yehuda HaNasi",
+  "Bet Shammai and Bet Hillel",
+  "Birkat HaMazon",
+  "En Lomdim Halakha MiMishna"
+ ],
+ "questions": [
+  "What are the main topics of the nine chapters in Masekhet Berachot?",
+  "Why did Rabbi Yehuda HaNasi write down the Mishnayot?",
+  "What four goals did the Rambam have when writing his Pirush HaMishna?",
+  "Why does the Rambam rule on the Halakha at the end of each Mishna?"
+ ],
+ "quality": "good",
+ "terms": "mishnah berachot shema deal first pedic move understand kriyat halakha masechet perakim appropriate kavanah pirush speak stems study tefillah throughout wants wrote able day different follow minutes mishna needs position tanakh text time age along another barachot bet cannot chapters concise covers dont eight end exempt four framework gemara give halacha hananbaam haram harambam ill introduction judaism kiryat law learn machloket main memorize mishnayot next nine ones oral peh people perek perush prashat quick reading remember second shacharit shiba someone spending split talmud tangents thank thats torah various work years according add afterward afterwards aharonah already amazon amongst anasi ancient answer approach approximately arambam arbit arguing arvit attention away baam background bams based basis beforehand berakhah bichat birkot biyu body bottom brought came center coded com comes comments conclusions connect covering dirasha discuss dynasty eating ebi economy educating eighth either encounter engage entire essence even experiences external factors faiths famous fifth figures final fit flow following foremost foundation fourth frame gives goal goals god greatest hakhanim hamilim hamishna hear hebrew hes hillel hope identity important inappropriate interesting introduce introductory ishtana itll iyoun jesse jews journey judaic jump kalacha kavana keep keeping kiriat last lastly layman leaders least lens liberty line look loyalty made mahdokot mahloket masih may meal meant mentioned mentions midot mikdash mindset minyan mishnahatu mission named needed neither night ninth nomdim obligated ocean order originally others parallel paralleling pay pedag perak personality perusharamban phrases piece point posse present presenting probably program pyrrhusa questions quickly read recorded rishonim rishonims salem saw secondly sees serve seudah seventh shammai share shemav shmona short shorter side sitting six sixth speaks standing start statement statements still studying summary surrounds take tamideh teaching tell terms themes third thirdly three thunder title together tool topics towards tries truly tverakot tzitzit uda unifying vayomer wanted welcome went whats whole whos words woven writes writing written year young zimun",
+ "words": 1140,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

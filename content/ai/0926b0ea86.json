@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:232d6e8f-0a5d-478b-a1fc-7bbeb698175c",
+ "title": "Unpacking Midrash Perashat Korah Episode 2 - Say Nothing",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Rebellion and the Ketoret Test",
+   "about": "Korah Moshe Rabbenu Ketoret test Borei Olam"
+  },
+  {
+   "at": 62,
+   "title": "Moshe Questions Korah About Aharon",
+   "about": "Moshe questioning complaints against Aharon Datan and Abiram"
+  },
+  {
+   "at": 126,
+   "title": "The Midrash Explains Korah's Silence",
+   "about": "Midrash Korah staying quiet avoiding embarrassment from Moshe"
+  },
+  {
+   "at": 231,
+   "title": "A Lesson in Silence",
+   "about": "Mishna of Shimon shtika silence less is more"
+  }
+ ],
+ "unsupported": [
+  "highlights"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Korah that asks why Korah did not answer Moshe Rabbenu when asked about his complaints against Aharon. He explains the teaching of the Midrash that Korah stayed quiet so Moshe would not run circles around him and embarrass him. Rabbi Tobias also highlights a teaching from the Mishna about silence, noting that sometimes it is better not to speak.",
+ "subjects": [
+  "Parashat Korah",
+  "Moshe Rabbenu",
+  "Rebellion of Korah",
+  "Aharon",
+  "The Ketoret test",
+  "Datan and Abiram",
+  "Midrash on Korah not answering",
+  "Silence (shtika)"
+ ],
+ "questions": [
+  "Why did Korah not answer Moshe Rabbenu when asked about his complaint against Aharon?",
+  "How does the Midrash explain Korah's silence during the rebellion?",
+  "What test with Ketoret was proposed to show who was chosen by Borei Olam?",
+  "What lesson about speech and silence does Rabbi Tobias draw from the Mishna?"
+ ],
+ "quality": "good",
+ "terms": "korach moshe answer aharon argument hes midrash able conversation person rebellion stay youre against better bring come complaining day embarrassed ketorit nothing number proof rabbeinu sent sometimes yesterday youll absolutely around call challenging chose chosen circles created didnt even fashion give guys haron hope house knew leg looking lose men mishnah pasuk proposed question quiet reason run saying silence silent smart stand took trouble uncle war went 28th abhinam accepted ahead aleph along amari amongst answered aron ashhtika asked asks atan attention avot away basis began ben beno best borei camp catalyst chachami challenge chance claim close coming complaint continue couldnt course days dignified doesnt dont embarrass ensues essentially everyone famous foot found gadalati gadot getting gloss great grew guy hevom himself idea incredible instead interesting knowing kohen kol korachs laguf learn less lesson levish life lines love matati moment moshes mouth need nowhere olam omer opening parashat particular paying perek pesukim picks pirkei place point prashimenoz problem prove proves purpose put raa rabbis read rebelling revinam sheen shimon shlo silly sivan soa speak stupid taana take takes taking talking tat tatan tellinu test thats tit tochotav today toelet tov unpacking upon verbal vkevan volot waged waging warranted whichever within word words wouldnt wrong yamai yoilo yudzayin",
+ "words": 882,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

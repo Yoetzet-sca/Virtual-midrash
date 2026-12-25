@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1DBxIkB3hXy5VjL334ZIo1",
+ "title": "5:10 - Sedom",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 49,
+   "title": "Four Character Types in the Mishna",
+   "about": "four traits and mine is mine and yours is yours"
+  },
+  {
+   "at": 142,
+   "title": "Midat Benonit: The Average Trait",
+   "about": "benoni saddiq hasid and the Meiri on being consistent"
+  },
+  {
+   "at": 420,
+   "title": "Midat Sedom and Benefiting Without Loss",
+   "about": "Sedom zeh nehene vezeh lo haser and shade from a tree"
+  },
+  {
+   "at": 650,
+   "title": "Rav Levi Yitzchak and the Beggars",
+   "about": "communal enactments beggars the Hafetz Hayim and Sedom"
+  },
+  {
+   "at": 836,
+   "title": "The Greed of Sedom and Personal Agendas",
+   "about": "wealth shaping viewpoints bias and the guidance of Torah"
+  }
+ ],
+ "unsupported": [
+  "identifying",
+  "approach",
+  "concept",
+  "shares",
+  "involving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi discusses the Mishna in Chapter 5 describing four character types, focusing on the attitude of mine is mine and yours is yours. He explains the two views identifying this approach as an average trait or as the trait of Sedom, examining the Gemara concept of one benefiting without causing a loss to another. He also shares a story involving Rav Levi Yitzchak regarding beggars and explores how wealth and greed shape personal viewpoints.",
+ "subjects": [
+  "Mishna Chapter 5",
+  "Sheli sheli veshelakh shelakh",
+  "Midat benonit",
+  "Midat Sedom",
+  "The Meiri",
+  "Zeh nehene vezeh lo haser",
+  "Rav Levi Yitzchak",
+  "The Hafetz Hayim and Ahavat Hesed",
+  "Greed and personal bias"
+ ],
+ "questions": [
+  "What does the Mishna mean by \"mine is mine and yours is yours\"?",
+  "Why is an attitude of \"mine is mine and yours is yours\" viewed by some as the trait of Sedom?",
+  "What does the Gemara mean by \"zeh nehene vezeh lo haser\"?",
+  "What did Rav Levi Yitzchak say when town leaders wanted to stop beggars from visiting homes?",
+  "How can personal wealth and desires shape a person's values?"
+ ],
+ "quality": "good",
+ "terms": "dont thank mine guy take thats hes people consistent money new doesnt believe benefit even policy whats world agenda call cant didnt house life live person sedom shellis should always anyone beggars enactment god good ill least lose need shall shellish shelly support times used attitude benoni called came chesed come convenient first four gemara geser give greed home meeting mishnah morning number rabbi shade situations someone sudden theres thought values word words work yitzchak adopt allow already ask back based benefits benonit bring built cause certain change character close continuing cost course day decided expect figure find follow getting government groups happened hasid hunger israel land language level levi meetings nothing others ourselves pious property protect purim rav ready recognize result saddam shelach sheli shell shellach side sitting sorry studying therefore torah towards tree truth type types tzedek unbiased venoni version wanted without wouldnt years yisrael yourself youve zomida able adam affluent against agendas agree ahavat allowed altruistic amazing amount aniim anyway area asked assumed attention average aware bad bane bardichev barditch begging believing ben benonis benuni berdichev best better bezat biases big bin blame bless blessed blessing book bracha breathe business busy carbon cetera chaim changes chapter charge chasir chassid city coins collect comes comfortable communal community conclude congregate conscience contradiction cordial costs country created creator curse dates decision diaper dioxide distributed door doors draft easier enact eretz eventually everyone example faces family far fascinating fed fine five forbid forefathers friends front frown frowns fun fund general gesser given giving grouchy guide hafez halakha halavai hanaruch happy hard haser hashem haysedi heads hello help heritage higher holy honey hoping hot however hypocrisy imagine important included inconvenient instead institutions interdependent invited journey keula later learning left listen living local location logically looked lord loss lover made man may means medina medinah meiri mentality mess midot mind mishnayot mod mom muscle myself nehenne obviously olam omrim oni onit opinion opposite origin ota otherwise outside parents pay pekah personal pesah phrase places planted pleasure position prejudice priorities problem professor proposal propose proposed realize refer refuses religion root runs saddiq sadik sadiq seem self selfish selfishness sense shalom shaped shem shower shua shul shushan sidon smile society sodom sometimes spit stipulated story strive subconscious subtle sufficient supportive synagogue takes taking talking tanyas tav team tell ten thay though thousands today told town trees tzaddik tzedakah underlying understand unfortunately universe unless upset using vado vam viewpoints views vlevi vot wake walk wasnt wealthy welcome went wicked wife wins wont worked yell yeshivas yeshua youre zechut zero zomidat ושרי שלי שלך שרי",
+ "words": 2052,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:b3da2896-7175-4c08-a7e8-16d4b8ddba10",
+ "title": "Devarim: Rabbi Joseph Beyda on Moshe's roles",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Differences in the fifth book of the Torah",
+   "about": "Sefer Debarim and Moshe's changing role"
+  },
+  {
+   "at": 99,
+   "title": "Moshe as spokesperson and prophet",
+   "about": "roles in Shemot, Vayikra, and Bemidbar"
+  },
+  {
+   "at": 289,
+   "title": "Miracles and the Rambam",
+   "about": "otot, mofetim, provider, and necessity"
+  },
+  {
+   "at": 483,
+   "title": "Becoming Moshe Rabbenu",
+   "about": "limits, words, and teaching the people"
+  },
+  {
+   "at": 739,
+   "title": "The noble frustration of teaching",
+   "about": "education, lack of control, and student independence"
+  },
+  {
+   "at": 978,
+   "title": "Leadership and free will",
+   "about": "Rabbi Jonathan Sacks, great leaders, and free will"
+  }
+ ],
+ "unsupported": [
+  "functioned",
+  "requires",
+  "accepting",
+  "prophet",
+  "frustration"
+ ],
+ "claims": [],
+ "summary": "Rabbi Beyda discusses the shift in Moshe's role as the fifth book of the Torah begins with Parashat Debarim. He surveys how Moshe functioned as a spokesperson, provider, and miracle worker throughout Shemot, Vayikra, and Bemidbar before becoming an educator known as Moshe Rabbenu. He examines how teaching requires empowering students to stand on their own while accepting the limits of an educator's control.",
+ "subjects": [
+  "Parashat Debarim",
+  "Moshe Rabbenu",
+  "roles of Moshe",
+  "the Rambam (Maimonides)",
+  "miracles out of necessity",
+  "teaching and education",
+  "Rabbi Jonathan Sacks",
+  "free will"
+ ],
+ "questions": [
+  "Why is Moshe called Moshe Rabbenu even though that phrase does not appear in the Chumash?",
+  "How does Moshe's function in Debarim differ from his actions in Shemot, Vayikra, and Bemidbar?",
+  "What makes the work of a teacher both noble and difficult?",
+  "How does Rabbi Jonathan Sacks describe the difference between good leaders and great leaders?"
+ ],
+ "quality": "good",
+ "terms": "moshe hes people thats youre hashem book torah rabbi big miracles rabbeinu amazing happen call great spokesperson back books feel happens make needs role teacher thank time whatever whats words cant devarim done jewish theres without beautiful bnai certainly deal didnt different dont end fantastic guys human leader leaders navi part person shemot take tell yisrael beginning challenge create divarim doesnt educating especially first free giving ill important interesting land last limits lots meaning mess miracle moshes nature physically plays podcast rav read shepherd someone sounds student stuff teaching theyre today ultimately used vayikra week weeks word wouldnt accomplish accomplished anymore becomes beings bmidbar called certain change changes communicates continues control course definitely doorstep else empowered entities followers food four fun gets gives god good grader hanavi hard hit hope incredible ish itself job known least life listen look magic makes man means measure mind mouthpiece nabi name nothing offering parasha parashah paro parol place powerful pretty previous problems promised quote rabbenu referred rest robin rock roles sachs seeing set shalom shifts show since slaves sometimes speaks start story substantially successful sudden telling therefore third thought throughout travel typical water weve whoever whole worker youll abilities ability able abodaz absolutely actively adkan alive aliyadeh almost along alongside already annual another area around asked awesome ayet backslide baet base based beauty become becoming beda beforehand behind beida beyond bidit bimitbar born bringer builder builds came capable case category causes chagrin character charisma chumash clearly communicating communication compare consistently constantly conversation cool coordinator copperfield couple critical culmination david day deeper defining delivers devanim dharim die difference difficult dig disposal doer doubt drag edetz educated education educator educators egypt egyptians either eleha empower engaging entire eretz erotic everybody everyone example examples excellence excellent exciting expected extremely fail falls feeds feet fifth figure figured final finish finished flock focuses follow forceful foundation frustrating future gar getting gevarim goal greatest greatly grow guess guidance haish hanan hands happy har harai hello helping hey himself honestly host huge humility immortalize impact importantly incredibly independent intended israel issues joined joining joseph jump kanaan keep lawgiver leave legit lens lesser letting limit listeners literally live made magician main making makot may melech message messages might military mishkan mistakes moav mofetim month moshan moshez narrative nebuah necessity never nevoah new next nice niveau nivoin noble none nope note offer order originally others otot ototem padasha pain par parashat parents particular parts past performed personally perspective picked pieces pillar pimidvar places play political power practical profession property provider providing rambam ravano reason redeemer results sacks sad saves sea second seen sees sefer send sent serves setbacks shabbat shafan shift sihon sinai solves somewhere speaking spending spent splitting stand starting starts status step stick still strahler strong style supposed sure system takes taking talk talked talks task teachers temporary tevarim tindus told tragic translation trend try turn type variety vayikran vegas version vmidbar wait wants wasnt watched watching ways weak welcome wheres whether whos wipe work wrong yep young youve",
+ "words": 3073,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

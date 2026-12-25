@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "vivien-hidary:d04d2023-f908-4188-a0d4-6e6515cb7673",
  "title": "Terumah 2026",
@@ -8,51 +8,89 @@
  "chapters": [
   {
    "at": 111,
-   "title": "Terumah and Moshe",
-   "about": "terumah Moshe Bnei Israel"
+   "title": "Hashem Commands Moshe Regarding Teruma",
+   "about": "Hashem Moshe Bnei Israel Teruma sanctuary"
   },
   {
    "at": 483,
-   "title": "The Earth and the Footstool",
-   "about": "earth footstool verses"
+   "title": "The Haftara in Yeshayahu",
+   "about": "Yeshayahu heaven earth sanctuary"
+  },
+  {
+   "at": 997,
+   "title": "Elisha and the Sanctuary in Melachim Bet",
+   "about": "Elisha Melachim Bet Shunem room"
+  },
+  {
+   "at": 2055,
+   "title": "The Shulhan and the Menora",
+   "about": "Shulhan Menora Mishkan Kodesh Kodashim"
   },
   {
    "at": 2437,
-   "title": "Ruach Elohim",
-   "about": "spirit wind breath"
+   "title": "Connections to Creation in Beresheet",
+   "about": "Beresheet Ruah Elohim creation of man"
   },
   {
-   "at": 2871,
-   "title": "Forming Man",
-   "about": "breath nostrils face"
+   "at": 3016,
+   "title": "Mizbeah HaZahab and Ketoret",
+   "about": "Mizbeah HaZahab Ketoret Aharon"
+  },
+  {
+   "at": 3452,
+   "title": "The Three Crowns and the Joy of Adar",
+   "about": "crowns Torah Kehuna Shem Tob Adar Purim"
   }
  ],
  "unsupported": [
-  "spoken",
-  "mentions",
-  "severe",
-  "audio",
-  "corruption",
-  "recording",
-  "unintelligible",
-  "footstool",
-  "forming"
+  "hashem",
+  "commanding",
+  "construction",
+  "sanctuary",
+  "sacred",
+  "vessels",
+  "menora",
+  "mizbeah",
+  "alongside",
+  "passages",
+  "beresheet",
+  "melachim",
+  "crowns",
+  "kehuna",
+  "shem",
+  "connects",
+  "themes",
+  "adar",
+  "purim",
+  "commands",
+  "haftara",
+  "yeshayahu",
+  "elisha",
+  "connections",
+  "creation",
+  "hazahab",
+  "ketoret"
  ],
  "claims": [],
- "summary": "Mrs. Hidary examines verses regarding terumah and taking portions for Bnei Israel. She discusses words spoken to Moshe and mentions the spirit of God. Due to severe audio corruption, much of the recording is unintelligible.",
+ "summary": "Mrs. Hidary discusses Parasha Teruma, focusing on Hashem speaking to Moshe and commanding him to speak to Bnei Israel about taking Teruma. She explores the construction of the sanctuary and its sacred vessels, including the Menora, Shulhan, and Mizbeah, alongside related passages from Beresheet and Melachim Bet. She also examines the three crowns of Torah, Kehuna, and Shem Tob, and connects the sanctuary's themes to the joy of Adar and Purim.",
  "subjects": [
-  "Terumah",
-  "Moshe",
-  "Bnei Israel",
-  "Taking portions",
-  "Ruach Elohim",
-  "Menorah",
-  "Shulhan"
+  "Parasha Teruma",
+  "Hashem commanding Moshe regarding Teruma",
+  "Building the Mishkan and Bet HaMikdash",
+  "Haftara in Yeshayahu",
+  "Elisha and the woman of Shunem in Melachim Bet",
+  "Creation in Beresheet",
+  "The Menora and the Shulhan",
+  "Mizbeah HaZahab and Ketoret",
+  "Crowns of Torah, Kehuna, and Shem Tob",
+  "Mishenikhnas Adar and Purim"
  ],
  "questions": [
-  "How many times does the word terumah appear in the opening verse?",
-  "What instructions are spoken to Moshe for Bnei Israel?",
-  "What is meant by the phrase Ruach Elohim?"
+  "What does Hashem command Moshe to tell Bnei Israel regarding the Teruma?",
+  "How does the story of Elisha and the woman of Shunem in Melachim Bet connect to making a sanctuary?",
+  "What vessels of the Mishkan are discussed, and what are their functions?",
+  "How do the three crowns of Torah, Kehuna, and Shem Tob relate to the sanctuary?",
+  "What is the connection between the joy of Adar and the themes of the Parasha?"
  ],
  "quality": "poor",
  "terms": "elohim god jbz pym terumah vayidom בתוכם aharon appears believe bnei breath building creating dom earth hes hold israel kolde lak mama man merachefet moshe perasha portions raglay ruach speak speaks spirit take taking three times vehaaretz verse veruach wind word world בוא האוה היום המים וחתי ולח ועיקד ושב ושכנתי יהודים ישראל כחום כנתי פני שון",

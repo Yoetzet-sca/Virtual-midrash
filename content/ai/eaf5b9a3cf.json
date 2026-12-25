@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:d1e164c6-281f-4d44-9b8a-245468e6fb75",
+ "title": "Unpacking Midrash Perashat Shelah Episode 1 - Pleading Ignorance",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Parashat Shelah",
+   "about": "Parashat Shelah, the Miraglim, and the 40-year journey"
+  },
+  {
+   "at": 50,
+   "title": "Connecting Miriam to the Miraglim",
+   "about": "Midrash on Lashon Hara and Miriam"
+  },
+  {
+   "at": 103,
+   "title": "Knowing the Punishment for Lashon Hara",
+   "about": "Miriam's punishment and warning to the Miraglim"
+  },
+  {
+   "at": 231,
+   "title": "You Cannot Say 'I Did Not Know'",
+   "about": "Torah, Hakhamim, halakhot, and expectations"
+  },
+  {
+   "at": 287,
+   "title": "Following Kaleb and Yehoshua",
+   "about": "Learning the expectations and knowing Torah"
+  }
+ ],
+ "unsupported": [
+  "story",
+  "connecting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash explaining why Parashat Shelah follows the story of Miriam speaking Lashon Hara. He discusses how the Miraglim could not say they did not know the punishment for Lashon Hara after seeing what happened to Miriam. He teaches that a person cannot tell Borei Olam that they did not know when the Torah and Hakhamim clarify the expectations and halakhot.",
+ "subjects": [
+  "Parashat Shelah",
+  "Miraglim",
+  "Lashon Hara",
+  "Miriam",
+  "Moshe",
+  "Punishment for Lashon Hara",
+  "Eretz Yisrael",
+  "Kaleb and Yehoshua",
+  "Torah and Hakhamim"
+ ],
+ "questions": [
+  "Why does Parashat Shelah follow the story of Miriam speaking Lashon Hara?",
+  "Why could the Miraglim not say they did not know the punishment for Lashon Hara?",
+  "Can a person say to Borei Olam after 120 years that they did not know the law?",
+  "What lesson can be learned from the Miraglim refusing to learn from Miriam?"
+ ],
+ "quality": "good",
+ "terms": "didnt hara lashon learn parasha expectations lashonara miriam olam ramifications speak torah borei cant clear day midrash miraglim punishment should journey knew people send therefore use volumes wanted borel card clarified done eretz everyone famous great jewish land last men moshe new nonetheless parashah put severity speaking spies spoke take talked thats time together topic topics understand yisrael 20th afal amara anticipating anyone asks away bad baruch begin best bliss bode cases caution cautionary certainly chachamim choose circles clarify come connection couldnt course destined dice different differently end essentially exacted exactly excuse expected fail first follows forty gave getting god gone halachot happened hashem hashim hayinu hope ignorance kadosh kalev lahem laws learned lecha lekach lesson llmod lmiraglim mahu make maragim meaning meraglim miriams move neemad night onesh opens opportunity parashat pasuk pelomar person piken pithon problem promised proud punished rabbis rasu read realize realized recognize refused representative representing response roll sarat saying seeking sefarim severe shalach shavua shelach sister sivan spy step surely taken takes tale tell throw today took total tov tribe tribes try turn turning ulam ulams understood unpunished vashonara velo walk warning week wind woman wrote yadu yahshua yavinu year years yihye yodaim yourself",
+ "words": 844,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

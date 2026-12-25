@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4rpZGeoWPc7RBV5C6bk2sm",
+ "title": "5:11 - 4 Temperaments",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna on Temperaments and Money",
+   "about": "Pirke Avot 5:11, judging character traits, changing one's nature"
+  },
+  {
+   "at": 190,
+   "title": "Anger Stemming from Arrogance",
+   "about": "Ga'ava, root of vices, the Ramban's advice to speak quietly"
+  },
+  {
+   "at": 282,
+   "title": "Quick to Anger and Quick to Pacify",
+   "about": "Short fuse, damaging words, broken relationships, Tehillim 51"
+  },
+  {
+   "at": 517,
+   "title": "Slow to Anger and Hard to Pacify",
+   "about": "Calm exterior, holding a grudge, difficulty forgiving"
+  },
+  {
+   "at": 754,
+   "title": "Comparing the Short Fuse and the Grudge",
+   "about": "Gemara Gittin, instilling fear in the home, harm caused to family"
+  },
+  {
+   "at": 937,
+   "title": "The Self-Destructive Nature of Resentment",
+   "about": "Holding grudges, hurting oneself, forgiveness, Kohelet"
+  }
+ ],
+ "unsupported": [
+  "character",
+  "individual",
+  "stems",
+  "harms",
+  "stemming",
+  "self",
+  "destructive",
+  "nature"
+ ],
+ "claims": [
+  "Rabbi Mizrahi examines character traits related to anger based on a Mishna in Pirke Avot: Rabbi Mizrahi is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Mizrahi examines character traits related to anger based on a Mishna in Pirke Avot. He compares an individual with a short fuse who forgives quickly to someone who is slow to anger but holds a grudge. He also discusses how anger stems from arrogance and why holding resentment harms the person harboring it most of all.",
+ "subjects": [
+  "Pirke Avot 5:11",
+  "Anger and ga'ava",
+  "the Ramban",
+  "Tehillim 51",
+  "Masekhet Gittin",
+  "Fear in one's household",
+  "Holding a grudge",
+  "Kohelet"
+ ],
+ "questions": [
+  "What root character flaw causes a person to become angry?",
+  "Why is having a short temper harmful even if one quickly apologizes and forgives?",
+  "Between someone with a quick temper and someone who holds a long grudge, who causes more harm to others?",
+  "What does the Gemara in Gittin warn regarding instilling fear in one's household?",
+  "Why does harboring resentment primarily harm the person holding it?"
+ ],
+ "quality": "poor",
+ "terms": "guy hes hurting thank dont bad doesnt angry hold holding mishnah number person youre always anger quickly second short whats arrogance first forgive four good least live sense sometimes thats fuse makes people cant gets grudge guys hurt kids life shouldnt suffers taking understand allowed apologize blows calm everyone family fine forever forget himself house mistake nice rest restore revenge telling temperaments time wife amen around believe car change comes control easy great help holds later list loses midah minute money ones rather realize shabbat should talk tell temper theres theyll three types ways weekend whatever worse adam aim alright asking back better big biggest boy call called care carpet categories chapter come coming controlling danger different drop end even everyones fact fair fool forgives freak gaava gemara getting god hafif hand hard haro hell job last law leads lechos letter low make may middots mine minutes never new noah overall pacify persons point rabbi ramadan remember resentment sake saw side slowing slowly sounds teachers teshuva theyre truth upset victim wait waiting worst yelled yelling yodim accepts action actions address affected afraid aint allowing already amelah apologizes approaches arrogant asks aso avot baal baale become beginning behek behfesido beveto bis bless blew block blowing books born bosom bought break bring brother calling careful cares carrying certain changed changing chaos clean close closets comment comments connected consequence consuegro couldnt counter couple course courts cow create dad dads dangerous deorayta destroyed destroys didnt dies dinners dirty done drinking drunk easily eggshells ego either else enjoyed environment every everybody expresses externally extreme face fart fear fed fell fired fix floor follows force forgets forgot forward freeze friend gain gains gift giti give glory goes haama hamelech happen happens harboring head heads hear heaven held home honesty honey honking honor hoping hurts husband implicit impulsive infinite introduction ismikheni itself judging jump kaasol kaput kaseh kashe kasheh kashet kashi kemalaj kid kit knowing kohelet kosher koso label late laundry learn leave lech leirat leolam lesson lessons lich literally living loan long lost loud love lratsot luck matter means member memory miami middha middle midot mind mistakes morning moved moving musar name nedivat needs neither nerve next nikar noach noahs noise nothing obviously old opportunity outside page patek peace philippe planted please poison pork possibility possibly prakaya previous primary problem prompies put question rabotai rahman rationally reach ready reason relationships relax result results rohi rolex root rotate ruach ruin russia sad seat secondary seconds seed seeing sees sfarim shecht shechted shell shem shlomo sido sigh sirim sitting sleep smell soft someone somewhere son soot spectrum spend spill spilled spills spotlight stain stay strategies studying subcategory sued suffering surah sure table tadis take talking tavid teacher tehillim tehine temperament teshuvah tiniest tiny tired today told torah towards traits tree true try turned tzaddik ultimately undo unpack using vacation values version vices walk walking wasnt watch whenever whos willing win wise wives wont word wouldnt wrong wrote yanuhu yatera yatil yatsahev yatsas years yells youd yourself",
+ "words": 2504,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

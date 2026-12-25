@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4267",
+ "title": "Zeraim- Berachot-1-3: Laws that Officially End at Dawn",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Misvot That Apply Until Dawn",
+   "about": "Mishna Berakhot 1:3, Kriyat Shema, chatzot, dawn"
+  },
+  {
+   "at": 49,
+   "title": "Fats and Limbs of Korbanot",
+   "about": "halavim, evarim, korban tamid, olah, Amud HaShahar"
+  },
+  {
+   "at": 100,
+   "title": "Korban Toda and Eaten for One Day",
+   "about": "korban toda, Vayikra, ad boker, Rashi"
+  },
+  {
+   "at": 156,
+   "title": "The Seyag of Hakhamim",
+   "about": "Rambam, chibur, seyag, chatzot, fence min ha-abera"
+  },
+  {
+   "at": 216,
+   "title": "Rambam Versus Rashi and Bartenura",
+   "about": "halavim and evarim, chatzot, Rashi, Bartenura"
+  }
+ ],
+ "unsupported": [
+  "gimel",
+  "examples",
+  "toda",
+  "items",
+  "limited",
+  "apply",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem explains Mishna Gimel in the first perek of Masekhet Berakhot, discussing misvot that have an original time until dawn. He reviews examples such as burning the fats and limbs of korbanot and eating a korban toda for one day. He also presents how the Rambam, Rashi, and Bartenura understand which items Hakhamim limited to midnight with a fence.",
+ "subjects": [
+  "Mishna Berakhot 1:3",
+  "Kriyat Shema and midnight",
+  "Halavim and evarim of korbanot",
+  "Korban Tamid",
+  "Korban Toda",
+  "Sefer Vayikra",
+  "The Rambam",
+  "Rashi and Bartenura",
+  "Making a seyag until chatzot"
+ ],
+ "questions": [
+  "What misvot originally had their time set until dawn?",
+  "How late could kohanim burn the fats and limbs of a korban olah?",
+  "What is the time limit for eating a korban toda according to the Torah?",
+  "Why did Hakhamim set a time limit of midnight instead of dawn?",
+  "How do Rashi and Bartenura differ from the Rambam regarding fats and limbs?"
+ ],
+ "quality": "good",
+ "terms": "brought fats mishnah limbs includes dawn day kurban pasuk entire mentioned oil amud burning end evarim hour law list made midnight morning next set shema similarly tamid though todah vayikra actual animals boker burn came chachamim chatzot chibur continues different even frame halavim harambam hashahar kevus korban korbanot kriyat make mimenu mitzvah night perek put quotes time tulchatzot understand used achikita adam adin ahata allow allowed alone astari aula averah bartinura baruch bayom bchol ben berachot bet bham bokeh burns cant certain com commandment concern consume danshlamavdo deen didnt dont eat eaten eating eleh every exclude explains fence gezira gezra gimah give gizera god haboker hachamim hachemim hahu hakadosh halakha hanambam haram harbaim hashachar hatzot heaven ikar ikara include instances issue jesus jussie kaf karet keted kiriach kodashim koranim kula last later laws layla learns leave left literally maktir massechat meaning means men mention min mitmashich mitzvot mudashah mukhida need note ola olot original outside parenthetically part perform person peshat prolonged rashi reason reasoning sayag seba second seemingly sefer seiyag seller sheep side slide speak starting stays thank theres till together totuiro ulah understanding unique upsar using vechi veumram welcome whats wise yaechel yaniach yitizbiyachu yoke youre zayin zbech zebach zevachtu",
+ "words": 708,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

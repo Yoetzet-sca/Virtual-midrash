@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:70efbd27-544d-4f38-9944-7c025a163403",
+ "title": "Unpacking Midrash Perashat Beha’alotekha Episode 4 - Silly Excuses",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Covering the Bread on Shabbat",
+   "about": "Dew, the man in the Midbar, and covering Shabbat bread"
+  },
+  {
+   "at": 93,
+   "title": "The Reason Behind the Crying",
+   "about": "Midrash on family rules, arayot, and Matan Torah"
+  },
+  {
+   "at": 234,
+   "title": "Fake Excuses and True Commitment",
+   "about": "Alternative excuses, personal honesty, Shabbat, and Kashrut"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "spoke",
+  "tears",
+  "avoid",
+  "full",
+  "bore",
+  "behind"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Beha'alotekha concerning the Jewish people crying in the Midbar. While they spoke about the man and meat, the Midrash explains that their tears were really about the rules of intimate relations given at Matan Torah. Rabbi Tobias discusses how people create fake excuses to avoid full commitment to Bore Olam, Shabbat, and Kashrut.",
+ "subjects": [
+  "Parashat Beha'alotekha",
+  "The man and dew",
+  "Covering bread on Shabbat",
+  "Complaints in the Midbar",
+  "Midrash on crying lemishpehotav",
+  "Matan Torah and arayot",
+  "Commitment to Bore Olam"
+ ],
+ "questions": [
+  "Why is bread covered on both the top and bottom on the Shabbat table?",
+  "What does the Midrash reveal as the real reason the people cried in the Midbar?",
+  "Why were the complaints about meat and the man considered a facade?",
+  "How does the Midrash view fake excuses in relation to Shabbat and Kashrut?"
+ ],
+ "quality": "good",
+ "terms": "crying dont man commit create allowed complaining didnt excuses reasons top alternative bottom bread meat midrash people rules according complain covered day dew fake families family fell jewish moshe need new olam pasuk problem whatever another bad bode bothering continue fall figure find food hope instead intimate issue laws looking matan relation relations rid shabbat should thats told torah words 16th able ahead allow alls amount amram angry antoinah aside asks asma aunt awesome baishma barrier baruch basar became bocheh borei boundaries bridge cattle challenge come commemoration commentary continues conversation courage cover discussing doesnt doodat dude easy egypt ella end essence everyone exactly example excuse extraneous eyes facade fact fascinating first follow found front gap given gives haalotikhaa haarayot hakadosh hamakom haneesaro happening harayot harmonize harped hashem hayu heach heard hobat honest human idea income kashrut kday kigon lahatir lahem layer learn left lemishpechotav lifrosh limitations limiting longer look maalilah matters meachare meaning means midbar min minishotahem missing mitzrayim morning mount mutad mvakshi negative night nonsensical obstacle odds often opening opt original otherwise ourselves part past person pesachim pesukim picking pnashu points problems psyche push rather read real refrigeration regarding reminiscent sexual shainoset sheep shintavol sivan stepsister strengthen supposed symbolic taam table talked tarashat tent terms time today traveled tremendous true trying understand unpacking used wasnt ways whats wonderful work yesterday",
+ "words": 1002,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

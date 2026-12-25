@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2395477647",
+ "title": "Rosh HaShanah on Shabbat: Silence",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pesukim in Parashat Emor and Parashat Pinehas",
+   "about": "Gemara in Rosh HaShanah, Yom Teruah, Zikhron Teruah"
+  },
+  {
+   "at": 97,
+   "title": "Music and the Wordless Experience",
+   "about": "listening to melody, wordless expression, shofar"
+  },
+  {
+   "at": 201,
+   "title": "Silence Beyond Words and Music",
+   "about": "limits of words, silence, Tehillim, Lecha dumiyah tehillah"
+  },
+  {
+   "at": 344,
+   "title": "Aldous Huxley on Silence",
+   "about": "Aldous Huxley quote, inexpressible experience, Eliyahu HaNabi"
+  },
+  {
+   "at": 410,
+   "title": "The Meaning of Rosh HaShanah on Shabbat",
+   "about": "hierarchy of words music and silence, Zikhron Teruah"
+  }
+ ],
+ "unsupported": [
+  "relationship",
+  "reaching",
+  "thoughts"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores the relationship between Yom Teruah and Zikhron Teruah when Rosh HaShanah falls on Shabbat. He compares words, musical melody such as the sound of the shofar, and absolute silence in reaching heights of spiritual experience. He also considers thoughts on silence from Tehillim and Aldous Huxley.",
+ "subjects": [
+  "Masekhet Rosh HaShanah",
+  "Parashat Emor and Parashat Pinehas",
+  "Yom Teruah and Zikhron Teruah",
+  "Sound of the shofar",
+  "Melody and music",
+  "Silence and Tehillim",
+  "Aldous Huxley on silence",
+  "Eliyahu HaNabi"
+ ],
+ "questions": [
+  "Why does the Tefillah say Zikhron Teruah instead of Yom Teruah when Rosh HaShanah falls on Shabbat?",
+  "How can silence connect a person to Rosh HaShanah without sounding the shofar?",
+  "What does the verse in Tehillim mean when it says Lecha dumiyah tehillah?",
+  "How did Aldous Huxley describe the experience of silence compared to music and words?"
+ ],
+ "quality": "good",
+ "terms": "shofar silence words experience rosh teruah hashanah day sound music experienced greatest year yom melody moment absolute another beyond cant feel first gemara hard remembering saying shabbat sounding terms theres truly wordless youre zichron baruch brings derasha describes even explain expression getting hakadosh highest instead life listen means musical person result structure tefillah tehillah thats together affiliated almost although away certain changed circumstance coming cry define definition describe dont doubt expressed expressing give gives hardest height hope huxley infinite initial lecha level never oftentimes orchestra order parashat pasuk point put read reason second should still talk tap tiroah torah understanding use walk yet yourself zikron able absence accompaniment across aldous alternatively always amut anandaf appreciate appreciation around ask awkward back beauty beholden beloved bet broadening broadens bunch chachamim challenging comes concept conceptualize concluded confine confined connect contradiction conversation days dealing death defined demamadaka derashev dialogue difficult dimensions dumia dumiyah ebb ecstasy eliyahu emor encapsulate english ever everywhere experiencing experiential explaining facet fall falls famous feeling fill filling flow following foremost full fullest fundamental giving goes good hanavis head heard heights help hes hierarchy higher hoping hows huin human impressed individual inexpressible initially inner inserts insignificant interpretation intuition ironically justice kavtet kol lakasha linkage linked lives love masachet might mystical name nearest need normal ones opportune opportunities opportunity ourselves pain part perspective pesukim philosopher pinechaz places pleasure possible potential potentials praise praising pray profoundly pure rather reality realize realizing regular remember remnants rest rise roshana secret selves sensation shabbaton sichron significant silent sitting someone somewhat sounds space speaking spirit spoken state suggest supposed tehillim thinking tiroir translate try tune turn ultimately understand utter walking week weve winning without wouldnt wrap wrote youll",
+ "words": 1401,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

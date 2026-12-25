@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4I7rH5X4QwtLPIqp4RCpJJ",
+ "title": "1:2 - The Jewish Tripod",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Shimon HaSaddik and Alexander the Great",
+   "about": "Anshe Keneset HaGedola, Alexander the Great's dream, and Shimon HaSaddik"
+  },
+  {
+   "at": 95,
+   "title": "The Three Pillars of the World",
+   "about": "Torah, Abodah, and Gemilut Hasadim as a tripod for Jewish life"
+  },
+  {
+   "at": 278,
+   "title": "Avraham, Yishak, and Ya'akob",
+   "about": "The patriarchs and their connection to hesed, prayer, and Torah"
+  },
+  {
+   "at": 466,
+   "title": "Relationships with God, Others, and Self",
+   "about": "Ben adam lamakom, ben adam lahabero, and Torah helping the inner person"
+  },
+  {
+   "at": 653,
+   "title": "Moshe Rabbenu and the Angels",
+   "about": "Why the Torah was given to humans dealing with challenges instead of angels"
+  },
+  {
+   "at": 792,
+   "title": "Free Choice and Rising Above",
+   "about": "Neshama and body, human free choice, and responding with ethics"
+  }
+ ],
+ "unsupported": [
+  "within",
+  "person",
+  "possess",
+  "challenges",
+  "rather",
+  "yaakob",
+  "rising"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi examines the teaching of Shimon HaSaddik that the world stands on three things: Torah, Abodah, and Gemilut Hasadim. He explains how these three pillars correspond to relationships with Hashem, with other people, and within a person. He also discusses how Moshe Rabbenu received the Torah for human beings who possess free choice to overcome challenges rather than for angels.",
+ "subjects": [
+  "Shimon HaSaddik and Alexander the Great",
+  "Anshe Keneset HaGedola",
+  "Torah, Abodah, and Gemilut Hasadim",
+  "Avraham Avinu and Hesed",
+  "Yishak and Abodah",
+  "Ya'akob and Torah",
+  "Ben adam lamakom and ben adam lahabero",
+  "Moshe Rabbenu arguing with the angels",
+  "Free choice between body and neshama"
+ ],
+ "questions": [
+  "Why did Alexander the Great step down from his horse when he met Shimon HaSaddik?",
+  "What are the three pillars upon which the world stands according to the Mishna?",
+  "How do Avraham Avinu, Yishak, and Ya'akob reflect the three pillars of Judaism?",
+  "Why did Moshe Rabbenu explain that the Torah belongs to humans rather than angels?",
+  "What role does free choice play in choosing between human and animal actions?"
+ ],
+ "quality": "good",
+ "terms": "het dat een hij torah als niet ben hebt ook wat van zijn dus maar three choice drie kunt even kan man aan doen dont guy hoe met oke prayer vandaag voor youre zei zou angels animals choose dan denk deze gaan good great hem hesed human kunnen moet moshe naar people perfect waar wil abraham adam alexander altijd amen animal bent creation die doe doet excel free guys halken heb hebben jew leven men mijn never nice obviously ons reminds someone today uiteen weet whatever world yitzchak allah alle allow allowed allows alone always andere angel angry avinu avraham become benieuwd chaos chesed complete dit enough eroeld every example excuse familie gave geen gewoon give god hashem hatzadik heeft help hier jewish jullie kingdom komen laatste learn make meer mishna need others overcome part plaats pray pride problem proud religion saw shimon stond tot veel went whole zeggen aalot aaluda abo abuda accept acceptable act adulterer adultery agedola ahmad akedat ali alive allemaal amad ameer amud anchor angelic ansheh applied applies asher ask asked assembly auschwitz avodah back bad battle beetje beide belangrijk belangrijke benadam bener bet betreft bijashkeem bless bokehren boundaries breath buddhisten built buiten business bye call care careful chad charge chassadim christianity close combinatie come comforting connecten conquer contribuut control controle correcte covet creents daar dag dank day deep definitivt dezelfde didnt doctor doel doesnt dream drieen earth echt either elkaar enviie envious era erg ethically faiths family feel feeling fences focuses fought frankl friend gaat galut gebenhut gegeven geiven geleden gemaraa gemelutra gemilut gender gepraat getting geventerder gevoelig gezegd ging goedemorgen gpt grow growe guess guf hahesed haia hands hane hart hassadin hatzidik heading heel hes heseid hezeh himself hiser historically holy honestly hoofdstuk horse however huh idolatry iedereen iemand iets impatient inaar individual inside instituted ishmor islam israak item jaakov jaar jealousy jewel job judaism juist kabbalah kanoot keep kijken kill kindness kineser kom korban korbanot kovet kreeg laatst lane laten leading learning legs leid lest lhaveror life line list live lived lmakon made main marry masakhet matter may meditation mekome melachia mente mevrouw mezelf millions mishnah mitzvah monee month morgen mortal muziek naksha neshaman neten next nodig nogal nonsense nou nummer ogen oli omer ona ones onze opportunityen overkomen partij passion paycheck pillars planet plekje praat prayt precies preserve previous pushes rabbeinu read realise recalls receive recht reflect relationships remaining represents requires respond responsibility rewijt rise roboter sadiqa saken samaritan samen schoonen seconde self selfish sense setting shahari sharet shemaon shemaona shimonat should sidur sol soldaten sometimes sorry standing stands starting stays steil stopt stories studeren surrender teach tegden tellen telling tells temple temptations theres third thoughts tijd time times toda toedt touch trains tredeek tripod turat tzadik uheis uit ultimately universe upset use value veal vertellen via victory viktor voelen voelt voorbij voorzien vriend vroeg vrouw vulgar waarom waren weaknesses wereld werk weten whoever wie willen woken woord word words writes yeshiva yochevo zadim zang zeg zelf zet zien zouden דברים העולם עומד שלושa",
+ "words": 1910,
+ "language": "nl",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

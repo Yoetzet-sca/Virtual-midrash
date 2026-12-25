@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:3b88e20a-7f90-40f3-84e2-237db6909dc4",
+ "title": "Unpacking Midrash Perashat Shelah Episode 4 - Remember the Journey",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sisit and the Sin of the Spies",
+   "about": "sin of the spies, latur, third paragraph of Shema, sisit"
+  },
+  {
+   "at": 55,
+   "title": "Why Put Strings on the Corners?",
+   "about": "kanaf, tehelet, Midrash question on garment corners"
+  },
+  {
+   "at": 105,
+   "title": "The Meaning of Kanaf and the Wings of Eagles",
+   "about": "kanaf, wings of eagles, miracles leaving Misrayim"
+  },
+  {
+   "at": 153,
+   "title": "The Four Corners and the Four Redemptions",
+   "about": "four geulot in Misrayim, journey from Abraham to Torah"
+  },
+  {
+   "at": 203,
+   "title": "Holding the Strings and Remembering the Journey",
+   "about": "morning remembrance, Bore Olam, miracles, representatives"
+  }
+ ],
+ "unsupported": [
+  "connection",
+  "mentioned",
+  "requirement",
+  "applies",
+  "linking"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the misva of sisit at the end of Parashat Shelah. He explains the connection between the corners of the garment and the wings of eagles mentioned when Hashem took the Jewish people out of Misrayim. He also discusses why the requirement applies to a four-cornered garment, linking it to the four redemptions.",
+ "subjects": [
+  "Parashat Shelah",
+  "Misva of sisit",
+  "Sin of the spies",
+  "Kanaf (corners of garment)",
+  "Tehelet",
+  "Four redemptions (geulot)",
+  "Wings of eagles",
+  "Abraham",
+  "Leaving Misrayim"
+ ],
+ "questions": [
+  "How is the misva of sisit connected to the sin of the spies in Parashat Shelah?",
+  "Why does the Midrash say sisit belong specifically on the corner (kanaf) of a garment?",
+  "Why does the obligation apply specifically to a four-cornered garment rather than one with three, five, or six corners?",
+  "What should a person remember when holding the strings of sisit every morning?"
+ ],
+ "quality": "good",
+ "terms": "should garment midrash olam cornered tzitzit course four journey put word carried corner corners day jewish kanaf parashat pasuk people remember specifically strings took bode bore came connected described done eagles garments given hashem hope incredible latur make miracles mitzrayim remind spies string take throughout today wear wings 23rd abraham ahead alls always ask asks beginning best blue bnai borei certainly chelet congregation continue continued conversation coroners creates days difficult discusses downs egypt ella end every everyone eyes favors feels first five forget genocide geulot give goes good great haaretz hand happened hashems heart hebrew history hold land literally means member mitzvah moment morning moshe myself nation paragraph parashah particular paul prayer privilege reason redeemed redemptions referring relay remembering reminder representative representatives ride rollercoaster salvation saved scripture sent shelach shema shoulders show sin since sitzit sivan six speak spy started sunil talking tatur taturu tell therefore third three times told torah trying unfolding unpacking ups watch wearing went wonderful words world yitzrayim ארבע בעלת וכנפות ולא ולמה חייבת כנפות מציסית שישית תליד",
+ "words": 680,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

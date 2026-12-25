@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:17ad079a-80b0-456a-ae44-2f95625c8cbb",
+ "title": "Beha’alotekha: Binyamin Fox on the Inversion of Jewish History",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 57,
+   "title": "Rabbi Soloveitchik on the Inversion of History",
+   "about": "The Rav's drasha and the scattered themes of the Parasha"
+  },
+  {
+   "at": 124,
+   "title": "The Inverted Nuns and the March Forward",
+   "about": "Vayehi binsoa haaron, brackets, and movement from Har Sinai"
+  },
+  {
+   "at": 365,
+   "title": "Inviting Yitro to Join Bnei Yisrael",
+   "about": "Moshe speaking to Yitro before traveling to Eretz Yisrael"
+  },
+  {
+   "at": 673,
+   "title": "The Mitonanim Compared to Ki Tisa",
+   "about": "Moshe's reaction contrasted with the golden calf"
+  },
+  {
+   "at": 878,
+   "title": "Immediate Desires and Values",
+   "about": "Looking inward versus looking forward to the national mission"
+  },
+  {
+   "at": 1046,
+   "title": "The Descent and Wandering in the Desert",
+   "about": "The inverted nuns, Parashat Shelah, and lessons for Jewish history"
+  }
+ ],
+ "unsupported": [
+  "titled",
+  "response",
+  "tisa"
+ ],
+ "claims": [],
+ "summary": "Binyamin Fox discusses Rabbi Joseph B. Soloveitchik (the Rav)'s teaching on Parashat Behaalotekha, titled The Inversion of Jewish History. He explains how the progression toward Eretz Yisrael peaks at the inverted nuns around Vayehi binsoa haaron and turns into a descent when Bnei Yisrael complain. The discussion also contrasts Moshe Rabbenu's reaction to the Mitonanim with his response to the golden calf in Parashat Ki Tisa.",
+ "subjects": [
+  "Parashat Behaalotekha",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Inverted nuns",
+  "Vayehi binsoa haaron",
+  "The Mitonanim",
+  "Yitro",
+  "Pesah Sheni",
+  "Parashat Ki Tisa",
+  "Eretz Yisrael",
+  "Har Sinai"
+ ],
+ "questions": [
+  "Why are there inverted nuns around the verses of Vayehi binsoa haaron?",
+  "How does Rabbi Joseph B. Soloveitchik connect the scattered parts of Parashat Behaalotekha?",
+  "Why was Moshe Rabbenu broken by the Mitonanim after having prayed for the people at the golden calf?",
+  "What did Moshe Rabbenu's invitation to Yitro signify before the journey?"
+ ],
+ "quality": "good",
+ "terms": "theyre point take thinking thats israel moshe theres thank within inverted torah whats parsha still almost back clear desert every hes history pesach time climax har land mishkan ready sinai looking move place should supposed talks years forward hashem rav yisrael yitro binyamin come comes first happening leading look open parasha vision weeks anyone dont emma future happens important jewish join lessons make moshes need nisan opposed part single takes afterwards ahead bnai bnei bring desires didnt end established happen holistically immediate instead interesting inviting law mitzrayim moving next paganistic parshat people salvation saying scattered sure talk trying wants week 13th bahibin brackets broader brought clearly coming curious day days distinction elements enjoy eretz four goes happened inside inversion later leads meaning menorah mission nones nuns ourselves parashah parashat path piece podcast prioritizing question rassal rather ravs raymond reaction reading rosal sauron second soharon speaking taking tells terms today travel turning values veitchik wanting welcome able ahib anymore anywhere around arun balotcha bechik behalf broadly broke build built came cant carbon caught chatz close closing defend descent describes desire different direction drasha earlier egypt episode etched everyone famous father final formally front golden great guess hashems havent headed hechal hodesh honored ill inwards itself ketisa leave left levim life lives lshinokyo makes march mentioned message name nation odazara opening outsiders outwards parashad partial pile play points progress progression pzuchim ratzot reads recite recognizing role rosh salvechik seems serve seven shabbat sheni soloveitchik staying story suddenly table talking tell themselves thought three together towards trumpets unable vahib vahibin value walking wandering wanted whole wide world writing year youre zarah abu act acting actual add advocate aggrandizing air amen apart appreciate arba aron arrived arsene asaf ashkenazi asking avodah awareness baalotcha baalotecha baalotka balatichah barashah based battle beautiful becomes beginning behalotecha behavior ben beniam benjamin benyamin big birth bitzalti blavim book bracket bracketed bracketing breaks breathe brilliance brilliant business calculation calf called camp camps caps carbonote carted center central chachan changed characterized chenny child childish chovav circles cloud commemorate compares complaining complex complicated confident connects consumption contrasts convention conventional cost craving creativity critical crux crying cucumbers culmination dangerous dayen declaration declared defends depressing dhabi differently difficult direct directionality disconnected distinguishes doesnt done door doors downward downwards draw echiks ending endless ends energy erected eriza especially establish etc event everywhere expect explaining explanation extend fall famously fast fate feel feney fight finally finding fine finished firstborns five flip focal focuses forever formal forwards foundation fox frame frames fulfill gathered gave getting goal god good grasp greatest gush haran harashah harcinah hard harsina havav havoshe heard heavy held help hierarchy high historical hit hitabutava hopeful hours ideas importance impure inaugurating inauguration indication internally invitation invitations invite invoke isnt ive jews joseph journey jumps keeping khala kill kinetic kittisa klal kriyatah languages lead leader leadership leaving lens leviim limits line listeners live living long lose madonna main making material matters maturity may meant metonanim middle military miraglim mishkans mitonini moses mosheh mozart myself nasa nasim national necessarily neck needed needing needs neisrael never nonetheless noons nudes obviously onto opened opens opportunity opposite order otherwise otseti pagan page parashiot per perfect perhaps pieces posture prasovicic printed problem process promised provides providing ptukim pura put qal qalai rabbeinu rca read reciting redemption reenactment reflected reflection reflections reflective refuses relay representative requirements resalvatrics retreat riff road rosalba rose rostovitchik rub running rusal ruvs salvatric salvatrics scene schlach seeing seemingly seen segment self sense sera serael serene serving shalom share sharing shemot shenai shot shows sidetracked sign sirem sit slav sohar son spent spiral spoke spreading stage stays steal step stories street strike stuck suf sukim sukkim taken tamil telling temp terrible text theme thesis theyve throughout tiep tirashot toddler told tomorrow tragedy traveling tries tuning turn tzvila ultimate understood unrelated upon upside upwards valuing vayira veitchek vejik vene verse view views vira wait waiting watermelon welcoming went weve willingness without wonder wont working wouldnt yamin yannan yitra zaharon",
+ "words": 3848,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

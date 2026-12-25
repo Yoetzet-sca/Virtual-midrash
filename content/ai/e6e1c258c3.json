@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2396127399",
+ "title": "Hatarat Nedarim Through a Messenger",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tradition of Hatarat Nedarim",
+   "about": "Torah verses, asmachta, and tradition"
+  },
+  {
+   "at": 101,
+   "title": "Harata and Petah",
+   "about": "Regret, opening, and Bet Din of three"
+  },
+  {
+   "at": 203,
+   "title": "Ravina and Agency for a Wife",
+   "about": "Story in Masekhet Nedarim and assembled judges"
+  },
+  {
+   "at": 363,
+   "title": "The Rambam and Tosfot",
+   "about": "Ishto kegufo and gathered Bet Din"
+  },
+  {
+   "at": 468,
+   "title": "Shulhan Arukh and the Ben Ish Hai",
+   "about": "Yoreh De'ah and expressing regret at home"
+  },
+  {
+   "at": 580,
+   "title": "Hakham Ovadia Yosef and Knis Practice",
+   "about": "Yabia Omer and community custom before Rosh Hashanah"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "statements",
+  "acting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the custom of performing hatarat nedarim before Rosh Hashanah and whether a woman may appoint an agent. He examines the Talmudic discussion in Masekhet Nedarim concerning the wife of Ravina, along with views from the Rambam and Tosfot. He also presents statements from the Shulhan Arukh, the Ben Ish Hai, and Hakham Ovadia Yosef regarding a husband acting as an agent for his wife.",
+ "subjects": [
+  "Hatarat nedarim before Rosh Hashanah",
+  "Harata and Petah",
+  "Masekhet Nedarim and Masekhet Hagiga",
+  "Ravina and agency for a wife's vows",
+  "The Rambam on Ishto KeGufo",
+  "Tosfot on agency for vows",
+  "Shulhan Arukh in Yoreh De'ah",
+  "The Ben Ish Hai on expressing regret",
+  "Hakham Ovadia Yosef in Yabia Omer"
+ ],
+ "questions": [
+  "Does a woman need to do hatarat nedarim before Rosh Hashanah?",
+  "Can a husband act as a shaliah to annul his wife's vows in front of a Bet Din?",
+  "What did the Rambam and Tosfot explain about a husband annulling vows for his wife?",
+  "How can a wife express regret if she sends her husband to the Bet Din in Knis?"
+ ],
+ "quality": "good",
+ "terms": "wife husband thats annul vow represent upon vows accepted betin gemara hatarat already another nedarim need order agent called regret front knis men nidarim people person shes torah tradition cant certainly clear fully gathered harambam individuals look practically prior rabbis ravina rosh should time whats women words youre accept amen circumstance community difficult first great hafarat hashanah hes ishto make mechanifin nonetheless number rule shaliyah siman sourcing specifically stand supposed theres theyre three turn wanted able ago amale answer apparently appoints asher assembled away baal based beit brief bringing charata coming convening couldnt custom deduce doesnt dont end even exception find frown fulfill fulfilled full harata hatara herself individual leharatat mechanism mechanisms mention mentions might moment must myself never nidharim others parashat part pasuk per period petah points practice principle question rav regards representing saying second showing speaking specific take talk talmud text tshvot woman yerushalmi yosef absolutely accepting according address adonai agency alpidin although amar amudbet annulled appear approach aruch ashkenazic asked asking asmachtah assemble atale aunt baalei baghdad bailey baruch bat batei beautiful become bedin beginning behon beitin bekulehon believes benny betim betims beyond bmidbar brimming bring brings call capable chaim chapters chet circumstances cited cites class concept conceptually congregation connected consist countries daughter david day dea dealing dedicated depending detail devaro didnt different earlier eastern effectively elapsed embrace employ energy enough entity envision ever excited exerting explains explicitly facetiming fact familiar fanfare fear filled firstly forth frowned fundamental fundamentally gather gathering give ground group gufo hachayim hagigandah halacha halakha haligdad happen haratah hard hashanav hatarah hatosfot hayim hearing hebrew helek hina hoping house however hundred hurry iconic ideal ila ilui impress incites injecting instead interested interpretations intuiting issue itharatna jaime judah kamed keeping kiteset knesset knessiot known lamed lamedalit lamidaled language least leolam less levels long looked lose mahu maintain maintains man masechen masechet massechit matot means mefare mentioned middle minhag mitzvot mode mornings mother naasa neder needer needs nishmat nisim nunvav obligated occasions omer opening opinion opposed opposite ora ourselves performing perik personally peta place places play plus positive present presenting presents problematic profane profaned prohibitions provided quick rabbeinu rabbim rabi rahayim ram ramifications ran rana ravasheh read realize reggie regina regretful regretted regretting resh response ron saif sechidness secondly sefer send sephardic several severity shabbat shabbatot shailot shalia shalich sheilot shireb shiyeaseh shmatat shofar shohan sick significant simchati sister sitting situation someone spanish spilling standard standing still story straightly strength suggests sukkah sur synagogues talks tashbot technically telling tells thinking third throughout together tosfot traditional trust truth type tzror used vadya versed wait wants wasnt weeks whatever wifes within wont world wouldnt yabiyah yachel year years yeshiva yesterday yod yore yourself",
+ "words": 1948,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

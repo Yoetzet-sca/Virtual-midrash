@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2405317197",
+ "title": "Shemirat Halashon 1",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Shemirat HaLashon",
+   "about": "Hafetz Hayim, receiving Torah, purpose of misvot"
+  },
+  {
+   "at": 199,
+   "title": "Spiritual Sustenance of the Neshama",
+   "about": "Second Bet HaMikdash, 248 limbs, 365 sinews"
+  },
+  {
+   "at": 303,
+   "title": "Destruction from Lashon Hara and Sinat Hinam",
+   "about": "Masekhet Yoma, baseless hatred, iron wall"
+  },
+  {
+   "at": 443,
+   "title": "Encounter with Mashiach in the Marketplace",
+   "about": "Eliyahu HaNabi, Masekhet Sanhedrin, listening to Hashem"
+  },
+  {
+   "at": 631,
+   "title": "The Root Cause Preventing Geula",
+   "about": "Sins of the mouth, repairing past faults"
+  },
+  {
+   "at": 726,
+   "title": "Meraglim and Moshe Rabbeinu in Mitzrayim",
+   "about": "Parashat Shelah, Ramban, Parashat Shemot, Rashi"
+  },
+  {
+   "at": 919,
+   "title": "Unity and the Kingship of Hashem",
+   "about": "Avoiding splintered groups, ending Lashon Hara"
+  }
+ ],
+ "unsupported": [
+  "episode",
+  "mitzrayim",
+  "encounter",
+  "root",
+  "unity",
+  "kingship"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer begins the introduction to Shemirat HaLashon by the Hafetz Hayim, explaining how misvot sustain the spiritual limbs of the neshama. He discusses how Lashon Hara and baseless hatred caused the destruction of the Bet HaMikdash and continue to prevent geula. He also examines how verbal sins led to galut from the episode of the Meraglim through Moshe Rabbeinu in Mitzrayim.",
+ "subjects": [
+  "Hafetz Hayim",
+  "Shemirat HaLashon",
+  "Sinat Hinam and Lashon Hara",
+  "Destruction of the Bet HaMikdash",
+  "Limbs and sinews of the neshama",
+  "Mashiach and Eliyahu HaNabi in Masekhet Sanhedrin",
+  "Sin of the Meraglim",
+  "Moshe Rabbeinu in Parashat Shemot",
+  "Ramban on Parashat Shelah"
+ ],
+ "questions": [
+  "Why was the second Bet HaMikdash destroyed even though people observed misvot?",
+  "How does Lashon Hara keep Bene Yisrael in galut?",
+  "What response did Mashiach give when asked when he would arrive?",
+  "How is the sin of the Meraglim linked to Lashon Hara?",
+  "What does the neshama need for spiritual nourishment?"
+ ],
+ "quality": "good",
+ "terms": "day back baruch hashem thats today hes mashiach time first good able already come even god lord talking hara mitzvot sin torah cant dont hakadosh house land lashon needs people side theyre unfortunately youre beit bring every galut give goes guy king sins spiritual still waiting world yisrael allah ben bible coming destruction didnt fault gave hamikdash holy israel kadosh killed leave levi listen moshe next pasuk primary rashi ready reason receive remember saying speaking spirit together word yesterday youll ability ach achieve agudot amen another appointed asking away balash bayt care caused chaim course davar destroyed doesnt end eyes famous floor friends fulfill future gates gets getting given gmanah ill important item khinam kill lacking lie limbs look made marketplace meaning meraglim miraglim mitzvah morning negative neshama number ones ourselves parashat parchu place purchase rejected run saw second separating shelf shemot should shuvah sign sinat since start story sustenance take tefillot tell thank theres understand wait wasnt whats written years yerushaum yet 11th 1900s 26th abu accepted adonai adrin afi afraid against ago aieb ajah allowed almost amin amishat amount anger anymore appeal aronai arot ashon asked asks aspect ata atayhu attacking avi avo avon baabunoteinu baalachin baarets badly bajshinim barzel baseless bayat bayit beanav become begin beinah believe beloved benefit bid bishirun bite bitoratoa blessed bnei body bokir bringing build calling camp canceled captain cares case cashier cause causes causing certain chalas chavetz check choosing chose cleans closer clothes clothing comes commanded commandments complaints continue corresponding covenant crazy created daa davka days daz decreasing decreed delayed denied desiim dispersing dwelling earlier early earn ecclesiastes eight eliana eliyahu elohi energy enough equal everyone favorite fear fighting finds fire five fix fixed follow food friend fulfilled full fully furthermore gateway gemara generation genu geula gift gil giloi giving gizara goal goodness goyim groups growing guys haamim haaviva hafez halhor hametanash han happened hashanah hashems hatred hayom hayumah hazdo hazib hebedilano hina holding homa home hope humans hurts idea iftachtanu income intention introduction investigate iron itchalat ive jews kaashir kabbalah kaddosh katouf keshem keshwa khafats khayim kibushah kimo kindness known knows kosher last law least left lekach leolam level life looks lost love loved lovely maa machine make man manasin manenu maolim market masech matzah may mcdash means mefarish meimach melech merited messiah metzorah midsortis might mikdash min mind minute mishore mithraim mitsrihi mitzri miyachad modiita mouth nations naum navi need nevertheless nice nishama nishon nobody overflowing page part parts passage pasuf pauper peace penalized perekchil physical pirus point power pray praying precious preventing process prophets prove proved qadosh que question rabbeinu rage ramban read real reasons rebuke redeem reject remove report rest rituals rizal rosh rov rule rumor runs sabah sanctified sealed sees sending september shaaray sham shamm shana shani sharak shavihut sheba sheem shekala shekhinah shel shelach shelokekha shemilat sheni shifteh shiftei shini shoel shonara show showers showing sinews single sinyat split splitting spread starting stop stopping store stuck subjugated supposed sure sustained taken talk tata tatl teach telling teshuva therefore though three throw thrown tied tight till times tishri tomorrow took torahs toratini torn tov tremendous true tzorah ume unknown upon use usually utensils vam velashon velo veneno veod verbally vhaienu vnei vyadua vyisraeli wall wants ways wed week went weve whatever whole worship wouldnt writing wrote yahad yarat yashua yidei yitzrayon yod yosem yoshoa yot zera בקולו היום תשמעו",
+ "words": 2537,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

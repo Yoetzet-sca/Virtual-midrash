@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:bcfd2b30-99a2-4a3d-b710-a043de026833",
+ "title": "Unpacking Midrash Perashat Korah Episode 5 - Who Cares?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Disunity and the Punishment of Korah",
+   "about": "Punishment of Korah, dissent, Bore Olam"
+  },
+  {
+   "at": 54,
+   "title": "Aharon Brings the Ketoret",
+   "about": "Plague, Moshe, Aharon bringing Ketoret, kapara"
+  },
+  {
+   "at": 108,
+   "title": "Three Items Viewed Negatively",
+   "about": "Midrash, Ketoret, Aron, Mateh of Moshe"
+  },
+  {
+   "at": 157,
+   "title": "Nadav and Avihu and Changing the Paradigm",
+   "about": "Parashat Shemini, foreign fire, stopping the plague with Ketoret"
+  },
+  {
+   "at": 259,
+   "title": "Rabbi Shmuel Golden on God Caring That You Care",
+   "about": "Rabbi Shmuel Golden, checking the Eruv, attitude toward misvot"
+  },
+  {
+   "at": 362,
+   "title": "Approaching Misvot in a Positive Way",
+   "about": "Moshe Rabbenu, prayer after the spies, value of misvot"
+  }
+ ],
+ "unsupported": [
+  "outlook",
+  "citing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash explaining why Aharon brought Ketoret to stop the plague after the death of Korah. He notes that the Jewish people viewed the Ketoret negatively because of the deaths of Nadav and Avihu, so Bore Olam used it for good to change their outlook. Citing a discussion from Rabbi Shmuel Golden, he highlights that Bore Olam cares that we care about the misvot.",
+ "subjects": [
+  "Parashat Korah",
+  "Ketoret",
+  "Midrash",
+  "Aharon",
+  "Nadav and Avihu",
+  "Parashat Shemini",
+  "Rabbi Shmuel Golden",
+  "Caring about Misvot"
+ ],
+ "questions": [
+  "Why did Aharon bring Ketoret to stop the plague?",
+  "Which three items did the Jewish people speak bad about according to the Midrash?",
+  "Why did the Jewish people associate the Ketoret with negative consequences?",
+  "Why does Bore Olam care how we view the misvot?"
+ ],
+ "quality": "good",
+ "terms": "people bad olam borei jewish ketoret cares rabbi moshe plague therefore wants care certain god important midrash associated negative point positive specifically three world amazing angle approach associating association bode bore brings brought check chodesh concerned congregant corner course day dont earth eyes foreign forgiveness gave golden height incredible killed killing kiv korach ktorit last makes meaningful mind mitzvot month nadav never particularly pole punishment rest sin stop swallowed take theyre time whats writes yachol aaron abihu accept actions afternoon aharon almost amongst anecdote around asks avihu baam baika baruch bayaret beginning begun beloved books bring buy calf camp causing change checking chose congregants consequences couldnt death deaths desert details diber difference discussed dissent distance disunity doesnt elohen embrace encountered enhance eruv everyone evil fact fire follow following friday gain good grow haaron hakaav hakadosh hanegech hechel help highlighted hope hoping idols ill imagine impossible improve incense incredibly interesting intrigued item kapara kashet ketod ketorit ketorot kill kodach leader lives mahu make mateh men mentioned met mouthing naran olem omens order paradigm parashat passing past pasuk pens practice problem problems prove rabbeinu reads religion remember reminds ritual robotic root rosh runs saying second seen several severe shabbat shalom shemini shmuel shneimar significance signs solve someone speaking special spies staff stopped sure talked tammuz teacher thank thats theory theres theyve thought today told took torah totok tov turned turns ulam understand university upon upsetting use used uses vayichaper vehine viewing ways week weekend weve wonderful worse worshipped wrote yeshiva yesterday yet young",
+ "words": 1044,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

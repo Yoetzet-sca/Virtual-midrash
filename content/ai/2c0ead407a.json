@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:5b4510ad-b34a-4ed6-836e-2dd9551d21ee",
+ "title": "Ki Tisa: Rabbi Dani Ritholtz on Aharon's Leadership",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 105,
+   "title": "Aharon's Character and the Chet HaEgel",
+   "about": "Aharon, Moshe, brotherly love, Oheb Shalom, Chet HaEgel"
+  },
+  {
+   "at": 312,
+   "title": "The Meaning of Am Faruah",
+   "about": "pesukim, unrestrained behavior, translations, Avodah Zarah"
+  },
+  {
+   "at": 504,
+   "title": "The Rambam on the Mishkan and Avodah Zarah",
+   "about": "Rambam, worship, order in the Mishkan, Yom Kippur seder"
+  },
+  {
+   "at": 669,
+   "title": "Patience and Uncertainty",
+   "about": "Moshe on Har Sinai, waiting for 40 days, reacting to miracles"
+  },
+  {
+   "at": 855,
+   "title": "Wearing White on Yom Kippur and Personal Change",
+   "about": "Leviim punishment, Kohen Gadol, gold, Kodesh Kodashim, change"
+  }
+ ],
+ "unsupported": [
+  "oheb",
+  "rodef",
+  "alongside",
+  "structured",
+  "counters",
+  "reflects",
+  "calf",
+  "entering",
+  "garments"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dani Ritholtz discusses the actions and leadership of Aharon in Parashat Ki Tisa during the episode of the Chet HaEgel. He analyzes Aharon's defining character as an Oheb Shalom and Rodef Shalom alongside the Rambam's explanation of how the structured Avodah of the Mishkan counters unrestrained worship. He also reflects on why Aharon was not punished alongside those who served the calf, showing how Aharon entering the Kodesh Kodashim on Yom Kippur in white garments teaches that human beings can change.",
+ "subjects": [
+  "Parashat Ki Tisa",
+  "Chet HaEgel",
+  "Aharon as Oheb Shalom and Rodef Shalom",
+  "Rashi on Aharon delaying Bnei Yisrael",
+  "The Rambam on Avodah in the Mishkan versus Avodah Zarah",
+  "The word faruah",
+  "Avodah of Yom Kippur",
+  "Wearing white rather than gold in the Kodesh Kodashim",
+  "Teshuva and human ability to change"
+ ],
+ "questions": [
+  "How do the commentators understand Aharon's intentions during the Chet HaEgel?",
+  "What does the word faruah mean regarding the behavior of the people?",
+  "How does the Rambam distinguish between Avodah Zarah and the service in the Mishkan?",
+  "Why does the Kohen Gadol wear white rather than gold in the Kodesh Kodashim on Yom Kippur?",
+  "What message does Aharon entering the Kodesh Kodashim teach about human change?"
+ ],
+ "quality": "good",
+ "terms": "thats hes dont story trying shalom aaron theres even israel bnai god kedashim kodesh moshe people change different doesnt hashem make parasha sure take thought week whatever cant everyone gold good idea isnt miracles positive rabbi saw supposed thank thinking today weeks yisrael youre aarons actions always avodah back character chet come especially fighting gadol gods kohen look might mishkan need podcast question rodev saying seems sometimes times ways whats whole able almost aron avoda away bad become big brother brothers comes commandments egil either else episode family faruah guys haegal happening humans interesting issue killed kippur made means negative never objects ohev paro parsha point punishment rain rambam redirect relate ritholtz seeing sin specifically spirituality super uncertain unrestrained wrong yom zahav zara allowed ancient around asking best better bring call caused clear coming connect controls day days decide decisions defined destroyed die egel eit emma end every exactly figure find goes greatest guess haegel happen hatora hazahav instead intentions irans killing kittisa leadership least level light listening lives loaded luchot making matter members message midrash mistakes motivate obviously older opposite order parashat part patience patients peace polytheism prosecutor putting rashi reaction read relationship second sees serving shabbat shouldnt show someone stall start starting taking ten theyre though trait traits try used usually wants war white worship year younger according action add afraid aftermath aharon already amazing america amok ancestor another antidote anxious approaches arun aruns asha ashkenazi aside ask associated associations author avodazar avodazara avota ayatollahs baffle bay beautiful becoming beginning behamigdash believe berit bias bigger bnei breaks bribing brook cafe camp carry case category cause causing celebrations ceremony chagul chases chazal ched cheyta complicated condition connected connections constrained continued control counted crazy creating crops cultic dancing danny dayen dean dear debro decisive defend defendant defining delay desert deserving despite destroys devotion didnt difficult dipper direct direction director discussion doled dressed egal ends eredev ever everyones everythings evoke example excellence expectations eyal ezra fashion father faults fear feeling field finding fit fix flaw focusing forces forgiveness fully future gemara gets getting give gone grade great guidance hadesi hagim hand hara haran harsinai harsini harun hashgaha haslachah hear heart help helping hero hey hillel history honor hopefully huge human hundreds huzzah ideas identity imagined impact important inclination including incorrect ine insights intermediary involved iran iranians ironic israelis itself jealous jewelry jewish job joining journey judaic kaaf kategor knows kohane kohelet kriya larger last later leaders leads leaves legacy lens leviim life liking longer loose love machar main mako mayhem meaning melchama member mentioned mepharshan mephorishim messaging messed microcosm midrashim mifarash mikdush minor mishka misread monotheism months moshes motivation motivations murder nation naysia near new next night nights nowetsky number odazara oev open opposed paint par parashah parol pasuk peaceful peoples person pesukim physical placated place plead plug pointed polytheistic portrayed possible powers pray precision prevent process program prosecution punished push put quick quickly quote ram ramaz randomly ranging rashid rate raymond react reading reason reasons receives recording redholtz related remarkable renewed replacement representative reserves responded response responsibility result results returns riddle riman role rush sacrificing sarada scene seder seem seen serve served set several share sharing shem shemote shimtza short shortish should shows side simple societies son sophomore sorrel source speak specific specificity started studies stuff success successor sudden summaries superior swift table talking tap teacher teaches tell telling tells tension text theme thousands torah translates translations tried tshuva unbelievable unclear understand unquote unwieldiness use versus victory viewed wait wear website welcome welcomes weve whether whos whose wild william work worst wouldnt yamsov yates yatzer yearns yet yetzir zarah",
+ "words": 3216,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

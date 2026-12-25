@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:3161dcdf-0354-4677-9aa9-0a7157448d09",
+ "title": "Unpacking Midrash Perashat Shelah Episode 3 - Stolen Water",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Decree and the Attempt to Ascend",
+   "about": "Spies' report, forty years in the desert, and the people's reaction"
+  },
+  {
+   "at": 49,
+   "title": "Moshe's Rebuke to the People",
+   "about": "Midrash on Moshe challenging the people for violating Hashem's word"
+  },
+  {
+   "at": 152,
+   "title": "Wanting What We Cannot Have",
+   "about": "Human nature, missed opportunities, and appreciating blessings"
+  }
+ ],
+ "unsupported": [
+  "reaction",
+  "decree",
+  "forty",
+  "rebuke",
+  "ascend",
+  "enter",
+  "command",
+  "highlights",
+  "tendency",
+  "desire",
+  "necessity",
+  "lost",
+  "attempt"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias analyzes a Midrash on Parashat Shelah regarding the reaction of the Jewish people after hearing the decree of forty years of wandering in the desert. He examines Moshe's rebuke when the people suddenly decided to ascend the mountain and enter Eretz Yisrael against Hashem's command. Through this episode, Rabbi Tobias highlights the human tendency to desire what one cannot have and the necessity of appreciating blessings before they are lost.",
+ "subjects": [
+  "Parashat Shelah",
+  "Midrash on Parashat Shelah",
+  "The spies in the desert",
+  "Forty years in the desert",
+  "Eretz Yisrael",
+  "Moshe's rebuke",
+  "Desiring what cannot be had",
+  "Appreciating blessings"
+ ],
+ "questions": [
+  "How did the Jewish people react after receiving the decree to wander in the desert for forty years?",
+  "Why did Moshe tell the people that attempting to enter the Land was violating the word of Hashem?",
+  "What question does the Midrash raise regarding Moshe's charge against the people?",
+  "What lesson about human nature does Rabbi Tobias draw from this episode?"
+ ],
+ "quality": "good",
+ "terms": "cant word always land god moshe violating back came dont happened mountain people sudden yisrael appreciate asked attractive bad becomes come day decided desert didnt eretz exactly gave hashem house human ill instructions jewish midrash punished read report spies successful told wandering went years youre 22nd able against ashera asking beings blessings bnai borei care charging claim conquering consequences continue conversation count country course demand doesnt elmaqom else eret even everybody everyone excited face factual fate fine first follow giving gloss goes gone grab great happening hatanu heads hear hes hinenu hope immediately information israel lamented learn look mailed make maraduna meaning message morning mourned night olam onto opportunity parashat passed pasuk place platter price psyche realize reason regular responds response salient saying send shelach silver simple sinned sivan somebody sorry speaks spend spoke spy tails take tell though till time today top traveling trying unpacking vealiru violate wait wanted water words work",
+ "words": 667,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2393659425",
+ "title": "Communal Harhakot From a Get Refuser",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Summons to Bet Din and Excommunication",
+   "about": "Baba Kamma 112b, hazmanat Bet Din, niduy, Hoshen Mishpat 11"
+  },
+  {
+   "at": 91,
+   "title": "Sirub and Going to Arkaot",
+   "about": "Maharam Alshich, Kitab Sirub, non-Jewish courts"
+  },
+  {
+   "at": 151,
+   "title": "The Issue of Get Me'useh",
+   "about": "forced divorce document, Mishna Yebamot, Mishna Gittin, Eben HaEzer 134"
+  },
+  {
+   "at": 272,
+   "title": "Harhakot of Rabbeinu Tam",
+   "about": "Sefer HaYashar, Rama, Maharik, Biur HaGra, Darke Moshe"
+  },
+  {
+   "at": 389,
+   "title": "Dissenting Views and Hakham Ovadia Yosef",
+   "about": "Maharival, Hazon Ish, Yabia Omer, community distancing"
+  },
+  {
+   "at": 580,
+   "title": "Legal Measures in Israel and Bet Din of America",
+   "about": "Israeli passports, bank accounts, foreign citizens, Bet Din of America"
+  }
+ ],
+ "unsupported": [
+  "responses",
+  "instructed",
+  "addressed",
+  "arkaot"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses halakhic responses to an individual who does not show up to Bet Din or does not give a get after Bet Din instructed him to do so. He examines niduy, the problem of a get me'useh, and the distancing measures known as Harhakot DeRabbenu Tam. He also looks at how these measures are addressed by authorities such as Hakham Ovadia Yosef, by the Bet Din of America, and in Israeli law.",
+ "subjects": [
+  "Hazmanat Bet Din and Kitab Sirub",
+  "Baba Kamma 112b",
+  "Niduy and excommunication",
+  "Get me'useh",
+  "Rabbeinu Tam and Sefer HaYashar",
+  "Harhakot DeRabbenu Tam",
+  "Hakham Ovadia Yosef",
+  "Yabia Omer",
+  "Bet Din of America"
+ ],
+ "questions": [
+  "What steps does a Bet Din take when someone does not appear for a summons?",
+  "Why is there a halakhic concern with excommunicating a man who will not give a get?",
+  "What are the Harhakot DeRabbenu Tam and how do authorities justify them?",
+  "What opinion does Hakham Ovadia Yosef express about Harhakot DeRabbenu Tam?",
+  "How does Israeli law treat a husband who does not give a get?"
+ ],
+ "quality": "good",
+ "terms": "individual betin youre circumstance should give supposed rabbeinu beit tam din giving measures thats theres israel writes allowed community harhakot show theyre whats wont already called determined divorce document dont excommunication person siruv aruch circumstances clear leave make whos age business cant certain complicated day dealing distancing example full gone isnt issue misarev ourselves practice regards todays account america apply beitim cites coercion come considered determine first fledged forced forcing gate general halachic harm hes israeli issued masechet meoseh mitzvah need needs niduy problem proper pushing rabbi ramifications siman simankof sorts wrote yosef appropriate bet beyond bodily book bury certainly children chilek country court deal dispute disseminated distance doesnt done either even excommunicate excommunicated fact find force foremost gimaw given gives great halakha hasnt havent hayashar hazonish husband issues judged knis known law leaving legal length mahrival makes members mishnah moments moshe motion move never non party passport people prevent put rama real realize receive renew secondly sefer set shohan showed shulchan someone stage stuck summoned take talk theyve tosfot understand wall ways wife within words write yet ability able accordingly achi aez aezer agreement aleph aliyah allow alternative although among amot another anyone appearance appeared appropriately arent ask asked asot assist attests authorities away baalei badin bairama banav bank based basing batedin bava best biur body burial capable caro case charge chosh circumcise circumcision cited citizens comes commentary communal compliant concept congregational convince courts cruel dahainu dalit darke dea deals declared denying dialogue different dina dins direction disagree dispersed disputes dissenting documents drink drivers eat eben effect effectively effects end enforce enforcing enters esau ever everybody everyone evin evnaez examples excited famous far favorable feet finally financial fit food forbidden foreigners forth four friends funds furthermore gaon geet gemara gemaraim generally generation gets gittin grandson greater guest hacham hachamo hachraah hadakah hagot hagra hakot halacha halakhic halakot han hand happen happens har harhakad hazan hazmana hazmanat het himself hirim hokbo honor ideas igaresh imo individuals influencing inform inquired interestingly interpersonal involved irkaot iten jewish jurisdiction kadish kafahe kamandaf kitab knowledge kof kofiot kofna kol kothnun kovram lahalacha lamedalet large later leadership legally legareh lengthier license ligzor likewise lin lisavel listening lmaase longer maharam mahari maharik maharival major making mamedal maran marhik marival means meant medal member mentions mesarev might mishpat mivilna name negative nice nidui number obviously often olamul omr open opinion order page per permitted perspective pesach pithet place places play point positively possible preventing purposed push quoted rabbinic rabbinical ramah raman rare rashi rather reality recalcitrant recently referring refused refusing regular related remember remind repeated respect result run seat shich shimon shin shinlamidau sholol short shouldnt shown shum sick side sirub sit six speak speaking specific spouse state states still summarize talked talking talmud tamsayi termination teshubad teshuva theyll though time times tishubot toba together tour truth try turn type tzimam understanding vadiyah vadya valid weapon weigh went whereas willing withdraw wives wouldnt writing yabia yecholin yesh yevamot yisrael yisraeli yod yore youll yourself zayim ziman zone",
+ "words": 2242,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

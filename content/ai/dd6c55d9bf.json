@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:09ZTYCqX5pOvh6a5b76HGp",
+ "title": "5:10 - Mine and Hashems",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Four Types of People in the Mishna",
+   "about": "Chapter 5 Mishna 10, four types, Sedom, hasid, rasha"
+  },
+  {
+   "at": 95,
+   "title": "Turning Daily Routines Toward Hashem",
+   "about": "sheli and shelakh, mundane routines, eating, working, misva"
+  },
+  {
+   "at": 280,
+   "title": "Story from the Ben Ish Hai",
+   "about": "saddiq dream, partner in Gan Eden, eating to protect Am Yisrael"
+  },
+  {
+   "at": 562,
+   "title": "Heaven's Hands and Fear of Heaven",
+   "about": "Hakol bide shamayim, money worries, spiritual duties, hishtadlut"
+  },
+  {
+   "at": 886,
+   "title": "Parenting and Shalom Bayit",
+   "about": "parenting courses, shalom bayit, doing your part, laziness"
+  }
+ ],
+ "unsupported": [
+  "described",
+  "matters",
+  "sharing",
+  "warns",
+  "against",
+  "duties",
+  "daily",
+  "routines",
+  "toward"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explores Mishna ten in chapter five, discussing the four types of people described through what is mine and what is yours. He explains how a person can turn everyday matters like eating and working into a misva for Hashem, sharing a story from the Ben Ish Hai. He also warns against confusing what is in the hands of heaven with spiritual duties such as parenting and shalom bayit.",
+ "subjects": [
+  "Mishna Chapter 5 Mishna 10",
+  "Ben Ish Hai",
+  "Sheli and shelakh",
+  "Hakol bide shamayim",
+  "Yirat Shamayim",
+  "Parenting and shalom bayit",
+  "Turning mundane routines into a misva",
+  "Trust in Hashem"
+ ],
+ "questions": [
+  "How can mundane routines like eating or working become a misva for Hashem?",
+  "What story does the Ben Ish Hai tell about a saddiq and his future partner in Gan Eden?",
+  "What does the principle that everything is in the hands of heaven except fear of heaven teach about daily stress?",
+  "Why should a person not leave parenting or shalom bayit to Hashem while stressing over business?"
+ ],
+ "quality": "good",
+ "terms": "hashem day thats guy dont mine whats take youre eating come hands hes life parenting person fellow good make big comes should time give help level mishnah mitzvah pray shelly shri belong every hashems kids man number people put rabbi sadiq school shelach sheli sure trust baruch business call class confuse course entire family guys hasid knows learning look made means money morning part partner praying remember rest seriously shalom shaly sky spirituality started thank theyll today town truth wanted wants whether worry able academic afford areas aunite average bad benefit best camp care community direct effort energy even ever everyone excuse figure find focus follows food god gotta great group happy heaven home horrible kid last learn listen lost mid mundane name never obviously often opposite ourselves persons problem read realized saddiq sedom sees shalach shall shellach shemaim showed sitting someone strong sudden supposed tennis unfortunately verse wife wont work working wrong 4th abba activity adam addicted adieu adonai ago akkadosh allocate already always amistad anyways asked asking away baah baai ball bar based bayi bayit beat beating beautiful bechol belongs ben bideh birakhah bitul book breakfast bully buyer came categories categorize challenge chapter coming confuses control couldnt crying cut daehu decided decides desh didnt different direction divide domain drachecha dream drunk easier else empty end everythings example except exercising explained fahashem fathers fear finally five fool four full gav gets ghanedin gives gobbling gods goes greater guess hakadosh half hamaim handle hashim hazita head health hear heard heavens heh heshtad highest hirachamami homiletic honey hospital huge hung hungover husband husky idea ideas ishchai israel itll ive jacobi jew job keep knew lach laugh laziness leave lee left less live loot loses lucky marry megillah mention mess mind minutes mistake mitzvot mom mooch mothers mustafa myself nah needs nervous next night olam outside overweight overwork pasuk pekavot peoples physical play please podcast point portion pounding probably promised pub puts putting quiet rabbis rabotai rasha rate ready reason religion religious requested requesting responsible rishahim robert roommate ruchniyut run saw saying selfless shalaf shamaim shame shelah shell shellishellach shellyshellach shely shem shilach shillachshely shiloh shot show shul side since sit somehow sometimes sounds spending spiritual starting still stocks story straight street stress stressing studying summer supposedly sweat switch taking talking tear teferi tell term themselves theyre thinking thought took torah true try tshalom turn turns types tzaddik tzadik ulam ulama ultimately umbrella understood unhealthy unless vay veshehli veshelach visit vshelach walking wasting watching went whatever wheel whole wise woke world wow yehavecha yet yirkav yourself zatashem zekhut",
+ "words": 2266,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:f26965b7-3cb1-4358-8fa9-62b9ea2938fa",
+ "title": "Terumah: Rabbi Albert Setton on Community and Identity in Judaism",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 52,
+   "title": "Connecting Teruma to Megillat Esther",
+   "about": "Mishkan materials and Megillat Esther"
+  },
+  {
+   "at": 149,
+   "title": "Links to Melachim and the Bet HaMikdash",
+   "about": "Shlomo HaMelech and the Bet HaMikdash"
+  },
+  {
+   "at": 316,
+   "title": "Zionism and National Identity",
+   "about": "assimilation, nationhood, and Yerushalayim"
+  },
+  {
+   "at": 537,
+   "title": "The Danger of Being Scattered",
+   "about": "gathering the people and making Aliyah"
+  },
+  {
+   "at": 693,
+   "title": "Connecting to Israel from Afar",
+   "about": "supporting Israel, Hebrew language, and Tanakh"
+  },
+  {
+   "at": 800,
+   "title": "Purim Misvot and Coming Together",
+   "about": "mishloah manot and Megilla reading"
+  }
+ ],
+ "unsupported": [
+  "list",
+  "reflections",
+  "reinforce",
+  "danger",
+  "afar"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explores how the list of materials in Parashat Teruma links to the party of Ahashverosh in Megillat Esther and the Bet HaMikdash in Melachim. He discusses how these connections lead to reflections on assimilation, Zionism, and the need for the Jewish people to come together as a nation. He also considers how the misvot of Purim reinforce national identity and connection to the Land of Israel.",
+ "subjects": [
+  "Parashat Teruma",
+  "Megillat Esther",
+  "Bet HaMikdash",
+  "Melachim and Shlomo HaMelech",
+  "Party of Ahashverosh",
+  "Assimilation and Zionism",
+  "Yerushalayim and Shushan HaBira",
+  "Aliyah and Land of Israel",
+  "Misvot of Purim"
+ ],
+ "questions": [
+  "How does Parashat Teruma connect to the story of Megillat Esther?",
+  "Why is Shushan called a bira in Megillat Esther?",
+  "What was the consequence of the Jewish people remaining scattered instead of returning to Yerushalayim?",
+  "How can someone connect to the Land of Israel without living there?",
+  "How do the misvot of Purim bring the Jewish nation together?"
+ ],
+ "quality": "good",
+ "terms": "need thats together people theyre beit hamikdash start assimilation youre zionism come land megillah theres connect jewish mishkan party place rabbi take always coming israel materialism nation question relevant supposed talk thank topic already back building connection dont everybody everyone great ill make parashat should ways week whats yerushalayim bayit called chashverosh city different every first good guys problem religious story talking tell terumah time topics trying weeks yep assimilating bring connecting couple creating definitely else feel find forban fun important instead invested jerusalem learn living message might national obviously pleasure podcast possible practice rebuild robin scattered sense shushan stronger tanakh use year american beautiful better big build built cant care connections constantly countries country create developing done educated enemies even gather getting give goal guess hand hear hell help hes history hmm hopefully idea jews join joined kaleem kitsa language lies linda live look making megillat next opposite panashat part perfect permitted play playing point questions reading relevancy religion replacing returning rishon secret separated shabbat shalom shani state stop sure teruma tetzaveh thinking third thought timeless times try ultimately wait weaker welfare wheres 21st 7th ability able achashveroshs add advocate affluent agaman agency ago agree agreed alef alia aliyah almost amen answer around ask asked asking aspect aspects automatic average away aydin bayakel becomes behind believed beruvaam bida bigger bira birach boom born bringing brought business buying came cancel caring celebrate celebrated central century chashvedosh chashveroshs cherish chicken choose class clear combine communities concrete connected contribute correct correctly created creation creative culture day dazara deeper designed develop dispersed divide donate donated education egg especially ester esther etzabeh ever exact exactly experienced extremely fact fascinating felt fleeing focus following fool forefront forgetting form found four friedman funny gan gemara generally giving gods goes gosh green habira hadrat halakha hamelech happen happening happens havin heard helping highlights hints holiday honored host house hyperlinking ideally identity immigrants introduction invest invited involved ister jew judaism kesef knowing largely last leads learning life limutura linguistic linking listen listened listeners lives long lots love made maintaining makes managed married materials mcdash meeting megila melachim melech menopause michelle midrashim miggiela miggy migila mind minute missed missing mitzvot mouth moving mubirashi must nechemiah nechoshet never news nice nicely october offerman opening order ourselves panishi parasha parents pedek pekudei period persecution person pesuchim pichad please possibly powerful powershout presence pretty pride probably progress pshikim puddin purim put quite rabbis real realize rebuilding recall reflecting relationships religiously remember reminding reuse reva reverberating revisited rolling ronnie root run saved saying scared second secrets seem sequel seton shape share shishim shlomo shot since single skills solution someone sometimes stands still stories straight strengthen stressing strong stuff sudden table takes taking techilat tenavi theda therefore therein theyll thomas three tidruma tiktuvim tirumah torah touching tragedy trick trouble turma underlying using virach visit waiting wanted welcome weve wherever whos within without wonderful wondering word work works world wrote yafa youll zionistic",
+ "words": 2656,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

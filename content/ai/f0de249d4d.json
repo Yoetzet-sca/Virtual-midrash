@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:1c457140-dad0-4aa1-abc8-205e0e96ee21",
+ "title": "Unpacking Midrash Perashat Shelah Episode 2 - Playing On Fear",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Spies' Report and Mentioning Amalek",
+   "about": "Meraglim report in Parashat Shelah and Amalek"
+  },
+  {
+   "at": 96,
+   "title": "The Midrash Parable of the Whip",
+   "about": "parable of a child and Amalek as the whip"
+  },
+  {
+   "at": 142,
+   "title": "Esav's Instructions to Amalek",
+   "about": "Amalek waiting in the south from Har Seir"
+  },
+  {
+   "at": 191,
+   "title": "Using Negative Experiences to Cause Panic",
+   "about": "fear of Amalek after leaving Misrayim"
+  },
+  {
+   "at": 255,
+   "title": "Preying on Fear and Vulnerability",
+   "about": "controlling the conversation and fear despite guarantees"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "leaving",
+  "prevent",
+  "moving",
+  "despite",
+  "cause"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Shelah concerning why the Meraglim mentioned Amalek first in their report about Eretz Yisrael. He discusses how the spies used the people's negative experience with Amalek after leaving Misrayim to spread fear throughout the camp. He explains that fear can prevent people from moving forward despite guarantees from HaKadosh Baruch Hu.",
+ "subjects": [
+  "Parashat Shelah",
+  "Meraglim",
+  "Amalek",
+  "Moshe Rabbenu",
+  "Midrash",
+  "Eretz Yisrael",
+  "Esav",
+  "Misrayim"
+ ],
+ "questions": [
+  "Why did the Meraglim start their report by mentioning Amalek?",
+  "How did the spies use fear against the Jewish people?",
+  "What parable does the Midrash give regarding fear and a parent whipping a child?",
+  "Why did Amalek wait in the southern area near Eretz Yisrael?",
+  "Why was it difficult for the people to overcome their fear even with a promise from HaKadosh Baruch Hu?"
+ ],
+ "quality": "good",
+ "terms": "amalek people land spies fear remember jewish midrash back even psychology child come conversation day experience extremely fears look negative overcome pasuk sit story used yisrael able afraid against allows brought came course enter eretz esav guys happening happens hence hope instill last live miraglim nations order particular play report start still supposed tactic terms though time understand understanding unpack using went world 21st ahead ali almost along amalekim asks attack awesome baamalek baruch beat beeretz block borei bring camp certainty chaya children choose cognizant conquer continue control country create desert difficult directions discussing dont emotional equation everyone experiences face first focus forefather former forward given great guarantee guarantees haderech hakadosh hamashal happen har hard helps hit ill information instruction intended irrational jordan kach kadman kanaanim kavteth killed knew left lesson letinok life liftoach make manipulate mapping mentioned met middash mitzrayim moshe mountaintops need negev number often olam outlining painful panic parable parashat parent part pedek played point portion praying preying promised punch rabbeinu rau raw read remind reminded ritzwada sarach sea section seir send sent shilach sitting sivan sivau somebody someone south southern speak specifically spread step take taking thats therefore theyre thought today told top understands unfolds unfortunately unpacking use vulnerabilities waiting wander wanted war whip whipped wiped women wound wrong years yesterday yoshev yudgimah zekeno",
+ "words": 858,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

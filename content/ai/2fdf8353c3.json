@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:7d624d60-4b27-4b95-b35d-9e366b73d863",
+ "title": "Unpacking Midrash Perashat Korah Episode 3 - Legacy",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Rebellion in Parashat Korah",
+   "about": "Moshe Rabbenu, Korah, power struggle, earth opens"
+  },
+  {
+   "at": 51,
+   "title": "The Merchant in the Desert",
+   "about": "Arab merchant, smoke from the ground, wool on spear, voices"
+  },
+  {
+   "at": 200,
+   "title": "The Question of Legacy",
+   "about": "How Korah is remembered, iconic words, future memory"
+  }
+ ],
+ "unsupported": [
+  "rising",
+  "uses",
+  "account",
+  "individual"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a story from the Gemara where an Arab merchant shows the spot where Korah and his men were swallowed into the ground. The voices rising from the earth admit that Moshe is truth and his Torah is truth while Korah and his people are liars. Rabbi Tobias uses this account to discuss legacy and how each individual will be remembered.",
+ "subjects": [
+  "Parashat Korah",
+  "Moshe Rabbenu",
+  "Rebellion of Korah",
+  "Arab merchant in the desert",
+  "Moshe emet vetorato emet",
+  "Concept of legacy"
+ ],
+ "questions": [
+  "What story does the Gemara recount about the spot where Korah was swallowed?",
+  "What words come out from underneath the ground according to the merchant?",
+  "What lesson about legacy does Rabbi Tobias draw from the story of Korah?"
+ ],
+ "quality": "good",
+ "terms": "hear korach moshe people bar coming earth story legacy midrash smoke truth chodesh day ground merchant remember shots took argument asks assembly case come emet every happened history hope idea important interesting listen makes men month opens power put rabbeinu remembered reverberating rosh saying socher still struggle swallowed swallows talking thats time tonight torah voices weve whole wool 29th abba accordingly adamat against ahat ahead alive ammar annals arab asher awesome babah babar back badra baka begins burnt challenge challenged chana close comes concept consequence continue conversation course crisp deaths depths desert else ever everyone eyes fact fanciful fascinating friday gehinam gemara gone great greatest haas hanah hashomer houses iconic imagine intriguing khanah leader leave lesson liars life longer maat machloket made make man masha meat met midbar mind miraculous name nobody omri pam parashat passes pasuk pieces place plan planet please point portray possessions pulled question rabah rabbah rabbi ravenu read rebelling rebellion regret repeatedly result roasting sent shai shammati show silence sit sivan soaked sound sounds speaking spear spot spots statement stop sure synonymous take takhtahem taking talked tammuz taurata tear tells thinks throughout today tomorrow top tov try trying turning underneath unpacking valley valleys voice walk walking wanted water whereby",
+ "words": 805,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

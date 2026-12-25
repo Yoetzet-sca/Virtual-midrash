@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7m6DVIUtGCp7KS1LJo1cnD",
+ "title": "5:9 - The Power of Words",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Mishnah on Wild Beasts and False Oaths",
+   "about": "Chapter 5 Mishnah 9, false oaths, and the natural fear animals have of man"
+  },
+  {
+   "at": 189,
+   "title": "Fear of Man After the Flood",
+   "about": "Noah, animals after the flood, and retaining the image of God"
+  },
+  {
+   "at": 280,
+   "title": "Speech as the Distinctive Quality of Man",
+   "about": "Onkelos, the breath of life, and speech distinguishing man from beasts"
+  },
+  {
+   "at": 466,
+   "title": "The Power of Speech to Harm and Heal",
+   "about": "Hafetz Hayim, creating and destroying through words, verbal harm versus money"
+  },
+  {
+   "at": 832,
+   "title": "The Value of Smiling and Compliments",
+   "about": "Showing white teeth, acting as a doctor with kind words, and daily encouragement"
+  },
+  {
+   "at": 1110,
+   "title": "Baal Shem Tov on Illuminating Words",
+   "about": "Ark of Noah, words providing light, and setting goals to compliment others"
+  },
+  {
+   "at": 1396,
+   "title": "Moshe Rabbenu on Delivering Words Gently",
+   "about": "Words falling like dew, gentle rebuke, and avoiding animal-like speech"
+  }
+ ],
+ "unsupported": [
+  "possess",
+  "either",
+  "urges",
+  "daily",
+  "offer",
+  "gently",
+  "offering",
+  "distinctive",
+  "illuminating",
+  "delivering"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi discusses Chapter 5, Mishnah 9, explaining why wild beasts come to the world when people make false oaths. He examines how speech makes man unique above animals and how words possess the ability to either harm or heal. He urges listeners to use kind words daily, offer compliments, and speak gently when offering criticism.",
+ "subjects": [
+  "Chapter 5 Mishnah 9",
+  "Wild beasts and false oaths",
+  "Tselem Elohim and the animal kingdom",
+  "Onkelos on human speech",
+  "Hafetz Hayim on speaking ill",
+  "Words compared to financial harm",
+  "Healing through kind speech",
+  "Baal Shem Tov on light in the ark",
+  "Moshe Rabbenu on words like dew"
+ ],
+ "questions": [
+  "What separates human beings from animals according to the Torah?",
+  "Why do wild beasts lose their fear of human beings?",
+  "Why is verbal abuse treated as more harmful than financial wrongdoing?",
+  "How can kind speech act as a cure for emotional struggles?",
+  "How does the Torah instruct a person to give rebuke or criticism?"
+ ],
+ "quality": "good",
+ "terms": "words thank people person animals thats word animal dont god hashem ability day even every whats youre compliment cure doctor hes use doesnt guy talk today world abuse better give makes nice noah ourselves physical powerful someone speak speech using around ask flood haim heal human image lord make rabbi saying should special tongue afraid beautiful build come financially hard health ill lashon light marpeh mishnah onad pasuk power seven sohar sure theyre wild adam attack bad beasts call create creation destroy didnt easy eight emotional encourage end fear feel first free good imagine kill leila man memma men mental milk morning persons rabbis smile spouse start therapists time true worry worse yesterday zohar abracadabra abuses alright always amonai another answer book brain business chaim chapter children created creating crooked decided different easier fool gadol gave hazan healed heh hurt idea instead ive jewish koa level life lift live look magician making mamon means mess messes milah money mouth name never nicer nose number often open pocket point put remind ruach ruin share shavuot shinaim shon shows sifatai soft somebody sometimes soul still taking teeth tevot theres three told torah tov unfortunately uniqueness unlimited water whered white wow yourself aba able abra abrake abused achem acting actions admiration adopted advantage ago alone amedda amen anxiety anyone aramaic area areca aritz ark aruba assured attacking away awe baal baala back bala baruch based beapav ben beneficial beyiadada bible big bless blessed blew bma borekas boshe botei brah brains broken brother bur called came cannot cant care career catch categories caused chose christi clean coffee comes comfortable comment compare complimenting compliments concept constructive continues cost covid criticism criticize cures dangerous dark days deep del depression desecrating destroys devarim dew diboor dilemma disease divine doctors dollar domem domestic donkey dread dying ears ehalav elbows elohim ema emekah emotions employees empower enough entire equal equally erlahem evelyn everyone excuse explains face fail false family famous famously father fell finger flip focused forfeited foul frighten fruitful gentlemen giving glow godol gods goes great ground guys haberachot habetz hammer happen happened happens harm haudenah hayata hayim hayya hayyara hazak healing heard hello help helping heselim hesitation hihieh hilul himself hit hizkiyah hmm hold home homework honey horrible huh imrah imrati inanimate inappropriate incorrectly instinctive jew jews john kadol kamata katta kedibra kid kids kinds kingdom knows kovach ladies lady lane lashonhara last later lateva least left lesson lighten listen literally lkhi long looking lose lost love low made majestic mankind marpella mattered medabir medicine melokim method michael middle milueta mimalei move muhammad multiply murder murderer nasty naturally need needs next nicely night nine non notice oath obviously olam old oldest onaa onculus ones onkelos originally otherwise owe parents peace pellas penetrate pennies peoples permission peru place plains praise prashan probably pull punishment pyramid quality raa rabbinu rabotei rain rains rainy rashi reach realize rebuke remark reminders reminds rest rice rings rock row ruah ruining sadness save saw schon scientifically screws sefatah sending shalom shav shavs shavuat shem shh shibuat shidur shim shlomo shouldnt show shown shul shut sick sickness side simply sin smart smiling softest somehow someones son source south speaking specifically spoke starting starts steals straight strategize struggle suffering suhar supposed sweet sweetest taad taasei taasil tal talking teach teaching tehillatecha tell tells tent teva teval thinks thousands tiba tifta tiftah tiftaq tin tizal tonight transgression trick tzele tzomeyah ulam ulamu ullbin umora unique universe uplift upstairs urbu vaccine vah vanim varim vayipah vayyom veal vegetation vemaveh verbally version vhitechim violating violence vote went whole wife window without wonder yaakov yaarof yare years yehudah yomer youve zack zod",
+ "words": 2875,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

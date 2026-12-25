@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:619c3837-7f13-4aa0-8687-084936a16735",
+ "title": "Emor: Emma Dayan on the Lechem HaPanim",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Overview of Parashat Emor",
+   "about": "Kohanim, holidays, and the mitzvot in the parasha"
+  },
+  {
+   "at": 106,
+   "title": "The Lechem HaPanim as a Berit Olam",
+   "about": "Questions on the purpose of the loaves and their name"
+  },
+  {
+   "at": 157,
+   "title": "The Mishkan as a Palace in the Abarbanel",
+   "about": "Midrash HaGadol and the symbolic rooms of the Mishkan"
+  },
+  {
+   "at": 206,
+   "title": "The Shulhan and Physical Sustenance",
+   "about": "Hashem as the provider of material blessings"
+  },
+  {
+   "at": 311,
+   "title": "Covenants Sealed with Food in Tanakh",
+   "about": "Lavan, Avimelech, and Har Sinai examples"
+  },
+  {
+   "at": 410,
+   "title": "Weekly Renewal of the Covenant",
+   "about": "Shabbat bread and dividing the stacks in two"
+  },
+  {
+   "at": 509,
+   "title": "Fresh Bread and an Evolving Covenant",
+   "about": "Menahot, miracle of freshness, and avoiding staleness"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "recorded",
+  "should"
+ ],
+ "claims": [],
+ "summary": "Emma Dayan discusses the Lechem HaPanim in Parashat Emor and why the Torah describes it as a Berit Olam. She shares explanations from the Abarbanel and Rav Yechieli about how the loaves on the Shulhan represent Hashem's sustenance and a weekly renewal of the covenant. The discussion also examines how the miracle recorded in Menahot teaches that our relationship with Hashem should never become stale.",
+ "subjects": [
+  "Parashat Emor",
+  "Lechem HaPanim",
+  "The Shulhan",
+  "Abarbanel",
+  "Berit Olam",
+  "Harav Chuvav Yechieli",
+  "Shabbat and Covenant Renewal",
+  "Masekhet Menahot"
+ ],
+ "questions": [
+  "Why does the Torah call the Lechem HaPanim a Berit Olam?",
+  "How does the Abarbanel explain the symbolism of the Shulhan, Menorah, and Mizbeah HaKetoret?",
+  "Why were covenants in Tanakh often accompanied by eating bread or a meal?",
+  "What does the arrangement of the loaves into two stacks symbolize?",
+  "What lesson can be learned from the bread remaining fresh and warm each week?"
+ ],
+ "quality": "good",
+ "terms": "shabbat berit hashem lechem hapanim bread covenant blessings shulchan stale thats week kohen meal mishkan thank idea olam physical talks weekly day every goes hashems hes make parasha parashat specifically together went yisrael allowed another back beautiful become begins called commandments cool eating emor episode examples festive first god interesting loaves made mizbacha often palace part providing renewal represented room saying seal six split tamei tanakh ten weeks yaakov yitzchak youre appreciate bnai case certain concept continues continuing creator different dining discuss discusses discussing due emma ends finally form gadol general glorify grandparents great har ianed itself kodesh kohanim lameh lavan listening lives long makes meant menorah miracle never ourselves panim parents prevent purpose question rav relationship remembering removed renewed representative sees sense shalom shemot showing single stacks stood suggests sustenance symbol symbolic symbolizes tangible theres thought time view wanted whats year abad abarbanel abba abode achieheli acknowledging always amadayan animals answer arranged article ashkenazi ask avimelech avinu avraham away banel barit becomes becoming beginning ben benay bipin bookable brand breads breed bridge bring brings brit brought building call calls canceled cancellation cant celestial chag chance changed chatzar check chuvav closes commemorate commemoration common confronting consistently constantly counters covenants creation cursed days deal dedicate describing desert didnt directly discussed done dont earthly eat embodiment emphasizes enjoying eternal eval everyday everyone evolving example explains explanation fact falling familiar favorite fichol figure focusing food fresh full fully functions gal geberah gerar gerizim given giving good greatest groups guess guest guys haftalet hagadah hakodeshim half hall hamatzot happen happened harav hashanah hatorah hear highly holidays hollow honor honoring human important insights intellectual jump kafzayin katoret keep keilo kerobim ketoret kicked king kings kippur kitchen koanim korban lamet last lea lechaim lecham lechama led lilechem line listeners living look love making man mankind material matter mazal means mekale mekonim men menachot mentioned midrash minute miraculously mishteh model months mooms moves nations need ner new notes notices notion obligation ola omer originally overview passes peace people per perek person perspective pesach phrase pinyam podcast preparing pretty private prohibition psukim qal quietly rabaniel rabbi raman read reading recommend refua regarding regular relate relationships remember reminiscent renew represent rhythm role rosh rows running sacrificed sahaduta sartzevao saw sealed sealing second seemingly servants seventh shavuot sheva shlema shminyat shuadim similar similarly since sits sky slide source spiritual splitting stack stealing still stone stopping story structure sukkot sure talking tamid tarim tendency testifies texts thanks therefore theyre thinking third three throne tie times today torah treat try trying understand unlike untouchable warm wealthy website welcome whole wisdom worked yechayeli yechili yegar yet yosef zerek",
+ "words": 1847,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

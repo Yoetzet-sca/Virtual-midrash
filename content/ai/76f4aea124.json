@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:f2cce4e7-85f1-4b08-b250-0d562a5cbbf0",
+ "title": "Shavout & Naso: Why We Learn on Shavuot",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Har Sinai and the Struggle with Learning Gemara",
+   "about": "Har Sinai, letter to Rabbi David Aaron, questioning Gemara"
+  },
+  {
+   "at": 209,
+   "title": "Torah as the Will and Wisdom of Hashem",
+   "about": "Rabbi Joseph B. Soloveitchik (the Rav), Tanya, Rambam, connecting to Hashem"
+  },
+  {
+   "at": 516,
+   "title": "Creative Intellect in Orot HaKodesh",
+   "about": "Rabbi Abraham Isaac Kook, descriptive versus creative intellect"
+  },
+  {
+   "at": 620,
+   "title": "Why Shabuot Has No Physical Misva",
+   "about": "Elevation of the intellect, staying up all night learning"
+  },
+  {
+   "at": 800,
+   "title": "Birkat Kohanim and the Nazir in Parashat Naso",
+   "about": "Parashat Naso, Birkat Kohanim, Seforno, Nazir"
+  }
+ ],
+ "unsupported": [
+  "unites"
+ ],
+ "claims": [],
+ "summary": "This class examines why people learn Torah and stay up on the night of Shabuot, addressing a letter from a yeshiva learner who questioned the value of analyzing Gemara minutia. It reviews sources from Rabbi Joseph B. Soloveitchik (the Rav), the Tanya, the Rambam (Maimonides), and Rabbi Abraham Isaac Kook explaining how grasping a Halakha unites human intellect with the will of Hashem. The class also connects this idea to Parashat Naso through Birkat Kohanim and the Nazir.",
+ "subjects": [
+  "Shabuot and Matan Torah",
+  "Parashat Naso",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Rabbi Abraham Isaac Kook",
+  "the Rambam (Maimonides)",
+  "Seforno",
+  "Learning Gemara",
+  "Birkat Kohanim",
+  "The Nazir",
+  "Tanya"
+ ],
+ "questions": [
+  "Why does Shabuot lack a physical misva like eating masa on Pesah or sitting in a sukka?",
+  "How does working through the minutia of Gemara connect a person to Hashem?",
+  "What does Rabbi Abraham Isaac Kook write about divine intellect versus human intellect?",
+  "How do Birkat Kohanim and the Nazir in Parashat Naso reflect the themes of Shabuot?"
+ ],
+ "quality": "good",
+ "terms": "god torah intellect learning shavuot writes different mitzvah youre hashem learn time divine every moment wisdom able gods rav understand chag day gemara physical read sit year access channel closeness human inside isnt last letter look night point question rambam thats zohar action always case come episode first harsinai idea man merits open people shabbat stay therefore theres thus try understanding week whole answer ask attaching bible blessing cases create created creativity describing elevation even feeling heres himself minutia mitzvot myself never parasha parashat person podcast put quotes receiving righteous second together told union wasnt within worlds yeshiva aaron according already becoming books clearly connect conversation cook descriptive doesnt dont door earth entirely exists found fully gain gave generates give giving guest hag hakodesh halacha halachic happened happening hashems hes important itself joy kook leave level liadi literally longer makes marvelous matan math meant metaphor mind minute minutes morning nasau nassau need next object olam opened parashah practical problem push puzzles quality quoted real realize reflect sadok shalom share should shows start starts staying take talking thank tonight towards trying understands upon weeks weird whoever without yet yourself act acting aggressive ago albert aleph almighty although ambaam amounts anish anyone apologize application arashim ark arna arouse asks atzmaito aware aziz back basic bava beautiful become beginning behalf behind beings benazir bereshit beru bestows bil birkat blesses bnei book break bring builds built called cancellation cant cavalistic change changes chav clinking code compassion comprehends congrats connects connotations constitution court covenant cracking creates creative cute david days dead debekut decision deeper defines degree deliberately describe description desire details determined didnt digests directly discuss dive divinity drive duttonio easy eat einstein either emailed emma emmet end endless engagement engaging equality essence everyone exact exactly example examples excellent excruciable expecting extent external extra face fantastic far figure figuring fine force form foundation friedman future gets getting gift gimara goal goodwill gracious grasp grasps great greatest halakha halakhah halakhic hand happens happy haq haretzono hashel hatorah haziq heads hear heard heavens hello help hilkot hog hold host hundreds hypothetical ibeu illumination importantly increased increasing infinite inspiration instead intensify interesting intrinsic introduces involving israel issues itvarach ive jewish jich justice kabbalistic kalman kama kaquhanim kedushah killing kohanim koks laws legal listening literal live lives living locks long maa make making manifests mark matches matter matzah may memorize men message mishnah musa mystical name nasah naso nazir nice normally nothing observing obvious offered opening opens oraita originally orot page pages part particular passage passive performing pesach picture piece pitzitzer place pleads pleas plow pointless possible power preparing principle problems prophecy pulse qanim quantity quote rabbanim rabbi rabbini rabbis ranahat random rasha ravon reached reading reads reality receive recognizing reframes reframing regalim regular rest reuven reveals revive ribonish rick rob role rosh roshnur ruf rukh sabbath sadikaa salavechik salveitcha samach sarcastic saul saying science seferi sefir sense sephardim sephardino sfat shafuat shapiro sharper shavuots shine shiudah shnur simon sinai since sincerely singing single solving someone sorry sounding source sources speak speakers speaking special spend spending sperit spoke stays strange struggle struggling studying sukkah sukkot summary takes tanya teaches tell telling tells texts theory theyre thinkers thinking thought today toil tool topics transfers tries tshavuot twice tzirah undefined unquote usually vayetze voluntarily walk walking wanted welcome werent weve whats wish wondering wont worth write wrote yisodeh yitzbarach zalin zalman zeal",
+ "words": 2655,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
