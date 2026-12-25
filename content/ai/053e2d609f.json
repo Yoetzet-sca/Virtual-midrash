@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2XWAJybtGdy4MktKjVGyio",
+ "title": "Rabbi Joseph Dana – SBH 9 Days of Hesed Dvar Torah",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Fixing Sinat Hinam with Ahavat Hinam",
+   "about": "Nine Days, Bet HaMikdash, Rav Kook, Ahavat Hinam, SBH"
+  },
+  {
+   "at": 94,
+   "title": "The Opening of the Amida and Magen Abraham",
+   "about": "Amida, forefathers, Abraham, Yitzhak, Yaakov, Mashiach"
+  },
+  {
+   "at": 231,
+   "title": "The Forefathers: Torah, Yirat Shamayim, and Hesed",
+   "about": "Yaakov learning Torah, Akedat Yitzhak, Abraham's tent and Berit Mila"
+  },
+  {
+   "at": 371,
+   "title": "Yeridat HaDorot and Exceeding in Hesed",
+   "about": "Yeridat HaDorot, earlier generations, Torah learning, fear of heaven, chesed"
+  },
+  {
+   "at": 602,
+   "title": "Building the Bet HaMikdash Through Kindness",
+   "about": "SBH, Jewish family, acts of chesed, bringing Mashiach, future community leaders"
+  }
+ ],
+ "unsupported": [
+  "speaks",
+  "bake",
+  "primary",
+  "attributes",
+  "emphasizes",
+  "later",
+  "earlier",
+  "surpass",
+  "exceeding",
+  "building"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana speaks to young people gathered during the Nine Days to bake halot and deliver flowers for SBH. He examines the primary attributes of Abraham, Yitzhak, and Yaakov, explaining why the first Berakha of the Amida concludes with Magen Abraham. He emphasizes that while later generations cannot reach the level of earlier generations in Torah study or Yirat Shamayim, they can surpass them in Hesed and bring Mashiach.",
+ "subjects": [
+  "Nine Days",
+  "Sinat Hinam and Ahavat Hinam",
+  "Rabbi Abraham Isaac Kook",
+  "First Berakha of the Amida",
+  "Abraham Abinu and Hesed",
+  "Akedat Yitzhak and Yirat Shamayim",
+  "Yaakov and Torah study",
+  "Yeridat HaDorot",
+  "Bringing Mashiach through Hesed",
+  "SBH"
+ ],
+ "questions": [
+  "How does Rav Kook explain the way to fix the Sinat Hinam that destroyed the Bet HaMikdash?",
+  "Why does the first Berakha of the Amida conclude with Magen Abraham instead of mentioning all three forefathers?",
+  "What core quality does each of the forefathers represent?",
+  "Can people today reach the level of earlier generations in Torah study, Yirat Shamayim, or Hesed?",
+  "How do everyday acts of kindness help bring Mashiach?"
+ ],
+ "quality": "good",
+ "terms": "thats abraham people kindness youre learning bring chesed every generation hashem mashiach torah yaakov even fear good level comes dont family yitzchak community days previous shammayim yitzhak cant close coming day generations great guys heaven involved jewish need next nine rabbis sbh should take years ancestors anyone baseless come connection didnt feel flowers hear learned look proud sph tell though time times together tonight whos act away bringing david deed different elohi ever guests help hillel idea love may mentioning names never pain question reach redeemer saying shield simply sinat start telling three went yeshiva yourself acts adults agedah ago ahead always amida amidah another answer avinu barcai board brought call chinam couldnt course delivering divisions else end event everyone far finish fix flatbush god goel grandparents greater greatest hack happen happened hatred heres hes house involving isha known learn life lived living mag magin major mitzvah night person put rabbi ready real shamayim showing sitting slept someones sometimes son taking talking theres theyre thursday ton twitter understand werent whatever whole world wrap yerat yirat 7th abino able abrahamid abrahams acrobat actions active age ahavat allocation although amazing amistrahel anybody ashish ask asset avat avera avraham bahava baking barachav baruch baruchat basic beachdut beautiful bed beer beetzarah beginning behatmada bene benehem berachah berit bet beta bezat bones bouquets breakfast brick brik brings brotherhood btachon bundle called came captain certain chali chalis childhood children chill chinat clap classes closer components concept consistency continue cook corban cornwall crew crucial cute daughter dealing debt departments depth desire destruction difficult disunity done dough early ebenhah emunah ends entire equal exact exactly excuses explaining famously fat father fess first fixing food forefathers forth four free friends full fully gemara gesedem geula grab grace gratitude greats greeks grow growing haah hadesi hadorot hakim halakha halamoria halasinai half halot hamikdash hand hang happens havent heard helped helping hina hinam history home homes horbat hosea hot imagine ingredients inter internalize intricacies ishakim ive jew kavanaugh khanasat knowledge lastly latest learns leaving legacy lemaan less live lives magene maggie make makes making malachim man mattress meal means meetings melech men merit metaken mikdash mila milah mishem moment moriah naps nation neck needing neighbor nice nicely nights obligation october old open oshaughnessy owes pharaoh plan plural president raise rambam rashiach rav reality realize related religion remember renaissance represent rescue righteous room rotten running sadiqim school sent seriousness serve services set sex shaking shalis shamaim shambi shem shemo sick sides sin single socialize someone sonny stalas starting still story stretches stronger study tahara taken talmud taught tells tent terms tested thank thinking tikkun todays told tone toward train treat treated tremendous trouble truth trying turf tzachin unique urchim use vaevet view vino vital walk watching ways whats whenever wheres whose witnessing words yerach yerad yeridat yidat yirach youll young zat zoheh zohet",
+ "words": 2378,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

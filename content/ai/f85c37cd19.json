@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7peDeElmQFlFzmugtYOcWI",
+ "title": "Hobot HaLebabot Episode 46",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Sha'ar Yihud HaMa'aseh and Devotion to Bore Olam",
+   "about": "defining wholehearted devotion"
+  },
+  {
+   "at": 142,
+   "title": "The Aron in Perashat Teruma and Toho Kebaro",
+   "about": "gold inside and outside"
+  },
+  {
+   "at": 188,
+   "title": "Religious Action for Kavod Versus Inner Intentions",
+   "about": "accolades public show"
+  },
+  {
+   "at": 292,
+   "title": "HaKadosh Baruch Hu Knows Our Thoughts",
+   "about": "matching inside and outside"
+  }
+ ],
+ "unsupported": [
+  "known",
+  "concept",
+  "description",
+  "contrasts",
+  "against",
+  "duplicity",
+  "desire",
+  "action",
+  "versus",
+  "inner"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias opens the fifth chapter of Hobot HaLebabot, known as Sha'ar Yihud HaMa'aseh, which examines wholehearted devotion to Bore Olam. He explains the concept of toho kebaro through the description of the Aron in Perashat Teruma having gold both inside and outside. He contrasts acting with matching thoughts in public and private against acting out of duplicity or a desire for Kavod and accolades.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar Yihud HaMa'aseh",
+  "Sha'ar HaBitahon",
+  "Devotion to Bore Olam",
+  "Perashat Teruma",
+  "The Aron",
+  "Toho kebaro",
+  "Kavod and accolades"
+ ],
+ "questions": [
+  "How does Hobot HaLebabot define wholehearted devotion to Bore Olam?",
+  "What lesson does the Gemara learn from the gold inside and outside the Aron in Perashat Teruma?",
+  "Why can people fool other people but not HaKadosh Baruch Hu?",
+  "What does it mean for a person to be toho kebaro?"
+ ],
+ "quality": "good",
+ "terms": "olam gold inside chapter chavot knows people wholehearted acting bore day intentions outside writes act borei cant devotion different dont essentially fashion halevavot look private public thinking wholeheartedly answers aron baruch begin behave behaving blessed bode child define devoted duplicitous guy hamaaseh heart hearts hope kevaro line looking motives peoples place play possible putting question saying shaar show solely someone theyre thought thoughts today toho towards trusting ulterior 18th abitachon able accolades ahead amen amodat ask asked asking avodat banire banistar behind boreolem building certain challenge challenging children citizen class closed come coming completely continues contradictory defined difference directed discussed discusses doors easily else eluhim emunah enjoyable ever everyone exactly eyes fact famous famously feel feeling fifth finished follows fool fourth franco geared gemara good great hakadosh hes honor important impress inclined introduces joey kadosh kavod kawana kid lag laomer last lesson levavot light match may means meant mifashim minyan months new nishmo nobodys note obstacles opens ourselves parashat plan pull purpose raquel real reality reasons receive religious religiously seems shaad shavua shows sketch somebody sponsored stand teach thank tirumah torah tov truly tuva upstanding vavot vithahon vmaasei week whether without wool wrong yad yichud yichut youre בלבד הברועים להגיע מבלתי רצון רצונו",
+ "words": 928,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

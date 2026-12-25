@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:mtk8u3u65",
+ "title": "Yosef Reveals His Identity",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Rashi and Targum Onkelos on Yosef's Motive",
+   "about": "Akedat Yitzchak, Rashi, Targum Onkelos, avoiding embarrassment"
+  },
+  {
+   "at": 103,
+   "title": "Yosef Weeping Privately over Reuven's Words",
+   "about": "Reuven, crying in secret, maintaining the facade"
+  },
+  {
+   "at": 166,
+   "title": "Seeing Binyamin and Composing Himself",
+   "about": "Binyamin, private chamber, washing face"
+  },
+  {
+   "at": 228,
+   "title": "The Crowded Palace and Yehuda's Plea",
+   "about": "Yehuda begging for Binyamin, lack of private space"
+  },
+  {
+   "at": 280,
+   "title": "An Unplanned Revelation to the Brothers",
+   "about": "Tears in front of the brothers, revealing identity"
+  }
+ ],
+ "unsupported": [
+  "commentary",
+  "contrasts",
+  "perspective",
+  "deliberately",
+  "dismissed",
+  "spare",
+  "simply",
+  "overcome",
+  "earlier",
+  "wept",
+  "unable",
+  "conceal",
+  "instance",
+  "motive",
+  "weeping",
+  "crowded",
+  "plea",
+  "revelation"
+ ],
+ "claims": [],
+ "summary": "This class examines the commentary of the Akedat Yitzchak by Rabbi Yitzchak Arama on Perashat Vayigash regarding Yosef revealing his true identity to his brothers. It contrasts Rashi's perspective that Yosef deliberately dismissed the Egyptians to spare his brothers embarrassment with Targum Onkelos's view that he was simply overcome by emotion. The discussion also reviews earlier moments when Yosef wept in private and explains why he was unable to conceal his identity in this instance.",
+ "subjects": [
+  "Perashat Vayigash",
+  "Rabbi Yitzchak Arama",
+  "Akedat Yitzchak",
+  "Yosef revealing his identity",
+  "Rashi",
+  "Targum Onkelos",
+  "Reuven defending Yosef",
+  "Binyamin meeting Yosef",
+  "Yehuda pleading for Binyamin",
+  "Sefer Beresheet"
+ ],
+ "questions": [
+  "Why did Yosef order everyone else to leave before speaking to his brothers?",
+  "How do Rashi and Targum Onkelos differ on Yosef's motivation when he cried out?",
+  "How did Yosef manage his emotions in earlier meetings with Reuven and Binyamin?",
+  "According to the Akedat Yitzchak, why was Yosef unable to hide his tears during this confrontation?"
+ ],
+ "quality": "good",
+ "terms": "himself yosef brothers able front cry everyone thats emotional point time doesnt leave theyre understands arama brother goes hes parasha private privately reveal reveals yitzchak contain cries crying egyptians explains onkelos people rashi tells yells back binyamin cant continue distant embarrass facade first happening identity intention ish last learning lemor pretending ready reason reuven room saying sees start targum therefore wants wasnt achiv air aisayinah akedat akidad alachav alakehem alav alive already amarti amongst analyzing answer anymore apek approaching aram asks available basis bayeled begging ben benjamin bereshit big call chak come compassion completely compose composed continues control damohin day describes different dirty dont elaborates end essentially face fact father find follows friends gets gone great halo hami happens hutsiukol identifies idrash immediately imo intentionally isnt isolate isolates ito jig join joining keep kid killed knows laundry leaves lechol left lehit location look love machroket mankilo mealai meaning means membet moment mother motivation necessarily opportunity otam palace parashat perak perashah person pesukim place plan planned prior purpose rabbi revealing revit ruler save second sefer separate session shamatem shock shocked short situation small son starting starts story study tagom tehtu teshuva thank theres third times today together told true tzachak tzavim vadayosef valoamad vayan vayechi vayigash vayikraa vegam velo vyayin wash weeks welcome whats word wrong yehuda yell yibidzhak yosefs",
+ "words": 921,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6WONLDLvyX7zI9HXLDaInZ",
+ "title": "Rabbi Ike Hanon – Vayera: Sedom and the Greatness of Israel | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Wickedness of Sedom",
+   "about": "Sedom, Abraham Avinu, Lot, guests, immorality"
+  },
+  {
+   "at": 46,
+   "title": "The Ramban's Question on Sedom's Fate",
+   "about": "Ramban, Dead Sea, sulfur, complete destruction"
+  },
+  {
+   "at": 92,
+   "title": "The Holiness of Eretz Yisrael",
+   "about": "Ramban, borders of Israel, sanctuary of Hashem"
+  },
+  {
+   "at": 187,
+   "title": "The Princess Parable and the Holy Land",
+   "about": "Rashi, Midrash, princess, fine dining, vomiting out evil"
+  },
+  {
+   "at": 238,
+   "title": "Sanctity of the Land and Ramban's Aliya",
+   "about": "Ramban, moving from Spain to Israel, holiness of the land"
+  }
+ ],
+ "unsupported": [
+  "completely",
+  "suffer",
+  "shares",
+  "stood",
+  "inside",
+  "demonstrating",
+  "parable",
+  "aliya"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains why the city of Sedom was completely destroyed with fire and sulfur, while other wicked nations did not suffer that same fate. Quoting the Ramban and Rashi, he shares that Sedom stood inside the borders of Eretz Yisrael, which is the sanctuary of Hashem and cannot tolerate immorality. He notes that the holy land vomits out evil, demonstrating the holiness and greatness of Eretz Yisrael.",
+ "subjects": [
+  "Perashat Vayera",
+  "Wickedness of Sedom",
+  "Hakhnasat Orehim",
+  "Destruction of the Dead Sea region",
+  "The Ramban",
+  "Sanctity of Eretz Yisrael",
+  "Rashi",
+  "The land vomiting out immorality",
+  "The Ramban moving from Spain"
+ ],
+ "questions": [
+  "What bad deeds did the people of Sedom do according to the Hakhamim and Midrash?",
+  "Why was Sedom destroyed so completely when other wicked nations were not?",
+  "How does the Ramban explain the fate of Sedom in relation to Eretz Yisrael?",
+  "What parable from the Midrash does Rashi quote about a princess?",
+  "How did the Ramban personally model dedication to Eretz Yisrael?"
+ ],
+ "quality": "good",
+ "terms": "hashem yisrael eretz people israel place thats torah immorality jewish land sidon ramban saddam world abraham beautiful cant city destroyed didnt earth guests making therefore tolerate turned vomit wicked against bad best borders dead destroy doesnt edith even fate great history lives lowest meet midrash necessarily places point princess sanctity sea sudden terrible though totally turn whole always angels anybody area avinu ban barren become beginning born bothered brimstone call chachamim chosen comes crazy daughters desert destined destruction dining dont dramatic earlier early eating eats emphasized end ever everybody evil exactly extremely face fact faith fine fire first fitting full give glory goes gofrit good greenery grew grows hachnasat happen happens hide himself holiness holy home idea incredible instructing journeying kill later life literally living looking lortz love lush mentioned message met model morning moshe move must nations obliterated others parasha parashiot pasuk praise promised question quotes rashi refined region remember ruffians sanctuary saved sedon show sin sodom spain still sulfur taking tells thank theres theyre throw tolerance topography torched torture try unlike urchim used vamelach vamora week welcomes went wrong",
+ "words": 821,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

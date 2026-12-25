@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1M7MW5mkoLCNM4e2W5OJGZ",
+ "title": "Daily Mishna #75: Peah 3:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Karka Kol Shehu in Peah",
+   "about": "Rabbi Akiva and any amount of land"
+  },
+  {
+   "at": 47,
+   "title": "Gifts by an Ill Person",
+   "about": "Keeping land and validity of the gift"
+  },
+  {
+   "at": 193,
+   "title": "Assigning Property to Sons and Wife",
+   "about": "Ketuba rights and receiving land"
+  },
+  {
+   "at": 315,
+   "title": "Sons Distributing Land to the Widow",
+   "about": "Agreement by the wife and her ketuba"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "rules",
+  "involving",
+  "distributing",
+  "widow"
+ ],
+ "claims": [],
+ "summary": "This class studies Mishna Peah 3:7, exploring rules involving karka kol shehu, or any small amount of land. It explains what happens when a seriously ill person writes away his estate but leaves a tiny piece of land for himself. The discussion also covers a case where a dying man assigns land to his sons and wife, and whether the wife forfeits her ketuba.",
+ "subjects": [
+  "Mishna Peah 3:7",
+  "Karka kol shehu",
+  "Rabbi Akiva",
+  "Gifts of an ill person",
+  "Keeping land for oneself",
+  "Ketuba of two hundred zuz",
+  "Forfeiting a ketuba",
+  "Sons receiving property"
+ ],
+ "questions": [
+  "How much land must an ill man keep for his gift of property to remain valid if he lives?",
+  "What happens if an ill person writes over all his possessions without keeping any land and then survives?",
+  "Why does a wife forfeit her ketuba if her husband assigns her a small piece of land?",
+  "What happens if sons assign a piece of land to their father's wife?"
+ ],
+ "quality": "good",
+ "terms": "land himself die mishnah sons assume gift zoos husband person property wrote didnt enough gave mentioned portion somebody even karkah leave point amount assumption collect end forfeits give honored ketubah kittubah kitubah leaves left pay rights situation small thought valid wasnt whatsoever wife zus able akiva assigned back bed died dividing divvied divvying doesnt entire estate felt forfeited harvesting hes ill included karka keep kituba kol life lost lying matana measurement merah minimum order pea piece possessions properties rabbi remains seriously shehu since size son talk thats therefore thinking tiny worth wouldnt writes writing accept acquire actual add agreed agrees allowed apply ask assign assigns assumed away bikurim bringing care case certain change chaos collected command condition consider considered corner day dies different else entitled expected fact father feels field five gimel hakotav hamah happen happened heres hypothetical idea inch including instructed kakoshehu kar kept kolshehu kolshu koshehu koshihu lands last laws live lived lives look loses masachet matinato matna mention moment monetary movable must nechasav nervous next objects obligate obligated oneself opinion opinions overhead paid panic part people pere piat pirozbol poor previous protested quiet return save saying shechiv sheer shekiv shes should shyer silent similar situations spot square stayed sudden tanakh tell thankful theme theres theyd took works youre zion",
+ "words": 1150,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

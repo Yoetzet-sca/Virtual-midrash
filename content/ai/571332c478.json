@@ -1,0 +1,89 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:34W9tP2qkyHum9c7oEdqNv",
+ "title": "Rabbi David Semah – Nuggets on Parashat Emor | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Parashat Emor and Sukkot",
+   "about": "Etrog, Lulav, Hadass, and Arava"
+  },
+  {
+   "at": 50,
+   "title": "Midrash on Taste and Smell",
+   "about": "Talmid Hakham and good deeds"
+  },
+  {
+   "at": 96,
+   "title": "Zohar on Learning with Mistakes",
+   "about": "desire to learn Torah and divine joy"
+  },
+  {
+   "at": 245,
+   "title": "The Arava and Torah Lishmah",
+   "about": "trees planted by Hashem and pure study"
+  },
+  {
+   "at": 298,
+   "title": "From the Oasis to Midbar Sin",
+   "about": "thirty days of matsa and complaints"
+  },
+  {
+   "at": 401,
+   "title": "The Miracle of the Man and Hazan",
+   "about": "Moshe Rabbeinu, David, and food from heaven"
+  },
+  {
+   "at": 461,
+   "title": "Trusting Hashem Through Life's Obstacles",
+   "about": "plowing the field for future sustenance"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "passage",
+  "student",
+  "errors",
+  "finished",
+  "thirty",
+  "egypt",
+  "fell",
+  "heaven",
+  "relates",
+  "instituted",
+  "difficult",
+  "moments",
+  "goodness",
+  "trusting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah discusses the Arava of Sukkot and shares a passage from the Zohar about a student who studies Torah with errors out of a sincere desire to learn. He explains how the matsa finished thirty days after leaving Egypt, leading to complaints in Midbar Sin before the man fell from heaven. He also relates how Moshe Rabbeinu instituted Hazan and explains that difficult moments in life prepare the Jewish people for future goodness.",
+ "subjects": [
+  "Parashat Emor",
+  "Sukkot and the Arava",
+  "Midrash on taste and smell",
+  "Zohar on Torah Lishmah",
+  "Mistakes in Torah study",
+  "Journey to Midbar Sin",
+  "The miracle of the matsa",
+  "The man falling in the desert",
+  "Moshe Rabbeinu and Hazan et HaOlam",
+  "Hashem plowing the field"
+ ],
+ "questions": [
+  "Why does Hashem rejoice when an unlearned Jew studies Torah with errors?",
+  "How does the Zohar connect the Arava to studying Torah Lishmah?",
+  "What happened when the thirty-day supply of matsa ran out in Midbar Sin?",
+  "When did Moshe Rabbeinu institute the words of Hazan et HaOlam?",
+  "How should one view life's obstacles and difficulties according to Rabbi Semah?"
+ ],
+ "quality": "good",
+ "terms": "thats god good learn torah dont learning matzah taste words beautiful complain doesnt eat leave man pesach theres tomorrow arava arve cant day every hes moshe nothing rabbeinu smell start theyre called days even find guy hashem ignorant knows life living love miracle morning nachal never oasis people studies sunday time today tremendous arabah basket best bikat comes desert eating field first gets gods goes greatness hadass happens hazan head history important jews kapot kid lesson look lulav mistake night obstacle parashat place pleasure proper read reference rejoices saturday shabbat sheree should since smells someone sorry speak starts takes talks trees truth word worry wrong years youre 15th accepts ahead always anybody approach arva arya attachment bay beauty beds beginning benefit beoraita betubo biggest bought bound bread breaking breaks bring brought celebrate center chacham chayratzoam clearing come coming confidence confront correct create current david deal dedication deeds depletes desire dii done earth emon empty end enjoys especially etrog events explanation fact fall feels fifth food forever frat fringe future gemara general gotta great grew growing hands haolam happy high holiday idea ilanin ill implemented inaugurated inauguration item iyan jew kabilah kedoshim kulo last learns leaves lecho left letting lmiele lose lshma mani masvia meanwhile midbar midrash miracles miraculous miraculously mitzah money nahar natala nobody non nowhere oman outlet parasha passover past path piece pieces plants plow plowing plummets political potech preparation preparing pretty punch put rabbi rabbis rain reading reads realize rejoice rip run sake salka saw sees setting seven shalom sheli shemit shilin shufeka shul sin single sits sky snapple stevie still stopping stuff sukkot sustenance swept talmud tamari teacher tehillim tell took try tufle understand veikrun wants week weeks went whats worth wouldnt yadecha youve zohar ומילה מילה",
+ "words": 1253,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

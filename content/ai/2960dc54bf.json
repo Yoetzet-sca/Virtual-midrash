@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3wk59smynyejv3hnpCWjxi",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 15 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The King of the World in Musaf",
+   "about": "kingship of Hashem in Rosh Hashanah Musaf"
+  },
+  {
+   "at": 46,
+   "title": "Establishing Hashem's Kingdom",
+   "about": "getting rid of other gods and all flesh calling Hashem's name"
+  },
+  {
+   "at": 104,
+   "title": "Bowing and Accepting the Kingdom",
+   "about": "every knee bowing and accepting Hashem's reign"
+  },
+  {
+   "at": 160,
+   "title": "Pesukim from Az Yashir and the End of Tefillah",
+   "about": "Az Yashir, ten Pesukim, kingship of Hashem"
+  },
+  {
+   "at": 208,
+   "title": "The Meaning of Tikkun Olam",
+   "about": "tikkun olam, Abraham Abinu, monotheism, correcting the world"
+  }
+ ],
+ "unsupported": [
+  "connection",
+  "bringing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the second section of Aleinu in the Musaf prayer of Rosh Hashanah, focusing on the kingship of Hashem and the prayer that all people accept His kingdom. He explains the connection to Az Yashir, when the Jewish people crossed the sea and saw God in command. He also addresses the meaning of tikkun olam, explaining that correcting the world means bringing people to acknowledge Hashem and accept His authority.",
+ "subjects": [
+  "Musaf of Rosh Hashanah",
+  "Aleinu Leshabeah",
+  "Kingship of Hashem",
+  "Az Yashir",
+  "Ten Pesukim of Malchuyot",
+  "Tikkun olam",
+  "Abraham Abinu",
+  "Monotheism",
+  "Tefillah"
+ ],
+ "questions": [
+  "What is the central theme of the prayer following Aleinu in Musaf?",
+  "Why is Az Yashir cited in this section of Rosh Hashanah prayers?",
+  "What is the original Jewish meaning of tikkun olam?",
+  "How did Abraham Abinu try to influence people regarding Hashem?",
+  "Why is Aleinu said at the end of every tefillah?"
+ ],
+ "quality": "good",
+ "terms": "world kingship should hashem people every day better correcting established glory god paragraph reign sense therefore acts aleinu alkin become call complete days definitely forward gods good hashanah hayaset jewish king meaning musaf nekavillach place recognize religious rosh shabayah soon strength talk tefillah thats torah abraham accept accepting according acknowledgement acknowledging adonai allegiance amidah asking authority automatically beautiful beirech berachav bishmicha bow btefiret clearly command conscious continues continuing create crossing destroy dwell earth eloheinu end eternity everybody evident evil existence exists first flesh forever goal happen hashon help hes high holiday idols international itself judaism kingdom knee laf lecha letting lirot living look looking main make manifest means mihira monotheism morning name olam original perform performing perhaps pesukim pledge positive praise prayers previous real rid sea shaddai shall share shavakol shea since single speedily standard start swear techrako ten term text thank theme tikkun today tongue trying turn understand uzzach video vtevel vyedao whatever within worship yashir yekidu yikreu yoke yoshu",
+ "words": 560,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

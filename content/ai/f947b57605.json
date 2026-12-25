@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7yEylPQb3jxcNtCJi6gjbg",
+ "title": "Rabbi Moshe Tobal – Perasha Korah | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Maharil Diskin and Rav Shmuel Salant",
+   "about": "Maharil Diskin, Rav Shmuel Salant, and John McGinty in Yerushalayim"
+  },
+  {
+   "at": 192,
+   "title": "The Rambam on Doubting Moshe Rabbenu",
+   "about": "Har Sinai, six hundred thousand people, and the words of the Rambam"
+  },
+  {
+   "at": 240,
+   "title": "Rav Shach and the Steipler Gaon on Negiyut",
+   "about": "Question of Rav Moshe Mordechai Shlesinger and the explanation of negiyut"
+  },
+  {
+   "at": 360,
+   "title": "Korach, Elitzafan, and Korach's Wife",
+   "about": "Skipping Korach for Elitzafan and the role of Korach's wife"
+  },
+  {
+   "at": 496,
+   "title": "Testing Oneself Regarding Kavod",
+   "about": "Checking one's hanhaga alone in the woods and watching for kavod"
+  }
+ ],
+ "unsupported": [
+  "machloket",
+  "statement",
+  "role",
+  "importance",
+  "oneself",
+  "maharil"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses Parashat Korah and the machloket of Korach against Moshe Rabbenu. He explores a question asked by Rav Moshe Mordechai Shlesinger to Rav Shach and the Steipler Gaon regarding the Rambam's statement about Har Sinai. He also explains the role of negiyut, kin'ah, and kavod, and the importance of testing oneself when alone.",
+ "subjects": [
+  "Parashat Korah",
+  "Maharil Diskin",
+  "Rav Shmuel Salant",
+  "Moshe Rabbenu",
+  "Har Sinai",
+  "The Rambam",
+  "Rav Shach",
+  "The Steipler Gaon",
+  "Negiyut",
+  "Elitzafan",
+  "Korach's wife",
+  "Kin'ah and kavod"
+ ],
+ "questions": [
+  "Why did Korach doubt Moshe Rabbenu even though he stood at Har Sinai?",
+  "What answer did Rav Shach and the Steipler Gaon give to Rav Moshe Mordechai Shlesinger?",
+  "How did the wife of Korach ignite his anger against Moshe Rabbenu?",
+  "How does a person test whether he is seeking kavod when alone?"
+ ],
+ "quality": "good",
+ "terms": "thats person moshe never used korach rabbi british happened question rav able became hes high john look proof shmuel super sure talking autistic came certain diskin himself israel mcginty negiyut ourselves rabbeinu rabbit rambam real saying skipped sons tell werent against agenda agendas amaril amen amount answer cant care caused chief civil comes commissioner count didnt different dont doubts else english eventually eyes friends gave genius government hashem heard home horrible kabod law midah occurrence parashat people positions questions quiet rabbis raman reason salant salat saw shach shell sinai someone stood story teaches testing theyre time trust unfavorable wants watching whats wife woods work youre adult alam allah alone always angry another anyone anyways ask asked azarat back believe besides big bin box bring briyatul buffoon build business call capable careful chazal chazam church clue co2 commission concentrate concentration constitution counting crisis day dealing decided decision demosh doesnt doubted ears either elitzafan ever every everyone exactly explained fascinating fast father fathers favorable fine forefather forefathers forever front give great green hair hakusen hanad hanaga handsome hao har hashirah head holy huh hullabaloo hurt idea ideas ignited intense ive jealousy jeans jeffrey jiskin job joke kabodah kach kavon kinah knock korah ladies lagoon land learned line looking lookit looks make maril masloke masses mcginn meat meeting met middah mind misha mordechai morning must name named nebuchadnezzar nothing numbers obvious outside owned pale pasim pest place power powerful proceed profound pshmul putting rabin ram rambach rashid realm religion rokhakovish ruled schlesinger second senile sent sermon shamed should skip sly sometimes song start stipe stipler stopped stuffed take teach teaching telling terrible test thank thinks threads torah tree trusted turn vadato weeks went whole whos wipe wisdom words world worst yerishalayim yerushalayim yeshiva yet yishaleem young yourself",
+ "words": 1354,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

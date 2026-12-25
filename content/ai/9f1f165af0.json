@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:qu7fbb8t5",
+ "title": "שבת מלכתא · פרק ד-2",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Subservience and Being an Ebed Hashem",
+   "about": "heeding Hashem's command and being mevatel ratzon"
+  },
+  {
+   "at": 101,
+   "title": "Stopping Work on Friday Afternoon",
+   "about": "closing shop and disconnecting from normal work"
+  },
+  {
+   "at": 194,
+   "title": "Calculated Actions and Speech on Shabbat",
+   "about": "mukse, borer, bishul, and speech restrictions"
+  },
+  {
+   "at": 240,
+   "title": "Rambam and Ramban on Prayer Time",
+   "about": "machloket on daily prayer and full day timeframes"
+  },
+  {
+   "at": 333,
+   "title": "Keeping Shabbat for an Entire Day",
+   "about": "keeping a full day from sundown to sundown"
+  },
+  {
+   "at": 379,
+   "title": "Shomer Shabbat and Being a Yehudi",
+   "about": "faithfulness to Torah and Shabbat equaling all misvot"
+  }
+ ],
+ "unsupported": [
+  "relates",
+  "subservience",
+  "prayer"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains that the concept of all misvot is for a person to heed Hashem's command and make his will mevatel. He discusses how Shabbat shows a person is an Ebed Hashem through stopping work and calculating actions and speech. He also relates the full day of Shabbat to a machloket between the Rambam and the Ramban.",
+ "subjects": [
+  "the Rambam",
+  "the Ramban",
+  "Shabbat",
+  "Ebed Hashem",
+  "mevatel ratzon",
+  "tefilla from the Torah",
+  "Mukse",
+  "Shomer Shabbat"
+ ],
+ "questions": [
+  "How does keeping Shabbat show that someone is an Ebed Hashem?",
+  "What is the machloket between the Rambam and the Ramban regarding daily prayer?",
+  "Why does Shabbat last for an entire day rather than just a moment?",
+  "Why does a person need to calculate his speech and actions on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "shabbat hashem person day time mitzvot amount entire servant speak subservient every mitzvah pray rambam shows torah hes ourselves show thats theres world allowed concept normal showing work able greatest king life melech mevatel rabbi ramban calculated chiyub completely different dont even existence fact food friday holds hours however includes inyan keep keeps live make message money muxer need praying runnings section shema shomer shop slot someone sundown therefore whos year yehudi youre according action affection afternoon almost amo argue argues asks asud beauty believe bishul blaura bored btsama btsultana business bye calculate call cant certain changes chayyuv class close closes comes command connected constantly created cut difficult disconnect doesnt donated door ebed else equal essence eved everyone evident experience explains expression faithful famously first foremost full fully give goes good great hamazah hands heed himself home jew kaloi kept ketah lasting lasts least levels locks machloket making mal manifestation means mention mentioned meryem morning motei movement must nashat neeman night nisham nothing obviously pinkas premise proper properly pshim puts ratzon real refers reflect reflection refuge secondary seemingly servants serve shal shem single sit situation somewhere specific stop stopped strongest studying talking technically thank vivian ways week welcome wonderful word yisrael yitzhak yubi",
+ "words": 1122,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:njf9asumr",
+ "title": "VID-20261028-WA0002",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Measuring digestion time for a berakha",
+   "about": "time limits, food digestion, 72 minutes, Shulhan Arukh"
+  },
+  {
+   "at": 46,
+   "title": "Feeling full versus feeling hungry",
+   "about": "halakhot of satiety, digestion, eligibility to recite a berakha"
+  },
+  {
+   "at": 93,
+   "title": "Eating fruit and dealing with doubt",
+   "about": "fruit, taste of food, safek, doubt whether still hungry"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "recite",
+  "evaluated",
+  "become",
+  "situations",
+  "doubt",
+  "introduces",
+  "upcoming",
+  "taking",
+  "medications",
+  "versus",
+  "dealing"
+ ],
+ "claims": [
+  "\"Rabbi Bassoul discusses the halakhot concerning how much time a person has to recite a berakha after eating food or fruit.\" (Rabbi Bassoul is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Bassoul discusses the halakhot concerning how much time a person has to recite a berakha after eating food or fruit. He explains how digestion is evaluated based on whether one still feels full or has become hungry, as well as how to act in situations of doubt. He also introduces an upcoming question regarding how this applies to people taking medications like Ozempic.",
+ "subjects": [
+  "Shulhan Arukh",
+  "Time limits for Birkat HaMazon",
+  "Digestion and satiety",
+  "72 minutes measurement",
+  "Berakha aharona",
+  "Akhilat Perot",
+  "Safek in berakhot",
+  "Ozempic and appetite"
+ ],
+ "questions": [
+  "How does a person determine if enough time has passed that they can no longer recite a berakha after eating?",
+  "Does the time limit for reciting a berakha depend on a fixed number of minutes or on feeling full?",
+  "How does the law of digestion time apply after eating fruit?",
+  "What should a person do if they are in doubt about whether they are still full?",
+  "What halakhic question arises regarding people who take Ozempic?"
+ ],
+ "quality": "poor",
+ "terms": "feel still food hungry good long person thats third time already ate aya clear eat euclistic full give house make myself shuhana stomach take therefore aftil akhilat amazon american applies asha ask bathroom bear birakhah came cant case daqe day didnt different digest digested digests discuss doesnt dont films firod first fruit gave government halakhat haraqa hold khaah lamazumim left means measure measurement minutes need ozampic people rachah regarding roh safegh satisfied second shair should since system taste thank theres till times today tomorrow wanna weve wrote youre",
+ "words": 360,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

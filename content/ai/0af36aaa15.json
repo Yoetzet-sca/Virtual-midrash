@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4RRYC4xLhfWGNSgTP6RcFs",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 17 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Second Berakha: Zikhronot",
+   "about": "standing in judgment as children or servants"
+  },
+  {
+   "at": 56,
+   "title": "Creation and Judgment in Masekhet Rosh Hashanah",
+   "about": "creation of man, Rosh Hashanah versus Nisan, and Pesah"
+  },
+  {
+   "at": 103,
+   "title": "What Hashem Remembering Means",
+   "about": "nothing forgotten and bringing memories of actions"
+  },
+  {
+   "at": 220,
+   "title": "Times of Judgment and Changing the Judgment",
+   "about": "daily judgment, prayer, and teshuva throughout the year"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Setton explains the second berakha of Rosh Hashanah, Zikhronot, and the paragraph said before it. He discusses how judgment connects to the creation of the world and what it means for Hashem to remember. He also looks at opinions in Masekhet Rosh Hashanah about when people are judged and how prayer and teshuva can change judgment.",
+ "subjects": [
+  "Berakha of Zikhronot",
+  "Berakha of Malkhuyot",
+  "Creation of the world",
+  "Creation of man on the sixth day",
+  "Masekhet Rosh Hashanah",
+  "Judging as children or as servants",
+  "Month of Nisan and Pesah",
+  "Hashem remembering actions",
+  "Prayer and teshuva"
+ ],
+ "questions": [
+  "Why is judgment on Rosh Hashanah connected to the creation of the world?",
+  "What does it mean for Hashem to remember when Hashem never forgets anything?",
+  "Was the world created on Rosh Hashanah or in the month of Nisan?",
+  "When does Hashem judge a person during the year?",
+  "Can a person revisit their judgment after Rosh Hashanah through prayer and teshuva?"
+ ],
+ "quality": "good",
+ "terms": "god day creation hashanah judge rosh paragraph children idea judgment remembering world youre actions cant every gemara hashem judged people taking therefore times biriat bracha continuing forget front good haolam keavadim kevanim meaning month order remember remembers revealed servants specific suggests talk theres time year zichronot action anytime argument ask aval banim begin beginning begins belonging bmishpat bring byaamid cause celebrate change clearly come connected connection constantly created creature creatures deciding different difficult earth either end even ever exactly expressly fact father favor finished first forgets forgetting gemaran hadin happened happens hashufad hayom heed hes hide high holiday hulk ideas important individuals informed introductory keep klahim kuli lallohi leads lisael living looking makes malchuyot man masechet memories mentioning mercy mind mishpat moment morning need never next nisan note nothing notice obviously opinion opinions original ourselves passing person pesach pray prayer prayers rahamenu relevant remembrance repeat revisit rousseff second sense shufad siddhaqah single sixth stand surah take talking tekiyat teshuvah thank theyll throughout ulama words worlds yaakov yom zikhronot zuchel",
+ "words": 655,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

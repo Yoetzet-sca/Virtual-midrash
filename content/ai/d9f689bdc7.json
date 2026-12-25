@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4jq89pa4mZ9Bf3Eg2gsVbS",
+ "title": "Rabbi Ike Hanon – Pesahim 60b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Question of Mixed Intention Year-Round",
+   "about": "Korban Pesah, shlamim, lishmo, shelo lishmo, year-round"
+  },
+  {
+   "at": 283,
+   "title": "Rav Dimi and Rabbi Yirmiya",
+   "about": "Rav Dimi, Rabbi Yirmiya, mixed kavana, comparisons"
+  },
+  {
+   "at": 489,
+   "title": "Rabbi Yirmiya Distinguishes the Cases",
+   "about": "lo lishmo across all korbanot, Bet HaMikdash, weak and strong forces"
+  },
+  {
+   "at": 890,
+   "title": "Rava's Proof from Stam Intention",
+   "about": "Rava, stam kavana, designated animal, kasher as shlamim"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "spoken",
+  "distinguishes",
+  "cases"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses a question from Masekhet Pesahim about slaughtering a Korban Pesah year-round with mixed intentions, both for its own sake and as a shlamim. He explains the discussion between Rav Dimi and Rabbi Yirmiya about whether the thought of shlamim can remove the thought of Pesah. He also examines Rava's view and how default intention compares to spoken intention.",
+ "subjects": [
+  "Masekhet Pesahim 60b",
+  "Korban Pesah year-round",
+  "Lishmo and shelo lishmo",
+  "Shlamim",
+  "Mixed kavana",
+  "Rav Dimi and Rabbi Yirmiya",
+  "Rava",
+  "Stam intention"
+ ],
+ "questions": [
+  "What is the status of a Korban Pesah slaughtered year-round with intention for both Pesah and shlamim?",
+  "Why did Rabbi Yirmiya disagree with the comparison proposed by Rav Dimi?",
+  "How does intention on Erev Pesah differ from intention during the rest of the year?",
+  "What proof does Rava bring from an animal slaughtered stam without explicit intention?"
+ ],
+ "quality": "good",
+ "terms": "pesach korban shlamim thats hes saying kosher thinking lishmo year meaning round designated question bring dont makes wrong case pasul today time didnt doesnt kavanah thought applies lishma mixed sake thank brought fact make still youre aspect even korbanot strong take talking weak animal answer come ere exactly idea kavanaugh look nothing positive rabbi save shalami shalom should stam theyre whats box bringing comes discuss ishma kohen miyah need needed quoting shalamim shalim shilol sitamo switch therefore though wouldnt yesterday yirmiyya achieve agrees another bail becomes burn came cant chathat chidush day deha dimis eaten front give good kasher kavana knock koran level may musaf negate next obligation outside owner rav rava shlameim shmo since skin supposed took whole work 14th according admitted alma analogy anyway argue back beit burned cannot changed chart compared comparison damages default detail eat eret erev every everybody first force fulfill gemara getting halacha hamikdash higher hmm invalidates keep lishmoa listen listening lshem made mahu meah meat messed might mizbeach moment money must necessarily never ola overridden owners person pesachness pesah point purpose quote rashi reason rebimiyah rebiyah rebiyar reject rejection removes rest ribi sam sense setting settle shaloli shalolishma shechita shekita shelo shema slaughter start started starting stem stop sure theres thinks told tried trying type use whatever yirmiya yubi 18th 5th abba abiyah abiyamiyah accorded account actual adah address agreeing ahma ali alishvah allow allowed alone amar amarava answers anyone anytime applied asks assumedly attempted avaz avdhimi avdimi bad based bavil became benefit bet bezmano big biramea bishari block blue born brings building bvad byli call change chat cheshvan coin combination compare complicated continues corban debate delishmo depends difference differently dimi discussed ede edith elohu enosh erech eretz exact excuse explain explicitly fed fesach financially find finish flow flowchart fulfilled gadol gives gmana gmar goat governors graphic graphics great green guess halakha happened happens hattat hava havaallah havela head hein helps hey hoil hola hold ibai ibayah ill ineffective information intention interesting introduced introducing invalidation islamian islamim israel kam kashet keeps kill knockout knocks koba kodamah kodit kohanim kortban kovam kupan lamim last learn lehu lenient liable lieu line lishmoh lishnah locked loved machshiro man manta mara matter means measure mentioned mess meyante mia mideli mien mind mishnah mistake mistaken mizbah mostly motashana nameh needs negated negates negative ness nevertheless nisan notes obvious opposed opposite override pages pasuul pause pays people pesachs plain portion possibilities possibility pray press pretty principles probably proof proves punch quarter ravah ravaz ravdhimi ravdimi ravdimia ravimi reader ready realistic regarding remains removed rescue responsible retains reverse revisits sahab samacham season second sensitivity shabbat shachit shahatou shalamiyim shalem shalimim shalo shared shelolishmo shem shiloh shilolishmo shlamin shmoa shohet sides slaughtered small smo somethings sorry sought status stay stays storm story strict summarize takes talked tara technically test testimony theta thousand toda tomar tomorrow top totally tov umapikle umapikleh universal universally unless upasul used validated velishmo versus vishelolishmo vshala vshalo vshelah vshelolishmo wasnt weve whereas whiteboard whos wont works worse writing wrote yafr yellow yet yom yostam youll zad zero",
+ "words": 3720,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

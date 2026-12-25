@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0Hh5EmgkMlUUx5enLWRprN",
+ "title": "Rabbi Ike Hanon – Vayera: Opening the Gates of Heaven With Love | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Abraham Avinu Greets Three Guests",
+   "about": "Abraham Avinu, Nevua, greeting guests"
+  },
+  {
+   "at": 94,
+   "title": "Suspected Idolaters and Hakhnasat Orhim",
+   "about": "Masekhet Kiddushin, Rashi, washing feet, idolaters"
+  },
+  {
+   "at": 143,
+   "title": "Hesed for Literally Everybody",
+   "about": "Menahem Siyon, Hesed without limits"
+  },
+  {
+   "at": 189,
+   "title": "The Hasidic Rebbe and the Thieves",
+   "about": "Hasidic Rebbe, robbers, opening the gates of heaven"
+  },
+  {
+   "at": 289,
+   "title": "Opening the Gates of Shamayim With Love",
+   "about": "Ahava, love for every person, Shamayim"
+  }
+ ],
+ "unsupported": [
+  "cites",
+  "shares",
+  "examples",
+  "hakhnasat",
+  "orhim"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the opening of the Perasha, where Abraham Avinu interrupts his prophecy from Hashem to welcome three travelers who appeared to be idolaters. He cites a teaching from the book Menahem Siyon and shares a story about a Hasidic Rebbe who welcomed thieves into his home. Through these examples, he explains how showing love to every person opens the gates of Shamayim.",
+ "subjects": [
+  "Perasha Vayera",
+  "Abraham Avinu",
+  "Hakhnasat Orhim",
+  "Rashi",
+  "Masekhet Kiddushin",
+  "Menahem Siyon",
+  "Hesed",
+  "Gates of Shamayim"
+ ],
+ "questions": [
+  "Why did Abraham Avinu tell his three guests to wash their feet?",
+  "How does the Gemara compare welcoming guests with greeting the presence of Hashem?",
+  "Why did a Hasidic Rebbe welcome thieves and robbers into his home?",
+  "According to the book Menahem Siyon, to whom does Hesed apply?"
+ ],
+ "quality": "good",
+ "terms": "people hashem abraham even gates love house come dont every avinu everybody rabbi single chesed conversation guests literally opens person theres thought three ask break different hashems hes idol interrupts master pray prophecy receiving robbers saying still talk talking thieves angels another answer appeared applies avraham based beelone bring brings didnt distinguished dust earth famous feet heaven home idea idolaters interrupted invited jew mamre name nevoah nobody open order parasha pasuk picking please point rebbe regular religious respect showing sometimes stealing story wash week whats worshiped worshippers able addressing adonai ahava alav amen amonai anybody appear appears arabian arabs asakrash ashkenazim asked avino basuk beautiful bezrat book breaking called cant care children closed colorful commentaries communities criminals day doesnt earlier elav enjoy entrance europe everythings experience explain explains explanations extend fact family find first forbid freedom friends gikmarah gmarah god good great greater greet greeting guest hakashah haknasat hanayab haqbalat hasidic hated heavenly highest hold holy hour hulin idolater idolatry illustrates important increasing initially instead inviting keep kiddushin last leave lechabat levels life living lock locks looked loved loving maseche mashal matter may meaning means merit might minachim morning mundane need needed nevertheless next nimshal omer outcasts panasah parachula pause points presence putting rabbis ranking reading repudiated ruffians rules safe seemingly sefaradim shamaim shamayim shammai shekhinaad shown shows sick sitting siyon skills society somebodys sorts standards stay sudden suspected teaching tells tent thats though threshold time today took travelers try ultimately understand unfortunately upon urchim used vayera vyera walks welcomed weve within word year youre",
+ "words": 981,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

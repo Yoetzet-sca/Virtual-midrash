@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0y4lEBEZ8j7Atfeoal5a49",
+ "title": "Rabbi David Semah – Nuggets on the Omer | Weekday Gemara",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Akiva's Life",
+   "about": "120 years, learning Torah, fundraising"
+  },
+  {
+   "at": 46,
+   "title": "From Am HaAres to Talmid Hakham",
+   "about": "reading, changing self, 40 years old"
+  },
+  {
+   "at": 96,
+   "title": "The Death of 24,000 Students",
+   "about": "leader of generation, yeshiva, death of students"
+  },
+  {
+   "at": 160,
+   "title": "Five Students and the Omer Message",
+   "about": "five new students, Rabbi Meir, not giving up, misvot"
+  }
+ ],
+ "unsupported": [
+  "speaks",
+  "days",
+  "recalling",
+  "started",
+  "recounts",
+  "died",
+  "quit",
+  "taught",
+  "haares",
+  "death"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah speaks about Rabbi Akiva during the days of the Omer, recalling how he started as an ignorant man and became a great leader. He recounts how Rabbi Akiva's 24,000 students died, yet he did not quit and taught five new students. He teaches that a Jew keeps praying, fighting, and doing misvot even when things look bleak.",
+ "subjects": [
+  "Rabbi Akiva",
+  "Sefirat HaOmer",
+  "Am HaAres",
+  "Talmide Hakhamim",
+  "Yeshiva of 24,000 students",
+  "Five new students",
+  "Rabbi Meir",
+  "Rabbi Shimon",
+  "Rabbi Yehuda",
+  "Perseverance in Torah"
+ ],
+ "questions": [
+  "How did Rabbi Akiva transform his life at 40 years old?",
+  "What happened to Rabbi Akiva's 24,000 students?",
+  "Which students did Rabbi Akiva teach after his yeshiva died?",
+  "What lesson does Rabbi Akiva's response offer for the Omer?"
+ ],
+ "quality": "good",
+ "terms": "rabbi torah students years alright become continue nothing omer thats five himself knew leader life looks man people youre accepted akiva amma aritz came change die dont even fighting find future generation give god great greatest greatness happen jewish keep level means mission oppressive quickly stephan student supposed takes worth ahead akivas already anymore back balls baseball became belly black boys builds business cant chacham chachamin comes confidence dang didnt diva doesnt earn elite end envision every evil failed fails falls families far finds follow food fought fundraiser fundraising goes hard helping huge ignorant imagine jew khamidei knowing last lived makes maruj meir men message minutes mitzvot mourn mourning next nothings obligated old omen organizations page path perseverance person praying pulls ran rapper read recording reinvent reinvents shimon stevie still story succeed supporting take talking talmud teach tell time told viewed wants work wrong yakriva yehuda yeshiva young",
+ "words": 608,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

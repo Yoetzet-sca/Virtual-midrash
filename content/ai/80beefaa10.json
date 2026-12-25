@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1YXVpSRNGodZn7c64pXIy6",
+ "title": "Daily Mishna #72: Peah 3:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Imahot Shel Betzalim",
+   "about": "mother onions left in the ground for seeds"
+  },
+  {
+   "at": 60,
+   "title": "The qualification of food for peah",
+   "about": "why Hakhamim say peah applies to mother onions"
+  },
+  {
+   "at": 181,
+   "title": "Onion squares between vegetable patches",
+   "about": "giving peah from each patch or from one patch for all"
+  },
+  {
+   "at": 229,
+   "title": "Vegetables and makniso lakiyum",
+   "about": "why Hakhamim treat the vegetables as insignificant"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "must"
+ ],
+ "claims": [],
+ "summary": "This class studies Mishna Peah 3:4. It discusses mother onions (Imahot Shel Betzalim) that are left in the ground for seeds and whether one must give peah from them. It also examines a field where squares of onions are planted between patches of vegetables.",
+ "subjects": [
+  "Mishna Peah 3:4",
+  "Imahot Shel Betzalim (mother onions)",
+  "Peah for onions used for seeds",
+  "The qualification of okhel (food)",
+  "Squares of onions between vegetable patches",
+  "Makniso lakiyum (storing in a storehouse)"
+ ],
+ "questions": [
+  "What are Imahot Shel Betzalim, and must one give peah from them?",
+  "Why do Hakhamim say that mother onions left in the ground for seeds are hayavot bepe'ah?",
+  "Can one give peah from one square of onions for an entire field when vegetables are planted between the squares?",
+  "Why are vegetables between onion patches considered insignificant according to Hakhamim?"
+ ],
+ "quality": "good",
+ "terms": "onions give edible peah dont onion thats mishnah obligated square therefore vegetables youre field theyre betzalim entire every hachamim mother pea shel according cant case even food ground imahot individually patch qualifications since single vegetable bepeah care considered count day earlier eat else emergency end first five hayavot insignificant leave may patches perek plant point rabbi ripe squares store stored take throughout unedible used yourself able another answer arent barely become better break cannot connected continue continues continuously correct dai dalar dalet discussed done eating eventually extended fact front fully general generally gimel grow hachamims haimahot happen happens hell individual item items lakiyum left logic long main mainly maknisol manner massechet mishnayot needs ochil opposed order paa past patur paya peal pera period pia planted planting pote previous probably purpose rebiyoseh remember rest seed seeds situation situations somebody space species still storehouse strict strip taken talk talking technically tell though time type uncommon vachamim yedek yerek yoach yosei",
+ "words": 856,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

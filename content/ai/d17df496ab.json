@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:6hwg09uxk",
+ "title": "The Confession Of The Brothers",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "The Question of Rabbi Yitzchak Arama",
+   "about": "Perashat Mikess and timing of the brothers' confession"
+  },
+  {
+   "at": 51,
+   "title": "Three Days in Egyptian Jail",
+   "about": "Yosef's demand and the brothers declaring their guilt"
+  },
+  {
+   "at": 143,
+   "title": "Three Contrasts in Compassion",
+   "about": "Rabbi Yitzchak Arama on how the ruler's actions showed their cruelty"
+  },
+  {
+   "at": 303,
+   "title": "Modeling Behavior as a Musar Lesson",
+   "about": "Yosef demonstrating proper conduct to inspire others"
+  }
+ ],
+ "unsupported": [
+  "commentary",
+  "against",
+  "imprisoned",
+  "offering"
+ ],
+ "claims": [],
+ "summary": "Rabbi Nathan Zaboulani examines the confession of the brothers in Perashat Mikess using the commentary of Rabbi Yitzchak Arama. He questions why the brothers confess their sin against Yosef specifically at the moment they are freed from jail rather than while imprisoned. The class explains how Yosef modeled compassion to demonstrate how they should have acted towards him, offering a lesson in Musar.",
+ "subjects": [
+  "Perashat Mikess",
+  "Rabbi Yitzchak Arama",
+  "Confession of the brothers",
+  "Yosef in Egypt",
+  "Teshuva",
+  "Three days in Egyptian jail",
+  "Musar of modeling behavior",
+  "Compassion"
+ ],
+ "questions": [
+  "Why did the brothers confess their sin against Yosef after being freed from jail rather than while inside?",
+  "What contrasts does Rabbi Yitzchak Arama note between the Egyptian ruler's behavior and the brothers' actions toward Yosef?",
+  "How did Yosef inspire his brothers to do teshuva?",
+  "What Musar lesson can be learned from Yosef modeling compassionate behavior?"
+ ],
+ "quality": "good",
+ "terms": "yosef theyre jail compassion back man cruel arama brothers towards ago brother freed happens sudden three youre accounts acted acting contrast didnt difference egypt even every order place reason wrong years admitting analyze another begged best bitzchak bring care clear compassionate confess confession days different eleinu family first food front hes home inspired lesson letting listen make model moment need number parashat path pesukim plan rabbi recognition recognize recognizing regarding saw should specific stark start starts take thank thats theyll though timing tremendous whole whos yitzchak access acknowledgement admit akhino analyzes analyzing anybody around asherainu aside asked asks aware baa beautiful beauty begging behave behavior benjamin better bitchaneno blood break brought came chak chashbon chesed children circumstances come comes coming communicate compare compared confesses contrasted course crystal day deliberately demonstrate depressed describe doesnt done dont eat ensnares erez everyone explains explanation explore eyes families fears flesh forefront genius give gives god guilty guy happened happening hatzara hazot hole homes honest immediately inspire join joining ken kenaan land learning leverage long look made main men miketz mind musar nafshoh nathan nefesh never next nobody notices odd orchestrated peculiar peculiarity person petitions picks pleading pleas please point proper provide provides put puts question randomly rather reaction realize reb respond ritz seems seen shamano show shows sin single sinned sins sometimes son specifically story strange stranger strangers stuck studying suffering summary supposed survive takes talk terrible teshuva third told treated treating tzarat upset vayigash verify vlo week welcome went yitzhak young zabulani אבל השמי מנכן",
+ "words": 1138,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

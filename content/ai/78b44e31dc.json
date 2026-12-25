@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2336065550",
+ "title": "Eating Before Daytime Kiddush (2)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Drinking and eating before tefillah",
+   "about": "Rambam, Ra'avad, Kiddush on Shabbat morning, water, coffee before Shahrit"
+  },
+  {
+   "at": 120,
+   "title": "Tur and Rosh on Shabbat morning",
+   "about": "Rosh drinking water, obligation of Kiddush not setting in before tefillah"
+  },
+  {
+   "at": 225,
+   "title": "Eating before Musaf in Shulhan Arukh",
+   "about": "eating fruits or bread before Musaf, eating versus a full meal"
+  },
+  {
+   "at": 292,
+   "title": "Bach and Maharshal on Kiddush before Musaf",
+   "about": "dispute whether Kiddush is said before Musaf, Mishna Berura, Perisha"
+  },
+  {
+   "at": 364,
+   "title": "Kaf HaHayim on pressing situations",
+   "about": "Eliya Rabba, relying on Ra'avad and Maharshal without wine"
+  },
+  {
+   "at": 424,
+   "title": "Hakham Ovadia Yosef in Yabia Omer",
+   "about": "making Kiddush before Musaf, repeating Kiddush before the meal"
+  },
+  {
+   "at": 544,
+   "title": "Rabbi Adir Kohen on not saying Kiddush before Musaf",
+   "about": "She'elot UTeshubot Elyashiv HaKohen, avoiding mistake for the later meal"
+  },
+  {
+   "at": 604,
+   "title": "Summary of leniencies for Keri'at HaTorah",
+   "about": "combining safek of Ra'avad and Maharshal, sucking candies and drinks"
+  }
+ ],
+ "unsupported": [
+  "traces",
+  "omer"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether a person may drink or eat on Shabbat morning between Shahrit and Musaf, such as having water or a sucking candy during Keri'at HaTorah. He traces the sources in Shulhan Arukh, the Tur, the Bach, Mishna Berura, Kaf HaHayim, Hakham Ovadia Yosef, and Rabbi Adir Kohen on when the obligation of Kiddush sets in. He explores different views on whether one needs to make Kiddush before eating prior to Musaf.",
+ "subjects": [
+  "the Rambam and Ra'avad on daytime Kiddush",
+  "drinking water or coffee before Shahrit",
+  "Tur citing Rosh on Kiddush before tefillah",
+  "Shulhan Arukh on eating before Musaf",
+  "the Bach and Mishna Berura on daytime Kiddush",
+  "Maharshal on Kiddush setting in at the meal",
+  "Kaf HaHayim on eating in a pressing situation",
+  "Hakham Ovadia Yosef in Yabia Omer",
+  "Rabbi Adir Kohen in Elyashiv HaKohen",
+  "sucking candies during Keri'at HaTorah"
+ ],
+ "questions": [
+  "Is a person allowed to drink water, coffee, or tea before Shahrit on Shabbat morning?",
+  "When does the obligation to make Kiddush on Shabbat morning actually begin?",
+  "What does Shulhan Arukh permit eating before the Musaf prayer?",
+  "Do you have to say Kiddush before eating between Shahrit and Musaf according to the Bach?",
+  "Why does Rabbi Adir Kohen say it might be best not to make Kiddush before Musaf?"
+ ],
+ "quality": "good",
+ "terms": "kiddush eat youre morning shabbat obligation thats tefillah allowed musaf even people shahrit theres dont eating water able cant drink meal need prior regards time writes situation yet aruch coffee halacha however ideally poskim saying shulchan together without another circumstances didnt drinking father havent issue ive permitted pesach posek raavad rabbi set shachrit should siman tea yosef amen authorities bach back best boreh chacham dispute first foods harambam hayim make matter mentioned mishnah mouth never opinions person prayed pressing problem rabbis read reason seen sets specifically step sucking therefore vadya whether addressed adir afterwards anyone beru bread candies chaim cites clear days discussed either fact forbidden forward full gemara hes kafah kohen lahalakha likewise maharshal makes means mentions moment name necessary open opinion others pasuk petet prehagif ready remember request result sense showing significantly sorts summarize understand understanding wine youll accept access according achare across adonai ago aharonim aiding aleph alternatively aluch amongst anyway applies apply approach appropriate around assisting assists assume ate authority avraham bab banking baruch baruchu basing beforehand begins behind beit believes benachot big bite blood braw briefly bshaat cake candy chet circumstance citing claim cleared come commentary community context contrast cough count daf dahak define desires determine doesnt done doubts drank drinks drop drunk earlier else example excuse explain explained explanation extension find finish friday fruit fruits fulfilled fulfilling gaava gavecha general good grape haaharonim hadahak hadam hakadosh hakam hakohen halakav halakha halekeh hall hanaruch hand harabah haram hasnt hatorah haughtiness health heard hearing heilak helping himself hishlachta holiness hoshesh ill ilya important isnt juice kafa kafbet kafhet kalacha katan kiriat kiriata kiryat kitchen kivyachol knesset knowledge last later law lean leaning lehalacha leniency leolam lhalacha lhalacham life listening longer look machlok machloket machlokin mainstream maintains massechet matters may medicinal mentioning might minority mishat mitzvah musa must muzaf needing night omech ora order past patal perhaps pesukim peteh pevav piece pieced piecing pirisha position post practical pray priyagif prohibition provides punchline put question quote rabai rabiakov rationale realize reasons reh resolving rosh safik saif sat satiate seeing seem shailot shalita sheelotu shitah shofar shohan shouldnt show shulchanaluch significant simankov since sirkish sit sofer somech still suffix suggest sustaining take taking talked talking terms teshubot theyre though threw tohlu tora torah tremendous true tshahrit tur tushba tushbot tushu tutur used vadia veotih view walk weak week went weve whats whos wonders words write wrote yabia yashiv yod yoel",
+ "words": 1919,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

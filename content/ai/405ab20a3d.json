@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:mpgpp87tn",
+ "title": "Eliezer's Test for Rivka: The Depth of Chesed",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Eliezer's Prayer and the Sign for a Wife",
+   "about": "Eliezer, Yitzhak, Abraham Abinu, prayer, sign at the well"
+  },
+  {
+   "at": 93,
+   "title": "The Question on Drawing Water for Camels",
+   "about": "Rivka, camels, water volume, Hesed expectations"
+  },
+  {
+   "at": 189,
+   "title": "Preventing Eliezer's Embarrassment",
+   "about": "drinking from the cup, avoiding shame, drawing water"
+  },
+  {
+   "at": 288,
+   "title": "The Kollel Student and the Jeweler",
+   "about": "diamond engagement ring, Kollel support, 47th Street"
+  },
+  {
+   "at": 471,
+   "title": "Returning the Ring with the Money",
+   "about": "packaged box, supporting Torah, preserving dignity"
+  },
+  {
+   "at": 520,
+   "title": "The Essence of Hesed and Sedaka",
+   "about": "sensitivity, avoiding shame, thoughtful Misvot"
+  }
+ ],
+ "unsupported": [
+  "seeking",
+  "shares",
+  "must",
+  "without",
+  "causing",
+  "anyone",
+  "prayer",
+  "preventing",
+  "kollel",
+  "student",
+  "returning",
+  "essence"
+ ],
+ "claims": [],
+ "summary": "This class discusses Eliezer seeking a wife for Yitzhak and explains the test at the well. It also shares a story of a jeweler on 47th Street to show how Hesed must be done without causing anyone to feel embarrassed.",
+ "subjects": [
+  "Perashat Hayei Sara",
+  "Eliezer seeking a wife for Yitzhak",
+  "Rivka at the well",
+  "Drawing water for ten camels",
+  "Abraham Abinu and the trait of Hesed",
+  "Performing Hesed without causing embarrassment",
+  "Story of the 47th Street diamond jeweler",
+  "Giving Sedaka with sensitivity"
+ ],
+ "questions": [
+  "Why did Eliezer choose a test that required drawing so much water for camels?",
+  "How did Rivka's response at the well prevent Eliezer from being embarrassed?",
+  "What does the story of the 47th Street jeweler teach about performing acts of kindness?",
+  "How does the tradition of Abraham Abinu define true Hesed?"
+ ],
+ "quality": "good",
+ "terms": "chesed someone thats drink give guy ring shes camels cup water youre find goes box gallons girl ill takes back doesnt dont good home money person shell story tell able draw embarrassed kindness looking looks sell sure whatever wife abraham eliezer engagement gives hes man puts should sometimes tells thank willing yitzchak act action beautiful brother call diamonds embarrassing extra feel gets hashem knows learn makes perfect pocket put take theyre time tzedakah wanted whether around ask avinus came cant case come comes deal done drew embarrass everybody explanation family far feed felt gave giving happened heard helping holy involved make mitzvah months never note obviously offer offers opens people probably properly recipient saw sees shows siman sitting stay store taking theres times train truth trying wants wasnt whats yeshiva 47th accept actions actual address admirable afterthought allow always amin answer anyways aside asking asks assuming avinu bag befitting belongs benevolence besides better beyond block bones buddy burden buy called car care carrying chance chances chester circumstances comfortable coming complete counts course dangerous dawah day decided diamond different diseases divkat donation door dush easy eliezin eliha else emeralds enough envy even everyone exactly expensive explained falls famous feels fellow filet finish fit floor forth found friend gesed gesset given googled great guys hadech hali hatina hazib hazid hell help heres hmm hopefully hotsha house hukhata impressive inan inspects itll jew jeweler joke jug keep kids kola lahavdachah learning life link listen look loop making manhattan math means message met mind mitzvot moneys naara next night nobody obvious offered omar ones open options parashah parashat parent parshim part parties pasuk perspective pick picked pillar place please point praise presence present price profession rabies rare raya read real realistic realize received receiving recordings religious rest rivka rooted safely seals sebeol sechel seconds seeing send sentimental servant set shabbat shalom showed shteva sibling sign sit situation slap smart smohi sold somewhat spilled spills still stones stores street stuck subject surrounding tape tashiva telling therefore theyll tight told took torah turns union use valuable vashte walk walks weeks went wish won wonderful wont works worry worth yezidh yitzhak yoke youll youve yubqam",
+ "words": 1980,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

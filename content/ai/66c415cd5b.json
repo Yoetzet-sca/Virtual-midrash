@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:kfnjb454j",
+ "title": "Halacha: Three Pesukim for Protection Before Arvit",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Three Pesukim Before Tefillat Arbit",
+   "about": "Ashkenazim and Sephardim saying three pesukim before Arbit"
+  },
+  {
+   "at": 47,
+   "title": "Verses of Abraham, Yishak, and Ya'akob",
+   "about": "Rabbenu Moshe Cordovero and the three Abot"
+  },
+  {
+   "at": 95,
+   "title": "The Promise of Rabbi Akiba",
+   "about": "Rabbi Akiba guarantee not to get hurt"
+  }
+ ],
+ "unsupported": [
+  "noting",
+  "differences",
+  "sephardim",
+  "brings",
+  "words",
+  "promise"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul discusses saying three pesukim before Tefillat Arbit, noting differences between Ashkenazim and Sephardim. He brings words from the Ben Ish Hai in the name of Rabbenu Moshe Cordovero that Abraham Abinu, Yishak Abinu, and Ya'akob Abinu said these three verses. He explains that Rabbi Akiba guarantees that a person will not get hurt if he says these verses every day.",
+ "subjects": [
+  "Three pesukim before Tefillat Arbit",
+  "Differences between Ashkenazim and Sephardim",
+  "the Ben Ish Hai",
+  "Rabbenu Moshe Cordovero",
+  "Abraham Abinu",
+  "Yishak Abinu",
+  "Ya'akob Abinu",
+  "Rabbi Akiba",
+  "Guarantee not to get hurt",
+  "Order of Tefillat Arbit"
+ ],
+ "questions": [
+  "Why do Sephardim say three pesukim before Tefillat Arbit?",
+  "Which of the Abot said each of the three pesukim according to Rabbenu Moshe Cordovero?",
+  "What did Rabbi Akiba guarantee to a person who says these three pesukim every day?",
+  "What is the order of Tefillat Arbit following these three pesukim?"
+ ],
+ "quality": "good",
+ "terms": "three arbit lord rabhi should ala always besukim god shem abinu adonai day every first guarantee hurt person rabbi tefillat thats yaqub abdei abhinu abraham acha ahmizmor akiva amaro amaru amero ammanu ashkenazim better bodehah btayim buzmo cordovero des different etnei eve give given good guarantees hashem hes high homer hshem hukatol idea inna kaddish kanyam karbid kol kola koryn kvechol lakatin living load maalot manual marketeors mas mind minha mizgablanu morning moshe moshiach moshiya mouth murakha name nevehu nuhari obviously omram oshiyam particular pasouk passage passages pasub pasuk pesukim polsend pray rabbino rach rahum roshhonish safadi save sayah saying second shalom shayhadam shouldnt son strength taken therefore third thousands told tri trip tumim umair vars vashalom verses vila vishalom waalikot waqbal whole wont yaaqob yisab yishaq yisqiyya yohanan yom",
+ "words": 318,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

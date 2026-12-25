@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:tg28get3h",
+ "title": "שבת מלכתא · פרק ו -1",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Shabbat, Shalom, and the Midah of Malchut",
+   "about": "Shabbat Shalom greeting, Malchut, kingship, uniting disparate parts"
+  },
+  {
+   "at": 47,
+   "title": "Malchut and Shalom in Tefilla",
+   "about": "Barukh She'amar, Nishmat, Amidah, Birkat Kohanim, completion"
+  },
+  {
+   "at": 147,
+   "title": "Perashat Behukotai and the Necessity of Peace",
+   "about": "Rashi, Venatati Shalom Ba'ares, Shalom completing all blessings"
+  },
+  {
+   "at": 192,
+   "title": "Ego, Jealousy, and Sinat Hinam",
+   "about": "Individualism, jealousy, feeling deserving, shifting from I to we"
+  },
+  {
+   "at": 291,
+   "title": "Bet HaMikdash, Shekhina, and Malchut",
+   "about": "Destruction of Bet HaMikdash, pushing away Shekhina, Hashem as center"
+  },
+  {
+   "at": 337,
+   "title": "Shalom as the Vessel for Berakha",
+   "about": "National blessing versus individual limitation, bringing down Shekhina"
+  }
+ ],
+ "unsupported": [
+  "teachings",
+  "connection",
+  "viewing",
+  "oneself",
+  "vessel",
+  "necessity"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi reviews teachings on the connection between Shabbat, the midah of Malchut, and Shalom. He explores how ego and jealousy lead to Sinat Hinam, and how viewing oneself as part of the Jewish collective brings the Shekhina. He also discusses Rashi in Perashat Behukotai and why Shalom is the vessel that holds Hashem's Berakha.",
+ "subjects": [
+  "Shabbat and Shalom",
+  "Midah of Malchut",
+  "Order of Tefillot and Berakhot",
+  "Perashat Behukotai",
+  "Rashi on peace in the land",
+  "Roots of Sinat Hinam and jealousy",
+  "Destruction of the Bet HaMikdash",
+  "Shekhina and the collective Jewish nation",
+  "Shabbat Malketa"
+ ],
+ "questions": [
+  "Why do Tefillot and Berakhot consistently conclude with Malchut and Shalom?",
+  "What is the relationship between the midah of Malchut and the concept of Shalom?",
+  "According to Rashi in Perashat Behukotai, why is Shalom considered essential even when food and drink are plentiful?",
+  "How does viewing oneself as part of a collective prevent jealousy and Sinat Hinam?",
+  "Why is Shalom described as the vessel that holds the greatest Berakha?"
+ ],
+ "quality": "good",
+ "terms": "shalom part together table malchut shabbat theres youre concept hashem person brings chinam hes nation piece should create last makes midah always berachot feeling good hate jealous jewish lord people place pray puzzle sinat thats wood world amidah automatically beracha berachah brains bring bsham class deserve dont explains feels find greater hare holds ill limited longer look mentioned mine opposite parts prevents rabbi reason ruining shekhinah shimon single someone torah yehudim ability able acharona aleykeman amount anymore associated away baaretz barachah barah baruch bavim bechukotai ben berakha beta bezimara big bigger binder birakhah brain cause center charm church clum cognizant collect comes complete completes counted course creates day despise destruction discussing doesnt doniel drink encompassing end entire even every everyone fall feel feelings food friend gathers give glue greet group haleh hard hashems hating himself hold holding impossible jealousy jews kelalot ketav kiddushah kinah kinav kingdom kingship koach kohanim kolel land leads learn learning leg leilu long looking looks loses maachal main make mal mashal matter means mention mentioning mikdash misham mishteh money morning mukbal nishmat nothing opposed parashat peace places points praises prayer presence pushes rashi royalty sakhna save saying senat separately sheamat shechina shilush shouldnt similar sinah sinatrinam smart speak spot starting strength taluyinim tefillah tefilot theyre time today todays type tzran ubehn unique unite utensil venatati welcome weve whatever whats whether whole wonderful word work working wrong yehudi yishtabach youll",
+ "words": 1042,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

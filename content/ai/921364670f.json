@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1IBDupXs4JKRNLFCR5pwWo",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 14 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Opening of Alenu Leshabeah in Malkhuyot",
+   "about": "Praising the Master and Creator of everything in Musaf"
+  },
+  {
+   "at": 48,
+   "title": "Bowing to the King of Kings",
+   "about": "Praying to Hashem rather than bowing down to nothingness"
+  },
+  {
+   "at": 100,
+   "title": "Pausing Before Bowing Down",
+   "about": "Making a pause and thanking Hashem for the right to worship Him"
+  },
+  {
+   "at": 151,
+   "title": "Hashem in Heaven and Earth",
+   "about": "Spreading heavens, founding earth, and recognizing no other God"
+  },
+  {
+   "at": 204,
+   "title": "Acknowledging Hashem and Shema Yisrael",
+   "about": "Alenu Leshabeah as an expanded version of Shema Yisrael"
+  },
+  {
+   "at": 257,
+   "title": "Beginning the Paragraph of Al Ken",
+   "about": "Expressing a wish and hope based on the first paragraph"
+  }
+ ],
+ "unsupported": [
+  "place",
+  "instead",
+  "declaring"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explains the opening paragraph of Alenu Leshabeah and its place in the Berakha of Malkhuyot on Rosh Hashanah. He discusses praising Hashem as the Creator, bowing down to the King of Kings instead of Abodah Zarah, and declaring that there is no other God in heaven or on earth. He also touches on how the second paragraph, Al Ken, begins by expressing a hope.",
+ "subjects": [
+  "Alenu Leshabeah",
+  "Rosh Hashanah Musaf",
+  "Berakha of Malkhuyot",
+  "Melech Malkhe HaMelachim",
+  "Abodah Zarah",
+  "Bowing down",
+  "Shema Yisrael",
+  "The paragraph of Al Ken"
+ ],
+ "questions": [
+  "What does the opening paragraph of Alenu Leshabeah express?",
+  "Why is a pause made before bowing down during Alenu Leshabeah?",
+  "How does Alenu Leshabeah fit into the Berakha of Malkhuyot on Rosh Hashanah?",
+  "How does the second paragraph of Al Ken differ from the first paragraph?"
+ ],
+ "quality": "good",
+ "terms": "god paragraph heavens earth hashem kin adits alenu beyo bow continue king shamaim thank words adonai already bereshit day else give good greatness high idea lashabih make malchuyot need opening pause portion prayer put related second shunoteh therefore able acknowledge acknowledgement ahad ainu always announcing asking aud avodah beezat begin beginning beracha berakha blessed born bowing bracha cannot created creator didnt different discussing eloheinu elu essentially established everybody everyone exclusive exist expanded expressing fact first form founded gedula gods granted hakul half happen happening hashanah hit holiday holiness hope hoping however introduced jewish kings ladun leheve letek leyoser look lucky malachim malchia master melech meshachavim middle mitpalelim monotheism morning musaf notesh nothingness notice opposed order parallel people praise praising pray prayers recognize rosh sacred save saying seed sentences shabayah shehem shekhinah shema situation soul spreads start statement statements sure take talk tend thats theres tomorrow torah towards true universe upon varik version whole wish word works worship yesterday yisrael yoshia yotzer youre zarah",
+ "words": 559,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

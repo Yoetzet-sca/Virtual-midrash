@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3R0j248tRMUVEy34c0qXPh",
+ "title": "Daily Mishna #74: Peah 3:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Defining a field for peah",
+   "about": "measurements of land derived from kilayim"
+  },
+  {
+   "at": 112,
+   "title": "Sickle harvests and Rabbi Akiva",
+   "about": "Rabbi Yehuda ben Betera and Rabbi Akiva"
+  },
+  {
+   "at": 227,
+   "title": "Bikurim and the prosbul",
+   "about": "first fruits and loans during Shemitta"
+  },
+  {
+   "at": 294,
+   "title": "Acquiring property with items on it",
+   "about": "buying movable objects through land transactions"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "derived",
+  "plot",
+  "rule",
+  "connects",
+  "defining"
+ ],
+ "claims": [],
+ "summary": "This class explores Mishna Peah 3:6, examining how large a piece of land must be to be called a field and become obligated in peah. It presents various opinions from the Mishna, including measurements derived from kilayim, harvesting with a sickle, and Rabbi Akiva's view of any plot of land whatsoever. The teacher also explains how Rabbi Akiva's rule connects to bikurim, writing a prosbul, and acquiring movable property through land.",
+ "subjects": [
+  "Mishna Peah 3:6",
+  "Measurements of a field for peah",
+  "Kilayim",
+  "Rabbi Yehuda ben Betera",
+  "Rabbi Akiva",
+  "Tosafot Yom Tov",
+  "Bikurim",
+  "Prosbul and Shemitta",
+  "Acquiring movable property through land"
+ ],
+ "questions": [
+  "How does the Mishna define a field for the obligation of peah?",
+  "Why does Rabbi Yehuda ben Betera link the harvest of peah to cutting twice with a sickle?",
+  "According to Rabbi Akiva, how much land is needed to be obligated in peah and bikurim?",
+  "How does owning any plot of land help when writing a prosbul for Shemitta?",
+  "Can movable objects be acquired by purchasing the land they rest on?"
+ ],
+ "quality": "good",
+ "terms": "land order thats kilayim property different field fruits growing obligated stalk types hand learns leave mishnah money peah person bring comes first loans piece shemitah six top type whatsoever akiva amot cant considered court five give object omer opinion pea produce rabbi sadeh seeds sickle therefore work youd another area back big bought buy contract corn document enough even feet fist fists fourth hold item items karka ketzirah lender libi loan means measurement needed next part people place planting portion produces proofable question seed tefachim times twice use whats wheat word worth year yourself 17th acquire actual afterwards agrees ali allow allowed answers applies around asks atayim baqiva basics becomes beit ben bepeah bet betera bikurim bioshoa borrowing buying bye came car case collect collected collector consider cove cut dealing definition didnt din distance doesnt done draw dvarav edith either ezer fact fence finishes firuzbul fistfuls freely gimel giving goes grab grafting grain grains hachamim halacha half hamikdash harvest hayevet hazakah hazaken hillel hits hosefot house hurting israel keddei kenyan kiryan kohen kolshihu large last law laws learn learned least leaving less lksor massechet measurements mentions metal mosheas movable move nabi need noticed obligate orayta oses oset parasha pay payah peder plant poor problem process prohibition prusable prusbul putting quarter rebili repeat repeated saatayim sade seahs second seven shemita shisha since somebody species system tafon take talk talking talks tangible telem tells theres tifahim till time tiny together tov trading transaction uda vav vehalacha vishnah vlishnot ways werent wide within works write yasser yisrael yom youre",
+ "words": 1214,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

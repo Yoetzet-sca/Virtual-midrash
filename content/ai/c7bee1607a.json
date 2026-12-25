@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2336667377",
+ "title": "Leaving Bread on the Table For Birkat Ha-Mazon",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Leaving Bread for Birkat Ha-Mazon",
+   "about": "Shulhan Arukh, Gemara Sanhedrin, blessing"
+  },
+  {
+   "at": 58,
+   "title": "Providing for the Poor and Bal Tashhit",
+   "about": "Rashi, Gemara Berakhot, Yafei LaLeb, bal tashhit"
+  },
+  {
+   "at": 177,
+   "title": "Reasons from the Levush and the Zohar",
+   "about": "Levush, Zohar, Lech Lecha, Teruma, Elisha"
+  },
+  {
+   "at": 299,
+   "title": "Leaving Crumbs at the Table",
+   "about": "Az Nidberu, Rabbi Binyamin Zilber, crumbs"
+  },
+  {
+   "at": 422,
+   "title": "Concern for Abodah Zarah with a Full Loaf",
+   "about": "Shulhan Arukh, whole loaf, Magen Avraham"
+  },
+  {
+   "at": 482,
+   "title": "Radvaz and Modern Application",
+   "about": "Radvaz, Hakham David Yosef, Halakha Berura"
+  }
+ ],
+ "unsupported": [
+  "rule",
+  "rulings",
+  "warning",
+  "concern",
+  "modern",
+  "application"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the rule in Shulhan Arukh of leaving bread on the table when saying Birkat Ha-Mazon. He reviews explanations from the Gemara, Rashi, the Levush, and the Zohar, as well as rulings regarding bal tashhit and crumbs. He also discusses the warning against bringing a whole loaf to the table due to concern for Abodah Zarah.",
+ "subjects": [
+  "Shulhan Arukh Orah Hayim 180",
+  "Gemara Sanhedrin 92a",
+  "Rashi on bread for a poor person",
+  "Gemara Berakhot 54b on extending meals",
+  "Levush on blessing HaKadosh Barukh Hu",
+  "Zohar in Perashat Lech Lecha and Teruma",
+  "Bal tashhit and Yafei LaLeb",
+  "Az Nidberu on leaving crumbs",
+  "Full loaf and Abodah Zarah",
+  "Radvaz and Hakham David Yosef in Halakha Berura"
+ ],
+ "questions": [
+  "Why does Shulhan Arukh state that bread must remain on the table for Birkat Ha-Mazon?",
+  "Can a person fulfill the requirement by leaving just crumbs on the table?",
+  "Why is there a rule against having a full loaf on the table at Birkat Ha-Mazon?",
+  "Does leaving bread on the table apply if the food might go to waste?"
+ ],
+ "quality": "good",
+ "terms": "bread table dont meal person siman loaf full gemara leave youre poor practice should thats writes give hakadosh order aruch baruch beautiful beracha first still blessing certain crumbs even idolatry life others sandwich sanhedrin theres already beyond cites concept doesnt finish finished left long look name need pita reasoning regards statement three whats abraham apply bekat bring circumstance clean come end eno hamazon human make masechet meaning myself point points put rabbi radvaz rashi reason sense shohan shulchan thinking wont words yafei yourself appropriate ate beings berachah berakhah bless call certainly commentary daf easy eat elaborate example extend food fulfill gad great halacha halakha havent idea ill imagine importantly inspire kofpeh lalev leaving leftover leolam less likewise line longer looks magin makes means mentioned might mind mindset needs office oil parashat pasuk pat people per provided realizing reasons recent resides result saif seen setting shabbat shulchano slice sourcing theyre times understanding used wasteful wasting whole work wouldnt yet youve zilber zohar able abu according actions addition afterwards age aleph alternatively amazon amodalf amount animals another anya anyone anyway applicable appreciate approaches avodah avodazara azar aznit baltashhit banya become behooves beit bekatamazon benjamin berachot berkat berlach beru bet big blessed breads break bringing brother brought bunch buran cant carbs chacham chaim chalak challah chet chokot comes coming commentaries conceptualizing conceptually conclude concludes contrast conversation dafsad darkeh david day dazara dean deli demonstrating development different dilmaate dirty earlier edamud eddin either elisha elongate else embellished encourage envisioning everyone explains extended extending extensive fact family fast fledged following foremost forward fulfilled fulfillments fuller fullest garbage gave gemaraan gima given goodness grew haakum halektet hamazoni hanaruch haobdei hashunamit highest hilchot honey hoted however humanity hurt idol idolatrous ilya imagined important instructive interesting isha issue ive jarring joking kochavim kof kofayim kofpe kol lalevs land lands last laws lead leani least lech lecha lenient levush live lives livracha logic lost luch maarich mahari major making masech maseche massechitz matter meals meantime meayin memvar midberu mishayir moreover moshe motion mshayyer mudalf muslimanin must nagin nature nervous nisim nothing nundal nunheia ora outside palaji peh perkat perspective plenty portion poskim practical pray prepared presented presenting pristine properly puts quotes rabba rahamim rav ready rebila receive relevancy remind reminded remove repeat respect responsibility restaurant roe rohe room sacred san sanctity satiated satiating saying second seeing set shach shailot sheeno shohana shouldnt shows sit situation slices smile somewhat soon sorts speak specifically story strange stuff suggested suggests summarize support taz tendency teshbot thankful thatll time tirumah todays top unhealthy valid vile waste wasted ways week went whereas wherever without write yehuda yesh yibbet yitzhak yod yore yosef youll zarah zichrono",
+ "words": 2086,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

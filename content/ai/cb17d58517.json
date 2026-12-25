@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4UWbqhQwibciw2HIGYyKnf",
+ "title": "Daily Mishna #73: Peah 3:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ownership Separation in a Field",
+   "about": "ownership separating one field into two for Peah"
+  },
+  {
+   "at": 50,
+   "title": "Brothers Splitting Inherited Land",
+   "about": "inherited land, harvest start, giving one or two peot"
+  },
+  {
+   "at": 96,
+   "title": "Ownership of North and South of a Tree",
+   "about": "joint ownership versus owning north and south sides"
+  },
+  {
+   "at": 188,
+   "title": "Buying Tree Sprouts in a Field",
+   "about": "giving Peah for individual sprouts without land"
+  },
+  {
+   "at": 238,
+   "title": "Ruling of Rabbi Yehuda",
+   "about": "landowner keeping sprouts and giving Peah for all"
+  }
+ ],
+ "unsupported": [
+  "giving",
+  "purchase",
+  "sides",
+  "ruling",
+  "buying"
+ ],
+ "claims": [],
+ "summary": "This class explains Masekhet Peah 3:5, focusing on how ownership separates a field or a tree for giving Peah. It reviews brothers who split inherited land, two people who purchase north and south sides of a tree, and a buyer of tree sprouts rooted in someone else's field. The discussion also covers the ruling of Rabbi Yehuda when the original landowner retains some sprouts for himself.",
+ "subjects": [
+  "Masekhet Peah",
+  "Separation by ownership",
+  "Brothers splitting inherited land",
+  "Timing of the harvest for Peah",
+  "North and south sides of a tree",
+  "Buying tree sprouts in a field",
+  "Rabbi Yehuda"
+ ],
+ "questions": [
+  "How does ownership separate one field into two for Peah?",
+  "What occurs when brothers split inherited land before or after the harvest starts?",
+  "How is Peah given when two buyers take the north and south sides of a tree?",
+  "Why does a person who buys tree sprouts give Peah on each sprout individually?",
+  "What does Rabbi Yehuda say if the original field owner keeps some tree sprouts for himself?"
+ ],
+ "quality": "good",
+ "terms": "tree give different field peah sprouts pea side bought considered owner point land mishnah people separation still thats case even fields harvest individually owned ownership person sprout talking beudah buyer join north retains separate sold somebody south split together type whole began big comes didnt doesnt given guy himself leatzmoh leave matter may mishnahe original pah part parts peot sells ten though zeh ago already amar assumption baal barrier begin begins betok bizman bring brothers buys chidush come connected deromo divide divided ehad else ematai every example fruit gimel ground growing grown haachim hasadeh hes hidush individual inherited jointly lakah late legal look massechet mikol need new next noten notnin owners owns perek planted plots previous produce qualify sadehu season second sections sefono shechalku shilosh shte similar since single someone somewhere spoke talk terms third uprooted usually veehad veh vzeh whoever yeed zeb",
+ "words": 819,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

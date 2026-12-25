@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3DZJZVIraLfnmZUKCrdYHX",
+ "title": "Rabbi David Semah – Nuggets on Parashat Shemini | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rosh Hodesh Nisan and the Mishkan",
+   "about": "the eighth day of the inauguration and gifts to the Kohanim"
+  },
+  {
+   "at": 96,
+   "title": "Aharon at the Altar",
+   "about": "Aharon feeling embarrassed and Moshe encouraging him to bring the korban"
+  },
+  {
+   "at": 148,
+   "title": "The Golden Calf and Teshubah",
+   "about": "how saddikim remember sins and Rabbenu Yonah on teshubah"
+  },
+  {
+   "at": 253,
+   "title": "Moshe and Aharon Pray Together",
+   "about": "entering the tent so Hashem will dwell among the Jewish people"
+  },
+  {
+   "at": 411,
+   "title": "The Loss of Great Saddikim",
+   "about": "death of Nadab and the lasting influence of Hakham Ovadia Yosef"
+  }
+ ],
+ "unsupported": [
+  "events",
+  "felt",
+  "impacts",
+  "together"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah explains events from the inauguration of the Mishkan on Rosh Hodesh Nisan in Perashat Shemini. He discusses why Aharon felt embarrassed before bringing his korban at the altar and why Moshe entered the tent with him to pray for Hashem's presence. Rabbi Semah also speaks about the death of Nadab and how the loss of great saddikim impacts the Jewish people.",
+ "subjects": [
+  "Perashat Shemini",
+  "Rosh Hodesh Nisan",
+  "Inauguration of the Mishkan",
+  "Aharon and the golden calf",
+  "Teshubah of saddikim",
+  "Rashi",
+  "Ramban",
+  "Moshe and Aharon praying for Hashem's presence",
+  "Death of Nadab",
+  "Hakham Ovadia Yosef"
+ ],
+ "questions": [
+  "Why was Aharon embarrassed to walk up to the altar?",
+  "How do great saddikim view their sins even after doing teshubah?",
+  "Why did Moshe enter the tent together with Aharon?",
+  "Why should a person cry today over the death of Nadab?",
+  "What impact did Hakham Ovadia Yosef have on the Sephardic community in Israel?"
+ ],
+ "quality": "good",
+ "terms": "moshe aaron people god great golden dont altar bring mizbeach rosh chodesh day different embarrassed saw thats today aron cry enough korban never triggered walk calf came care causing chosen come comes didnt doesnt feel greats happens inauguration israel lisan man rashi teshuvah weeks able adil ago already always avera bad beit brings brother cant children close enter face front fullest gods goes happened image jewish job king kohanim lama live lived looked nadav old powerful question sees shahaya sin still supposed take theyre three tishubbah walked world yet 8th accepted accomplished afraid aharon almost amalem amazing amen amin answer around ask atonement avadi away back bani become bikat blame bless book brains brought bull bush call called chacham chachamim chama chapter choir city classic coming concerned corhe corners crazy death deeds die died doubt dying eat effects egg egil eighth elevated else entering even every everybody far find finished fire founding four gardens gifts given gold grab greatness guy habikdash hakohen hamikdash happen happening hashanah hear heaven hes hold holy hours hows hurts imagine imov important inaugurated institution interesting israeli karab keep kef killed kohen korba life lisra look loss lost made minute mishkan mission mitzan moment mya nadab name nechnas nervous new next night nissan official ohil parashah pasuk plank pray presence purpose quite rabban rabbis realize rebbein reminded reside rumah sacrifice sadiki sarebim saying sephardic sharra shechina simple speak start story takes tell tells ten tent trigger triggers tuiwi turns tzaddik tzaddikim ubikshurach unfortunately upset use view walking whatever wont word yadah yayinah years young youre",
+ "words": 1176,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

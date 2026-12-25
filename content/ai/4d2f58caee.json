@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1KMs98LL2hLVbWstNdiwNi",
+ "title": "Rabbi Moshe Tobal – Connection between Chukat and Balak | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hidden miracles in Hukat and Balak",
+   "about": "common theme between the two parashiyot"
+  },
+  {
+   "at": 95,
+   "title": "The defeat of the Emorim in the mountains",
+   "about": "colliding mountains and the crushed enemies"
+  },
+  {
+   "at": 194,
+   "title": "The Be'er revealing the miracle",
+   "about": "water streams carrying evidence and Shirat HaBe'er"
+  },
+  {
+   "at": 275,
+   "title": "The scheme of Balak and Bilam",
+   "about": "Bilam speaking only good about Am Yisrael"
+  },
+  {
+   "at": 343,
+   "title": "Responding to miracles with humility",
+   "about": "drawing closer to Hashem rather than boasting of strength"
+  }
+ ],
+ "unsupported": [
+  "link",
+  "later",
+  "washed",
+  "evidence",
+  "disrupted",
+  "plans",
+  "leaving",
+  "defeat",
+  "scheme",
+  "humility"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses the common link between Perashat Hukat and Perashat Balak, where Hashem protected Am Yisrael in hidden ways and later revealed what took place. He explains how the Be'er washed up evidence of the crushed Emorim in the mountains, and how Hashem disrupted the plans of Balak and Bilam. He also addresses why Hashem reveals some miracles while leaving some hidden from view.",
+ "subjects": [
+  "Perashat Hukat",
+  "Perashat Balak",
+  "The miracle of the Be'er",
+  "Ambush of the Emorim",
+  "Anane HaKabod",
+  "Moshe Rabbenu",
+  "Balak ben Sippor and Bilam",
+  "Shirat HaBe'er",
+  "Proper response to miracles"
+ ],
+ "questions": [
+  "What common theme links Perashat Hukat and Perashat Balak?",
+  "How did Am Yisrael discover the miracle that occurred in the mountains against the Emorim?",
+  "Why was Bilam unable to say anything negative about Am Yisrael?",
+  "Why does Hashem reveal some miracles while leaving some hidden?"
+ ],
+ "quality": "good",
+ "terms": "hashem beer happened miracle didnt dont mountain bear caves chukat look parashat should anyone balak blood bringing closer destroy different goyim israel moshe parts rocks shevet shira sticking stream take thank thats wanted went yisrael air beautiful biggest body come common denominator emoraim gave great hidden love miracles never parashiyot pass place problem rabbeinu react respond reveal revealed show start sure together used water wow able ago alright amen america anane ananekevod angry anyway anyways arabs army arrows arun away become becoming ben bilaam bilam boulders brought called cant carried change changed check children city clarity class claude clouds continue correct couldnt crushed disappeared doesnt double draw duration effect effective either eli emorim enulah even event everythings famous flushed forces goliath good ground hakavot happen hashim hey hiding ill issue jewish joined kill klai knock learn lebanai lesson litov made make mechashef mehokek mifarshim might mighty modia mountains moved named narrow nation navi nebuot nice nisim nothing notify parasha passed person pieces protected protecting protects qalai qayisrael rabbein rabbi realized referring reveals rochester saved saw sent shechinah sing singing sippor sky smithereen spears starts stick still storming story strong sudden swords system tabalak talk taught tell theyre time today took top torah toss try tukufa unbelievable walked wants warn ways weapons week whatever whole whos wipe wont worked world yashir years yerush",
+ "words": 1025,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

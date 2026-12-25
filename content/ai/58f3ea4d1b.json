@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4xWHJl3dXZKOzwuoTvprLy",
+ "title": "Hobot HaLebabot Episode 48",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Devotion to Bore Olam",
+   "about": "wholehearted devotion, ignorance, evil inclination"
+  },
+  {
+   "at": 96,
+   "title": "Doubt Regarding the Neshama",
+   "about": "soul after death, body, physical pleasures"
+  },
+  {
+   "at": 205,
+   "title": "Creation and God's Oneness",
+   "about": "creation, beginning, creator, monotheism"
+  },
+  {
+   "at": 251,
+   "title": "Serving God and the Misvot",
+   "about": "checklist of misvot, authenticity of Torah"
+  },
+  {
+   "at": 358,
+   "title": "Torah Shebe'al Pe and Free Will",
+   "about": "oral law, reward and punishment, saddik vera lo"
+  },
+  {
+   "at": 463,
+   "title": "Teaching of Rabbi Elazar",
+   "about": "diligence in learning Torah, answering questions"
+  },
+  {
+   "at": 562,
+   "title": "Examining One's Resolve",
+   "about": "testing knowledge, answering doubts with confidence"
+  }
+ ],
+ "unsupported": [
+  "introduced",
+  "departure",
+  "elazar"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses Sha'ar Yihud HaMa'aseh from Hobot HaLebabot, focusing on doubts introduced by the Yetzer Hara. He reviews topics where the evil inclination creates confusion, including the departure of the neshama, creation, God's oneness, the oral law, and reward and punishment. He notes the teaching of Rabbi Elazar to be diligent in learning Torah so one knows how to answer.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar Yihud HaMa'aseh",
+  "Yetzer Hara",
+  "Neshama and body",
+  "Torah Shebihtab and Torah Shebe'al Pe",
+  "Reward and punishment",
+  "Free will",
+  "Rabbi Elazar"
+ ],
+ "questions": [
+  "How does the Yetzer Hara use confusion about the neshama to direct a person toward physical desires?",
+  "What questions does the evil inclination raise about creation and the oneness of God?",
+  "Why does the Yetzer Hara question the authenticity of the written Torah and the oral law?",
+  "What advice did Rabbi Elazar give regarding answering heretical arguments?"
+ ],
+ "quality": "good",
+ "terms": "god torah body need questions doubts make day doubt mitzvot question difficult dont gods therefore world confuse confusion doesnt evil hara inclination neshama next olam punishment reward serving soul stand thank theres wrong yetzirah advantage answer authenticity come course created creator didnt end first gave hes imperative important knowledge pick pushes sense sometimes today topics years ago azar beginning believe bode bore case cause chavot comprehensive confound conversation create creating creation devotion discussed entail explore fashion feel free give goes great haveshakud hope ideas ignorance imagine invest isnt knowledgeable lack leads look looks mishnah moshe move note obviously oneness oral ourselves part passed path people person picture point resolve robots tackle taking traditions wants wholehearted without written yetzir yitzhahara yourself 20th abba ability against ahead answering anyway apikoros ask asked asking asks attack authentic bad baruch berala book borel bringing came cant capitalize capitalizing care chapter chapters checklist chovot christianity class completely confidence confident confusing constricting continue convince convincing creates death decisions deriving desire details devoted die different diligent direction discover discuss discussing discussion donts dos enhanced enumerates envelope even everyone exists facing famous fantastic father fifth fine four franco fundamental gemara generated genuine gets given good grapple hakadosh halevavot half hamaaseh handle happens happy harat hasinai heels heretic hierarchy himself history honor hora idea inability infuse inherent inherently inhibit initially itself iyad joey judaism kinds knowing larger last law laws lays leading learn learning leave leg lemitzvot levavot lilmod lilmood listed lives long made makes meaning might minyan months mother multiple nabi nailed namely nara nuances number omer open particular pass peh perekh philosophies physical pirkevot pleasures popular pounces principles probably prominent puppets push putting questioning rabbis raquel rationalize read real rebiel regarding regards relaxed religion religions room sadiq science second separate serve shaar shake shamaim shebaal shebiktav shetashiv should shrouded sifid significant silly since somebody space sponsored stands start started stays successful suffering sure take takes talked talks themselves theyre third thought tizku together top tradition trinity ulam ultimate understand values veda volition walk wanted wherewithal whether wouldnt writing yesterday yetzer yichud yitzhah",
+ "words": 1731,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

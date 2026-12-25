@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6bRIHr8KlMoXSkwaN3pCCc",
+ "title": "Rabbi Ike Hanon – Pesahim 60b, Akeda proof of nevuah | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Slaughtering a Pesach Out of Season",
+   "about": "Pesahim 60b, mixed intentions, Shelamim, Rav Dimi, Rabbi Ami, Rava"
+  },
+  {
+   "at": 97,
+   "title": "Rav Ada bar Ahava's Objection",
+   "about": "Proof from eaters and non-eaters, verbalizing versus default status"
+  },
+  {
+   "at": 426,
+   "title": "Rava's Distinction Between Status and Eaters",
+   "about": "Default status of an animal versus unregistering eaters before shehita"
+  },
+  {
+   "at": 1018,
+   "title": "The Rambam on the Meaning of Nisayon",
+   "about": "Ten tests of Abraham, Moreh Nebuchim, rejecting suffering for reward"
+  },
+  {
+   "at": 1112,
+   "title": "Nisayon as Training for the Desert Generation",
+   "about": "Moshe Rabbenu, forty years in the desert, building strength through deprivation"
+  },
+  {
+   "at": 1249,
+   "title": "Akedat Yitzhak as Proof of Nevuah",
+   "about": "Abraham Abinu, Yitzhak, fear and love of Hashem, unhesitating belief in prophecy"
+  }
+ ],
+ "unsupported": [
+  "objection",
+  "ahava",
+  "distinction"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon analyzes a question on Pesahim 60b regarding a Korban Pesach slaughtered out of season with mixed intention, exploring Rava's view and an objection brought by Rav Ada bar Ahava. He explains Rava's distinction between the default status of an animal and the registration of eaters. He also discusses the Rambam in Moreh Nebuchim regarding the purpose of a nisayon and how Akedat Yitzhak demonstrates belief in nevuah.",
+ "subjects": [
+  "Pesahim 60b",
+  "Korban Pesach and Shelamim",
+  "Rava and Rav Ada bar Ahava",
+  "Le'okhlav and shelo le'okhlav",
+  "the Rambam in Moreh Nebuchim",
+  "Abraham Abinu and Akedat Yitzhak",
+  "Nisayon and suffering",
+  "The desert generation and Moshe Rabbenu",
+  "Emunah in nevuah"
+ ],
+ "questions": [
+  "What is the status of a Korban Pesach slaughtered out of season with mixed intentions?",
+  "How does Rava respond to the proof brought by Rav Ada bar Ahava from the case of eaters?",
+  "Why can a registered group of eaters change before shehita while the animal's designation remains fixed?",
+  "How does the Rambam in Moreh Nebuchim explain the purpose of a nisayon?",
+  "How does Akedat Yitzhak serve as proof of belief in nevuah?"
+ ],
+ "quality": "good",
+ "terms": "pesach saying eat people thats default kosher youre shlamim theres sake case hes change person talking abraham make hashem proof rava slaughter slaughtering thinking lamb point should different eaters even meaning cant comes kasher korban moment nisayon pasul question shechita status yitzchak believe designated eating prophecy ravah setting sign tests verbally whats wont allowed animal come comfort designation didnt doesnt dont non strength sure true verbalize year akedah based changed desert exactly fact good israel lishmo makes means round sin stronger time verbal agrees answer asked assumed avraham awesome back bring call else everybody hear last list long mind navi nibua ochlav opposed originally override overrides proves quo rabbi rambam rav reason register religion show shows signed stam still straight suffer take ten though thought together tried trying unregister word according always amba anybody anyway arent around ask avi better bringing certain changes changing comfortable course danny designate difference echem effective emunah end exclude exclusively first fitting founder four garbage generation give guest happened heard himself important include intention invalid invalidation justice koran leochlav leokhlav leoklav lines lishma lnasot lshem man matter middle mishnah mixed moreh moshe ness nevertheless nevoah next nisat nivoa noah nobody nothing okhlab ones others outside parasha problem prove proved rabbeinu rahava reward season second seems shalamim sitama slaughtered slaughters somebody sorry specifically stamm standard stomp strong supposed talks terms test three took unless use uses variable waited wanted went whether whiteboard withdraw years youll 60b abam able accept adaba adabarava adila akad allow alone along already amarileh amazing amban amin amiyah amudalif amuzbet ananei another anyone assumption atrophies attempted automatically avodah avodot bad ban banner barahava baseline becomes belief believed believers bottom brings brought bshechita building burn bye bypasser cannot chapter chazal chiyu city close combine comment commentaries commonly comparable comparing confidence confirmed conquer considered context coolest corban correctly count court crazy dabba dad dalif daylishmokahe death debate defend defends demonstrate depend deprivation deshahit detail develop developed dilma dimi directly discipline discusses ditenan dravidabha egypt eight elahacha elderly ended eretz eters example excludes excluding explains explanation explicitly faith families fan fear feels fesah figure fine five follow force foundation full gave gets gmanah gmon gone great grit guess guys hakavod halacha halakha halakhot hand happens happily hardest hashems hashramim havah havaila hecha held hesitation hey highlights hold hoped idea ilaveh ilhim ill inheritor initially intent interpreted introduced invalidate iriah isaac islamim isolate isolating itll ive jewish kae kama kavanah khayyuv khin kmonah kodaman koshif lamaze land late later learned leh lehudeh length life lishmokaya lochav log lola look love major making mars mechanics metaphor midi mimenu minimum mishnayot misunderstood mizbeach mizrahi model multiple nabi name namu neboah nebuah nebuchim never nevoie nimin nine number objected ochav offer okhilim old onto opinion opportunity otherwise overridden ownership page particular pasola password pasuk paswami performed perhaps persons pesa pirusha plans plus possible prayed pre principle principles prior probably process psul psychology pulls purpose purposes put quick quorum quotes rabada rabbis rather ravadabarava ravaz reading ready realized rediscovered registered registration rejects rest retroactive review role rules samech saw sayon seemed sense services set setameva seven shachet shalameen shalamin shalava shalim shalole shalom share shekita shell shelo shema shiloh shilolokhlaab shlamyum shlomit shokhet short shouldnt sitam sitame sitameh sittama six skinny smack soon sparked split stand starved stated statement strengths stretch stricter suffered suffering suffers suspect switches switching talk tashimah tashimaz teach tells tested tester thirsty told topic torah towards train translate try turn type umim umosh unregistering uplifting uprooted uprooting vada vadai vadailishmo validate valim value veamai verbalizes verbalizing versus vhay violation vkol vshalo wander war wasnt weak whoever whole willing willingly without words work yedahem yesterdays yibail yishmoka yisudim",
+ "words": 4003,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:9qneyvsqe",
+ "title": "Yehoshua: The Spies in Yericho and Rachav",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yehoshua Sends Two Spies",
+   "about": "Perek Bet, Yericho, and comparing these spies to the Meraglim"
+  },
+  {
+   "at": 155,
+   "title": "Entering Yericho and Reaching Rachav",
+   "about": "Cheresh cover story, lodging with Rachav, and being suspected"
+  },
+  {
+   "at": 310,
+   "title": "Rachav Hiding the Spies on the Roof",
+   "about": "Misleading the king's messengers and hiding under flax"
+  },
+  {
+   "at": 426,
+   "title": "Fear of Bnei Yisrael",
+   "about": "Yam Suf, Sihon, and Og causing the nations to fear Hashem"
+  },
+  {
+   "at": 526,
+   "title": "Hesed and Emet",
+   "about": "Rachav's request to save her family and the Alshikh HaKadosh"
+  },
+  {
+   "at": 749,
+   "title": "Lowering Down Through the Window",
+   "about": "The rope, the window, and Rashi on doing teshubah"
+  },
+  {
+   "at": 849,
+   "title": "The Red String and Return",
+   "about": "Rules of the red string, three days on the mountain, and return to Yehoshua"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "place",
+  "meraglim",
+  "messengers",
+  "plea",
+  "instructions",
+  "entering",
+  "reaching",
+  "lowering",
+  "return"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi studies Perek Bet of Yehoshua, examining why Yehoshua sent two spies to Yericho after what took place with the Meraglim in the desert. He explains how Rachav hid the men on her roof from the king's messengers and the difference between hesed and emet in her plea for her family. He also discusses how the men went down through the window and the instructions they gave regarding the red string.",
+ "subjects": [
+  "Yehoshua Perek Bet",
+  "Sending the two spies to Yericho",
+  "Comparison to the Meraglim in the desert",
+  "Rachav and the king of Yericho",
+  "The meaning of cheresh",
+  "Distinction between hesed and emet",
+  "Alshikh HaKadosh on conversion",
+  "Rashi on teshubah through the rope and window",
+  "The red string in the window"
+ ],
+ "questions": [
+  "Why did Yehoshua send spies if Bnei Yisrael had already been punished for the Meraglim in the desert?",
+  "How did Rachav hide the two men from the king's messengers?",
+  "What is the difference between hesed and emet in Rachav's request to spare her household?",
+  "Why did the spies instruct Rachav to tie the red string in her window right away?"
+ ],
+ "quality": "good",
+ "terms": "people came speak told therefore chesed explain save sent city didnt dont hashem spies yisrael anyone land roof thats went everyone house kindness should time whats able come family hid home king part point red saved string swear window yeshua bnai called couldnt different emet eretz explained gate heard keep kill rachav theyre type war yericho allowed apartment asked began bet cheresh children course days door exactly explanations famous gesed locked make men mountain powerful pretended put question rabbis rahab ran rashi rope run saw soldiers story three used wasnt whoever word allow almost another away back best binding bring chalon convert copy cover deaf destroy everyones fear figure find first free front gave giant god greatness happened hashems hidden important information keeping kings knew left look making medaglim meet might minute must mute named nations nobody obviously old order originally passage patach perek plan puts rafters reason repay repeat running scared sealed second send shaking sniff someone souls specifically stay sure talking tell teshubah theres tied toba took torah whole woman years yerichov zonah actual adam alive already alshicha always amount anymore anyway apart area armies ask asking attack attic audacity babinu bach become bed beginning begins belu benazel benun beroshu better big blood bnei boarded bshem call canaanite catch caught chance chasing chat chatati chebel chiyuv cities climb closed commanded conquest considered continue controls damo day death decoration deen deja dene desert difference direction discuss doesnt done double doubting dried duress ebel elite else emit end ended even eventually excuse exist expect explaining explains explanation extract fair falling fault fighting figured firsthand flax fruit gamal gerimim give given green group guards guess haanashim hatzalat hayaduah hea hear hearts helped herself hiding hikdim himself holds hotel however huge imaginary initiated initiator interesting israel ive jewish job kadosh killing knows lamb later lay layout leave leaves lemor life live lived lmelech lodging lord made manager means melted melting mentioned mepashim message mistake mitzrayim mop morning nafshotam naki necessary nervous new next night open opens opinion opinions option original others outed outside owe padre pair pairs peoples person plant please private properly prostitute punished ready realized refer remove repaying request rules sat saving saying secrecy sending set seven shabona shem shemarachab sheosei sheva shibua shittim shouldnt shut sichon sinned situations slept somewhat soul special spending spoke stand standing started starts still stories straight success suspect suspecting suspicious tells test themselves timkholi tomid truth trying turned ubeelu umoch unwarranted usually vata wall wanted warriors whatever wishes wouldnt wrong yadua yamso yamsuf yeamar year yerichor yerushua yisra yitzatim yosho youll youre yricho zael zona",
+ "words": 2741,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

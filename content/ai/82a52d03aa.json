@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:v99lewrg2",
+ "title": "The Three Day Journey",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Moshe's Request for a Three-Day Journey",
+   "about": "Akedat Yitzhak, Perashat Shemot, three days"
+  },
+  {
+   "at": 76,
+   "title": "Ibn Ezra on Limited Information",
+   "about": "Ibn Ezra, assumption of return, truth"
+  },
+  {
+   "at": 141,
+   "title": "Shadal and Rabbi Yitzhak Arama's View",
+   "about": "Shadal, Egyptian oppression, Akedat Yitzhak"
+  },
+  {
+   "at": 200,
+   "title": "The Request as a Test of Paro",
+   "about": "test of Paro, stubbornness, justifying makot"
+  },
+  {
+   "at": 249,
+   "title": "Demonstrating Paro's Wickedness",
+   "about": "refusal of small request, Yesiat Misrayim"
+  },
+  {
+   "at": 295,
+   "title": "Leading the People to Yesiat Misrayim",
+   "about": "makot, following Hashem and Moshe"
+  }
+ ],
+ "unsupported": [
+  "leading"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani examines Moshe Rabbenu's request to Paro to let the Jewish people leave for three days in Perashat Shemot, asking whether this request was a lie. He reviews explanations from Ibn Ezra and Shadal on this issue. He then presents the approach of Rabbi Yitzhak Arama in Akedat Yitzhak, who explains that the request was a test showing Paro's stubbornness and justifying the makot.",
+ "subjects": [
+  "Perashat Shemot",
+  "Rabbi Yitzhak Arama",
+  "Akedat Yitzhak",
+  "Ibn Ezra",
+  "Shadal",
+  "Moshe Rabbenu and Paro",
+  "The three-day journey",
+  "The makot",
+  "Yesiat Misrayim"
+ ],
+ "questions": [
+  "Why did Moshe Rabbenu ask Paro for a three-day journey if the Jewish people were leaving permanently?",
+  "How does Ibn Ezra explain Moshe Rabbenu's three-day request to Paro?",
+  "What was Shadal's view on God commanding Moshe to trick Paro?",
+  "How does Rabbi Yitzhak Arama explain the three-day request in Akedat Yitzhak?"
+ ],
+ "quality": "good",
+ "terms": "days three back lie moshe paro god parol people hes jewish approach arama bnai egyptians essentially israel request yitzhak come never pasuk plan rabbi yisrael bnei demonstrate game hashem show test theyre unique akedat alav ashe bad better different done even evil form genius imagination incorrectly incredibly intention justified learning legitimate listen makes might outward parashat playing proof saying shemot side students theyve time tricking welcome absolutely according advice along amo amount amuka approached approaches asara ask asks assume assumed baruch bimenu bothered bshameu byitzchak call called chozek commanded commanding commentaries commentators completely continue convince describes didnt directly dont eben ebenezer ebenezers egyptian elokit emanim enjoyed enslaving eretz eventually ever everyone example explaining ezra failed filled first follow gave generations gigantic gimel giving godly haita han hayadu hiding history holding holiday honest hope information intending issue itza justify kashetziva kenaan knowing kotav lechol leharot lekolecha libo limited limud lying main makot matter may meaning mehem miserably mishpateh mitzrayim nation nature need new onto oppressors order orpo padof paroav paros perek pharaoh play pretend punishments rabbeinu rak rather ready referring refused refusing requests rest ritual seems sefer serve service set shadal shadda shaddao shel shelo shem shi since slavery small society spend start stay straight stubborn studying supposed sure surprised take takes tell ten thats total travel troubled trust truth trying tuned unjustly unto upon vaera vekoshi vile wake ways went werent whos wickedness worse yamim yetziat yirapheh yishlach yitparach yitzchak yitzdeku yivakshu youre zag zot",
+ "words": 955,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

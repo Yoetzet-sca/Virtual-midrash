@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4dwskSLvkfbWBEIxdCjISG",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 16 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Torah Pesukim in Malchuyot",
+   "about": "Bil'am's blessing and the third Torah pasuk"
+  },
+  {
+   "at": 47,
+   "title": "Hashem as King of Israel",
+   "about": "Moshe blessing the people and the gathering of the tribes"
+  },
+  {
+   "at": 111,
+   "title": "Pesukim from Ketubim",
+   "about": "Creation, splendor, and Shir Shel Yom of Sunday"
+  },
+  {
+   "at": 157,
+   "title": "Pesukim from Nebiim",
+   "about": "Melech Yisrael, judging Esav, and Hashem being one"
+  },
+  {
+   "at": 268,
+   "title": "Conclusion of Malchuyot",
+   "about": "Tenth pasuk, Musaf structure, and moving to Zikhronot"
+  }
+ ],
+ "unsupported": [
+  "passages",
+  "shows",
+  "structure"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton examines the pesukim of Malchuyot in the Rosh Hashanah tefillah, discussing the passages found in the Torah, Ketubim, and Nebiim. He explains how these pesukim describe the kingship and power of Hashem over Israel and all creation. He also shows how the structure of these pesukim concludes before the tefillah continues with Zikhronot.",
+ "subjects": [
+  "Malchuyot",
+  "Rosh Hashanah tefillah",
+  "Blessings of Bil'am",
+  "Moshe's blessing to the tribes",
+  "Ketubim",
+  "Shir Shel Yom",
+  "Nebiim",
+  "Musaf of Rosh Hashanah",
+  "Zikhronot"
+ ],
+ "questions": [
+  "Which pesukim from the Torah are included in the Malchuyot tefillah?",
+  "How do the pesukim from Ketubim describe Hashem's kingship and creation?",
+  "Which pesukim from Nebiim address the judgment of Esav and the kingdom of Hashem?",
+  "How does the order of pesukim conclude in the Rosh Hashanah Musaf?"
+ ],
+ "quality": "good",
+ "terms": "hashem king pasuk people god melech coming day israel hashanah hes jewish last pesukim rosh thats theres three torah wore world amongst bshurun continue esav ever first gates gods good name number quote rasham shivtei should skip strength tefillah therefore theyre vitasif yachad yisrael acknowledged adunai already back baruch benachah bezad bilam blessing blessings bracham brings close closes come constant continues continuing created creation daily discussed divination doesnt dominion earth else essentially eternal every evil finished finishes firm founded gathering glory goal haberacha hakavod hhi himself honored huyot idea ithar judge judged ketuvim kingdom kingship kiriach land legions lesson look love lshpot mahar malchuyot meaning melukha milukha morning moshe mountain musaf nation nations nehman neviim next neyman normally notice opening paracha paragraphs parashat pasukim pazook power powerful quoting redeemer referred refers rely repeatedly righteousness rule second shacharit shirshul sion siyon slip solely splendor sums sunday talk third tied together types universally usheh vam vealum vhayyitala vhi vneimad vzot waver word worshipping yamsuf yerushalayim yom zichronot",
+ "words": 550,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

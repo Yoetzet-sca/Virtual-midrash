@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:xgg33wcr7",
+ "title": "Yehoshua Succeeds Moshe: Leadership and the Conquest of Eretz Yisrael",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why Yehoshua Was Chosen",
+   "about": "Mesharet Moshe and learning from Moshe"
+  },
+  {
+   "at": 119,
+   "title": "Forgotten Halakhot and the Land",
+   "about": "Moshe Avdimet and conquering Eretz Yisrael"
+  },
+  {
+   "at": 225,
+   "title": "Hashem's Promise of Protection",
+   "about": "No enemy standing before Yehoshua and internal peace"
+  },
+  {
+   "at": 347,
+   "title": "Explanations of Chazak Ve'ematz",
+   "about": "The Vilna Gaon on physical and mental strength"
+  },
+  {
+   "at": 536,
+   "title": "Torah Study and Success",
+   "about": "Not deviating from Torah and achieving hatzlaha"
+  },
+  {
+   "at": 626,
+   "title": "Instructions for Crossing the Yarden",
+   "about": "Bene Gad and Menashe joining the battle"
+  },
+  {
+   "at": 742,
+   "title": "The People Follow Yehoshua",
+   "about": "Listening to Yehoshua and the rule of mored bemalkhut"
+  }
+ ],
+ "unsupported": [
+  "instructions",
+  "bene",
+  "entering",
+  "protection",
+  "follow"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses why Yehoshua was chosen to lead the Jewish people and succeed Moshe as leader. He reviews Hashem's command to cross the Yarden into Eretz Yisrael, exploring the meaning of Chazak ve'ematz through explanations from the Vilna Gaon and others. He also explains Yehoshua's instructions to the people and to Bene Gad and Menashe before entering the land.",
+ "subjects": [
+  "Yehoshua as Mesharet Moshe",
+  "Moshe Avdimet and forgotten halakhot",
+  "Borders of Eretz Yisrael",
+  "Explanations of Chazak Ve'ematz",
+  "The Vilna Gaon on Chazak Ve'ematz",
+  "Bene Gad and Menashe",
+  "Crossing the Yarden",
+  "Mored BeMalkhut"
+ ],
+ "questions": [
+  "Why was Yehoshua chosen to lead the people after Moshe?",
+  "What happened to the halakhot that were forgotten when Moshe passed away?",
+  "How does the Vilna Gaon explain the phrase Chazak Ve'ematz?",
+  "What did Yehoshua tell the people of Gad and Menashe before entering the land?"
+ ],
+ "quality": "good",
+ "terms": "moshe hashem people yeshua tells land chazak torah dont explain should speak strong yisrael even war youll able first give person telling veematz against anyone gone talk thats time wanted came continue eretz exactly fight goes halachot ill leave make mind promise refers successful told youre always avdimet bring called children commanded deviate different eved explains gave hazak jewish keep lead level matz neviim night obviously part rabbeinu rabbis reason stay story strength sure wars whats wives wont yehoshua another asher ask attack big bnei busy call cant come command completely conquer days didnt difference else ereti etc ever everyone explanation family famous finished gaon gives grip guess guy happened hold house inherit inherited jack jealous lachem law learn left listen man matzliach mesharet minutes mivilna move never next ones opinion others pasuk picture question rabbi reach saying sent show side sometimes spoke stand stayed take tell tetzliach themselves theres three tomorrow vemats vmat wasnt whatever whos abdi ability acquainted actual adam allow alot alta amongst answered answers anymore applicable argue arodz around asked attach away baad back backup bag batorah became beezat befitting begin beginning begins behind ben beracha bet better blesses book borders brothers burst cannot certain challenge charge chassi chose chosen city coming commands conquered conquering considered continues course crazy cross crossing day died difficulties discussed divided done elokichem emotional enemies enemy entire etchem eventual every expanded explanations fedek felt fill find five forget forgotten forsake front gad generals giving golf gra halot hashel hashems hatzlacha head himself homes humash initial interesting internal ish isolate itll jade jealousy join jordan jump kedushah kekhola ketubim kill kimus king kol lasot last leader leadership leading learned learning lebanon led lefanecha lemor leshmor life likes lines lips live lived long made making malchut maniach matters means members menasheh meraglim message metashim might minute mitzvah mohammed moshes mouth mundane naaseh nabi name named natan naysayers nebuah necessarily need nice opinions opposite order outside paid parsu parts pass peace pedeq physical physically pictures place planning playing point pounds power prepare pretty prior promised proper questions quickly rabinu rahav rak rashi rather raul reading regards remember retrieve return river ruckus seconds selected send sense separate servant served shabat shabbat sheikh simple since sivitanu someone specific spent stamina stance standing start starts steal stop student talking taskil teach technically ten tent thank therefore therell theyre thoughts thousand throughout tihat tons took trada transpired trash tread true try turns tziditicha tziva tzivrcha veemat walk wants watch weak weapons wear went werent weve willing wisdom within woman wonderful word words work wouldnt write yahshua yahushua yarden yep yerichov yitiaceb youve zirizut",
+ "words": 2283,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:3uazr7xbt",
+ "title": "Tamar’s Original Plan",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Introduction to Yehuda and Tamar in Perasha Vayesheb",
+   "about": "Rabbi Yitzhak Arama, Akedah Yitzhak, Yehuda, Tamar, and perspectives on the story"
+  },
+  {
+   "at": 65,
+   "title": "The Pesukim: Yehuda, Shelah, and Tamar",
+   "about": "Yehuda's sons, Shelah, Bat Shua, and Tamar sitting at the crossroads"
+  },
+  {
+   "at": 163,
+   "title": "Yehuda's Encounter with Tamar and the Erabon",
+   "about": "Yehuda not recognizing Tamar, Tamar asking for an erabon as a guarantee"
+  },
+  {
+   "at": 212,
+   "title": "Rashi's Explanation of Tamar's Motivation",
+   "about": "Rashi explaining why Tamar covered herself and targeted Yehuda"
+  },
+  {
+   "at": 261,
+   "title": "Rabbi Yitzhak Arama on Tamar's Original Plan",
+   "about": "Tamar intending modesty for Shelah and Yehuda's misunderstanding"
+  },
+  {
+   "at": 379,
+   "title": "Pivoting the Plan: Yehuda over Shelah",
+   "about": "Choosing the sure option with Yehuda over the doubt with Shelah, signs, Davidic dynasty"
+  }
+ ],
+ "unsupported": [
+  "commentaries",
+  "directly",
+  "follows",
+  "doubt",
+  "encounter"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani explores the story of Yehuda and Tamar in Perasha Vayesheb through the commentaries of Rashi and Rabbi Yitzhak Arama in Akedah Yitzhak. He discusses Rashi's explanation that Tamar targeted Yehuda directly, alongside Rabbi Yitzhak Arama's view that her first plan was to present herself as modest and ready for Shelah. The class follows how Tamar changed her plan on the spot when Yehuda did not recognize her, choosing a certainty with Yehuda over doubt with Shelah and asking for an erabon.",
+ "subjects": [
+  "Perasha Vayesheb",
+  "Yehuda and Tamar",
+  "Rashi",
+  "Rabbi Yitzhak Arama",
+  "Akedah Yitzhak",
+  "Shelah",
+  "Erabon",
+  "Davidic dynasty"
+ ],
+ "questions": [
+  "How does Rashi explain why Tamar covered herself?",
+  "What was Tamar's initial plan according to Rabbi Yitzhak Arama?",
+  "Why did Tamar choose to be with Yehuda rather than wait for Shelah?",
+  "Why did Tamar ask Yehuda for an erabon?"
+ ],
+ "quality": "good",
+ "terms": "yehuda tamar story shes herself sure shelah thats third yehudah yitzchak arama based doesnt goes plan rashi sees another back beginning covers facts marry parashat pregnant son tamars unique widower age akedah audible away baruch business calls changing chazak covered different explanation father give immediately intention knows later learning location married motivation myself need opportunity passes payment perspective pesukim pivots place play point presented proposes purposes rabbi second shela signs sits specifically spot takes thinking torah traveling wanted wife yitzhak zonah בית according afterwards ahidat allowed along anonymous appreciate appropriate ask assumes audibles aware becomes brings brother called capitalizes certain chance chances characters child children chooses circumstance circumstances classic come companion companionship completely cover davidic deals death details development dont dynasty effect eight ends engagement engages entice eravon ever everyone everyones expecting explains fact first form friends front gears gets getting gives giving good greet guarantee happening happens hasnt headed hes hey husband idea ideal important inappropriate initially intend intended intending interested interpretation intersection itself join joining laws lengthy level look love make man maturity may mindset mistaken modest moment mutar nathan necessarily needed never next niketz obligation official often order page parashah passing placeholder planned plans players present proactive protect pushes question rashis rather reaction read reader ready realized realizes reb received recognize relationship relative responses safek saved saving scenario schools seeing seeking seem send set sheila shocked shows side signify sit sitting situation skipped slim sometimes song sons speaking stance starts still strategic studying sun support supposed suspect take targets technically thank thanks therefore theres theyre thinks though three time today topic turning twins tzinuah understand understands union unknown vayeshev wasnt week welcome whats whoa whole whose wow yehudahs youre zabulani zinu zinuah אביה אביך אמר אשת בני בתשוע הוא וירבוי ותלך ותמות ותשב יגדל ימים כאחב מנה פניאמות שבי שלה",
+ "words": 1243,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

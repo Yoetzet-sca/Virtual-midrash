@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2QOpo5bFESL0ZwkWW1M15e",
+ "title": "Rabbi Joseph Dana – Berachot 23a | Weekday Gemara #365",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Urinating During the Amidah",
+   "about": "Accidental urination during prayer, pausing, absorption into the ground or clothes"
+  },
+  {
+   "at": 265,
+   "title": "Length of the Pause and Fitness to Pray",
+   "about": "Pausing for the time of a whole Amidah, whether the person was fit to pray initially"
+  },
+  {
+   "at": 822,
+   "title": "Holding Bodily Urges for a Parsah",
+   "about": "Praying while needing the bathroom, the standard of seventy-two minutes, Rashi's view"
+  },
+  {
+   "at": 1113,
+   "title": "Rabbeinu Yonah and the Rif's Text",
+   "about": "Variant text in the Rif, Rabbeinu Yonah on lekhathila versus bedi'abad"
+  },
+  {
+   "at": 1411,
+   "title": "Rambam on Checking Bodily Needs",
+   "about": "Hilkhot Tefillah, washing hands, checking bodily needs, and prerequisites for prayer"
+  }
+ ],
+ "unsupported": [
+  "involuntarily",
+  "stopped",
+  "concerning",
+  "someone",
+  "urge",
+  "travel",
+  "seventy",
+  "perspectives",
+  "bodily",
+  "urges",
+  "permitted",
+  "lekhathila",
+  "fitness"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana discusses the Gemara in Berachot regarding a person who involuntarily urinates during the Amidah, analyzing whether he resumes where he stopped or restarts from the beginning. He then explores the law concerning someone who feels the urge to relieve himself before prayer and what it means to be able to hold it for the travel time of a parsah (seventy-two minutes). Finally, he examines the perspectives of Rashi, Rabbeinu Yonah, and the Rambam on whether holding bodily urges is permitted lekhathila or accepted only bedi'abad.",
+ "subjects": [
+  "Berachot 23a",
+  "Urinating during the Amidah",
+  "Restarting the Amidah versus resuming in place",
+  "Pausing in the Amidah for the duration of the prayer",
+  "Holding bodily urges for a parsah (seventy-two minutes)",
+  "Rashi on praying while holding an urge",
+  "Rabbeinu Yonah on the textual variant in the Rif",
+  "Rambam on five prerequisites for prayer"
+ ],
+ "questions": [
+  "What must someone do if he loses control of his bladder while reciting the Amidah?",
+  "Under what circumstances does a pause in the Amidah require returning to the beginning?",
+  "Can someone who feels the need to use the bathroom begin the Amidah if he can hold it for seventy-two minutes?",
+  "How does Rabbeinu Yonah explain the disagreement with the Rif's text regarding holding bodily urges?",
+  "What preparations and bodily checks does the Rambam require before starting prayer?"
+ ],
+ "quality": "good",
+ "terms": "pray hes bathroom hold thats minutes prayer start back youre dont allowed rabbi amidah try middle guy ability counts even gemara time control didnt goes praying question beginning cant different long rabbis should talking urine went yonah doesnt five four himself make myself point absorbed according agrees arguing everybody pause rambam stop theres yourself amida around bottom ground lamed look paused pauses person saying urinating writes zion abomination amount bladder case clean come cup either enough following front gotta hear ill leaf leave level line lost minute number prayed spot standing started sure take tefilah thank therefore three waiting wasnt whats whole words youve accepted already appropriate bad becomes books break check continue drive entire first floor fourth fully gezerah hamidah kama moment mutar opinion parsah passed people permissible prays problem prohibited rabbeinu rashi read reef reek resume savar takes tefillah though told top tunic use vehaqa waited walk wearing word abed able alif allow alright always amal amongst anbam anyway aval bed beforehand beracha beteavad biblical biddiabad braytah brings certain clothes continues correct dalit day detail distract done dry early everyone faulty focus gimel god good guys halakha half hands ive left lose mahmir matter means miles mostly must need nothing nowhere obama obligated page period place qualified rashid relieve rest robe rush second shihah shouldnt since situation sounds starts story suddenly tahrat tell telling text theyre urgent urinate vad waits wash washing without yahweh yun abbaam acceptable agree allowance alone along amar amidahs amudbet another answer anybody argument army ask atsmo attack avinu away banan barakhali bechen bedroom behakim behemad beidakh besamukh better biblically birkav biur bless blow body bombing bother bothering braitha braytajus briefs brooklyn calculate care career careful categories cause chah change charles cheat chosey church cleanliness closed clothing consensus considered consumed corner correctly couldnt count course creating darren deabad dead deal deel degrees delo demorsavar deoraita derabanan develop difference difficult dignity disappear disgusting distracted distracts door dot doubt drink earlier earth easy einu ela elapsed elderly embarrassing end ends english ever every express extended extent fact famously feah feeling felt field filah fine finished focuses follow full gavra getting gezera ghost ginsah give gives givsa goal grade hai halikhat hanalbi happen happened happens hardly hashem hashivenu hayadayim hayas heard hech hechote heiqot himitkaleel hour house hows huge huh huyaahu iflige imply important interrupt intro isnt issue itself jack jose kab kabam kafbet kav kavana kedde keshieno kimifriga koitzed kosafort labbein lack language laroche late later learn learned least lehaamid lekat lekoratecha lema length license lishot lord loses maakimah machokit mahlokah mahlote major makhlokah makhloket makhluket makhlukhi makoket makom makroket may message mibaila mine minyahu mishnah mnechavav moist mor move movement mucus nambam narosh nashim next nose obviously old omitted opposed option oraita orayta outside palel panic paragraph parsa part peatzmo pennsylvanians permission points positive posthum practice precise pretty probably problems proper pushed qualifying questions quoting rabbinic rabenu rambams rasheel reading ready real reefs regular remove resumes rif rit room seem seemingly seems self shacharim shahah shanu sheshat shiha shot shotetin side sit small son space stand star stay stops store straight sudden tailah tanurah tarsa tatav taught tea team technically tefilato tefillin tells thin ticcline tiny tofeah toga tosavot touched type umayim unleash urinates urination uses valid verified version video wait wants washington watchers werent wet whatsoever wide wild within woke write writer written yakhoh yakol yesterday yet yves zerik",
+ "words": 4297,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
