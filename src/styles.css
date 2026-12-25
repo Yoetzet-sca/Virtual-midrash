@@ -1093,3 +1093,7 @@ button.panel.live { border: 0; }
 /* The feed's top row: "Audio only" is a small round switch (it opens out to say so when it is on), which leaves room for
    this week's parasha and today's daf beside For You. */
 .chip.audio-toggle { flex: none; min-width: 46px; padding: 0 13px; justify-content: center; gap: 6px; }
+
+/* One play button on every feed card: solid orange, the same size, whatever the picture. Only its place changes (the
+   corner on a teacher's photo, the middle on artwork and video), so swiping sideways no longer changes its look as well. */
+.card-play .disc, .video-tap .disc, .card-photo.face .card-play .disc { width: 60px; height: 60px; border: 0; background: var(--orange); color: #0b2540; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4); }
