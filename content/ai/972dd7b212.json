@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5oWiJOQtxCA0M0JsVIieCL",
+ "title": "Rabbi Moshe Tobal – Perasha Ekev | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Misvot done without care",
+   "about": "stepping on misvot and receiving berakha"
+  },
+  {
+   "at": 91,
+   "title": "The man and reliance on Hashem",
+   "about": "Ramban and Vilna Gaon on delivery times of man"
+  },
+  {
+   "at": 227,
+   "title": "Shemirat HaLashon on bitahon",
+   "about": "trusting Hashem for food and avoiding haughtiness"
+  },
+  {
+   "at": 320,
+   "title": "Recovering from the Hurban",
+   "about": "Shiba DeNehemta and making oneself small"
+  },
+  {
+   "at": 366,
+   "title": "Praying before every action",
+   "about": "tefila before business doctors and purchases"
+  }
+ ],
+ "unsupported": [
+  "food",
+  "cites",
+  "reliance",
+  "removes",
+  "encourages",
+  "action",
+  "shopping",
+  "visits",
+  "stay",
+  "without",
+  "care"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses why Hashem tested and starved people with the man to teach trust in Him for food. He cites the Ramban, the Vilna Gaon, and Shemirat HaLashon to explain how reliance on Hashem removes fear and brings Divine supervision. He encourages praying before any action, such as shopping for shoes, doctor visits, or business meetings, to stay humble and bring Hashem into life.",
+ "subjects": [
+  "The man and trust in Hashem",
+  "The Ramban",
+  "The Vilna Gaon",
+  "Shemirat HaLashon",
+  "Baal Gaava pushing away the Shekhina",
+  "Shiba DeNehemta after the Hurban",
+  "Praying before action",
+  "Hashgaha through Bitahon"
+ ],
+ "questions": [
+  "Why did Hashem deliver the man at different hours of the morning?",
+  "How does a person push away the Shekhina through haughtiness?",
+  "What can someone do before doctor visits or business meetings to bring Hashem into life?",
+  "What does the book Shemirat HaLashon say about trusting Hashem for necessities?"
+ ],
+ "quality": "good",
+ "terms": "hashem person should day dont pray hes oclock pasuk thats bring coming give people thank every level next weeks against always came ekev even higher learning lives long man means mitzvot parashat prayed realize torah tortured afflicted amount anyone attention baal back btachon business chorban gaava happened ishtadut knows life make order parasha pays rely significance smaller son step teaching therapist torture torturing training translation vayancha whats youre ability accept activate already amidah another answer asher away barakah batzpacha bayar become believe best bidah big bita bitachon blessed brings call called camp certain chaharit chilcha choram close come comes credence danechem death decided delivery dependent dochek doctor done dorm either ekhev end esh etaman everyone expect explain fear fine fit gaon geolah getting giving good greatest halashon hand hashchina hashgacha hashiwut hashkacha hashkachat hashtadun hatplacha help hori however humble ill ilu internalize ivecha lachis lashon last late lchol leave lekavot less letzalim lies line littlest lord madat mans massive mazon meeting mitzvah money movement nashim necessities needs nets never number ourselves pair panasa parashah pedek perfect phone piece prayer praying pregnancy principal proper pushing rabbi rabbis raev ragle rakt ramban raya rayarichayavayavech recognize recover recovering relies remember rodu school secretly seramban seven shachari shemirat shiva shlema shoe shoes shon shouldnt sick slightest smooth smoother speak spite starve starved store tada takeo taktim tav teach teaches tefilah tehili teshmeun testing therefore tishmoun today top track true truf trust tzadikya ulcer understand vayaancha vayad vayadchilcha vayan veja vellin vision waited week whatever woke worried worthy yachol yedat yedonot zoche zochet",
+ "words": 1106,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

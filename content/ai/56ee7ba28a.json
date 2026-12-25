@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:4v269rbi7",
  "title": "VID-20261111-WA0016",
@@ -8,49 +8,52 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Introduction to Hatob VeHaMetib",
-   "about": "Hatob VeHaMetib, wine, Hakham Ovadia Yosef"
+   "title": "Introduction to Wine and Halakha",
+   "about": "Hakham Ovadia Yosef, wine rulings"
   },
   {
    "at": 45,
-   "title": "Yayin Mebushal and Berakhot",
-   "about": "yayin mebushal, Hatob VeHaMetib"
+   "title": "Kiddush, Habdala, and Hatob VeHametib",
+   "about": "Kiddush, Habdala, Hatob VeHametib"
   },
   {
    "at": 92,
-   "title": "Cooked vs. Non-Cooked Wine",
-   "about": "yayin mebushal, yayin she'eno mebushal"
+   "title": "Clarifying the Halakha on Wine",
+   "about": "Halakha, Hatob VeHametib, wine"
   },
   {
    "at": 137,
-   "title": "Concluding Halakhot on Wine",
-   "about": "yayin mebushal, berakhot"
+   "title": "Additional Details on Berakhot",
+   "about": "Berakhot, wine"
   }
  ],
  "unsupported": [
   "halakhot",
-  "reciting",
-  "berakha",
-  "distinction",
-  "yayin",
-  "refers",
-  "berakhot",
-  "cooked"
+  "mentioned",
+  "connection",
+  "rulings",
+  "recording",
+  "blessing",
+  "wines",
+  "served",
+  "clarifying",
+  "additional",
+  "berakhot"
  ],
- "claims": [
-  "Rabbi Bassoul discusses the halakhot of reciting the berakha of Hatob VeHaMetib on wine. (Rabbi Bassoul is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Bassoul discusses the halakhot of reciting the berakha of Hatob VeHaMetib on wine. He focuses on the distinction between yayin mebushal and wine that is not mebushal. The class also refers to the opinion of Hakham Ovadia Yosef regarding these halakhot.",
+ "claims": [],
+ "summary": "The class covers halakhot regarding wine for Kiddush and Habdala. Hakham Ovadia Yosef is mentioned in connection with these rulings. The recording also addresses the blessing of Hatob VeHametib when different wines are served.",
  "subjects": [
-  "Hatob VeHaMetib",
-  "Berakhot on wine",
-  "Yayin mebushal",
-  "Hakham Ovadia Yosef"
+  "Hakham Ovadia Yosef",
+  "Kiddush",
+  "Habdala",
+  "Hatob VeHametib",
+  "Halakha",
+  "Berakhot on wine"
  ],
  "questions": [
-  "When is the berakha of Hatob VeHaMetib recited on wine?",
-  "How does yayin mebushal affect the recitation of Hatob VeHaMetib?",
-  "What is the ruling of Hakham Ovadia Yosef regarding cooked wine and Hatob VeHaMetib?"
+  "What are the halakhot regarding wine for Kiddush and Habdala?",
+  "When is the blessing of Hatob VeHametib recited over wine?",
+  "What ruling of Hakham Ovadia Yosef is discussed regarding wine?"
  ],
  "quality": "poor",
  "terms": "jain vse nekaj vseh nebojel mevushal naci vznikne ena eno hvala kar matirim mebushal mevushah mevushar potrebojte toh wine abdala alev ameti ametib ato aval bed bihain bilo borebelech bring brkat case chalav clear das dat dranj druga given habijo hachami haham halakha hatovo haya hibiru ima ime jahaz jahil jahin jai jeajin jesnje kaj kako kduj kiddush kredo kvala lahko lefana lepanova lepso magdeh mege mekberahad metib mevarekim mevene mevusha mibushal misanabim modotiv nacin nebo nevno nusav potem primer primeru pritajte rado razlicite razlicnosti sadu shode sorry svoj taj tech tistila toba tobo tobro tome ubalvad ulam vadiah vahajra varei vdala velha veli vero vestil vralbi vushal vznikaj vzpok vzpokaj zahrac zato zavrsov zdi zdravljiv zeh zivljiv znamen zvukaj",

@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7g66As1aZL8ZRw7cO92bNQ",
+ "title": "Rabbi David Semah – On Matan Torah | Shabuot Class",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The First of the Ten Commandments",
+   "about": "Ten Commandments, leaving Egypt, introduction"
+  },
+  {
+   "at": 45,
+   "title": "A Warrior at Yam Suf and Compassion at Har Sinai",
+   "about": "Rashi, warrior, compassion, two gods, footstool"
+  },
+  {
+   "at": 160,
+   "title": "The Singular Term Elokecha",
+   "about": "legal document, Gemara, singular, plural"
+  },
+  {
+   "at": 205,
+   "title": "Moshe Rabbenu and the Loophole",
+   "about": "Abodah Zarah, Rashi, Moshe Rabbenu, loophole"
+  }
+ ],
+ "unsupported": [
+  "reminds",
+  "shares",
+  "nation",
+  "creating",
+  "term"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah discusses the first of the Ten Commandments and why Hashem reminds the people that He took them out of Egypt. He shares explanations from Rashi about how the Jews saw Hashem as a warrior at Yam Suf and with compassion at Har Sinai. He also explains why Hashem addresses the nation in the singular as Elokecha, creating an opening for Moshe Rabbenu when the people turn to Abodah Zarah.",
+ "subjects": [
+  "Matan Torah",
+  "Ten Commandments",
+  "Yam Suf",
+  "Har Sinai",
+  "Rashi",
+  "Moshe Rabbenu",
+  "Abodah Zarah",
+  "Elokecha"
+ ],
+ "questions": [
+  "Why did Hashem introduce Himself at Har Sinai as the One who took the Jews out of Egypt?",
+  "Why did the people think there were two gods at Matan Torah?",
+  "How did the Jews view Hashem at Yam Suf compared to Har Sinai?",
+  "Why does the first of the Ten Commandments use the singular word Elokecha?",
+  "How did Moshe Rabbenu argue that Hashem should not destroy the people after they served Abodah Zarah?"
+ ],
+ "quality": "good",
+ "terms": "god egypt theres torah thank hashem jews saw abod already beautiful came dont gods hazara rashi ago country days destroy feeling first footstool full gemara knew moshe nasheed opening portray sinai started thats took understood warrior words youre addicted anokhi another ari bozay bricks calm calming cant clap commandments commenter compassion concept courteous day didnt document elokech elokecha eshar fall female fighter foot gave guard guy haam hal happened happens har hard himself house introduce kecha learn leaving left legal listen look loophole made magnificent make matan matanto meeretz mistake mkekha must nice old parashah passover people perceive person plants plural president rabbeinu reasons reiterating religion repent setting seven should singular slaves slowly son start sudden sure talking tantora ten thinking thrown ticha turn unprovoked uphold used vitzrayim wants war whats word yamsuf zakim",
+ "words": 622,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

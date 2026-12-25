@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0fRMx0eLUt710zSXDwylBI",
+ "title": "Hobot HaLebabot Episode 51",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 26,
+   "title": "Culminating Sha'ar Yihud HaMa'aseh",
+   "about": "Hobot HaLebabot, Yetzer Hara, devotion"
+  },
+  {
+   "at": 94,
+   "title": "Adam, Hava, and the Es HaDaat",
+   "about": "Gan Eden, rationalizations, Beresheet"
+  },
+  {
+   "at": 194,
+   "title": "Kayin, Hebel, and Migdal Babel",
+   "about": "Noah, evil inclination, spiral"
+  },
+  {
+   "at": 244,
+   "title": "Refining Actions and Right Intentions",
+   "about": "fewer actions, integrity, harmony"
+  },
+  {
+   "at": 368,
+   "title": "A Question on Gan Eden",
+   "about": "human nature, choices, Adam and Hava"
+  }
+ ],
+ "unsupported": [
+  "influence",
+  "hadaat"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the conclusion of Sha'ar Yihud HaMa'aseh in Hobot HaLebabot, focusing on devotion to Bore Olam. He explains how thoughts influence actions, looking at the stories of Adam and Hava, Kayin and Hebel, and Migdal Babel. He teaches that doing fewer actions with the right intentions is better than doing more with wrong intentions.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar Yihud HaMa'aseh",
+  "Yetzer Hara",
+  "Control of thoughts",
+  "Adam and Hava in Gan Eden",
+  "Es HaDaat",
+  "Kayin and Hebel",
+  "Perashat Noah",
+  "Migdal Babel",
+  "Intentions and actions"
+ ],
+ "questions": [
+  "How do thoughts lead a person to do wrong actions?",
+  "What mistake did Adam and Hava make with Es HaDaat in Gan Eden?",
+  "Why is it better to do fewer actions with the right intentions than many actions with the wrong thoughts?",
+  "What do the stories of Kayin and Hebel and Migdal Babel show about human thoughts?"
+ ],
+ "quality": "good",
+ "terms": "thoughts actions mind control day true authentic best better lead wrong youre adam always chapter disposal intentions kinds less must olam overcome take thank today torah able allow another bil bore borei cant careful course culminates direction duplicitous eden end entire except fashion fewer gan garden gave genuine halevavot hara hava hope incredibly made man mistake noah number saying thinking wholehearted wonderful writes zah 25th advantage against age ahead alan allowed area avala back baruch based bavell began bekochacha bereshit bet bmachshaba cain case chavas chavot chobot chovot classes committed conscious continues couldnt created crime culminate dangerous devoted devotion difference different directions discussing discussion elevavot emet etzadah everyone evil falls first focus follow following god goes gray great hakadosh hamas hard harmony heart hearted helene hepsed hevel highlight history honor human humra hundred imaat important inauthentic integrity iyad kfiti kirovah lecha lelohim lezakech libecha life lifkod lives long maasecha maaseh maazcha machinations make mans matter may mehammatam mentioned migdal minds mitzvot months move nature need new nuances obstacle panashat parashat path perik pesukim piece place point powerful prey quickly qunam quotes rabbis rationalizations raui real refine run sedam sefer shaar shama shavatecha shavua sheken shelo shiye shoes sinned someone sometimes speech spirals sponsored stands story superficial taken tell thats thought titealem tizkul toelet took tov tovara towards tree ulam used ushmiratah usually vatikun vecho veef veen veharav veim vemassim vhishtadar virtuous vrayonecha vsaraphe vziruto wander wanted watch week went whether wild work working world worst yetzer yetzir yetzirah yichuda yiye young zehirut בלתי הוא הזך המעת יותר ממה שיהיה שישתדל",
+ "words": 970,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

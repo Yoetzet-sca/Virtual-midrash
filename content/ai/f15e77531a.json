@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:20Q9bVrPWYoeZHYxgymiT7",
+ "title": "Rabbi Joseph Dana – Berachot 23b | Weekday Gemara #369",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Holding Items During Prayer",
+   "about": "Berachot 23b, tefillin, Sefer Torah, knife, and bread"
+  },
+  {
+   "at": 316,
+   "title": "The Gra's Reading of Rashi",
+   "about": "Hagahot HaGra, Masekhet Sukkah, and fear of dropping tefillin"
+  },
+  {
+   "at": 669,
+   "title": "Holding Things in Tefillah",
+   "about": "Rashi, Rabbenu Yonah, loss of items, and holding a lulav"
+  },
+  {
+   "at": 967,
+   "title": "Sleeping in Tefillin and Sukkah",
+   "about": "Shinat keva, shinat arayi, Rabbenu Yonah, and Sukkah"
+  },
+  {
+   "at": 1365,
+   "title": "Heseh Hada'at and Sleep",
+   "about": "Rabbenu Yonah on heseh hada'at, sleep, lightheadedness, and the Rambam"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Dana analyzes the Gemara on Berachot 23b regarding holding items such as tefillin, a Sefer Torah, a knife, or money during tefillah. He explores explanations by Rashi and Rabbenu Yonah about sleeping while wearing or holding tefillin, noting the Gra's correction of Rashi based on Masekhet Sukkah. He also explains Rabbenu Yonah's understanding of heseh hada'at when taking a nap in tefillin.",
+ "subjects": [
+  "Berachot 23b",
+  "Tefillin",
+  "Holding items during tefillah",
+  "Rashi",
+  "Rabbenu Yonah",
+  "the Vilna Gaon",
+  "Masekhet Sukkah",
+  "Shinat keva and shinat arayi",
+  "Heseh hada'at",
+  "the Rambam"
+ ],
+ "questions": [
+  "Why does the Baraita say one cannot hold a knife or bread while praying?",
+  "How does Rabbenu Yonah explain the rule about sleeping with tefillin?",
+  "Why did the Gra change a letter in Rashi's commentary?",
+  "How can taking a nap wearing tefillin be permitted without being considered heseh hada'at?"
+ ],
+ "quality": "good",
+ "terms": "hes youre hold cant dont holding whole rashi wearing tefillin thats talking hand shinat sleep sukkah even fall pray allowed knife take theyre look make yonah bread case night question real time back body burned cannot change first gemara head love may point rashid rashis shema sleeping thank work alright arai aray asleep changes context doesnt gezerah ive keva koinzhu life loss mentioned nap obviously pass pepula praying rabbi read saying theres tzitzit vis yafiyah according airport answer bed believe book bothered cases come coming correct different evangelical examples explaining focus focusing forgot friday gilion gizrach good guy hagahot hashas hear ill items itself law laws leaving letter liberty moment name nervous next nishol others problem quoting rambam second sure teva though today tomorrow top torah wants words yesh against aleph always amudbet ara arayi arm ashi assumed bahen bar behalf beloyah benu benyona bottom braitha bright bring bringing comes contrasting course definitely destroyed didnt dog dream either exclusive explains extra fear fit flight forgetting fourth gabbai gamerah gas gezera gimel give givsaot god goes grah hands healing heard heart hebrew hek huh idea kaf keba learn leave loaf long lord manuscripts means minute missed mitzvah mutually need never nice nonsense nothing obvious outside page paragraph permanent physical plan play probably prohibited rabbeinu rambana rashba sakim saw seeing shemuel shida shit should sidurim sin start string taking talks taught teba tefillim tepelin text therefore thinking told topic tray turns tying understanding vav whats word wrote yafiah yishan zulam abanan abba abednego able abodach absurd actual adar adds afidu afternoon agra aishar akiva allow already amar amashim amend amending amendment amnin amru analyze answered answers app approach arenen around assessment assume asukeba asul asula asur asura attack atukeva atzma atzmaen aware ayen bad bahem baseball bathroom bavarni bayom bazze beautiful ben beyado bhem bofim brahita braithah brayta break briefcase brings brisker call carriages carry certain child christ church clean clear coins common connection cool couch couple create dach daddy daraim daytime dealing decree defined dejen deposit discussed discussion dishina divaruch done draft drei drop dvarin east easy eat eating edit eger elephant elisha else elu elukay ended engaged enhancements enhances esau ever every everybody everyone example exhausted experience faith falling fan fast fears fight focused food forget forgiveness form full game games gazin giving goal goyim grap haadah hachimaita hadaat hagra hamada handwritten hanikhnaas happens haram hare hashem hashi hawaii hef held hell hidush hinting horse house hurt indication inna inside ipad ishma israeli iyoon javasuk jumping kaamar kava kavanah kavav kayote kayotze keara keep kefilim kefilin ketilin kev kids kill kin kipilin kol kula lachasunyan last later legends lift lightheaded lighthearted likewise line lishan lishlo live lose loves luke lulav machlok machloket made mahloket makhlokhin map masechet math matter matters meant mefareshti mention mentioning meshma mesiyah middle mind mishnah money morel negate notice number ochalim often ones open opinion opposed paamat pajamas pants parenthetically part paso people person philosophical pious pointed possible prayer present proactive problems proper properly prototype pshat pushing put quick raffi rambams ramban rambas ramite rasheed rationale ravana regarding remind ride ruh sakhine sarif seach seans sechadah sefer sefet send sends separate sephet sevent shabbat shalit sheen sheffieldinos shinab shinaz shows shubat siddhiyun side sides sifadim similarities single six skip slith socks someones sorry specific spot spots story straight subject sudden suit sukah tafir tagra taken takes talk tanur taste teacher technically tefenin tefilim tefillah telling tells temporarily temporary tepidin terms terut terutz teshuva tevilin theyll tiffanys tiflis took totally tragic tramban true trying tshahari turn tzliah umaot ummaot undo using uyehfudun vaylemi vechen veekol vekeen vekikar velo version vestalechi vic visiunim vkeara vlo vrajta wanting watch went wild working works world worry wouldnt writes written wrong yadoh yamara yapil year yiddish yifaziru yosebah youd youll youth youve yuh zahar zalat zuka",
+ "words": 3591,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
