@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2344691747",
+ "title": "Oneg Shabbat - Delighting in Shabbat",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Misva of Oneg Shabbat",
+   "about": "Yeshayahu, delighting in Shabbat, Gemara Shabbat"
+  },
+  {
+   "at": 62,
+   "title": "Rewards and Personal Requests on Shabbat",
+   "about": "Tehillim, Maharsha, Amidah, mish'alot libo"
+  },
+  {
+   "at": 180,
+   "title": "Ways to Fulfill Oneg Shabbat",
+   "about": "Masekhet Beisah, hotzaot Shabbat, fish, garlic, Shulhan Arukh"
+  },
+  {
+   "at": 285,
+   "title": "Torah or Derabbanan: The Rambam's View",
+   "about": "Hilkhot Shabbat, Zakhor, Shamor, kebod, sofrim"
+  },
+  {
+   "at": 395,
+   "title": "The Ramban's View from Perashat Emor",
+   "about": "Mikra'e kodesh, clean clothing, food and drink"
+  },
+  {
+   "at": 467,
+   "title": "Rabbi Soloveitchik on Defining Zakhor",
+   "about": "Shiurim LeZekher Abba Mori, nebiim, making Shabbat distinct"
+  },
+  {
+   "at": 574,
+   "title": "Mukseh and Discernible Shabbat Rest",
+   "about": "Hilkhot Shabbat chapter 24, shibita nikeret, concluding thoughts"
+  }
+ ],
+ "unsupported": [
+  "brings",
+  "inner",
+  "practice",
+  "writings",
+  "completes",
+  "rest"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the misva of Oneg Shabbat, exploring how delighting in Shabbat brings the fulfillment of a person's inner requests. He examines whether this practice is from the Torah or Derabbanan through the writings of the Rambam and the Ramban. He also presents an explanation from Rabbi Joseph B. Soloveitchik (the Rav) on how Oneg makes Shabbat distinct and completes the misva of Zakhor.",
+ "subjects": [
+  "Oneg Shabbat",
+  "Sefer Yeshayahu",
+  "Masekhet Shabbat",
+  "Maharsha",
+  "Masekhet Beisah",
+  "the Rambam",
+  "the Ramban",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Shulhan Arukh",
+  "Mukseh",
+  "Zakhor and Shamor"
+ ],
+ "questions": [
+  "What reward does the Gemara promise for delighting in Shabbat?",
+  "Why are personal requests left out of the Shabbat Amidah according to the Maharsha?",
+  "Which foods and activities does the Gemara mention for Oneg Shabbat?",
+  "Is Oneg Shabbat derived from the Torah or from the Sofrim?",
+  "How does Rabbi Joseph B. Soloveitchik (the Rav) explain the connection between Oneg and Zakhor?"
+ ],
+ "quality": "good",
+ "terms": "shabbat day onig thats torah oneg mitzvah different zachor delighting gemara pasuk theres days dont harambam mishalot onik people week delight kabod make regards shamor understand youre allowed beginning explained fish kodesh move nature person properly rabbi small suggests supposed whats work baruch big cant clothing describes doesnt drink fact fancy food fulfill heart interesting kiddush kol libo midivrei mikraeh mitzvot morning parashat personal prophets sofrim special talk throughout time together ways whole aleph amarav amidah appreciate aruch back called coming commentary defined definition derive description discernible distinguished end except first four fulfilled fulfillment furthermore goes hakadosh hang hashabbat honor items knesset known lbecha level listen maharsha masechet means men midrash mikra mizmor muxer nachmani neviim news part quickly rabbanan rabbis ramban reason reference requests rewarded sacred second seems sefer sense separate sheolim shinaim should shulchan simple somewhat speak specific statement stay talks terms tuna types unique vshamor walk weeks writes yimehen yishaya yortzai yourself 24th abba adam address adonai afilu afternoons aha ala already alternatively amor another asao ase aseret aside aspects away baaleh bachurim bakashat bam barashe beit berot bet beth betilin betza beyond body book brat breakfast buying call certain certainly chachanim chapter chibbadeto circumstances cited cites class clean clear clearly command commands context continue converse cooked cry daph davar decry dedicated dedicating define defines degemara dehar delights details determined differently distinct doings drinking eat effectively efforts ela elkhot emar emor enam encouragement endeavors engagement enjoy enjoys entities envision erechecha even everyone exactly example expend expenses experience explain explicated express family famous fancier father fathers feat felt fills find finishing follows foods foremost forth frankl full fullest garlic gedolim getting given good grouping guidelines habdalah hachamim halacha halachot hanambam hanikeret hanneviim haram haramban hareze hashem hatayalin havdalah hayamim heads hebrew hechot helek hen hilchot hodah holiness holy home hotzaot hows ill important importantly inside intents interested interestingly internally involvement involving isur item jobs jump kadesho kasa katan kedushat keeping kesut kigon kishar kivot knis kod kranot lahalech lamed language lazy leading lezecher libot life longer maakhal mahashah making man mandates mashkeh matters mayhi meal meals meant meazot mechuvad megilar mehmetz melachot memelacha mention mentioned mepeneh mid middle midirabbanan midrabbana might mind mishnah mit mizonotav moments mooksay mori mornings muat mukzeh mutar myself natures navi nebim need nice nikeret nikiah nitparech notnin oned opens opportunity order others paid papa parcel parish partake patek perek piecing pinpointed place plays pleasures point preparing presentation presents profound prohibitive prophet provided purposed purposefully purposes put quantify quotes rabbanam rabbinic radish rambam rambans rav ravchiyah realities reality realize reciprocal recoup referring refers relation relationship request resh respect reward run running rushing saib salvechik salveitchik salvej sami sammy section separately set severity shabat sheba shel shemiksa shenei shenit shevah shivita shobtim short shouldnt show shumin shutting side similar sinah sirachat sometimes sounds spending spiritual start state stated staying strangely strength strips structured subjective subjectively suggested suggestion suit summer sustenance taam taanug takanat takes tehillim tell tenk thetza theyll theyre though tinin today travel try turn type uledaber uletalteil umenuyot use uses vdagim veen veiled vekarata vekavat velektosh veod vkarat vlikvot vrashay vref vyoshveh wants wear wearing wed weekday wheels wife wills without word words worship year yehuda yeshaaya yeshayah yidei yitro yom young zachoret zakhor",
+ "words": 2102,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

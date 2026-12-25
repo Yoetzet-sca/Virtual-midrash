@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2373760502",
+ "title": "Yevamot Daf 25",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 399,
+   "title": "Witnesses and Forcing a Divorce",
+   "about": "Mishnah, witnesses, divorce, children"
+  },
+  {
+   "at": 768,
+   "title": "Rebbi and Hakhamim on Suspicion",
+   "about": "peddler, shoes, canopy, Rebbi, Hakhamim"
+  },
+  {
+   "at": 1024,
+   "title": "Rumors in Town and Abaye's Measure",
+   "about": "kala de lo pasik, rumors, Abaye, day and a half"
+  },
+  {
+   "at": 1298,
+   "title": "Divorce Over a Neder or Bad Name",
+   "about": "remarrying, neder, hatarat nedarim, Mishnah"
+  },
+  {
+   "at": 2075,
+   "title": "A Get Brought From Overseas",
+   "about": "medinat hayam, shaliah, Befanai nikhtav ubefanai nikhtam"
+  },
+  {
+   "at": 2240,
+   "title": "Testifying That a Husband Was Killed",
+   "about": "testimony, death, marrying the widow, Rabbi Yehuda"
+  },
+  {
+   "at": 2905,
+   "title": "Ein Adam Mesim Asmo Rasha and Palginan Dibureh",
+   "about": "rasha, disqualification, Rava, Rav Yosef, palginan dibureh"
+  }
+ ],
+ "unsupported": [
+  "compels",
+  "debate",
+  "length",
+  "must",
+  "last",
+  "states",
+  "measure",
+  "adam",
+  "mesim",
+  "asmo"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the discussions on Yebamot Daf 25 regarding when Bet Din compels a husband to divorce his wife. He reviews the debate between Rebbi and the Hakhamim over suspicions without witnesses, the length of time an uninterrupted rumor must last, and why a man may not remarry a wife he divorced over a neder. The class also examines testimony on a get brought from overseas and a witness who states that he killed a husband.",
+ "subjects": [
+  "Mishnah on forcing a divorce",
+  "Rebbi and Hakhamim on suspicions without witnesses",
+  "Rumors in town and kala de lo pasik",
+  "Abaye on a rumor lasting a day and a half",
+  "Divorcing because of a neder and hatarat nedarim",
+  "Bringing a get from medinat hayam",
+  "The statement Befanai nikhtav ubefanai nikhtam",
+  "A witness who says he killed a husband",
+  "The rule of ein adam mesim asmo rasha",
+  "Palginan dibureh"
+ ],
+ "questions": [
+  "Under what conditions does Bet Din force a husband to divorce his wife?",
+  "How long must a rumor continue in a town before it is considered unbroken?",
+  "Why is a husband not allowed to remarry a wife he divorced over a neder?",
+  "Why must someone bringing a get from overseas declare Befanai nikhtav ubefanai nikhtam?",
+  "Can a man who testifies that he killed someone marry that person's widow?"
+ ],
+ "quality": "poor",
+ "terms": "mishnah thats hes marry divorce guy girl theres cant case dont relying rumor geth killed testimony therefore back means youre believe edim else even divorced first force husband shes stopped tell written allowed around didnt reason still true wife witness bed bring come day doesnt half himself overseas person proof should statement accept comes dead good israel long make rabbi shoes someone theyre whats bringing brought came chachamim chachayim challenge children disagree distinction divorces end gmana ill killer law left lines look made married mother part pasik raped rashi read remarried saying second seems somebody talking though time town valid whos without youll abaye ali allow amar amr another anybody anymore baratah beuda bossa bottom calling canopy caretaker couldnt count dirt dume eretz exactly explains facing fact fine finish floor gambler gemara give halacha handle hear hey interrupted ish isha learn learned mahmir marriage mata matter neder obviously order outside palginan peddler point problem psul question rab rav relative removed rule rumors shah shemra shoe shot similar sleeping small son specific specifically stop sugyal suspicion telling testify three together upalga upside use walking wasnt whole woman write years yisrael yoma yosef אבל אדם נים עצמו abba acher across aedim ago aint allah already amalera answered anytime approved asked assume baal bab bad banan baraytah bee bishnah boel boilerplate boy brings bukhachamim buttoning called care causes chachalim chachami challenging chameel chazar claiming clear coming compare context contradiction contradicts cook cuff darim daughter death delivery deoraita dersha diboreh dibureh died dies difference different dinner discounted eat eid eidut ejid eshet explained find fire five fooling forced full fully gave gazlan getting goes guys haam hachanami hachanim halakha halat hamekel hamunasheh happen happened happening haragativ haram hatarat haziri heard hell heres hold holding holds homosexuality hotziah house however husbands idea illicit important inference inside interesting interrupting join kala kanas karashi kashel kill kol kosher later lenient letting likely line lomar lopasi love loya lying makes man manasseh mark masachik may mekeel men meshach minute minutes mitah mor motives motsi nachman name nasher near never nevertheless neviat new nice nizarim opening orphan page pasat pasu peddlers people period perishit piece practice problems professionals prove qualifies quoting rabbis rashaq rashis rather ravah reishak relations relationships release releases rely remarket reputation return reuben ribbi roof running safe saw shaliyah sheim sheker sheyatsa shimon shouldnt side since sister skirt slept smoke sorry soul sound special spit split stairs starts stoop sure suspects suspicions suspicious take tama terabbanan testifying times tishan totally trump tumaha turn ulterior vdibrehem veim verse version vow wait walks wants went whatsoever whose within witnesses wont wording writing yakhzir yedubol yehuda yom youve yuda zinut אלא אצל ברים ואין ילו לשים נות קרוב שלא",
+ "words": 4825,
+ "language": "ar",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

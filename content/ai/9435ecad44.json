@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4ZaFJeP27TPtTJ4AtrUO3C",
+ "title": "Rabbi Ike Hanon | Pesahim 65a-65b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Rinsing the Azara Floor",
+   "about": "dirt floors tiles and shvut in the Bet HaMikdash"
+  },
+  {
+   "at": 102,
+   "title": "Scooping Blood from the Floor",
+   "about": "Rabbi Yehuda zirika and dam hatamsit on the floor"
+  },
+  {
+   "at": 493,
+   "title": "Bitul of Blood with Blood",
+   "about": "en dam mebatel dam and blood for kapara"
+  },
+  {
+   "at": 684,
+   "title": "Stopping the Drain in the Azara",
+   "about": "accumulating blood and praise for the Kohanim"
+  },
+  {
+   "at": 839,
+   "title": "Blood as a Hatita",
+   "about": "barefoot Kohanim wet liquids and dipping in mikveh"
+  },
+  {
+   "at": 1001,
+   "title": "Dirty Clothing and the Aboda",
+   "about": "fitted tunics midaw ki-midato and carrying wood"
+  }
+ ],
+ "unsupported": [
+  "debate",
+  "masekhet",
+  "proposal",
+  "stopped",
+  "gather",
+  "creates",
+  "stopping"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon discusses the debate in Masekhet Pesahim regarding Rabbi Yehuda's proposal to scoop blood from the floor of the Azara for zirika when blood from a korban was dropped. He explores whether dam hanefesh is batel in dam hatamsit and why the drain was stopped to let blood gather on the floor. He also examines whether walking in blood creates a hatita or makes the clothing of the Kohanim dirty during the aboda.",
+ "subjects": [
+  "Pesahim 65a-65b",
+  "Dam hanefesh and dam hatamsit",
+  "En dam mebatel dam",
+  "Zirika of blood from the Azara floor",
+  "Stopping the drain in the Azara",
+  "Praise of the Kohanim walking in blood",
+  "Hatita on feet and wet liquids",
+  "Midaw ki-midato and fitted tunics",
+  "Ben Ish Hai"
+ ],
+ "questions": [
+  "Can blood scooped from the Azara floor be used for zirika if a Kohen dropped a cup?",
+  "Does dam hatamsit make dam hanefesh batel according to Rabbi Yehuda?",
+  "Why was the drain stopped up so that blood gathered on the floor of the Azara?",
+  "Is wet blood on the floor considered a hatita between a Kohen's feet and the tiles?",
+  "How could Kohanim walk through blood without making their clothing dirty during the aboda?"
+ ],
+ "quality": "good",
+ "terms": "blood thats floor question theres dont theyre meaning liver make dhamma youre dama dirty hes tamsit water dam even hatita though whats doesnt point avodah back cant cup didnt different eat nefesh people saying word anyway feet mixed take talking tanya allowed around bringing karet liquid tamsi wet answer azara bottom daman dirt done dry first fitted limbs makes matter person potentially questions reb sakhar wasnt according already animal argues ask avoda barefoot better carrying clothing collect dried dropped eating evarim fell give guys holding issue kapara kohen line long look lose love machloket might mikveh mix need patil penetrate plug possible real scoop seeing sure tamsith tanakhama tons touch trying used walk walking wear werent wood work yehuda yesterday youll zirika zirizim able accumulated amad another anymore apply asked asur belt benefit beudah butcher butchers call called calls catch caught chachamim check chidush clothes collected collecting considers custom cut dip dipping discussing drain exactly extra fallen fire gemara gets gmarah goes good great gross halakha hamikdash hands hanefesh hang hearts help hole honey ink itll kashrut keli koanim korban kosher kwanim lachachamim last later lead leave leftover life lifeblood likely loose made majority making mechaper men michael midaw middle milk mizbeach mizbech number pants part pasuk patel platform platforms pour problem prohibition pull purposes put ramp raw realize referring regular rinsed salting sauce sell service shvut soaks solution somebody somebodys spill spills still stuff three tiles time use willing worried worry yerushalmi yudah zedekah aaron abodahi abudahi accidentally accumulate achieved actual adding aderech afterwards agree agrees aleph allah allow amen american amount answered answering answers applies area arent arm arms ashkans asking asks attacked avnit azra backup bad batel beautiful beazhara beit believe ben besides bet betul bihikaret bitual bitul blended bloody bnai boots bowl bring brings bulk burn burning calling caret carry case catching challenged chassid chatita chatzita checker checks chilev chopped chumran cliche clogged cold color come coming common concludes connected consider considered cook cooking court crisscross dairy damaneth damatamsik damha damna danny decided definition dibai dimension dimensional direct directly disgusting draws drop easier efe efez either else end ends enhance ephesh equal essence evadim every everybody everybodys everywhere exaggeration experience eyes face falls feeling fifth fighting figure figures filled finally finish follow foot footing forgot found fringe gamal gas gazera getting gmah gmanah gorda guess guy gvanah gwana haadon hakara hakhamim haktarat halacha hamim hand hard harder hashem hatanya heat hell hey hike hitch holacha hold holes home honor huda idea ilah incision increase infinite interesting internally isnt isur jerusalem kareh kfitzat khmana kill kiuhuna kiuna kohani koranim korbanot koyah lahen lakevesh lama learning least leaves ledivreichem left lehen letah letameh level lifelike lifted linen livers looking loop looping major meantime meat meaty medamar melika menhag merevet mevatel mevutal mid midato middvai mido midoabad midst mikdash mishnah mitzvah mivatil mixes mohal moist muse must name needed net new next nice nothing nshvut null offensive ooze oozes opposed options oraita organs original parts pasta paste pedic perfect pesulah picture pictures piece pile piled pisula place plans plechare pocels pools possibility praise previous prohibited protect protecting pukikin pyre quantity questioning quick quran quranim rabbi rare reason reasoning rebihudah rebudas rebuyudas reject rejects rely required rescue ribiudahomer rinsing risks roast roasted room rounds rushing sachar sacrificial sakhad salted samaqa saw scabs scooping second sense sent serum served services setat shechita shevach shiva shoes short shorter show simple since sixth skin slaughtering smelling sons sorry soul spaces specifically spilled spirts spleens sprinkling spurtes steak stick suit summer suor surprised suspenders sweeping tailoring tamseat tamseet tangential taref taste teamar technically tell thank theyll thick thought throw throwing tiled titania titled tomorrow tool topic torah totally towards trust tunic turn tzedakah tzot uda unanswered understanding untitled usable useful useless usually vatel veha velo vha video videos view visual visuals vital wait watch watched ways went weve whatever whether whole whose within women wore worth wouldnt wrong yahoo yahu yechaper yishchai yomud zahad zidikon zirikah",
+ "words": 3869,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

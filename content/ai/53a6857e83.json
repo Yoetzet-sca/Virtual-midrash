@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "joey-soffer:tag:soundcloud,2010:tracks/2373868520",
  "title": "Eruvin Daf 75",
@@ -8,83 +8,66 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Mishna: Inner and Outer Courtyards",
-   "about": "Mishna overview, rights of passage, Erub scenarios"
+   "title": "Mishna: Inner and Outer Hatser",
+   "about": "eruv between inner and outer hatser"
   },
   {
    "at": 354,
-   "title": "Gemara: Authorship of the Mishna",
-   "about": "Rabbi Dimi, Rabbi Yannai, Rabbi Akiva vs. Hakhamim"
-  },
-  {
-   "at": 829,
-   "title": "Resolving the Mishna: Daka Partition",
-   "about": "Adding a daka, regal ha-oser and regal ha-mutar"
+   "title": "Rav Dimi on Rabbi Akiva and Hakhamim",
+   "about": "regel hamutar bimkomo and regal ha'asur"
   },
   {
    "at": 1295,
-   "title": "Defining 'Makom Ehad' for Erub Placement",
-   "about": "Inner vs outer courtyard, Baraita support"
+   "title": "Placing the Eruv in Makom Ehad",
+   "about": "eruv placed in inner or outer hatser"
   },
   {
-   "at": 1537,
-   "title": "Locking the Door and Bittul Reshut",
-   "about": "Locking out outer residents, bittul reshut debate"
+   "at": 1640,
+   "title": "Bitul Reshut and Locking the Door",
+   "about": "arguments of Shemuel and Rabbi Yohanan"
   },
   {
    "at": 2059,
-   "title": "Number of Residents and Non-Jew Status",
-   "about": "Rav Ada bar Ahaba, three residents, non-Jew treated as multiple"
+   "title": "Number of Residents in a Hatser",
+   "about": "Rav Yosef, Shemuel, and non-Jewish residents"
   },
   {
    "at": 2386,
-   "title": "Row of Ten Houses and Bet Sha'ar",
-   "about": "Ten houses in a row, Shemuel and Rabbi Yohanan on bet sha'ar"
+   "title": "Ten Houses in a Row and Beit Sha'ah",
+   "about": "Shemuel and Rabbi Yohanan on beit sha'ah"
   },
   {
    "at": 2591,
-   "title": "Three Houses Between Two Courtyards",
-   "about": "Rav Nahman bar Rav Baruna, middle house connecting two courtyards"
+   "title": "Three Houses Between Two Hatserot",
+   "about": "placing the eruv in the middle house"
   }
  ],
  "unsupported": [
-  "erubim",
-  "laws",
-  "restrict",
-  "courtyard",
-  "erub",
-  "renounce",
-  "additional",
-  "scenarios",
-  "halakhic",
-  "status",
-  "courtyards",
-  "resolving",
-  "partition"
+  "ayin",
+  "debates",
+  "dispute"
  ],
- "claims": [
-  "Rabbi Soffer examines the Mishna and Gemara of Masekhet Erubim on daf 75, analyzing laws of carrying between an inner Hatser and an outer Hatser. (Rabbi Soffer is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Soffer examines the Mishna and Gemara of Masekhet Erubim on daf 75, analyzing laws of carrying between an inner Hatser and an outer Hatser. The discussion explores whether rights of passage restrict carrying in the outer courtyard when only one courtyard made an Erub, and whether an individual can renounce rights of use (bittul reshuth) to another courtyard. Additional scenarios include a row of ten connected houses opening into a courtyard, the halakhic status of a gatehouse (bet sha'ar), and a middle house connecting two courtyards.",
+ "claims": [],
+ "summary": "Rabbi Soffer analyzes the Mishna on Ayin He discussing people living in an inner hatser and an outer hatser. He examines debates between Rabbi Akiva and the Hakhamim when people place an eruv together or make separate ones. He also explains the dispute between Shemuel and Rabbi Yohanan regarding ten houses in a row and a beit sha'ah.",
  "subjects": [
-  "Mishna Erubim 75",
-  "Inner Hatser and Outer Hatser",
-  "Regel ha-muteret and regel ha-oseret",
-  "Bittul reshut between Hatserot",
-  "Ten houses opening into each other",
-  "Bet sha'ar status for an individual",
-  "Non-Jew (nokri) in a Hatser",
-  "Debate between Shemuel and Rabbi Yohanan",
-  "Placement of Erub in the Hatser"
+  "Inner hatser and outer hatser",
+  "Rabbi Akiva and Hakhamim",
+  "Regel hamutar bimkomo and regal ha'asur bimkomo",
+  "Makom ehad for an eruv",
+  "Locking the door to block entry",
+  "Bitul reshut between two places",
+  "Shemuel and Rabbi Yohanan",
+  "Ten houses in a row",
+  "Beit sha'ah for one resident or many"
  ],
  "questions": [
-  "How do rights of passage from an inner courtyard affect carrying in an outer courtyard when only one made an Erub?",
-  "Can a resident of an outer courtyard renounce his rights (bittul reshut) to the residents of an inner courtyard?",
-  "Does a non-Jew living alone in an inner courtyard have the legal status of multiple residents regarding courtyard Erub?",
-  "In a sequence of ten houses opening into one another, which houses must participate in the courtyard Erub?",
-  "What defines a bet sha'ar (gatehouse), and does a passageway used by only one person qualify as one?"
+  "What happens when an inner hatser makes an eruv but an outer hatser does not?",
+  "Can inner residents lock out someone from the outside who forgot to join the eruv?",
+  "How does Shemuel explain whether bitul reshut works between two places?",
+  "Which houses need to join the eruv when ten houses sit in a row?",
+  "Does a beit sha'ah need an eruv if it serves only one person?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "thats mishnah eruv outer theres inner guy hes join regal people tell therefore allowed opinion theyre inside make asur case dont carry made youre mutar need chachamim doesnt place even akiva rabbi didnt hatser means oser saying according number outside houses side since bmkoma house put reason whats cant challenge living should eru good hater lock passage amar guys osir ribi rita shemuel statement bin either hatir person rights three asura first forgot hanan hat oseh part reshut shaah thank use whos arguing atma bechad beit different ill iruv komar minute opinions problem rishut time true try yosef access already another chachamin far feel fine goy haser inference knows lives man matter mebater muteret nine question rebi shelo still sudden talk third version without agree akibah allowing alone bitur cases chachamims chater come comes coming course direction else everybody haasur heart internal komo listen machloket multiple point reger regular shalom shmuel themselves though vrashut wasnt able agrees ativa back beginning bimkoma bkomo bni byakiva chatzayim door echad ena hacer haoseret hatar hatseh hatsir holds irva isaac last learned locking lord making makom mevater min name neru osed oseret pass puts quoting rabbanan rav rebbe roof rule saw shouldnt start talking teach wait years yechidim yohanan amarav amish answer around ashur ask ata automatically bakiva based bible big bigger bitch btulah carrying chacer chidush chitona connected correct daka everyone fact fit fix format give god haseer hasera hatay hey hotbed jew jews keep live located look mevateu nobody ones opposed oster petach places quoted rabbim rabi regel resident rite rites room seen ser shot shtehen shud sit somebody sorry teaching told treat velo wanted weve word yet yisrael zula 10th abzu activa adah against ago ahad akiba allow allows amen amre ana anai answers anymore apparently arawan aru asked asma assumes asuro atmaah author avah away bamkomo banana baqiva bar baratah barayka baruch batel bay becomes befne bemkoma beneficial benefit bishneh bkoma block bothering byatibas bye call chachayim char chaser chaterots chatser chitonah clearly confuse criteria define detriment dimi doors dots dumb ehad eight elev eluf eluv enzeri eruf eruvan fair figure gemara gives gizera gma gmanah hamutar hamutere happen happens haregel haroshibim haserot hathair hatserot havent head hell high hiruv hotseh hurt hut ifne iluf inah infer issue knock laatma law lenient logic lozu machlok mahroka mekel middle miflag mitwereld mivatele muta mutab nah nahman nami necessary neruv next nibiya normal obviously order osef osiret parts penimi pinimi pointing prior ravdini rebiyah rebiyakiva regala rented rizat row seems set setup sheh shem ship shoot son stop supports take tama tani telling ten together top vim vis vizu walking wants whatever wrong yada yourself zeh zer zere zoh zuh zul zuru abatim abaye abhimi abim abraham abregel absolutely accessed address addressing adonai ahem ahlif aint akivahi akivas allah allahs alma along alv ama amatiya amin aminan amishnah amr amra amrita amurim amutaret anani anay anayi anayis anichim anna arachat area argue argues aroh aruh aruil asar asara ashi asking assumption asufas asurim atmaa ava azar azul babar babara bachitsona bakhir bakivar bameh banaay banais barabwa barah baraita baraitah baratada barayta batim bativaat bayit bcharhu beam beca bed bee bem bemaqom ben benihem beudah bia biafiqah biahana biakivah bianai biaqivas biatibah biharana bil bimkomo birth bitu biyohana bmkuma bnis born boss bother brag bud build bumkuma buy byakana called cancel cannot care chachami chachani chachanim challenging change chaserot chasset chastiyah chatzed chatzers chay chidu chisroi chiton chitson chizan chizon chizrona class commitment common conference considered considers continue country created dakai dakar dama daqah dasha daur day deal dear debarim decon deflect depends detrimental devreer differing diirva disagree disprove diyada diylo domain done doorway dveret edul edulv eina elena elub emma enshichim erev erof eros error erus eruvs eruvu etsona every exact exactly explain explained external eye fini finish fits fixed flesh follows forgetting forth front fudanf full gate gatehouse gatehouses gave gazera gazrinan gezerah ghakiva ghav glory goes grego gui haanan haansura haarev haasura haceros hachitzona hafer hafi haid hakamah hakamim hakhamim halaa half hambo hami hamutabim hapenit happened haqqa hareu hase haseya hasir hasirot hasser hatalepun haterah haterot hathir hathor hatsahir hatsayahs hatsehs hattah hatzah hatzar hatzayah hatzer hayusha himself hitsunah hold holding hot humor hurting ibn idea idol imayusha indian individual inhafif innermost insert insurance iqmara iron irub iruf irvach irvachitsrona isaacs isur joined joy kameen keshem ketanin khach khakhregeha khamin khli kid kill kitsona kiva kivaha kivar kodish koma kotel krabim kuh kula kuma kumaa kumah kumo land later lathdim lcha least leave lechate left lema leolam lereshut line lines loireh loirva long looked looks lopenimit los love lshtihem luck lusha maala mahaloket mahloket maimakomehad maish maishna makes manain manav mani margila marguila mark massechet mchachamim mechfara meet melechate messiah metatel mewethe mide mihsira milliseconds mimutar minkumah minutes missing mit mixed mla monah money month moor motevim mother move moved mukah mutadi mutam mutan mutarek mutat mutated muter mutereth mvatel mvateo nabi nachman nan nani natnu neachach necessarily nechachamim needs new night nihala nishun normally notenet nothing oamalim ochanan odd olav omrim openly opposite osera osha oshir osinah osiv osted osteret outermost page paid pat pen penimis penimit peoples period pieces pinimit placed possible powerful public qomah qualification quote rabim rafil ratio ravim ravin ravine ravini rbi reach reaction read ready reasons rebiyanayah rebunani recorded regeu regga rent representing requests require reshuts residents retract return review rgall route ruv sabar savar schmaff sefara sent separate seram seven seyfa shachach shad shah shakhach sheazta shekharah shel sheme shemur shemuta sheregel shilov shmurah shooter showed shower shtehan shukar shum shurabbim shwara sides sidich sif significant sish situation slash slave someone somewhere soon special specifically started starts stated stavar strange stuck summaries suor supporting sur sureh suspicious swara swaraan talked talmud tamvudo tanaim tanakamah tanakhama tanan tanayim tanya tavah tear technically telimit temporary teredif teret terev threw throw tibiakibara till tired tivu tlutah tnaal tnimit today tokertov tomorrow toys tried tsofest tub tugmara turning twice tzad tzai uli uman umayka umshem unwell urah used using usiret vah vdayuh vechitsrona veerev veloidev vishakach vnokri vocation voice vpenimit vshachach vzula walk went whoever whose wisdom wish work worked world yadah yahad yahid yalla yehuda yenala youll youve yubi yuhad zabiyah zahra zatanna zegel zelo zheh zlo",
  "words": 8291,
  "language": "en",

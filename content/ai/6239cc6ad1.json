@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:2d550b95-a233-41bf-a491-b5d6c16c2be3",
+ "title": "Ḥullin 12 - Most People Engaged in Slaughter Are Experts",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Supervision and the Expertise of Most Slaughterers",
+   "about": "watching slaughter, rov mesuyin, unknown slaughterer"
+  },
+  {
+   "at": 366,
+   "title": "Sending a Messenger for Slaughter or Teruma",
+   "about": "Rav Dimi, Rav Nachman, kor of salt, Teruma"
+  },
+  {
+   "at": 649,
+   "title": "Lost Animals Discovered Slaughtered",
+   "about": "Rabbi Yehuda, Rabbi Hanina, location of animal"
+  },
+  {
+   "at": 823,
+   "title": "Private Trash Heap and Public Dump",
+   "about": "Rav Nachman bar Yishak, trash heap, house"
+  },
+  {
+   "at": 1274,
+   "title": "Supervising Minors and Those Lacking Understanding",
+   "about": "Mishnah, supervision, lehat'hila, bedi'avad"
+  },
+  {
+   "at": 1387,
+   "title": "Intent in Slaughter and Rabbi Natan's Thrown Knife",
+   "about": "kavana, Rabbi Natan, Hakhamim, Oshaya"
+  }
+ ],
+ "unsupported": [
+  "necessary",
+  "sending",
+  "differs",
+  "status",
+  "discovered"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines Gemara Hullin daf 12, focusing on the rule that most people who engage in slaughter are experts and when supervision is necessary. He explores why sending a messenger to slaughter differs from sending a messenger to take Teruma, as well as the status of slaughtered animals discovered in a house or on a trash heap. He also addresses whether slaughter requires intent and analyzes the view of Rabbi Natan regarding a thrown knife.",
+ "subjects": [
+  "Hullin 12",
+  "Supervising a slaughter from beginning to end",
+  "The rule that most who slaughter are experts",
+  "Sending a messenger for slaughter and Teruma",
+  "Lost animals found slaughtered in a house or trash",
+  "Slaughter by a minor under supervision",
+  "Need for kavana during slaughter",
+  "Rabbi Natan and a knife thrown at a wall"
+ ],
+ "questions": [
+  "Why must a slaughterer be watched from beginning to end if most people who slaughter know the laws?",
+  "How does sending a messenger to slaughter an animal differ from sending one to separate Teruma?",
+  "What is the status of a lost animal discovered slaughtered in a home or in a trash heap?",
+  "Can slaughter performed by a minor be valid if another person supervises?",
+  "Does slaughter require intention, and what happens if a thrown knife accidentally slaughters an animal?"
+ ],
+ "quality": "good",
+ "terms": "shechita hes even thats house trash kosher dont someone people therefore case good rabbi agree agrees doesnt find animal everybody experts rebi put public assume hanina take garbage heap learned messenger permitted back fact person properly terumah theyre whoever beginning chicken engage majority means prohibited rav rule shaleach sure talking trust cannot didnt eat else end household knife left must salt shekita should slaughter tell watch according big done first happened intent mess nachman need presumption rather since tense tirumah wasnt yehuda abin amar answer atan avad cant expert goes home however intention lecha machloket mishnah opinion pipes rely saying slaughtered son supervision techila uda went whats whos action barayta bidi bother chachamim cholin compromise continuation cord cut cutting forth found fulfill future giving guy heard involve kavana kitchen lav law lenient long lost minor mumchimhen natan neck next owner pay proper propose require rob seems separated shema stranger supervised supervising tanaim taught themselves theres three threw throwing time wall wants whereas without wrong youre yudah able act anyone ask asked asks baraita bavli bidiavad came chamin chanina clause come comes competent controversy correctly deaf definitely difference either enough esa except explain finds follow galili gemir give goats halacha himself ill indication job joke knew knowledge knowledgeable later lecho lema limited listen local look machshir makes making marketplace may mentally meshechitato messed mesvion might nebi opinions oshayah past pausing pipe position poslin practice private question regarding scope second sense shaliyah side small taking talmud teaches tells thinks third throw true try trying used vhizchak wanted whatever whether words world worried wouldnt yosea abba abdu abiy added adonai against agreeable ahead allah allow along already always amad amaro amen amount animals another anyway anywhere appoint argue argued arguing argument around ashe asur attention author ava away backwards bad bainan bakotel barn baruch bayit behalf beraita bet beudah bichanina binatan biudah bnatan bounced bring carefully cases chalech chavrayah chazaka chazakah chidush child chinhen chitam commentary commenting commodity competence concluded continue continues contradiction couldnt daat daf dart dayav decides delah delayada demin deolam depends determined dimi dimiha direction disagreement discussing discussion dollars domain dump ebi echad ela elis english eroshayah esor essence established establishing eventually exactly exists explaining fine fits follows forgot forwards front gal gazes gemara gimbala grain group hachaname hal heaps hell heres hey huda hudah huge hundred ila inferred intending interested interpret interpreted interpreting involved itself kalacha kedarka kept kilkelu kilkilu knives knows korad lach lahen lakatane lavah lazy learn least lemah lenuasa lich limit line log looking looks maamrinan machmir machok man masachet matter meaning meanwhile mental mesvines metechila milcha misoyines mission misuin mitzvah momchimhen mosin motion move mutar nasi nebelah nebraita necessarily nechema needs nobody obvious obviously omeret onto order oshaya others paid pass pause personal pesach pile place please possibility press pressing pretty previous probably push raa raahu radical rava read reading realized rebina rei reinterpretation rejects rest rid room roosters rov ruin rules sages sakin sal salary saw seeing separate shachat shaliyach shchita shechitah shochatim shochet sign simanim site situation slit smelling soldiers someones soth sound sounds source stalling started stench still straight structuring subject supervisor table takes tan tana tanah tanahehi tanhi tanya target tataneh tcholin teach teaching tehillah tekula temporarily thousand tidumah timing tired today told took top totally trustworthy understand understanding unsupervised use uses valcha vamen vead veim vela vinitin vrosef vshakata wait walk weve whole willing wonders word yekalkelu yod yoseg young zarak zeira zot",
+ "words": 4206,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

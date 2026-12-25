@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2343936170",
+ "title": "Planting a Tree on Synagogue Grounds",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Planting Trees on Synagogue Grounds",
+   "about": "courtyard of a Bet Knesset, Parashat Shofetim"
+  },
+  {
+   "at": 64,
+   "title": "The Prohibition by the Mizbeah and in the Mikdash",
+   "about": "Rambam, Ra'avad, Rashi, Har HaBayit"
+  },
+  {
+   "at": 228,
+   "title": "Applying the Prohibition to a Bet Knesset",
+   "about": "Rabbi David Arama, Binyan Siyon, the Netziv, Maharsham"
+  },
+  {
+   "at": 384,
+   "title": "Tradition in Brisk and Maharam Schick",
+   "about": "Rabbi Joseph B. Soloveitchik, kedushat makom, intermingling"
+  },
+  {
+   "at": 491,
+   "title": "Existing Trees and Plants in Pots",
+   "about": "cutting down trees, potted plants, Rav Elyashiv"
+  },
+  {
+   "at": 590,
+   "title": "Hakham Ovadia Yosef and Practical Halakha",
+   "about": "Yabia Omer, planting hadassim, Sukkot"
+  }
+ ],
+ "unsupported": [
+  "starting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether one may plant a tree in the courtyard of a Bet Knesset, starting from the Torah prohibition against planting trees beside the Mizbeah in Parashat Shofetim. He discusses how the Rambam, Ra'avad, and Rashi explain that prohibition in the Bet HaMikdash and whether it extends to synagogues. He presents the views of later poskim, including Rabbi David Arama, the Netziv, Rabbi Joseph B. Soloveitchik (the Rav), Maharam Schick, and Hakham Ovadia Yosef.",
+ "subjects": [
+  "Planting trees by the Mizbeah",
+  "Parashat Shofetim",
+  "Courtyard of a Bet Knesset",
+  "The Rambam",
+  "Rashi on Har HaBayit",
+  "The Netziv",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Maharam Schick",
+  "Hakham Ovadia Yosef",
+  "Planting hadassim for Sukkot"
+ ],
+ "questions": [
+  "Can trees be planted in the courtyard of a Bet Knesset?",
+  "Where did the prohibition against planting trees apply in the Bet HaMikdash?",
+  "Does a synagogue have the same restrictions against planting trees as the Mishkan and the Mikdash?",
+  "Do trees already planted on synagogue grounds have to be cut down?",
+  "Why did Hakham Ovadia Yosef allow planting hadassim at a Bet Knesset?"
+ ],
+ "quality": "good",
+ "terms": "trees beit dont knesset place rabbi matter thats tree mikdash mishkan planting prohibition regards apply issue theres beyond even idolatrous outside result siman synagogue torah ago build comes ezrat fact germany harambam knessiot mizbeach plant questions sanctity specifically structure words wouldnt writes years yerushalayim youre against appropriate arama batei bet binyan certainly courtyard cut different end felt following forbade gabby greenery imagine important intermingling later mention opinions pasuk per perek places planted proximity rashi rav sense shouldnt synagogues talking theyre though vav yosef according already although always amen applied arise arose ashkenazic azara bateh beautiful brisk brooklyn building built cant chalak close closest correct course davar david devarim distinction doesnt envision expansive explains extend father fear find fine good grandfather great grew hadassim halakha hamikdash idolaters idolatry inside jersey kiddusha kineset kof kohanim large location maharam maintain matters mentioned meshiv midrash mindset money nashim nations need new next nonetheless opposed ora plants pose poskim pot prohibited question raavad rabbis respect rishimot salvechik seen sheikh side significantly simantet sites somehow speaking specific structures theyll time traditional vadya ways went whats yod youll zayn zion 19th abed abu achsadrot act adjacent affect age akiva aleph almost alternatively another applying arent arieh aruch asara ashkenazi ashkenazim ashkenazis aside atmosphere aura avada ayn baghdad baruch based batek bayit beginning believe berakot best better biblical bidavid bomb book bought breakfast bringing called century certain chacham cheap circumstance circumstances city clear clearly comfortable command commentary congregation congregations conjunction conscious consulted contemporary context contrast conversation couldnt courtyards cynic daf daunting day days dear dedicated didnt disagree discussed dissenting diyushu early eastern edlinger ege engagement entire equated essence essences etz eva exactly existed expand explained explicitly extends family fathers feels finish free furthermore general german glad god goes guessed gur habayit hacham hachamim hagahot hagrid haim hakadosh halachat halak hamiktash hang happen har harabayit haram haramvam harapayit harav havent hayim hazar hearing het honor however idea ill importantly including inclusion inspiration interestingly interpretation involvement isnt issues isur itself jacob joe joey katans katton kav keep kiddushat kinescent knowledge koch kol ktet laasot land least lightheadedness literal literature lithuania lithuanian lived livracha locations logs long maasih maharal maharsham makes makom man maseche meaning meant meat men merging middle mind misbeah mishaar mizbah mizbech mizveh model moment morning mornings moshe mountain myself nachat nesiot nikanor nisu nitziv noon notice notion oli omech ones opposite orachayim others parashat parents pentecost perak periphery permanent permit permitted pinpointing poschema posed poskima posseq pots practical principle problem problematic process psychology quoted quotes rabbinic rabbinically raise rare rather realized reason regard regardless representative resemble sacrifice saif salvechiks salvejik samechbet sanctified sanctuaries save saw sects seems several sfaradiv shailot sheilot shiore shittuf shofetim shohan short should sifrei simple smacks sometime somewhat source sources speak special spells spent stands stated still story strenuous stringent suggests sukkot surprises take taking talmud teet tefillah tells tetzai tetzayim thought threatening three today toshbot touch treat trouble true trust tuned tuning type types ultimately unclean understandably understanding understood upon urban used vaelach veasur violation vision voices vracha walk wasnt weighs window windows women wood wooden worship yabiya yashev yashif yodalit youthful zayin zichron zichrono",
+ "words": 2124,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

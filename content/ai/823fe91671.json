@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0isuV61zysCghUl8eVG8PR",
+ "title": "Hobot HaLebabot Episode 78",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 24,
+   "title": "Abstinence and Self-Control in Tanakh",
+   "about": "Hobot HaLebabot, Tanakh pesukim, self-control, overcoming desires"
+  },
+  {
+   "at": 60,
+   "title": "Challenges of the 21st Century",
+   "about": "desires vying for attention, difficulty of self-control today"
+  },
+  {
+   "at": 120,
+   "title": "A Letter to a Child on Listening and Acting",
+   "about": "hearing versus listening, internalizing, acting on truth"
+  },
+  {
+   "at": 180,
+   "title": "Enslavement to Desires",
+   "about": "ignorance, darkness, seeking rest while living in distress"
+  },
+  {
+   "at": 270,
+   "title": "Attaining Minuhat HaNefesh",
+   "about": "chasing luxury, exhaustion, being happy with what one has"
+  },
+  {
+   "at": 330,
+   "title": "Palaces, Coffins, and Leaving a Legacy",
+   "about": "collecting wealth that cannot be taken, building lasting legacies"
+  },
+  {
+   "at": 424,
+   "title": "Avoiding Extremes and Seeking the Middle Ground",
+   "about": "cutting off extremes, middle ground, engaging the world through Torah"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "text",
+  "advises",
+  "rather",
+  "live",
+  "endless",
+  "avoid",
+  "seek",
+  "enslavement",
+  "attaining",
+  "avoiding",
+  "seeking"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias reads from Hobot HaLebabot on self-control and abstinence from excessive worldly desires. He shares a letter quoted by the text that advises a child to hear, internalize, and act, rather than live enslaved to endless wants. He explains the need to avoid extremes, seek the middle ground, and live with minuhat hanefesh through Torah.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Abstinence and self-control",
+  "Hearing, thinking, and acting",
+  "Desires and luxury",
+  "Minuhat hanefesh",
+  "Building legacies rather than platforms",
+  "The middle ground",
+  "Engaging the world through Torah"
+ ],
+ "questions": [
+  "Why does chasing after luxury and desires leave people exhausted?",
+  "What difference does the author note between merely hearing words and truly listening to them?",
+  "How can a person achieve minuhat hanefesh according to Hobot HaLebabot?",
+  "What extremes should a person avoid when dealing with worldly pleasures?"
+ ],
+ "quality": "good",
+ "terms": "world beautiful constantly day desires need next people today control desire end should someone theyre always different difficult dont fashion find hes letter life line meaning myself overcome passed quotes self take abstinence abstinent become build cannot cant chasing continues cut days dignified else ends exhausted exponentially happy hear hope idea incredibly internalize level listen listening middle paragraph peace pesukim philosophy piece read saying several shouldnt show solace thank themselves theres train vhesitum vlo vyachshivu vyadu 21st able achieve act ago agree ahead alan alcohol allowed anachot attention baafelatam begin betray bkshu bottom break broken building buy careful century certain certainly challenge chapter chavot child children class coffins collect continue controls couple darkness developed die disappears discussing distress doesnt drowning drunk eat eighth either enemies engage engaging engrossed enjoy enslaved eternal everyone excess excesses excessive extremes exuded follows forgets future gather given gold gone gotten grabbing great greatness ground halevavot hamaavim harmony hearing hears heart honor humankind hundreds ignorance inclined indulgent inherited inside intellects leaving led legacies lens levy listens literature lives looking loved luxury maavim meaningful means michelle minucha minuchot minuhat mitzvot money months mulling nechbatim nefesh negative never ones outlining palaces platforms pleasures point present probably quoting remains reside rest satisfied shavim shpilah side silver speak speaking sponsored suffering sums tammuz tanakh tautam teach tell therefore thinking thought throughout time times tiskei torah towards types ubiminutzat understanding used vhem vnafu vyassu vyazinu vying vyomru walking wants whos wife women wonderful writes yazinu yazu years yishmoo youre zahav",
+ "words": 992,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

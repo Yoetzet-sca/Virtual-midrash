@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3QGMEpSuBFku8OZOTjcHff",
+ "title": "Hobot Halebabot Episode 74",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Defining Perishut",
+   "about": "Shaar HaPerishut, basic definition of abstinence and holding back"
+  },
+  {
+   "at": 49,
+   "title": "Two Levels of Perishut",
+   "about": "General abstinence, health, well-being, and self-control"
+  },
+  {
+   "at": 110,
+   "title": "Regulations of Kings and Doctors",
+   "about": "Societal rules for a functioning society and doctors' dietary guidance"
+  },
+  {
+   "at": 212,
+   "title": "Higher Level of Abstinence",
+   "about": "Torah and Misvot, elevating the soul, spiritual living"
+  },
+  {
+   "at": 265,
+   "title": "Tension Between Soul and Body",
+   "about": "Physical desires versus the neshama, intellect, need for perishut"
+  },
+  {
+   "at": 369,
+   "title": "Rules That Liberate",
+   "about": "Enslavement to desires versus freedom through self-regulation"
+  }
+ ],
+ "unsupported": [
+  "defining",
+  "societal",
+  "alongside",
+  "make",
+  "free",
+  "rather"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias begins the chapter on perishut (abstinence) in Hobot HaLebabot, defining it as self-control and the ability to hold back from desires. He examines the two levels of perishut, discussing general self-control for physical well-being and societal order alongside the higher level practiced through Torah and Misvot to elevate the neshama. He also considers the idea that rules make a person free rather than enslaved to personal desires.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Shaar HaPerishut",
+  "Perishut (abstinence)",
+  "Self-control and willpower",
+  "Two levels of perishut",
+  "Regulations of a king",
+  "Prescriptions of doctors",
+  "Body and neshama",
+  "Rules versus slavery to desires"
+ ],
+ "questions": [
+  "What is the basic definition of perishut according to Hobot HaLebabot?",
+  "What are the two levels of perishut discussed in the text?",
+  "Why do all people require general abstinence in daily life?",
+  "How does living a life of Torah and Misvot elevate self-control?",
+  "In what way can having rules make a person free instead of enslaved?"
+ ],
+ "quality": "good",
+ "terms": "abstinence cant certain wants day general life perishut pity control eat level living people self shut soul ability body desires elevate fact healthy live losing meaning rules thought torah whatever able assuming back basic chapter chavot create creates discusses example follows freedom gives goes himself hope idea liberating mankind mentally mitzvot needed neshama physically point promotes regulation required second shaara spiritual type vavot whenever willpower write writes activities adds afterwards agree ahead alan allows always another became become beginning benefits book call came chase class clear composition constant continues country definition demanding detail details difficult direction discuss discussed doctor drink earlier emotionally engages enjoyable enslaved eternal even everyone find first functioning gave good goof govern great hanagat harofim health hes higher hold holds honor however illustrate impeding important imposed incumbent intellect king labidim later layer layers leaning levels levy liberates man may meaningful means michelle mitigate mitigating months must myself navigation need nishamot normal nourish ones opportunity order person physical places pleasures population practiced preparing prescription pursue pursuits question realize regulate regulations reiterate rizvot ruling saying sense separation sets shoot should sick slavery society someone speaking specific spiritually sponsored statement tammuz tension teshii thank therefore theres though time today tone top transcends true understand understanding understands upon ways whomever wife word world youve",
+ "words": 844,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
