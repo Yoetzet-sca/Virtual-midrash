@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2YvLC7cDhp1fXJKQPikehu",
+ "title": "Rabbi Moshe Tobal – Perasha Vaethanan | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Halakhot of the Tenth of Ab",
+   "about": "Bet HaMikdash, Shulhan Arukh, eating bread"
+  },
+  {
+   "at": 105,
+   "title": "Haircuts, Showers, and Shabbat",
+   "about": "Mishna Berura, haircuts, music, meat"
+  },
+  {
+   "at": 271,
+   "title": "Purpose of the Fast",
+   "about": "gashmiyut, waking up, putting Judaism first"
+  },
+  {
+   "at": 395,
+   "title": "Moshe Rabbenu and the Cities of Miklat",
+   "about": "Rashi, cities not activated, love of mitzva"
+  },
+  {
+   "at": 584,
+   "title": "Musar and Nechama in Mishle",
+   "about": "Mishle, punishment, nechama, father and child"
+  }
+ ],
+ "unsupported": [
+  "practices",
+  "rama",
+  "separated",
+  "yehoshua",
+  "entered",
+  "land",
+  "receiving",
+  "halakhot",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal reviews the practices of the tenth of Ab according to the Shulhan Arukh, the Rama, and the Mishna Berura, including haircuts, showers, meat, and music. He explains the reason Moshe Rabbenu separated three cities of miklat in Perasha Vaethanan before Yehoshua entered the land. He concludes with a verse from Mishle about receiving musar from Hashem and receiving nechama like a child from a father.",
+ "subjects": [
+  "Perasha Vaethanan",
+  "Shabbat Nahamu",
+  "Tenth of Ab",
+  "Shulhan Arukh",
+  "Mishna Berura",
+  "Rama",
+  "Moshe Rabbenu",
+  "Cities of miklat",
+  "Mishle",
+  "Nechama"
+ ],
+ "questions": [
+  "What are the halakhot for haircuts, showers, and music on the tenth of Ab before Shabbat?",
+  "Why does Shabbat push away mourning on Friday afternoon?",
+  "What does Moshe Rabbenu do with the three cities of miklat in Perasha Vaethanan?",
+  "Why did Moshe Rabbenu separate those cities if they were not yet activated?",
+  "How does Mishle describe musar from Hashem?"
+ ],
+ "quality": "good",
+ "terms": "thats saying shabbat bread cities day hashem hes kavot whole life year activated enjoy first mitzvah moshe parasha rabbis side asur chatzot child eat last main make miksad part person put someone take whats give gives good kukulot maran morning night point priority punishment shouldnt shower teach tenth today usually werent yom always burnt bzat cant didnt diet different difficult disgusted fact father food gashmuth haircuts hamikdash hazal house judaism killed klishir least made mahmoud manage music must nechama next nights place punishments rabbeinu ram ready saw therefore theyre veetchanan wake weeks actions aden adin afterwards aiden already arden aremik around aruch asked avelut barans baruchah basar basara bat bav beats become beginning beit believe bet big brings cares chorban chosen chrime class come consolation correct custom doche docheh dont drink dying earlier eim else enemy enjoyed enjoyment erav esh etiquette even explained explaining fasted feet fell full getting great gulah haaim hachama hard hitsitu however ill important inside israel katabet kid kronaah lap laughs learn lecho lessons literally look looking love loved loves lowlife machmir machmirim makhel meaning means meat mekel meklat mentality meshna met mikol mishle mistake moshes musar mutah mutar myself nahamu nechumi need nunchet ones others paramount paranut pashut pasuk pasukah pool poschim poskin possessions posthum punished punishes punishing pushed question rabbi ramah ramaz rashi reshiza roast rochni rukhni run sabaoth samaran searching secondary shalosh shave shavoshai sheken shikiyat shlema shlo should show shulchan sif simran siri sorry spoke start state sunday taanit talking taste tastes tasting tavkun technically thank theyll though thought three thursday tilkatsot time tisha tol tonight took tov trying tshah tzadik vachal vavlet velachen vnesraf vsabevuch vyish vyom wanted watch water went work worse worth wouldnt wow writes wrote yavimosheh yavvil years yeshua yisham",
+ "words": 1454,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

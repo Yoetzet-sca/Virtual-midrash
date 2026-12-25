@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1TE9UHwgJWpOzTIRdAjIHq",
+ "title": "In Loving Memory of Bobby I. Dweck A'H | Mr. Sammy Saka \"We Learn Most From Experience\" Pirke Abot 3:12",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Hanina ben Dosa on Deeds and Wisdom",
+   "about": "Pirke Abot 3:12, deeds exceeding wisdom, study versus action"
+  },
+  {
+   "at": 94,
+   "title": "Torat Hayim and Lessons from Beresheet",
+   "about": "Torah as a book of life, 26 generations, Abraham Abinu's swift action"
+  },
+  {
+   "at": 189,
+   "title": "Applying Halakha to Everyday Life",
+   "about": "Studying business law, Masekhet Shabbat, transforming learning into action"
+  },
+  {
+   "at": 288,
+   "title": "Experience and the Community's Work Ethic",
+   "about": "Early generations, work ethic, Mr. Joe Batesh founding West Deal"
+  },
+  {
+   "at": 434,
+   "title": "Data Analytics and Modern Business",
+   "about": "New generation in college, data analytics, applying knowledge to real business"
+  },
+  {
+   "at": 493,
+   "title": "The Sports Analogy: Practicing on the Court",
+   "about": "Tennis lessons versus tournament play, coach Shlomo Weiss, active practice"
+  },
+  {
+   "at": 661,
+   "title": "Community Leadership and Dedication",
+   "about": "Bobby I. Dweck, Isaac and Eileen Dweck, teaching and community involvement"
+  }
+ ],
+ "unsupported": [
+  "dosa",
+  "drawing",
+  "emphasizes",
+  "must",
+  "highlights",
+  "turning",
+  "torat",
+  "applying",
+  "halakha",
+  "modern",
+  "analogy",
+  "practicing",
+  "dedication"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka examines the teaching of Rabbi Hanina ben Dosa in Pirke Abot that a person's wisdom endures only when their deeds exceed their wisdom. Drawing on stories from Beresheet, Torah study, business, and sports, he emphasizes that knowledge must be transformed into practical action and real-world experience. He highlights examples from community builders and families who exemplify turning lessons into community leadership and good deeds.",
+ "subjects": [
+  "Pirke Abot 3:12",
+  "Rabbi Hanina ben Dosa",
+  "Torah Hayim",
+  "Beresheet",
+  "Abraham Abinu",
+  "Masekhet Shabbat",
+  "Halakhot of Pesah and Sukkot",
+  "Work ethic in the Syrian Jewish community",
+  "Mr. Joe Batesh and West Deal"
+ ],
+ "questions": [
+  "Why does Pirke Abot say that wisdom only endures if a person's good deeds exceed their wisdom?",
+  "Why did Hashem give the Torah through stories and life experiences in Beresheet rather than strictly as a book of laws?",
+  "How does real-world experience and action prevent learned skills and Torah knowledge from being lost?",
+  "What role did practical experience and work ethic play in the success of earlier generations in the community?"
+ ],
+ "quality": "good",
+ "terms": "wisdom didnt good torah action endure knowledge learn life thank theyre person time whatever bring community experience laws learned lessons mishnah tennis took worked always data doubt families important talk years anyone book deeds exceeds generations high plays real school schools shabbat skill study take today analytics bereshit came confidence different doesnt dweck eventually far gives hillel ideas kids man people playing repeated role situations skills spends sports takes thats theres tournaments unbelievable whose work young actions age attained baseline bobby championships children college commend corners country counts court deal dont ethic example first helping homes idea impressed isaac key last met per price put saying schooling set shots show siyum sold son spend step students studying taking teaching tell times transforms utilized week werent wife won workforce world 12th 1900s 20s 30s 40s 50s 70s 8th abraham acquiring activity afford afternoon alem amazing amishnabh apple athletes available avinu bank batesh became become beg bendosa bitesh boys builder building built business businesses busy buyer champions charles class classes coach cohen competing concepts couldnt couple course dedicated earlier early eidweck eileen elliot enjoy enough entering enters era even ever everybody everyday exemplify exemplifying explain fair fall family find finding finish forgotten founder franco fridays gave generation gets give god grade graduates grandfather great guests haasav hair halachot haninah happens hashalom hayim hit hope ikar importance incredible individual individuals indoors invested item ive jamal jersey joe joining jojo kadmala keeping koshem land later leaders learning lending listens loan long look lord loving maazov made mahari massech matters means mechokmato med melubim memory men middle midrash million money month need new norman notice obama often parasha parashiyah part perkav pesach pesukim piddick piddock players preceded purchased rabbi ran reading recording remember sample samples sasson second sell seminar seminars shadow shiyot shlomo shore short smartest speaks spoke stayed stays stories story sukkot sure sutton synagogue talking teach theyll theyve third throughout titles todays toil told topics trans transformed transforming transmit tree tries types units use used utilize vakarat varsity vayarot veel verb wasnt weiss welcoming went west weve whats whether whole winning wonderful word written year yeshivas yitzchak youre zaka",
+ "words": 1617,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
