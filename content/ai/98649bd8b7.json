@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6aZvuiJvELTE3CdphBM6Cx",
+ "title": "Rabbi Joseph Dana – Berachot 23b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of the Beraita and Bet Shammai",
+   "about": "Beraita, tefillin in a bathroom, Bet Shammai, Bet Hillel"
+  },
+  {
+   "at": 187,
+   "title": "Uncovering Clothes for Men and Women",
+   "about": "bathroom, uncovering clothes, men and women"
+  },
+  {
+   "at": 601,
+   "title": "A Kal vaHomer That Has No Answer",
+   "about": "kal vaHomer, tefillin, Bet Hillel, temporary bathroom"
+  },
+  {
+   "at": 1040,
+   "title": "Permanent Bathroom and Temporary Bathroom",
+   "about": "permanent bathroom, temporary bathroom, Bet Hillel"
+  },
+  {
+   "at": 1155,
+   "title": "Splashes and Urinating",
+   "about": "splashes, sitting down, urinating, permanent bathroom"
+  },
+  {
+   "at": 1406,
+   "title": "The Reason Behind the Law",
+   "about": "ta'am, reasons, logic, kal vaHomer"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Dana reviews a Beraita on Berachot 23b about holding tefillin when walking into a bathroom. He explains Bet Shammai and Bet Hillel, how men and women uncover their clothes in the bathroom, and a kal vaHomer that has no answer. He also explains the Gemara about a permanent bathroom, a temporary bathroom, splashes, and the reasons behind the law.",
+ "subjects": [
+  "Berachot 23b",
+  "Holding tefillin in a bathroom",
+  "Bet Shammai and Bet Hillel",
+  "Permanent bathroom and temporary bathroom",
+  "Uncovering clothes for men and women",
+  "Kal vaHomer with no answer",
+  "Splashes in a bathroom",
+  "Reasons behind the law"
+ ],
+ "questions": [
+  "Is a person allowed to walk into a bathroom holding tefillin?",
+  "What are the opinions of Bet Shammai and Bet Hillel on tefillin in a bathroom?",
+  "How does the Gemara explain how men and women uncover clothes in a bathroom?",
+  "Why is a permanent bathroom permitted with tefillin while a temporary bathroom is prohibited?",
+  "What is the kal vaHomer that has no answer?",
+  "How do splashes explain the law about tefillin in a bathroom?"
+ ],
+ "quality": "good",
+ "terms": "bathroom thats answer line allowed talking theres sense make tefillin doesnt bet good walk dont prohibited youre allow gemara shammai whatever men number women correct kalba permanent reason saying next seems temporary urinate beth braithah chomet end back cant didnt give hand kalva last public therefore whats whole chomed goes hes never person regular sparks tell uncover allows even guy halel need problem question sheshat should side sorry thank theyre woman amarav brayta day hillel holding knocked love man opinion page road talk told used walking according alav another beit braitah brought case different exactly first homer kabua logic logical makes meant mentioned must nervousness people place rationale rava sitting splashes start still take trying uncovering vraita words anymore arai aray arrive backing bedroom behind besides body braita bright brita calva chomid clothes come commentaries conclusion context contradiction days dealing dirty either ever flushing following haki hakiseh hey hold indul isha isnt jedolim kalvachomer kalvah kav law lenient means middle mishnah normal permitted point previous problems prohibit quote quoted reasons seated shisha sides simply standard started stream takiseh tefi tefilli telling teshuva toilet typically urinal use versus went word wore work world yet zot abeditah adequate against air allowing alluding alright amara amarah amudet analyze asanti asks aspect asre assumption asur attempted backyard bahen barayka barayta baruch base based beautiful bechamite bed bert betel betelel bethel bigger bishah black bome bottom brachata bratat bye call cannot certain certainly chalda charlie chomer comes comfortable coming comment concluding continuation contradict corner cornfield correctly count course cover coverage crazy dav deal depths derava descriptive detail details direction disgrace double drips driving drop earlier else embarrassed empty ended energy enter etanti everythings expect explain falling felina fight find finished flaming flesh flipped focus follow forward friday gedolim general gets getting gimbal gimel giving glance gotta grandfather great guys haishah hakavua hakisei hakon halacha halap halels hamudet hands happens hashem hashtah hasnt heart hedge hell highway hoban home homin house hush ihaji ikanetsot impact info interpret interpretation ish israel jeff jeffrey joe kaba kalbah kalvach kalzah kashiach kavua keba kefeline key khomer kiseh knockout lady leaf learn lechapo lee left leka level lines literally long louder making marak masha may mayim metive mikom moment mysterious nervous nicely nitzot nothing nowadays obvious open outhouse oven overrules parenthesis parents park passed pay pepuline picking pilea places plus pointed pointing policy precise premise pretty private prohibitive prove punch pushed put quick rabbis real remove reverse review ridiculous robbers robe robert rope scenario schammai second seem sensitivity shalom shammah share sharet shavara sheken shouldnt shut siniut somebody someone sometimes somewhere spark splash splashed squatting stand starting steal stole stop story straight strict structure suit sujah sure svanah swoop taam taama tah talal tebilin teclin tefak tefillim tefinin teflin teflinian tells tephelim teshubah teshuvah themselves thought tiffany tiffini tifflin tiffy tifolim time times tiyuv together tol tomorrow torah travelers troubling try tunic tzot tzotzot underpinnings understand unquote urinating vamara vlo vote vtiyuftah walked wants wearing wed wide wifes wild womens works worried wouldnt yashdim yesterday yomala zone zote",
+ "words": 3943,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

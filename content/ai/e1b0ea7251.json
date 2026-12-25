@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:rl536r45r",
+ "title": "How Was Pharaoh’s Heart Hardened",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Rabbi Yitzchak Arama on Parashat Bo",
+   "about": "Hardening Paro's heart, divine intervention, Mofetim in Mitzrayim"
+  },
+  {
+   "at": 62,
+   "title": "Did Paro Fool Hashem?",
+   "about": "Makkah ending, prayer of Moshe, excuses and doubt"
+  },
+  {
+   "at": 160,
+   "title": "The Arbe and the Ruach",
+   "about": "Arbeh brought and taken by wind, Paro's doubt, seeing signs of Borei Olam"
+  }
+ ],
+ "unsupported": [
+  "coming",
+  "exhortation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani discusses Parashat Bo through the teaching of Rabbi Yitzchak Arama, examining how Hashem hardened the heart of Paro. He explains that each Makkah, such as the arbeh coming and going with the wind, left room for doubt so Paro could fool himself. The class concludes with an exhortation to wake up and see the signs Borei Olam provides.",
+ "subjects": [
+  "Parashat Bo",
+  "Rabbi Yitzchak Arama",
+  "Hardening of Paro's heart",
+  "Mofetim in Mitzrayim",
+  "The Arbe and the ruach",
+  "Doubt and human error",
+  "Signs from Borei Olam"
+ ],
+ "questions": [
+  "How did Hashem harden the heart of Paro according to Rabbi Yitzchak Arama?",
+  "Did Paro trick Hashem when he promised to let the people go if a Makkah ended?",
+  "How did the wind bringing and taking the arbeh lead Paro into doubt?",
+  "What lesson can be learned from Paro failing to see the signs of Borei Olam?"
+ ],
+ "quality": "good",
+ "terms": "paro hashem god heart people arama wind arbe came hardened jewish makkah moshe pesukim rabbi brought exactly happened human make mitzrayim parashat place stop wake wasnt yitzchak always beings beruach borei doubt every exact fine game harden hey involved look making manipulation message might motivation olam padao parol paros playing realize room ruach signs single theres time took trick tricked tzachak wonders aaron able afterwards aharon akedai analyzing another arbeh arbet argue beginning believing blibo brings call carried cause caused chak clear come confusion control describe detail didnt divine done drive ended error example excuse failure figured first fool fooling friends front gives halach hand happen hardening hazveshalom hello himself hmm however ignore immediately intervention involvement isnt jews learn learning leave leaving led left letting libo libon listen looking machbid made maseh matter may mephashim miracles moftim mofting nathan nature nechnas next nice notice onto opposite par parasha pasuk pato performed phenomenon pisukim plea please prayed process provide read real refusing relationship saying shabbat shalom sign siket specifically spirit spread stay stopped strong summary supposed sure taking tell telling themselves true tuned uberuach unbelievable velo vezeh wants week went whats whoa word youre zabulani",
+ "words": 776,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

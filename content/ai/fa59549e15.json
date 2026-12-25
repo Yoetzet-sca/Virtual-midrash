@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2yGpre0ap6mKuuSmq2VrIO",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 22 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Berakha of Shofarot and the Teruah",
+   "about": "Shofarot, Teruah, mercy, crying sound"
+  },
+  {
+   "at": 110,
+   "title": "Teruah in War and Musaf Tekiot",
+   "about": "calling for help in war, Hazara of Musaf, original Shofar blowing"
+  },
+  {
+   "at": 206,
+   "title": "Malkhuyot, Zikhronot, and Shofarot",
+   "about": "kingship of Hashem, Zekhut Abot, connection of the three berakhot"
+  },
+  {
+   "at": 265,
+   "title": "National Requests over Individual Requests",
+   "about": "galut, Am Yisrael, focusing beyond oneself on Rosh Hashanah"
+  },
+  {
+   "at": 431,
+   "title": "Small Additions in the Amidah",
+   "about": "Mi Khamokha, Ukhtob LeHayim, collective and personal requests"
+  }
+ ],
+ "unsupported": [
+  "represents",
+  "calling",
+  "main"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explains the Berakha of Shofarot and describes how the Teruah represents a crying sound calling on Hashem for help. He examines the connection between Malkhuyot, Zikhronot, and Shofarot in the Musaf Tefillah of Rosh Hashanah, noting that the main requests are national rather than personal. He also discusses how small additions into the Amidah include requests for the collective and individual.",
+ "subjects": [
+  "Berakha of Shofarot",
+  "Meaning of Teruah as a crying sound",
+  "Malkhuyot, Zikhronot, and Shofarot",
+  "Tekiat Shofar during Hazara of Musaf",
+  "National requests on Rosh Hashanah",
+  "Galut and anti-Semitism",
+  "Additions to the Amidah on Rosh Hashanah"
+ ],
+ "questions": [
+  "Why does the Berakha of Shofarot refer to hearing the Teruah with mercy?",
+  "How does the Teruah differ from the Tekiah sound?",
+  "How do Malkhuyot, Zikhronot, and Shofarot connect in the Musaf prayer?",
+  "What was the original practice for blowing the Shofar during Musaf?",
+  "Why do the main prayers of Rosh Hashanah focus on Am Yisrael rather than personal requests?"
+ ],
+ "quality": "good",
+ "terms": "hashem focus shofar asking help jewish king sound yisrael youre crying god hashanah need people rosh thats therefore voice amidah end individual kol myself remember request should tidua baruch days hazal israel last look nation noise pesukim prayers since specifically time tziruah understand world ability amo anti beracha berachah bigger blown book celebratory come cry day face focused good hayom hear important keep lchayim lives making means mention mentioned mercy mind mitzvah musaf name notice opposed order ourselves part pasuk place previous rather semitism shofarot situation small take taken talking teach three throughout tira today torah transcend universal upcoming year yom abide add added addition additions akhidat akul almost aspect aspects atay attach automatically ava avot barachot barakhot beautifully beauty become beezah beforehand begging berachamim berachot berakha berakhah berakhameim beritecha besides blast blow blowing bnei brings cant central chatzat collective coming commandments concepts connect connection connects couple create deal defining definitely details different discussion dont double else enemy especially essence essentially everybody exile explain expressing fact find first follows four galut give gods great greater hamikha hamu happen happening happy hatred hauchtov hazan hazar hazara health hearing helping high holiday idea ideal judaism judgment kingship kippur leads left level lie life looking malchuyot meaning melech might mika morning muadichim muka narcissistic national nationality needs next nice noises noted oneself original originally outside personal picture pictures please positive precedence pretty problems promising quote quoted rahamat rahamin reach realizing recognition recognizing references remembered remembers requests sake saved saying second seemingly selected self selves setting shemir shomea show shuah shumei significant simple singularity sitting sivachachim speaks state statements strong success successful surah talk teaches tefillah tefillot terrorism teruah teruahata theres theyre thought thoughts tikiai tikiat tiny tiraat together tovim try trying tshem ultimately vachamim valuable war wasnt whatever whats word worry write written yesudah yet yitzhak youll yourself zichronot zichut zuchel",
+ "words": 1159,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

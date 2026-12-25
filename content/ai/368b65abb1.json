@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7E5Z96nsu9XqLuvoKTZ6Cj",
+ "title": "Rabbi Joseph Dana – Berachot 23b | Weekday Gemara #370",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bet Shammai and Bet Hillel on Tefillin",
+   "about": "Tefillin bathroom Bet Shammai Bet Hillel"
+  },
+  {
+   "at": 93,
+   "title": "Baraita on Holding Tefillin and Sleeping",
+   "about": "Baraita sleeping holding items praying"
+  },
+  {
+   "at": 381,
+   "title": "Wearing Tefillin and Holding Them",
+   "about": "Rashi Rabbenu Yona wearing holding"
+  },
+  {
+   "at": 583,
+   "title": "Kavua and Arai Bathrooms",
+   "about": "permanent bathroom temporary arai kavua"
+  },
+  {
+   "at": 1006,
+   "title": "Things Allowed Here and Prohibited There",
+   "about": "Baraita line allowed prohibited"
+  },
+  {
+   "at": 1307,
+   "title": "Uncovering a Tefah or Two Tefahim",
+   "about": "tefah tefahim bathroom uncovering"
+  },
+  {
+   "at": 1510,
+   "title": "Gedolim, Ketanim, and Men and Women",
+   "about": "gedolim ketanim ish isha"
+  }
+ ],
+ "unsupported": [
+  "reflects",
+  "text",
+  "refers"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana examines Berakhot 23b, analyzing whether a Baraita about taking Tefillin into a bathroom reflects the view of Bet Shammai or Bet Hillel. The discussion looks at whether the text refers to wearing Tefillin or holding them in hand, as well as differences between a permanent bathroom and an arai. He also explores the Gemara's interpretation of a line about uncovering a tefah or two tefahim for men and women.",
+ "subjects": [
+  "Berakhot 23b",
+  "Tefillin in a bathroom",
+  "Bet Shammai and Bet Hillel",
+  "Holding Tefillin compared to wearing them",
+  "Sleeping while holding Tefillin",
+  "Kavua and arai bathrooms",
+  "Rashi and Rabbenu Yona",
+  "Uncovering a tefah or two tefahim",
+  "Gedolim and ketanim"
+ ],
+ "questions": [
+  "Can a person take Tefillin into a bathroom in hand or while wearing them?",
+  "Does the Baraita about not taking Tefillin into a bathroom follow Bet Shammai or Bet Hillel?",
+  "Why does the Baraita mention sleeping or holding bread and coins with Tefillin?",
+  "What does the Gemara mean by things allowed in one place but prohibited in another regarding a tefah?",
+  "How does the Gemara explain differences between men and women regarding uncovering in a bathroom?"
+ ],
+ "quality": "good",
+ "terms": "bathroom talking youre thats allowed line tefillin dont front number back gemara opinion good reveal holding saying wearing hands theyre walk answer hold cant hes question doesnt hand love prohibited beit bet cannot make mentioned next read shammai tells theres behind different must sleep tell correct permanent pray problem reason remember sense talk told urinating according bhen bright easy helel last matter need point second sorry tefach temporary therefore vlo woman yashtim yet allows amar aray fit hear may maya mention opposite page person rabbis sides still understand whole words allow alright arai bchamai beth bethel better blah body charlie complicated context continuation didnt difficult even first following goes hillel ill kan ketanim lean leave makes means mishnah nothing part premise put reading seemingly side sure taking urinate walking whatever whats worried airport alluding another art ashi ask asking asleep bad bath bechelel bedroom bench betelelel bharata braithah brayta braytah break bring bringing cases change come commenting contradiction difficulty drop earlier everythings exactly field guy habet halel hasho head heart homin important ish isnt kalbach kavua maot map matthew morning morris nervous never night nobody obviously open outside pass people practice quickly quote rabbi rashi rashid rava regular relevant scroll shama shammayim shirt someone somewhere start take taught tefachim tefah teflin thank tiffy time trying use vetelel ways wear weird went wrap yashtin yonah zonar abanan abba abednego able abshashat acharav active actual afford allowing allude already amal answers arm arms asalti assuming atzmo away baak bag balide band baraitah barayta batah become becomes beginning best betaki betalah betelel bethelel bethels betispehra betshamaihi betshamais betta big biish biisha bits bnayta boy brachah braitha braithel bread breitah brita britaille britain brought call calm camping capacity certain chamayhi charles check cheta chetat chomer coins college coming confused course cow crazy dachu day days deal decode delokun deshaamai devarim difference dirty discussion dismiss dohek dropped dropping dvarim ela eloy else engaging england explain explains explanation eyes fact fall fanav fits flight flow focus followed food fourth full game gas gedolim gemaras gemma gets gidolin gilsa girl god gotta guests gun guys hahi halacha halakha halakhot hamat hamatnita happens happy harari hassan hate hawakah hayim help heres hichil high hill hiltach hit holds holy huk hush husha ida idea imagine included inside interpret interpreting ishah issue items itself jason jeffrey jeffreys kabua kabuwa kalva kashiach kavoah keeping kefa kept keshe ketari keva kid kirkidine knife lawyer layover lecha lechakhan lgedolim life lift lifting lines linyan list listening lketanim look mahen mahloket man masnita mayim mayu mentioning middle milo mind miss missing mle moment moments name nap nitade non obstacle operating opinions passing peffy pipilim place please pointing porch possible possibly previously private probably prohibits prove public purpose quoted rabbanan rabbeinu rashids rather rationale rav ready reveals road robe sashimah saw searai seems seen sefach sefillin sent settle shamaite shamayim shammais sheasadi sheep shemuel shes shesha shinat short shot show shul sight simple since sit sitting sleeping sleeps slice small snooze sometimes soon stay stippo stop subject super support table tactic tala talked tanu tanur tanya tap tefak tefakim tefidu tefilin telling tepha tephah tephilim tepilin terms tesh though throwing tiffany tired toes top tosafon tosafots train tray tried tubby uncovering undoes undoing unless urine utfahayin vacharab vahenmayir vethelel vila vle vraita vtanab vtanya wait wanted wide word work wouldnt wow writer yesterday yorah youve",
+ "words": 4475,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

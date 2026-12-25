@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:64mRhP5k7r5chqXvoVGQZy",
+ "title": "Daily Mishna #79: Peah 4:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Open Competition for Peah",
+   "about": "aniim competing fairly without owner favoritism"
+  },
+  {
+   "at": 48,
+   "title": "Throwing Peah onto Remaining Crops",
+   "about": "invalid kinyan and kenas of losing collected peah"
+  },
+  {
+   "at": 97,
+   "title": "Covering Peah with a Talet",
+   "about": "jumping on produce or covering it to acquire it"
+  },
+  {
+   "at": 152,
+   "title": "Rules Applied to Leket and Shikhah",
+   "about": "extending acquisition laws to leket and forgotten sheaves"
+  }
+ ],
+ "unsupported": [
+  "rules",
+  "preventing",
+  "unfair",
+  "among",
+  "improper",
+  "harvested",
+  "produce",
+  "garment",
+  "unharvested",
+  "crops",
+  "imposed",
+  "principles",
+  "apply",
+  "equally",
+  "agricultural",
+  "gifts",
+  "remaining",
+  "applied"
+ ],
+ "claims": [],
+ "summary": "This class explains Mishna Peah 4:3 regarding the rules of acquiring Peah and preventing unfair competition among the poor. It discusses improper methods of acquisition, such as throwing harvested produce or spreading a garment over unharvested crops, and the penalties imposed for doing so. The class also addresses how these principles apply equally to the agricultural gifts of Leket and Shikhah.",
+ "subjects": [
+  "Mishna Peah 4:3",
+  "Competition among the Aniim",
+  "Invalid methods of kinyan for Peah",
+  "Imposing a kenas for blocking other poor people",
+  "Spreading a talet over unharvested produce",
+  "Laws of Leket",
+  "Laws of Shikhah"
+ ],
+ "questions": [
+  "How are the poor meant to compete for Peah in an owner's field?",
+  "What happens if a poor person throws already-collected Peah onto unharvested crops to claim them?",
+  "Can a poor person acquire Peah by falling on it or spreading a talet over it?",
+  "Do the rules against improper acquisition also apply to Leket and Shikhah?"
+ ],
+ "quality": "good",
+ "terms": "acquire peah pea poor somebody take away make people person wheat allowed already cant field ground mishnah sheaves theres ability attempt baklum cannot else favorites first hes kenyan leave leaves leket maavirin manner paah situation stalks talet thats throw throws took trying valid vyichem wants acquisition allow amongst anayim aniim another anybody back beginning beleket beomer bring bundles case choose collect collecting collection comes compete competition connected difficult discussed divide dont easier elses even exists fall fell fine gets give grab hand hands hashaar hemino himself however jumped keep kinyan knas laws learned legally loaleha masachet methods miksat nafal natal onto open ota otahemeno owned owner pah pahah penalty persons piah picking place property quicker rather reach sheafs sheicha sheikha sickle spread standing still stop stronger sure takes thank therefore theyd threw throwing total transaction tried unusual use uzraka vie weaker whats whos",
+ "words": 620,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

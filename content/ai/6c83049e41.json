@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:22iffadmp",
+ "title": "שבת מלכתא · פרק ו -2",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Matan Torah and Ke'ish Ehad Belev Ehad",
+   "about": "Matan Torah, one person with one heart, peace"
+  },
+  {
+   "at": 48,
+   "title": "A New Nation After Yesi'at Misrayim",
+   "about": "Am Hanibra Mehadash, Hashem as king, malchut"
+  },
+  {
+   "at": 95,
+   "title": "Hashem as the Heart of the Nation",
+   "about": "one mind, Kelal Yisrael, Shekhina, heart powering life"
+  },
+  {
+   "at": 195,
+   "title": "The Example of Reuven and His Hand",
+   "about": "Reuven, hand as part of the body, Hashem binding B'nai Yisrael"
+  },
+  {
+   "at": 244,
+   "title": "Shabbat and Bringing Shalom",
+   "about": "Shabbat, bringing everything together, creating shalom"
+  }
+ ],
+ "unsupported": [
+  "ehad",
+  "example"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi speaks about B'nai Yisrael at Matan Torah being ke'ish ehad belev ehad, like one person with one heart and one mind. He explains how Hashem is the heart of Kelal Yisrael that brings shalom and makes the nation into one unit. He also explains how Shabbat brings everything together to make shalom.",
+ "subjects": [
+  "Matan Torah",
+  "Ke'ish ehad belev ehad",
+  "Yesi'at Misrayim",
+  "Am Hanibra Mehadash",
+  "Malkhut of Hashem",
+  "Shekhina",
+  "Hashem as the heart of Kelal Yisrael",
+  "Shabbat and shalom"
+ ],
+ "questions": [
+  "In what way were B'nai Yisrael ke'ish ehad belev ehad at Matan Torah?",
+  "What made the Jewish people into an Am Hanibra Mehadash after Yesi'at Misrayim?",
+  "Why does the rabbi refer to Hashem as the heart of Kelal Yisrael?",
+  "How does Shabbat bring everything together to make shalom?"
+ ],
+ "quality": "good",
+ "terms": "hashem heart together nation mind shalom lev bnai jewish part people person shabbat thats theres torah chad hand left made matan arm body come concept echad fact god hes israel life living makes powering speak yisrael allow became become becomes brought completely different egypt find foot hashems hit hurt ish keish longer make new rabbi separated share source therefore wouldnt ישראל accepted among army bachdut battery belav beshalom binded binds brings broke came chazal class comes considered context continue created creates day dead didnt entire event every exactly explains flesh follow fool friend friends gemura general gives good guy han happened held hid however imagine judge kalal keep king liban lives look malchut mechadash middle minds mitzrayim morning move nivra obviously peaceful piece powers pumps referring reign reuvem reuven reuvena sefer shekhinah someone starting subservient sultana tell tells themselves time told uben ubin unit urban velevechad wed welcome without wonderful world yehudim yetziat youre",
+ "words": 811,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

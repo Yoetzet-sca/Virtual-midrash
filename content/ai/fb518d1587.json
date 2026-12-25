@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3rSjX15gSX6pXxlIyziacj",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 25 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Fasting in Closeness vs Fasting in Mourning",
+   "about": "Som Gedalya, destruction of Bet HaMikdash, Rabbi Akiba in Yoma"
+  },
+  {
+   "at": 116,
+   "title": "Yom Kippur as a Spiritual Celebration",
+   "about": "Moshe Rabbenu, angels, Kohen Gadol, guaranteed forgiveness"
+  },
+  {
+   "at": 233,
+   "title": "Alphabetic Formats in the Prayers",
+   "about": "Aleph Bet, backwards order, At-Bash, attributes of mercy"
+  },
+  {
+   "at": 287,
+   "title": "Leaders Who Stood in the Breach",
+   "about": "Het Ha'egel, Moshe Rabbenu, prayer, loss of advocates"
+  },
+  {
+   "at": 456,
+   "title": "Turning Directly to Hashem",
+   "about": "Humility, praying without intercessors, asking for forgiveness"
+  }
+ ],
+ "unsupported": [
+  "innermost",
+  "sanctuary",
+  "stood",
+  "showing",
+  "must",
+  "alphabetic"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton contrasts the fast of Yom Kippur with fast days that mourn the destruction of the Bet HaMikdash. He explains that fasting on Yom Kippur comes from closeness to Hashem, comparing it to Moshe Rabbenu on the mountain and the Kohen Gadol entering the innermost sanctuary. He also explains a prayer about the loss of great leaders who stood in the breach, showing why the people must now turn directly to Hashem in prayer.",
+ "subjects": [
+  "Yom Kippur fasting vs mourning the Bet HaMikdash",
+  "Rabbi Akiba in Masekhet Yoma",
+  "Kohen Gadol in the Kodesh Kodashim",
+  "Moshe Rabbenu on the mountain",
+  "Het Ha'egel",
+  "Prayers arranged in Aleph Bet and At-Bash",
+  "Intercession of leaders standing in the breach",
+  "Direct prayer and repentance"
+ ],
+ "questions": [
+  "Why is the fast of Yom Kippur fundamentally different from fasts that mourn the Bet HaMikdash?",
+  "Why does Rabbi Akiba say that the Jewish people are fortunate on Yom Kippur?",
+  "How does the experience of Moshe Rabbenu on the mountain explain why people do not eat on Yom Kippur?",
+  "What is the message of the prayer describing the loss of great leaders who defended the people?"
+ ],
+ "quality": "good",
+ "terms": "god kippur people therefore day theres hashem breach coming front thats yom youre letter poem sins aleph answer beit days destruction didnt five format hamikdash lost make need pray presence properly return stand time wall written actions already anger ashrechem assume bav begin break celebration come cry dependent different distant even fast fasting fasts fest find first forgive fortunate four gadol good great guaranteed jewish kodesh kohen last left longer morning moshe never paragraphs part powerful prayers prohibitions purifying rabbeinu saying second sense spiritual state theyre tishaa torah upon used worthy able admit afezu akin akordash aliyah allow alternately angels anu anyone appease appeasing ask asking atem atone attributes avadu avedu avinu aydin backwards baqiva bash basic beauty beg begging beginning behalf behind bow bshaashaya bshalom bulsalam calf calm cant cause celebrate classic close closer comes commemorate commemoration complete conflate continue contrasting corners daliah decrees definitely diametrically directly done dont drink drinking due eab eating elixir eloheinu else embarrassed empty end ensure enter entering especially essentially every evidenced evil exact example existence fact faith father feel fence fill filling fix follows forgiveness forth gan gim globe gods golden haagel halt handed happiness happy hashems heads help high himself historical hit holiday however human humbled humility idea ifneen important indeed independent instead intercede ironic itself kamar kamim kippurd known kulah leaders leohava limonohot loss low lucky lyisrael malachim manifests meaning medicinal menu mercy metaharim metaheletchem might miraod mishrayon monday moshatiti mountain mountains mourn mourning mutzi naisfu nature nephor night nights nowhere oftentimes opposed opposite order pachateenu paragraph paris passed pastures point positivity protection punished purify realize recite referring reminiscent repel request requests respond response sad saddened samgit sara save searched selicha send shamaim shavayam sheba sheimuna shin similar someone son sorrows statement suggest sumgid taasim tab taking talk talked tammanu teaches teshuvah testifies thank third thursday tifilot times tishab tomorrow tov trouble true try turn umidot upcoming veluhia went whatsoever whereas willing without words wutena year yisrael yud yuma yutzay",
+ "words": 1149,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

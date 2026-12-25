@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5bk3MQryuBEnzhLIFiRCrD",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 24 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Yehuda HaLevi's High Holiday Poetry",
+   "about": "Rabbi Yehuda HaLevi's background in Spain and why his piyutim resonated so deeply."
+  },
+  {
+   "at": 87,
+   "title": "Structure and Acrostic of Ya Shema Evyonecha",
+   "about": "Acrostic spelling Yehuda, meter of six syllables, and rhyming patterns directed to Hashem."
+  },
+  {
+   "at": 158,
+   "title": "Calling Out as Poor People and Children",
+   "about": "The chorus and opening stanza pleading with Hashem as a father listening to His children."
+  },
+  {
+   "at": 212,
+   "title": "Crying from the Depths of Persecution",
+   "about": "Calling from the depths and historical persecution under Muslim radicals in Spain."
+  },
+  {
+   "at": 259,
+   "title": "Praying for Forgiveness and Teshuva",
+   "about": "Asking Hashem to erase sins for His own sake, invoking Moshe Rabbenu's prayer style."
+  },
+  {
+   "at": 354,
+   "title": "The Scattered Flock and the Promise of Selihah",
+   "about": "References to Yehezkel's faithful shepherd, crying tears, and receiving forgiveness on Kippur."
+  }
+ ],
+ "unsupported": [
+  "famous",
+  "rhythmic",
+  "structure",
+  "acrostic",
+  "design",
+  "verses",
+  "deep",
+  "highlights",
+  "central",
+  "seeking",
+  "poetry",
+  "flock",
+  "promise"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explores the famous Kippur poem Ya Shema Evyonecha, composed by Rabbi Yehuda HaLevi in 11th-century Spain. He analyzes its rhythmic structure, acrostic design, and use of verses from Tanakh to express deep religious emotion. The class highlights the central themes of the poem, including crying out from Galut, seeking divine forgiveness, and turning to Hashem as both children and scattered sheep.",
+ "subjects": [
+  "Rabbi Yehuda HaLevi",
+  "Ya Shema Evyonecha",
+  "Kippur prayers",
+  "Piyutim in Sephardic communities",
+  "Persecution in 11th-century Spain",
+  "Tanakh references in liturgical poetry",
+  "Teshuva on Kippur",
+  "Moshe Rabbenu's prayers for forgiveness",
+  "Prophecies in Yehezkel of the faithful shepherd",
+  "Scattered sheep in Galut"
+ ],
+ "questions": [
+  "Why did the poems of Rabbi Yehuda HaLevi become so beloved in Sephardic communities?",
+  "How is the poem Ya Shema Evyonecha poetically structured?",
+  "What historical circumstances in Spain influenced the imagery in Rabbi Yehuda HaLevi's poetry?",
+  "How does the poem use imagery from Yehezkel to describe the Jewish people in Galut?",
+  "How does Ya Shema Evyonecha depict the relationship between the Jewish people and Hashem on Kippur?"
+ ],
+ "quality": "good",
+ "terms": "hashem people theyre stanza poem jewish crying dont six syllables youre emotions father hes kippur poems scattered throughout ability coming different end evil halevi high listen make sheep spain starts thats therefore time today yehuda yourself 11th always answer became beloved calling capture care century children chorus constantly continues david day deeds depths empty erase every feeling first forgive four give good handed help hey holidays last living meant need number obviously panecha parts poet poor prayers puyotin rabbi return saliha saying shema shepherd statement sure take tanah tell trying words able abunam adiunecha adonam akim almohads amhalim appoint around ask avino bab back beautiful become becomes begins behuda besieged birudah book budalevi called clearly communities complete complicated composing contains continuing couple dal descendant describe desire dimapenahim ears easily else enable endings ends essentially even everywhere evyonecha experience express face faithful feel find finish focus forgiveness fourth front future galut gather gift gives globe grace hailing hand happen hashanah havutam hayom heart hearts hebrew helped helpless herd heres hide holiday huvam idea ideas important inform invested itself jews keep knew knowledge language later lecha letter letters levi libam listening lives long lord lost luayi lvanecha mahayay mahayayom means mentioned mimamakim morning moshe muslim name nation neely neeman next nice normally nothing open opening pace part path persecute persecuted persecution pesukim place playing please popular possessive pray praying prepare prepared punish putting radicals reasons reciting referenced references refers religious requesting rosh rubez ruler select sephardic sin somebody song spanish speak specifically spell stairs stance standing start starting statements still straight syllable tachin tanakh tears tefillah teshuvah themselves third thousand three tishaih together told total towards trouble troubles turning tvasalim understandable understood united uses using ways whats whos within won working yaam yahashkel yashem years yema yonecha yud",
+ "words": 1030,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

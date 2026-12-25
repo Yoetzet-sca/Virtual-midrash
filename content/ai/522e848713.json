@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:udnh59kdr",
  "title": "VID-20261116-WA0011",
@@ -8,53 +8,52 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Introduction to Kibbud Ab Va'Em",
-   "about": "Kibbud Ab Va'Em and the three partners in a person"
+   "title": "Halakhot of Kibbud Ab Ba'em",
+   "about": "Ten Commandments, partners in a person"
   },
   {
    "at": 47,
-   "title": "Gratitude and Hakarat HaTob to Parents",
-   "about": "showing Hakarat HaTob and taking care of parents"
+   "title": "Gratitude to Parents",
+   "about": "showing gratitude, kindness, raising children"
   },
   {
    "at": 94,
-   "title": "Hashem as Partner and Future Halakhot",
-   "about": "Hashem's partnership and preview of upcoming halakhot"
+   "title": "Recognizing the Role of Parents",
+   "about": "gratitude, parents' role, partners"
+  },
+  {
+   "at": 140,
+   "title": "Reward of Arikhut Yamim",
+   "about": "long life, berakha"
   }
  ],
  "unsupported": [
-  "introduces",
-  "vaem",
-  "emphasizing",
-  "fundamental",
-  "duty",
-  "hatob",
-  "dedication",
-  "hashem",
-  "creation",
-  "directly",
-  "tied",
-  "previews",
-  "upcoming",
-  "lessons",
-  "specific",
+  "speaks",
+  "baem",
+  "obligation",
+  "children",
+  "must",
+  "mentions",
+  "promise",
   "fulfilling",
-  "future"
+  "recognizing",
+  "role",
+  "arikhut"
  ],
  "claims": [],
- "summary": "Rabbi Bassoul introduces the topic of Kibbud Ab Va'Em, emphasizing the fundamental duty of showing Hakarat HaTob to one's parents for their care and dedication. He explains that parents and Hashem are partners in a person's creation, meaning that honoring one's parents is directly tied to honoring Hashem. Rabbi Bassoul previews that upcoming lessons will explore the specific practical halakhot of fulfilling this misva.",
+ "summary": "Rabbi Bassoul speaks about Kibbud Ab Ba'em and the obligation to honor parents as one of the Ten Commandments. He explains how children must show gratitude to parents for raising them and doing kindness for them. He also mentions the Torah promise of a long life and berakha for fulfilling this commandment.",
  "subjects": [
-  "Kibbud Ab Va'Em",
-  "Hakarat HaTob",
-  "Three partners in man",
-  "Honoring parents",
-  "Honoring Hashem",
-  "Halakhot of Kibbud Ab Va'Em"
+  "Kibbud Ab Ba'em",
+  "Ten Commandments",
+  "Three partners in a person",
+  "Gratitude to parents",
+  "Long life as reward",
+  "Arikhut yamim"
  ],
  "questions": [
-  "Why does a person have a duty to show Hakarat HaTob to their parents?",
-  "Who are the partners involved in the creation of a human being?",
-  "How is honoring one's parents connected to honoring Hashem?"
+  "Why must a person show gratitude to parents?",
+  "Who are the three partners in making a person?",
+  "What reward does the Torah promise for honoring parents?"
  ],
  "quality": "poor",
  "terms": "person parents people gratitude care doesnt give should show vote discuss halakhot honoring hurt life mezbah name next part reward showing three torah word aba abiv alikhut amen apply avaim bareh birakha body bow buddha buddhas came christ commandments day didnt eem eternal except fact favor first good hakaratatov helechot hem honor humans iman important jesus kbh kibbut kibbutu kibuda kindness long lord make making man may means mezvahat mind nuh olam partner partners physical possible purpose put raising robotei seferah shame shes shouldnt sibad sleep sure take taking ten thats therefore theres theyre time tongue took tovar vahem vem week world yamim year years yotu",

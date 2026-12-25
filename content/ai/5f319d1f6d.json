@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:bcnf73qx2",
  "title": "VID-20261113-WA0006",
@@ -8,48 +8,55 @@
  "chapters": [
   {
    "at": 0,
-   "title": "The Zohar on Shabbat Candles",
-   "about": "Zohar ladies peace neshamot"
+   "title": "The Zohar on Nerot Shabbat and Women",
+   "about": "Nerot Shabbat, Zohar, women's misva, bringing peace"
   },
   {
    "at": 48,
-   "title": "Joy and Honor in the Misva",
-   "about": "simha happiness zekhut"
+   "title": "Lighting with Simha and Honor",
+   "about": "lighting with happiness, honor of the misva, merits"
   },
   {
    "at": 94,
-   "title": "Good Kids, Long Life, and Sheki'ah",
-   "about": "kids husband long life sheki'ah"
+   "title": "Merits for Family and Candle Lighting Timing",
+   "about": "worthy children, long life for husband, berakhot"
   }
  ],
  "unsupported": [
-  "speaks",
-  "quotes",
-  "world",
-  "performing",
-  "merit",
-  "notes",
-  "house"
+  "nerot",
+  "entrusted",
+  "women",
+  "blessings",
+  "worthy",
+  "children",
+  "importance",
+  "completing",
+  "minutes",
+  "merits",
+  "family",
+  "timing"
  ],
  "claims": [],
- "summary": "Rabbi Bassoul speaks about lighting candles for Shabbat and quotes the Zohar on ladies bringing peace to the world. He mentions performing this misva with joy and willingness to merit good kids and long life for a husband. He also notes lighting candles before sheki'ah for peace in the house.",
+ "summary": "Rabbi Bassoul discusses the teaching from the Zohar regarding the misva of Nerot Shabbat being entrusted to women. He describes how lighting with simha brings blessings of shalom, worthy children, and long life for one's husband. He also addresses the importance of completing candle lighting at least ten minutes before sheki'ah.",
  "subjects": [
+  "Nerot Shabbat",
   "Zohar",
-  "Shabbat candle lighting",
-  "Ladies and peace in the world",
-  "Simha and misvot",
-  "Good kids and Torah",
-  "Long life for husbands",
-  "Sheki'ah",
-  "Shalom bayit"
+  "Perasha",
+  "Misva of Nerot Shabbat",
+  "Women and Nerot Shabbat",
+  "Lighting before Sheki'ah",
+  "Simha in performing misvot",
+  "Shalom BaBayit",
+  "Shalom BaOlam",
+  "Berakhot"
  ],
  "questions": [
-  "Why was Shabbat candle lighting given to ladies according to the Zohar?",
-  "What zekhut comes from lighting Shabbat candles with happiness?",
-  "How does the misva bring peace to the world and the house?",
-  "When before sheki'ah does candle lighting take place?"
+  "Why was the misva of Nerot Shabbat given specifically to women according to the Zohar?",
+  "With what mindset and attitude should women light the Shabbat candles?",
+  "What blessings and merits are brought to a home through the lighting of Nerot Shabbat?",
+  "How many minutes before sheki'ah should Shabbat candles be lit?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "shalom shabbat ladies light hashem kids lighting bringing candle erod extra give heart holy hood last least lord ones spirit sure thats therefore vah week amma arose asim baah baalam baayat baolam behazat bifoda big bira boket bring cannot careful cross dabar directors dollar giv given good great haim happiness hei higher hii honor husband imaolam important internet kabod kaddishah khud kisukat ladlaka lakatan learning lebalah level life lighten live lnashay long make mentioned month mother mubarak mzwaah nail nehre nerod neshamot nirod olam peace perashah qim rabotai rasun rites road semha seriqa shakyaah shame sharei shem shidudis side souls spoke sukkah sword temmenes tobi today torah tzob ulama wellington willingness yavat yon yonim zaheb zohar zvod",
  "words": 337,
  "language": "en",
