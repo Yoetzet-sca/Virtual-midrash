@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:itmci5u6c",
+ "title": "VID-20261108-WA0000",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "The Berakha of Hatov VeHaMetib on Wine",
+   "about": "Hatov VeHaMetib, wine, blessings"
+  },
+  {
+   "at": 50,
+   "title": "Wine versus Better Bread and Hallah",
+   "about": "Hatov VeHaMetib, bread, hallah, Bet Yosef"
+  },
+  {
+   "at": 95,
+   "title": "Unique Status of Wine in Halakha",
+   "about": "yayin yesamah, sustaining, Shehakol, Bore Peri HaGefen"
+  }
+ ],
+ "unsupported": [
+  "hatov",
+  "vehametib",
+  "established",
+  "rather",
+  "gladdens",
+  "heart",
+  "provides",
+  "sustenance",
+  "versus",
+  "unique",
+  "status",
+  "halakha"
+ ],
+ "claims": [],
+ "summary": "This class examines the berakha of Hatov VeHaMetib and explores why it was established specifically on wine rather than on bread or hallah. It discusses the explanation of the Bet Yosef regarding how wine gladdens the heart and provides sustenance.",
+ "subjects": [
+  "Berakhot",
+  "Hatov VeHaMetib",
+  "Bore Peri HaGefen",
+  "Gemara Pesahim",
+  "Bet Yosef",
+  "Ra'avad",
+  "Hallah",
+  "Shehakol",
+  "Yayin yesamah lebab enosh"
+ ],
+ "questions": [
+  "Why was the berakha of Hatov VeHaMetib instituted specifically on wine?",
+  "Why is Hatov VeHaMetib not recited when one is served better bread or hallah?",
+  "What difference does the Bet Yosef identify between bread and wine?",
+  "Why does wine receive its own unique berakha rather than Shehakol?"
+ ],
+ "quality": "poor",
+ "terms": "ubrat uciti tov make yain challah yaim berakad better kada adhaz ali ata bread daweka eating izbarka ono paad sam vina abal alajain alay ambiti ametid ametiv barakat barakha benos beshubah bet bilo biracha birahko bova brate brings case desu difference dima diskaz dobrojno drinking drinks druga drugo dvrbu enosh gameran gives gocu goraz gremara hakemi hvala ijai ila ilo ipin jeb jebija jedna jefej jehodi jih koji lebab makodmo marana mek mesamaya mesamea mesameach mozda naranje nekaj njegovno onaj onajain opinii pahod pita pokretno prijatelja rabad rabotejnu rakat sada sahim samahe sauda sebe sein seino sheakod should shulchan sira soed specifically srbi sueir svesem tekejnu toksa tome trajevisa ucit ufij ustabiliste uzijem veasmo vidimo vracha vrkratat vyaim wine yan yosef zaheino zlijem znamo",
+ "words": 326,
+ "language": "hr",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

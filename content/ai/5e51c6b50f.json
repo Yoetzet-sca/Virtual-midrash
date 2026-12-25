@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:njf9asumr",
  "title": "VID-20261028-WA0002",
@@ -8,54 +8,64 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Measuring digestion time for a berakha",
-   "about": "time limits, food digestion, 72 minutes, Shulhan Arukh"
+   "title": "Time Limit for Birkat HaMazon",
+   "about": "Birkat HaMazon, 72 minutes, digestion"
   },
   {
    "at": 46,
-   "title": "Feeling full versus feeling hungry",
-   "about": "halakhot of satiety, digestion, eligibility to recite a berakha"
+   "title": "Fullness and Hunger as the Halakhic Measure",
+   "about": "Shulhan Arukh, feeling full, hunger, berakha"
   },
   {
    "at": 93,
-   "title": "Eating fruit and dealing with doubt",
-   "about": "fruit, taste of food, safek, doubt whether still hungry"
+   "title": "Eating Fruit, Safek, and Ozempic",
+   "about": "akhilat perot, safek, Ozempic and hunger"
   }
  ],
  "unsupported": [
+  "clarifies",
   "concerning",
+  "window",
+  "reciting",
+  "birkat",
+  "process",
+  "feelings",
+  "fullness",
+  "determine",
   "recite",
-  "evaluated",
-  "become",
-  "situations",
-  "doubt",
-  "introduces",
-  "upcoming",
-  "taking",
+  "blessing",
+  "applying",
+  "principles",
+  "meals",
+  "introducing",
+  "appetite",
+  "altering",
   "medications",
-  "versus",
-  "dealing"
+  "impact",
+  "halakhic",
+  "limit",
+  "safek"
  ],
  "claims": [
-  "\"Rabbi Bassoul discusses the halakhot concerning how much time a person has to recite a berakha after eating food or fruit.\" (Rabbi Bassoul is not mentioned in the transcript)"
+  "Rabbi Bassoul clarifies the halakha concerning the time window for reciting Birkat HaMazon according to the Shulhan Arukh: the name Rabbi Bassoul does not appear in the transcript."
  ],
- "summary": "Rabbi Bassoul discusses the halakhot concerning how much time a person has to recite a berakha after eating food or fruit. He explains how digestion is evaluated based on whether one still feels full or has become hungry, as well as how to act in situations of doubt. He also introduces an upcoming question regarding how this applies to people taking medications like Ozempic.",
+ "summary": "Rabbi Bassoul clarifies the halakha concerning the time window for reciting Birkat HaMazon according to the Shulhan Arukh. He explains how the process of digestion and feelings of fullness or hunger determine whether one may still recite a blessing, applying these principles to both meals and fruit. He concludes by introducing the question of how appetite-altering medications such as Ozempic may impact this halakhic measurement.",
  "subjects": [
   "Shulhan Arukh",
-  "Time limits for Birkat HaMazon",
-  "Digestion and satiety",
-  "72 minutes measurement",
-  "Berakha aharona",
-  "Akhilat Perot",
-  "Safek in berakhot",
+  "Birkat HaMazon",
+  "Digestion time for berakhot",
+  "Measurement of 72 minutes",
+  "Fullness and hunger",
+  "Akhilat perot",
+  "Safek berakhot",
   "Ozempic and appetite"
  ],
  "questions": [
-  "How does a person determine if enough time has passed that they can no longer recite a berakha after eating?",
-  "Does the time limit for reciting a berakha depend on a fixed number of minutes or on feeling full?",
-  "How does the law of digestion time apply after eating fruit?",
-  "What should a person do if they are in doubt about whether they are still full?",
-  "What halakhic question arises regarding people who take Ozempic?"
+  "How does the Shulhan Arukh define the time frame for reciting Birkat HaMazon?",
+  "How do feelings of hunger and fullness affect whether one can still recite a berakha?",
+  "What rule applies when a person is in doubt about whether food has digested?",
+  "How does the digestion measurement apply to eating fruit?",
+  "What question arises regarding blessings for individuals taking medications like Ozempic?"
  ],
  "quality": "poor",
  "terms": "feel still food hungry good long person thats third time already ate aya clear eat euclistic full give house make myself shuhana stomach take therefore aftil akhilat amazon american applies asha ask bathroom bear birakhah came cant case daqe day didnt different digest digested digests discuss doesnt dont films firod first fruit gave government halakhat haraqa hold khaah lamazumim left means measure measurement minutes need ozampic people rachah regarding roh safegh satisfied second shair should since system taste thank theres till times today tomorrow wanna weve wrote youre",

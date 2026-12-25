@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2KNgscYaLVXCGfeBtBINcZ",
+ "title": "Rabbi David Semah – Seder & the Makkot | Passover",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Joy at the Seder and Holiday Blessings",
+   "about": "rejoicing in commandments, matsa, wine, Sukkot, Shabuot"
+  },
+  {
+   "at": 50,
+   "title": "The Plague of Dam and Paro",
+   "about": "Exodus, plague of Dam, Moshe Rabbenu, Nile"
+  },
+  {
+   "at": 108,
+   "title": "The Nile and the Blessing of Yaakov Avinu",
+   "about": "Egyptian economy, Paro, blessing from Yaakov Avinu"
+  },
+  {
+   "at": 170,
+   "title": "Moshe Rabbenu Confronts Paro",
+   "about": "staff turning into a snake, demand to free Bene Yisrael"
+  },
+  {
+   "at": 226,
+   "title": "Paro's Deception and Connecting Plagues Today",
+   "about": "Paro lying to Egypt, redemption, modern relevance at the Seder"
+  }
+ ],
+ "unsupported": [
+  "given",
+  "alongside",
+  "deception",
+  "connecting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah explains how a person should rejoice during the Seder night with commandments such as matsa and wine. He discusses the blessing of sustenance given on the holiday, alongside Sukkot for children and Shabuot for life. He also examines the plague of Dam, discussing Paro at the Nile and the blessing of Yaakov Avinu.",
+ "subjects": [
+  "Seder night",
+  "Blessings of Sukkot, Shabuot, and holiday sustenance",
+  "Commandments of matsa and wine",
+  "The plague of Dam",
+  "Paro and the Nile",
+  "The blessing of Yaakov Avinu to Paro",
+  "Moshe Rabbenu confronting Paro",
+  "Bene Yisrael leaving Egypt"
+ ],
+ "questions": [
+  "What blessings correspond to the three holidays of Sukkot, Shabuot, and the holiday of the Exodus?",
+  "Why did the Nile rise for Paro?",
+  "How did Paro use the blessing of Yaakov Avinu to deceive his people?",
+  "What mindset should one have when eating matsa and drinking wine at the Seder?"
+ ],
+ "quality": "good",
+ "terms": "god youre nile blessing hes instead people power talk understand used commandment country denial eating lying make moshe positive saying should sustenance thats yaakov bring came children come current day end events exodus farms front good guy hard head holiday life matzah move movement night padahos paro pesach seder tells time treat turned water whole wouldnt yeori 80s able already arise avinu aviv barul bathroom beat behold belief believe believed berachah bethlehem bnai born clarity classes close complain control correct crazy dam denied depends directly discuss doesnt dont download drink economy egypt enough even every everybody example farm first focus game gave goes halil helping holidays home irrigation island jewish jews kiddush look looked lord lucky man mitzvah morning moshes nation new north nugget open opposite outside paddle padua pano parod person plague plane playing plucked put rabbeinu rabe ran realizing reason rejoice rise rising rose run sacrifice satan saved savior saw serpent shavuot showdown sit snake special staff standing stands stick stuff sukkot three todays truth unless upon wine woke work yet yisrael youve",
+ "words": 765,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

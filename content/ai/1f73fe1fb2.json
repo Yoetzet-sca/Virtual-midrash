@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:78vO44s55fkKAxHOI7DbR2",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 13 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of the Musaf Amidah",
+   "about": "ten pesukim, Malhuyot, Zikhronot, Shofarot, sanctity of the day"
+  },
+  {
+   "at": 47,
+   "title": "Exile and the Korban Musaf",
+   "about": "Attah Behartanu, Vatiten Lanu, exile, mercy on the Mikdash, gathering exiles"
+  },
+  {
+   "at": 171,
+   "title": "Sacrifices of Rosh Hashana and Rosh Hodesh",
+   "about": "korbanot, Torah of Moshe, Perashat Pinehas"
+  },
+  {
+   "at": 230,
+   "title": "The Origin of Aleinu Leshabeah",
+   "about": "Aleinu Leshabeah, Musaf of Rosh Hashana, daily prayer, God's kingship"
+  }
+ ],
+ "unsupported": [
+  "blessing",
+  "mentioning",
+  "hope",
+  "highlights"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explains the order of the Musaf Amidah on Rosh Hashana, focusing on the blessing of Malhuyot. He reviews the paragraphs mentioning our exile, the hope to rebuild the Mikdash, and the offering of the holiday sacrifices. He also highlights Aleinu Leshabeah, explaining that it was originally established in the Musaf of Rosh Hashana before becoming part of daily prayers.",
+ "subjects": [
+  "Musaf of Rosh Hashana",
+  "Malhuyot",
+  "Zikhronot",
+  "Shofarot",
+  "Korban Musaf",
+  "Rebuilding the Mikdash",
+  "Ingathering of the exiles",
+  "Perashat Pinehas",
+  "Aleinu Leshabeah"
+ ],
+ "questions": [
+  "What subjects are mentioned in the third paragraph of the holiday Musaf prayer?",
+  "Where in the Torah are the korbanot of Rosh Hashana commanded?",
+  "Where did the prayer Aleinu Leshabeah originally appear?",
+  "Why was Aleinu Leshabeah added to the end of daily prayers?"
+ ],
+ "quality": "good",
+ "terms": "rosh day hashanah every musaf three amidah hashem offer first mercy single add close great holiday korbanot malchuyot prayers tefillah ten time torah aleinu alin already bring cant city daily discuss end gather gave god good happiness hodosh idea jews king kingship land lishabayah mikdash mosaf originally paragraph paragraphs pesukim return seen standard third ushabach weve amongst appear atabahatanu bar basis beautiful becomes bedinah beracha berachot brachah build chose coming command commanded concept context corners decided different discussed effectively elevate elevated enum established eternal everyone evident exactly except exception exiled explanation eyes father find format four glory gods high holidays introductory itself jerusalem kaddish kav ketuvim kidushat kurban last leading longer look looks love makes may melech merciful mitzvotecha morning moshe naaseh nakriv nations need needs neviim next non normally number obligated obligatory obliged order original outlined part pesach pesuk pidah please podesh powerful pray prayer quickly qurban qurbanot rahman rejoicing reveal sacrifices sanctity second seems sefer selected shavuot shofarot should since sins sonach sorry specific speedily spot stature sudden sukkot supposed take taken talk talking tell tet thats times upon vatitanlanu vfanecha vhavaka vmir vzadu words wrote youll zikronot",
+ "words": 693,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

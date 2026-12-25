@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2335529582",
+ "title": "Tahanun on the Morning of a Wedding",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tahanun When Praying with a Hatan",
+   "about": "Shahrit before the wedding, Tur, Rav Natronai Gaon, Beit Yosef"
+  },
+  {
+   "at": 101,
+   "title": "Terumat HaDeshen's Proof from Ereb Pesah",
+   "about": "Rabbi Yisrael of Germany, Friday weddings, whole day as mo'ed, Korban Pesah"
+  },
+  {
+   "at": 208,
+   "title": "Radvaz and Peri Hadash on the Groom's Status",
+   "about": "Rabbi David Ben Zimra, hatan only after marriage, Peri Hadash"
+  },
+  {
+   "at": 307,
+   "title": "HaElef Lekha Shelomo and Yerushalmi Bikkurim",
+   "about": "Rabbi Shlomo Kluger, forgiveness of sins, Esav and Basemat, hatan as king"
+  },
+  {
+   "at": 436,
+   "title": "Halakhic Conclusion and Community Minhag",
+   "about": "Sha'ar Esyon, Beit Torah, Kol Israel, Mikdash Eliyahu, saying Tahanun"
+  }
+ ],
+ "unsupported": [
+  "recite",
+  "halakhic",
+  "alongside",
+  "custom",
+  "ereb",
+  "pesah",
+  "status",
+  "minhag"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether a congregation should recite or skip Tahanun during Shahrit on the morning of a wedding when the hatan is present. He reviews the halakhic opinions of the Tur, Terumat HaDeshen, Radvaz, and Peri Hadash, alongside an explanation from HaElef Lekha Shelomo based on the Talmud Yerushalmi. He also discusses the accepted custom in the community regarding Tahanun on the day of the marriage.",
+ "subjects": [
+  "Tahanun on the morning of a wedding",
+  "Tur and Beit Yosef",
+  "Terumat HaDeshen",
+  "Radvaz (Rabbi David Ben Zimra)",
+  "Peri Hadash",
+  "HaElef Lekha Shelomo (Rabbi Shlomo Kluger)",
+  "Talmud Yerushalmi in Masekhet Bikkurim",
+  "Masekhet Yebamot",
+  "Ereb Pesah and Korban Pesah",
+  "Community minhag in America"
+ ],
+ "questions": [
+  "Should a congregation omit Tahanun in Shahrit on the morning of a wedding when the hatan is present?",
+  "What proof did the Terumat HaDeshen bring from Ereb Pesah regarding skipping Tahanun?",
+  "Why did the Radvaz rule that Tahanun must still be said on the morning of a wedding?",
+  "How does Rabbi Shlomo Kluger use the Talmud Yerushalmi to defend skipping Tahanun?",
+  "What is the prevailing custom in the community regarding Tahanun on the day of the wedding before the huppah?"
+ ],
+ "quality": "good",
+ "terms": "tahanun hatan morning day even groom married radvaz regards words congregation later pesach practice question should skip wedding reason cites hes imagine korban matter minyan omitting saw shahrit talmud thats together years yerushalmi affecting although always disagreed envision forgiveness hadeshon idea king lam logic marriage mentioned moment natsach never old others praying rabbi saying tefillah therefore theres trumat tur wasnt whole writes year yet yishmael accepted affect ago arose back basemat became beit ben bikurim certain context days defend doesnt dont evening evidence father friday full germany getting grant great greatness hadesh hattan honest ive massechit may mentions name named optional pasuk person proof rest result rises seen seven severity shaul shilomo siman since skipping sourcing straight suggests summarize terms terumat theyre time truth whether woman yisrael youre accept address addressed adonai afterwards agree akol aleph already amen america american apayim approach argument ashkenazic ashkenazim avonotav baruch based bat bebet begin bemocho brief briefly brings called cant certainly clean come community congregants congregations continued contradicted david dedicated defense define defined definition describes directly dispute early eaten eating effectuates egypt eliyahu emissary entire entirety entity erev esav esyon everyone excuse experience explain fact familiar family far first follow forth fundamentally gets gihishem good hachayim hadash hadashin hadeshen hadeshin haelef happens hasot himself hishim historical history honor however hundred initially instructed isnt israel issue joyful kafbet kluger knowledge kofayintet koflamid kol lahalacha land last leader least leave leaving lecha leolam lives lower machalat mahalat make means mechila melech memory mikdash misan moed mohalin momentous moments month must nasi nefilat noflim notwithstanding occasions omission omit onward opposite orachayim partial past peh peregimah perhaps peri popularized posed present quickly quite quotes raman ramat ravnat reads records relevant rely rishut room runaygaon samech seaman seems set several shaar shana shelo simankov simantav sin situation slate slaughtered slaughtering smile somehow someone statement statements storied suggest suggested summer sunset svaradim tachanun taking talking though thought throughout times tishbot told torah transpires treat tremendous trumatadeshin tumat turin turmat turn underlay understand understood unique veamen week whats wife wont word world yehishim yesterday yevamot yosef zichut ziman zimra",
+ "words": 1512,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

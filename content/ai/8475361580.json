@@ -1,0 +1,91 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:vqmm76u67",
+ "title": "שבת מלכתא · פרק ד-1",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Malhut and Kingship",
+   "about": "kingship, malhut, serving the king"
+  },
+  {
+   "at": 48,
+   "title": "The Analogy of the Shulhan",
+   "about": "shulhan, pieces of wood, form and name"
+  },
+  {
+   "at": 106,
+   "title": "Ebed Melekh KeMelekh",
+   "about": "eved, Moshe Rabbenu, king serving the nation"
+  },
+  {
+   "at": 162,
+   "title": "Why a King Cannot Forgive His Honor",
+   "about": "king's honor, shulhan concept, giving without taking"
+  },
+  {
+   "at": 213,
+   "title": "True Kingship Versus Modern Rulers",
+   "about": "giving to the nation, table analogy, missing pieces"
+  },
+  {
+   "at": 262,
+   "title": "The Need for Every Part",
+   "about": "blemish in the table, personal service to Hashem"
+  },
+  {
+   "at": 310,
+   "title": "Moshe Rabbenu and Complete Bitul",
+   "about": "Moshe Rabbenu, complete service, glory of the king"
+  }
+ ],
+ "unsupported": [
+  "means",
+  "drawing",
+  "analogy",
+  "individual",
+  "true",
+  "exists",
+  "rather",
+  "emphasizes",
+  "attains",
+  "dedicating",
+  "oneself",
+  "kemelekh",
+  "cannot",
+  "forgive",
+  "versus",
+  "modern",
+  "rulers",
+  "bitul"
+ ],
+ "claims": [
+  "\"Rabbi Mizrachi explores the concept of malhut and what it means to be an eved to a king and to Hashem.\" (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi explores the concept of malhut and what it means to be an eved to a king and to Hashem. Drawing on the analogy of a shulhan formed from individual pieces of wood, he explains that a true king exists to benefit his people rather than take from them. He emphasizes that just like Moshe Rabbenu, a person attains true glory by dedicating oneself completely to the service of Hashem.",
+ "subjects": [
+  "Malhut and the nature of kingship",
+  "Ebed melekh ke melekh",
+  "Moshe Rabbenu as the eved of Hashem",
+  "Gemara on the king as a servant to the people",
+  "Why a king cannot forgive his honor",
+  "The analogy of the shulhan",
+  "Bitul and complete devotion to Hashem"
+ ],
+ "questions": [
+  "Why is the servant of a king considered to be like a king?",
+  "In what way does a true king serve his nation?",
+  "Why is a king not permitted to forgive his honor?",
+  "How does the analogy of a table illustrate the relationship between a king and his people?",
+  "What made Moshe Rabbenu the ultimate eved of Hashem?"
+ ],
+ "quality": "poor",
+ "terms": "table king concept wood eved hashem shulchan ourselves people piece give name nation pieces rabbi service thank back doesnt explains five gives giving glory himself kings made neh new part thats theres always beauty become ben certain class dont even form fully gemara hamegami hes hold honor however intellectual laura level lived low melech mochel moshe nothing person put rabbeinu return shabbat someone specific take truth tzak understanding weve whereas world able actual allow anymore ask avadim based begin belong belongs benefiting blemish brings call changes comes complete completely connotation create dalit day decides democracy discusses donated ebed end entire evad every evid existence find gave generation good hard hatemim idea imagine inyan itself laid learning longer looks luhi malchut mentioned mevatel minds minute morning national nations navi needed negative never nisham nowadays pedagogical personal picture rabbis reason receives refua removes rotten royalty ruining ruins rule sabbath servant serves serving shape shem similar slave society somewhat speak speaking stature sticking studying supposed sure takes tell therefore time today todays together totally towards turns type unfortunately vedic welcome whole willing wonderful word",
+ "words": 852,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:72b03fxas",
+ "title": "The Incident with Reuven and Bilha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Pasuk on Reuven and Bilha",
+   "about": "Reuven Bilha and the sons of Yaakov"
+  },
+  {
+   "at": 121,
+   "title": "First Answer: Demoting the Behor",
+   "about": "Reuven Behor status and the count of 12"
+  },
+  {
+   "at": 166,
+   "title": "Second Answer: The Explanation of Rashi",
+   "about": "Rashi birth of Binyamin and all sons born"
+  },
+  {
+   "at": 238,
+   "title": "Third Answer: All Sons Belong to Yaakov",
+   "about": "Zera Yaakov and the purity of the sons"
+  },
+  {
+   "at": 345,
+   "title": "The Descendants of Esav",
+   "about": "Family of Esav and the house of Yaakov"
+  }
+ ],
+ "unsupported": [
+  "text",
+  "shares",
+  "belong"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani examines a pasuk regarding Reuven and Bilha, exploring why the text mentions that the children of Yaakov are 12. He shares explanations from Rabbi Yitzchak Arama in Akedat Yitzchak, including an answer from Rashi and an answer about the purity of the family of Yaakov compared to the descendants of Esav.",
+ "subjects": [
+  "Reuven and Bilha",
+  "Rabbi Yitzchak Arama",
+  "Akedat Yitzchak",
+  "Status of the Behor",
+  "Rashi",
+  "Birth of Binyamin",
+  "Purity of Zera Yaakov",
+  "Descendants of Esav"
+ ],
+ "questions": [
+  "Why does the pasuk mention that the children of Yaakov are 12 right after the incident with Reuven?",
+  "What are the explanations given by Rabbi Yitzchak Arama in Akedat Yitzchak?",
+  "How does Rashi explain the shift in topic after the incident of Reuven?",
+  "How does the end of the Perasha concerning the family of Esav connect to the purity of the house of Yaakov?"
+ ],
+ "quality": "good",
+ "terms": "yaakov reuven pasuk answer children scandal pesukim show read sons arama born different end family incident larger look pure topic yitzchak amongst bechor context descendants esav fits place rashi seems status taken theres theyre understand back beautiful bechorite bilha bin change child clearly coming double exactly first focus goyim house interpretation interpretations judge minor notice order parashat perasha perashah pesuk severe telling thats third told took whole wrong yaakovs yamin able adir afterwards akedat always amount answers appreciate appreciates appropriate area asar away beds beginning benjamin best big bilhah bitzchak bnei break brother brothers called care committed compared completely connected correct counted couple dealing dedicated demonstrate demoted difficult disgusting dominant dont earned emphasis ending evesav explain explanations father finds fitting friends games genealogy give giving great hamita happens hears held houses however huge incest interpret jump jumps kadosh katav keep last later leah learning leniently mainly make mamzerim meaning mentioned mentioning mepharshim migdal might mind mishin mixed mixtures mnishlema mother moving narrative nothing number original ourselves parasha parents part pasouk pasukim perik phenomena pileges pisukim play played positions potentially power prefer preferred provides questions rabbi random rasha rather rebizchak relevant residing rest ribi rishon rola saying second set shalem shalemim shekhozeh shenem shocking should shows sin sinned situation specific strengthened sub subject substantial succeed sure takes taking talking talks tell terrible three today together topics treatment tremendous trying unclear vakadat vayeshav vayishlach vayu veinyan week weight welcome went whatever whose wife within yosef youll youre zal zera",
+ "words": 1139,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

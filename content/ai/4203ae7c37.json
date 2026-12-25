@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3aIcbwM8jh6U0KokwoTaQJ",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 12 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Malchuyot and Kedushat HaYom",
+   "about": "Malchuyot, Kedushat HaYom, Musaf opening, Korbanot"
+  },
+  {
+   "at": 106,
+   "title": "Closing the Berakha",
+   "about": "Mekadesh Yisrael veYom HaZikaron, Hashem as King"
+  },
+  {
+   "at": 202,
+   "title": "Ten Pesukim from the Tanakh",
+   "about": "Torah, Ketubim, Nebiim, thirty total Pesukim"
+  },
+  {
+   "at": 262,
+   "title": "Introductory Phrases for the Pesukim",
+   "about": "Phrases introducing Ketubim, Nebiim, and Torah"
+  }
+ ],
+ "unsupported": [
+  "showing",
+  "alongside",
+  "formula",
+  "haares",
+  "brought",
+  "across",
+  "introductory",
+  "phrases"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton introduces the Berakha of Malchuyot in Tefillah Musaf, showing how it includes Kedushat HaYom and the Korbanot of the day alongside God's kingship. He examines the closing formula of the Berakha, Melekh al kol ha'ares Mekadesh Yisrael veYom HaZikaron. He also explains the ten Pesukim brought from the Torah, Ketubim, and Nebiim across Malchuyot, Zikhronot, and Shofarot.",
+ "subjects": [
+  "Tefillah Musaf",
+  "Berakha of Malchuyot",
+  "Kedushat HaYom",
+  "Korbanot",
+  "Zikhronot and Shofarot",
+  "Ten Pesukim in each Berakha",
+  "Torah, Ketubim, and Nebiim",
+  "Tehillim",
+  "Melekh al kol ha'ares Mekadesh Yisrael veYom HaZikaron"
+ ],
+ "questions": [
+  "Why does the Berakha of Malchuyot include Kedushat HaYom?",
+  "How does the closing of the Berakha reflect Hashem's kingship?",
+  "How many Pesukim are said in total across Malchuyot, Zikhronot, and Shofarot?",
+  "What sections of the Tanakh are the ten Pesukim taken from?",
+  "Which introductory phrases introduce Pesukim from the Torah, Nebiim, and Ketubim?"
+ ],
+ "quality": "good",
+ "terms": "pesukim three day include ketuvim format neviim tefillah thats torah close gods musaf youre amidah first hashem idea introduction kiddushah kingship malchuyot number sanctity words already beginning beracha berachah berachot berakha class doesnt either good hayom laid machuyot need normally paragraphs past read saying shacharit shofarot specific standard talking total adding ala bachuyot banot barachot beauty begins better bracha call case chrono closing continue contradiction core correct declare declaring details different discussing dish done end ensure equivalent essence essentially even exactly extra feel fixed follows general god goes haadis hamishah hamzhi happening hazikaron heres high holiday holidays ill introduce introduces isaiah israel itself kaddishenu kedusha kedushat ketubim kid kiddushat king kinship kol lamor make matter means mekadeshi mekadish melech mention mentioning middle morning natural obviously offered opening pasukah point pretty quote ready real realize reference reflect regular section seel selected shachetuv shat should simultaneously since sings sorry tanakh tehilim ten teyom thank theme theres throughout tisukim towards uvtoratecha vdecha vemisvotecha veyom vleikot vsikaron vyom weve whereas whole work writing yedin yisrael yom zichnot zichronot",
+ "words": 689,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

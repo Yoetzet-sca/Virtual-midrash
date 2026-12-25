@@ -1,48 +1,51 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:f4n231vow",
  "title": "Berachot: Rabbi Akiva on Tefillah with a Minyan",
- "topic": "Halakha",
+ "topic": "Gemara",
  "chapters": [
   {
    "at": 0,
-   "title": "Focus in tefillah",
-   "about": "focus of the heart, shamayim, tefillah"
+   "title": "Focus to Shamayim in Tefillah",
+   "about": "Gemara Berakhot and focus"
   },
   {
    "at": 46,
-   "title": "Rabbi Akiva and Rabbi Yehuda",
-   "about": "Rabbi Akiva, Rabbi Yehuda, waiting for a person"
+   "title": "Rabbi Akiba and People Waiting",
+   "about": "Rabbi Yehuda and Rabbi Akiba"
   },
   {
    "at": 94,
-   "title": "Praying on your own versus with people",
-   "about": "Amida, people waiting, praying at home"
+   "title": "Praying in the House",
+   "about": "Amida and people waiting"
   }
  ],
  "unsupported": [
-  "must",
-  "heart",
-  "versus",
-  "advises"
+  "cites",
+  "gemara",
+  "directs",
+  "words",
+  "concerning",
+  "mentions",
+  "without"
  ],
  "claims": [],
- "summary": "Rabbi Bassoul explains that a person who is praying must focus his heart to shamayim so Hashem will listen to his tefillah. He discusses Rabbi Yehuda and Rabbi Akiva regarding how one prays on his own versus when people are waiting for him during the Amida. He advises that a person go over his tefillah many times so he does not cause people to wait.",
+ "summary": "Rabbi Bassoul cites Gemara Berakhot regarding how a person directs focus to Shamayim so Hashem listens to tefillah. He discusses words of Rabbi Yehuda concerning Rabbi Akiba and people waiting during Amida. He also mentions reviewing tefillah many times to read fluently without holding people up.",
  "subjects": [
-  "Rabbi Akiva",
-  "Rabbi Yehuda",
-  "Tefillah",
-  "Amida",
+  "Gemara Berakhot",
   "Focus in tefillah",
-  "People waiting during tefillah"
+  "Rabbi Yehuda",
+  "Rabbi Akiba",
+  "Amida",
+  "Reading fluently"
  ],
  "questions": [
-  "How should a person focus when praying?",
-  "What did Rabbi Yehuda say about Rabbi Akiva?",
-  "Why should a person not make people wait for him during the Amida?",
-  "Why should someone review his tefillah many times?"
+  "What does Gemara Berakhot say about having focus in tefillah?",
+  "What did Rabbi Yehuda report about Rabbi Akiba when people were waiting?",
+  "What could a person do on his own in his house after finishing tefillah?",
+  "Why does Rabbi Bassoul suggest going over the tefillah many times?"
  ],
  "quality": "poor",
  "terms": "bir icin kisi rabbi bize diyor focus person tefilag tefillah yehuda zamanlar akashem akba akibah almay amidan amidaya amin avaan ayn barakhota bed bekleyin bekliyoruz birisiyle biyob bulala cause cok continue dasamayim day degil den doesnt edaat ederim feneri finishing fluent fruyent gelip gercekten git good gotay gumrulah gun hagoser hamid herkesin heyemez himself hold house insanlar izlediginiz kach kad kahad karnasih kaul konuda konusuyorlar lebul leyl listen lowly mala means middle nav nemiz pastor people praise praying put reading sahil sarayef sey shaasem shamayim sheyikavet sibbol sibur skip soylemisti start talking tanya tephullah tesekkur thats times tora torah tuh ulkelerine waiting yamin yapt yaz yistefilah yor zaman",

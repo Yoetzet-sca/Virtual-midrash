@@ -1,50 +1,52 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:txhmszpxd",
  "title": "Mizmor Lamnatzeach before Mincha: Korach & Yitzhak Avinu",
- "topic": null,
+ "topic": "Halakha",
  "chapters": [
   {
    "at": 0,
-   "title": "A Mizmor Before Minha",
-   "about": "Minha, mizmor, Korah, Moshe Rabbenu"
+   "title": "A Mizmor Before Minha and Korah",
+   "about": "Mizmor, Minha, Korah, Moshe Rabbenu"
   },
   {
    "at": 45,
-   "title": "Korah in the Gemara and Midrash",
-   "about": "Korah, Gemara, Midrash"
+   "title": "Gemara on Korah",
+   "about": "Gemara, Korah, world to come"
   },
   {
    "at": 93,
    "title": "Yishak Abinu and Minha",
-   "about": "Yishak Abinu, Minha prayer"
+   "about": "Yishak Abinu, Minha"
   }
  ],
  "unsupported": [
-  "speaks",
   "saying",
-  "words",
   "gemara",
-  "relation",
-  "prayer",
-  "midrash"
+  "share",
+  "world",
+  "come",
+  "speaks",
+  "establishing"
  ],
  "claims": [],
- "summary": "Rabbi Bassoul speaks about saying a mizmor before Minha. He discusses Korah, Moshe Rabbenu, and words of the Gemara regarding Korah. He also speaks about Yishak Abinu in relation to the Minha prayer.",
+ "summary": "Rabbi Bassoul discusses saying a Mizmor before Minha, focusing on Korah and Moshe Rabbenu. He examines what the Gemara says about Korah having a share in the world to come. He also speaks about Yishak Abinu establishing Minha.",
  "subjects": [
   "Minha",
+  "Mizmor before Minha",
   "Korah",
   "Moshe Rabbenu",
-  "Yishak Abinu",
   "Gemara",
-  "Midrash"
+  "World to Come",
+  "Yishak Abinu"
  ],
  "questions": [
-  "Why is a mizmor said before Minha?",
-  "What does the Gemara say concerning Korah?",
-  "How is Yishak Abinu mentioned in relation to Minha?"
+  "Why say a Mizmor before Minha?",
+  "What does the Gemara say about Korah having a share in the world to come?",
+  "Who established Minha?",
+  "How is Yishak Abinu related to Minha?"
  ],
  "quality": "poor",
  "terms": "אולמי רבה שבחור תודה עכשיו שבחורת תתתת הוא ידיד מלחה נחד נראה תכתבי כורח להגנות למה מזמור קורח שלו תפילת תשחק תשתתת means אבינו אבל אדוני אדת אומרים אין אנחנו אתם בנו בנקרא בקלד ברעולה בתוך דבר דיר הגמרא הגתית הוויץי הולה היו הילידות הלווח הממון המסיר הנדירים הקהל הרבה הרע התפילה ובחור ובחקרו וביגין והוא ויובדו וכך ומייר ונועצי ונקרא וען ושבועתות זהו זכור חלק ידידות יכולים ישמז ישר ישראל כאן כבר כורך כמו כשאר כשתובלות כתבל להם להתאר למי לסת לצלת לתמיון מבא מבורח מדרש מוכבים מוקתות מורסו מושלר מזמורת מידי מכוז מלאדים מלחאב מלחם מנה משכנותיך נמו נסייח נעד נתקשתת סיג עבידו עולם ערבית עשרו פולסן פשוט קוראה קצת ראה ראוי רבותי רגשתה רעש רשם שאירי שאנחנו שאתה שאתם שבחינים שבעות שבשר שוב שירד שכל שלא שמובן שני שניים שעביר שתי תבלאב תגשת תחתבי תכתו תפלת תקטים תקן תקשת תתתתת",

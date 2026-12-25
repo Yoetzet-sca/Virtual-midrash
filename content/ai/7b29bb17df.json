@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:86hfvjl7g",
+ "title": "Reasons for Emet VeEmunah in Arvit & Emet VeYatziv in Shacharit",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Belief in Hashem's Redemption",
+   "about": "redemption, belief in Hashem, forefathers"
+  },
+  {
+   "at": 93,
+   "title": "Modeh Ani and the Return of the Neshama",
+   "about": "Modeh Ani, neshama, morning prayer, emunah"
+  },
+  {
+   "at": 139,
+   "title": "Emunah Through Darkness and Struggles",
+   "about": "darkness, troubles, faith in Hashem"
+  }
+ ],
+ "unsupported": [
+  "people",
+  "constantly",
+  "watch",
+  "reflects",
+  "waking",
+  "reciting",
+  "receiving",
+  "back",
+  "faith",
+  "times",
+  "hardship",
+  "belief",
+  "redemption",
+  "return",
+  "struggles"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul discusses having emunah that Hashem will redeem His people and constantly watch over them. He reflects on waking up in the morning, reciting Modeh Ani, and receiving the neshama back as reasons for faith during times of darkness and hardship.",
+ "subjects": [
+  "Emunah in Hashem",
+  "Redemption of our ancestors",
+  "Modeh Ani",
+  "Returning of the neshama",
+  "Rabba emunatekha",
+  "Times of darkness and distress"
+ ],
+ "questions": [
+  "Why does a person express gratitude upon waking in the morning?",
+  "How does the return of the neshama demonstrate Hashem's faithfulness?",
+  "What attitude of emunah should a person maintain during difficult times?"
+ ],
+ "quality": "poor",
+ "terms": "bir kez icin yokumunca yukumunca sonra zaman birerken ederim izlediginiz sema tesekkur yasaklar arbi believe emunah give imunatikha mishim sabay sestirelim sey seyin adunay aftalaya aftar allaha amar ani anime arabiydi arbut asakariyat atavutinu babogaha baimuna bakt bay ben bilidin bize care chema cok cunku daha darkness dasem denayt diyor duhif durumda elimin eline emanetler emer etme fadeeda flaot gelistirdik gozluk grup gunlerle gunun haf hashem hashemin hinana hod huyag ilk inimizin izabba kaleya kariyat kemenaha kenua kisem klar kol lefanecha malhamot midi milhamot moday mokre morning munagab namur neden neseme nesemezsiz neshama odi ona ornegin pasukun rab rabatay rabav rabba redeem sahriz sarut sehizartabi seke sel sem sen seyden shem shema siigeler simen slye sogumey sorunlar soylemisti soyleyemez sua sunaa surecten tabi taking vak var veasib verahta vermek yad yapmak yarat yisrael yitzav yoktu yot yukhina zda אומר",
+ "words": 281,
+ "language": "tr",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

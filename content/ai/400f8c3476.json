@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1NTpFqTpucWNtaCMGvTmuw",
+ "title": "Rabbi Moshe Tobal – Perasha Shelach | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Motive of the Meraglim",
+   "about": "Meraglim leadership Eretz Israel Rashi"
+  },
+  {
+   "at": 62,
+   "title": "The Hafetz Hayim on the Meraglim's Claim",
+   "about": "Shemirat HaLashon giving power to Hashem"
+  },
+  {
+   "at": 186,
+   "title": "The Vilna Gaon on the Power of the Goyim",
+   "about": "Vilna Gaon Habakuk Malach Sefer Yeshua"
+  },
+  {
+   "at": 379,
+   "title": "The Defeat at the Ai",
+   "about": "battle of the Ai Yair Ben Menashe Yeshua"
+  },
+  {
+   "at": 520,
+   "title": "Bitahon in Hashem",
+   "about": "Hafetz Hayim Bitahon Averot Yeshua Kalev"
+  }
+ ],
+ "unsupported": [
+  "klal",
+  "accepted",
+  "claim",
+  "maintain",
+  "committing",
+  "motive",
+  "defeat"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses the sin of the Meraglim and why Klal Yisrael accepted their claim that the Goyim in Eretz Israel were too strong. Citing the Vilna Gaon and the Hafetz Hayim, he explains how a Malach fought for the Jewish people and why a person can always maintain Bitahon in Hashem even after committing Averot.",
+ "subjects": [
+  "The Meraglim and their leadership",
+  "Rashi on Chazaku Mimeno",
+  "The Hafetz Hayim in Shemirat HaLashon",
+  "Giving power to Hashem through Misvot",
+  "The Vilna Gaon on Sefer Habakuk",
+  "The Malach in Sefer Yeshua",
+  "The battle of the Ai and Yair Ben Menashe",
+  "Yeshua and Kalev",
+  "Bitahon in Hashem despite Averot"
+ ],
+ "questions": [
+  "Why were the Meraglim scared about what would happen in Eretz Israel?",
+  "How does the Hafetz Hayim explain the claim made by the Meraglim to Klal Yisrael?",
+  "How did a Malach help the Jewish people conquer the Goyim according to the Vilna Gaon?",
+  "Why did the Jewish people suffer defeat at the battle of the Ai?",
+  "According to the Hafetz Hayim, who needs to be concerned about Hashem's wrath?"
+ ],
+ "quality": "good",
+ "terms": "hashem good thats give israel person yeshua able break door hes goyim power youre even every happened people came didnt front malach doesnt dont giving jew kill koach pasuk remember side stronger theyre torah touch went back day exactly jewish jews kalev learn rashi reason scared sent spite strong told war weeks whole against atem barak battle ben chabakuk chataim chazak chazakim coming connection conquer despair difference ephraim ever full general goy happen however identity important impossible kiddushah killed klai last leadership lesson long mark means menashe meraglim mighty mikhem mitzvot parasha parashat part point powerful punishment rashid sarat saying sell should single spies stuff talks tell though took trying vhem vilna win world yair yisra abedot abundance already always amatsim anymore anyone anyways appointed ashon ask averot avidouks avim aye bad balak bavot beings benasheh benoga benogabrakhanitecha bitachon blessing bmanashin boy brac breath buy call camp captured caused chafetz chaim chakayim chani chazaku ches cities combat come connected continuous continuously couldnt course cute decimated disconnected distort distorted edith efraim eretz existence explains explanation fast fearful felt fem fight fine finish forward gaon garantum garbage gashmuel gave gazette gives glyas goan golom goon goyims great grow guys hakalev hashav hashems hatumach help helping hero hour human kaviachol kept kinegad knows kochot kum lach lashonara leaders learned learns leaving leem life lived look lose main managed maraschian masuk matilin meaning mehol meraklim merit mimeno mkem mode moshe neshama nur order pack palsuk pan parashalik pasuch pedicumel plan powers punish pus put question rabbi rael ready real rebel refuel regular religion reminds search sefer send sever shalakh sharet shemirat show sign someone sony sorry sounds spear spice spoils spot support sustaining take taken talk talked techa tehem tells therefore thought thousands time together tries true trust tzaddik tzai tzavah understand used veatzum villanagan voteach vshalo vulner vvilna vvot wanted wants wars wasnt wont worthy wrath wrong yadam yahweh yardam yasharet yesod yisrael yitzhak zechuyot zefer",
+ "words": 1705,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

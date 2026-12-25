@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4wkiQRpD4IjNnY26tJuyJg",
+ "title": "Daily Mishna #70: Peah 3:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Harvesting in Patches",
+   "about": "Masekhet Peah 3:2, Bartenura, patches like leopard spots"
+  },
+  {
+   "at": 47,
+   "title": "Ripened Harvests and Peah",
+   "about": "harvesting at different times, Hakhamim, one extended harvest"
+  },
+  {
+   "at": 94,
+   "title": "Dill and Mustard Patches",
+   "about": "Rabbi Akiba, Hakhamim, dill and mustard seeds"
+  },
+  {
+   "at": 190,
+   "title": "Harvesting for Convenience",
+   "about": "harvesting part of a field early"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "case",
+  "person",
+  "counts",
+  "multiple"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Peah 3:2, discussing a case where a person harvests a field in patches. It explores whether harvesting ripened items at different times counts as multiple harvests or one extended harvest for leaving Peah. It also discusses dill and mustard seeds, noting where Hakhamim agree with Rabbi Akiba.",
+ "subjects": [
+  "Masekhet Peah 3:2",
+  "Leaving Peah",
+  "Harvesting in patches",
+  "Bartenura",
+  "Rabbi Akiba",
+  "Hakhamim",
+  "Dill and mustard seeds"
+ ],
+ "questions": [
+  "How does the Bartenura explain harvesting in patches?",
+  "Does harvesting at different times count as two harvests or one extended harvest?",
+  "Where do Hakhamim agree with Rabbi Akiba regarding dill and mustard seeds?"
+ ],
+ "quality": "good",
+ "terms": "שאינקלית תודה רבה זהו תגיד תרפת field אינדיבי הוא תהפסת תשתתת different dill harvest harvests later mustard planted weeks משנה עוד שזה agree comes example extended generally item leopard patches somebody החמים ובחילים יפה פעה שאוויףים שאתה שבחים תמוס akiva apache back bad bakiva considers convenience entire finish finishes first gives hachamim half hardal hashivet individual kittim leave left line location may mishnah ones pah patch peah places plants ripened seed spots still take talk talking tenura three time times took using wanted week whatever whenever writes youre zore בלתיים בשיער הכל הלמודים המנמר הרבה ובחור ועכה חמים יחדים כלחים לגת לתת מיחד מים מנמר מסכת נמר נעדת סטוקס עגן עומדים פאה פשוט פתגימל צדהו רחים שבחור תאה תקטוויץ",
+ "words": 371,
+ "language": "he",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

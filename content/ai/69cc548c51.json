@@ -1,0 +1,100 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1mCthSVHQV7DZaM9HOYByM",
+ "title": "Hobot HaLebabot Episode 55",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction to the Traits of Humility",
+   "about": "Hobot HaLebabot, humility, upcoming character traits"
+  },
+  {
+   "at": 61,
+   "title": "Bearing Insults and Foregoing Honor",
+   "about": "enduring insults, not standing on kavod, ma'avir al midotav"
+  },
+  {
+   "at": 118,
+   "title": "Rabbi Eliezer and Rabbi Akiba in Ta'anit",
+   "about": "Gemara Ta'anit, Avinu Malkenu, heavenly voice, kavod"
+  },
+  {
+   "at": 227,
+   "title": "Humility in the Amidah's Concluding Prayer",
+   "about": "Elohai Nesor, guarding speech, remaining silent to curses"
+  },
+  {
+   "at": 285,
+   "title": "Judging Favorably and Moshe's Humility",
+   "about": "dan le-kaf zekhut, Miriam, Aharon, Moshe Rabbenu"
+  },
+  {
+   "at": 430,
+   "title": "Spiritual Ambition and Being Satisfied",
+   "about": "striving for growth in Torah, happiness with one's lot"
+  },
+  {
+   "at": 485,
+   "title": "No Job Beneath a Servant of Hashem",
+   "about": "Aharon removing ashes, David dancing in Sefer Shemuel"
+  },
+  {
+   "at": 647,
+   "title": "Gentle Speech and the Restraint Challenge",
+   "about": "thoughtful speech, biting one's tongue, daily practice"
+  }
+ ],
+ "unsupported": [
+  "genuine",
+  "manifests",
+  "refraining",
+  "performing",
+  "menial",
+  "tasks",
+  "service",
+  "tanakh",
+  "clearing",
+  "aron",
+  "emphasizes",
+  "practice",
+  "holding",
+  "reactions",
+  "bearing",
+  "prayer",
+  "judging",
+  "favorably",
+  "spiritual",
+  "ambition",
+  "restraint"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses how genuine humility manifests in character, such as refraining from responding to insults, giving others the benefit of the doubt, and performing even menial tasks in the service of Hashem. He brings examples from Tanakh and the Gemara, including Moshe Rabbenu forgiving Miriam and Aharon, Aharon clearing the ashes, and King David dancing before the Aron. He also emphasizes speaking calmly and thoughtfully, and challenges listeners to practice holding back their reactions when insulted.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Traits of a humble person",
+  "Ma'avir al midotav",
+  "Masekhet Ta'anit",
+  "Rabbi Eliezer and Rabbi Akiba",
+  "Elohai Nesor in the Amidah",
+  "Dan le-kaf zekhut",
+  "Moshe Rabbenu",
+  "Aharon removing the altar ashes",
+  "David HaMelech dancing in Sefer Shemuel"
+ ],
+ "questions": [
+  "How does a truly humble person react when insulted or criticized?",
+  "Why was Rabbi Akiba answered in prayer when Rabbi Eliezer was not?",
+  "What does the Elohai Nesor prayer at the end of the Amidah teach about humility?",
+  "How does Moshe Rabbenu demonstrate the connection between humility and forgiveness?",
+  "Why did Aharon remove the ashes each day and King David dance in the streets?"
+ ],
+ "quality": "good",
+ "terms": "someone humble honor speak day hes speaks always dont never tongue comes humility kavod people theres time trait bite even job maavir means next others stand though baruch beneath benefit context difficult done doubt forgiving greater happy moshe olam power should somebody wife able accomplished achieve another back borei called dancing enough every gadol gives great hashem ill insult kohen make note person pray regards saying single small speaking thank today tremendous understands wonderful aaron adam aharon amidah anav better bible brings certainly challenge chavot come commanded continues didnt doesnt end fashion first greatest hakadosh himself hope inasmuch kafzichut king learned looking makes may meaning meod midhotav midotav nonetheless number rebbe seek seeking serving standing stature stop streets sure thats times tomorrow torah traits true truly wealth words yourself 29th against ago ahead akiva alan ali allow allows altar although amen amount answer answered ara arrived ashes asking avinu avot away badly bamoshe best bet bir bites bore bothers brought burned calmly came chabadot character chases chastised cherpatam class confident continue continuing conversation count criticism curse daribia david days deceitfully despite difficulties dignity discuss discussed dishrag dust easier ego ela eliezer elohai embodied embody embrace embraces eno era everyone evil examples exuding ezer famous famously feel figure find flip follows forgave friend fun gemara gently give giving goal god guilty hagadosh haron hashemesh hear hears heavenly helene high human inappropriate incorrectly instead insulted insults isnt items iyad jewish kabbalah kadosh kaps kavodo keafar kitzet kivah kol lashon lashonara last later leader learn lelayi leshonim levavot levovot lips list listen looks love maintenance makhpid makpid malkinu maseche maseh mekol meshivim midaber middod mince mine miriam mirma mitzvot moment months mouth nafshi necessary needs netzor notion obviously opened order otherwise part perhaps pesukim pick pirkei please positively praying quotes rabbeinu rabbis read recognize recognized reflect regarding remain remained remove respect respond resting ribbi runs satisfied second sees sefer servant shama shemuel shezeh shomim shouldnt show side silent singing sorry soul specifically spoke sponsored status stay story strength success sun supplication taanit take talks ten therefore thought thoughtfully tidom tihyeh tizku token took tool trash tremendously turn unbecoming understood used vaish veaish veamar veen velim veohavav vesiftotai vezeh vichut vindicate vkvuratoo vnafshi voice walk waste weapon went whatever whos write writes writing wrote yields youre",
+ "words": 1811,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

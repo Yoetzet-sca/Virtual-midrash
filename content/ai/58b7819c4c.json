@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:1n8078aid",
  "title": "Halacha: Clogged Sink or Toilet on Shabbat",
@@ -8,47 +8,45 @@
  "chapters": [
   {
    "at": 0,
-   "title": "A sink where water does not leave",
-   "about": "Sink and water issues on Shabbat"
+   "title": "Water Not Exiting on Shabbat",
+   "about": "sink, water not exiting, Shabbat"
   },
   {
    "at": 47,
-   "title": "Involving a non-Jew במקום צורך גדול",
-   "about": "Speaking to a גוי and צורך גדול"
+   "title": "A Goy and Soreh Gadol",
+   "about": "goy, soreh gadol, Min HaTorah"
   },
   {
    "at": 94,
-   "title": "Water passing slowly and hot water",
-   "about": "Pumping once or twice and hot water"
+   "title": "Water Passing Slowly and Hot Water",
+   "about": "pumping once or twice, hot water"
   }
  ],
  "unsupported": [
-  "observance",
-  "fills",
-  "leave",
-  "done",
-  "passes",
-  "instructions",
-  "given",
-  "time",
-  "צורך",
-  "involving",
+  "exit",
+  "permitted",
+  "mentions",
+  "exiting",
+  "soreh",
+  "gadol",
   "passing"
  ],
  "claims": [],
- "summary": "Rabbi Bassoul discusses Shabbat observance when a sink fills with water and water does not leave. He reviews what can be done if water passes through slowly, whether one may pump once or twice, and whether hot water may go into the sink. He also addresses instructions given to a non-Jew at a time of צורך גדול.",
+ "summary": "Rabbi Bassoul discusses a sink on Shabbat when water does not exit at all. He addresses what is permitted if water goes through slowly, such as when one pumps once or twice. He also mentions hot water in a sink.",
  "subjects": [
   "Shabbat",
-  "כיור (sink)",
-  "Pumping water on Shabbat",
-  "מים רותחים (hot water)",
-  "גוי on Shabbat",
-  "צורך גדול"
+  "Sink",
+  "Water not exiting",
+  "Water passing slowly",
+  "Pumping once or twice",
+  "Hot water",
+  "Soreh gadol",
+  "Goy on Shabbat"
  ],
  "questions": [
-  "May someone pump a sink once or twice on Shabbat if water passes through slowly?",
-  "Can hot water be put into a sink on Shabbat?",
-  "What may be told to a non-Jew on Shabbat במקום צורך גדול?"
+  "What is the law if water does not exit a sink at all on Shabbat?",
+  "Can someone pump once or twice if water goes through slowly?",
+  "Is hot water permitted in a sink on Shabbat?"
  ],
  "quality": "poor",
  "terms": "תודה תחתות תחתת אני יפה רבה תגיד אבל עוד ענגו שאתה שלטרסים תגידה תחת אית גוי גורמי דבי ואתה כמה כמו לבן לגביר מנה ננגו שאולה שוב תגידו תעביר תתל atli pump shabbat slowly twice water אדא אדייץ אדימא אולי אייב אישהפ אכלב אלן בזה ביריון בלב במקום בשבית בתוך בתוכו גדול דהלכה דומה הולדה הלוואים הלויית הלנגה המעם הקיור הרפואה התורה ובחור וגם והם וודר וזיג ויש וכך וכן וכתוב ולוואים ונגמילה ועד ועלי ועמיימא ושבל ושטריים זקייב חדם חיים חשש ידי יוסי כבי כושר כיון כלל כמכן כתובר לבייע לגמרי להגיד להעכב לחיסטה לךאיב לשפוך לתוך מבורך מהם מוישראל מותר מים מלחתו מנו נבואה נווותו נחלו נסלם נעדו נקייב סוב סוד סלפש עבוד עבר עוברים עלו עליו עלך עצית עקיור עשירות פיור פעם פרסת פתוח צולח קבולה קלט רבותיי רגרדי רותשים רפאה שאיגית שאין שבא שבל שהיה שויו שלו שלום שלמה שנסתם תבואי תגור תורא תחולה תחתבלו תפלבי תקי תרו",

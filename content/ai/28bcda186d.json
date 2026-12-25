@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:l04om6fcm",
+ "title": "Halachot of Not Speaking During Tefillah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Speaking During Tefillat Arbit and Barekhu",
+   "about": "Tefillat Arbit, Hazan, Barekhu, assur ledaber"
+  },
+  {
+   "at": 45,
+   "title": "Teaching of Rabbi Elazar and Eliyahu HaNavi",
+   "about": "Rabbi Elazar, Eliyahu HaNavi zachur latov"
+  },
+  {
+   "at": 90,
+   "title": "Interruptions During Keri'at Shema and Amidah",
+   "about": "Keri'at Shema, berakhot, Amen Yehe Shemeh Rabba, Amidah"
+  },
+  {
+   "at": 139,
+   "title": "Maintaining Focus During Tefillah",
+   "about": "tefillah, phones during prayer, Amidah"
+  }
+ ],
+ "unsupported": [
+  "laws",
+  "against",
+  "tefillat",
+  "arbit",
+  "throughout",
+  "prayer",
+  "service",
+  "interruptions",
+  "kaddish",
+  "barekhu",
+  "keriat",
+  "shema",
+  "amidah",
+  "referencing",
+  "involving",
+  "elazar",
+  "eliyahu",
+  "hanavi",
+  "zachur",
+  "latov",
+  "maintaining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul discusses the laws against speaking during Tefillat Arbit and throughout the prayer service. He addresses interruptions during Kaddish, Barekhu, Keri'at Shema, and the Amidah, referencing a teaching involving Rabbi Elazar and Eliyahu HaNavi zachur latov.",
+ "subjects": [
+  "Tefillat Arbit",
+  "Speaking during tefillah",
+  "Kaddish",
+  "Barekhu",
+  "Keri'at Shema",
+  "Amidah",
+  "Rabbi Elazar",
+  "Eliyahu HaNavi zachur latov"
+ ],
+ "questions": [
+  "Is one permitted to speak during Tefillat Arbit?",
+  "What are the restrictions on speaking between Kaddish and Barekhu?",
+  "Can one interrupt or speak during Keri'at Shema and its berakhot?",
+  "What story is told about Rabbi Elazar and Eliyahu HaNavi zachur latov?"
+ ],
+ "quality": "poor",
+ "terms": "אמר לברכ שמספר",
+ "words": 279,
+ "language": "ar",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

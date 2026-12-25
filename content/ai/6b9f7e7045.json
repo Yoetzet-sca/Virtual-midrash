@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:sm0mslmfl",
+ "title": "Beracha on Assur Food in Sakana",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Berakha on food that is assur",
+   "about": "Doctor instructions and berakhot on assur food"
+  },
+  {
+   "at": 45,
+   "title": "Non-kosher food, yain nesek, and Yom Kippur",
+   "about": "Chicken soup that is not kosher and Meir Merotenborg"
+  },
+  {
+   "at": 94,
+   "title": "Eating on Yom Kippur when told by a doctor",
+   "about": "Permission to eat on Yom Kippur and making a berakha"
+  },
+  {
+   "at": 145,
+   "title": "Dangerous situations and counting in a group",
+   "about": "Assur food in danger and counting with two people"
+  }
+ ],
+ "unsupported": [
+  "someone"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul addresses whether a person makes a berakha when eating food that is assur because a doctor said to eat it in a dangerous situation. He discusses opinions regarding foods like chicken soup that is not kosher, drinking yain nesek, and eating on Yom Kippur. He also considers whether someone eating such food counts with two others in a group.",
+ "subjects": [
+  "Food that is assur",
+  "Doctor instructions to eat",
+  "Berakha on assur food",
+  "Chicken that is not kosher",
+  "Yain nesek",
+  "Meir Merotenborg",
+  "Eating on Yom Kippur",
+  "Dangerous situations",
+  "Counting in a group"
+ ],
+ "questions": [
+  "Does a person make a berakha if a doctor told him to eat food that is assur?",
+  "What is the law regarding drinking yain nesek or eating soup that is not kosher when a doctor says to eat it?",
+  "Why does Meir Merotenborg say that someone eating on Yom Kippur makes a berakha?",
+  "Can a person eating food that is assur be counted with two other people after eating?"
+ ],
+ "quality": "good",
+ "terms": "eat eating hes doctor food make told beezadon chicken kippur sur yom bar case coach enjoying even kosher should somebody soup sure suv though type aaron add allowed arofei around beginning behem beheterakah berakhah bfkudat bim brings certain chair chala compare count dangerous day doesnt drinking eight else end eno gave good group health hear hebe himself holidays imachan intentionally kapoor kashar kha khad khalaf kol kosheh long making man mazon mebarei mechip megberachah meir merotenborg mess mevarei mirakha mistake moon need nemelot nesek noun omeim opinion part permission person present rakah regular rekata saab shouldnt since situation sore supposed thats theyre time today torah total tried umair utrepoz vatech vatsof velo vihole watch whether wrong yain yameem youre zayel",
+ "words": 388,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

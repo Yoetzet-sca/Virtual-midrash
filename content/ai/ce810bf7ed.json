@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4Pou07QcWJxYMh0LTbDomk",
+ "title": "Rabbi Moshe Tobal – Parasha Be’halotecha \"Making like Kodesh\" | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Flame and the Neshama",
+   "about": "menorah, ner, neshama, ruchniyut"
+  },
+  {
+   "at": 93,
+   "title": "Traveling from Har Hashem",
+   "about": "pasuk, child running from school, travels"
+  },
+  {
+   "at": 232,
+   "title": "Question on Traveling Al Pi Hashem",
+   "about": "heart, love of Hashem, misvot"
+  },
+  {
+   "at": 278,
+   "title": "Rava Answers the Tzeduki",
+   "about": "accepting Torah, ahava overrides reason, Rashi"
+  },
+  {
+   "at": 370,
+   "title": "The Ramban on the Midbar",
+   "about": "Ramban, meraglim, midbar"
+  },
+  {
+   "at": 418,
+   "title": "Bringing Kedusha into Mundane Acts",
+   "about": "misva, yearning for Torah, kedusha, work"
+  }
+ ],
+ "unsupported": [
+  "menorah",
+  "reaching",
+  "toward",
+  "statement",
+  "running",
+  "contrasting",
+  "guidance",
+  "keeping",
+  "return",
+  "study"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses Parashat Behaalotekha, explaining how the flame of the menorah compares to the neshama reaching up toward Hashem. He analyzes Hazal's statement that Kal Yisrael traveled from the mountain like a child running from school, contrasting this with their love of Hashem and misvot. He concludes with practical guidance on keeping kedusha in mundane acts by yearning to return to Torah study and misvot.",
+ "subjects": [
+  "Parashat Behaalotekha",
+  "Menorah and the neshama",
+  "Ketinok haboreah mibet hasefer",
+  "Love of Hashem and misvot",
+  "Rava and the Tzeduki",
+  "Rashi",
+  "The Ramban",
+  "Bringing kedusha into mundane acts",
+  "Meraglim"
+ ],
+ "questions": [
+  "How is the flame of the menorah compared to the human neshama?",
+  "Why did Hazal compare the travels from the mountain of Hashem to a child running from school?",
+  "What did Rava answer the Tzeduki regarding accepting the Torah before hearing details?",
+  "How can a person bring kedusha into mundane actions like eating, sleeping, and work?"
+ ],
+ "quality": "good",
+ "terms": "hashem youre thank back mitzvot pasuk learning love mitzvah never person thats torah away makes whole yisrael acts another class disconnect flame give handle hes kiddushah means moved mundane parashat saying should usually wish able asked bring brings cant come feeling gimel goes happened ill last leave listen month neshama overrides ran regular shalhevet therefore theyre time traveled weeks without years accept achvede adan afraid along alpi always answered ardoresh attaching avodah baharot bamadbar bar batino bear ben bet beyond bezat bnei boteach botech bunch case chazal child comparable completion connected connecting created cutting day dedicated disconnecting done doresh eating echa end ended even explain explains finish fits gim great group haanan haboreach hadashimaya hamikdash hand happiness happy harashem hasenai hasephem havah heart hearts himself hmm honor however initiative introduce introduced ish israel jumping june kadosh kalah kalai kavorei kedushah ketinok kinead kipitino klai kleiser lama lantz learn least left life light lives longer low lowered made main make maseh mazayim meaning medaglim meharashen mesechet metzvah mibit michael mid midbar minute moshe mountain move moze mrs nachat name nation neirot net nishamot nishmat nnn offered offering ourselves paisuk panasha paran parashah part pay pedec pedicle perek pericute piyashen planet possible proper psychologist question rabbi rabbis rachel ramban rash rashi ratzon rava ray reacts reason ruchmiyut runs samas school season sefer sent seven shabbat shemish show similar since sleeping smarter soup starts stay staying stefan tadashmayar telling thinking tiner told tzeduki uncle vaisu vasinai vayisubarishona via vitesh whatever whats work works wow yearning yechad yilu yinishmat yisum yisuu yod yorbet ziyat",
+ "words": 1201,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

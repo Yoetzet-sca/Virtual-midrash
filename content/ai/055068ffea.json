@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0xEBYSi53yZjudgxKGxnSH",
+ "title": "Rabbi Ike Hanon – Pesahim 60a-60b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "One avodah or two avodot in the Mishna",
+   "about": "Shehita, Zerika, thoughts of lishma and shelo lishma, Rabbi Meir and Rabbi Yose"
+  },
+  {
+   "at": 93,
+   "title": "Slaughtering for eaters and non-eaters",
+   "about": "thoughts of eaters and non-eaters, Shehita, Zerika, minority of eaters"
+  },
+  {
+   "at": 531,
+   "title": "Trying to prove the Mishna and Rambam's ruling",
+   "about": "lack of proof from later mishnayot, Rambam, Hatat and Pesah"
+  },
+  {
+   "at": 826,
+   "title": "Slaughtering year-round for Pesah and Shelamim",
+   "about": "slaughtering a sheep year-round, thinking it is a Pesah and a Shelamim"
+  },
+  {
+   "at": 1335,
+   "title": "Comparing Ereb Pesah to the rest of the year",
+   "about": "Shehita thoughts, Ereb Pesah, year-round, Shelamim, invalid Pesah"
+  }
+ ],
+ "unsupported": [
+  "speaks",
+  "ereb"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines whether the Mishna speaks of one avodah or two avodot when a Korban Pesah is slaughtered lishma and shelo lishma. He discusses the disagreement between Rabbi Meir and Rabbi Yose regarding having two thoughts during a service. He also analyzes a case where an animal is slaughtered year-round with thoughts of both a Pesah and a Shelamim.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Korban Pesah lishma and shelo lishma",
+  "Rabbi Meir and Rabbi Yose",
+  "Thoughts of eaters and non-eaters",
+  "Shehita and Zerika",
+  "Rambam on improper thoughts",
+  "Slaughtering a Korban Pesah year-round",
+  "Masekhet Zebahim and Shelamim"
+ ],
+ "questions": [
+  "Does the Mishna speak about thoughts during one avodah or two separate avodot?",
+  "What is the rule when someone slaughters a Korban Pesah for both eaters and non-eaters?",
+  "Which korbanot must be brought lishma to be allowed on the Mizbeah?",
+  "What is the status of an animal slaughtered year-round for both a Pesah and a Shelamim?"
+ ],
+ "quality": "good",
+ "terms": "pesach thats mishnah thinking thought shlamim question kosher eat korban saying meaning cant thank hes sake slaughtering read wrong even people shechita today youre blood case example later pasul 14th bring make should allowed fact service trying dont take theres theyre makes reason according avodot doesnt first good invalidate kasher problem sheep thoughts time answer day different either lishma sprinkling still allow back eaters eating guy new non nothing ones person possibility rabbi rambam since slaughter slaughtered chathat end gemara hold invalid last mind mizbeach proof regular services spread talking therefore agree animal bet brought cannot come debate didnt done figure forces fourth garbage guess head kavanaugh keep korbanot long matter matters means might need owner page ready round shalom sorry sprinkle sure though whats wont year accident always another article ashid asking aspect asur ate author based braithah burn cases changed chatat comes correct dead decided designating difference discussion eslamim every everybody forget four fulfill general goes great guys half hour ill introduce invalidates invalidation kavana knock learned leokhav leokhlav line look lshem machshava machshevet may meir mentioned minority mishnayot months negate obligation october opposed opposite order part pasuk pasuul perek phase physically point possibly process psul rules separated set shalami shalamiim shalamim shalim shekita shlamyim shouldnt show sin slightly somebody somethings sprinkled started takes tameh thinks three topic totally tuesday understand unsure usually wear weve word yesterday yose zedekah zedika 1v1 abimeir able abodot abudahat accept achatat admissible agrees alehu aleph allah already ambiguous amen amin amulud answers anybody anymore anyway apparently appetite arel argue asks attempt attempts avodah away baam baby background backup bad baer ban becomes behalf bekadashim believe best bezerika bezirika bezrikah bible bidaitah big bishad bishte bminia bomb bottom boudah briefly bringing brit call carrying catching certain church cohen combined comfortable commentaries complicated condition connect construct consumed coughs couple course days dein department depending detaches dibs diomara earlier ede elah entertaining ere esha exact explains external february felt ficla final fine force frequently funny getting give gmanach gmanah gmarah god grandest guessed gvonad haadol habamina hafrasat hagimau halacha halachot halakhala halchal hamaseh hameh hamittash hamoud hamu hamudbet happen happened happens hard hashiv hat heres heshvan himself hmm holacah ibai ignoring improper inema interesting invalidated irdiah ironically irrelevant islamim isnt itd ive january judaism kabbalah kabir kbaraa kemoshit khazait khorban kigon kmarah knife knocking kod kohen korach korah kulban lambdas language lav laws leader learn leaves lechashev lishmaa lishmaq lishmo lishmoah listen literally local maaseh machshavat machshavot made maho main makhluket man marcherle maris marry masechet mattered meaningless mechanics mechanism mention michael michelin mid middle midi milah miracle mistake mizmeh mizrahi moment month move mud needs negated negates nekona never newtet next night nine nisan notes nun oakhlin obligated ochlin offered older original otherwise overrides pasla pass passed passover passual pasu pasur peraita performed phases phenomenal picked place portion precondition previous probably prove proved psuv quain quote quran rashi rbioser reading reasons rebiyose reeshan remove required research rest robert rochlin rotisserie route rule sabah sacrifice samech second seems sense sent separate separating separation settle settles settling shachatul shahatu shahita shalamiyam shall shamim shechitah sheena sheet shehitah shekhetah shekhi shekidah shekitat shelo shema sherman shes shilol shiloli shlamihim shlemium shmoa shul sick side sides similar simple sipi six solution somewhere sound spam special spent stages start step stigmatized stuck succeeded successful suck sudden supposed switched tafis takabalaj taking tashimah tashimahs tashmah tashmeth tell temehanya tessach teth tetvav theoretical theoretically theyll third thod thousand throw try tsa tsepha turning uma understanding validate versus vishelol visited vshalo vshechita weak welcome wheres whiteboard whos wide wins within woman wool work works wouldnt yimotashana yishma yosef yoseh zavachim zedekam zero zidika zidikah zirikah",
+ "words": 4753,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:58rUBjZotBMSS5QoET7hyU",
+ "title": "Daily Mishna #69: Peah 3:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Squares of Grain Separated by Olive Trees",
+   "about": "Malbenot HaTibuah, olive trees between squares, Bet Shammai view"
+  },
+  {
+   "at": 71,
+   "title": "The View of Bet Hillel and Peah on Olives",
+   "about": "Bet Hillel ruling, one big field, olive obligation in Peah"
+  },
+  {
+   "at": 129,
+   "title": "Agreement When Edges Touch",
+   "about": "Bet Shammai agreeing with Bet Hillel, touching edges, one square for all"
+  }
+ ],
+ "unsupported": [
+  "perek",
+  "given",
+  "case"
+ ],
+ "claims": [],
+ "summary": "This class covers Masekhet Peah, Perek 3, Mishna 1, regarding squares of grain growing with olive trees between them. It explains whether olive trees serve as a separation so that Peah is given from each square individually according to Bet Shammai or from one square for all according to Bet Hillel. It concludes with the case where Bet Shammai agrees with Bet Hillel because the edges touch.",
+ "subjects": [
+  "Masekhet Peah 3:1",
+  "Squares of grain",
+  "Malbenot HaTibuah",
+  "Olive trees as a separation",
+  "Bet Shammai",
+  "Bet Hillel",
+  "Giving Peah for olives",
+  "Grain squares with touching edges"
+ ],
+ "questions": [
+  "Are olive trees between squares of grain considered a separation for giving Peah?",
+  "What does Bet Shammai say about squares of grain separated by olive trees?",
+  "Why does Bet Hillel view the squares of grain as one big field?",
+  "Under what condition does Bet Shammai agree that Peah from one square covers the whole field?"
+ ],
+ "quality": "good",
+ "terms": "field peah olive give squares separation considered even individually mishnah next thats trees bethelel touching chidush giving grain growing square tree according beit bet big different doesnt dont else fact grew happen learn may obligated olives pedek person shammai since theres theyre though agree agreed agreement aleph asheh come connected demarcates discuss discussing discussion edges entire every extra fields finishes fully gimel grains green hakol hatibuah hayav hayud helel hillel item kamash last leave lesson malan malbenot masechet matter meehad mentions meodavin middle object paah pah pea people point poor property randomly rest rose saying section separate separating serves sheim shudot single somebody spent teaches telling throughout time umodim unique whatever whats whole worth year youre",
+ "words": 536,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

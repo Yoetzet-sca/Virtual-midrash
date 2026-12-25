@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4vWCVfIK9bnH4IZFBm7CZs",
+ "title": "Daily Mishna #71: Peah 3:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Moist Onions for the Shuk and Dry for Storage",
+   "about": "onions, shuk, storage, separate peah"
+  },
+  {
+   "at": 97,
+   "title": "Chickpeas, Vineyards, and Thinning Onions",
+   "about": "chickpeas, vineyards, grapes, hamedel"
+  },
+  {
+   "at": 159,
+   "title": "Harvesting for One Purpose (Me'ahat Yad)",
+   "about": "me'ahat yad, one purpose, leftover onions"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "picked",
+  "receive",
+  "cases"
+ ],
+ "claims": [],
+ "summary": "This class studies Mishna Peah 3:3, examining how to give peah when harvesting onions in stages. It explains why crops picked for different purposes, such as moist onions for the marketplace and dry onions for storage, receive peah separately, while also addressing chickpeas and vineyards. The lesson also explores cases where a person thins a crop or harvests for one purpose from what is left over.",
+ "subjects": [
+  "Mishna Peah 3:3",
+  "Peah from moist onions and dry onions",
+  "Selling at the shuk and keeping for storage",
+  "Two different purposes for planting",
+  "Chickpeas and vineyards",
+  "Thinning out crops (HaMedel)",
+  "Harvesting for one purpose (Me'ahat yad)",
+  "Hakhamim"
+ ],
+ "questions": [
+  "Does someone who picks onions for the marketplace and for storage give peah separately?",
+  "What is the halakha when harvesting chickpeas or grapes?",
+  "How does a person give peah if they pluck onions only to thin the field?",
+  "Can a farmer give peah from leftover onions for the entire crop if it was all for one purpose?"
+ ],
+ "quality": "good",
+ "terms": "onions give peah different mishnah hes field person plucking leave leaving moist purpose purposes reason day doesnt dry end ground happens harvest left storage therefore vcheen yad bekerim bigger crop first gimel grapes grow hachamim half hameshoar happening harvesting individually last later mechat min noten patches pea plucks ripe room since situation somebody take theres vineyard wants agree ala allow allowing another baafunin bring case chalik chat chickpeas consider considered continue correct enough entire even grouped ham hamedel harvests items kol locations marketplace mashashiyed masichet means mededel onion order patching patchy peat peot peve planting previous rishnah sell separately shuk similar smaller sold stages taking talk theyre thin thinning time together totally use wasnt wet whos",
+ "words": 644,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

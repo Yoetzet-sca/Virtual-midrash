@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "sp:2QcwJmNon39mE1OVFZ6RJg",
  "title": "Hobot HaLebabot Episode 52",
@@ -8,79 +8,55 @@
  "chapters": [
   {
    "at": 1,
-   "title": "Introduction to Sha'ar HaKeni'ah",
-   "about": "opening of the chapter on humility in Hobot HaLebabot and its core definition"
-  },
-  {
-   "at": 52,
-   "title": "Physical Manifestations of Humility",
-   "about": "soft speech, patience, anger control, and behavioral signs of inner humility"
+   "title": "Sha'ar HaKeni'ah and the Trait of Humility",
+   "about": "Hobot HaLebabot lowliness speaking softly controlling anger"
   },
   {
    "at": 101,
-   "title": "Humility versus Self-Deprecation",
-   "about": "balancing healthy self-confidence and self-worth with knowing one's place"
+   "title": "Humility and Self-Confidence",
+   "about": "self-respect self-esteem knowing one's talents and place"
   },
   {
    "at": 225,
-   "title": "Humility Toward Man and God",
-   "about": "distinguishing humility felt toward other people from humility before Hashem"
+   "title": "Two Arenas of Humility",
+   "about": "humility toward other people and toward Bore Olam"
   },
   {
    "at": 272,
-   "title": "Humbling Life Experiences",
-   "about": "illness, suffering, receiving kindness, unpaid debts, and wasted potential"
+   "title": "Sickness and Suffering as Humbling Experiences",
+   "about": "losing control of health suffering and recognizing hesed"
   },
   {
-   "at": 466,
-   "title": "Mortality and Reflection",
-   "about": "approaching the end of life, utilizing talents, and daily reflection"
+   "at": 409,
+   "title": "Recognizing Sins and the End of Life",
+   "about": "wasted time potential limited time and death"
   }
  ],
  "unsupported": [
-  "introduces",
-  "gate",
-  "quality",
-  "patience",
-  "bodily",
   "behavior",
-  "true",
   "rather",
-  "keeping",
-  "check",
-  "hashem",
-  "foster",
-  "illness",
-  "mortality",
-  "manifestations",
-  "versus",
-  "toward",
-  "reflection"
+  "facing"
  ],
- "claims": [
-  "Rabbi Tobias introduces the gate of humility, Sha'ar HaKeni'ah, in Hobot HaLebabot, examining how Rabbenu Bahya defines this spiritual quality and how it manifests in speech, patience, and bodily behavior."
- ],
- "summary": "Rabbi Tobias introduces the gate of humility, Sha'ar HaKeni'ah, in Hobot HaLebabot, examining how Rabbenu Bahya defines this spiritual quality and how it manifests in speech, patience, and bodily behavior. He explains that true humility does not mean low self-esteem or self-deprecation, but rather knowing one's talents while keeping ego in check before other people and before Hashem. The class also reviews life experiences that foster humility, including illness, suffering, debts, recognizing wasted potential, and confronting mortality.",
+ "claims": [],
+ "summary": "Rabbi Tobias opens the chapter on Sha'ar HaKeni'ah in Hobot HaLebabot, explaining what humility is and how it manifests in a person's behavior and speech. He explains that humility coexists with self-confidence and self-respect rather than self-deprecation. He also discusses experiences that humble a person, including sickness, suffering, recognizing wasted time, and facing the end of life.",
  "subjects": [
   "Hobot HaLebabot",
   "Sha'ar HaKeni'ah",
-  "humility (anava)",
-  "spiritual character traits (midot ha-nefesh)",
-  "self-confidence versus self-deprecation",
-  "humility toward other people",
-  "humility before Hashem",
-  "sickness and suffering as humbling experiences",
-  "recognizing wasted potential and time",
-  "mortality and life reflection"
+  "Humility",
+  "Self-confidence and self-esteem",
+  "Controlling anger",
+  "Sickness and health",
+  "Suffering and hesed",
+  "Humility before HaKadosh Baruch Hu"
  ],
  "questions": [
-  "How does Hobot HaLebabot define humility, and how does it manifest in one's actions?",
-  "How does true humility differ from having low self-esteem or self-deprecation?",
-  "What are the two arenas of humility described in the text?",
-  "Which life experiences cause a person to become humbled before Hashem?",
-  "Why does the realization of wasted potential or the approach of death prompt humility?"
+  "What does Hobot HaLebabot describe as humility?",
+  "How does humility manifest in a person's speech and actions?",
+  "Can humility coexist with self-confidence and self-respect?",
+  "What experiences humble a person before HaKadosh Baruch Hu?",
+  "How does a person experience humility toward another human being?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "humility humbling time experience person self life perhaps humble need recognize baruch chavot day god hakadosh make myself sense wasted writes another comes course halevavot human regards behave body confidence debt given health important left place realize talents able away back cant case chapter chesed conclusion context control end experiences feel forbid gave goes great hope humbled incredible incredibly itself loses manifests note nothing owe resources respect shows sickness somebody someone speak spiritual suffering take talented terms theres today tragedy trait understand unfortunately 26th acquiescence afterwards ahead akhar alaha alan allow allows anger angry arenas avot balance barmena becomes beet begin behaves beracha bet better birachot bore brain certainly chain character chovot class cliche coexist come coming confident confused considering cowering create death defined defines deluded depends deprecating deprecation different difficult discussed discusses doesnt done dont ego else energy episode erka esteem etzla everyone example exclusive favor feels financial financially first focus form forward front getting gift gifted gifts gives gone gratitude greater haevvarim hakaas hakiniah halashon halavavot halev hama helene hit honor horizon however humbles illustrate implemented importance inability inadequate induce intellect internalizes intimates jumping knowledge lack lastly later learn less limited line loneliness longer loss low lowliness lowly makes manifested may means mehem mida mimidot mitzvot months mostly moving mutually namuch narcissistic nefesh new number often olam omid opens opportunities opportunity others otherwise ourselves outset overly overstep part pay penic people peric persons physical planet point potential power proud putting quick rabbis raka realizes recognizes relationship repay revenge second shaar sham should sick silly sins small softer sooner speck sponsored stature step story strong suffers table talking tell thank thought ticking tiskul top torah transformed treat umiut umiutaneke unanticipated unbelievable unbelievably use used usually value veakol veanava vhim vkaashet vshachuta walk without wonderful worship worth wouldnt write wrong yashev yerauototeha yikholet youre",
  "words": 1387,
  "language": "en",

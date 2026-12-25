@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:04ViwqEnXyErS1danxnaV7",
+ "title": "Rabbi Joseph Dana – Halacha from Berachot 22b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hilketa on Ba'al Keri and Rashi's Explanation",
+   "about": "Gemara Berachot, 40 seah, mikveh, Rashi, Rabbi Yehuda ben Betera"
+  },
+  {
+   "at": 267,
+   "title": "Tosafot on Torah Learning Versus Tefillah",
+   "about": "Tosafot, dipping, tefillah, prayer, Ri"
+  },
+  {
+   "at": 589,
+   "title": "Rambam on Ezra's Decree and Why It Was Nullified",
+   "about": "Rambam Hilkhot Tefillah, Ezra, Bet Din, chickens, repeal"
+  },
+  {
+   "at": 1052,
+   "title": "Shulhan Arukh, Tur, and Mishna Berura on Reasons",
+   "about": "Shulhan Arukh, Tur, lightheadedness, seriousness, Mishna Berura"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "cancellation",
+  "presented",
+  "discussed"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana examines Gemara Berachot 22b regarding whether a ba'al keri must dip in a mikveh or pour water to learn Torah or pray tefillah. He reviews the explanations of Rashi and Tosafot about Rabbi Yehuda ben Betera, and details how the Rambam explains the decree of Ezra and its cancellation. He also compares the reasons presented by the Rambam and the Tur as discussed in the Shulhan Arukh and Mishna Berura.",
+ "subjects": [
+  "Berachot 22b",
+  "Ba'al keri dipping in a mikveh",
+  "Rabbi Yehuda ben Betera",
+  "Rashi on Rav Nahman bar Yitzhak",
+  "Tosafot and the Ri on tefillah",
+  "Rambam on Ezra's decree",
+  "Repeal of the decree on ba'al keri",
+  "Tur and Shulhan Arukh",
+  "Mishna Berura"
+ ],
+ "questions": [
+  "Why does Rashi say we follow Rabbi Yehuda ben Betera rather than the Gemara's statement of hilketa?",
+  "Does the suspension of the decree apply only to learning Torah or to tefillah as well according to Tosafot?",
+  "Why did the rabbis repeal the decree that a ba'al keri must dip before praying or learning?",
+  "What different reasons do the Rambam and the Tur give for why Ezra singled out a ba'al keri?"
+ ],
+ "quality": "good",
+ "terms": "thats dont torah rabbis reason hold rambam halakha hes need doesnt ben decree gemara people pray rabbi saying water brought every later learning line made whole youre alright baal dip even guy keri learn prayer read time according back commenting different else explain look means page yehuda came court eat following holding ill impure last latest never next problem rav ravah reasons second shema sure thank therefore though tosafot wash wife wives wouldnt against already aruch batra bet betera bin caught din enough fire frequently head heart idea impurities impurity jewish law likely maran mikveh mishnah moment morning nachman nothing order overlapping person pour pure quote relations remember saw scholars seah seriousness should shower simply tefilah tefillah telling tevila tur usually week werent words yisrael aleph allowed ambaam baalkeri ball baritzhak bechol become betara bih book bottom cannot come comes correct day didnt dine earlier end ever everybody explained ezra first follow forth frequent full give good halakhas hand hands happened hell himself issue kabin kedit lamb lands less level life lift light lightheadedness main make margil mcveigh meat mentioned min natural nullified period photocopies pleasures progression purposes rashi reacting regular repealed roche sacrifice shukhan sick someone specifically stop suspended tells text theyre told tuma used vaalkeri wanted whatever whats whatsoever within wont world write wrong yom abed abham ability able accepted act added admission ado afabishyeh afilu afle aflukta afterwards aharken ali alone amara amongst another anyone anywhere apartic archives argues around arut asking asur ava baaleah baali bad balcony balkhadi balkhari baltetti bam baptophila bari batrahu bdra bealbayim bean bechira becomes bed beherl beit bekar bekhtera belet believe beteraq beteras beudah beyuhuda bichol bidhizek bill bim bisharad bishinaru bishom bitlu bitra bkrat bob body bomb bring brings brudah brula budan cabel calut cant care careful carry cast catching certain chicken chickens chilled chole choleh chose church chutz clarifies cleanse coming common contemporary countries cover covid custom daltta dark davan david deal deals dean decision deemorae deparsach depends depligialibe derabanan dhaman dide differ difference dina dipping dips divere divret done dot dots echa ein either ela emma emorah emphasis ended ends engaged entire etc evet exactly explanation extremely fear feel figure filled fizzles flesh flip focus foil follows forab fort forward fourth frequency gashi gbeh gets gezerah gibberish gift gosh great guess hachameen hachami hakkameen halakhah halakhaz hans hantah happening happens haqifidu haqqana haqqqashut hashim hashtag hava headed hear hearted heres hichon hil hilcheta hilchot hilketah hizkinu honest important inameh including inner interesting islam israel izra judgment kamer kedi ketat khitak kifila kiliyashvab kir kumah kushaka laqatz leficha leonso liakhirin licensed lines lived looks love machmir makhloket matter mcveh megved megveh mekabelim member mentality mention message messiahs metara middle might mikolatemeim minutes mipayla mishka mission mitisha miudah murray nachmani nahagu name nameh names nashi nashim negative neshotehem normal notes number opinion opposed opposite osef otah others pages pashta pick piece pin pocket points possible post pours practice praying prays prepare printer progressed proper prophet purity put putting qasafo question quickly quoting rahman rambas rare rarely rashis rashma rather rationale reach reading real realize reb rejected relevant repeal repealing repetize rest ruddak ruh run sage saphoth sarich seconds seemingly seen sent separate sephardic serif serious shachan shah shakabim sheamdu sheet shehotsiw sheikbol shes shilof shizbo show shri shukhar shulchan shulchanalukh side sight similar sinai single sit situation sorry sounds specified spread spreading states steadfast stomach stuff sujah system tabila takana takanah take takes talk talked talking tamigoli tamila tanyar tebila teela tell temein tera tevilah themselves times tivret today tomorrow tool top towards trepidation trickier tune type types tzhak tzvilah ube ubed uda udabari understands unraveled upireh vahil veah vepi veri version versus vine vintana washed wasnt weve whos wide wild without work worked working writes yaumer yehudah yesterday yeu yitzhak yourself yudabin zahav",
+ "words": 3013,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

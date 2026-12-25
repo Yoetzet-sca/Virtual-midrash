@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3mwLYsNteBLShlNplpXnXd",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 11 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reading Mizmor Mem Zayin Before the Shofar",
+   "about": "Mizmor Mem Zayin in Tehillim, reading it seven times, Tekiat Shofar"
+  },
+  {
+   "at": 49,
+   "title": "Hashem as King in Mizmor Mem Zayin",
+   "about": "Terua, sound of the shofar, Hashem as King over all the earth"
+  },
+  {
+   "at": 104,
+   "title": "Coronating the King",
+   "about": "thoughts before Tekiat Shofar, coronation of Hashem, Jewish people"
+  },
+  {
+   "at": 170,
+   "title": "Heralding the King and the Rambam",
+   "about": "the Rambam on waking up, accepting authority, heralding Hashem on the throne"
+  },
+  {
+   "at": 216,
+   "title": "Nine Berakhot in Tefilat Musaf",
+   "about": "Tefilat Musaf, nine berakhot, seven blessings, Malchuyot, Zichronot, Shofarot"
+  }
+ ],
+ "unsupported": [
+  "waking",
+  "contains",
+  "rather"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses blowing the shofar and the custom of reading Mizmor Mem Zayin in Tehillim seven times before Tekiat Shofar. He explains the idea of coronating Hashem as King over the world, comparing this view to what the Rambam teaches about waking up. He also explains why Tefilat Musaf contains nine berakhot rather than seven.",
+ "subjects": [
+  "Tekiat Shofar",
+  "Mizmor Mem Zayin in Tehillim",
+  "Coronating Hashem as King",
+  "the Rambam",
+  "Tefilat Musaf",
+  "Malchuyot, Zichronot, and Shofarot",
+  "Nine berakhot in Musaf"
+ ],
+ "questions": [
+  "What should a person think about before blowing the shofar?",
+  "Why is Mizmor Mem Zayin of Tehillim read before Tekiat Shofar?",
+  "How does coronating the King compare to what the Rambam teaches about waking up?",
+  "Why does Tefilat Musaf have nine berakhot instead of seven?"
+ ],
+ "quality": "good",
+ "terms": "king musaf shofar god three thats hes people read sound tikiat basic berakhah blow elohim hashem idea reading seven shufar talking torah abraham adonai authority becoming coming day declaring elevated good hashufad heralding ideas jewish kingship means mitzvah mizmor nations obviously prior qudban rambam shofad should standard tehillim thinking throne truah wake whole world zayin accept accepting acknowledge action aimed allah amida amidah announcing asking associated atashofar automatically awesomeness basics behind berachot berakhot betulimat bitrua bkol blasting blessings blowing book chauffeur close context core coronating coronation crucial crux custom different discussing elohi entire entirety esher essential even every everybody exist exists expanded finished first flow forth gadul globe gods goyim great greatness haadis hashems hashim hashufar hazel holiday holidays hopefully hurry instead israel judge kachim kippur kisei known kul kutur land last led level lohem look machuyot made making malach marachuyot meaning melech mem mentioned middle mim mitfa mizmur morning nine noise notes notice nura opposed ourselves pedek pentecost pesachim prayer quickly reigning remembering rest route saying seems sending shafat shofarot shufad simplest sit sitting specific starting talks teaches tefilat telling therefore third thoughts throughout tifila tikiata tikiyat time times tiroah tomorrow universal verachut view yonah youre zichronot",
+ "words": 696,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

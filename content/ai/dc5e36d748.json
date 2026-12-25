@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:09Lxls1r19MdxGZf29IbVY",
+ "title": "Rabbi Ike Hanon – Pesahim 60a (continued) | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "One service or two services",
+   "about": "Rabbi Meir, Rabbi Yose, Mishna"
+  },
+  {
+   "at": 101,
+   "title": "Conditions for slaughtering the Korban Pesah",
+   "about": "eaters, registration, arelim, teme'im"
+  },
+  {
+   "at": 449,
+   "title": "Questions on registration and vetting",
+   "about": "kosher eaters, Bet HaMikdash"
+  },
+  {
+   "at": 590,
+   "title": "The Gemara's rejection of the third proof",
+   "about": "one thought, two thoughts, resha and sefa"
+  },
+  {
+   "at": 943,
+   "title": "Slaughtering for eaters and non-eaters",
+   "about": "miksat okhlin, kasher, kazayit"
+  },
+  {
+   "at": 1065,
+   "title": "Mahshebet okhlin in shehita and zerikah",
+   "about": "blood sprinkling, Onkelos"
+  }
+ ],
+ "unsupported": [
+  "masekhet"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines whether a Mishna in Masekhet Pesahim discusses improper thoughts in one service or two services. He reviews cases where a Korban Pesah is slaughtered for people who cannot eat, people not registered, arelim, or teme'im. He also discusses whether having both valid and invalid eaters makes the korban pasul or kasher.",
+ "subjects": [
+  "Pesahim 60a",
+  "Two services or one service",
+  "Rabbi Meir and Rabbi Yose",
+  "Slaughtering for people who cannot eat",
+  "Pre-registering for the Korban Pesah",
+  "Arel whose brothers died from Berit Milah",
+  "Teme'im and the Korban Pesah",
+  "Partial eligibility and miksat okhlin",
+  "Zerikah and mahshebet okhlin"
+ ],
+ "questions": [
+  "Is the Mishna dealing with two thoughts in one service or two separate services?",
+  "What happens if a Korban Pesah is slaughtered on behalf of someone who cannot eat a kazayit?",
+  "Can an arel whose brothers died from a Berit Milah participate in the Korban Pesah?",
+  "Is a Korban Pesah kosher if some registered eaters can eat while others cannot?",
+  "Does the thought of who eats the Korban Pesah invalidate the offering during zerikah?"
+ ],
+ "quality": "good",
+ "terms": "mishnah people talking pesach service thats dont eat eating cant korban sake next slaughtering theres youre pasul thought guy kosher meaning rashi signed allowed question services theyre aleph case end means person slaughtered thinking author didnt doesnt milah proof slaughter thoughts time whats wrong beginning eaters gemara hard hes koran look must pasuk possible questions register samech tashimah trying wont arel asked bottom brit continue even everybody good invalidate kazaits last later learn line list page part pre related since stressed thank thinks without animal bunch cases come discuss exactly fact first four guess guys hashem ill lamb make meir nobody ochlin old partial potentially problem rameshna referring saying sick sign somebody sure syrians take tamer whole within according adil ahead amud another answer answers anyway arelim ask avodot away based behalf bring chota clearly comes confusing couldnt day difference different eaten either elderly enough every example family fiyo fourth funny give gmarah halakha harder home includes ishka kasher kigon known laugh leochlav leokhlav literally main meat middle mishnayot multiple picture possibility reason registered rejection resha second sefa sepha shechita shilola six slots sound sounds started supposed tachosu talk third three together topic tsa usually version wasnt ways 60a able abudahat account aim allow always amor amount amudalek amudet ancient anus anywhere applied areli arent ariel ashayat asking ate attempt automatically baruch battle beautiful become bedtime began believe better bezidikah big biggest bimeir biosas blood boy break bri broke brother brothers busting cafes call calling came change changed chapters charles chas check chops chunk circumcision clean clearer clotting combo coming committing common condition conditions consistent control conversation correlate course court cut daniel decision designated destined die died differently difficult dinimu direction dismissing done dosage easier easy echav educate eight eligibility else ends entertain entire excludes experience explains ezra facial factory fault february feel feels figure final finally find finish fit flip follow following food forbid force found gave gemaras gemarot getting gives gmanah god gon gotten great guests haalecha hab hacha hagemina halacha halachot hania hasafot hazith head heads health help hemophilia hesach hole huh idea ikdash important impossible improper impure incapable initially invalid invalidating invalidation invalidations israel issue issues izedika jewish july justification justified justifies kafez karet kazai kazait kazayit kednum keep kod kohen kolman kovach laarelim late lauch lav lead learelim leave leaves lechol lenhu less lied limnu lines logical loha long looked lshem machshavat makes mars mashevet maximum may medium mehamat men metu minority miqsat mit mixat mnuyav mood mud nabi natural neck nibiyose nodded number nuntet oakhlin ochav ochlav offered older onkelos open opposed original owners pack papa participate pasle pass passed password pause payerah peek perfect phase phenomenal pin poselip posell pray precondition preparing present primila probably professor psalm psilin punished put qodan quality quote quotes rabbi reasonable reasons rebimit rebiy rebiyah rebiyaseh rebiyoseh recall recognition recognizes registers registration rejecting rejections retroactively reuyin righteous rishah rsvp sam schools section seeing sense seven shachatu shall shalolo shalom shehita sheikh shekhi shekita shelo sheni shes shilamim shilamin shoot short should simple sin smiled sneak sometimes sorry specifically spots spread sprinkling starts stop strength stressing strong study subsequent super switch tafez tamih tatsarians tazaits technology teen telling temein ten thanks therefore thes though threw tima timaim timayim times told tomorrow translates tries understand unfaithful unfortunately unique unless use velatameim versa vet vgmara vice vizaken vshahat vshekhita vyichos wealth weird whatever whether whose wife wouldnt wow yav year yir yirin yisrael yod yose youll young zedekah ziddi zidi zirikah",
+ "words": 3573,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

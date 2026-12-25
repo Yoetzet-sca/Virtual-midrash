@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:14NLnoSIafJ9nhmJ3B2Pxt",
+ "title": "Rabbi Ike Hanon – Vayera: Rambam on Akedah & Nevuah | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Akedat Yitzchak and the Rambam",
+   "about": "Akedah, Abraham Avinu, Rambam, lessons"
+  },
+  {
+   "at": 46,
+   "title": "Certainty of the Nevi'im",
+   "about": "Nebuah, Moshe Rabbenu, confidence of prophets"
+  },
+  {
+   "at": 92,
+   "title": "The Purpose of the Nisayon",
+   "about": "test of Akedat Yitzchak, truth of prophecy, emet"
+  },
+  {
+   "at": 183,
+   "title": "Abraham's Devotion and Emunah",
+   "about": "birth of Yitzchak, sacrifice, Emunah, lack of doubt"
+  },
+  {
+   "at": 232,
+   "title": "Nebuah and the Principles of Faith",
+   "about": "13 principles of faith, Moshe Rabbenu, Torah"
+  }
+ ],
+ "unsupported": [
+  "following",
+  "strengthens",
+  "devotion"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the teaching of the Rambam on the Nisayon of Akedat Yitzchak in Perasha Vayera. He explains how Abraham Avinu demonstrates certainty in Nebuah by following the command of Hashem to sacrifice his son Yitzchak. This lesson strengthens Emunah in the truth of the Nevi'im and the Torah.",
+ "subjects": [
+  "Perasha Vayera",
+  "Akedat Yitzchak",
+  "the Rambam",
+  "Nebuah",
+  "Nevi'im",
+  "Abraham Avinu",
+  "Moshe Rabbenu",
+  "13 principles of faith"
+ ],
+ "questions": [
+  "What lesson does the Rambam teach about Nebuah from Akedat Yitzchak?",
+  "How does the test of Akedat Yitzchak demonstrate the certainty of a Navi?",
+  "Why did Abraham Avinu not view the command to sacrifice Yitzchak as a metaphor or a nightmare?",
+  "How does Abraham Avinu strengthen our Emunah in Moshe Rabbenu and the Torah?"
+ ],
+ "quality": "good",
+ "terms": "abraham yitzchak believe hashem torah prophecy should sacrifice akedah neviim rambam truth believed born comes entire first heard religion son told true avi avinu didnt god later nebuah prophets shows test thats willing akedat akhidah brought came even founder give imagine instruction lessons life mentioned moshe nisayon show talks theres went admit along already amen amongst asak baruch basis beautifully beliefs besides big bkashar bob boost built certainty chach children climax commanded confidence confident connects consider continue couple demonstrate demonstration despaired devout discipline done dont doubt elam emit emunah end especially ever everybody explains explanation explanations fact faith fantastic fitting forbid functions fundamental gave gives greater greatest hear hearing heart hed hidbalahem history huan hundred huzakot idea important infertile knows learn learned legacy lengths lepichach lesson level loved message metaphor morning must nabiim navi neboah nebuas nebuchadnezzar never nevii nevoah nibua nightmare noah omer parasha paved person point powerful principles prophecies purposes rabbeinu rabinu rambams reaches rest runs sanyat saw serve service teaching tells tested therefore though thought time times upon vamen vision waited wanted whos willingness world wouldnt writes yaakov yahshua yeshayah yirmiyahu yishmael yishvar yitzhak yitzir",
+ "words": 872,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0QnEkfCL3EXMz4U88dMlmC",
+ "title": "Rabbi David Semah – Nuggets on Parasha Vayikra | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yerushalayim as the Happiest Place on Earth",
+   "about": "Yerushalayim, sin, korban hatat, altar"
+  },
+  {
+   "at": 108,
+   "title": "Selecting Mature Turtle Dove and Baby Dove",
+   "about": "torim, bene yona, Rashi, altar birds"
+  },
+  {
+   "at": 165,
+   "title": "Ramban on Domesticated Animals",
+   "about": "Ramban, animals easy to capture, ease"
+  },
+  {
+   "at": 214,
+   "title": "The Mate of the Turtle Dove",
+   "about": "turtle dove commitment to mate, clinging to Hashem"
+  },
+  {
+   "at": 265,
+   "title": "The Nest of the Baby Dove",
+   "about": "baby dove, nest, never leaving the Torah"
+  },
+  {
+   "at": 382,
+   "title": "The Commitment of the Jewish People",
+   "about": "commitment, mitzvot, staying true through exile"
+  }
+ ],
+ "unsupported": [
+  "cites",
+  "selects",
+  "shows",
+  "selecting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah explains why Yerushalayim was called the happiest place on earth and discusses the bird korban in Perasha Vayikra. He cites Rashi and the Ramban to explain why the Torah selects an adult turtle dove and a baby dove for the altar. He shows how the traits of these birds represent the commitment of the Jewish people never to forsake Hashem or the Torah.",
+ "subjects": [
+  "Perasha Vayikra",
+  "Yerushalayim as the happiest place on earth",
+  "Removing the weight of sin with a korban hatat",
+  "Korban from a bird",
+  "Torim and bene yona",
+  "Rashi on mature turtle dove and baby dove",
+  "Ramban on easily captured animals",
+  "Turtle dove commitment to its mate",
+  "Baby dove commitment to its nest",
+  "Jewish commitment to Hashem and the Torah"
+ ],
+ "questions": [
+  "Why is Yerushalayim described as the happiest place on earth?",
+  "Why does the Torah select an adult turtle dove but a baby dove for a korban?",
+  "What reason does the Ramban give for why certain animals are brought on the altar?",
+  "How does the commitment of a turtle dove compare to the Jewish people?",
+  "Why will a dove never leave its nest?"
+ ],
+ "quality": "good",
+ "terms": "thats dove baby never jewish nest turtle wants altar bird god hashem people birds dont place bring doesnt earth happiest leave likes look mate side trait adult committed korban northern person still torah torim yerushalayim animals another bnei called carry come committiveness eggs forever forsake gedolim head hes jews ketanim learning mature mezbecha question ramban rashi represents theyre weighs weight able adalat amin amongst answer away beautiful bedtime besides betim big bindi bishum blood boram break brings brought came capture cattle change character cheser chicks children cling close closest commitment common corbano course creator damar decides different dog domesticated ease easily easy either ella every exiles faruk feel felt give goats good great haanes happiness hasuki hatat hatched hazar hormonot hour inyam jerusalem jew keh kohen kol leolam lion loses loves made maids make mbole mcdonalds might min mind minds misham mishos mitzvah monday mother must myself nimtze nips olat older parashat part pasuk perek pours praying promiscuous putting ramam rambam realize religions remain remove robert rochim rope sacrifices sair salu seek seems serve shabbat shalom share sheep sheshul sin sinned someone specific stays supposed taazvu take talk tasha thank theres touches traits turn vchei vehiktir vhayyonah vlo vtahat vtoratam walls weve whats words wrong yaazvu ychlifu yehudi yekodah yikan yisrael yom yona yonah yonim",
+ "words": 898,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
