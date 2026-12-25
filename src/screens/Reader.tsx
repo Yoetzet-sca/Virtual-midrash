@@ -5,7 +5,8 @@ import { useEffect, useMemo, useState } from 'react';
 import type { AppData, ReaderIssue, ReaderPiece, Teacher } from '../types';
 import { usePrefs, setPrefs } from '../store';
 import { Avatar } from '../ui';
-import { IBack } from '../icons';
+import { IBack, IChevron } from '../icons';
+import { openDoc } from '../reader';
 
 const bare = (name: string) => name.replace(/\b(Rabbi|Mrs|Ms|Mr|Dr)\b\.?/g, ' ').replace(/A[”"]H/g, ' ').replace(/\s+/g, ' ').trim();
 
@@ -55,7 +56,22 @@ export function Reader({ data }: { data: AppData }) {
           <p>{issue.label}</p>
         </div>
 
-        <section className="r-pick r-hide" aria-label="Choose your writers">
+        {!!issue.letters?.length && (
+          <section className="r-letters r-hide" aria-label="This week’s newsletters">
+            <div className="label">THIS WEEK’S NEWSLETTERS</div>
+            {issue.letters.map((l) => (
+              <div key={l.shul} className="r-letter">
+                <button onClick={() => (l.file ? openDoc({ title: l.shul, by: l.title, file: l.file, url: l.url }) : window.open(l.url, '_blank', 'noopener'))}>
+                  <span><b>{l.shul}</b><small>{l.title}</small>{!!l.inside?.length && <small className="r-inside">{l.inside.join(' · ')}</small>}{!l.file && <small>Opens on the shul’s own site</small>}</span>
+                  <IChevron />
+                </button>
+                {(l.more || []).map((m) => <a key={m.url} className="textlink" href={m.url} target="_blank" rel="noopener">{m.label} ↗</a>)}
+              </div>
+            ))}
+          </section>
+        )}
+
+        {writers.length > 0 && <section className="r-pick r-hide" aria-label="Choose your writers">
           <div className="spread"><div className="label">CHOOSE YOUR WRITERS</div><span className="row-gap"><button className="textlink" onClick={() => set(writers, true)}>All</button><button className="textlink" onClick={() => set(writers, false)}>None</button></span></div>
           {issue.sections.map((s) => {
             const names = [...new Set(s.pieces.map((p) => p.writer))];
@@ -73,14 +89,14 @@ export function Reader({ data }: { data: AppData }) {
           <p className="muted small">Your picks are remembered for next week. {issue.closing?.length ? 'Every reader closes with ' + issue.closing.flatMap((s) => s.pieces.map((p) => p.title)).slice(-2).join(' and ') + '.' : ''}</p>
           <button className="btn wide" disabled={!count} onClick={() => window.print()}>Print my reader · {count} {count === 1 ? 'piece' : 'pieces'}</button>
           <p className="muted tiny center">Opens your device’s print screen. To keep a copy, choose “Save as PDF” there.</p>
-        </section>
+        </section>}
 
         <div className="r-body">
-          {count === 0 && <p className="muted r-hide">Pick at least one writer above.</p>}
+          {count === 0 && writers.length > 0 && <p className="muted r-hide">Pick at least one writer above.</p>}
           {mine.map((s) => <section key={s.name}><h2>{s.name}</h2>{s.pieces.map((p) => piece(p, s.name))}</section>)}
           {(issue.closing || []).map((s) => <section key={s.name}><h2>{s.name}</h2>{s.pieces.map((p) => piece(p))}</section>)}
         </div>
-        <p className="r-credit">Each piece is reproduced as its shul printed it. Sephardic Community Alliance · kolsca.com</p>
+        <p className="r-credit">Each newsletter is shown as its shul sent it. Sephardic Community Alliance · kolsca.com</p>
       </div>
     </div>
   );

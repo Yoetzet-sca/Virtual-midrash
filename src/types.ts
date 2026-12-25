@@ -10,7 +10,7 @@ export type Resource = { category: string; name: string; area: string; note: str
 export type Shortcuts = { daf: Record<string, { tractate: string; page: number }>; perasha: { name: string; search: string[]; shabbat: string; ends?: string | null } | null; perashaNext?: { name: string; search: string[]; shabbat: string } | null; holiday: { name: string; date: string; search?: string[] } | null };
 export type Doc = { id: string; teacherId: string; title: string; date: string; url: string; file?: string }; // file: the site's own copy, read in the app
 export type AppData = {
-  reader?: { label: string; pieces: number }; // the weekly Shabbat Reader, when an issue is out
+  reader?: { label: string; pieces: number; letters?: number }; // the weekly Shabbat Reader, when an issue is out
   olderFailed?: boolean; // the older classes could not be fetched: searches say so and offer to try again
   older?: number; // classes still on their way: the newest arrive first, the archive follows in the background
   docs?: Doc[];
@@ -24,4 +24,6 @@ export type AppData = {
 // The weekly Shabbat Reader: divrei Torah from the affiliated shuls' newsletters, exactly as they printed them.
 export interface ReaderPiece { id: string; title: string; writer: string; note?: string; html: string }
 export interface ReaderSection { name: string; pieces: ReaderPiece[] }
-export interface ReaderIssue { title: string; label: string; sections: ReaderSection[]; closing?: ReaderSection[] }
+// A whole newsletter, shown as its shul sent it. `file` is the copy kept with the site; without one it opens at the shul's own address.
+export interface ReaderLetter { shul: string; title: string; url: string; file?: string; outside?: boolean; inside?: string[]; more?: { label: string; url: string }[] }
+export interface ReaderIssue { title: string; label: string; sections: ReaderSection[]; closing?: ReaderSection[]; letters?: ReaderLetter[] }

@@ -160,7 +160,7 @@ export function Week({ data, place = '', pickTopic }: { data: AppData; place?: s
       })}
       {data.reader && (
         <a className="r-card" href="#/reader">
-          <span><b>Shabbat Reader</b><small>{data.reader.label} · {data.reader.pieces} divrei Torah from our shuls. Pick your writers and print.</small></span>
+          <span><b>Shabbat Reader</b><small>{data.reader.label} · {data.reader.pieces ? `${data.reader.pieces} divrei Torah from our shuls. Pick your writers and print.` : `This week’s newsletters from ${data.reader.letters} of our shuls.`}</small></span>
           <IChevron />
         </a>
       )}

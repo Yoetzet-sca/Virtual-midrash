@@ -916,7 +916,7 @@ button.panel.live { border: 0; }
 
 /* ---- Reading a written piece inside the app ---------------------------------------------------------------------- */
 .reader-back { position: fixed; inset: 0; z-index: 60; background: rgba(4, 14, 26, 0.72); display: flex; justify-content: center; }
-.reader { width: 100%; max-width: 900px; height: 100%; display: flex; flex-direction: column; background: #e9eef3; }
+.reader-back > .reader { width: 100%; max-width: 900px; height: 100%; display: flex; flex-direction: column; background: #e9eef3; }
 .reader-head { flex: none; display: flex; align-items: center; gap: 6px; padding: calc(8px + env(safe-area-inset-top)) 8px 8px; background: var(--ink); border-bottom: 1px solid var(--line); }
 .reader-btn { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 12px; background: transparent; color: var(--white); }
 .reader-btn.text { font-weight: 700; font-size: 16px; }
@@ -1097,3 +1097,12 @@ button.panel.live { border: 0; }
 /* One play button on every feed card: solid orange, the same size, whatever the picture. Only its place changes (the
    corner on a teacher's photo, the middle on artwork and video), so swiping sideways no longer changes its look as well. */
 .card-play .disc, .video-tap .disc, .card-photo.face .card-play .disc { width: 60px; height: 60px; border: 0; background: var(--orange); color: #0b2540; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4); }
+
+/* Shabbat Reader: whole newsletters, one card per shul */
+.r-letters { display: flex; flex-direction: column; gap: 10px; margin-bottom: 20px; }
+.r-letter { background: var(--panel); border-radius: 14px; padding: 4px 4px 4px 0; display: flex; flex-direction: column; }
+.r-letter > button { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 64px; padding: 10px 12px 10px 16px; background: none; border: 0; text-align: left; color: inherit; }
+.r-letter > button > span { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.r-letter b { font-size: 16px; } .r-letter small { color: var(--soft); font-size: 13px; line-height: 1.35; }
+.r-letter .r-inside { color: var(--sky); }
+.r-letter > a { padding: 0 16px 12px; font-size: 14px; }

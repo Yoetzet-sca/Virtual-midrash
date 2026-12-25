@@ -615,9 +615,10 @@ await mkdir(new URL('public/data/', root), { recursive: true });
 // The weekly Shabbat Reader (divrei Torah from the shuls' newsletters). It is published only when an issue has been put
 // in content/reader/current.json; until then the app shows no sign of it.
 const readerIssue = await json('content/reader/current.json').catch(() => null);
-if (readerIssue?.sections?.length) {
+if (readerIssue?.sections?.length || readerIssue?.letters?.length) {
+  readerIssue.sections ||= [];
   await writeFile(new URL('public/data/reader.json', root), JSON.stringify(readerIssue));
-  out.reader = { label: readerIssue.label || '', pieces: [...readerIssue.sections, ...(readerIssue.closing || [])].reduce((n, x) => n + x.pieces.length, 0) };
+  out.reader = { label: readerIssue.label || '', letters: readerIssue.letters?.length || 0, pieces: [...readerIssue.sections, ...(readerIssue.closing || [])].reduce((n, x) => n + x.pieces.length, 0) };
   console.log(`✓ Shabbat Reader: ${out.reader.pieces} pieces (${out.reader.label})`);
 }
 await writeFile(new URL('public/data/app.json', root), JSON.stringify(out));

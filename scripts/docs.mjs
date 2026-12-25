@@ -31,6 +31,25 @@ await Promise.all(Array.from({ length: 6 }, async () => {
     } catch (e) { failed++; console.log(`  ! ${d.title}: ${String(e.message).split('\n')[0]}`); }
   }
 }));
+// This week's newsletters in the Shabbat Reader are kept the same way, so they open inside the app.
+const readerFile = new URL('public/data/reader.json', root);
+const issue = existsSync(readerFile) ? JSON.parse(await readFile(readerFile, 'utf8')) : null;
+for (const l of issue?.letters || []) {
+  if (l.outside || !/^https:\/\//.test(l.url || '')) continue;
+  const name = `${keyOf(l.url)}.pdf`;
+  if (!existsSync(new URL(name, store))) {
+    try {
+      const res = await fetch(l.url, { signal: AbortSignal.timeout(45000) });
+      if (!res.ok) throw new Error(String(res.status));
+      const bytes = Buffer.from(await res.arrayBuffer());
+      if (bytes.length > MAX || bytes.subarray(0, 5).toString('latin1') !== '%PDF-') throw new Error('not a PDF of a sensible size');
+      await writeFile(new URL(name, store), bytes);
+    } catch (e) { console.log(`  ! Newsletter, ${l.shul}: ${String(e.message).split('\n')[0]}`); continue; }
+  }
+  await copyFile(new URL(name, store), new URL(name, pub));
+  l.file = `./docs/${name}`;
+}
+if (issue?.letters) { await writeFile(readerFile, JSON.stringify(issue)); console.log(`✓ Newsletters: ${issue.letters.filter((l) => l.file).length} of ${issue.letters.length} kept with the site.`); }
 let here = 0, size = 0;
 for (const d of data.docs || []) {
   const name = `${keyOf(d.url || '')}.pdf`;
