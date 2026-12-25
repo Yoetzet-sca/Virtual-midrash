@@ -1,0 +1,20 @@
+name: Look at a Drive folder
+# Run by hand: lists the file names in a Google Drive folder shared by link and tests streaming. Changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: Google Drive folder id
+        required: true
+permissions:
+  contents: read
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/drive-list.mjs "${{ inputs.folder }}"
