@@ -135,6 +135,12 @@ export function Week({ data, place = '', pickTopic }: { data: AppData; place?: s
           {n.text && <div className="notice">{n.text}</div>}
         </div>
       ))}
+      {data.reader && (
+        <a className="r-card" href="#/reader">
+          <span><b>Shabbat Reader</b><small>{data.reader.label} · {data.reader.pieces ? `${data.reader.pieces} divrei Torah from our shuls. Pick your writers and print.` : `This week’s newsletters from ${data.reader.letters} of our shuls.`}</small></span>
+          <IChevron />
+        </a>
+      )}
       {timely.length > 0 && <>
         <div className="label">RIGHT NOW</div>
         {timely.map((x) => (
@@ -158,12 +164,6 @@ export function Week({ data, place = '', pickTopic }: { data: AppData; place?: s
           </div>
         );
       })}
-      {data.reader && (
-        <a className="r-card" href="#/reader">
-          <span><b>Shabbat Reader</b><small>{data.reader.label} · {data.reader.pieces ? `${data.reader.pieces} divrei Torah from our shuls. Pick your writers and print.` : `This week’s newsletters from ${data.reader.letters} of our shuls.`}</small></span>
-          <IChevron />
-        </a>
-      )}
       {data.erub.length > 0 && <ErubCard erub={data.erub} />}
       <a className="panel live" href="#/resources"><span><strong>Community Resources</strong><span className="muted small">{resourceLine(data)}</span></span><span aria-hidden="true">›</span></a>
       {data.links.newsletter && (
