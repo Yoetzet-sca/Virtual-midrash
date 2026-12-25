@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4273",
+ "title": "Zeraim- Berachot-1-9: Mentioning the Exodus at Night",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Mishna Tet and Mentioning Yetziat Mitzrayim",
+   "about": "Masikhet Berachot, Yetziat Mitzrayim, evening obligation"
+  },
+  {
+   "at": 49,
+   "title": "Why Parashat Sisit Is Read at Night",
+   "about": "Sisit daytime mitzva, mentioning the departure from Egypt"
+  },
+  {
+   "at": 101,
+   "title": "Rambam on Looking Elderly from Study",
+   "about": "Rabbi Ben Azaryah, intense study, physical weakness"
+  },
+  {
+   "at": 209,
+   "title": "Understanding the Source for the Law",
+   "about": "Rambam versus Bartenura, following practice before finding the source"
+  },
+  {
+   "at": 263,
+   "title": "The Derasha of Ben Zoma and the Hakhamim",
+   "about": "Debarim verse, including nights, days of Mashiach"
+  },
+  {
+   "at": 310,
+   "title": "Conclusion of Perek Aleph",
+   "about": "Rambam on consensus, review of Shema laws in perek one"
+  }
+ ],
+ "unsupported": [
+  "deals",
+  "verse",
+  "words",
+  "disagreement",
+  "study"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem explains the final Mishna of the first perek of Masekhet Berachot, which deals with mentioning Yetziat Mitzrayim at night. He discusses why Parashat Sisit is read in the evening and presents the derasha of Ben Zoma on the verse in Debarim. He also examines how the Rambam explains the words of Rabbi Ben Azaryah and the disagreement of the Hakhamim regarding the days of Mashiach.",
+ "subjects": [
+  "Mentioning Yetziat Mitzrayim at night",
+  "Reading Parashat Sisit in the evening",
+  "Mitzva of Sisit during daytime",
+  "Derasha of Ben Zoma",
+  "Rambam on Rabbi Ben Azaryah",
+  "Days of Mashiach according to the Hakhamim",
+  "Debarim verse on remembering Egypt",
+  "Review of the first perek of Masekhet Berachot"
+ ],
+ "questions": [
+  "Why is Parashat Sisit read at night if Sisit is only worn during the day?",
+  "How does the Rambam explain why the Sage appeared like an elderly man?",
+  "What was the derasha of Ben Zoma from the verse in Debarim?",
+  "How do the Hakhamim understand the words that mention the days of Mashiach?"
+ ],
+ "quality": "good",
+ "terms": "night never shema time understanding days life mitzrayim thats mishnah pasuk tzitzit became bin evenings first law merited old studying understands years berachot day didnt focus harambam hint hours kinds kol kriyat mention parashat saying understand yimechayecha yitziat able actual azam bartinura ben came comes coming dirasha dirashah doesnt end generation hachamim include kiryat mashiach mentioned mentioning misraim mizrayim mornings obligation practice prashat rasha read saw sense speak still talmud understood weak yemei zoma abandoned agrees akonet ala aleph almost always apply argument around aza azaleh azariah baam baaza baruch beat beautiful beledot benzoma berakhot bible body cant caused chameem chavim chayecha closed closes clothing com come common completing connections derasha derashaah derashah devarim didin differently din dirashaah dont effort egypt elderly emphasize ends eret eshero etcheme even everyone exodus explains final finally focused followed frame good gores hachayecha halacha halakha hamim happened haprashat haram hayecha hence hes himself itemoto jesse kaddosh kama kavana kiri kliyat knowledgeable korya lack largely later laws literally look looked maan make makes mas masichat massechet means mechayecha meerets merit mindset misuraim mitzvah needs next ngisiyat nights nighttime obligated obligations older onto order parasha pera perajah perashat perek peric perik person persons pertain perush petil pirek position rabbi rambam reading rebbein rebina redemption remember salem sedicham shat show since sisi sitzit someone source speaks spent spoke study take tanakh techelet tells tet thank though tizkor together torah translate tseeti tzisit tzit upon uri volition wear welcome whats whole win wisdom world yaarambam yadnitsarvets yazaniya yemir yetziat yetziyat yisid yisiot yisiyat yom yomer young ziknah ziyat zulmaah zuma",
+ "words": 935,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

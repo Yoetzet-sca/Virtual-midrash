@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:0b8c689b-a9a8-472d-9dd7-a38bdf5c92d5",
+ "title": "Unpacking Midrash Perashat Hukat Episode 5 - The Mann, The Snake and The Common Mistake",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Bronze Serpent",
+   "about": "Nachash HaNechoset, healing from Bore Olam"
+  },
+  {
+   "at": 92,
+   "title": "Why Hashem Sent Poisonous Snakes",
+   "about": "the question of the Midrash regarding the punishment"
+  },
+  {
+   "at": 140,
+   "title": "The Food of the Snake and the Mann",
+   "about": "dust in the mouth of the snake and the taste of the mann"
+  },
+  {
+   "at": 248,
+   "title": "Remembering What You Have",
+   "about": "being grateful instead of complaining"
+  }
+ ],
+ "unsupported": [
+  "food",
+  "emphasizes"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the episode of the bronze serpent in Parashat Hukat and explains a teaching from the Midrash about why poisonous snakes were sent to punish the people. He discusses the snake, for whom all food tastes like dirt, and the mann, which could taste like anything one desired. Through this Midrash, he emphasizes why one should be grateful for what one has rather than complain.",
+ "subjects": [
+  "Parashat Hukat",
+  "The bronze serpent on a pole",
+  "Complaining about the mann",
+  "Looking up to Bore Olam for healing",
+  "Punishment with poisonous snakes",
+  "Midrash on the food of the snake",
+  "The taste of the mann",
+  "Being grateful for what you have"
+ ],
+ "questions": [
+  "Why did Hashem send poisonous serpents to punish the people for complaining about the mann?",
+  "How did looking up at the bronze serpent heal those who were bitten?",
+  "What does the Midrash teach about how food tastes to a snake?",
+  "What lesson does the Midrash offer about being grateful for what one has?"
+ ],
+ "quality": "good",
+ "terms": "taste snake people man complain dirt eat jewish wanted youre bread eating grateful hashem midrash opposite poisonous reality tastes thats whatever world comes complaining day dont dust make moshe otherwise punish rather serpent serpents shabbat side snakes tasted against amazing ask biting bitten cake conversation course delicious dry eats episode even healed heres honey hope kafuy life look matter midah pasuk perfect pharmacy pole remind repeated stop therefore theres today top truly weekend yourself 8th ahash ahead allowed already anybody anymore around asks assuming balechem beautiful bepiv bite bnechashim bore boreal borei bronze build burning calling cant chel choose chukat cliche come culminate dabar delicacies desert desired didnt die died direct disgusted easy eged egypt ella elohim end every everyone exact extreme fact falling famous fashion flip forget giving great haam hajj halitun hanechoset happens happy harbea heal healing hot however image imagine item katzah kean kept kol lacked lafish lama last lead leafar lechem lepara light looking looks lost maadhanim magical mamidah mann maris mayim meaacher medicine mehen minin minute mitzrayim moment moshem mouth move nachash nah nahash namut nation need needs nehepachim never nonetheless often olam parasha parashat pazuk piece pishant punishes punishment put question raa recognize remembering reminder response sends sent shafilu shalom sheney sheochel should shvaaulam sign sometimes specifically spectrum spoke steak take tammuz tavarachim tell thank theyre though told took tova tovah trite turns ufivtaa ulam unhappy unpacking vekel vnavshenu wafer wasnt water whats whether wonderful working wrapped yavon yet",
+ "words": 1076,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

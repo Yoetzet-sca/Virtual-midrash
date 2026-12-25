@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:041faa63-d59f-48b6-91fa-18ad002f01c9",
+ "title": "Ḥullin 142 - Live Long and Prosper",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Completing Hullin and the Reward for Shiluah HaKen",
+   "about": "Mishna on sending away the mother bird and promised reward"
+  },
+  {
+   "at": 73,
+   "title": "Rabbi Ya'akob and Reward in the World to Come",
+   "about": "Beraita of Rabbi Ya'akob, resurrection of the dead, two misvot"
+  },
+  {
+   "at": 133,
+   "title": "The Son Falling from the Building",
+   "about": "Scenario of son dying while fulfilling both misvot, proof of Rabbi Ya'akob"
+  },
+  {
+   "at": 246,
+   "title": "Bad Thoughts and Thoughts of Abodah Zarah",
+   "about": "Accounting for thoughts, Abodah Zarah in Yehezkel, protection of misva"
+  },
+  {
+   "at": 452,
+   "title": "A Rickety Ladder and Places of Danger",
+   "about": "Rabbi Elazar, danger, miracles, Shemuel fearing Shaul"
+  },
+  {
+   "at": 572,
+   "title": "Elisha ben Abuya and the Lack of Reward in This World",
+   "about": "Going off the derekh, Rabbi Huspit's tongue, Roman persecution"
+  }
+ ],
+ "unsupported": [
+  "belongs",
+  "enters",
+  "obvious",
+  "lack"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary discusses the conclusion of Masekhet Hullin on daf 142, focusing on the promise of long life for honoring parents and sending away the mother bird. He explains Rabbi Ya'akob's teaching that the true reward for misvot belongs in the world to come rather than this world. He also explores why a misva does not protect a person who enters obvious danger, and what led Elisha ben Abuya to go off the derekh.",
+ "subjects": [
+  "Hullin 142",
+  "Shiluah haken",
+  "Honoring parents (Kibbud ab va'em)",
+  "Rabbi Ya'akob",
+  "Reward in the world to come",
+  "Tehiyat Hametim",
+  "Thoughts of Abodah Zarah",
+  "Protection while doing a misva",
+  "Shemuel anointing David",
+  "Elisha ben Abuya",
+  "Rabbi Huspit the announcer"
+ ],
+ "questions": [
+  "Why does the Torah promise long life for both honoring parents and sending away the mother bird?",
+  "How does Rabbi Ya'akob deduce that the reward for misvot is in the world to come?",
+  "Why does a misva not protect someone who climbs a rickety ladder?",
+  "What events caused Elisha ben Abuya to leave the Torah and go off the derekh?"
+ ],
+ "quality": "good",
+ "terms": "mitzvah world thats long reward thoughts person rabbi good saw even harmed life someone died ladder mitzvot mother proof should sinning avodah bad come father fell thinking torah danger derech great may misvaa story yaakov zaraa another answer away back bird days ever happen lman misvat normal personal promise protect protection punished put rather save shemuel sin son take talking told version went yet action already behayalama bet brings cant case caused chutzpat course daf dies different easy eggs entirely events evil explain explanation fledglings gemara goes gone guy haken hametim happened holin honoring however important interesting israel keep ketib live masechet means meant mesodah misfat nest offspring ones otherwise parents place revi rewarding rickety send sent specifically still talks thought time together tongue true uman viakob without words yaakob yadichun yakob yamecha yitablach youre yourself abiy act adam afal afilu ala ale alev allowed alone always amad amar announce announcer anoint anyone asks authored ava avachah avuya azad banim bavet bechibuda become belakach belibam ben beraita beshiluach besida bring bringing brought building cannot cheap child coin collective command commandments common compare complete concluded context cost count counter david dead deber deika delale demanding die dilma done dont dump dust dutifully elazar elisha end exiled expect fact fall falling falls fascinating fathers follows fulfilling fulfills garbage gimena god gozalot greater guarantee habanim hachika haem hakan hare haschad hashem haza hazekim heard hears heart hell help helps hes himself hirhor hold house hurt ibi ichizkel idolatry involve isad ita jump kill killed knew kof kol land learn lecha left leka letahir level libira licks listen listened loaviv lochakan look maaseh machshebet make masachet meadheb meadhel meaning mem miracle mishnah mouth must nation necessarily next nothing offense omer onto order parachute parent pasuk pearls people performed permitted persecution peshat plane positive possible present principle produced prolong prophet protects punishable pure purify purpose question ready reason referring regarding relationship relatively resurrection righteous roman ruse saved scenario school sechad sechara sends shabbat shaul sheamar sheba sheen sheep shematan shilloch shiloh shiluach shiur significance siliqa simple sinned sitting small sometimes specific statement suffer supposed tachiyat tachyat taking tanah tanya tchitib teacher teaches teelide tefos tehenele tells telu therefore theres though thrown torn trying uberukim use value vamad vamet vave vchazaraton veala vedilma veelidzak vem vharachta violated vodazara vshilach vtagen whose wisdom work worry worse yaba yamim yisrael yitol yosef zaraava zran",
+ "words": 1832,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

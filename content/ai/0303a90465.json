@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3kG9GlSIsMkM9X1jUHRzIl",
+ "title": "1:2 - The Leg of Prayer",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Pillar of Avodah",
+   "about": "Mishna 1:2 and the question of prayer"
+  },
+  {
+   "at": 143,
+   "title": "Transforming the Self Through Tefillah",
+   "about": "Hakham Ovadia Yosef on prayer changing the person"
+  },
+  {
+   "at": 188,
+   "title": "How Berakhot Work",
+   "about": "Rabbinic blessings, Kohanim, and keeping Shabbat"
+  },
+  {
+   "at": 372,
+   "title": "An Opportunity to Speak to Hashem",
+   "about": "Rabbi Wolbe, the CEO analogy, and viewing tefillah as a zekhut"
+  },
+  {
+   "at": 513,
+   "title": "The Rebbe and the White House",
+   "about": "Story of third graders calling the president and comparing to Hashem"
+  },
+  {
+   "at": 653,
+   "title": "Unanswered Prayers and Personal Change",
+   "about": "Moshe praying 515 tefillot, Abraham, and growth in tefillah"
+  }
+ ],
+ "unsupported": [
+  "citing",
+  "shaped",
+  "hoped"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi discusses the pillar of Avodah from Mishna 1:2, focusing on how tefillah works. He explains how prayer and receiving a berakha are meant to change a person, citing teachings from Hakham Ovadia Yosef and Rabbi Wolbe. He also explains why tefillah is an opportunity to speak to Hashem and how a person is shaped through the process even when prayers are not answered as hoped.",
+ "subjects": [
+  "Mishna 1:2",
+  "Pillars of the world",
+  "Tefillah as self-reflection",
+  "Hakham Ovadia Yosef",
+  "Blessing of Kohanim",
+  "Keeping Shabbat for parnasa",
+  "Rabbi Wolbe",
+  "The White House phone call story",
+  "Moshe praying 515 tefillot",
+  "Abraham praying for Sedom"
+ ],
+ "questions": [
+  "Why do we pray if Hashem already knows everything we need?",
+  "How does a berakha from a rabbi or from Kohanim affect a person?",
+  "What did Hakham Ovadia Yosef tell a man seeking a blessing for parnasa?",
+  "Why is tefillah considered an opportunity to share how we think the world should look?",
+  "What can we learn from Moshe praying 515 times and still being told no?"
+ ],
+ "quality": "good",
+ "terms": "hashem should pray prayer tefillah dont god president world youre hes person supposed change talk back berachah goal good guy knows need never saying tell thank thats three torah whatever work better blessing call give goes house kohanim new rabbi realize theyre white abraham allows answer answered became birakha blessings come comes company day didnt feel kids knew leave look moshe name opportunity someone words able ago already another anyone ask asks avoda avodah away become beracha build cant changing decide different empire end even every express fascinating gave gods hashanah hashems hear idea imagine important israel keep key laughing letter listen matter meant message mind minute myself nothing open powerful price process remember rosh school seeing send shabbat sir speaker starts theres time took touch transform true trying whats abutai acham ahead akadosh allahically allowing although amazing amidah aniyah answering asked asking aspect avaday average ayom barakah baruch baruchalquilala bat beginning behalf believe bene berachot best big billions birakhah bnei boom boys bracha brachah brings built busy bvadiyah called calls came care cases ceo chance chapter chassadim chema chen child children closer coming concept country course crazy differently doctor done doubts easy eche enhanced enochinotelent ever everyones explained eyes famous fat feedback feelings fighting filah finally forth friends frustrating funds furthermore genius gentlemen getting gimot gives google gotta graders grow guys hachem hands hangs head healed hearing hears heart hell help hours ideas importance information ingeminut inspire inspired interim intern internship ive jewish journey kahavot khammal khasadim kora lachem lacking last laugh learning left letting levels lifestyle listening looking make mamdani man married meditation medsvot mephashim millions minutes mishnah morning moshaph moved nah needed next nidid obligation obviously office olam ones parnase party pass people phone pillar pillars pir please poor prayed pushes puts questions raises reach rebbe receive reconsider reflection reh reveals revolverites rich run saddam samu secretary self servants service shamaim shemi showers sick sidur sometimes spoke stand standing stands start states steps stronger studying success sudden suit take tefilah tefilotas telling tfilot third thoughts till today topic tremendous tried tzvila united universe usually vadiah varechem varim verdict vesamuet vodiyah vore waiting walk walked wanted wants wasnt whiz whole whos win wont works write year years yeshua yesterday yirad yisrael yosef youve zehruh zichut",
+ "words": 1825,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:b2cfc045-1739-4d2d-959c-7831d0792bec",
+ "title": "Lekh Lekha: Rabbi Albert Setton on Embracing Our Identity",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Appearance of Malki Tzedek",
+   "about": "Malki Tzedek, Avraham Avinu, bread and wine, King of Sodom"
+  },
+  {
+   "at": 131,
+   "title": "Malki Tzedek and the King of Sodom",
+   "about": "Meaning of the names Bera, Birsha, and Malki Tzedek"
+  },
+  {
+   "at": 232,
+   "title": "Parallels to Moshe and Yitro",
+   "about": "Greeting with bread, mishpat, and unexpected supporters"
+  },
+  {
+   "at": 325,
+   "title": "The Midrash on Shem",
+   "about": "Fighting descendants of Shem, Midrash identifying Malki Tzedek"
+  },
+  {
+   "at": 469,
+   "title": "Establishing an Independent Identity",
+   "about": "Avraham disconnecting from his past to establish his identity"
+  },
+  {
+   "at": 613,
+   "title": "Staying True to Jewish Identity",
+   "about": "Wearing head coverings, Rabbi Jonathan Sacks, kippah story"
+  },
+  {
+   "at": 756,
+   "title": "Class Summary",
+   "about": "Review of Malki Tzedek's encouragement to Avraham Avinu"
+  }
+ ],
+ "unsupported": [
+  "meeting",
+  "firm"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the episode in Parashat Lech Lecha where Malki Tzedek greets Avraham Avinu with bread and wine after the war against the kings. He compares this to Yitro meeting Moshe Rabbenu and explains how these figures encourage standing firm in one's ideals. Rabbi Setton also addresses how Avraham established his independent identity and shares stories from his own family and Rabbi Jonathan Sacks about staying true to Jewish identity.",
+ "subjects": [
+  "Parashat Lech Lecha",
+  "Malki Tzedek Melech Shalem",
+  "King of Sodom",
+  "Midrash identifying Malki Tzedek as Shem",
+  "Moshe Rabbenu and Yitro",
+  "Establishing an independent identity",
+  "Rabbi Jonathan Sacks and wearing a kippah"
+ ],
+ "questions": [
+  "Why does Malki Tzedek greet Avraham Avinu with bread and wine after the war?",
+  "What parallel does the Torah show between Malki Tzedek and Yitro?",
+  "Why was it necessary for Avraham Avinu to disconnect from his family before reconnecting?",
+  "What story does Rabbi Jonathan Sacks share about his father and wearing a kippah?"
+ ],
+ "quality": "good",
+ "terms": "abraham hes youre identity people rabbi tzedek dont malkit story true able important back guy thats torah doesnt need saying take whats avraham coming even jewish king shem avinu family interesting saddam stay yourself bread exactly gives god hide kings lechem make melech ourselves reconnecting relationships somebody someone time whos attacked baruch comes father goes greeted hashem henry idea knows kohen life message mishpat moshe never obviously person place powerful question random second son stories strengthen support tell theyre word alone answer ask attracted away based bayayin becomes beliefs bring continue different elyon embarrassed end energy fighting figure first five forgot gets great greet greeting greets happens independent introduced israel jews learn learning least leave lesson level leveraging lich living long love malki meaningful melchizedek midrash mind muslim name named nation negative parasha part past positive privilege quick rabbis reconnect remind reminds sedek seemingly sending sense shabbat speak specifically stuck summary supposed sure talk terrible thank theres though today together told turned used wear weeks whether wife within yet youll abu add advisors against agree albert almost alongside already always amalek amrafel amuraz ancestor anti anybody appearance appears appraising appreciate around assumedly attached avrahams background barcai bayerah beautiful believe beneath bera berah bersha better birshah blesses book brilliant bringing brings build campus case chance children choose claim clearly closely college columbias come compromise contact contrast cost couldnt covering create critical crumble david daz deal deep defeating definitely descendants detail developed development dhamma didnt disappearance disconnect discussion done doubt easiest elam elementary else emma encouragement england enigmatic entity episode equipa esav establish ever excited exist expect familial famous fathers fault feedback feeling find finds focus food forcing forgotten form free friday fully genius getting gitroh give gloss grandson greater guess guys ham hams haomer harashat head heard hello helped herself hidden higher hijab himself hint hold hope house human ideal ideals identifies identifying ill imagine implications importantly incredible indeed individual influence inn insane inspiring intense interviews isolated ive jew joining journey kedol keep kenan kid killed killing kippah kitsedek knew lashaq last leader leaving lech lecha leel left lines listeners literally live lives look made mag maintain malachit malkin marriage matter may midyan might mission moai moment myself narrative nationalistic natural needs new next night noah nowhere obvious odd offers oldham ones opposed order original originally others parallels parashat partial path peers perspective piece pilyon placing point pointing points pose possessions preaching present pretty priest priests primary prior probably problem purpose put quite rather rav raymond real realize redeeming regardless relevant reminding respected rich righteousness ritro sachs sad sain salaam save saving scarf school scroll secular sedin seem self semitism separating serve serves sext shaim shalem shalom share shared sharing shinad should shouldnt siddiqs sodom sold sons sorry sounds speech spite stake step strength successful summarize summers supporters swears takah taking talks taught teach telling tend tent tenth terms themselves therapist thinking thrill throw tradition train truest truth trying tuned turo ultimately understanding use vayay victory wait walk war water wearing week went west wig wine without womens wont words works world worshipping writes yalpha yeshiva yitro yitzchot yitzroh yon",
+ "words": 2401,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

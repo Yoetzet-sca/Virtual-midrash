@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:d3f5df53-f56e-4d67-acd9-6649f84c9b59",
+ "title": "Mishpatim: Rabbi Nathan Dweck on Slavery, ethics, and the living Torah",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 53,
+   "title": "Opening Mishpatim with the Ebed Ivri",
+   "about": "laws of Hebrew slaves and leaving the house of bondage"
+  },
+  {
+   "at": 162,
+   "title": "Release in the Seventh Year and Parting Gifts",
+   "about": "six years of work, free in the seventh, ha'anek ta'anik lo"
+  },
+  {
+   "at": 324,
+   "title": "The People in Sefer Yirmiyahu",
+   "about": "the haftara, releasing slaves before the Bet HaMikdash fell"
+  },
+  {
+   "at": 422,
+   "title": "The Slave at the Doorpost",
+   "about": "boring the ear, the mezuzah, Korban Pesah in Misrayim"
+  },
+  {
+   "at": 705,
+   "title": "Being an Ebed of Hashem",
+   "about": "servants of Hashem, Shema on the mezuzah, free will"
+  },
+  {
+   "at": 905,
+   "title": "Ki Tikne and the Laws of Hammurabi",
+   "about": "no obligation, limits on kings, laws of Hammurabi"
+  }
+ ],
+ "unsupported": [
+  "guides",
+  "ceremony",
+  "sets"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dweck discusses the opening laws of the ebed ivri in Parashat Mishpatim and how the Torah guides society over time. He examines the law to release a Hebrew slave in the seventh year, the ceremony at the doorpost, and the connection to the blood on the mezuzah in Egypt. He also speaks about what it means to be an ebed of Hashem and how the Torah sets boundaries like those placed on a king.",
+ "subjects": [
+  "Parashat Mishpatim",
+  "Laws of the ebed ivri",
+  "Release in the seventh year",
+  "Ha'anek ta'anik lo",
+  "Sefer Yirmiyahu haftara",
+  "Piercing the ear at the mezuzah",
+  "Korban Pesah in Misrayim",
+  "Ebed Hashem and free will",
+  "Laws of the king",
+  "The laws of Hammurabi"
+ ],
+ "questions": [
+  "Why does Parashat Mishpatim open with the laws of the Hebrew slave?",
+  "Why did the Torah not ban having an ebed from the very start?",
+  "What is the connection between the doorpost in Mishpatim and the mezuzah in Egypt?",
+  "How does serving Hashem connect to human freedom?",
+  "What does the word ki tikne teach about whether having a slave is an obligation?"
+ ],
+ "quality": "good",
+ "terms": "torah slavery slave youre people today even society free law thats mezuzah question saying freedom ronnie slaves dont person rabbi take first god hebrew idea laws mishpatim need should thank took doesnt hes hey leave parashat sense stay still time weeks answer didnt longer make might torahs word active aware believe bring certain different discussion king last mitzrayim mitzvot morals place speak theres used week work year years abolish asked back baruch cant choice choose code completely dealing decision declare deeper doorpost ebed father fine give hakadosh heres himself house ideal important later life love making mindset needs new next obligation opening part pasuk perashat podcast servitude shabbat shalom six step system tell tells themselves towards try world ability able abolished abolishment add adhere agree aiming ancestor anymore area argue asking becholot believed better bible bondage bothersome day declared declaring door doorposts ear end evidivri expected explicitly fact firmly fitting forever friend full getting gift goal goals great haftarah hammurabi happen harder history hostages husband individual instead ivri learn learned legal letting linda living look looking makkah may meant mezuzot minds myself observe overnight parting peoples picture prohibited quote reality reforms rid robin saw school seems sefer servants set seventh shema side sleeve start sure taking tanakh theyre thought tikne told true understand using values view walking wasnt whats whens wherever whether wife within without working yirmiyahu 12th 1800s abolishing absurd against air allow allowed allowing allows along although amatro amen amulet ancient angel animal announced another ariel around aspect asur ati available avodat baderech based beautiful bebetecha beda beginning behalf beit beshimtecha bet bibis big bigger birthday blocks blood bore bound bounds bridge brings building call called cannot catch cattle chaim chavrutah child children chinam choices chose chumash civil cohen collapse come coming commandments comparing confused connection context continue convince countered course create current daftara date deals dealt decide decided declaration dedicate dedication deep definitely delve demons destruction deterrent develop difficult discussed distant dive divorced done dweck earlier ease egypt egyptian elea element elevate emancipation ended episode ethical ethically ethics eved eventually ever every everybody everyone evid evolutionary evolved example excellent exist exists expect fabric families family february feel finam fixated follow foremost foundation freed front fully funny gets giving godly goes gold good gradually grandchildren grandfather grow guess guys haanik habits hachamim haftadak hamikdash hammurabis happens hashem hear heard hello higher highlight historians hits hitting hivri hole home honor honored horses hosts human humans hurdle hurt hurting illuminate information interesting interpretation ish isha isnt jewish joined joining judaism kadosh kah key kfir korban lachofshi lansings layers laying lead leading learning least leaves leaving less level light limited lincolns listen listeners live long mankind maruch master matches meaning means meeting memories memory mentioned mezuzav midrashic mizut mizuza moment moments money moral morality morning movement nathan natural nature necessarily negative neshama nothing obamas ongoing open outdated outset overcome overwork owns panashah parasha parekh partially pasha path perasha perfect pesach pesukim plot point posting power prasha proclaimed proclamation property putting questioned quickly rabbis raises ramah rani rather readers realities recognizing reconcile regular reinterpret release relevant represented represents requires respond response retrospectively revolutionary rewards rights rule second secret seem selling service shackled shama shanim shebiit shesh shift shiri show similar situation slowly sometimes sounds speaking strength strong stuck study stumped suddenly supposed switch taanik talking tarot teacher tekne telling ten terms thin though throughout thumb times topics treat treated trying tune tuned type uba ulechtecha understanding understood undo unfair unjust unlike use verse vibas viewing vusnea wall ways weapon wednesday welcome weve whos wives wondering worked worshipping wouldnt wrong yeavod yeshiva yet yiceh yisrael yovel",
+ "words": 3238,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

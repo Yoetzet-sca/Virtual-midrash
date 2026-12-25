@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4271",
+ "title": "Zeraim- Berachot-1-7: R' Tarfon Risking his Life",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Tarfon Says Shema like Bet Shammai",
+   "about": "Rabbi Tarfon lying down on the road and facing bandits"
+  },
+  {
+   "at": 47,
+   "title": "The Hakhamim and the Rambam's Explanation",
+   "about": "Rabbi Tarfon risking his life and violating Bet Hillel"
+  },
+  {
+   "at": 92,
+   "title": "Reading Kriyat Shema While Lying Down",
+   "about": "Kol Adam Korin Kedarkan, lying on one side, and parqedan"
+  }
+ ],
+ "unsupported": [
+  "road",
+  "sharing",
+  "commentary",
+  "entering",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem explains a Mishna in Masekhet Berakhot where Rabbi Tarfon placed himself in danger on the road to say Kriyat Shema like Bet Shammai. He discusses why the Hakhamim said Rabbi Tarfon was responsible for his own life, sharing the Rambam's commentary about knowingly entering a life-death scenario. He also reviews the halakha regarding reading Kriyat Shema while lying on one's side versus lying face down or on one's back.",
+ "subjects": [
+  "Masekhet Berakhot",
+  "Rabbi Tarfon",
+  "Bet Shammai and Bet Hillel",
+  "Kriyat Shema",
+  "Danger from bandits",
+  "The Rambam",
+  "Pirush HaMishna",
+  "Parqedan"
+ ],
+ "questions": [
+  "What danger did Rabbi Tarfon face when he lay down on the road to say Kriyat Shema?",
+  "Why did the Hakhamim tell Rabbi Tarfon that he was responsible for his own life?",
+  "How does the Rambam explain why Rabbi Tarfon was liable of death?",
+  "Is a person allowed to read Kriyat Shema while lying down?",
+  "What does the Talmud mean by parqedan regarding lying on one's back or face?"
+ ],
+ "quality": "good",
+ "terms": "shema life lying back kriyat allowed ben bet death theyre whether words able cant face halakhah himself metilel mishnah put scenario side violated youre actual adam alahu aleph amar amnudor ani animal around ayiti baatzmika baba bandits bender berachot bethilel betilel betilev bir birachot birkot bitarfon chachamim com danger derech ebema ends evenings everyone followed halakha halchim hamishnah hanabam harambam hillel jesse kedarkan kida kiryat knowingly kol kriyacemah kulin laws lay leaned liable lie look magab massechat meaning move myself note ochlid omdin parqedan per perek phon pirush placed pointed precede proceed rabita rambam read reads reason refers responded responsible riding risked risking robbers salem segment shamai shammai shokhvim sounds standing story study studying supporting sur talmud tarefon thank thats theme together top understands violating walking welcome yid zayn",
+ "words": 371,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

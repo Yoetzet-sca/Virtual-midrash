@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:034fc79d-1852-470d-b4b1-1a6a9c20d910",
+ "title": "Unpacking Midrash Perashat Hukat Episode 1 - Multitasking",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Entering the Fortieth Year",
+   "about": "Parashat Hukat, Korah, Midbar, Eretz Yisrael"
+  },
+  {
+   "at": 50,
+   "title": "The Meaning of Lifanav",
+   "about": "Red cow slaughter, outside the camp, Elazar"
+  },
+  {
+   "at": 102,
+   "title": "Removing One's Mind During Slaughter",
+   "about": "Shelo yeseh da'ato, pasul slaughter, mental focus"
+  },
+  {
+   "at": 201,
+   "title": "Focusing on One Thing at a Time",
+   "about": "Texting and driving, emails, listening to children"
+  }
+ ],
+ "unsupported": [
+  "connects",
+  "idea",
+  "multiple",
+  "instead",
+  "full",
+  "fortieth"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Hukat regarding the slaughter of the red cow and the word lifanav. He discusses the teaching that the slaughter is rendered pasul if Elazar removes his mind from it by doing something else. He connects this idea to why a person cannot focus on multiple things at once and should instead give full attention to one thing at a time.",
+ "subjects": [
+  "Parashat Hukat",
+  "The red cow",
+  "Elazar",
+  "Lifanav",
+  "Shelo yeseh da'ato",
+  "Pasul slaughtering",
+  "Slaughtering outside the camp",
+  "Focusing on one thing"
+ ],
+ "questions": [
+  "Why does the Pasuk specify that the slaughtering is in front of Elazar?",
+  "What causes the slaughter of the red cow to become pasul according to the Midrash?",
+  "What does the Midrash learn from the word lifanav?",
+  "Can a person give proper attention to multiple things at the same time?"
+ ],
+ "quality": "good",
+ "terms": "should slaughter time else midrash slaughtering animal hes last multitask word work cannot day doesnt focus front meaning mind person talking add asks attention awesome bothered built camp cant choice desert focused focusing hashem hope make midbar need null opens parasha parashat pasuk putting read take tell torah void week world year years 40th action aharon ahead another answers anywhere appropriate ashay baad begin beginning believe calling chad child children chose chukat coming commanded completely continues conversation correct correctly count cow daato drive elazar email emotionally enter eretz even everyone fact fourth give giving great happens hook implying inaccurate investment involved items jewish korach lafanav law lifanah lifanav listening live may meaningful meaningfully mentally mentioned mimanna misnomer mitzvah moment moshe move multitasking needs new originally outside pages paraaduma passionately pasul people physically poised poseled present proper properly red reminded reminder remove removed rendered road saying second seemingly seems shavua shem shiloh shneemat somebody somewhere sorry specifically spiritually stand story superfluous tammuz telling text though today tov trained truly turn turns vadunayin vyikana weve writing wrong yasekh yisrael youre zadkhunkata",
+ "words": 748,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

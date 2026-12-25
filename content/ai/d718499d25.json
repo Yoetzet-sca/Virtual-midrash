@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:206983ae-cb31-41c0-89b7-7cd0bcecb167",
+ "title": "Noah: Why Does Noah Get Drunk?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Parasha Overview and Introduction",
+   "about": "ark, flood, vineyard, Migdal Bavel"
+  },
+  {
+   "at": 130,
+   "title": "Noah Plants a Vineyard and Gets Drunk",
+   "about": "pesukim, righteous man, sudden drunkenness"
+  },
+  {
+   "at": 357,
+   "title": "Rashi and Ibn Ezra on Noah's Intent",
+   "about": "first vineyard, lack of control, deliberate action"
+  },
+  {
+   "at": 508,
+   "title": "Escapism and Coping After the Mabul",
+   "about": "world devoid of life, trauma, artificial happiness"
+  },
+  {
+   "at": 652,
+   "title": "Nakedness and Gan Eden Before the Es Hadaat",
+   "about": "Adam and Hava, seeking a world without struggle"
+  },
+  {
+   "at": 838,
+   "title": "Challenges of Leadership and Control",
+   "about": "losing purpose after the teba, facing reality"
+  },
+  {
+   "at": 985,
+   "title": "Summary of Main Lessons",
+   "about": "artificial happiness, struggle, leadership responsibilities"
+  }
+ ],
+ "unsupported": [
+  "teba",
+  "effects",
+  "sought",
+  "escape",
+  "following",
+  "referencing",
+  "commentaries",
+  "connections",
+  "main"
+ ],
+ "claims": [],
+ "summary": "This class examines why Noah plants a vineyard and gets drunk after exiting the teba in Parashat Noah. The discussion considers whether Noah was unaware of the effects of wine or sought an escape following the destruction of the Mabul, referencing commentaries from Rashi and Ibn Ezra. It also examines connections to Adam and Hava in Gan Eden and considers lessons regarding personal control and leadership.",
+ "subjects": [
+  "Parashat Noah",
+  "Noah planting a vineyard",
+  "Drunkenness of Noah",
+  "Rashi on Vayahal Noah",
+  "Ibn Ezra",
+  "Adam and Hava in Gan Eden",
+  "The Es Hadaat",
+  "The Mabul and teba",
+  "Loss of control and leadership"
+ ],
+ "questions": [
+  "Why did Noah plant a vineyard and get drunk after leaving the teba?",
+  "How do Rashi and Ibn Ezra understand the verse describing Noah planting a vineyard?",
+  "Why did Noah uncover himself in his tent after drinking wine?",
+  "What does Noah's behavior show about leadership once Hashem stopped giving direct commands?"
+ ],
+ "quality": "good",
+ "terms": "noah noach god drunk vineyard world hes parasha back dont people naked reality theres torah emily challenge challenges even first pre thats time read teva youre adam build control didnt different discuss earth eden everyone gan gets getting interpretation life parashat person story tent trying week wine ate chava especially face good ideas leadership man moment plant podcast point talk tzadik wanted wasnt whole across alcohol anymore ark artificial asher away becomes beginning commanded doesnt easy exactly family flood generation grow guys hear ish last listening mentioned noachs pasuk planted plants purpose righteous saying start tamim thank weeks whats without abandon abandons action actions another aware bad became bring brothers came cant careful comes completely continuation days dead definitely deliberate drank drinking easier else episode etadaa etzadat ever facing famous feedback forget form give goes greatest hadat hand happened happening happiness himself idea interesting isnt job later leader lesson lived living loss made mention midrash might necessarily new next note nothing obvious parashah pesukim please pointed problem psukim sadiq saw shabbat shalom sinning slip society specifically state stay step struggle super sure take tell telling tells try turn undresses valid wed whether wrong abandoning abraham accident according actively adama add advocate afterwards age although amount anger animals answer apart appreciate appropriate arent arrived ashi ask avraham bavel bdorotav bereshit best better bigger blame blameless bliss bluntly bnei body break brief brought building callback calling case caution certain character chase children chilul chlam chooses city clear coming commanding commands comparison complexity comprehend concludes conduct confused confuses considering context continue cope coping covenant cover crazy dangerous day deal death debate defend depressing depth describes destroyed destruction developed devoid difference difficult discussed disregarded dorotav drugs egg end ended ends entering entire entirely episodes era error escapism essence etadaat etadad etsadat etz every exaggeration example except excited exit experiencing ezra favorite fleeting focus forgot future gain genealogy glean gods gone guard guess guest haeluhim ham hard harkstark harkstart hashem hatzhala hava haya hayabid hayayin heard heat high hitahlech hmm honestly hopefully human ibn ignore ignoring ill immediately impact inappropriate informs instinct intentioned interpret interpreting intoxicate introduced isha israel issue karim kerem kick knows label lack land languages leading learn learned leaving level live looks loud love mabu mabul make makes making map mechanism mentioning messed methods migdal min mind miss mission mistake mobile moments moshe nakedness name narks nature needs negative obeying obviously often otherwise overview painting perashi perfect personality pesuk pick picture place planting plays pleasure podcasts position possible post power presenting pretend prevents prior process profane psychology quick rains rashi reach reason refrain relative resort responsibilities return returning rewarding richer righteousness role room root routes ruined run saga sake save scattering season second seeing seen sees self sends senior separate servant shem shocked short show siddurl similar similarities simple slippery slope soil solution solving somewhere son speakers spiral stance star started starts stick stood straight strange stretch sudden suggestions summarizing supposed surprise surprised synopsis taking talked talking tall tara teach temporarily tends tensity themselves theory theyre though thought throughout tiller times today told took topic topics torn totally tower traumatized tuned type tzaddik ultimately unaware uncovered understand undress undressed unhappy unmeasured use various vayachil vayita walked wants ways welcome wish within wonderfully word words working worry yachel year yeset yourself zoom",
+ "words": 2863,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4274",
+ "title": "Zeraim- Peah-1-1: There's No Limit...",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Gifts to the Poor and Pesukim in the Torah",
+   "about": "Masekhet Peah, Hilkhot Matanot Aniyim in Mishne Torah, Sefer Vayikra, Sefer Debarim"
+  },
+  {
+   "at": 122,
+   "title": "Misvot That Have No Shiur",
+   "about": "First Mishna, Peah min HaTorah, Bikurim, corner of the field"
+  },
+  {
+   "at": 190,
+   "title": "Re'ayon and Examples Without a Minimum",
+   "about": "Korbanot for Re'ayon, Afar Sota, Rok Yebama, Efer Para, extra reward"
+  },
+  {
+   "at": 283,
+   "title": "Two Types of Gemilut Hasadim",
+   "about": "Kindness through money versus kindness performed with the body"
+  },
+  {
+   "at": 347,
+   "title": "The Maximum Limit on Sedaka",
+   "about": "One fifth limit, helping an ani, twenty percent and ten percent"
+  },
+  {
+   "at": 404,
+   "title": "Fruits in This World and Olam Haba",
+   "about": "Ben Adam LaMakom, Ben Adam LaHavero, natural benefit in this world"
+  },
+  {
+   "at": 502,
+   "title": "Talmud Torah and Hillel HaZaken",
+   "about": "Talmud Torah equal to all misvot, teaching Torah on one foot"
+  }
+ ],
+ "unsupported": [
+  "reayon",
+  "without"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem begins Masekhet Peah with the explanation of the Rambam on the opening Mishna. He explains the misvot that have no shiur, such as Peah, Bikurim, Re'ayon, Gemilut Hasadim, and Talmud Torah. He also discusses misvot between man and his fellow, which give a person benefit in this world as well as reward in Olam Haba.",
+ "subjects": [
+  "Masekhet Peah",
+  "the Rambam (Maimonides)",
+  "Mishne Torah",
+  "Sefer Vayikra and Sefer Debarim",
+  "Peah and Bikurim",
+  "Re'ayon",
+  "Gemilut Hasadim with the body and money",
+  "Sedaka limits",
+  "Ben Adam LaMakom and Ben Adam LaHavero",
+  "Hillel HaZaken"
+ ],
+ "questions": [
+  "Which misvot have no shiur according to the first Mishna in Peah?",
+  "Why are examples like the ash of the Para Aduma or the spit of the Yebama not listed in the Mishna?",
+  "What difference does the Rambam give between Gemilut Hasadim of the body and of money?",
+  "Why do misvot between man and his fellow provide a natural benefit in this world?",
+  "What answer did Hillel HaZaken give when asked to teach the entire Torah on one foot?"
+ ],
+ "quality": "good",
+ "terms": "person need mitzvot torah leave mishnah thats come field poor talmud theres youre hasadim points take adam amount ben friend laws reward shiur world brings first fruits goes mentioned next pea people perform performs set someone statement tzedakah actual allowed approached body bring care comes corner extra firstly forget front give god haba help korbanot limit literally man max middel money needs second sefer still talking ani anin aniyim ash aside benefit bundle captives devarim doesnt dont explain fellow focus foreigner gifts gimiyut havero hes hillel income interesting jerusalem khot lchaverot leket look masechet minimum move obligation olam para peah physically piah point principle put raita rambam shikha spits thank three times types ulam vayikra year youll abid able abudah afar ahead almana already amongst anim another approach approaches approaching arent azaken bad bam banan bees bikuri bish bringing brought builds cant catholic chassadim chesed coffin coins concept course cutting daalcha dan destroy dibarim difference dirt drop duma eat eats efer eilu embark entire equal even everyone examples famous fifth focusing food foot four fourth fuel gather gathering general getting gimilu gimilut gimnut girl giving goof goy grave habam halakhot hamasechet hanabab hanabam hanbal hand hapeah haram harambaam harambam hasidut hazeh hell helping helps high hilal husband important intention jump laabilcha land larger lastly lata learning leaving left loves makom marry maserat masikhet mass massechitz matanot maximum mentioning mesota middash mishna mishneh mitzorah mom morning moves nahem natural naumishnah net obligated opens opposed outside parallel pay peace perak perakim perek perseguise persons perusha pesuki pisrukim poverty primarily quotes redeem redeeming responded return rewarded rok sarambam seemingly separate separately sets sheen sheur shifting shio shivuim shoe sitting sota space speaking speaks specific spit stalks start stocks story study taking teach third though time tosif tzifili tzipor tzitzit ugmiyut understand vabikurim vea vhareion vineyard visit vtanmut walk wants water waters wedding welcome whatever whats whereas whos worth wraps yabama yatom yevama yotet zahar zara",
+ "words": 1552,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

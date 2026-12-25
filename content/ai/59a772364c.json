@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:a42c96d2-58c9-4c77-9fdb-1a1aef48b0fa",
+ "title": "Unpacking Midrash Perashat Balak Episode 3 - Stubborn part 1",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Balak sends messengers to Bilam",
+   "about": "messengers, permission, Borei Olam"
+  },
+  {
+   "at": 64,
+   "title": "The Midrash on God's response",
+   "about": "second messengers, night, path a person walks"
+  },
+  {
+   "at": 111,
+   "title": "Meaning of imahem and itam",
+   "about": "language, physically going, spirit, mission"
+  },
+  {
+   "at": 167,
+   "title": "Bilam will not accept no for an answer",
+   "about": "stubborn, relent, approval, children asking"
+  },
+  {
+   "at": 228,
+   "title": "Making up one's mind and listening to advice",
+   "about": "intellectual advice, taste of his own medicine, tea leaves"
+  }
+ ],
+ "unsupported": [
+  "told",
+  "previously",
+  "idea",
+  "walk",
+  "sends",
+  "response",
+  "making"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Balak where Bilam asks permission to go with the messengers sent by Balak. He explains why Hashem told Bilam to go after previously telling him not to go, focusing on the idea that a person is led down the path they want to walk. He also discusses how people can be stubborn and not accept no for an answer even when told something is the wrong decision.",
+ "subjects": [
+  "Parashat Balak",
+  "Bilam and the messengers from Balak",
+  "Hashem speaking to Bilam at night",
+  "Midrash on whether God changed His mind",
+  "Path a person wants to go down",
+  "Difference between imahem and itam",
+  "Being stubborn and not relenting"
+ ],
+ "questions": [
+  "Why did Hashem tell Bilam to go with the messengers if He did not want him to go?",
+  "Did God change His mind when the second set of messengers arrived?",
+  "What is the difference between the words imahem and itam in the text?",
+  "What lesson does the Midrash teach about the path a person chooses to follow?"
+ ],
+ "quality": "good",
+ "terms": "bilam god dont path mind asking didnt midrash people adamant change even keep messengers shouldnt sometimes though asks balak clear come day hashem physically set should take telling thats weve able answer around back better borei call came certain comes everyone feel foreign happening happens hope lead learn made means mission olam person relent saying second sent theres wants wasnt went youre 13th accepted advice ahead allow along already angry answers approval asked ataa awesome baamolichin bad bye changing choice coming continue conversation curse decision difference direction doesnt ela elohim else end exactly experienced eyes fact fails famously fine first give giving goal great guess hello human imahem intellectual intention itam jewish kept kids lamed language layla learning leaves lelech listen loni look make meaning medicine mikkan mouth night obvious open originally otto panashat pasuk permission presence presses probably problem psyche put question read reads requesting roceh sheanam shebederech signs simple spirit spot stop stubborn sudden talk tammuz taste tea thank theyre today translated unpacking unravels upon vocabulary vyavoy vyom wanted whether wont wrong",
+ "words": 844,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

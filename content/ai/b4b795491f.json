@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2400970128",
+ "title": "Birkat HaLevanah on Mosa'ei Yom Kipur",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 13,
+   "title": "Timing Birkat HaLevanah in Tishre",
+   "about": "Aseret Yeme Teshubah, Mosa'ei Shabbat Shubah, Mosa'ei Kippur"
+  },
+  {
+   "at": 50,
+   "title": "The Rationale for Waiting Until Mosa'ei Kippur",
+   "about": "Rama, Maharil, Kabbalat Pene HaShekhina, Ya'arot Devash"
+  },
+  {
+   "at": 185,
+   "title": "Arguments for Reciting Before Kippur",
+   "about": "Vilna Gaon, Eliya Rabba, Rambam, adding misvot and ma'asim tobim"
+  },
+  {
+   "at": 301,
+   "title": "The Diminished Moon and Mehila",
+   "about": "Masekhet Hullin, moon appeased by stars, ben adam lehabero, Hida"
+  },
+  {
+   "at": 374,
+   "title": "Sephardic Rulings and Communal Custom",
+   "about": "Hakham Ovadia Yosef, Hazon Ovadia, Minhag Halab, weather concerns"
+  }
+ ],
+ "unsupported": [
+  "tishre",
+  "recited",
+  "yeme",
+  "postponed",
+  "halakhic",
+  "moral",
+  "perspective",
+  "across",
+  "ashkenazic",
+  "authorities",
+  "historical",
+  "customs",
+  "current",
+  "communal",
+  "timing",
+  "arguments",
+  "diminished",
+  "rulings",
+  "custom"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the question of whether Birkat HaLevanah in the month of Tishre should be recited during Aseret Yeme Teshubah, such as on Mosa'ei Shabbat Shubah, or postponed until Mosa'ei Yom Kippur. He explores the halakhic, moral, and mystical reasons supporting each perspective across Ashkenazic and Sephardic authorities. He also discusses the historical customs of Aleppo and other Sephardic communities alongside current communal practice.",
+ "subjects": [
+  "Birkat HaLevanah timing",
+  "Mosa'ei Yom Kippur versus Shabbat Shubah",
+  "Maharil and the Rama",
+  "the Vilna Gaon and Eliya Rabba",
+  "the Rambam on increasing misvot",
+  "Rabbi Yonatan Eybeschutz in Ya'arot Devash",
+  "Masekhet Hullin on the moon and stars",
+  "the Hida and Rabbi Yitzhak Palache",
+  "Hakham Ovadia Yosef in Hazon Ovadia",
+  "Minhag of Halab and Syrian communities"
+ ],
+ "questions": [
+  "Why do some authorities recommend delaying Birkat HaLevanah until Mosa'ei Yom Kippur?",
+  "What are the arguments for reciting Birkat HaLevanah earlier during Aseret Yeme Teshubah?",
+  "What moral lesson regarding interpersonal forgiveness is derived from the creation of the moon in Masekhet Hullin?",
+  "What is the custom regarding the timing of Birkat HaLevanah in the Syrian and Halabi tradition?"
+ ],
+ "quality": "good",
+ "terms": "kippur time shabbat practice period rabbi should youre different specifically levana moon thats bekat coming motzae baruch book hakadosh maharil opportunity people regards whats words bsimcha cites days end halevanah imagine mitzvot month others practices reason already amen another best earlier even explains halab happiness leading maasim mentions minhaag mozaek mozai saying shubah smaller sorts stars still theres tobim yom zaafrani able add always america anxiety appease appeasing appropriate aruch ask asking ben berkat bet birkata books class cloudy counter course din doesnt done dont echol famous feeling gemara give god great hadeshon haram interpretation joy kapara kemoraved kipur knowledge kohelet lachmecha late lech look matter mechila memory mentioned midrash might moment moshe motsae moza nahara order placed properly published rabbah ramah result river sense shouldnt shubat supposed terumat together truth udeaved vadya wait year yerushalayim yitzhak yosef 10th abu adam adonai afranis africa ago aharonim alavichot aleppo along alternatively amida appeased appeasement appreciate approach aseret atiyah attests avonot back bam basis becoming beginning beit berachot berkata berob betok bevash birkat borrowing bread bring capable certain chacham chava cholei circumstance citing clean clear climax collects come comes communitys concludes congregation contesting conversation covered dafsamech damascus dedicated deeds describes determined didaled didnt die difficulty directions early eat either ekipur elia eliyahu emerge emete entirely erech eretz everyones eveshitz excuse explaining exposure extra fact family fearing filled finally finished footnote forgiven forth fully gaon gave generally german gives gizaruddin glasses goes good greet greeting ground guess hacham hakpalachi halabi halevana halevanan halibana happy haq harlem hashechina hatayim hazon heavenly heavens helik heritage hes hida however huena hulin imat infractions instead instructions interpersonal involved iserlish isnt ive jerba jojo joyfulness kabalat kabbalistic kaf kishul kivyachol knis laaf lalev language lashon lchadero lechechol leket lemitzvot length leolam levush lhamecha line livracha long longer lose machlok made mahazor mahsor makdimin marbe marbeh masechet masyichet medieval mekabel mekadeshet menhag mevakesh mibusam midst min minhag miraseh mitzvah mivirna mornings mosayek mosayi mosiah motsaeh motsai musaah musar museum mystical need new night nothing noticed oftentimes opinion opinions opposed ourselves outstretched ovadyan page pamphlets pasuk pene peneh penei perekim perekteh person places plethora point points positive prayers preceded preceding problem proclaims promise question quotes rabbis rather rationale reasoning rebiz records refuah relieved respect revelation roshanah salonika scales self separate sephardic shailot shalima shalom shalomu shavuot shear shechina shilomoza shinsa shohan show shubba shulchan siman simantaf simcha similar sins slah sounds sourcing speedy spiritual stress suggests sun superiority supporting syrian tafresh take teshuban testimonies thankfully themselves third though till tilted today tributaries true trying tunisia turn turning tzedakah tzoba uchrono understand unless upashteh usher vantage vav vehedva voice waiting week whatever wheres whole within wont writes yaakov yaarot yafei yara yisrael yonatan yosheh yourself zerizin zohar",
+ "words": 1682,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

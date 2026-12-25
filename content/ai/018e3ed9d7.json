@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "vivien-hidary:d04d2023-f908-4188-a0d4-6e6515cb7673",
+ "title": "Terumah 2026",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 111,
+   "title": "Terumah and Moshe",
+   "about": "terumah Moshe Bnei Israel"
+  },
+  {
+   "at": 483,
+   "title": "The Earth and the Footstool",
+   "about": "earth footstool verses"
+  },
+  {
+   "at": 2437,
+   "title": "Ruach Elohim",
+   "about": "spirit wind breath"
+  },
+  {
+   "at": 2871,
+   "title": "Forming Man",
+   "about": "breath nostrils face"
+  }
+ ],
+ "unsupported": [
+  "spoken",
+  "mentions",
+  "severe",
+  "audio",
+  "corruption",
+  "recording",
+  "unintelligible",
+  "footstool",
+  "forming"
+ ],
+ "claims": [],
+ "summary": "Mrs. Hidary examines verses regarding terumah and taking portions for Bnei Israel. She discusses words spoken to Moshe and mentions the spirit of God. Due to severe audio corruption, much of the recording is unintelligible.",
+ "subjects": [
+  "Terumah",
+  "Moshe",
+  "Bnei Israel",
+  "Taking portions",
+  "Ruach Elohim",
+  "Menorah",
+  "Shulhan"
+ ],
+ "questions": [
+  "How many times does the word terumah appear in the opening verse?",
+  "What instructions are spoken to Moshe for Bnei Israel?",
+  "What is meant by the phrase Ruach Elohim?"
+ ],
+ "quality": "poor",
+ "terms": "elohim god jbz pym terumah vayidom בתוכם aharon appears believe bnei breath building creating dom earth hes hold israel kolde lak mama man merachefet moshe perasha portions raglay ruach speak speaks spirit take taking three times vehaaretz verse veruach wind word world בוא האוה היום המים וחתי ולח ועיקד ושב ושכנתי יהודים ישראל כחום כנתי פני שון",
+ "words": 3315,
+ "language": "fa",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

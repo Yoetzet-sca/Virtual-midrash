@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4272",
+ "title": "Zeraim- Berachot-1-8: Berachot of Shema",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction to Mishna 1:8",
+   "about": "Berakhot of Kriyat Shema"
+  },
+  {
+   "at": 48,
+   "title": "Structure of the Mishnayot",
+   "about": "Chiastic order and remembering mishnayot"
+  },
+  {
+   "at": 94,
+   "title": "Morning and Evening Berakhot",
+   "about": "Yotser Or, Ahabat Olam, Emet Veyasiv, and Hashkibenu"
+  },
+  {
+   "at": 142,
+   "title": "Long and Short Berakhot",
+   "about": "Opening and closing with Barukh"
+  },
+  {
+   "at": 195,
+   "title": "Omission and Addition of Barukh",
+   "about": "Guidelines for opening and sealing berakhot"
+  },
+  {
+   "at": 288,
+   "title": "Commentaries on the Mishna",
+   "about": "Rambam, Tosafot Yom Tov, and Kesef Mishne"
+  }
+ ],
+ "unsupported": [
+  "brings",
+  "leave",
+  "omission",
+  "addition",
+  "commentaries"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem teaches Mishna Berakhot 1:8, which discusses the berakhot said before and after Kriyat Shema in the morning and evening. He examines what makes a berakha long or short based on whether it opens or closes with Barukh. He also brings explanations from the Rambam, Bartenura, and Tosafot Yom Tov on whether a person may add or leave out a Barukh.",
+ "subjects": [
+  "Mishna Berakhot 1:8",
+  "Berakhot of Kriyat Shema",
+  "Morning and evening berakhot",
+  "Long and short berakhot",
+  "Yotser Or",
+  "Ahabat Olam",
+  "Emet Veyasiv and Hashkibenu",
+  "the Rambam",
+  "Bartenura",
+  "Tosafot Yom Tov"
+ ],
+ "questions": [
+  "How many berakhot does a person say with Kriyat Shema in the morning and in the evening?",
+  "What makes a berakha considered long or short according to the Mishna?",
+  "Can a person add an opening Barukh to a short berakha?",
+  "How does the Bartenura explain where a person must not close with Barukh?"
+ ],
+ "quality": "good",
+ "terms": "baruch berachot short long shema morning evenings mishnah open atah kiryat move yotzer afterwards ends hashem make makes mornings thats berakhah close closing considered doesnt end explained lachtom means olam opens place spoke ahavat allowed beforehand beracha continues didnt evening explains focused memorize mishnahet mishnahot miss next ouro rambam rechor shech similarly speak topic ulam understood youre abad add ahabat ahvat alef along already always another arabim arukah asha attention back baratunura based berakha berakhot cant case cell chiastic closes com continue differently emeds emet encourage exodus focus fruits hachamuimah hameorot hanabal happen hashkivanu hatahashem havtanu hosech insert institute instituted interesting itself job jussie kriyat laachareya last law laws lean lech lefanea lekatser lines maariv machloket made man maserichet meaning memory mention metaken mevarech mikamilach mishnahestuddy mishnayot mishneh mitzrayim mitzvot need opened opening oraa order orubu pashaachal pay perek person persons pshat quran reference referencing referring remember salem second seram shalachtom shilolachtom sink skip start structure study studying supposed taim theres throughout together tool tosfat tov use veahad vemuna versa vice vyatsiv welcome whats whether yaorot yashemah yifsid yitzhiat yom yot",
+ "words": 830,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

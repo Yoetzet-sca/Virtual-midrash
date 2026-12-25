@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:ade12a01-1256-44fb-925c-5d320f06ab44",
+ "title": "Bekhorot 2 - Partners in Prime Offspring",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna on Partnerships and the Firstborn Donkey",
+   "about": "masekhet bechorot daf bet, non-Jew, kohen, donkey, fetus"
+  },
+  {
+   "at": 240,
+   "title": "Why the Mishna Needs Five Cases",
+   "about": "exemptions, kedusha, Shabbat, penalty, Rabbi Yehuda"
+  },
+  {
+   "at": 478,
+   "title": "Selling a Damaged Animal or a Fetus",
+   "about": "Abodah Zarah, Rabbi Yehuda, Ben Betara, broken animal, fetus"
+  },
+  {
+   "at": 909,
+   "title": "Evaluating Rabbi Yehuda and the Mishna",
+   "about": "proofs, damaged animal that heals, fetus, fine to kohen"
+  },
+  {
+   "at": 1209,
+   "title": "Selling for Future Fetuses",
+   "about": "selling future fetuses, breeding, slaughter, Rabbanan"
+  },
+  {
+   "at": 1752,
+   "title": "Partnership and the Father of Shemuel",
+   "about": "father of Shemuel, idolater, oaths, kabala, Hakhamim"
+  }
+ ],
+ "unsupported": [
+  "evaluating"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the Mishna on Bechorot daf bet concerning partnerships between a Jew and a non-Jew in animals and the exemption from redeeming a firstborn donkey. He examines the Gemara's discussion on whether one is permitted to sell large livestock, damaged animals, or fetuses to a non-Jew. Rabbi Hidary also reviews whether one may sell an animal for its future offspring and discusses the statement of the father of Shemuel regarding partnerships.",
+ "subjects": [
+  "Masekhet Bechorot",
+  "Redemption of a firstborn donkey",
+  "Selling large livestock to a non-Jew",
+  "Masekhet Abodah Zarah",
+  "Rabbi Yehuda",
+  "Ben Betara",
+  "Damaged animal",
+  "Selling a fetus",
+  "Selling an animal for future fetuses",
+  "Father of Shemuel"
+ ],
+ "questions": [
+  "Why does the Mishna list multiple cases of partnership between a Jew and a non-Jew regarding the firstborn animal?",
+  "Why is there a prohibition against selling large livestock to a non-Jew?",
+  "Does Rabbi Yehuda permit selling a fetus of a large animal to a non-Jew as he does for a damaged animal?",
+  "What concern did the father of Shemuel raise about forming a partnership with an idolater?",
+  "May a person sell an animal solely for the rights to its future fetuses?"
+ ],
+ "quality": "good",
+ "terms": "jew animal fetus non allowed mishnah give sell selling thats gives broken kohen case permitted even talking hes therefore future take though work care partnership bihuda prohibited fetuses ownership injured proof mother youre bechor birth may obligated owns should according fine firstborn giving itself large pay question since someone value behemah better cant doesnt fact however make means money answer cases donkey livestock need owner sells shabbat slaughter beudah born breed cannot come disagree exempt female half masculine opinion pregnant reason regarding sale share able back damav dameha different first mentioned might natural order owned people permit prohibit rabbis receives redeem saying state try behuda biyuda damaged exchange healthy isnt jewish kol offspring part permits prohibition second theres thinks times ubar accordance agree although animals another applies around ask bring bringing buys confuse disagrees feminine final full good last law line makes male mention nanju next noten person rabbanan reading reasoning saw still teach teaches thought uda whole yehuda against amount anyone apply argue assess assuming banan bear bekabalah ben betara beudahs biudah budah buy buying certainly chamim completely confused currently daf discussion dont end enter eventually exclude exists five grow hatam hell himself hold horse idolater impossible katane keep kosher later look lowering matir meaning min mineh name necessarily new obligation others prove rabbi rashai read receive receiver redemption rights sense separation sheeno sides sounds status straight taking tashema ten third time true truth upgrade used vanoten version wait whatever whats wont worried worth yehudah yet zarah abidite abiditeh afal afopi agoi agreement agrees already amad amatnitin analyze anytime anyway api arent arguing argument asking attempted attention avalo avodah away baachirim badaita baraita barayta bechora bechorah bechorot bechot begin beisrael bekabala besusus bet big bishvura bothering braita braithah branch bright btara burden canas capable carries carrying cause change chay clear clearly comes comment complete concern conclude concluded conclusion condition confusing connected connection couple cow created current dashareh dashvurah day defaska dekansinane delapaska demigo directly easier easy either emsa ensure entering entirely essence everybody exist expensive fan father fatten field finally find fourth furthermore gave gemara general generation getting goes guy habechora hachamaskinan halokach hamishtatef hamor hamoro happened happens hashem hatavodah hear hemenu heres hit holiness homerim ibaya idea idolatrous idolatry indeed involved jews kabbalah kansinane katani kedusha kedushah kedushat kedushav kegon kill kinds laaobad language lava leave leg lehu lenient lepitumaha lesson level listen live loaf longer losing love mai main masech masechet masekhet mauma meabarta mechida mentioning midrabanan mishum mocher mouth must naaseh nela nevertheless nobody nokri none noseh nothing oath odil offshoots opinions opposite parallelism partner partnerships patur penalize percentage permanently permitting pin place pointing portion position possible preferred presents previous principle produce proofs prophets propose proved ptura pull purposes quarrel quoting rather reasons received receiving reflecting rehuda related required revi sacrifice sanctity scenarios separated separating severs shares shavur sheenor sheken shel shelema shemuel sheneemar shevora sheyad shivura side similar sold solely source sources species subcases suggests suicide summary sure taashema talked talks tamad tasmo teacher tehib tell tells tenan teneh theyll together top topic tosafot unlike upgrading use valuable vamokher variety vechol veeh veha vehanoten velakatani vemekabel vha vhamokher view vikademat viuda vnasliach vow vshem week weight went whos womb word words working worry yudah zaman zero",
+ "words": 5076,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

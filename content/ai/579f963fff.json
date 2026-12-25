@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2409042627",
+ "title": "Vzot Haberacha Rashi 5",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Meona Elohe Kedem and Sihon and Og",
+   "about": "Rashi, Sihon, Og, dwelling in the Shamaim"
+  },
+  {
+   "at": 166,
+   "title": "En Yaakov and the Blessing of Tal",
+   "about": "badad, peace and tranquility, tal, Yitzhak"
+  },
+  {
+   "at": 320,
+   "title": "Ashrekha Yisrael and the Givonim",
+   "about": "shield, protector, Givonim, Yehoshua"
+  },
+  {
+   "at": 466,
+   "title": "Moshe Rabbenu Goes Up Har Nevo",
+   "about": "Arvot Moab, Har Nevo, Rosh Hapisgah, Gad"
+  },
+  {
+   "at": 565,
+   "title": "Prophetic Vision of the Land and Future",
+   "about": "Dan, Shimshon, David, Mashiah, Tehiyat HaMetim"
+  },
+  {
+   "at": 777,
+   "title": "The Promise to Abraham, Yitzhak, and Yaakov",
+   "about": "gezera, promise to the forefathers"
+  }
+ ],
+ "unsupported": [
+  "aided",
+  "protection",
+  "granted",
+  "events"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer explains the concluding verses of the Parasha with Rashi, starting from the praise of Hashem who aided the people against Sihon and Og. He discusses the blessings of peace, dew, and protection granted to Am Yisrael. Rabbi Soffer then describes Moshe Rabbenu going up Har Nevo, where Hashem showed him the entire land and future events through prophetic vision.",
+ "subjects": [
+  "Rashi on Parashat Vezot Haberakha",
+  "Sihon and Og",
+  "Blessing of tal and grains",
+  "Ashrekha Yisrael",
+  "The Givonim and Yehoshua",
+  "Moshe Rabbenu on Har Nevo",
+  "Prophetic vision of Eretz Yisrael",
+  "Abraham, Yitzhak and Yaakov"
+ ],
+ "questions": [
+  "How does Rashi explain the phrase Meona Elohe Kedem and the mention of Zerot Olam?",
+  "What did Hashem show Moshe Rabbenu from the top of Har Nevo?",
+  "Why did Moshe Rabbenu tell Am Yisrael that they are praiseworthy in Ashrekha Yisrael?",
+  "What message did Hashem tell Moshe Rabbenu to bring to Abraham, Yitzhak, and Yaakov?"
+ ],
+ "quality": "good",
+ "terms": "hes saw god moshe thats israel yisrael youre dont future land mountain rashi meona part place yaakov hashem people side church dan enemies eretz even gods meaning means saying seeing south strength whats afraid away barakah came come destroyed domain entire gave individually jordan kol nations nevo olam pasuk peace rabbeinu sihon somewhere tal talking therefore theres time today tribes underneath watching went whos word yeshua able adonai against aharon alone ancient anybody badonai battles beit belongs bnei david day days destroy die dikduk dwell etnena everyone ezrecha fine gezinah good haaretz half kept lamed lemon lemor literally location looks luzarachah maon mechokek moab movie nation north noshah ones opposite parasha praiseworthy presence promised prophetic rather river sea secure shamaim shield shoftim stop sword tell tells though told top tranquility tribe verse vision war wasnt west yericho 17th 28th abarakot abodah abode abraham according achbadah across addan alim alive allowed already although amim appearance ascend asher ashercha asherecha ashrecha assistance assistant assisted atikre attack avtaka baashem back bad badad bamotei barak baruch based battle bechorot beginning bet betchilata better big bigger blessing bnai book brachot bshalvata built called chased chatan cherev chilek connection conquer conquering construction correct country created cross dalaj decided destruction devorah didnt dispersed dressed drip drips dwelling dwells early east eberachah either ela elav elet ella elohe elohim end ended erets erez ever every exact explain explained eye fact false famous far feared feelings feet felt finish finishes first five force forearm forefathers foreign fully gaavah gaavatecha ganesh giants gilad gimel give giving givonim gizra grains grapes guy haharon hakim hametim hamikdash hanegev hapisgah hapne happen happening har harnevo hashamayim hashim hashmed hayom head hell herahu hetil hidden holding hovayah ifret ilhar ill ilohe ilohim imakim interesting joshua kadam kaddosh kain kedem keden keen kemo kidhim kingdom kings knaan knowing labraham lach lachash lah lahema lands language leap learning lecha lekol lelohe lemaun literal lord made magen makana making malchei mashiach mearvot mediterranean menashe mentioned mentions meuna midbar minutes miracles missing mistake mistaken mocha modern morning motedroch name nashi neck need needed needs normal normally numbers oivecha pass pasukah peak person pesukim plains playing pleshtim portion praise present promise prop protector rashid recording redemption referring refers reuven rosh safun samuel save saved second send september settled seven shabbatim shayu shell shem shemshon sheshbati sheva shevet shifnikaam shimon short showed showing similar sisra sketch skies sky small someone sounds spies spoke spot start started stayed step steps still story strong successes summary supposed swear take tani teva throw tichiyat times tirosh tishri tishuatecha toes tokfog took torah trample translation treaty tremble tried try tsavotekem tzichah umitachat utensils vaasher vahya vayerehu veata veet veshivetkeem veyiten vkacheshu vlatosheh vsofah vyaal vyomer waited wanted wants wars weak weakened western whole words world worship yaakob yaarfu yakob yam yaseh yedicho yital yitzchak yitzhakul yom yomer zarah zerot zeruot zot zroah",
+ "words": 1766,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

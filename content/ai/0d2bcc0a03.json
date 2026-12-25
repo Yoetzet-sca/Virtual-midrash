@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2397877518",
+ "title": "Sleeping on Rosh HaShanah",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Not Sleeping on Rosh Hashanah",
+   "about": "Talmud Yerushalmi, Darke Moshe, mazal"
+  },
+  {
+   "at": 59,
+   "title": "Sources from the Rambam and Maharshal",
+   "about": "Rambam on Shofar, laziness, Yona, Bach"
+  },
+  {
+   "at": 192,
+   "title": "Alot HaShahar and Early Morning",
+   "about": "Ben Ish Hai, Hakham Ovadia Yosef, Kamenetsky"
+  },
+  {
+   "at": 309,
+   "title": "Sleeping After Hasot Hayom",
+   "about": "Magen Avraham, Arizal, Mateh Efraim, Tehillim"
+  },
+  {
+   "at": 502,
+   "title": "Leniency for Strength in Avodat Hashem",
+   "about": "Hakham Ovadia Yosef, headache, Tefilla, strength"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the minhag of not sleeping on Rosh Hashanah and whether one may sleep during the day. He examines sources such as Darke Moshe, the Rambam, the Ben Ish Hai, and the Arizal regarding sleep on this day. He also reviews statements on sleeping after Hasot Hayom to have strength for Tefilla and Avodat Hashem.",
+ "subjects": [
+  "Minhag of not sleeping on Rosh Hashanah",
+  "Darke Moshe on Talmud Yerushalmi",
+  "The Rambam on the message of the Shofar",
+  "The Ben Ish Hai on Alot HaShahar",
+  "Rabbi Shlomo Zalman Auerbach",
+  "Rabbi Yaakov Kamenetsky and Rabbi Shmuel Kamenetsky",
+  "The Arizal on sleeping after Hasot Hayom",
+  "Mateh Efraim and Shifhe HaAri",
+  "Hakham Ovadia Yosef in Hazon Ovadia"
+ ],
+ "questions": [
+  "What is the source for the minhag not to sleep on Rosh Hashanah?",
+  "Does the restriction apply to sleep after Alot HaShahar?",
+  "What did the Arizal say about sleeping after Hasot Hayom?",
+  "Why does the Mateh Efraim disagree with relying on the Arizal?",
+  "How does Hakham Ovadia Yosef rule when someone feels tired on Rosh Hashanah?"
+ ],
+ "quality": "good",
+ "terms": "sleep sleeping rosh year youre hashanah great rabbi thats day dont writes arizal damich doesnt even hasot cites hayom kof name new per practice should sleepy sound talmud theres though time yerushalmi yosef able alot asked ben certain course filled gimal hashem henei ill issue kamenetzky maharshal meaning means minhag past shana shata shows sorts told afternoon amen appropriate arbach awake away bach baruch beresh book certainly commentary ephraim father find furthermore goes hacham haram harambam hashachar head headache himself however ibn inappropriate indeed joshua laziness lie mahara make makpid malecha matei mazal mazaleh mention mentioned minyan mirottenberg moshe need nirdam nonetheless page passage practices problem purposeful ramah reason regards shmuel shofar shouldnt siman slumber statement strength students suggested supposed talk tav tefillah teruah torah understand upper uru wake without wont words worlds years yit yom yourself abba abraham accepted adam alav aleph allowed alotashahar already alternatively although ample anyway aramaic ariza around asking asleep aslut avodah avodat awaken awakened ayam back baghdad barach bedroom begged beginning benish bishar breaks called cant capable case chacham chaim chambers chazek circle circumstance circumstances citing comes concentrate concludes contemporary continue count daled dalet darkeh described design different dima display earlier early easily easy elif elsewhere emerged enters evening every everyones example explained expose extension far fathers first fixing following forth forward generations gezirat gimau giving greater growth haari hachachat hagahot hai haim haiman hak hakadosh hakatub hakitzu halacha half hanunah happens happy hashachan hazon heart heavy help hes highest hint hittorerut hold idea idle imagined inappropriateness including individual individuals instead instructions intensity interesting ishenatchem isilish itll jest jew joining joking kadesh katan katha kavana kaved kemo kimah knew kofpe kovtza kula laavodat lamatei lanuach lean leave leniency lenient level limited line lips lishan lomar look looked looking lower lunch luria magin magnificent makhbeed making malach manayim matovu matter matters meat memories mequbalim message midday mind minhagan minutes morning moving myself nap needed negative next niodamim nite nitzavim normally noted nunhei nuraim oel olam oradya order orer others ovad oved paining parashat passed peh people perik permissibility physically play points positive praying promising questioning quote rabbis ramar rationally reading ready rebbe records remez resh rested result reveal rishonah room roshu saif sailorman saw saying search secrets seems selichot sephardic shaib shalita shalom sheep sheyichye shifchei shlomo shoaib show significant significantly simant simantaf sirkesh sit slept smile son sounding spain speaks specifically speed spiritual start states still stories suggest suggesting suggests sunrise taf take talking tardimatchem tavkov teach tefilot tehillim tekiot tell teshuba testing tikunim tired together tov trouble truth trying turn tzachamah tzadichet tzahama umoreh underlies understands unquote upon uriah usher uvadia vadya vatikin vav veod vilchot vim wait wasnt waste wasting ways whats whose wide worship wouldnt writing wrote yaakov yamim yaragil yesh yeshbo yeshenim yishai yisham yishayev yod yonah zalman zichron ziman",
+ "words": 1667,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

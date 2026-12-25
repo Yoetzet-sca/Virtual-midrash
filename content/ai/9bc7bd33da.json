@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:abcb00a2-3fa3-4dd0-9bf6-807b7b69f326",
+ "title": "V'zot Haberakha: Hosts on the Nature of Berachot",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Season Conclusion and Introduction",
+   "about": "podcast year in review and Parashat V'zot Haberakha"
+  },
+  {
+   "at": 142,
+   "title": "Specificity of Moshe's Blessings",
+   "about": "unique attributes for each tribe before entering Eretz Yisrael"
+  },
+  {
+   "at": 291,
+   "title": "Moshe and Yaakov Abinu",
+   "about": "Rashi and Ibn Ezra comparing both sets of blessings"
+  },
+  {
+   "at": 386,
+   "title": "The Order of the Tribes",
+   "about": "Ramban on geographical Nachalot and examples of tribes"
+  },
+  {
+   "at": 486,
+   "title": "Individuality and Potential",
+   "about": "whether blessings box people in or develop potential"
+  },
+  {
+   "at": 627,
+   "title": "Blessings and Teshuvah",
+   "about": "discovering positive strengths and managing time"
+  },
+  {
+   "at": 822,
+   "title": "Tribes Becoming a Nation",
+   "about": "national functions, individual Abodah, and Hakarat Hatov"
+  }
+ ],
+ "unsupported": [
+  "single",
+  "speakers",
+  "contrast",
+  "abinu",
+  "citing",
+  "recognizing",
+  "relates"
+ ],
+ "claims": [],
+ "summary": "This class examines Parashat V'zot Haberakha and why Moshe Rabbeinu gives specific blessings to each Shevet instead of a single generic blessing. The speakers contrast these blessings with the blessings of Yaakov Abinu, citing explanations from Rashi, Ibn Ezra, Seforno, and the Ramban. The discussion also considers how recognizing individual strengths and Abodah relates to Teshuvah and Am Yisrael.",
+ "subjects": [
+  "Parashat V'zot Haberakha",
+  "Moshe Rabbeinu",
+  "Yaakov Abinu",
+  "Seforno",
+  "Rashi",
+  "Ibn Ezra",
+  "Ramban",
+  "Zebulun and Yissakhar",
+  "Teshuvah and personal strengths"
+ ],
+ "questions": [
+  "Why did Moshe Rabbeinu give specific blessings to each tribe rather than general blessings?",
+  "How do the blessings of Moshe Rabbeinu compare to the blessings given by Yaakov Abinu?",
+  "Why are the tribes listed in their specific order according to the Ramban?",
+  "How do the blessings of Zebulun and Yissakhar illustrate differences in their Abodah?",
+  "How can the message of the blessings in V'zot Haberakha apply to personal Teshuvah?"
+ ],
+ "quality": "good",
+ "terms": "saying moshe should everyone different thats torah give people week blessing every hes person rabbeinu role youre nation podcast take become hours need rabbi spending telling theyre time whats yisrael back chag happy interesting israel look looking order thank yaakov year better character giving point potential theres yosef abodah blessings dont henry learning make makes question shabbat tribes ask asking beracha berakha best build cant comes discussing doesnt emma ezra final function future gives good great guests hakarat helping home hope ibn isnt kippur land opportunity ourselves parasha rather reading receives shevet specific started succeed teshuvah today took totally ways yet yom acknowledging agricultural allowed almost anyone asked becoming beginning benachah blesses bnei boxing bracha business city classes coming comparison day death dies discuss earlier else encourage ends enough eretz eric even everyones examples fact feedback first fulfill fulfills gave generic given hashem hatov hesitant idea important importantly incredible instead jewish job last levi levim life list listening made may moshes nachala new ones parashat perashah personalities positive raymond real seems sephardic shalom shemini shout special stock success successful support sure teachers team tell themselves theyve thoughts try trying understand unique wanted went weve words work world yehuda zebulun zubulun able aboda abodat abundance according act age ago agree akha allowing allows among announced another anymore appreciate appreciated approached arm around ashir assume attribute audit bachatecha bacholecha balloons barachah barachot barakot barechot bchagecha bed beda berachot berakh berakhot berecha bereshit bezot big bin births bless blessed book boxes brachot brashat brashid bring bringing brings call career categories celebrating change children chizkuni chod closer coincidence come commentary commerce community comparing completely contribute contribution correspondence corresponding couple course create days dedicate define definition describe describing desires developed discovering discussed distinctive dwelling easy eish eitz encouraged encouraging end ending enter entering envisioned episode essence everybody everyday exactly experience explanations explicit facts family favorite fetishii fields figure filled finding fit fix flavor flaws focusing forcing form forward fulfilling functions furthering geographical gets getting glorious goes greater greatest ground grow growing guess guidance haaseret habedah haberachah hahad hakhamim hamadech happens happiness harnevo hashanah hashkafot hat havent health healthy heart hearts hedri help helped heshi hidri highest hillarys hiriyan hittery holidays hora hosts ibadnu ideal identical identifying ill incredibly individual individuality individuals interested isakhar issachar joined justice keep khayyat khidush king klaw knows lack learn lens less levies libatala linda line link listen listened listeners live living location lost making manifests map means mentioned message might moshel mosheth mothers move multiple must myself nachalah nachalot nailah natashuvah national necessarily necessary needing needs next nicely nothing numbers obviously opens otam outlined outside padahashat parashah partnering parts passage pasuk perfect personal personality philosophy pieces pirashat pisachari placed places platos practically prepared pretty project proud purpose put rabbana radical radically raising ramban random rasha rashi rashid rashiin reached read readings reality recommend reflections reject reminds republic rest reven ricky road robin ronnie rosh round sameach schedule school season sederet sees sefer semach semester sending shalalam shana share shared shea sheep shes shidvi shivatim short showed showing shvatim siforno simchat similar similarity since sitting sivarno sivona soon sounds specifically spend sphotono sponsor sponsoring standing start starts state still stood strange strength strengths stuck sum summary supported supposed takes taking talk talking talmudic tents terms teshuvahed text ties times together translate tried umber understands usually vechagecha version vesamakhtah vidou vishachar vrachah vrachtab vshamaktaa vzot vzotha wasting wealthy weeks welcome whatever whole whos within working works wouldnt write yaakovs yamenu yehudahs yigado yisachars yisakhah yoshua yourself yous yshayatim zebuluns zechars",
+ "words": 3063,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

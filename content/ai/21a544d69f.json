@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:7f9922ef-0d00-4564-aedd-3c0e343c6bf0",
+ "title": "VaYigash: Interview with Mrs. Yaffa Setton",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 51,
+   "title": "Beit Hillel, Beit Shammai, and Ma'alin Bakodesh",
+   "about": "Hanukkah candles, Masekhet Shabbat, Ma'alin Bakodesh"
+  },
+  {
+   "at": 150,
+   "title": "Sending Yehuda Ahead to Goshen",
+   "about": "Yaakov, Yehuda, Yosef, Goshen, Rashi, Bet Midrash"
+  },
+  {
+   "at": 248,
+   "title": "Comparing Yehuda and Yosef in Egypt",
+   "about": "Egyptian culture, agalot, Jewish identity, Yehuda versus Yosef"
+  },
+  {
+   "at": 436,
+   "title": "Carrying Ma'alin Bakodesh Past Hanukkah",
+   "about": "Outside culture, Torah values, Halakha, internalizing ideas"
+  },
+  {
+   "at": 625,
+   "title": "Parallels to Eretz Yisrael and Hus LaAres",
+   "about": "Eretz Yisrael, America, Hus LaAres, Yosef and Yehuda paradigms"
+  }
+ ],
+ "unsupported": [
+  "forward",
+  "models",
+  "relationship",
+  "life",
+  "laares",
+  "past"
+ ],
+ "claims": [],
+ "summary": "Mrs. Setton discusses the concept of ma'alin bakodesh from Hanukkah and how to carry it forward after the holiday ends. Looking at Parashat Vayigash, she examines why Yaakov sent Yehuda rather than Yosef to set up a Bet Midrash in Goshen. She also considers how the models of Yehuda and Yosef compare to the relationship between Eretz Yisrael and Jewish life in Hus LaAres.",
+ "subjects": [
+  "Parashat Vayigash",
+  "Hanukkah",
+  "Ma'alin Bakodesh",
+  "Masekhet Shabbat",
+  "Beit Hillel and Beit Shammai",
+  "Yaakov and Yehuda",
+  "Yosef in Egypt",
+  "Rashi",
+  "Eretz Yisrael and Hus LaAres"
+ ],
+ "questions": [
+  "Why did Beit Hillel hold that Hanukkah candles should increase each night?",
+  "Why did Yaakov send Yehuda instead of Yosef to build a yeshiva in Goshen?",
+  "What differences existed between Yosef's position in Egypt and Yehuda's background?",
+  "How do the distinct roles of Yehuda and Yosef parallel Jews in Eretz Yisrael and Hus LaAres today?"
+ ],
+ "quality": "good",
+ "terms": "yosef world jewish torah strong thats yaakov always culture maalin outside true yehuda chanukah egypt israel judaism people should bakodesh egyptian perhaps throughout values beautiful bkodesh day engaging great ideas internalize need point question set talking thank theyre thinks yehudah beit candles coming doesnt even every family find give guys hasnt hes idea identity important interesting internalizing jews light linda living midrash mrs paradigms parasha political shabbat start staying still thinking try value yourself able absorbed allow amazing america anchor anchors answer areas assessing back ben bet brothers center chag characters come comes commitment communities concept continue critically different dont dynamic eight embody encounter end ending engaged ensure eretz first goshen grow haop hashem himself home however increasing influenced influences ingrained integrated king kohanim land leaders learned learning lens less level looking mashiach messages olay opposite order ourselves parashat part podcast proud puts reasons sending sends shalom shammai sphere stand stay strengthen strive sure take tallit tefillin tells terms thanks theres today wagons week weeks welcome wondering wow yet act adding adds adjustment advocating affect affected agalot agree ahead allowing almost american anchored another answers anytime applies apropos arads aret argument ask asked asks assessment backing bad bakodeh balancing baruch base become believe betchamai betilel born bring came candle carry challenges character chosen clearly cognitive cohen commentaries common compared concepts connected continuously corrupted counting crazy critical currently dark david days decrease deep definitely deva dilemma discussion done duties economy effect epitome esther everybody everyone examples excitedly exciting exile factors famine farrah father favorite figures finally forgot foundation friends fun gets getting given glarufa god goes goin goshna ground halacha halakha hanukkah haomer happened happens happy hard hear held hello help hillel hillels holiday honor horaah host hunger impacting increases inevitable influencing inside institutions interactions jew joined joining joseph judah keep keeping khutla korbanot leader leadership lefanaav lefanav lehorot listeners lives love maalim machloket made make making man marries massechet matter meaning mehorot mindful missing mitzvot moridin natan needed never next obviously offers opposed orla packing par paradigm parallels parashah passuk personally philosophy place places pleasure politics position potty practical praiseworthy processing progression properly proven put quotes qusla rashid rather rav ready reason reasoning reflections refreshing rejuvenating religious rest reveals roll ronnie ruler sad saying seep sefirat selling sent servants serve seton shalach share sharing showing snack sniff snuck society solid somebody son sons sounds stability stetton stood striving subsequent subya success successful sukkot surrounded sutton symbolic taking tarah teaching themselves though thoughts tidusha together totally tow towards trajectory ultimately underlying upward vayigash veen veth viewpoints wall wanted wants ways whoever winter within without wonder work yaakovs yaffa yakovas yehudan yeshiva yeshivas yisrael yoasee yodah yosefs",
+ "words": 2104,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

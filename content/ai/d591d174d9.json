@@ -1,0 +1,51 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4275",
+ "title": "Zeraim- Peah-1-2: The Shiur of Peah",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "The Shiur of Peah Instituted by Hakhamim",
+   "about": "Masekhet Peah, shiur of peah, one-sixtieth minimum"
+  },
+  {
+   "at": 55,
+   "title": "Giving More Based on Field and Aniyim",
+   "about": "Eretz Yisrael, field size, amount of aniyim"
+  },
+  {
+   "at": 111,
+   "title": "The Rambam's Explanations of Anava",
+   "about": "The Rambam, produce of the land, size of produce"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Mr. Salem explains the second Mishna in Masekhet Peah regarding the shiur of peah instituted by Hakhamim. He discusses giving at least one-sixtieth of a field and giving more based on field size, the amount of aniyim, and the produce. He also presents two explanations from the Rambam regarding the meaning of anava.",
+ "subjects": [
+  "Masekhet Peah",
+  "Shiur of peah",
+  "One-sixtieth of a field",
+  "Hakhamim",
+  "Eretz Yisrael",
+  "Amount of aniyim",
+  "Size of the field",
+  "Produce of the field",
+  "The Rambam",
+  "Explanations of anava"
+ ],
+ "questions": [
+  "What minimum shiur did Hakhamim institute for peah?",
+  "When should a person give more than one-sixtieth for peah?",
+  "How does the Rambam explain the word anava in the Mishna?"
+ ],
+ "quality": "good",
+ "terms": "give should mishnah field peah shiur size amount person produce apply even speak though anava anim back bigger eretz land laws middeoraytada theres yisrael according answers brings chod first grape instituted itself less minimum mishna next pea second speaks thats welcome 160th 60th actual anayim another arent aretz based big cant certain chachamim chutzah class continuing corner dont end everyone exception explanations general gives god haanava hachamim hakhamim hakol harambam kilaayim klifi larger last lefirah limit masikhet massive meaning naim need needs parenthetically pedic perush piah rabbanan sadeh seed shishim sixtieth smaller still study take town ufirov years zerayim",
+ "words": 457,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:7276537e-a7ba-42ee-b238-6fb07686651e",
+ "title": "Unpacking Midrash Perashat Balak Episode 4 - Stubborn Part 2",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Bil'am and the Donkey",
+   "about": "Bore Olam, donkey speaks, sword"
+  },
+  {
+   "at": 52,
+   "title": "The Doctor and the Rodent",
+   "about": "Midrash, snake bite, incantation, stick"
+  },
+  {
+   "at": 146,
+   "title": "Destroying a Nation with Words",
+   "about": "sword, tongue, uprooting Jewish people, silence"
+  },
+  {
+   "at": 197,
+   "title": "Stubbornness and Reflection",
+   "about": "absurdity, stubbornness, taking a step back, reflection"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "uses",
+  "attempting",
+  "planning",
+  "leads",
+  "hold"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the Midrash on Parashat Balak concerning Bil'am and his talking donkey. He reviews the story of a doctor who uses a stick to beat a rodent while attempting to cure a poisonous snake bite with words, comparing it to Bil'am needing a sword for his donkey while planning to uproot a nation with his tongue. He explains that stubbornness leads people to hold on to absurd stances even when proven wrong.",
+ "subjects": [
+  "Parashat Balak",
+  "Bil'am and his donkey",
+  "Midrash on Bil'am",
+  "Doctor healing a snake bite",
+  "Uprooting a nation with words",
+  "Stubbornness"
+ ],
+ "questions": [
+  "How does the Midrash compare Bil'am to a doctor carrying a stick for a rodent?",
+  "What does the donkey point out about Bil'am needing a sword to kill it?",
+  "Why did Bil'am have no response to the donkey?",
+  "Why do people hold onto a stance even after being proven wrong?"
+ ],
+ "quality": "good",
+ "terms": "donkey bilam kill youre need sword doesnt people conversation rodent snake take whole absurd back day doctor dont even hes jewish midrash poisonous ridiculous sense stick words wrong yesterday around ask beat bite bitten cant continue cure didnt hand heal heels hope led looking make mentioned moment pasuk read realize respond saying somebody someone statement story talks though tongue weve youve 14th abracadabra absolutely ahead amazing answer anymore anyway apparently asks astray awe baderech badly balak bidrash bil bilak bore chose coming committed compared concept course despite destroy destroying dig direction disregarding dug easier else entire entourage episode every everyone fact famous fighting following given god goes great hafbet haftet hanachash happening head headed highlights idea illogical incantation incantations initially intellectual involved laaton left lerapot lerofeh makes masate meaning midst nation neshuch nonetheless often olams parasha parashat patient perek person picking plan pointing proven realizing reason reflect regard response second sees sent shatak sheba shono should shubha speak speaking speaks spoken stance staring step stock stop stubborn supposed taken takes taking talk tammuz telling today told took trajectory unless unpacking uproot uprooting vayomid vlog wants weeks word work yet yourself zone",
+ "words": 873,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

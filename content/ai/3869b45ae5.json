@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3sOgu4h0wCklyoD4K1XvEA",
+ "title": "1:1 - Setting an Example",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Receiving Before Teaching",
+   "about": "Moshe receiving the Torah before giving it"
+  },
+  {
+   "at": 93,
+   "title": "The Angels and Moshe",
+   "about": "Moshe and the angels in Gemara Shabbat"
+  },
+  {
+   "at": 282,
+   "title": "Torah on the Heart",
+   "about": "Shema and teaching Torah to children"
+  },
+  {
+   "at": 422,
+   "title": "Parenting by Example",
+   "about": "How children mirror their parents' actions"
+  },
+  {
+   "at": 517,
+   "title": "Hakham Ovadia Yosef and His Sons",
+   "about": "Leading by love of learning"
+  },
+  {
+   "at": 705,
+   "title": "Manoah and the Nazir",
+   "about": "The haftarah of Parashat Naso in Shofetim"
+  },
+  {
+   "at": 981,
+   "title": "Internalizing the Lesson",
+   "about": "Applying Torah to our own lives"
+  }
+ ],
+ "unsupported": [
+  "practice",
+  "daily",
+  "shows",
+  "rather"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains the first Mishna in Chapter 1, where Moshe receives the Torah before giving it to others. He explains that parents and leaders can only teach what they actually live and practice in their daily lives. Through stories of Hakham Ovadia Yosef and Manoah in Shofetim, he shows that children learn by seeing what their parents do rather than what they are told.",
+ "subjects": [
+  "Moshe receiving the Torah",
+  "Gemara Shabbat and the angels",
+  "Shema and teaching children",
+  "Parenting by personal example",
+  "Hakham Ovadia Yosef",
+  "Rabbi Yitzhak Yosef",
+  "Parashat Naso haftarah",
+  "Shimshon and Manoah",
+  "Rav Schwab on Manoah's question"
+ ],
+ "questions": [
+  "Why does the Mishna say Moshe received the Torah instead of saying he taught it?",
+  "What did Moshe answer the angels when they wanted to keep the Torah in heaven?",
+  "How did Hakham Ovadia Yosef inspire his sons to become rabbis?",
+  "What did Manoah ask the angel about raising Shimshon as a Nazir?"
+ ],
+ "quality": "good",
+ "terms": "dont moshe first torah kid teach kids angels learn should angel give rabbi told word cant ever nazir comes even greatest keep mishnah people teaching children gemara hes lesson need sing teacher tell whatever worry begin class didnt father gave guys hair hear heart man parenting question raise read receive send shall shema thats time wife yosef apologize apply asked back believe born came chief course dad enough goes good haftarah husband indeed internalize kill living make means nabi ourselves person saw saying schwab share shul son story sure talking telling theyll theyre thinking today whats wine able answer answers anybody away better bracha cesar change child clarity condition day doesnt else expect fact famous friends giving god great himself hold honesty inspire kibbel knew learned learning life listening literally male may mind moshes mother myself never order parashat passed pray preach problem put reason repeats respectfully shabbat sir smoke sons speak taase taaseh teachers tells thank wanted weeks weve whole yeshua yitzchak yitzhak yourself aakov abraham accept access achim act actions ala alaam alevavecha ali always amarti anyone anyways apple aramaic argue argument arguments around ase asher ask asking atata avadiah avi aware barber baruch basic beat beautiful became become began benenu birth body book books brilliant brother brothers busy caesar care chapter clarified clarify clear come commentaries correct couldnt coveting cut dads david die elders eleh end every exactly explain explained eyes fall far fascinating feed field fight fighting five forget forth fortunately fought foul gets given grapes grow guess guy hadevarima hamavadiyah hashem head hebrew hell heres hit holon honestly honey house ill important impure impurity inception influence interested interesting invites israel jewish jews judge judges kaqinita khachamim khana kibbil kibel kol language law leader learner leave leaves legmodis levanecha lifetime light live long look love loved made malach manoah masih matter meal medzva men messinais met middaya milk mishna mishnayot mission missionize mistake mistakes mitzvah mizvah money month morning mortal name naso nazirs news next nezireem observe observing obvious obviously older oldest olufsas oud pasuk pay perashah perfect perform performance pick pirkaavot pocket powerful prakash pre prefaced pregnant putting quiet rabba rabbeinu rabbis rabotai rav ravi real recall received receiver relate remain remind repeated respect return samson san second set shed shem shemuel shes shimshon shoftim shushing simple sipping somebody sometimes soon stay steal store stories strong studying successful supposed taasi table taking talk taught ten therefore theres third times torahs trauma tree trusted tuma upset use using verbatim vishinantam voshinantam vote wasnt week went werent whens wondering words world wow wrong yasetim yav year yell yesterday yet yiludisha youll youre",
+ "words": 2316,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

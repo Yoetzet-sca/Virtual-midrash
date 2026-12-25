@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2396691855",
+ "title": "Rosh HaShanah on Shabbat",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna and Gemara on Shofar on Shabbat",
+   "about": "Mishna Rosh Hashanah, Mikdash, Yerushalayim, Rashi, Rambam"
+  },
+  {
+   "at": 97,
+   "title": "Pesukim and the Reason of Rabba",
+   "about": "Parashat Emor, Parashat Pinehas, Zikhron Terua, Rabba, hotza'ah"
+  },
+  {
+   "at": 217,
+   "title": "The Power of the Hakhamim",
+   "about": "Masekhet Yebamot, Megillah, Lulav, rabbinic authority"
+  },
+  {
+   "at": 278,
+   "title": "Fulfillment Despite Rabbinic Prohibition",
+   "about": "Rabbi Akiva Eger, Rabbi Shlomo Kluger, theoretical debate"
+  },
+  {
+   "at": 347,
+   "title": "Arba'at Haminim in the Kovna Ghetto",
+   "about": "Rabbi Ephraim Ashri, MiMamakim, Vilna, Shabbat of Sukkot"
+  },
+  {
+   "at": 518,
+   "title": "Rabbi Shapiro and Practical Torah Application",
+   "about": "Rabbi Avraham Dov Ber Kahana Shapiro, Debar Avraham, Kovna"
+  }
+ ],
+ "unsupported": [
+  "analysis",
+  "referencing",
+  "recounts",
+  "case",
+  "involving",
+  "application"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines why the Shofar is not sounded when Rosh Hashanah falls on Shabbat, reviewing the Gemara's analysis of Pesukim from Parashat Emor and Parashat Pinehas as well as Rabbah's explanation regarding carrying in public. He considers whether someone who sounds the Shofar on Shabbat nonetheless fulfills the misva from the Torah, referencing debates mentioned by Rabbi Akiva Eger and Rabbi Shlomo Kluger. He also recounts a case recorded by Rabbi Ephraim Ashri from the Kovna Ghetto during the Holocaust involving Arba'at Haminim on Shabbat.",
+ "subjects": [
+  "Mishna Rosh HaShanah",
+  "Parashat Emor and Parashat Pinehas",
+  "Zikhron Terua and Yom Terua",
+  "Gezerah of Rabba",
+  "Hotza'ah in Reshut HaRabbim",
+  "Masekhet Yebamot and the authority of the Hakhamim",
+  "Rabbi Akiva Eger and Rabbi Shlomo Kluger",
+  "Rabbi Ephraim Ashri and She'elot UTeshubot MiMamakim",
+  "Arba'at Haminim in the Kovna Ghetto",
+  "Rabbi Avraham Dov Ber Kahana Shapiro"
+ ],
+ "questions": [
+  "Why do we not sound the Shofar when Rosh Hashanah falls on Shabbat?",
+  "What was Rabbah's reason for not performing Shofar, Lulav, and Megillah on Shabbat?",
+  "Does a person fulfill the biblical misva if they perform it in violation of a rabbinic restriction?",
+  "What question arose in the Kovna Ghetto when Arba'at Haminim arrived on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "shofar gemara torah day mitzvah shabbat rabbi rosh teruah mishnah dont matter should yom even kavna person sound tell time arbaat back hashanah people take theoretical violation zichron aminim explains first fulfill ghetto megillah shana told vilna years youre ago amot ashri didnt following forth fulfilled fulfilling fulfillment kovna learn rabbis reality regards sounding thats theres words year according actual almost anyway apply approach asking bring cant certainly chachamim circumstance command course defined ever expert fact final forbidden four gehenam glance good great harambam holocaust idea ill individual initial instead jewish lulav masechet medina megila mentioned mikdash moment ndaf nonetheless opportunity order outside parashat pesukim power practical practice presented public put questions rabah rabbinic rashi recorded regular remembrance rishon sheelot sounds statement stay sukha theyll theyre tiroah turned understand understanding uproot violated vsabbat wants weighed without yerushalayim abraham access advancement age aharoni ahead akin akiva alive along alternatively although amen another apparently appears appropriate arabim aravot area arose asked asks assist attempt author avoid avraham aware beautiful became beit ben ber beraita betok beyom biblical bnei books briefly bshabbat carry check chokhmah cholei class come concept contention contexts contradiction conversation dachzadi dalid dalit days debar debate decide decides deoraitah describe describes died direction dismisses dispute distinguish done dov draba easiest eger egezerad emor ephraim establish etzel example examples excited existed explain explicitly falls fascinating fashion fear find form gezerah gezirah gizera goes guys habaki hadassim hadin halik haminin hamishnayot hand hashem heaven help hes horrors hotzaah hows hundred iconic imagine immediately inexpensive inspiring interesting interpretation interpreting israel jews kahana kiderabah kluger knowledge labor lachem lakashya last lastly lay leaned least likes likewise lines lomed long losing lula maakim machinery made man manufacturing masichet means mechanism melacha melechet membet merit midrabbanan might mikra mimma min mitzvot moments mordechai mornings nazis necessarily necessary need needed nice night niptila number obviously oftentimes okeredava opposed oppressing ostensibly others otherwise parentheses per perform period persecution perush pesuk pick pinehas place plus point ponder population posed potential practicing prevent prior process prohibition pronouncement proofs question quickly rabba rabbanan rachel read realization realize realizing reasons records referring refuah relevant reshut resolve response restriction result second seemingly several shabbaton shape shapiro shear shechaliot shechaliyot sheelotu shehaliot shel shemei shemi shirema shlomo shouldnt showed sign siman since sit sometimes somewhat sources sourcing speedy stated stating study subyot summarizing supporting taking talk technology tefillah tefillot telling tells thank themselves thoroughfare though thought three throes tiltul times tishubot today todays tov translate transported trog tshubot tushbot ula ulkachdem understood unprecedented uprooted vestiges vetro violate violating violations walk wanted ways weigh went whats whereas whether whos wont world writes yaavireinu yaavirenu yeshiva yevamot",
+ "words": 1806,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

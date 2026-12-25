@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4270",
+ "title": "Zeraim- Berachot-1-6: One's Position When Reading Shema",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Bet Shammai on Positions for Shema",
+   "about": "Mishna Vav, evening leaning, morning standing, pasuk from Iyob"
+  },
+  {
+   "at": 92,
+   "title": "Bet Hillel's Opinion and Rambam vs Rashi",
+   "about": "Reading in any position, walking on the way, Rambam and Rashi"
+  },
+  {
+   "at": 139,
+   "title": "Beshokhbekha Ubkummekha as a Timeframe",
+   "about": "Times people lie down and stand, Bet Hillel's response"
+  },
+  {
+   "at": 196,
+   "title": "Ublekhtekha Baderekh and Osek Bemisva",
+   "about": "Going on one's own way, Osek Bemisva, being hayav"
+  },
+  {
+   "at": 243,
+   "title": "Halakha Follows Bet Hillel",
+   "about": "Conclusion of the mishna and reading in any position"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "brings",
+  "schools",
+  "follows"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem explains the mishna in Masekhet Berachot concerning a person's position when reading Kiryat Shema. He discusses the views of Bet Shammai and Bet Hillel regarding standing, leaning, lying down, or walking on the way. He also brings explanations from the Rambam and Rashi regarding the discussion between the two schools and the concept of Osek Bemisva.",
+ "subjects": [
+  "Masekhet Berachot Perek Alef Mishna Vav",
+  "Position when reading Kiryat Shema",
+  "Bet Shammai and Bet Hillel",
+  "Leaning and standing for Kiryat Shema",
+  "Beshokhbekha Ubkummekha as a timeframe",
+  "Ublekhtekha Baderekh",
+  "Pasuk from Iyob quoted by the Rambam",
+  "Rashi in Masekhet Erubin",
+  "Osek Bemisva"
+ ],
+ "questions": [
+  "What position does Bet Shammai say a person should be in when reading Shema in the evening and in the morning?",
+  "How does Bet Hillel understand the words Beshokhbekha Ubkummekha in Kiryat Shema?",
+  "What positions are permitted according to Bet Hillel for reading Kiryat Shema?",
+  "How do Bet Shammai and Bet Hillel understand the words Ublekhtekha Baderekh?",
+  "How does Rashi in Masekhet Erubin explain the exchange in the mishna compared to the Rambam?"
+ ],
+ "quality": "good",
+ "terms": "shema someone bet kiryat person position mishnah thats pasuk read should time whos however standing betilel concept explains frame hayav kriyat learn look lying means people reading ublech walking words adam agree almost baderech bani bdech bend bmitzvah cant challenge challenging decha doesnt evening everyone haram hes hilel image lean learns mitzvah morning needs obligated performing quotes rather saying shedilach shemai speak stand traveling understands usually abbaam agreed alef allowed another baam bamo bchamai bdechtichah bderech becha beit believe berachot beshara beshoch beth bethlehs bshochbecha chava com continuation course crew delech earth eliphazs ella empting end eruvin even evenings focused halacha hand haoseq harambam hell hillel hold homudin incident iyob jesse ken kiat kumecha laaretz lam lay leaning learned lecha lie lived machloket masichat massechet mehamitzvah min mishta need nevan next obvious ones opens opinion osek others patu patul perek pesukim positions pre produce proof rambam rashi reach rebaba relates response ritual run salem shama shammai shemais shneemar shokvin sitting speaks specific speech spoke state study studying summarizes talmud thank theyre though tibet tilel timeframe together translate travels ubeshara unless uvkumecha uvlechtecha uvnechtecha vaderech vav vderech welcome wont working yatuh yet yikos yitte yitteh",
+ "words": 744,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

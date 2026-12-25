@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:b41f82d3-d331-4512-94f4-fb2e35573541",
+ "title": "Unpacking Midrash Perashat Hukat Episode 4 - The Worst Crime",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Edom's Threat with the Sword",
+   "about": "Moshe messengers to Edom refusal sword"
+  },
+  {
+   "at": 54,
+   "title": "The Midrash on Causing Sin",
+   "about": "Midrash killing versus sin Olam HaBa"
+  },
+  {
+   "at": 170,
+   "title": "Conversion of Edom, Egypt, Amon, and Moab",
+   "about": "Sefer Debarim conversion Amon Moab sword"
+  },
+  {
+   "at": 264,
+   "title": "Values, Peer Pressure, and the Jewish Persona",
+   "about": "stumbling block values Jewish persona"
+  },
+  {
+   "at": 357,
+   "title": "Purim, Hanukkah, and the Jewish Persona",
+   "about": "Purim Hanukkah Haman Ahashverosh values"
+  }
+ ],
+ "unsupported": [
+  "refusing",
+  "passage",
+  "rules",
+  "treat",
+  "differently",
+  "applies",
+  "reflecting",
+  "severity",
+  "others",
+  "egypt"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Hukat about Edom refusing passage to the Jewish people with the sword. He explains how the Midrash views causing someone to sin as worse than killing someone, noting how conversion rules in Sefer Debarim treat Amon and Moab differently from Edom and the Egyptians. He also applies this lesson to Purim and Hanukkah, reflecting on the severity of pushing others away from their values.",
+ "subjects": [
+  "Parashat Hukat",
+  "Moshe and the king of Edom",
+  "Causing someone to sin versus killing",
+  "Portion in Olam HaBa",
+  "Egyptians and Edomim",
+  "Amon and Moab",
+  "Conversion rules in Sefer Debarim",
+  "Parashat Balak and Parashat Pinehas",
+  "Purim and Hanukkah",
+  "The Jewish persona and values"
+ ],
+ "questions": [
+  "Why does the Midrash view leading someone to sin as worse than killing them?",
+  "How do the conversion rules in Sefer Debarim treat Edom and the Egyptians versus Amon and Moab?",
+  "What difference does Rabbi Tobias highlight between the threats faced on Purim and Hanukkah?",
+  "What life lesson does the Midrash offer regarding peer pressure and values?"
+ ],
+ "quality": "good",
+ "terms": "jewish people sin against kill tried nations came somebody sword allowed causing midrash pasuk person away else enter taking values world amon another attack cause caused certain convert day egyptians land lesson life moab ramifications someone took amount believe causes come coming crime didnt dont edom edomim even front hanukkah heinous hope human idea instead killed killing moshe never nonetheless obviously panashat parashat passes persona purim push put rock sends sinning take tetaeb theyre time try trying worse abal abani able adam adomi ahashverosh ahead alam ask asks astray awesome baavira back balak beginning block children continue continues continuing conversation conversion course cross damage delete deny direction discussed dom dvarim elusha end entrance episode eretz especially essentially eventually ever everyone faces feels forced form garo genocide give given goh great habas haman hitting ideas interesting jam kidmu kills lead learn live lives make mans messengers midash minaen minahar mitzri next obstacle opportunity packed panasha particularly peer perhaps permission persistently philosophical philosophically phukat pinchas point portion posed pressure proof proves purpose pushed raise seduce sefer seventh severe shahmakti shape should sorry speak speaking story stumbling swords talking tammuz thank though threat today towards tremendous ubalam unacceptable understand understanding understood unpacking versus wall women word wrong yater yesterday yisrael",
+ "words": 954,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

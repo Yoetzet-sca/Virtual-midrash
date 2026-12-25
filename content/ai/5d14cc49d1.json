@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2398672662",
+ "title": "Rosh HaShanah: Whose Memory?",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Rambam on the Message of the Shofar",
+   "about": "the Rambam, Remez, Rosh Hashanah, repentance"
+  },
+  {
+   "at": 112,
+   "title": "Whose Memory Is Awakened on Yom Hazikaron?",
+   "about": "Zikhron Teruah, Yom Hazikaron, memory, awakening"
+  },
+  {
+   "at": 209,
+   "title": "Sounding Trumpets in War and in the Mikdash",
+   "about": "trumpets, sacrifices, petitioning heaven, remembrance"
+  },
+  {
+   "at": 305,
+   "title": "Gemara on the Ram's Horn and Heavenly Remembrance",
+   "about": "Gemara, Masekhet Rosh Hashanah, remembrance, horn"
+  },
+  {
+   "at": 412,
+   "title": "Rashi and the Ramban on the Bent Shofar",
+   "about": "curved shofar, prayer posture, Rashi, the Ramban, teshubah"
+  },
+  {
+   "at": 533,
+   "title": "A Mission to Israel and Internal Change",
+   "about": "mission, inspiration, changing oneself, tefillah"
+  },
+  {
+   "at": 648,
+   "title": "Sefer Nehemiah and Actions on Rosh Hashanah",
+   "about": "Sefer Nehemiah, Peri Hadash, food portions, personal change"
+  }
+ ],
+ "unsupported": [
+  "statements",
+  "alongside",
+  "directed",
+  "toward",
+  "hear",
+  "message",
+  "internal",
+  "actions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the purpose of sounding the Shofar on Rosh Hashanah by looking at statements of the Rambam alongside passages in the Torah and Gemara. He discusses whether the remembrance triggered by the Shofar is directed toward HaKadosh Baruch Hu or toward those who hear it. Drawing on explanations from Rashi, the Ramban, and Sefer Nehemiah, he discusses how sounding the Shofar inspires personal teshubah and community connection.",
+ "subjects": [
+  "the Rambam",
+  "the Ramban",
+  "Rashi",
+  "Masekhet Rosh Hashanah",
+  "Parashat Emor",
+  "Parashat Pinehas",
+  "Zikhron Teruah",
+  "curved Shofar",
+  "Teshubah",
+  "Sefer Nehemiah",
+  "Peri Hadash"
+ ],
+ "questions": [
+  "Does the Shofar on Rosh Hashanah awaken memory in HaKadosh Baruch Hu or in the listener?",
+  "Why does the Rambam tell people to remember their Creator through the Shofar?",
+  "Why does the Gemara prefer a curved Shofar rather than a straight one?",
+  "How did the Ramban interpret the bend in a person's mind during Shofar blowing?",
+  "Why did Nehemiah tell the people to send portions of food on Rosh Hashanah?"
+ ],
+ "quality": "good",
+ "terms": "words rosh hashanah shofar memory day should torah gemara harambam thats means baruch hakadosh remember theres away look changed even heaven inspire lord remembrance another god heavens ill listen parashat teruah change inspired ourselves pasuk talk tefillah thinking time walk around awaken came curved daateh experience following hopefully inspiration instead israel men mind mission myself petition purpose reference relevant saved second sound speak speaking though trumpets turn walked world youre youve zikron according ago allusion approaching borachim certain changing clear command connect connectedness creator describes dont eyes fact fascinating first haram hard heavenly inspiring interpretation kedeh lachem long manot masechet mishloch moment nehemiah open people perhaps person pesukim petitioning pray provoke pulled rabbis rashi read reading reality realizing reason refer remez roshana seems send set shabbat sheezkor simple sorts standing tells theyre tiroah truth turns upon used war without word yom youll zichron zichru zikaron aatznechem abraham achem achir affect ahead ail akadetem akedah alechem alluding almost alotichah alternatively amazing amidah amidst anandav ani appeal appreciate approachable arent asked assuming awakening aware basis beginning begins beha believe ben bend bent better beyond bhab bible bond bor borachem brief bring brooklyn capital carefully character circle clever colloquially commanded commenting communities conclude connected consistent context contexts continues couple creative custom dam days dealing deeds deemor deeper delving depressed derashah describe describing description desert difficult dirashot dispute doings done doubt downtrodden downward drawing dual effect effectively effects effectuated eli elohim emor emotional endeavored ends entering entirely envision erez every exceptionally exciting exile experienced explains extent famous filling find focus follows foot foreigner forgetfulness forgotten forth full giving granted group hachamim hachamins hadash hakadah halacha happiness harambams havent hazikaron head heard heart help heres hold hope horn humble illusion imagine individual insight insist intellectual interesting interpret introspection involved iqubah ironic ironically kafuf kavdava keeilu kiv knew knis land last learned life lighter literature logic lower makes mandate march marks mefarshim mentioned mentions mere mikdash mindset mishkan mishnah mistakenly moments month mouth mutbet nachmani necessary new next nizkartem nonetheless notion objective occasion opinion opportunity others oyevechim parallel part paschut passage past per performed pesach peshat physical picks pinehas piri place please pointing positivity posture prayer properly provoking purim put quickly quotation rabbinically rachel raise rait ramban rams regards relatable remembered remembrances repent restaurant return sacrifices salah sat saying sefer sending sense seventh several shabbaton share shel similar sitting skewing sleeping slumbers sofa somewhat soul sounding speaks specific specifically spiritual spliced standard strength strict supporting supposed svaradi table take tap tell telling teshubah thought together tosfot tradition translate triggering truly turned tweaks twists type ultimately umaaleh understand understanding understands upcoming vaizkor vista vizichru vnoshatim ways weeks went whatever whats whos whose writes yachol year yeshvo yisrael yitzchak yitzhat yourself yourselves zichro zichrubor",
+ "words": 2046,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

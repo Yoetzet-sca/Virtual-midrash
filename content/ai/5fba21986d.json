@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:3092f468-b4af-49f8-bcac-c26a72bac842",
+ "title": "Vayera: Akedat Yishak— The Triumph or Defeat of Human Morality?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Overview of Parashat Vayera",
+   "about": "recap of parasha events Sedom Lot and Yishak"
+  },
+  {
+   "at": 92,
+   "title": "Devotion and Morality at the Akeda",
+   "about": "Avraham sacrificing his son and questions of ethics"
+  },
+  {
+   "at": 142,
+   "title": "Avraham at Sedom and the Limits of Hesed",
+   "about": "arguing for Sedom and applying hesed to the Akeda"
+  },
+  {
+   "at": 388,
+   "title": "Justice in Sedom Versus a Divine Command",
+   "about": "difference between a conversation and a commandment"
+  },
+  {
+   "at": 488,
+   "title": "Understanding Nebuah and God's Will",
+   "about": "whether the test was not to sacrifice Yishak"
+  },
+  {
+   "at": 695,
+   "title": "The Rambam in Moreh Nebuchim",
+   "about": "eleventh level of prophecy and Abraham at the Akeda"
+  },
+  {
+   "at": 787,
+   "title": "The Names of Hashem",
+   "about": "shift from Elohim to Yud Kei Vav Kei"
+  },
+  {
+   "at": 840,
+   "title": "Ash Kodesh and Morality",
+   "about": "Warsaw ghetto book and ethics determined by God"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "This class explores the story of Akedat Yishak in Parashat Vayera and questions about morality and divine commands. It discusses why Avraham argued to save Sedom yet did not argue when commanded to sacrifice his son. The discussion examines an interpretation based on the Rambam in Moreh Nebuchim concerning levels of prophecy as well as ideas from the book Ash Kodesh.",
+ "subjects": [
+  "Parashat Vayera",
+  "Akedat Yishak",
+  "Destruction of Sedom",
+  "the Rambam (Maimonides)",
+  "Moreh Nebuchim",
+  "Ash Kodesh",
+  "Hesed and divine commands",
+  "Levels of Nebuah"
+ ],
+ "questions": [
+  "Why did Avraham argue to save Sedom but not argue against sacrificing his son?",
+  "How does the Torah's view of child sacrifice relate to the test of the Akeda?",
+  "What does the Rambam say in Moreh Nebuchim about levels of prophecy at the Akeda?",
+  "How does the book Ash Kodesh explain ethics and divine commandments?"
+ ],
+ "quality": "good",
+ "terms": "abraham god thats sacrifice hashem story theres son level people wants hes saying avraham nebuah chesed doesnt sedom cant devotion end even isnt point question truth willing against akedah always child morality tells yitzchak youre abrahams back episode ethics harambam higher highest justice still understand understanding world another asher dont everyone extent give gods idea lesson look perhaps prophecy ready saddam save terms though wasnt beginning brings certain comes command complicated context didnt divine emily enough first great help interesting interpretation later limit max moment part protest realized realizes rewarding sense take test time trying able according akedai application argue argued ask asked avrahams badly believe best better big bring clock cock commanded commandment continue conversation destroyed difference elohim entered exactly explain famous gets getting given happen hear holocaust human inherently interpret itskak kei knew knife learned learns literally make makes malachim merciful misunderstand moreh move names nebuchim never parasha parashat pasuk perceive points pretty prophet prophets protested reach reaches righteous role sacrificing sarah saving seemingly seems shabbat shalom should stand storm suggesting support supposed sure tell tend today torah tries trouble try ultimately used weeks whats words wrong accept achieve achieved acted addressing afterwards agree aharon akadah akadai akedaitsak akedat akedite akkadais almost although amount angel anyway applied apply argues ash asita asks aspect associated attaining attention attested avimelech aware azure bad barry begins ben biggest book born boundary built case chana change chapter characterized chasachta chaya clarify close closer come coming commanding commandments commands communication complex concludes conclusion connects construct contest contradiction couldnt crazy crossed crosses crucial cycle dark daughters day days deal dealing dedicated define describing deserve despite destroy destroying determines different differentiation discuss discusses done drive eleventh enables enter entirety epincha especially events evil extraordinary eyes fact famously far favor favorite feel finally find fit focus follow forward fulfill full gave gerar ghetto glimpse goes good grapple greater greatest hagar hard harkinasat hazeh heard hears hesitation highlights holding home ignore ill illuminate imminence initiative injustice interpreted interprets interrupt intimate ish ishmael itzkaq ive journeys kadai kick kodesh lack least levels linguistic listening looking lower man matter matters maximizing maximum meaning meeting mind mindset misunderstanding mitzvot moral mountain name nature nebuan nebuat necessarily negotiating neviim new note nothing nubala obviously parashah pay picture piece places planning play please podcast popular possible prevail problems quick quote rabbi reached realizing recap recognize refua relationship relevant represents rescue resonate responding sake sarat saved scripture seeing sees sends serving shelemah show simple sin sins skak sleeping sorry speaking speaks sphere stands stom stopped stopping stops stories strengthen stronger successful sudden superman symbols taadavar taking tales talk talks tanakh team telling tension thank themes theyre thinking thinks three threshold times titzkak total troubled troubling tsukikin tzaddikim understood unlike unquote unsuccessful vav vavke vavkei vayera velo verge view vision wait waiting wanted warsaw ways week welcome went whereas whole whos withhold without worked works worse worthy writes writing written yaan year yechidecha yitzhak yitzkaki yourself yud yudke yudkei",
+ "words": 2819,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

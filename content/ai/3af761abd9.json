@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3EDwDb53DLGleLwsoqB2Bx",
+ "title": "1:2 - the leg of Torah",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The three pillars of the world",
+   "about": "Shimon HaSaddik, Torah, aboda, and gemilut hesed"
+  },
+  {
+   "at": 93,
+   "title": "Why Torah comes first",
+   "about": "Torah as the guide for aboda and hesed"
+  },
+  {
+   "at": 139,
+   "title": "Love languages and serving Hashem",
+   "about": "Gary Chapman book, spouse needs, serving Hashem His way"
+  },
+  {
+   "at": 466,
+   "title": "Guiding hesed through Torah",
+   "about": "Emotions, dangerous feelings, knowing what is true kindness"
+  },
+  {
+   "at": 652,
+   "title": "King Shaul and Amalek",
+   "about": "Empathy for the wicked, consequences of feelings over Torah"
+  },
+  {
+   "at": 699,
+   "title": "Yaakov and the angel of Esav",
+   "about": "Yaakov representing Torah, the angel fighting Torah"
+  },
+  {
+   "at": 841,
+   "title": "Building a yeshiva in Egypt",
+   "about": "Yehuda sent ahead, importance of Torah study in every place"
+  }
+ ],
+ "unsupported": [
+  "perform",
+  "guidance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains the Mishna in which Shimon HaSaddik teaches that the world stands on Torah, aboda, and gemilut hesed. He discusses why Torah is listed first, explaining that a person cannot know how to serve Hashem or perform proper kindness without Torah guidance. He also examines how Yaakov represents Torah and why Torah study ensures the future of the Jewish people.",
+ "subjects": [
+  "Shimon HaSaddik",
+  "Three pillars of the world",
+  "Why Torah is listed first",
+  "Serving Hashem and aboda",
+  "Love languages analogy",
+  "Emotions versus Torah guidance in hesed",
+  "King Shaul and Amalek",
+  "Yaakov and the angel of Esav",
+  "Yehuda establishing a yeshiva in Egypt"
+ ],
+ "questions": [
+  "Why is Torah listed before aboda and gemilut hesed in the Mishna?",
+  "How does the concept of love languages apply to serving Hashem?",
+  "Why can a person not rely on feelings alone when doing acts of kindness?",
+  "Why did the angel of Esav choose to fight Yaakov rather than Abraham or Yishak?",
+  "Why did Yaakov send Yehuda to establish a yeshiva before moving the family to Egypt?"
+ ],
+ "quality": "good",
+ "terms": "torah dont love feel serve hashem thank girl language three first whats emotions jewish need people god tell yaakov youre chesed day decide doesnt future guide life quality theres time wants always avodah build course didnt feelings fight give hesed make marriage needs nice pasta prayer properly rabbis service spouse thats abraham acts affirmation another ask bad cannot cant cause dangerous egypt getting guy head hes important king knew knows learning loved matter mishnah never number person pillars pray problem put satan second shul study theyre today wife without words abodah allow amalek angel appreciate attack come comes connected different empathize ensure entire even everyone family five friends gave good help hows idea ill imagine isnt jew keep languages learn liked long may means observant order part partner problems remember sell send sent served spouses sure take talmud touch trouble whatever wherever yeshiva yitzhak able aboda abortion act add agenda allergic allergies although anshikhenes apps area around asked attached avinu avoda avot avraham awesome balance baruch beautiful became ben biased book called came capacity care caused chabaderev chapman chapter charity chassadin compassionate complete cruel dated decided destroy disappointed divorced dose earlier easy emotion emotional end equal equally esau esav exactly example excuse expects explain facts familys fashion felt focus follows forget furthermore gary gemilut general gifts girls goal goes guess guiding guys haman happen happened happens haq hargedolah hashems haste hatzidik himself holocaust hospital imutkhazadim invincible isav jakova jews kid kill kindness kitchen korban kryptonite last lean least left list look looks loves makom malakh marry masechet mentioned met money morning murderer nazis next night obviously open pekahavot personal physical pick place precisely prerequisite question rabbi reads rebuild recent relationship represented represents resug revolves rocks satisfy save scenario school schooling secondly seduce sends sense shabbat shalom shapiro shaul shimon shimonah short shortage should show simple someone soup spent spiritual stands start started stay stories subjective summer supposed survive sway talks tells theyll times touching toxic trade tremendous tzadik tzedakah understand vacation values video vinu wait warning weather websites welcome whales whole wicked word work world yehuda yehudah yesterday yoga",
+ "words": 2060,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:fb3accc7-57a8-4426-8fdc-6a50d33c735e",
+ "title": "Shofetim: Rabbi Albert Setton on Kings and modernity",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Laws of kings and the will of the people",
+   "about": "Misva to appoint a king and limits on power"
+  },
+  {
+   "at": 382,
+   "title": "Shofet versus a king",
+   "about": "taxes, army, and forms of government"
+  },
+  {
+   "at": 662,
+   "title": "Modern leaders and Jewish leadership",
+   "about": "Prime Minister and Sefer Torah"
+  },
+  {
+   "at": 800,
+   "title": "Societal changes over time",
+   "about": "charity from crops to income and Shabbat commerce"
+  },
+  {
+   "at": 991,
+   "title": "Kings in Sefer Shemuel",
+   "about": "intentions behind wanting a king, Shaul, and David"
+  },
+  {
+   "at": 1088,
+   "title": "Final message on Torah study",
+   "about": "studying Torah to understand its message"
+  }
+ ],
+ "unsupported": [
+  "armies",
+  "rather",
+  "across",
+  "generations",
+  "versus",
+  "societal"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the laws of kings in Parashat Shofetim and examines whether appointing a king is a Misva or a permission. He explains the differences between a Shofet and a king, focusing on taxes and armies rather than hereditary power. He also considers modern leaders and how Torah ideas apply across generations.",
+ "subjects": [
+  "Parashat Shofetim",
+  "Appointing a king",
+  "Shofet versus Melech",
+  "Taxes and standing army",
+  "Limits on a king's power",
+  "Prime Minister of Israel",
+  "Charity from crops to income",
+  "Commerce on Shabbat"
+ ],
+ "questions": [
+  "Why does the Torah require the will of the people before appointing a king?",
+  "What are the main differences between a Shofet and a king?",
+  "Does the Torah require a monarchy or can other systems of leadership fulfill the Misva?",
+  "How did laws regarding commerce on Shabbat develop over time?",
+  "Why were the people criticized in Sefer Shemuel when asking for a king?"
+ ],
+ "quality": "good",
+ "terms": "king people torah thats question shabbat good jewish youre able appoint need theres back dont form idea minister part prime thank today army different doesnt hereditary position probably rabbi restaurant should somebody talking taxes another government ill important look non open answer care definitely difference excited guys hes make melech message might parashat political robin sure tell telling whats always anti apply change commerce eat example expanded familiar function future give god ideally interesting judaism kings laws leadership learn lesson live means mindset mitzvah modern podcast power ready rulership saying shafet society stores system take teams therefore theyre try wait wasnt ways wont anybody around asking away balaam based became begin better book bring cake called cases classic concept congress day didnt enemy even exactly extent feel find following fullest gave giving great hashem hypothetically keep khut last lead legal linda listening love mind move muzva netanyahu new notice opposed pay peoples permission person pleasure potential president pretty prior profit raising real restrictions royad sefer sense shalom shofet shut since slogan small sounds speak speaking start state stays step study supposed taking talk teach tells themselves though time times traditional used version war week welcome women word work world wouldnt youll youve 13th abide ability ablo abuse according adding afford agencies agricultural ahav albert alternative alty america applicable approach areas ask asked aspect bad beautiful becomes beda behaviorally belo best bias bills biologically blind build bye cant carries carrying case cashew century chachamin chafet changed channel charity chashbechah choice chot close cohen come common complete compromise congressman connection conquer constantly continue controversies correct country couple court crop crops deal dean debate decide decode decrees deeper democracy democratic destined destroying detail developed differences direction directly dog else embody empowered enemies eod especially essentially events everybody everyone evolve evolved expand explain fail failed failure family famous farmer fascinating felix fellow fifth figure finding finds first fit flipping focus food forcing forward four frank fright fully functional functions funny furthering generally getting governor greater halakha hamafiyach hamashiach happening hashgachah hashim head heard hello help heres himself hinting history home honor hope hoping host hosts housing ideal income individuality insight instituting intention intentions interested itself jewishness joke kinesis kingship kinked kippah kittite knesset knows kota lack lastly law leading learning least left lifestyle light limit limits lineage list listeners lived lives livy looking looks lui maaseh made mainly major male mccullochitk meant mel melachah menachem meshkiach middle minds mishnah mitva mitvah modernized monarchs monarchy monashamvegan name nation navi necessarily nechamia negative neviim next night normally nowadays observant official offs often online onto opinion options order original ourselves owner personal pesahashkachah place point poor pose positions powerful presents problem product progression prominent prophet pull purpose put radical raider raise ramis reach reason reasons recognize recommended reign rejecting religious religiously restaurants ronnie route ruled rules ruling sanctifying saw school script sedequim sensibilities sentiment serious seriously service servicing set shape shattu sheave sheker shelf shemuel shimuel shoftim shoot shopeet shot shove show showed significant simply situation situations soft solid someones sometimes spain specific specifically staka standards stands stay still straying strongest stuff sudden supersame sussine sutton takes taurabos tax team tenth tereh thanks tod todash tool torahs tower toys trying tuned twitter types tyrannical understand understood unify unique upon urbanized uses vastakar view views vita waiting walk wanting wants wear weeks weighing werent western whatever whether woes wrap writing wrong years yishunim yomaroth",
+ "words": 2988,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

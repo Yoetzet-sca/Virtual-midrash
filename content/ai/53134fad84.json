@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:3b2961d9-584c-45d7-90d8-a87e185bb404",
+ "title": "Yitro: Rabbi David Tawil on Crossing Spiritual Lines",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 48,
+   "title": "Overview of Parashat Yitro",
+   "about": "Yitro, court system, Matan Torah"
+  },
+  {
+   "at": 169,
+   "title": "Boundaries at Har Sinai",
+   "about": "fences around the mountain, Kohanim, preparations"
+  },
+  {
+   "at": 358,
+   "title": "Limits of Closeness and Nadav and Avihu",
+   "about": "Shekhina as fire, Nadav and Avihu crossing lines"
+  },
+  {
+   "at": 636,
+   "title": "Building a Foundation in Torah Study",
+   "about": "Tanakh, Mishna, Gemara, Ramchal, Rambam, gradual steps"
+  },
+  {
+   "at": 996,
+   "title": "The Purpose of Revelation and the Need for a Buffer",
+   "about": "the Rambam on emunah, panic after Sinai, Mishkan"
+  },
+  {
+   "at": 1313,
+   "title": "Summary for the Shabbat Table",
+   "about": "preparation, baby steps, avoiding burnout"
+  }
+ ],
+ "unsupported": [
+  "advice",
+  "requires",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tawil examines Parashat Yitro, reviewing Yitro's advice for a court system and the boundaries set around Har Sinai for Matan Torah. He explains how approaching Kedushah requires gradual steps and building a foundation in basic texts and misvot. He also discusses why the people panicked after the revelation and how the Mishkan functioned as a buffer for the divine presence.",
+ "subjects": [
+  "Parashat Yitro",
+  "Matan Torah and Har Sinai",
+  "Boundaries around Har Sinai",
+  "Nadav and Avihu",
+  "Gradual growth in Torah study",
+  "The Rambam on emunah",
+  "The need for a buffer before Hashem",
+  "The role of the Mishkan"
+ ],
+ "questions": [
+  "Why did Hashem command boundaries and fences around Har Sinai?",
+  "What caused the downfall of Nadav and Avihu?",
+  "How should a person build a proper foundation in Torah learning?",
+  "Why did the Jewish people ask Moshe to speak to them instead of Hashem?",
+  "How did the Mishkan resolve the people's fear after the revelation at Har Sinai?"
+ ],
+ "quality": "good",
+ "terms": "people god moshe jewish thats experience hashem torah theyre even rabbi boundary dont revelation parasha able feel important line thank buffer theres understand close learn speak youre come cross different every idea look make steps top always didnt die growing happen judaism law life middle person point should sinai sure system ultimately yitro almost back basic book bring build cant clear divine emunah far feeling great grow happens ill meaning mishkan need preparation presence take accomplish already appreciate avihu believe big burn comes commentaries complaining course crossed days directly doesnt draw father fence fire follow gets good greatest handle happened har harsinai history holiness holy ideas individuals intense jump jumping kiddushah laws lives major may meant mountain must nadav observance overwhelming parashah parashat preparations problem read real rest sense shabbat shooting spiritual start story studied studying summary tells themselves weeks whats work young yourself absolutely abstract accept according ages allowed anytime approach away awesome awesomeness baby base became beyond bizarre bnai boundaries cannot certain character cheta closeness collapse coming common complex concerned consequences courts crossing day dealing derech egil empty end enough enter everyday example fact family fatal feared feels figure find focus foundation future give giving gods goes gradual growth guys hakodeshim hear heres himself interesting itself journey kabbalistic knowing knowledge kodesh later learning least less light makes making matan midst mishnah mitzvah mitzvot moment multiple mystical near never next nothing nourishing number opportunity order permission philosophy place post practices process push rabbeinu rabbis rambams reach root sages saying school seems service single skill skip strange stuff supposed sustainable sustaining taking tanakh teacher teaches though time times told towel try trying usually wants week welcome whether without wonderful yamsuf yet yisrael absent achieve add adjudicate admitted admittedly age aharon aharons aligns allow along amadeyan amalek amen amount anybody anymore anyway anywhere appealing apply appropriate around arrive ashkenazi ashkenazis attributed aware background based basics basis battle bear beast become bed befitting beings believed bet bigger blend blends bnei boat breaches bread break bshalach bunch burdensome burned burnout came camp capable care cases catastrophe cattle cause causing cement certainly chaita challenge changes cherry chet children chodesh claim classic clicks club clue college command communication confine connecting constantly conversation conversations core cost court covers crazy creating critical cut daily david decades decision deep deeper deepest definitely desert destined detail detailed details devastating develop developed development discussion dominate double drifted drugs due dynamic easier egeel egils either elders embrace emma emunat encourage enticed episode euphoric evaluating event ever everybody everyone exciting exclusive exclusivity existed expands expecting expose exposes express extra face fades faith fame families fine first fits five fleeting flimsy focused focuses food forever forums four friend friends function gemara generation generations gently getting given gives glorious grazing greater group haba hadassinai hadassinayah hadesinai haegel halacha halachot hamikdash handled happy hara harsinah hashems hatzlacha hazahav heard heart hearts heavy helps hierarchy high higher highest honor honored hope hour human inauguration including increments indication individual insisting instructions integrated intellectually intent interacting interface interfacing intimate intriguing isolate israels jersey jerusalem jews joining joins judicial kedusha kedushah keep kept key kids kiriat kohanim larchwood large last leading leaves led legacy lest level levels lifestyle lightning likes limit limited lines listen listening literally live logic logical long looking looks lower made magnetized mamlechet man manifesting manner married meal meaningful meat media mess message midbar minute miracles mishpatim missing mitzrayim mix momentous monumental moshes mostly move musad nah name namut nation navi negatives nevuah new nice nights observed observing occasion occupy opened opinion opportunities oriented ourselves outside pace panic panicked part pass pen peoples perhaps permanently pesukim physically picture pivotal places plan podcast pointed potatoes prepare prepared preparing prevent problems professionals project prophet prosperity publicizing purify pursue pursuit put qohanim question quickly quote rachel radiance rambam ramchal ramifications rash rashi raymond reality realm reason reben receive recoil recruit reflecting reiterates relationship remind removed repeats responsibility result resulted results resume reuniting revelations reward rosh satisfy saw sebastian second seem sem separations servant serve shacham shalom share sharing shechina shekhinah shemot showy sight sigulot simple simpler six soak social solution somebody sometimes soon sooner sounds specifically spiritually spouse starting statement step stick stomach stories straight stricken struck structured student studiously study success suggests summarize sundae superficially surrounds table takes tal talking tao task teaching tell telling territory text therell thinking three throughout till today topic topics towards traumatized tremendous turn turned type types ulam unbearable unbelievable understanding understood unique unless unpack unquote upon upper using visits voice void wait warmth wasnt water went werent weve whatever whole wholeheartedly willingly wish wont word worked works worried worthy wouldnt wow yearn yeshiva yeshua yitros zap",
+ "words": 4100,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

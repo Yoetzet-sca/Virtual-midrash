@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2397275313",
+ "title": "Standing When The Heikhal is Open",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ark Openings on Yamim Noraim",
+   "about": "opening the ark during holidays and concerns for elderly congregants"
+  },
+  {
+   "at": 107,
+   "title": "Sefer Torah on the Bima and Reshut Aheret",
+   "about": "Gemara Kiddushin, Rashba, and domain status of the Bima"
+  },
+  {
+   "at": 161,
+   "title": "Halakhic Status of an Open Aron",
+   "about": "ruling of the Taz on standing when the ark is open"
+  },
+  {
+   "at": 224,
+   "title": "Minhag to Stand and Mishna Berura",
+   "about": "Mishna Berura, Arukh HaShulhan, and exemptions for the weak"
+  },
+  {
+   "at": 328,
+   "title": "Igrot Moshe on Yeshiva Customs",
+   "about": "Rabbi Moshe Feinstein, Novardok Yeshiva, and kavana"
+  },
+  {
+   "at": 454,
+   "title": "Opening the Ark to Shift Sifre Torah",
+   "about": "Rav Elyashiv, Hazarat HaShatz, and Rabbi Shmuel Kamenetsky"
+  }
+ ],
+ "unsupported": [
+  "aron",
+  "particularly",
+  "remains",
+  "yamim",
+  "halakhic",
+  "distinguishing",
+  "moving",
+  "struggle",
+  "expected",
+  "merely",
+  "rearrange"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the practice of standing when the Aron Kodesh is opened, focusing particularly on the extended times it remains open during the Yamim Noraim. He reviews the halakhic sources distinguishing the obligation to stand for a moving Sefer Torah from the custom of standing when the ark is open. He also addresses whether individuals who struggle with standing may sit and whether standing is expected when the ark is opened merely to rearrange Sifre Torah.",
+ "subjects": [
+  "Standing for a Sefer Torah",
+  "Standing when the Aron Kodesh is open",
+  "Yamim Noraim",
+  "Elderly or weak individuals sitting during Tefilla",
+  "Masekhet Kiddushin",
+  "Reshut Aheret on the Bima",
+  "The Taz",
+  "Mishna Berura",
+  "Arukh HaShulhan",
+  "Rabbi Moshe Feinstein",
+  "Rabbi Shmuel Kamenetsky"
+ ],
+ "questions": [
+  "Is standing while the Aron Kodesh is open an absolute halakhic obligation or a minhag?",
+  "Can an elderly or infirm person sit down while the ark is open during the Yamim Noraim?",
+  "Why does Halakha distinguish between a moving Sefer Torah and one resting in the ark or on the Bima?",
+  "Does a congregation have to stand if the ark is opened solely to rearrange the Sifre Torah?"
+ ],
+ "quality": "good",
+ "terms": "standing aaron torah sefer dont stand need open theres rabbi thats even kodesh around different hashanah moshe practice should take theyre youre class custom gemara matter minhag rosh sometimes yeshiva always appropriate bima bimah circumstance congregation elderly everybody example excuse fact feinstein find gives haolam individual kippur opens places rav reason shift siman turn writes yosef anyone ark aruch based beis believe chaleket change circumstances dalid doesnt energy following ground haaron hafuch hagim halakha harari hes honor kabbalah kamenetzky kiddushin lamed leeze likewise look lower minhaq mishnabra noted obligation olam opened opening orachayim others per platform practices reality regards result saif shabbat shifting shmuel significant sit sitting someone stands taking taz tell tfila therefore told whole whose according acheret achot addition additional affecting allusion along already amen amidah another apparently approaching appropriately arises ashkenazim ask asked attest away back basis bateh batra bava bchol beautiful beautify beit ben bereshut best betok book breakfast bshaa bsharei byamim certain chet child cholei cited cites come comes communities community congregations consistent context continue conversation conversations course customs dare david day dedicated depending determined develop didnt difference dirty domain doors earlier elders elevated end eno explicit extend eyes familiar feet fights first flamid follows foremost gets gima gimel giving great greet haaretq hail halacha halakhas half hanzman happened harashba hashukhan hasyun hazarat hearad hed hidur high holidays holy homer however igrot ill imagine individuals instead interesting israel itself kalvah kanahuk katan kavanah keneziot kofmem kovetz kshipothin laamod lasot legs lenient lines listen livracha long longstanding looked looks maharami majestic make masech masechet masechid masses mehader mentions might minhadin minhagim monday mordechai morning move nevardic nevartic nonetheless noraim norayim obligatory occasions often onward opportunity opposite order passes past pebet people perichet petitioning pidin piyotim place point pointing portions pothin pray question questioning quickly quote rabid rachel raiti ramah ramification read reading refuah regular repeat repetition resh reshut return rottenberg searching seeming seen sefe segel separate shaar shalita shameful shear shelema shelo shi shohan showing sifrei simple sits sorts source sources speedy squeezing stability started states status still stringent suggesting summer supposed suspect taaz table takes talked tashas tefahim tefillah tefillot tells teshubot thinking though times tob took true try trying understand unperturbed upside upstairs use vav vehaolam vkhen vlaamot waited weak weighed weve whatever whats whereas wondering wont words work world wouldnt write writing wrote yafin yamin yashev year yearly years yell yells yet yimot yod yodgim yorede yoredea zichrono",
+ "words": 1507,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

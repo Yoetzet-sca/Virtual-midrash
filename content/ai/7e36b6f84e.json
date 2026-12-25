@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:604fcbb6-20a3-4c10-bd70-43343d3b4231",
+ "title": "Unpacking Midrash Perashat Hukat Episode 2 - Jewish Power",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Moab Reaches Out to the Elders of Midyan",
+   "about": "Balak, Moab, Midyan, enemy of my enemy"
+  },
+  {
+   "at": 102,
+   "title": "Asking Midyan About the Power of Moshe Rabbenu",
+   "about": "Moshe, Sihon, Og, power in the mouth, Bil'am"
+  },
+  {
+   "at": 199,
+   "title": "Covering the Land Like Locusts",
+   "about": "En ha'aretz, plague of arbe, weakness and swarming"
+  },
+  {
+   "at": 301,
+   "title": "Tefillah and the Merit of the Forefathers",
+   "about": "Power of tefillah, merit of forefathers, Bore Olam"
+  }
+ ],
+ "unsupported": [
+  "story",
+  "elders",
+  "turned",
+  "investigate",
+  "compared",
+  "emphasizes",
+  "reaches"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines two midrashim on the story of Balak, Moab, and the elders of Midyan. He explains why Moab turned to Midyan to investigate the strength of Moshe Rabbenu and why the Jewish people are compared to the plague of locusts. He emphasizes that Jewish success comes not through military numbers, but through tefillah and the merit of the forefathers.",
+ "subjects": [
+  "Parashat Balak",
+  "Moab and Midyan",
+  "Moshe Rabbenu",
+  "Bil'am",
+  "Sihon and Og",
+  "Plague of locusts (Arbe)",
+  "Tefillah",
+  "Merit of the forefathers",
+  "Bore Olam"
+ ],
+ "questions": [
+  "Why did Moab reach out to the elders of Midyan if they were enemies?",
+  "What did the elders of Midyan reveal about where Moshe Rabbenu got his power?",
+  "Why does the Torah use language reminiscent of the plague of locusts to describe the Jewish people?",
+  "Where does the strength and success of the Jewish people truly come from?"
+ ],
+ "quality": "good",
+ "terms": "people jewish midrash moab midyan strength bilam power therefore balak locusts moshe theyre comes covered day destroy dont enemy hires land language midian mouth parashat somebody try against answered answers arbe asks avot back came continue counteract different direction eat else enemies forget goes haaretz hope information knew leader legacy merit obvious pasuk read realize regard sent should strong success today together torah whole win word words yesterday zikne 12th ahead alls almost already amar amru another asher ask asking attack avihem background beat began beginning ben bilaam birkat bmidyan bore bring brings called calls care coalition collects combined come coming connect connected connecting connection conquer contacted continued continuing conversation counterbalance course cover create curse described discussing drash east egypt elah entire even everyone eye fact far fight find first focus forefathers found friend gave great grew haaret hafet hanahar haolam hes highlighted hired hiring history hopefully however impossible insect intel intent itkader itself join kan kasheh kederich king lama later licks lives malachim man manhig meor messengers middle midrashim military min mitzvot mouths nation nonetheless notchin numbers olam original particular pasukim pasuvdal peh perek petora pit plague problem question rabbeinu reason recognize recognizes recognizing relationship reminded reminiscent reputation roim saw seeds sends shehayu shel shelahem shelo sihon sown spectacular stand staying strange successes successful sudden swarm take taking tammuz tefillah tefillot tefilot tell thats theres theyve thought time tivam tradition unfold unpacking use using vaishlach vayomer vchisat vegetables verbiage wars watching ways weak went whats whose winning world years yisrael zichut zignan ziknein",
+ "words": 908,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

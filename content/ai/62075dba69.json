@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4277",
+ "title": "Zeraim- Peah-1-4: Criteria for Peah",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Five criteria for peah",
+   "about": "Peah Perek 1 Mishna 4, five criteria, hayav in peah"
+  },
+  {
+   "at": 50,
+   "title": "Okhel and nishmar",
+   "about": "food, dying plants, ketzir, nishmar, hefker"
+  },
+  {
+   "at": 104,
+   "title": "Growing from the ground and single harvest",
+   "about": "mushrooms, fungus, single harvest, fig tree ripening stages"
+  },
+  {
+   "at": 164,
+   "title": "Items that can be stored, grains, and legumes",
+   "about": "storable items, cucumbers, five grains, wheat, barley, legumes"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "included",
+  "terms",
+  "okhel",
+  "mentioning",
+  "single"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem reviews Mishna Dalet in the first perek of Masekhet Peah, focusing on the five criteria for an item to be hayav in peah. He explains what is included and excluded by terms such as okhel, nishmar, and growing from the ground, bringing examples like dye plants, mushrooms, and fig trees. He also notes items that can be stored, mentioning the five grains as well as legumes such as chickpeas and sesame seeds.",
+ "subjects": [
+  "Mishna Peah 1:4",
+  "the Rambam",
+  "Criteria for peah",
+  "Okhel and dye plants",
+  "Nishmar and hefker",
+  "Gidulav min ha'aretz",
+  "Single harvest versus fig trees",
+  "Five grains and legumes"
+ ],
+ "questions": [
+  "What five criteria make an item hayav in peah?",
+  "Why are plants used for dying excluded from peah?",
+  "Why are mushrooms and fungus patur from peah?",
+  "How does a tree with fruit that ripens at different stages, like a fig tree, relate to peah?",
+  "Which grains and legumes can be stored and are hayav in peah?"
+ ],
+ "quality": "good",
+ "terms": "thats needs opposed different hayav mishnah peah come considered criteria five fruit grains came land speak types barley eating end every example exclude fig food fruits ground hanabam harvest harvesting heart hefkeh important ketzir leave legumes literally means memorize need nishmar ownerless pasuk somethings stages store tree tuma vegetables wheat able aleph already amru backyard bapeah benishmar brings care categorized chickpeas cloud comes course cucumber dalet dying edible examples fall four ful fungus grow grown haaretz happening happens harvested henna high item kalal keep keeps kelal kidney kol last lasts later learns left lubye maasrot meaning min month mushrooms next ocher okhe ones paa path patul patur people plants poor pronounce protected ready ripening rule second seeds sesame shuokhel speaking stored study theyre three trees type tzechem used variations vigidulav week weeks welcome whats wraps youre",
+ "words": 614,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

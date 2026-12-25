@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:02c1517a-1b8a-411a-9dd6-ee49eb6e1cc9",
+ "title": "Vayakhel: Rabbi David Tawil on the art of giving",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 45,
+   "title": "Remembering a Life of Joy and Giving",
+   "about": "Dedication, arichut yamim, joy, and the character of a giver"
+  },
+  {
+   "at": 238,
+   "title": "The Passivity of the Nisi'im",
+   "about": "Missing yud, gem stones, underestimating the community, seizing an opportunity"
+  },
+  {
+   "at": 639,
+   "title": "Identical Offerings at the Altar",
+   "about": "First twelve days of Nisan, identical gifts, avoiding competition, devotion"
+  },
+  {
+   "at": 974,
+   "title": "The Netziv on Intentions in Giving",
+   "about": "Nadevarucho, nisao libo, peer pressure, giving repeatedly, pure intentions"
+  },
+  {
+   "at": 1373,
+   "title": "The Ramban on Volunteering Labor",
+   "about": "Giving time and skills, lack of prior experience, divine wisdom, community service"
+  }
+ ],
+ "unsupported": [
+  "omitted",
+  "title",
+  "identical",
+  "dedication",
+  "altar",
+  "insights",
+  "remembering"
+ ],
+ "claims": [],
+ "summary": "Rabbi David Tawil discusses the deeper lessons of generosity and giving found in Parashat Vayakhel. He reviews the actions of the Nisi'im, explaining why a letter is omitted from their title and how they later offered identical sacrifices at the dedication of the altar. He also shares insights from the Netziv and the Ramban on giving with the heart and offering personal time and labor for the Mishkan.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "The Nisi'im",
+  "Avne Shoham and Avne Milu'im",
+  "Rashi",
+  "The Netziv",
+  "Ha'emek Davar",
+  "The Ramban",
+  "Dedication of the altar",
+  "Volunteering time and service",
+  "Giving with the heart"
+ ],
+ "questions": [
+  "Why is a letter missing from the word Nisi'im in Parashat Vayakhel?",
+  "Why did each leader of the tribes present the exact same sacrifice at the dedication of the Mishkan?",
+  "What distinction does the Netziv make between feeling pressured to give and giving from nobility of spirit?",
+  "How were the Jewish people able to craft the Mishkan vessels without prior training according to the Ramban?"
+ ],
+ "quality": "good",
+ "terms": "give people giving dont gave hashem heart nisiim youre thats theres time opportunity torah else first different sense jewish person weeks back didnt eventually feel part day even need parasha able end might mishkan pressure rabbi saying someone sometimes youll comes days everybody exactly gift make should take another community goes higher important money short thank theyre week whatever young ahead came charity come doesnt father find hand hard ill inspiration korban level long look moshe open possessions precious prime ramban sure attitude away beautiful cause coming every everyone feeling generosity good guy hands impact israel jump keep left lesson ministers nothing parashat podcast rabbis reasons service show somebody still talk used value whose worry years age always amongst arichut become best campaign chance deficit difference donate done effort enough experience face figure god happen honor hope instead interesting knew last libo life list means message missing move nadevarucho nassim pass passed probably project records refers selling set skills smile spirit started story taking thinking today together towards tremendous tribe volunteer wait wanted ways whats wisdom ability absolutely advantage amazing amount animal appropriate around attention avne avnei badly bar beginning bride brother brought call chances collect collection combines competition contribute criticism dad davar decided dedicate desire dismiss divine donating donation emotion energy especially exact excuses eyes fact feels felt financial generous getting given groom guess haemek hanukkah hear hearts hed help heres high honored hundred imagine inaugurated individuals inspiring jews job joy korbanot learn lev lifted listed love made may memory mentality mentioned mentions merit metals miluim mitzvah month moved moves nasi needs next nice nisan nisao notice number obviously opened opportunities organization outside outwardly parsha phrases point power presenting pretty provide purim question rare rashi read reason reminds resentment resources rest roof rosh second seems send shalom shoham shul simcha sit skill skilled special spelled spin start strike sudden surprising synagogue talking tao tell tells themselves thought thread todays told took training try trying types underestimate valuable vayako wants wasnt whether whos willing word words yamim yod accept act action actions actual afraid ago agree akdabar alef aliyah aliyot anna answer anybody anyway appreciate appreciated appreciation apprenticeship approach approached arcs arms arrogance art asher aside attracted ayam backbreaking backseat bad based beauty begrudgingly believe belittle berlin bidding blended blessed bnai bnei bring brings brothers budget build bull called calling calls candelabras cannot capable cards catch celebrating certain chametz changes chanukat chapter character chase cheap check chip chochma chodesh chokhmah chord chumash circle circumstances close clothing coat cohen cold collecting collector commentary commitment condensed consequently consider considering continue contributed convey core correct counted counting couple course crafts credit crosses davan david deed deeper deference definitely delay delivered deserved despite detail detailed devaru devarucho devoting devotion dirty disenfranchised dollar dollars donates donations donor donors door dream drive dye dyes earned easier efforts egypt elaborate embarrassed embedded ended ends energies english enjoy enthusiasm entire entirely equally eulogized ever everyones example examples except excited excitement expected explanation express expresses factors fade failure famous fascinating fear fears feeds fifty fill filled fine fitting follower forget forgetting former free freewill front frustrated full funeral funny gadol gaon gemstones gifts givers gives glance glory gold granted grasp great greatest ground guided guilt guilty guys hadnt hamizbeach handing happened happening happy hasidic haymik head heard hes highlights history hit hopefully horns idealistic ideas identity ignored impactful importance impress inauguration inconsequential inferior infinite influence initially initiatives inside inspirational inspired intense intentions interestingly internally interpretation involved ishma item itll kahal kavod kha kho knock kohen koran korvan labor later latter leader learned least letter levels libabaeh lifetime lift lifts linda lineage listening live lives looked lord lose lower major makes malachim managed manner map material materials meaning meant mediv meet mem mention mentioning mentors merge messengers mifilna mindset minister mistake model moon mordecai motivating motives myself nadav nadevaru nadevaruch nadiv naftali name nasearuch nasiim nassau necessarily neighbors never nevertheless nisa nisaolibo nisaolibol nisaud nisim nitziv nobility nobody notch noticed nuanced nun observed offering often oli ones opposed order originally others otherwise ourselves pack painstaking parting passion passions passive passivity pay paying pedestrian peer pekudet persons perspective persuade pesuk pesukim physical plate pleasure plenty portion positive presents pretenses promotion providence put rachmana rather reach ready realized rebbe recourse redeem redemption reflective religion repetitive respect responded response rests result row sacrifices save saw seizing serve shabbat shanim share shlichim shorter shortfalls shoulders side sin single site skins slaves society sold somehow sons source spurs stand standard stands step sticks stop straws stretch striving stuck subtle suggests superficially supplications surface surprise tables takes talked talks tamizbeach tapestries tavisbeach teaches teaching text themes theyll third though thoughts thousand times tinge tirumah topic touched tremendously tries true truly turn turned turning turns twice typically tzvi underestimated understand unfortunately unless upcoming upping use usually valued values vayakel verse verses viduy volajan wallets weave weekly welcome went wonder wondering wont wood woods wool world worth write writes written yard yehuda yet youd yourself yud yuds zichut",
+ "words": 5428,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

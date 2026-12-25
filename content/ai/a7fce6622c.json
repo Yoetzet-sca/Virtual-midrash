@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:27G8J4LozOEMq6OydMRaGg",
+ "title": "1:1 - Stand them up",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Understanding He'amidu Talmidim Harbeh",
+   "about": "Chapter 1, Mishnah 1, meaning of He'amidu, standing on their own"
+  },
+  {
+   "at": 186,
+   "title": "The Limits of Fear and Short-Term Results",
+   "about": "pros and cons of fear, consequences, short-term results"
+  },
+  {
+   "at": 281,
+   "title": "Why Hashem Forced the Torah",
+   "about": "accepting the Torah, life and death, medicine analogy"
+  },
+  {
+   "at": 467,
+   "title": "Parental Image and Slow Inspiration",
+   "about": "long-term solutions, inspiration being slow, looking good in shul"
+  },
+  {
+   "at": 650,
+   "title": "Measuring Success When Children Leave",
+   "about": "bike analogy, Yosef HaSaddik, transmitting values"
+  },
+  {
+   "at": 882,
+   "title": "Empathy and Helping Students Figure It Out",
+   "about": "solutionizing, empathy, ping-pong method of teaching"
+  }
+ ],
+ "unsupported": [
+  "instead",
+  "relying",
+  "brings",
+  "seen",
+  "limits"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi examines the teaching from Chapter 1, Mishnah 1 to 'He'amidu talmidim harbeh,' meaning to make many students stand. He explains that parents and teachers should focus on helping children stand on their own two feet after parents let go, instead of relying on fear for short-term results. He also discusses why inspiration brings long-lasting results and how true success is seen years later.",
+ "subjects": [
+  "Chapter 1, Mishnah 1",
+  "He'amidu talmidim harbeh",
+  "Parenting and letting go",
+  "Fear versus inspiration",
+  "Coercion at the giving of the Torah",
+  "Yosef HaSaddik",
+  "Retention and success in yeshiva",
+  "Empathy instead of solutionizing"
+ ],
+ "questions": [
+  "What does 'He'amidu talmidim harbeh' mean for parents and teachers?",
+  "Why did Hashem force the people to accept the Torah?",
+  "What is the difference between using fear and using inspiration?",
+  "How is true success in parenting measured?",
+  "Why should a teacher or spouse show empathy before trying to fix a problem?"
+ ],
+ "quality": "good",
+ "terms": "youre thats fear good thank kid theyre problem dont job come different fix long parenting years give term today kids students child forget house sing whats bike day hashem later question rabbi raise results still theres time away broccoli empathy far hes holding look make means need parent second stand table teacher torah wife always children doesnt else emidu father goes hell image inspiration keep learning life needs next real ride short should solution success take try values watching whatever able advice back beautiful comes die easy fall figure force friends goal guy head hit immediately inspire knows lesson measure mishnah nice parents ping play pong pro raising saying shul sometimes step support talking teach times works youll accept analogy answer anymore ask becomes behaving care certain close compliment dad dictatorship didnt discipline dismissive eat eating ever fathers feel feeling feet first fish fixing forth giving great happens homework honey husband ill instant interesting lasting learn leave left listen may mother number part pick realize school send shes simple slow solutionizing someone song speak speech successful supposed sure talmidim tell till told true wherever whoa window women words worst wow year yell yeshiva abha absolutely acting afraid aha alaihi allahs altogether amazing amen amidu another anyone appreciate arbe asks avera bad badin baruch bear became began beginning believe best big biggest bless book bothers bottom breath bribing brimstone building bulb buy bye called cant card cats chapter check choice choose coerce coercion college coming commission complained complains con conclusions congregant cons consequences correct creation cut david dead death deep deliberate dimar downside dress drop ear educating educator educators either election ensure epipen eve eventually every everyone feed feeding field fine fire flow focus following follows format foundation frightening future gave gemara gentlemen gets getting gives god guess halacha hand handicapped happened harbe harbeh heamidu heart heaven heimidu help helping heres hevu high holy home honest huallahu huh human husbands ibalu idea imagine immediate impress inspired intended interested isaiah itself ive jump kaddish kosher lack ladies lam lchubanim learned least leaves lehamtin lejo letting light line listened listens living looking loud man matoon medicine method metonim mice minutes minyan miracle mistake money monitor morning must myrrh myself nature neck never new observance ourself ourselves patient paused people person physically piece place please point pose potiphar properly pros public pull pun put rab reason recording religious residing retention rides riding saw screw sees self shabbat shell shemuli shmuli shot shouldnt showing shows shtigying shuls single sings sit six slower sometime spanthief special standing stands starting staying stool stop straight sufficient supervising takes talk tamidim tells tempted ten test thay therapist therapy therefore theyll theyve thinks though three tomorrow took top transition transmit transmitted transmitting tried trouble truth trying twenty tzaddik tzadik use validation wait waking wants wedding week weird whenever willing wolves woman wont word work world worry yearn yells yeshivas yesterday york yosef youve",
+ "words": 2929,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

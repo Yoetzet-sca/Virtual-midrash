@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:cb2d8826-2d2b-41e3-a63b-5536ccdaca57",
+ "title": "Bereshit: Why Didn't Hashem Accept Kayin's Minha?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Parashat Beresheet",
+   "about": "podcast introduction, Briat HaOlam, Kayin and Hebel"
+  },
+  {
+   "at": 60,
+   "title": "Rashi and the Quality of Kayin's Minha",
+   "about": "Rashi, min hagarua, intent behind korbanot, tefillah and avodah"
+  },
+  {
+   "at": 230,
+   "title": "Status of the Firstborn and the Vulnerable",
+   "about": "secondborn, primogeniture, Debarim, ger yatom and almanah"
+  },
+  {
+   "at": 366,
+   "title": "Ramban on Hashem Not Accepting Yet",
+   "about": "Ramban, not yet versus no, emunah in tefillah"
+  },
+  {
+   "at": 488,
+   "title": "The Gemara on a Mumar",
+   "about": "mumar lete'abon, mumar lehach'is, voluntary korbanot"
+  },
+  {
+   "at": 546,
+   "title": "Final Ideas and Conclusion",
+   "about": "intention, emunah, interpretations of the story"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Asher Melamed and Emily Tareb explore why Hashem did not accept the minha of Kayin in Parashat Beresheet. They examine interpretations from Rashi on the quality of offerings, the theme of favoring the secondborn in the Torah, and the Ramban on Hashem telling Kayin that his offering was not accepted yet. They also discuss a Gemara regarding a mumar and connect these ideas to serving Hashem with kavana and emunah in tefillah.",
+ "subjects": [
+  "Parashat Beresheet",
+  "Kayin and Hebel",
+  "Rashi",
+  "the Ramban",
+  "Korbanot and Tefillah",
+  "Kavana in Avodah",
+  "Sefer Debarim",
+  "Mumar lete'abon and mumar lehach'is"
+ ],
+ "questions": [
+  "Why did Hashem accept the offering of Hebel and not the minha of Kayin?",
+  "What does Rashi explain about the difference between the offerings of Kayin and Hebel?",
+  "How does the Ramban explain Hashem's words to Kayin after his offering was not accepted?",
+  "How does the Gemara's rule about a mumar bringing a voluntary korban connect to Kayin?"
+ ],
+ "quality": "good",
+ "terms": "god cain hevel doesnt mincha answer hashem pasuk people story accept bring brought name thats theres torah didnt emily first kain mumar need question wrong accepted approach asher avodah cains care context episode gets hevels isnt korbanot might reason yet youll afterwards agree angry another bachem clear definitely different dont even firstborn fits great hes idea korban last message podcast pray raised ramban season second service should sure taking world worst act always back big biggest bnei course elevated emma everyone explains fair favored feel focus food fortunate forward gave gemara given greatest guys haamim help interpretation israel kains later less life listening lives makes mikol move offering offerings opportunity parasha parashat put rashi sense shabbat shalom share society someone status tanakh telling thank third throughout times trying types vulnerable wasnt week whole zayin abstract accepts according achieve acquired acted adam advance against agenda almanah almost ancient answers anyone anyones apostate appetite apply areas assume atem bad baevchar based bechorot behalf behen behind bereshit best better bnai body born box briat brief bringing broader brother bulging cant cared careful cares case chance chashak chava check choicest choose comes completely conditions congrats connecting convenience convert corban core creation crouches cycle daas daily deep defy deliberately describes desire discusses doorstep dvarim eden effort element emunah end ended enraged etadaa ever example excited exist experience extra fact familiar family famous fats favorable favorite favors feels fit flock forgiven fruits fulfill game gan generally geriatom getting goal goes grateful gun haberachah hachis haelohim hagarua halloween hameat haolam happened havalim hear heard heart helping helps himself hitter hopefully host hosts hungry ideas implies incredible insightful inspires intent intention interesting internalizing irrationally irrelevant job judging jump kachem kainz kavana kavanah kayan kills korbanat lama land learn leave look looking mainly make man materialistic means melamed meru messages michel min minkah mistake mumars named nawach necessarily never next nothing nothingness nowadays nuance nuanced numerous obligation offspring opinions optimistic order orphan overreact parashah path patient pay perik person peshat picture place possible prayer primogeniture published punishment push quality questions rashis raymond reject rejected resonate response rest restrict result room rovzib sacrifices saying scale secondborn seems sent serve shebaliv shepherd short shouldnt show shows sin sit son sono sorry speaks spite start still strange strong sums taavon take tareb tefillah tell temptation thanks theme themselves though three throw time todays together top torahs totally transgressed transgresses true type underdog understand unfair unpack upon vezot view voluntary wandering wants weeks welcome went whatever whoever widow within wondering yaakov yeshayah yosef youre",
+ "words": 1857,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

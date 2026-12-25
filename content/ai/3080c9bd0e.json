@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4276",
+ "title": "Zeraim- Peah-1-3: Where to Leave Peah in the Field",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Where to Leave Peah and the Tanna Kamma",
+   "about": "Mishna Peah 1:3 and the view of the Tanna Kamma"
+  },
+  {
+   "at": 49,
+   "title": "Opinions of Rabbi Shimon and Rabbi Yehuda",
+   "about": "Leaving Peah at the end versus the middle of the field"
+  },
+  {
+   "at": 103,
+   "title": "The Rambam's Explanation and Halakha",
+   "about": "The Rambam on Rabbi Shimon, Rabbi Yehuda, and the Halakha"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "tanna",
+  "kamma",
+  "designating",
+  "versus",
+  "halakhic",
+  "concerning",
+  "addressed"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah Perek Aleph Mishna Gimel, which addresses where in a field one must leave Peah. It presents the opinions of the Tanna Kamma, Rabbi Shimon, and Rabbi Yehuda regarding designating Peah in the middle versus the end of the field. The explanation and halakhic conclusion of the Rambam concerning these views are also addressed.",
+ "subjects": [
+  "Mishna Peah 1:3",
+  "Where to leave Peah",
+  "Leaving Peah in the corner of the field",
+  "Tanna Kamma",
+  "Rabbi Shimon",
+  "Rabbi Yehuda",
+  "The Rambam",
+  "Hefker"
+ ],
+ "questions": [
+  "Where in the field does Peah need to be left?",
+  "Can Peah be left in the middle of a field instead of the corner?",
+  "What happens according to Rabbi Yehuda if a person does not leave any stalks at the end of the field?",
+  "According to the Rambam, which opinion in the Mishna is followed in Halakha?"
+ ],
+ "quality": "good",
+ "terms": "leave field end middle pea need mishnah according corner left reb ahead amount appropriate counts dont peah rabbi shimon still yehuda avad back count gave important mitzvah opinions ownerless picked thats three whether youre aleph alright anahim anywhere beginning bishim criteria didnt difference efkir else especially even explains fine five focus fruits gimal halacha hanrabaum harambam interesting introduce itll long machloket make meaning mekayem mishnat mitzaref next obviously pah pay pedi perek power property rebishimot rely sentence separating shemaon speak stalk study summed tadachah tanakhama tanayim thank towards turns uda welcome whoever works worthless",
+ "words": 550,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

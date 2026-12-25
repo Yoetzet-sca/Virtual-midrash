@@ -1,0 +1,88 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2409822822",
+ "title": "Vzot Haberacha Rashi 6",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Authorship of the Final Pesukim",
+   "about": "Moshe, Yehoshua, last eight pesukim, writing with tears"
+  },
+  {
+   "at": 194,
+   "title": "Mitat Neshika and the Burial of Moshe",
+   "about": "death by kiss of Hashem, Rabbi Yishmael on oto, burying himself"
+  },
+  {
+   "at": 581,
+   "title": "Burial Opposite Bet Peor",
+   "about": "kapara for the sin of Bet Peor, creation bein hashmashot"
+  },
+  {
+   "at": 678,
+   "title": "Moshe's Physical State and Mourning",
+   "about": "undecayed body, thirty days of mourning, comparison to Aharon"
+  },
+  {
+   "at": 821,
+   "title": "Yehoshua's Succession",
+   "about": "Yehoshua ben Nun, continuity of Moshe's commands"
+  },
+  {
+   "at": 877,
+   "title": "The Uniqueness of Moshe's Prophecy",
+   "about": "speaking face to face, miracles, breaking of the luhot"
+  }
+ ],
+ "unsupported": [
+  "parashat",
+  "commentary",
+  "unique",
+  "manner",
+  "site",
+  "corresponds",
+  "contrasts",
+  "observed",
+  "highlights",
+  "unmatched",
+  "stature",
+  "authorship",
+  "mitat",
+  "physical",
+  "state",
+  "succession",
+  "uniqueness",
+  "prophecy"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the final pesukim of Parashat Vzot Haberacha through Rashi's commentary on the passing of Moshe Rabbenu. He explores the rabbinic opinions on who wrote the last eight verses of the Torah, the unique manner of Moshe Rabbenu's death and burial, and why the site corresponds to Bet Peor. The class also contrasts the mourning observed for Moshe Rabbenu with that for Aharon and highlights Moshe Rabbenu's unmatched stature as a prophet.",
+ "subjects": [
+  "Parashat Vzot Haberacha",
+  "Death of Moshe Rabbenu",
+  "Authorship of the final eight pesukim",
+  "Mitat Neshika",
+  "Burial of Moshe Rabbenu",
+  "Rabbi Yishmael's exposition of oto",
+  "Atonement for the sin of Bet Peor",
+  "Mourning for Moshe Rabbenu and Aharon",
+  "Yehoshua ben Nun",
+  "Uniqueness of Moshe Rabbenu's prophecy",
+  "Breaking of the Luhot"
+ ],
+ "questions": [
+  "Who wrote the final eight pesukim of the Torah?",
+  "What does the phrase 'al pi Hashem' indicate about Moshe Rabbenu's death?",
+  "Why is Moshe Rabbenu's burial place situated opposite Bet Peor?",
+  "Why did all of Bet Yisrael mourn for Aharon, while the text specifies Bnei Yisrael for Moshe Rabbenu?",
+  "What set Moshe Rabbenu's level of prophecy apart from all other prophets?"
+ ],
+ "quality": "good",
+ "terms": "moshe pasuk thats hashem rabbeinu yisrael god hes rashi himself wrote means torah bring first place bnai nice oto saying cant front opinion three youre bet comes didnt good knows look miracles yahshua aaron created died dont even face mistake nobody peor places rabbeinus speak therefore told yeshua yom ability able back ben bishmael bringing brings burial buried death end exactly fair find happen kapara kohen kol korbanot land last man mountain nazir people perfect person point shamm should sin tamev ted telling thank theyre vyamot whats word writing written yahushua zayin adayom adonai allowed alpi avodah baruch bishma born boroto broke byisrael call complete connected correcting day days dead difference doresh eight else eretz everyone eyes gemara hand hands hashmashot house khabbet kiddusha known kolban listened lokam loved loyakum luchot ones panim passage peace perik period question rabbein rabbi read respecting servant shot showed someone speech take tell themselves theres time today tzayim understand vision wanted wants went whenever write years שלום 18th 29th aber abudah across adah add advance ago agreed aharon alive along already although amitat another anybody ate auto avilut avon avshona awesome azacharim azeh aziz bagai baikbor bakiva ball based behalf bei bekhvodoh belong benun beyond bible bichi big bishman blemish bnei bnishikaka body bonnet boyim brought burying called canaan car carried carry carrying changing chasing chat chet church close column come commanded connect connection contemplate context contradiction crack craft cross crying cut daddy daughter deaths decompose definitely depression desert deutsche dev disgusting doesnt done door doreshkin ear edits ella emola eno entire established eternal etseper eved evel ever every example faculties familiar far fear fifth filled fine finishes fire following future gadol gave give gmonah gods gospel grave greater haafi haata hakadosh handed har hazecharim hazeh hazel head hmm hoveh ill impossible initiative ink instead interesting invited isaiah ishaaa ishashayi ishmael israel issue izro job joshua kadosh kattav keys khan knew kolmum korban krab krabi kubaneh kuvua lahluchichibo lakadashim lchol lehenei lemot letter level levi lines list listen live lkoach loading looked lose love made mail make makes males mashiach mateh meaning meelot mekan mention mentioning met mikdash minute miraculous misheshit miss mitzrayim moab moav model moist months morning mosheh moshes moshuas motion mouth mul mum namar navib nazirut needed never new next nezirut nishikah nivoire nivu nivuah normally nothing notice nun occurred ocha odd old omer open opinions opposite order others otoh otot otto outstretched pain paro pass passuk pay peaceful pestants pesukim phaaretz phaaton phrase prior prophet psukim qad quranium rarely reason recounts reference remind replace rested rodav saw second sefeturah sense sent seph sepia sepid september servants set shaar shabbat shalom shehiyali shemet shes shim shlamim shmah shoes shyar six sound specifically spirit spoke statement stayed stepping still stop story studied suffering suktet takrivu talk talking talks taught tears ten teth third till tishri tisrael tom took toshel tzaddik ulchol use vaelach valley vavik vaydabya vayikra vayitimu veamufetim verses vnkavot vnora vyivkuoto vyom wanna weiss werent weve whatsoever wherever whos whose wisdom woman women yad yavi yedau yeme yemen yemot yesterday yod youll zacharim zain zalachim zarah zaratah zayn zion מתוך נותן שהיה",
+ "words": 2424,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

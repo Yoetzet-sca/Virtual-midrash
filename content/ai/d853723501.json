@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0gKftniycjWzfBJ2zFZ3pY",
+ "title": "1:1 - Bedside Manners",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The 120 Rabbis and the Sidur",
+   "about": "exile, 120 rabbis, prophets, compiling the Sidur"
+  },
+  {
+   "at": 238,
+   "title": "Deliberation and Human Bias",
+   "about": "hevu metunim badin, bias, judges, bribes"
+  },
+  {
+   "at": 377,
+   "title": "Shemuel Steps Down from a Case",
+   "about": "Shemuel, boat, court case, free choice, objectivity"
+  },
+  {
+   "at": 513,
+   "title": "David HaMelech and Natan the Prophet",
+   "about": "arguments, David HaMelech, Natan, example"
+  },
+  {
+   "at": 702,
+   "title": "Balancing Empathy and Objectivity",
+   "about": "natun, doctor, empathy, listening, mourners"
+  }
+ ],
+ "unsupported": [
+  "instruction",
+  "sharing",
+  "rebuked",
+  "deliberation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi discusses Pirkei Avot chapter 1, Mishna 1, focusing on the instruction of the 120 rabbis to be deliberate in judgment. He explains that human beings have bias, sharing how Shemuel excused himself from a court case and how Natan the prophet rebuked David HaMelech. He also explains another meaning of being deliberate: to feel with another person and show empathy while staying objective.",
+ "subjects": [
+  "Pirkei Avot 1:1",
+  "The 120 rabbis",
+  "Compiling the Sidur",
+  "Hevu metunim badin",
+  "Human bias and bribes",
+  "Hakham Ovadia Yosef",
+  "Shemuel leaving a court case",
+  "David HaMelech and Natan the prophet",
+  "Balancing objectivity and empathy"
+ ],
+ "questions": [
+  "Why did the 120 rabbis compile the Sidur?",
+  "What does the Mishna mean by \"hevu metunim badin\"?",
+  "Why did Shemuel step down from judging a court case?",
+  "How did Natan the prophet help David HaMelech see his fault?",
+  "How can someone balance objectivity with empathy?"
+ ],
+ "quality": "good",
+ "terms": "guy thats youre dont still biased wife care case objective saw bad change rabbis time coming david first mishnah people pray second sidur simultaneously torah try badin cant come comes court deliberate different doesnt empathize example family feel guilty handed hes listening look make matoon means metonim nothing patient prophecy shemuel sin times today whatever whether agenda another back choice died either emotional empathy even fix free gave give guys hard huffing interesting king listen matter natun need problem prophet prophets puffing rabbi someone sometimes stay story straight temple theyre understand words wow advice allow allowing already amazing balance blind boat bribe came camp changing chapter cold complicated dare day decision decisions difficult doctor end enough eventually ever exact excuse fact far feeling fellow five generation great guarantee heavu helped hevoo hold imagine important instituted involved jerk jewish judge judges judgment knew level losing man may meditation men metunim mind nabi nathan next obviously office ourselves pain part powerful ruthless saying shes should show sit smarter sorry supreme talking tells thank trouble true wasnt whats whole word wrote yoga youll youve able acting agedola ahead ahimya allowed always amalek amazed amen amongst animal anyone anyways arguing art assembly assessing assume asus avot bathsheba behavior best bias big biggest bless brachot bring brings called callous car cause chacham chastise cheating children class comparing compile conclusions condoning confused connect constantly course courthouse crying deal death decides deciding deserve despite destruction din disputes disqualified dock doctors easy elders else emidu emotions ending enter era etc etunim evu exile explained extent ezra fabricated facts famous feelings feels feet fences figure fill filled finally financial flaw fool friend gaps gathering gedolah gem gemara gentlemen given good gotta group guided hachamim hakamu halakhot hamelech hashem haveu head heart hebrew hevu hevum himself history hit hmm honest humans iagla impartial insensitive inside institution intellectual interpretation isra judaism judging jump justifying kids knee knowing knowledge last late latetz law leads learn learned left lesson liar lies life living longer looking looks loud made making mephashim met minute minutes mitunim moment money morning moshe mourner mouths nathaniel navi needed news nonetheless number objectivity offense ones onto opinion opposite order outsider owned packed party passing percolate perkara person persons piece pirkei pivotal practice prayed prayer praying preserve probably professional professionalism professionally provide pulled put questions rabbinical rabotai rather reality realize received religion religious remaining replaced ride sanhedrin scenario secrets seen sensitive settling shame shohad shouldnt showing sigh simple sinned sleep smart solution somebody somehow sons sounds speak spiritually spouse staying step stories straw students studying subjectivity succeed sudden sure suspects take tall talmidimar technically telling template themselves therapy therefore theres thinking thorough three throughout tightrope together took touch town treat trickled tune tuned turn unchickeness unchickening unfortunately used vad vadeh vadim vadin vadinu values vote vshalom walking wanted went whos wifes without world wrong years yeshua yosef yourself zero",
+ "words": 2368,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

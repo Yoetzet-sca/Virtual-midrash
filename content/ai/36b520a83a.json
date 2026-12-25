@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0UcZeI9vdxW6N3QjO2kQUm",
+ "title": "1:1 - The Student you least expect",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Pirke Avot 1:1",
+   "about": "hevu metunim badin"
+  },
+  {
+   "at": 47,
+   "title": "Meaning of he'emidu",
+   "about": "parenting and students standing on their own"
+  },
+  {
+   "at": 140,
+   "title": "Teaching many students",
+   "about": "not focusing only on prodigies and elite picks"
+  },
+  {
+   "at": 324,
+   "title": "Story from Masekhet Berakot",
+   "about": "Rabban Gamliel policy and the lock on the door"
+  },
+  {
+   "at": 509,
+   "title": "Pizza class and Torah Anytime",
+   "about": "a college student recording classes for family"
+  },
+  {
+   "at": 695,
+   "title": "Blessings in parnasa",
+   "about": "berakhot that follow and chase a person"
+  },
+  {
+   "at": 790,
+   "title": "Sarah Schenirer and the Shabbat sermon",
+   "about": "a rabbi speaking to an empty shul"
+  },
+  {
+   "at": 975,
+   "title": "The ripple effect",
+   "about": "the seeds in an apple and doing good"
+  }
+ ],
+ "unsupported": [
+  "brings",
+  "sports",
+  "business",
+  "masekhet",
+  "person",
+  "succeed",
+  "deed",
+  "parnasa"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains the phrase 'he'emidu talmidim harbeh' from Pirke Avot Chapter 1, Mishna 1, about teaching many students instead of focusing on an elite few. He brings examples from sports, business, and Masekhet Berakot to show that a person never knows who will succeed. He also shares stories about Sarah Schenirer and the start of Torah Anytime to show the ripple effect of every class and good deed.",
+ "subjects": [
+  "Pirke Avot 1:1",
+  "He'emidu talmidim harbeh",
+  "Masekhet Berakot 27",
+  "Rabban Gamliel",
+  "Sarah Schenirer",
+  "Torah Anytime",
+  "Parnasa and berakha",
+  "Rabbi Chaim Shmuelevitz"
+ ],
+ "questions": [
+  "What does 'he'emidu talmidim harbeh' mean for parents and teachers?",
+  "Why did Rabban Gamliel place a lock on the door of the bet midrash in Masekhet Berakot?",
+  "How did a slice of pizza lead to the creation of Torah Anytime?",
+  "How was Sarah Schenirer inspired to start Jewish schools for girls?"
+ ],
+ "quality": "good",
+ "terms": "dont never thank class hes pizza theyre come guy started story good speech time day gave girls put thats rabbi theres torah youre away change coming life ones stand world came didnt even jewish listening should students today first give guys hashem idea leave men people pick told urim allow bless blessings brady college course door eventually eyes friends gemara gets girl guard guess half happened house imagine iphones jordan kid left lock made make millions mishnah next old policy round saw seminaries serious shabbat shul sometimes successful take talmidim week werent whos worry wrong 199th add age always another anyways ask average badin became best blood cell chase chasing classes cold comes count cut deal education effect energy ever fire five focus food found friend giving god goes harbe harbeh hear heard hello heres ill injured inside judge knows ladies last line listen locked look may means million mind patient phonies picked reason record recorder recording removed ripple rolling running section security seed served sharing sixth sketch sleeping slice spoke still stories sushi teach tell tom top tough true wasnt website went william word worked wow years yeshiva 3rd abangamliel able accountants action advice afraid ago aim allowed amazing amen america angry annoyed anshake anybody anytime apple apples arbeye arent artists ascertain attitude authentic avot azariya back bangam banim baro base beat beatles beautifully becoming believe benches berakot bessiakov bilazar bin birakhah bledsoe bore born boy brakhah brought bugle busts buyer camera cares cds chacham changed changing chapter chased chay cheap cherry children climbed clock close coach coffee com concludes conclusions congregants conversation customer dead decades deceased decided decision deep degrees deliberate deliver delivering deserves develop dim discouraged distributing doors draft eating educate effort efforts either elite elites else email emidu end eshechayil especially europe every everybody everyone examples expect family famous fear february find fired follow fruits gamliel gedolah gematria generation getting goat grandma grandparents great greatest group hakodesh hand harbet head heamidu heemidu hevoo hevu hey high hillel hire history hold impact impressed impression impressive instead interview ipad judaism jump kebaro khok kids kraft land largest lashma laughter lchu learn legit lens levit lie liked listened listeners listens lobby looked looking looks love luck marbe masaket matter meals meant meet member mentality metonim metunim mid midu minute mom morning moshe move movement name nasol nazariyach nba need needs nice nisra nobody number numbers observe olam opened oprah organization outside owner page parent parenting parnassar party perashat perfect picking pirke place posting potential prayer prayers prepared previous problem prodigies prodigy promise pulled pulls punishment putting qimranath quantity rabban rabbeinu rabila rabotai ready realizing receipt rechaim regular remember reminding respirators rest rev reward robert rolex roll roof rosh ruach run sanctuary sarah saved schneerer school schools seconds secular seeds seriously sermon sex shemaim shemul shes shimu shimuli sholavet show showbiz shteeble shtick shukh shuls sigurha simpler slowly someone somewhere statistics stuck studying table talking talmid tapes taught taurus tells ten therefore therell three tickets tocho todays toh torahanytime tried twelve unbelievable understand upon upset uris values vehi verse video views visiting walked wanted wants wasting welcome whatever whole whose wife wolves woman wont workers wouldnt www youve yuckles zarbe zoom",
+ "words": 2470,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

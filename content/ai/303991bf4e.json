@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4tA2YNn4ruK63v81Xytc7D",
+ "title": "1:1 - Good Fences make Good Jews",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Making a Fence for the Torah",
+   "about": "Advice in the Mishna and biblical source for rabbinic fences"
+  },
+  {
+   "at": 232,
+   "title": "Comparing Two Exiles in Jewish History",
+   "about": "Seventy years in Iraq versus two thousand years of exile"
+  },
+  {
+   "at": 421,
+   "title": "Preparing for Exile",
+   "about": "Yeshiva students and Yaakov Avinu studying fourteen years"
+  },
+  {
+   "at": 608,
+   "title": "Institutions of the Second Temple Era",
+   "about": "Takanot, tefilla, and berakhot instituted by the 120 leaders"
+  },
+  {
+   "at": 746,
+   "title": "Fences in Families and Communities",
+   "about": "The role of rabbinic fences in keeping Jewish life strong"
+  },
+  {
+   "at": 887,
+   "title": "Accepting Rabbinic Laws from Matan Torah to Purim",
+   "about": "The Or HaHayim on the mountain and accepting decrees on Purim"
+  }
+ ],
+ "unsupported": [
+  "decrees",
+  "biblical",
+  "across",
+  "endured",
+  "thousand",
+  "struggled",
+  "institutions",
+  "families",
+  "matan"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi examines the Mishnaic advice to make a fence around the Torah, explaining how rabbinic decrees protect biblical law across changing eras. He discusses why Jewish life endured during two thousand years of exile after the Second Temple, while Jews struggled during seventy years in Iraq. He also reviews a teaching from Rabbi Yaakov Kamenetsky about Yaakov Avinu preparing for exile, and an explanation from the Or HaHayim regarding rabbinic decrees.",
+ "subjects": [
+  "Siyag laTorah (fences for the Torah)",
+  "Misvot deRabbanan",
+  "Exile in Iraq after the First Temple",
+  "Exile after the Second Temple",
+  "Rabbi Yaakov Kamenetsky",
+  "Yaakov Avinu and Lavan",
+  "Tefilla and Berakhot",
+  "Or HaHayim",
+  "Acceptance of decrees on Purim"
+ ],
+ "questions": [
+  "Why do the Hakhamim have the authority to create extra fences around Torah laws?",
+  "Why did the Jewish people struggle during seventy years of exile after the First Temple?",
+  "Why did Yaakov Avinu study for fourteen years before going to the house of Lavan?",
+  "How did the Second Temple era prepare the Jewish people for a long exile?",
+  "According to the Or HaHayim, why did Hashem hold the mountain over the Jewish people?"
+ ],
+ "quality": "good",
+ "terms": "years fences jewish people didnt torah rabbis theres went community good make time hashem israel jew laws learned temple thank yaakov back dont exile gave god strong third according advice came dimensions first look prepared thats youre build celebrating completely fence generation happened kamenetsky kid kids never old prepare saw second show still sure tell year yeshiva accept ago always assimilated away called comes compare destruction every friends galut happens hashverosh instituted jews judaism lavan men mitzvot number offense piece preserve protection rabbanan rabbi shabbat sign thought times wasnt werent whatever whats without accepted added almost around bananas banans become big built call changed country create done electricity enough esab family force given goes grandkids heads hes house important iraq keep knew lavans long lost made means mishnah mountain nabi need neighbors observed ora overall pasuk permanent point protect purim rabbanads rabbanans raise remember room sidur steigen study talking theyre three timeout unfortunately willingly wine wiped world write yehud yet able add adding ahash alim alive amen amendments ancheke annoying answer answers appreciate appropriate arabic asda asiyag asks asusiyag attitude authority avinu badin banan barely based bayi became becomes ben berachot berosh best bill bimea bishul bless bono books brought calls cant care careful cesar chachamim challenging change chapter chini closed coach come commanded commandments communities connection constitution counting course cultures dangerous dara dead deal decide deliberate deoraitas dera dianche different difficult discover doesnt dogru door dvar earth ease easier easy edit effective end ended endless ensure entirety eras error even eventually ever example excited exiled exist existed facing fair famous father feel final finally finds fit focus format forth foundation gagalut gemara give goyim grandpa group hadar halab haman handle harbeh hayim hayims head healthy heamidu hevu history hundreds hungry hunter hunting ill importance institute instructed intermarriage isav ishma isolate jerusalem kiblu kiblua kicking kines knows korah lares later laval learning left legislation life loses love makes matter may megillah mishmarti mishna mistake mitunim mitva mizrahi moment months morning mother muve naaseh naasev naasevenishma needed new next nishma nisragedola offence offenses olam opinions original parties partying paruch patient pekah pen pending person personal phenomenon post power powerful praying prodigy proof protects pudding put question rabbanaans rabotai rafa rashi rashid rav read realize recognize reformed regedola regroup relevant remembered remind reminds respect respects richie rights round rules run sayyagim scream secular seventy shall shekir shel shmartem should siyag small smart sometimes sorry speak specifically spread start stays story students studying sudden summer supposed takanots take talmidim tbd tefillah template temporary ten tent thriving throws today told towards trust type ultimately vaasu vod voice vyakov warning weeks woman women wouldnt written wrote yehuda yell yisrael yitzchaks yochevo youll zegedulah zman",
+ "words": 2239,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

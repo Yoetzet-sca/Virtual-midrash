@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4269",
+ "title": "Zeraim- Berachot-1-5: Timeframe for Shema in the Mornings",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Morning Shema Overview",
+   "about": "Masekhet Berachot and morning Shema"
+  },
+  {
+   "at": 49,
+   "title": "Earliest Moment for Shema",
+   "about": "techelet and white strings on sisit"
+  },
+  {
+   "at": 100,
+   "title": "Rabbi Eliezer and Rabbi Yehoshua",
+   "about": "techelet, kartan, Netz Hahama, and children of kings"
+  },
+  {
+   "at": 253,
+   "title": "Sha'ot Zemaniyot Explained",
+   "about": "dividing daylight from sunrise to sunset into twelve"
+  },
+  {
+   "at": 354,
+   "title": "Reading Past the Deadline",
+   "about": "what lo hifsid means for Birkot Shema"
+  },
+  {
+   "at": 462,
+   "title": "Halakha and Lehatehila",
+   "about": "reading with Netz Hahama versus three hours into the day"
+  }
+ ],
+ "unsupported": [
+  "moment",
+  "deadline",
+  "happens"
+ ],
+ "claims": [],
+ "summary": "Mr. Salem explains the morning hours for reading Shema in Masekhet Berachot. He examines opinions on the earliest moment to start reading and the latest deadline, including views from Rabbi Eliezer and Rabbi Yehoshua. He also examines what happens if someone reads after three hours and whether they still say the Berakhot.",
+ "subjects": [
+  "Masekhet Berachot",
+  "Reading Shema in the morning",
+  "Rabbi Eliezer",
+  "Rabbi Yehoshua",
+  "the Rambam",
+  "Rashi",
+  "Sha'ot Zemaniyot",
+  "Netz Hahama",
+  "Birkot Shema",
+  "Shulhan Arukh"
+ ],
+ "questions": [
+  "When is the earliest moment a person can read Shema in the morning?",
+  "Until what point in the day does Rabbi Yehoshua say one can read Shema?",
+  "How are Sha'ot Zemaniyot calculated between sunrise and sunset?",
+  "What does the Mishna mean when it says a person who reads late did not lose out?",
+  "How late into the day can one say the Berakhot of Shema according to the Rambam and Maran Shulhan Arukh?"
+ ],
+ "quality": "good",
+ "terms": "time day shema hours three frame light kiryat thats blue read hour mishnah white didnt according differentiate ezer king kriyat opinion past person quarter reading dont green harambam itll latest meaning minutes miss nebi people rambam someone start still sunrise torah birkot earliest hanabam hif important kings morning mornings need sid soon speaking talking thank unique wake woken worry abba adhan berachot byoshua doesnt end equinox evenings explains four halakha hamah haram holds joshua kumecha line longer means measure moving necessarily opposed proceed rabbi shahot shaot should spring string sunset tanakh techele timeframe understand understood wool writes yezer zmaniyot 50s 70s abbaam able accepted adacha adaleti ahavat ahead already amag amen another around aruch ask atzmayot azrak baam bam bami bamses based bechol bentai bentehele beshochbecha bint birkat bishokmecha brachat bright bruquot cant chalel chatechila chath chaz children clock com continuation core davan days daytime different differential divide earlier early either eliezer enan ends enizkarot even exactly ezes face fall flow focus forgot full geonim gets girsah giving gnash good haegoon hakriyat halachazak hama hamad han hand harder hartan hashemah hatan havent hes hold honesty hourglass idea itself jesse kediat khirit khirtan kidat kira kiri kirillat konnichiwa kriyach later lchatehillah ldevan leaning likely literally look looking lose machlok machloket man maniot marad masechet mashiachir meant measured measurement mentioned meshiyakir minute mishnahat mishnayot missed muhi naaq nashi nashis nesah netzach netzah netzahama netzahamah new next nezahamah officially olam omer ones opens opportunity oshua others outset parenthetically passes pes pirush pirusha position posseq principle proper rabi rather reads reb rebbein rebeli rebidiazir rebiyoshua reward rune sakhar salem saying seat second sehama shaa shacharim shacharit shachat shauds shebaal shekol shiva shorter shua shulchan sisi sisiit sitting six speak speaks split standing strand strands study studying summertime sums sunu sworn taking tanaqamas techelet techet theyre tifidat till together told tosefot ufkumecha upon uvkumecha value vedaah welcome went winter yahushua yezid yoshua yotzer youll youre youve zemaniyot",
+ "words": 1511,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

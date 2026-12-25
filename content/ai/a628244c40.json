@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:295c880a-bb55-4b75-809d-6c0c2150d9a6",
+ "title": "Unpacking Midrash Perashat Hukat Episode 3 - Talking to a Wall?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Moshe Rabbeinu and the Rock in Parashat Hukat",
+   "about": "Parashat Hukat, Miriam, water stopping, Moshe Rabbeinu hitting the rock"
+  },
+  {
+   "at": 46,
+   "title": "The Pasuk and Midrash on the Rock",
+   "about": "Pasuk in Perek Kaf, Hashem telling Moshe to speak to the rock, Midrash"
+  },
+  {
+   "at": 95,
+   "title": "What the Rock Teaches the Jewish People",
+   "about": "Inanimate rock, listening to God, kal va-homer, reward and punishment"
+  },
+  {
+   "at": 150,
+   "title": "Applying the Lesson to Parenting",
+   "about": "Talking to a wall, persistence with children, water coming out, nahat"
+  }
+ ],
+ "unsupported": [
+  "hits",
+  "dies",
+  "asking",
+  "brought",
+  "connects",
+  "persistent",
+  "applying"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the incident in Parashat Hukat where Moshe Rabbeinu hits the rock instead of speaking to it after Miriam dies. He explains a Midrash asking why Hashem brought water out of an inanimate rock to teach the Jewish people a lesson about listening to God. Rabbi Tobias connects this to parenting, explaining that parents should stay persistent when they feel like they are talking to a wall, because children will eventually take in the message.",
+ "subjects": [
+  "Parashat Hukat",
+  "Moshe Rabbeinu hitting the rock",
+  "Death of Miriam",
+  "Death of Aharon",
+  "Midrash on speaking to the rock",
+  "Reward and punishment",
+  "Parenting and consistency"
+ ],
+ "questions": [
+  "Why did Hashem tell Moshe Rabbeinu to speak to the rock to bring out water?",
+  "What lesson were the Jewish people supposed to learn from an inanimate rock?",
+  "How does the Midrash about speaking to the rock apply to parenting?",
+  "What should parents do when it feels like they are talking to a wall?"
+ ],
+ "quality": "good",
+ "terms": "rock water keep come dont gave give god moshe people day feel talking famous gets goes hashem listen midrash repeating should speak take wall borei comes coming conclusion eventually forth fruition genuine getting hear hitting hope important jewish lesson life olam parashat parenting theyre time today values aduma aharon ahead anu began beings brother cattle chet children chukat complaining consistency continue conversation death demand died discouraged discussed discussing eat educating else embody end ends enter eretz everyone extremely eyes fact followed follows front gather given great happens haron inanimate incident incredible inside instead instill instilled jam kaf kol learn lessons living logical marcela may meaning message messages miriam mitzvah mitzvot model move myriad nahat nation nothing notion object often ourselves packed panasha para pasuk pentech persistence pesukim picking point pride punished punishment rabbeinu rabbi realized reason repeat representatives request reward rewarded road role rush sacrifice sheken short sixth sometimes speaking specifically spoke stay stick stop stopped tammuz teach teaching tells thirsty together took try unable understand understanding unpacking waiting ways word working writes yesterday yisrael youll zain",
+ "words": 744,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:de06f5e2-b175-4d22-a732-1f571ce22d98",
+ "title": "Vaetchanan: Ms. Yael Leibowitz on National Nevuah",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 77,
+   "title": "An Intermediary at Har Sinai",
+   "about": "Har Sinai intermediary ideal concession fear"
+  },
+  {
+   "at": 337,
+   "title": "The Institution of Prophecy as a Concession",
+   "about": "Nebiim concession kingship temple"
+  },
+  {
+   "at": 614,
+   "title": "From Eldad and Medad to Ezra",
+   "about": "Eldad Medad Ezra teaching Sefer Torah"
+  },
+  {
+   "at": 827,
+   "title": "Moshe, the Abot, and Eliyahu",
+   "about": "miracles Abot Moshe Eliyahu Kol Demama Daka"
+  },
+  {
+   "at": 1062,
+   "title": "Torah Literacy in Our Time",
+   "about": "Torah learning Jewish literacy history"
+  }
+ ],
+ "unsupported": [
+  "asks",
+  "increase",
+  "abot"
+ ],
+ "claims": [],
+ "summary": "Ms. Yael Leibowitz examines the revelation at Har Sinai in Parashat Vaethanan and asks whether having an intermediary between Hashem and the people was an ideal or a concession. She analyzes how prophecy changed from Moshe to Eliyahu, the transition to Ezra reading the Sefer Torah to everyone, and the increase in Torah literacy today.",
+ "subjects": [
+  "Parashat Vaethanan",
+  "Revelation at Har Sinai",
+  "Moshe as an intermediary",
+  "Prophecy as a concession",
+  "Request for a king in Shemuel",
+  "Eldad and Medad in Bemidbar",
+  "Ezra reading the Sefer Torah",
+  "Eliyahu at Mount Carmel",
+  "Kol Demama Daka",
+  "Torah literacy"
+ ],
+ "questions": [
+  "Was having Moshe act as an intermediary at Har Sinai the ideal dynamic or a concession?",
+  "How did the role of the Nebiim change from Moshe through Eliyahu?",
+  "Why did Ezra establish public reading and teaching of the Sefer Torah after prophecy ended?",
+  "How does the level of Torah literacy today compare to biblical times?"
+ ],
+ "quality": "good",
+ "terms": "hashem god moshe torah thats theyre doesnt history supposed hes theres yisrael almost dont whole back ideal saying speak work come interesting jewish means model people prove time word world always bnai eliyahu end har hear look need neviim read understand weeks whats came different etc humanity institution king may nation person sinai speaking temple trying ask comes directly everyone ezra idea intermediary israel learn learning make never next parsha point prophecy reason sense shemot sometimes story take try ultimately wanted words allows appears arc bnei build certainly closer commandments compare concession covenant create direct dynamic example feels fine first found getting goes happens hashems ill job kill later listening magicians miracles moshes ones perhaps realize revolution role someone starts step talk ten terrified times today tov truly voice wants werent youre able access alu around asked avot bad bfanim biblical big brit certain coming confusing continue correct course day definitely devarim didnt dream eat elisha emma ethical even evolved evolves face fear feel fire following give good greatest greatness groups happen happened happening imperative improving incredible jews keep kim land live lobar longer loud made manipulate meaning mouthpieces nature navi near necessarily needs new number panim parasha parashat past pasuk phase physical place podcast podcasts pointed positive power powerful prophets psharachim push putting reading ready rejecting religious revelation reviewing rules runs scared seconds shmuel should space spoke stay still suf sukkim super supremacy survive talks tanakh tavid teach teachers term thank though three thunder together turning vavkei vis warns wasnt watch ways whos works worldwide yeshua yudkei 70s accessing acknowledging acquiesces actual adam aftermath against ago ahamia aharonim alternative amalek amazing america amount ancestors ancient angling anti anywhere appeared appoint appoints arem articulates aspect attention avchem avi avodah avraham away backwards bahar baith based bav becomes beginning beings benetton best better binaries blood book bowing breakaway bridge bring brings buffer burden called candy carefully case cave chagai chaish change chaotic charismatic check choices clarifies classical clear close closest clothing coincidental communicate communicates communicating complaining complaint component components concerns concessions connecting contradicts control cool cotton couldnt couple cracks crazy created cultural curious david dayen days debate decisions deities dependent describing designates despondent diber die dimension diom discussion divine doer doom downwards drink dual earlier earliest eastern eber either elaborate elav eldad elders elio enables enjoy enough equally eret error essentially ethics ever every everybody everywhere evil evocative evokes exist exodus expectations experience explain explaining exposing extension ezras failed fails families famous fascinating favorite fellow filled find five flawed fleeing flesh focus follow forces forward future gain gave generation generations geopolitical given giving gloom glory gods goyim group grouped guaranteed guess guide haisham hakel hamizrachi hanan hand harakarmel hardened hayaden hazud heart help heres hides higher highly himself historical hollywoods honor hope hoping host human iceberg idealize iklat illusion imagine imagined implications importance important inch incomparability individual informative inherently initially inside inspiring instead institute interaction internalize intervene intimidating introducing joining kavav keel keeping kicked kingship kitwuni kol kosmim kriyat lacking lama last lavan laws lcha leaders learned level light lindenbaum listen literacy literally lives living long love loyal lucky mad major majority makot malachi mamadaka manifested matan matanz medad mention meonineim mess midbar middle mikdash mimachem minute miracle mirrors mistakes mitol mitzrayim mitzvot moral mountain mouthpiece multifaceted must nabiim namut national naveen nebua nehemiah neisrael net nibbeam nibiyah nibiyam nibua nights nivoie noah note nukailut obviously often okecha old opposite order overshadowed pamidbar paradoxical paragraph parashah partial pay perform period personality phenomenon pick piece placement pleading pleasure pointing powers presents pressures process prophetic proving psuchim published purpose question quite raymond reasons recap recently receptive recommend relationship relaying remember reminds reorienting repeats reserves resonates responding retrograde revealed richer rising ritualistic rocks roll ruach safe scene second seems sefer semitism separate shabbat shakai shaking shakir shal shalom shema shmuels short show sight silent similar six skimmed society somehow somewhere sorcerers speaks stand standing start staying steps stories straight strength students suddenly sure tahor takes talking tanaf taught tavarim teacher teaching tevarim themselves theory theyll tip tisha tishmo tokhlenu tola told took topic transition trappings trial turn type understood unfortunately unpredictable upward vaetchanan veata version vetchanan vhayav vhm viewed views vision wait wakes war warning wash water week welcome weve wheres wind wont worship worst yaakov yakim yam yav years yet yiten yitzhia yudche zachariah zarah zelahem",
+ "words": 3799,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

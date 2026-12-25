@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:7a2880b0-6617-4afc-9745-ab4447d86140",
+ "title": "Unpacking Midrash Perashat Hukat Episode 2 - What Have You Earned?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Death of Miriam and the Loss of Water",
+   "about": "Miriam dies in Kadesh, loss of water, Moshe and Aron"
+  },
+  {
+   "at": 100,
+   "title": "The Day of Death and the Day of Birth",
+   "about": "Sefer Kohelet, celebrating accomplishments, mourning Miriam"
+  },
+  {
+   "at": 145,
+   "title": "Parable of the King and the Prince",
+   "about": "Midrash parable, raising the prince, gifts stopping"
+  },
+  {
+   "at": 230,
+   "title": "Recognizing the Merit of Miriam",
+   "about": "Well stops, zekhut of Miriam, earning things on your own"
+  }
+ ],
+ "unsupported": [
+  "sent",
+  "illustrates",
+  "reflects"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the death of Miriam in Parashat Hukat and the Midrash explaining why the water stopped in the desert. He presents a parable of a king who sent gifts to a man raising a prince, which illustrates how the Jewish people realized the well came in the merit of Miriam. Rabbi Tobias then reflects on what a person has truly earned on their own compared to what is granted because of someone else.",
+ "subjects": [
+  "Parashat Hukat",
+  "Death of Miriam",
+  "Merit of Miriam",
+  "The well in the desert",
+  "Sefer Kohelet",
+  "Parable of the king and the prince"
+ ],
+ "questions": [
+  "Why did the Jewish people lose their water after Miriam died?",
+  "Why does Sefer Kohelet state that the day of death is better than the day of birth?",
+  "What parable does the Midrash tell about a king, a prince, and gifts of food?",
+  "What question should a person ask about what they have genuinely earned on their own?"
+ ],
+ "quality": "good",
+ "terms": "miriam day water child death earned gifts stopped given king midrash sending better died else house people person become born didnt food good guy ive jewish merit midbar recognized somebody thought whats zikhot accomplished achieved ask birth came celebrate coming continue dont fact famous genuinely getting home hope hopefully indeed life lives loves man meryem name nation nothing pasuk persons prince question raising resources shani significant sin theyve time today truly wasnt world writes able against ahead aleph allah amazing aron asks baal back beed beer believe bet bkadesh bnei bodei bring bringing brings buried case celebrated character chukat come compared complain continuously conversation desert dies discussed drinks duma earn echad end entire etzel everyone experience exterior father feet fifth finally first gathered gift granted great grew haadam haam haasharishon habayit hanim hashem haytaimahen head hence hes himself humbling idea imeno important incident juxtaposition kadesh keep kept kevan kid kinds knew kohelet kol learn lord loss major makes metha miracles misnomer miterev month moshe mourn mourned move multitasking need neighbor next nobody note oil olam ourselves outside owner paraa parable parasha parashat pasukim perekaf picks point productive put raise rather read realization realized reason reputation saying sefer send settled sha shebizchuta shechano shem shes someone speak stand stark started starve stuff sure tammuz tamot therefore thinking thinks tragic unpacking upon vachod vnistakha vyavo vyeshev watching yadu yesterday yisrael zechut",
+ "words": 986,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

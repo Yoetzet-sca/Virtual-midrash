@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:c2aaa348-8c65-4dfa-963d-4425c646333f",
+ "title": "Unpacking Midrash Perashat Balak Episode 1 - Tearing Others Down",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Opening of Parashat Balak",
+   "about": "Balak, Emori, and the Peshat"
+  },
+  {
+   "at": 52,
+   "title": "Midrash and the Pasuk in Tehillim",
+   "about": "Rasha, saddik, and Borei Olam"
+  },
+  {
+   "at": 111,
+   "title": "Tranquility in the Desert",
+   "about": "Anane HaKavod, man, and peace"
+  },
+  {
+   "at": 165,
+   "title": "Jealousy and Tearing Others Down",
+   "about": "Meaning, happiness, and envy"
+  },
+  {
+   "at": 217,
+   "title": "Roots of Anti-Semitism",
+   "about": "Torah, misvot, and anti-Semitism"
+  }
+ ],
+ "unsupported": [
+  "produce",
+  "emulation",
+  "applies",
+  "reaction"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the opening of Parashat Balak and explores a Midrash on what Balak saw when looking at the Jewish people. He discusses how seeing tranquility, meaning, and peace in others can produce jealousy instead of emulation. He also applies this idea to explain roots of anti-Semitism and the reaction to tear others down.",
+ "subjects": [
+  "Parashat Balak",
+  "Midrash on Vayar Balak",
+  "Peshat and Midrash",
+  "Sefer Tehillim",
+  "Anane HaKavod and the man",
+  "Jealousy and tearing others down",
+  "Roots of anti-Semitism",
+  "Finding peace and meaning through Torah"
+ ],
+ "questions": [
+  "How does the Midrash explain why Balak wanted to harm the Jewish people?",
+  "Which pasuk from Tehillim does the Midrash cite regarding Balak?",
+  "What did Balak see that caused jealousy towards the Jewish people?",
+  "How does Rabbi Tobias relate Balak's reaction to the roots of anti-Semitism?"
+ ],
+ "quality": "good",
+ "terms": "balak people jewish meaning certain midrash sees found peace tear wants instead life vayar doesnt find made person theyre torah try winning afraid anti begin borei coming day happening happiness happy harm hes jealousy kill king look moab olam parashah pasuk peaceful rasha saw semitism should speak step tehillim tranquility wars whats working 11th according add against amar anane answers around asa ashar asher asks attempt basic behest beings ben berachot biado bilam board breeds brews bring building cant case cause causes cepher cihilim conversation course curse curses defeated desert destroy different disrupt dont dwelling ela else emore emori emulating everyone exactly fact falling families famous financially fire getting given gives glance god grander great haem hakatuv hakavod haman hard hashem hope human idea inner interpretation ito jealous jive kol kota laham last leading leave lehem lha lives looking make makes making man may means meat might mizvot mori namely necessarily nervous new opens others otherwise outside pain panasha parasha parashat pasuken peshat pillar point preemptive pshat psyche ratza religion represented represents roots sadik seeing shavua shchitam simcha sipor slav somebody spiritual strategize strike surrounding talking tammuz today tov tranquil trying turned type tzaddik tzofer unpacking upsetting vakesh vlama wanted weeks won work yaazvenu yisrael yoreda",
+ "words": 820,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2402219511",
+ "title": "Yaaleh VeYavo & Kidush For a Sick Person on Yom Kipur",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ya'aleh VeYavo for Someone Eating on Yom Kippur",
+   "about": "Tur, Rosh, Shulhan Arukh, eating with permission"
+  },
+  {
+   "at": 104,
+   "title": "Disagreement of Taz and Magen Abraham",
+   "about": "Taz, Shibolei HaLeket, pikuah nefesh, concluding practice"
+  },
+  {
+   "at": 155,
+   "title": "Kiddush on Yom Kippur",
+   "about": "Magen Abraham, Shulhan Arukh HaRav, safek berakhot"
+  },
+  {
+   "at": 212,
+   "title": "When Yom Kippur Is on Shabbat",
+   "about": "Zachor et Yom HaShabbat, Gemara Berakhot, biblical command"
+  },
+  {
+   "at": 272,
+   "title": "Rabbi Akiva Eger and Kiddush Bemakom Seudah",
+   "about": "Rabbi Akiva Eger, Hatam Sofer, Mekaddesh HaShabbat in Tefilla"
+  },
+  {
+   "at": 392,
+   "title": "The View of the Or Sameah",
+   "about": "Rav Meir Simha of Dvinsk, Rambam, Shebitat Asor"
+  },
+  {
+   "at": 504,
+   "title": "Summary of Opinions",
+   "about": "Review of Ya'aleh VeYavo, Kiddush, and abstaining as Kiddush"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "eger"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether someone who must eat on Yom Kippur says Ya'aleh VeYavo after eating or makes Kiddush. He presents views from the Tur, the Rosh, the Shulhan Arukh, Taz, and Magen Abraham. He also addresses what to do when Yom Kippur is on Shabbat, citing Rabbi Akiva Eger and the Or Sameah.",
+ "subjects": [
+  "Ya'aleh VeYavo on Yom Kippur",
+  "Eating on Yom Kippur due to Pikuah Nefesh",
+  "Shulhan Arukh and the Tur",
+  "Taz and Magen Abraham",
+  "Kiddush on Yom Kippur",
+  "Yom Kippur on Shabbat",
+  "Rabbi Akiva Eger and Hatam Sofer",
+  "Or Sameah",
+  "The Rambam on Shebitat Asor"
+ ],
+ "questions": [
+  "Does a sick person who eats on Yom Kippur say Ya'aleh VeYavo?",
+  "Should someone who eats on Yom Kippur make Kiddush?",
+  "How does a person fulfill the biblical command of Kiddush when Yom Kippur is on Shabbat?",
+  "What does Rabbi Akiva Eger suggest intending during Tefilla on Yom Kippur that occurs on Shabbat?",
+  "How does the Or Sameah explain the connection between Shabbat and Yom Kippur?"
+ ],
+ "quality": "good",
+ "terms": "kiddush kippur shabbat yom day saying should youre eat kipur abraham circumstance eating individual mitzvah sick torah words writes aruch hes person regards thats therefore altogether everyone example halakha hashabbat healthy mention poskim rabbinic sameach simcha situation theres tur turn yaalev dealing fulfilling hamazon name nature new people place quite rabbi rosh shohan shouldnt shutdown siman taaseh theyre able abstaining agree akiva aleph argues beheter berachot bimakom bkat capable certain citing comes context cup different father follows food forbidden fulfill fulfillment gives hakippurim hakipurim harav hilchot hopefully kiddushah kiddushat magin makes meir mentioning min mindset nefesh never nonetheless omer opposite perspective proof question rameir rav room saif seudah shulchan site speaking standard tafresh taz true vyabo whos wouldnt yaaleh yaalevi yard yavo yavu year yod zachor absolute achil adonai adoni affliction ago agrees ain aki aleinu alive alternatively although always amazing amen among amongst amount approaches approaching arises asked asor assume ate avi avigdor avoid avon baruch beberkat beboneh becomes biblical big biyom book brachot brings bshabat call calls case chet choleh cholim cites command commemorated common concept consensus copied course davkaf davkov deals delicate denominator didi differently disagree discusses doesnt done dont dvinsk edgar effectively elah end entire even evidence experience explains extent extra fact far fascinating fasting festive fill finding following forth future garam gemara generally gods gorem great grounds haad hakohen halacha haleket hand handling harambam harosh hatam haveli havent haya hayom heed heter himself hint holiday holidays holiness humra hundredth idea ideal influences inherent ironic issue isur itself joseph kaavid kadesho kadisho katan kavana keep kemo kipurim kitush kohen kov kvan lahalakha lahazgir language law laws ledidan lemaseh less level likewise listen lmaaseh maaseh magan maggen magian make mandate mandates manifestation manifested manifests maran masech masechet may meal meaning means mekadesh mentioned might mikadish mind mitigating nafshotekhim necessary necessitated normal oftentimes oneg onik onset opinion page past perceivable performing perhaps persons pesach pesachim pesukim pikuach point pointed posek positive problem purposed questions quickly rabbeinu rabbis rak rather read realities reasoning remember repositioned repurposed resh result rightfully rishonim runs safek safik sanctity sarich screaming seder seems sets settle settled shabbatechen shabbaton shares shayom sheachal shear shehaliot shel shevitat shibolei shpikoch shut similar since sofei son speak specifically start states structure structured summarize tefillah thank thereafter though thread time times tishbetu tobim tov trickier truth tzedek ultimately unaccustomed understand unique upon use vain vatala veamen veeger veinitem veodam vrachal vyavo weekday weeks whether whose wine without word writers wrongfully wrote yaale yamim yavoh years yerushalayim yodhet yot zal",
+ "words": 1581,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

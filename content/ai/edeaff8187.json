@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3gafXIzahjveDkJ5GJWtgk",
+ "title": "Pirkey Avot Intro | Rabbi Ariel Mizrahi",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirke Avot and Halakha",
+   "about": "morality, midot, Shulhan Arukh"
+  },
+  {
+   "at": 140,
+   "title": "Being a Hasid and a Sadik",
+   "about": "law, hesed, doing extra"
+  },
+  {
+   "at": 324,
+   "title": "Why Charity Is Called Sedaka",
+   "about": "Or HaHayim, money, partner"
+  },
+  {
+   "at": 465,
+   "title": "Turnus Rufus and Rabbi Akiba",
+   "about": "charity, Olam Haba, merit"
+  },
+  {
+   "at": 562,
+   "title": "Studying Avot to Become a Hasid",
+   "about": "five chapters, forefathers, Gemara"
+  }
+ ],
+ "unsupported": [
+  "rather",
+  "represents"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi introduces Pirke Avot as a Masekhet focusing on midot, ethics, and becoming a better person rather than Halakha. He discusses how Shulhan Arukh represents the minimum for a Jew, while a Hasid does extra beyond the law. He also explains why charity is called Sedaka using teachings from the Or HaHayim and Rabbi Akiba.",
+ "subjects": [
+  "Pirke Avot",
+  "Shulhan Arukh as the minimum",
+  "The meaning of a Hasid and a Sadik",
+  "Doing Hesed beyond the law",
+  "Why charity is called Sedaka",
+  "Or HaHayim on giving money",
+  "Turnus Rufus and Rabbi Akiba",
+  "Meriting Olam Haba",
+  "Five chapters of Masekhet Avot",
+  "Learning from the Forefathers"
+ ],
+ "questions": [
+  "How does Pirke Avot relate to Halakha and Shulhan Arukh?",
+  "What is the meaning of a Sadik compared to a Hasid?",
+  "Why is charity called Sedaka instead of Hesed?",
+  "Why does Hashem give wealth through a person instead of directly to the poor?",
+  "Why does the Gemara advise someone who wants to be a Hasid to study Avot?"
+ ],
+ "quality": "good",
+ "terms": "should money give hasid guy thats youre avot hashem someone feel law laws tzaddik charity gave giving word doesnt dont extra good talks thank call called didnt hes owe person question stop strive amazing aruch average becoming book halakha jew learn matters partner reach shulchan shulhana study studying tzedek use able abraham anyone bad business chapters comes deal ever example find first given giver god great hasidut help hesed higher highway initiate interesting justice keep keeping kindness masechet masekhir means mishnayot myself nice pay people perspective pirkei prakavot rarely ruh sadaqah shabbat smile somebody split today tziddikah view whats wont abba abiding act active adin akov ala already american ani answer arufa ask avodh awareness away back bar based beautiful better beyond bezat blessings books breaking brilliant built bzat calling care ceiling chesed citizen climb conversation daka dark day definitely demand demanded dick dove employee end entirety ethics every fall feeling fighting five floor follows food forefathers forever forget form forth gemara grateful greatest hakvei halakhot halavai hapirachot hasada haseed hate hayim head hearted hearts heights hello helping honest hurt idea imagine indebted internalize jews karachav keeps kibberachot kill layah lessons letter life lifni lord love loves make makes masekh maseret masih massechet maximum meet merit meshurat mestilat midot minding mine minimum minyan mishna mishnah missionaries missionary morality morning motemas name necessarily need needed nun opposed ora ord paradigm penetrate pirke point poor possible practice prayer pre profits proudly rabbis rabotai raised reaches receiver remember rest road ruch rufus sararif satisfied saying seemingly seen set seymour shape shas shema shifts society sorry stopped stories straight striving sure teachings tell term till times together total tradiq truth try turnus tzadik tzadzik tzedakah tzidik ulam unlike used wants watch week welcome went weve whenever words world wouldnt wow write yaakov yakiva yasharim year yitzhak youll youve zekhut zokhe zokheh",
+ "words": 1456,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
