@@ -16,6 +16,7 @@ export type Prefs = {
   rate: number; // playback speed
   positions: Record<string, [number, number]>; // class id -> [seconds in, when saved] for classes not finished
   swiped: boolean; // has learned the swipe directions, so the hint can go away
+  coached?: boolean; // has seen (and closed) the first-time picture of how the feed moves
   // Quiet learning: small scores per topic and teacher, nudged by what people listen to, like and skip.
   learned: Record<string, number>;
   homeView?: 'feed' | 'list'; // Home as the swiping feed (the default) or as a list

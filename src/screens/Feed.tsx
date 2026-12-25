@@ -27,7 +27,6 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
   const filters = useFilters();
   const audioOnly = filters.format === 'audio';
   const others = activeCount(filters) - (audioOnly ? 1 : 0); // filters chosen in the list or in search, beyond Audio only
-  const resume = useMemo(() => continuing(data.classes, prefs)[0], [data.classes, prefs.positions]); // eslint-disable-line react-hooks/exhaustive-deps
   const [video, setVideo] = useState(''); // the class whose YouTube player is open
   const videoNow = useRef(''); videoNow.current = video;
   const [insta, setInsta] = useState(''); // the class whose Instagram player is open
@@ -237,6 +236,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
 
   return (
     <div className="feed" data-count={columns.reduce((n, col) => n + col.list.length, 0)}>
+      {!prefs.coached && columns.length > 0 && <Coach onDone={() => setPrefs({ coached: true })} />}
       <div className="feed-x" ref={scroller}>
         {columns.map((col, ci) => (
           <div className="feed-col" key={col.teacherId} data-col={ci}>
@@ -312,7 +312,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
                     {prefs.following.includes(c.teacherId) ? 'Following' : '+ Follow'}
                   </button>
                 </div>
-                {!prefs.swiped && <div className="card-hint">Swipe up for more from {t?.name.split(' ').slice(-1)[0]} · swipe sideways for another teacher · hold Follow to hide a teacher</div>}
+                {!prefs.swiped && <div className="card-hint">Swipe up for more from {t?.name.split(' ').slice(-1)[0]} · sideways for another teacher · hold Follow to hide a teacher</div>}
                 {mine && p.error && <div className="card-error" role="alert">{p.error}</div>}
               </div>
               {isInsta && <div className="insta-go"><button className="btn wide" onClick={tap}>{c.spotify ? 'Listen here' : 'Watch the video'}</button></div>}
@@ -392,9 +392,6 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
           {/* One tap each, for the car: only classes that simply play, and straight back into the last one. */}
           <button className={'chip' + (audioOnly ? ' on' : '')} aria-pressed={audioOnly} onClick={() => setFilters({ format: audioOnly ? 'all' : 'audio' })}><IWave size={16} />Audio only</button>
           {others > 0 && <button className="chip on" onClick={() => setFilters(audioOnly ? { ...NONE, format: 'audio' } : NONE)} aria-label={`${others} more ${others === 1 ? 'filter is' : 'filters are'} on. Remove.`}>{others} {others === 1 ? 'filter' : 'filters'}<IX size={14} /></button>}
-          {/* Shown only once you have swiped away from that class: while it is the card on screen (the feed opens on it), the
-              button would point at what is already in front of you. */}
-          {resume && resume.id !== active && <button className="chip" onClick={() => { p.play(resume); go('/class/' + encodeURIComponent(resume.id)); }} aria-label={'Continue ' + resume.title}><IPlay size={14} />Continue</button>}
           {topics.flatMap((t) => [
             <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => setTopic(t)}>{labelOf(t)}</button>,
             // While looking at only the teachers you follow, the way to change who that is sits right beside it.
@@ -477,6 +474,31 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
           </div>
         </div>
       )}
+    </div>
+  );
+}
+
+// The first time the feed is seen: how it moves, in one picture, over the first card. One tap (or the button) and it
+// is gone for good. A feed that goes two ways is the one thing here people cannot guess.
+function Coach({ onDone }: { onDone: () => void }) {
+  return (
+    <div className="coach" role="dialog" aria-label="How the feed works" onClick={onDone}>
+      <div className="coach-box" onClick={(e) => e.stopPropagation()}>
+        <h2>How the feed works</h2>
+        <div className="coach-row">
+          <span className="coach-pic up" aria-hidden="true"><i>↑</i><i>↓</i></span>
+          <p><b>Swipe up or down</b><span>More classes from the same teacher</span></p>
+        </div>
+        <div className="coach-row">
+          <span className="coach-pic side" aria-hidden="true"><i>←</i><i>→</i></span>
+          <p><b>Swipe left or right</b><span>Move to another teacher</span></p>
+        </div>
+        <div className="coach-row">
+          <span className="coach-pic tap" aria-hidden="true"><i>▶</i></span>
+          <p><b>Tap the picture</b><span>Play or pause the class</span></p>
+        </div>
+        <button className="btn wide" onClick={onDone} autoFocus>Got it</button>
+      </div>
     </div>
   );
 }

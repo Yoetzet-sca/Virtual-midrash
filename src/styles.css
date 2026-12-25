@@ -1066,3 +1066,26 @@ button.panel.live { border: 0; }
 .nav a { transition: color 0.08s; touch-action: manipulation; }
 /* While the next page is still being drawn, the old one dims a little, so it is clear the tap landed. */
 .shell.turning > .main { opacity: 0.55; transition: opacity 0.12s; }
+
+/* ---- First time on the feed: how it moves ---------------------------------------------------------------------------- */
+.coach { position: absolute; inset: 0; z-index: 40; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(4, 14, 26, 0.78); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); animation: coach-in 0.25s ease-out; }
+.coach-box { width: 100%; max-width: 360px; display: flex; flex-direction: column; gap: 16px; padding: 22px 20px 18px; border-radius: 22px; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5); }
+.coach-box h2 { font-family: var(--display); font-weight: 800; font-size: 22px; }
+.coach-row { display: flex; align-items: center; gap: 14px; }
+.coach-row p { display: flex; flex-direction: column; gap: 2px; }
+.coach-row p b { font-size: 16px; }
+.coach-row p span { font-size: 14px; color: var(--soft); }
+.coach-pic { flex: none; width: 58px; height: 58px; border-radius: 16px; background: var(--navy); display: flex; align-items: center; justify-content: center; gap: 2px; color: var(--orange); font-weight: 800; font-size: 22px; line-height: 1; }
+.coach-pic i { font-style: normal; }
+.coach-pic.up { flex-direction: column; gap: 0; }
+.coach-pic.up i:first-child { animation: coach-up 1.4s ease-in-out infinite; }
+.coach-pic.up i:last-child { animation: coach-down 1.4s ease-in-out infinite; }
+.coach-pic.side i:first-child { animation: coach-left 1.4s ease-in-out infinite; }
+.coach-pic.side i:last-child { animation: coach-right 1.4s ease-in-out infinite; }
+.coach-pic.tap i { font-size: 20px; }
+@keyframes coach-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes coach-up { 50% { transform: translateY(-4px); } }
+@keyframes coach-down { 50% { transform: translateY(4px); } }
+@keyframes coach-left { 50% { transform: translateX(-4px); } }
+@keyframes coach-right { 50% { transform: translateX(4px); } }
+@media (prefers-reduced-motion: reduce) { .coach, .coach-pic i { animation: none !important; } }
