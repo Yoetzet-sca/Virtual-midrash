@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2CUWDzoyTb80iH2ibmqwKl",
+ "title": "Rabbi Joseph Dana – Ba'al Keri and the Persian Bathrooms | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Zav Who Becomes a Ba'al Keri",
+   "about": "Mishna, Zav, Ba'al Keri, poletet shikhbat zera"
+  },
+  {
+   "at": 243,
+   "title": "Rabbi Yehuda on Double Impurity",
+   "about": "Tanna Kamma, Rabbi Yehuda, mikveh, Takanat Ezra"
+  },
+  {
+   "at": 386,
+   "title": "Ba'al Keri Who Later Becomes a Zav",
+   "about": "order of impurities, meshameshet, beraita"
+  },
+  {
+   "at": 1196,
+   "title": "Hakham Ovadia Yosef on Persian Bathrooms",
+   "about": "Persian bathrooms, waste, toilet, hole in the ground"
+  },
+  {
+   "at": 1311,
+   "title": "Washing Hands in Bathrooms Today",
+   "about": "washing hands, meal, plane, Ben Ish Hai"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "required",
+  "enactment",
+  "ruling"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explains a Mishna concerning a Zav who becomes a Ba'al Keri and whether dipping in a mikveh is required according to the Hakhamim and Rabbi Yehuda. He analyzes whether Ezra's enactment applies when a person has an underlying impurity or when one impurity happens before another. He then reviews a ruling of Hakham Ovadia Yosef regarding Persian bathrooms and whether a person may wash hands in bathrooms today.",
+ "subjects": [
+  "Zav shira'a keri",
+  "Poletet shikhbat zera",
+  "Takanat Ezra for Ba'al Keri",
+  "Rabbi Yehuda and Tanna Kamma",
+  "Dipping in the mikveh",
+  "Persian bathrooms",
+  "Hakham Ovadia Yosef",
+  "Ben Ish Hai",
+  "Washing hands for a meal"
+ ],
+ "questions": [
+  "Does a Zav who becomes a Ba'al Keri have to dip in a mikveh to learn Torah?",
+  "What did Rabbi Yehuda rule regarding someone with both a light impurity and a heavy impurity?",
+  "What is the difference between Persian bathrooms and toilets today?",
+  "Is one allowed to wash hands for bread inside a bathroom?",
+  "When did Hakham Ovadia Yosef allow washing hands inside a bathroom?"
+ ],
+ "quality": "good",
+ "terms": "theres zav youre hes thats impurity first dip baal bathroom became dont saying bathrooms mikveh case relations time even keri yehuda gemara correct rabbi wash dipping doesnt exempt guy smaller becomes cant didnt goes good pure question rabbis take allowed another cases double ground hands never scenario tell though torah type woman become bigger different guys hole mesh need persian point problem still sure therefore underlying beehudah day days fully hear impure kedi later mishnah morning obligation shes whole answer balcony balkhadi big care chatshipiti coming example finish finished hold hour learn line person proved rolls should sitting smell station three unless words zera according against allow analogous back bring changing clean come commenting every exactly exempts half immediately knows looking make man may minute nida nowhere opposite people pray room separate seven shema sickness situation small stays stricter tanakh tanakhama telling tumah understand water whats wife writes year aleph allah alright answers anyway away behind block bottom braita brings came cannot celebrate cleans compare concept cups decree drabanan eliminate everywhere ezra falls gets getting gimel hameshit haqarat holds hours ill isra kama khambhijjah kitchen kol learning leaving lenient level light lighter lingering listen logically love matter medicine megvah meshach meshameshet misham moment must near normal nowadays obligated order part party patur piddick place plane poter put questioning quotes ready real reasons regular relationship setting shekin shiraa short since sit spot stay straight sudyah talking tells theyre third tomorrow tray understanding used ways went wheres without yet yidane youd zab zahm abed able active adam add afterwards ago agree ahir akeri alayno almost alone already always amishnah amount amun amut analyze apotir applies apply approved around ash ask asks avadyah backyard bad bahoma balchandy balkan balkeri balkhiri bar barbecue barte baruch basement becoming bedroom bedside beehudahs beginning behu behuda benesh bet betak beudah bezav bibhuda bihudah bilahu black blood boy break breath brought bunch buudah call called candy carry change changes chavidat chayyuh chi cleaning clear close comes companies company compared considered contaboo cops cover created cucumbers cup cut dawood deen demii diaper diapers didah difference differences dirty done dressed edah either electric emitting enough ever face far feet finale fire fits flush flusher flushing focused focusing gain gezera give god gotta gozed gozer great greatest guimaras hadahan hadran hai hakam haki hakissir halakha halfway hamah hamesh hameshet happen happened happening hashanah hatam head heart hech helek hiding homed hotel hundred husbands idah idaho idea ideas ikhara improper inside issue ive jeffrey kabbalah kalba kara kashi kavav ken kerit kicked kicks kitty klover laashnah laazivah lady lav leads learns leaves lehi linear look luh made mahmir maho makom massechah mazouz mcbeth mcveigh meal meaningless means mechayev medin mehran mekbed mekoro mekvah mekveh meshat mikvahot mikve mind minutes misha miss momentarily moments mouth myself nabi naharon necessarily needed needs next nidah night nods nothing obvious old oozing opinion opportunity opposed outlaw page pages palta par paragraph pashoot pashut pata payments perakim philosophy pick poletet pops portrayed possibly poten prays prepared presses pressing pretty probably problematic process prove purify purity qamah quick raah read reason reb rebi relation release remember remnants reveal rice roe roll rosh ruach ruch sai saw scared school second seed seeing seen sees seh series sewer shaat shabbat sheen sheh shekhbat shikvat shira shiraata shisham shulhan sick side sides siman similar situations soft somebody sorry sound spoke spots start started story stream strict style supports swara system taganah takana takanah takanat takanatezala taking tal tashyamah terms teshuva test thank thinking thousand times today toilet told tomatoes topic true turned turns types umair urinate use uva vadya valkeri valuable venida vera vicaria vilahu volcano vraata waking wanted washing werent weve whatever whos womans working worried worry wouldnt yehudas yesterday yourself yudah zaf zahav zakay zaku zapped zerah ziva zob",
+ "words": 4119,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3m0lDmj6gYz93y9nrpkVYW",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 17 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hashem Melech and Eternal Kingship",
+   "about": "combining pesukim, eternal kingship of Hashem, past present and future"
+  },
+  {
+   "at": 54,
+   "title": "Kingship, Rosh Hashanah, and the Shofar",
+   "about": "renouncing outside influence, teshuva, coronating Hashem, shofar, Malkhuyot"
+  },
+  {
+   "at": 99,
+   "title": "Shredding Arrogance Before Teshuva",
+   "about": "human arrogance, realizing God commands us, God in charge"
+  },
+  {
+   "at": 149,
+   "title": "Recognizing Hashem in Shema and Misvot",
+   "about": "Shema Yisrael, God as one, Kabbalat Ol Misvot, commanded beings"
+  },
+  {
+   "at": 197,
+   "title": "Themes of the Selihot Season",
+   "about": "Aseret Yeme Teshuba, Selihot, Yom Kippur, Hashem Hu HaElohim"
+  }
+ ],
+ "unsupported": [
+  "line",
+  "combines",
+  "show",
+  "counters",
+  "person",
+  "takes",
+  "themes"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the line Hashem Melech, Hashem Malach, Hashem Yimloch, explaining how it combines different pesukim to show that God is king in the past, present, and future. He explains how coronating Hashem on Rosh Hashanah and in the Shema counters human arrogance and leads to teshuva. By recognizing that Hashem is in charge, a person takes on the yoke of the misvot during the Selihot season.",
+ "subjects": [
+  "Hashem Melech Hashem Malach",
+  "Kingship of Hashem",
+  "Pesukim in Tanakh",
+  "Rosh Hashanah and the Shofar",
+  "Berakha of Malkhuyot",
+  "Human arrogance",
+  "Teshuva and Yom Kippur",
+  "Shema Yisrael",
+  "Kabbalat Ol Misvot",
+  "Aseret Yeme Teshuba"
+ ],
+ "questions": [
+  "Why is Hashem Melech Hashem Malach not found as a single pasuk in Tanakh?",
+  "How does blowing the shofar on Rosh Hashanah coronate Hashem as king?",
+  "In what way does recognizing Hashem's kingship prepare a person for teshuva?",
+  "What is the relationship between the first and second paragraphs of the Shema?"
+ ],
+ "quality": "good",
+ "terms": "hashem king melech pasuk god hualukim always charge teshuvah thats accepting day human malach selichot shema throughout adonai anybody beings come first good hashanah hes holiday kabbalah kingship kippur mitzvot morning nothing ourselves prior rather rosh saying shofar therefore theres vaid wasnt acknowledge acknowledging add afterwards ages allah arrogance aser authority avdu away blast blow boim bracha burden combination comes commanded commands complete concepts condition confidence control conviction coronate coronating days different echad eetzul eloheinu essential essentially eternal every exclusion existence explain firm free future gain gods haan haaretz herald imei imloch influence instill interesting issa jemaim key kino kiriath kul land laolam laolem leads leolem limluch lord making malchuyot must myself notion obviously often olam order others paragraph past pasukah pesukim power preceded rabbis recognition recognizing renouncing rid season second selahot self should shred similar soul speak spoke statement succeeded supposed supreme surprise take talks tanakh time today true type ulma ulochim unique upon vaaid vain walk whatever whole words world yesterday yimloch yisrael yoke yom yomluch",
+ "words": 568,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

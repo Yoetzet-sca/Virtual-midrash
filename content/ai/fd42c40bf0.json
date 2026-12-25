@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:7mmhubryh",
+ "title": "VID-20261119-WA0000",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pele Yoes on Honoring Parents",
+   "about": "Pele Yoes, Kibud Ab Va'em, listening to parents"
+  },
+  {
+   "at": 49,
+   "title": "Parental Wisdom and Generational Gaps",
+   "about": "youth attitudes, technology, wisdom gained through age"
+  },
+  {
+   "at": 94,
+   "title": "Synagogue Honors vs. Kibud Ab Va'em",
+   "about": "opening the Hehal, Sandak at Berit Mila, voluntary misvot"
+  },
+  {
+   "at": 154,
+   "title": "The Weight of Misvat Aseh De'Orayta",
+   "about": "biblical commandment to honor parents, neglecting essential misvot"
+  }
+ ],
+ "unsupported": [
+  "pele",
+  "yoes",
+  "vaem",
+  "attitudes",
+  "children",
+  "feel",
+  "superior",
+  "modern",
+  "contrasts",
+  "enthusiasm",
+  "synagogue",
+  "hehal",
+  "serving",
+  "biblical",
+  "commandment",
+  "parental",
+  "gaps",
+  "weight",
+  "misvat",
+  "aseh"
+ ],
+ "claims": [
+  "Rabbi Bassoul reviews teachings from the Pele Yoes regarding Halakhot of Kibud Ab Va'em. (The name Rabbi Bassoul is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Bassoul reviews teachings from the Pele Yoes regarding Halakhot of Kibud Ab Va'em. He addresses generational attitudes where children may feel superior to parents because of technology and modern experience. He also contrasts the enthusiasm people have for synagogue honors like opening the Hehal or serving as a Sandak with fulfilling the biblical commandment to honor parents.",
+ "subjects": [
+  "Kibud Ab Va'em",
+  "Pele Yoes",
+  "Misvat Aseh De'Orayta",
+  "Petihat HaHehal",
+  "Sandak",
+  "Berit Mila",
+  "Wisdom of elderly parents"
+ ],
+ "questions": [
+  "What does the Pele Yoes teach about listening to parents' guidance?",
+  "Why might younger generations mistakenly view their parents as old-fashioned?",
+  "How does the commandment of Kibud Ab Va'em compare to synagogue honors like opening the Hehal or being a Sandak?"
+ ],
+ "quality": "poor",
+ "terms": "people parents torah good even left listen person smart take yisrael careful come dont echad honor law lomuzvade love mazda mezvah night open running tell words able according afraid ashreheim asim avdeleka aykhan baad babanim become bid bnai bota brit call calling continues day deorayta dhammas disrespect doesnt easy eda every everyone example experience fashioned father fortune fulfilling generation gets give glad god hadikhar hakehshirim hashem hashubah heard ignoring ill important jumping kavod ketog kibuda kids killed lakhot life looks lord lyokhehem make meaning meod mezvod mila misbod mizbah mizbo mizma moped neglecting old older orayta oraytah pay peace peleaeus rabbah rabbanan rabbi rav read remove respecting sandak secret shortcut should shouldnt show sickness since slide somebody southern still talking technology testified themselves therefore thinking time times tinun training translating understand understands upon using vahem vote wisdom wow wrong yourself yudhav",
+ "words": 486,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

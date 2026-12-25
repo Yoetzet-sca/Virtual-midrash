@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5lsq2r4JuWz7L4glSwBaCo",
+ "title": "Daily Mishna #85: Peah 4:9",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 3,
+   "title": "Acquiring Peah on Behalf of a Poor Person",
+   "about": "rich person, poor person, Peah, kinyan, migo"
+  },
+  {
+   "at": 104,
+   "title": "Saying Migo Once or Twice",
+   "about": "Hakhamim, ownerless property, poor person, migo"
+  },
+  {
+   "at": 199,
+   "title": "Produce Left by a Non-Jew",
+   "about": "non-Jew, Leket, Shikha, Peah, Me'asrot, field"
+  },
+  {
+   "at": 300,
+   "title": "Hefker and Calculating Me'asrot",
+   "about": "hefker, ownerless, Me'asrot, deduction, Jew buys field"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "additionally",
+  "obligation",
+  "calculating"
+ ],
+ "claims": [],
+ "summary": "This class explores Mishna Peah 4:9, analyzing whether a rich person may acquire Peah on behalf of a poor person. It explains the machloket concerning how many times one may say migo to make a kinyan. Additionally, the class discusses the obligation of Me'asrot when a Jew buys a field from a non-Jew who left Leket, Shikha, and Peah.",
+ "subjects": [
+  "Mishna Peah 4:9",
+  "Acquiring Peah for an ani",
+  "Saying migo for a kinyan",
+  "Making property hefker",
+  "Field of a non-Jew",
+  "Leket, Shikha, and Peah",
+  "Deduction for Me'asrot"
+ ],
+ "questions": [
+  "Can a rich person collect Peah from a field on behalf of a poor person?",
+  "How does migo work when an individual makes a kinyan for someone else?",
+  "Can a person make his property ownerless in order to become poor and take Peah?",
+  "Does a Jew who buys a field from a non-Jew have to give Me'asrot on Leket, Shikha, and Peah that were left?",
+  "When is produce left by a non-Jew considered hefker and exempt from Me'asrot?"
+ ],
+ "quality": "good",
+ "terms": "person poor peah jew field since leket acquire rich take himself non people therefore else give hes pea somebody allowed cant come giving migo shecha time behalf doesnt given hachamim hefkeer make making ownerless rows sheikha anybody buys ezzet first goy leave left means mishnah number owned part property shicha technically theres wasnt amount ani away chaya comes completed deducting eli enjoy entire kenyan nothing obligated owner rest situation thats though tithes town twice use wants whole account acquired already anyone anyway barn base become becomes beeli behind bought bundles calculations called cannot case collect collected complicated conform considered corner count debele deciding deduct deductible deduction deed different differently direct easier edith elaim esther even everythings ezeb fell fit goethe good haleket hamishnah harvest hashikha heshbon hifkir hundred individual ker kill kohen kukhavim later leaves leaving leke levi limit maaser maasir maasrot machloket machlokin mafkir mahalokin makloket math measrat measrot mentioned migos mind moment nahan new next numbers obviously ones originally oved owns patur pay peal picked produce question rather regular saying second sees sheikhah shel sorry stage stages stocks taken takes talk talking taxes terms theyre times top transaction understand usually various veamar vehapeaah vemeasrot vmeasrot went whoever word work works yisrael youre zechiyah",
+ "words": 1128,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

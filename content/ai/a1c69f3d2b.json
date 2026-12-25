@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1qauESiTNaGGgDxbxuKshV",
+ "title": "Daily Mishna #84: Peah 4:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Produce Donated to the Bet HaMikdash and Maasrot",
+   "about": "tithes, harvest season, previous Mishna"
+  },
+  {
+   "at": 51,
+   "title": "Donating and Redeeming Before Smoothing the Pile",
+   "about": "smoothing over the pile, gemar melakha, possession"
+  },
+  {
+   "at": 100,
+   "title": "Donating Produce After Smoothing the Pile",
+   "about": "gemar melakha in owner's possession, redeeming, maasrot"
+  },
+  {
+   "at": 145,
+   "title": "Produce Smoothed Over by the Gizbar",
+   "about": "Gizbar, Bet HaMikdash possession, redeeming produce"
+  }
+ ],
+ "unsupported": [
+  "affects",
+  "cases"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 4:8 regarding a person who donates produce to the Bet HaMikdash and redeems it, and how that affects giving maasrot. It discusses cases where fruits are donated and redeemed before smoothing over the pile, after smoothing over the pile, or smoothed over by the Gizbar while in the possession of the Bet HaMikdash.",
+ "subjects": [
+  "Mishna Peah 4:8",
+  "Maasrot",
+  "Donating produce to the Bet HaMikdash",
+  "Redeeming produce",
+  "Smoothing over the pile",
+  "Gemar melakha",
+  "The Gizbar"
+ ],
+ "questions": [
+  "What happens if a person donates produce to the Bet HaMikdash before smoothing over the pile and redeems it?",
+  "Is a person obligated in maasrot if he smooths over his pile of grain before donating it to the Bet HaMikdash?",
+  "Does an owner have to give maasrot if the Gizbar smoothed over the produce while it was in the Bet HaMikdash?"
+ ],
+ "quality": "good",
+ "terms": "person obligated hamikdash produce give maasrot mishnah possession terms beit hes owner pile point donated maasot original similar smoothed smoothing case donates example gemar gizbar hamaasrot leket leonat melacha miruach moment peturin redeemed redeems sheikha smooths uftaan attendee back bao bek beka bet big charge consecrated didnt discussed doesnt end even finishes fruits gave gemara giving gmar grains hakeri hamakdish hands happen happened harvest hayav hayaviin hayavin hayu hovatan items kicked last less maaser maasrat makdish matter means measrat measrot mechanics melaka melakha meshbau mikdash money next official opposite payah pea peah pedaan perotav plays podeh previous rather reached sanctified season shebishat shelo since still talk technically temple thats therefore time tithes ugmaran whoevers work yet",
+ "words": 490,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

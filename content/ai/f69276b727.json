@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2339135423",
+ "title": "Korah: Seeking Advice",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Midrash on techelet and mezuzah",
+   "about": "Korah, Moshe Rabbenu, talit shekula techelet, mezuzah"
+  },
+  {
+   "at": 104,
+   "title": "Rebellion against leadership",
+   "about": "Perashat Shelah, Behaalotekha, leaders failing"
+  },
+  {
+   "at": 150,
+   "title": "The role of sisit and mezuzah",
+   "about": "reminders, the Rambam, HaKadosh Baruch Hu"
+  },
+  {
+   "at": 259,
+   "title": "The mistake of the Maapilim",
+   "about": "spies, Abraham Abinu, acting without leadership"
+  },
+  {
+   "at": 362,
+   "title": "Checking ourselves through mentors",
+   "about": "wise elders, guidance, proper direction"
+  },
+  {
+   "at": 477,
+   "title": "Moshe turning to Hobab",
+   "about": "Pirkei Abot, guidance, Korah's failure"
+  }
+ ],
+ "unsupported": [
+  "presented",
+  "concerning",
+  "full",
+  "mistake"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the arguments presented by Korah and his assembly against Moshe Rabbenu, including the Midrash concerning a garment of techelet and a house full of Sifre Torah. He discusses the story of the Maapilim following the sin of the spies in Perashat Shelah to explain where Korah went wrong. He explains that a person must turn to elders and mentors for guidance rather than assuming one knows best.",
+ "subjects": [
+  "Korah and his rebellion",
+  "Midrash of the talit shekula techelet",
+  "Mezuzah on a house full of Sifre Torah",
+  "The Rambam on mezuzah",
+  "Failure of the spies in Perashat Shelah",
+  "The story of the Maapilim",
+  "Abraham Abinu",
+  "Moshe Rabbenu turning to Hobab",
+  "Pirkei Abot",
+  "Seeking guidance from mentors"
+ ],
+ "questions": [
+  "What did Korah ask Moshe Rabbenu regarding a garment made entirely of techelet?",
+  "Why did Korah and his followers believe that leadership was unnecessary?",
+  "What does the Rambam teach about the purpose of a mezuzah?",
+  "How does the story of the Maapilim explain where Korah was wrong?",
+  "Why does a person need to turn to wise elders and mentors for guidance?"
+ ],
+ "quality": "good",
+ "terms": "leadership korach parashat need thats moshe people turn abraham others direction dont failure midrash techelet baruch blue guidance ourselves supposed torah wrong against course hakadosh perfect proper youre aharon away call describes end garment mezuzah rabbeinu rebellion should strand theyre time wearing approach ask assembly best clothing even home humble instead last leaders lesson mentorship remind result taught telling try understand unfortunately weeks acting adonai answer anyone avinu capital check community corrupt entirely exactly fact failed feeling filled god knowing laughed lead leader life light likewise maapilim may means might morning must nation pasuk personal peshat question reality realize sentence shelach sissit spies story submit tehelit timing truly truth tzitzit understood unless yourself absolutely according added advance agenda ago alternative alternatively always ambitions amen appoint argument aseh asked asking assist assistance assuming attack avot balances ball battle beforehand beginning behaalot behaaloticha beings believe believes better beyond brand built cant certain checks chobab circumstance come coming commentary conduct continue convictions corners correct cry day describe description descriptions desires dethrone directions discussed dresses dropped echa effectively elders else enter entire episode equally eretz every experience external fail fall family famous following footsteps forceful foreseen forging forward found four gathers gives goals goes good haedah harambam hashem head heads help hierarchy history holy house human humbly hus hut ilotitzlah imagery independent inspire intention interpretations kedoshim kehala kenan knows kol korah kulam lano lecharav leinaim living look looks madonai maduat make matters mentor miriam mission model moment motto mount nasiwa needed olam onset opposed opposite otherwise parashah past person pirkei portrayed power precedes presence prey prompts proved punishment purpose push pushing put rashi rather read readers reeling regards relinquish reminder reminds repeating responded response role room sad scratch segment sense seven shabbat shechudah shekula shelah sifre sifrei silenced silly singular someone speak speaking stands strands strong successful summarize superiority talet talit teaches tell tells terms theres third throughout together told touches touching tragic transpiring tricky turned turning understanding understandings unit uptokha veamen vhayita vivid walk watching ways went weve white whole win wise without woke wont wrongful wrongfully yisrael",
+ "words": 1571,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

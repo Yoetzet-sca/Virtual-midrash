@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:64Htk1el0OAY3jfHT7WFzU",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 18 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Requests in Selichot and on Kippur",
+   "about": "shifting to requests, overlaps, and omitted prayers on Kippur"
+  },
+  {
+   "at": 65,
+   "title": "The Alef Bet Format of Elohenu ShebaShamayim",
+   "about": "alphabetical requests and multiple requests on letter Tav"
+  },
+  {
+   "at": 111,
+   "title": "Physical Decrees and Blessings in Exile",
+   "about": "removal of bad decrees, peace, food, and healing in galut"
+  },
+  {
+   "at": 160,
+   "title": "Redemption and the Spiritual Component",
+   "about": "Mashiach, returning to the land, teshuva, and spiritual repair"
+  },
+  {
+   "at": 260,
+   "title": "A Microcosm of Selichot Requests",
+   "about": "individual and national physical blessings, redemption, and closeness to Hashem"
+  }
+ ],
+ "unsupported": [
+  "alef",
+  "blessings"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the section of Selichot where the prayers shift to asking Hashem for various requests, beginning with Elohenu ShebaShamayim. He explains the Alef Bet format of this prayer and why some requests repeat or are cut out on Kippur. He breaks down the requests into physical daily life in exile, national redemption with Mashiach, and repairing the spiritual relationship with Hashem.",
+ "subjects": [
+  "Selichot requests",
+  "Elohenu ShebaShamayim",
+  "Alef Bet format in prayer",
+  "Kippur prayer cuts",
+  "Galut decrees and daily blessings",
+  "Mashiach and redemption",
+  "Teshuva and spiritual repair",
+  "Bet HaMikdash"
+ ],
+ "questions": [
+  "Why are certain Selichot requests omitted on Kippur?",
+  "How is the prayer Elohenu ShebaShamayim formatted?",
+  "What three categories of requests are made in Elohenu ShebaShamayim?",
+  "How does Elohenu ShebaShamayim represent both physical and spiritual requests?"
+ ],
+ "quality": "good",
+ "terms": "hashem asking requests different good positive spiritual bad exile letter level life answer component kippur microcosm nice people prayers relationship removal selichot silihot spirit thats aleph ask bet clean clearly come cut daily eloheinu ensure everybody first food format god happen individual interesting kabbalah machut major mashiach might negative overlap parts purify repair second sense shamaim shammai sins tav therefore theres theyre various year according acknowledge acts add allow amen answers appearing back basic bed begins belong break bring capable categories close compose confess confession corner correct countries damage day decree decrees defilut desire dev done encountered enough establishing eswa evil extension feel feels finish focusing fooling functioning galut generations gim gives giziru half hand happening healed heavy hes however idea illnesses israel jobs kashuv kim king kol land lifting look lord make mealeinu mekdash melech mercy mindset mode money morning national note nothing obviously oftentimes opposite order person petitioning physical practical praise pray prayer put rabbis rahamim redeem redemption religious renewal repeat request return rid rulers sel self series shabbat shalom sheba shift shows side silihat situation suffered sure tafilhot tell teshuva teshuvah therein third thou three tiffy time times together tumah types ulu umidot understanding unit upcoming vraot war ways weve whats within write yisrael yud zabit",
+ "words": 816,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
