@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:d93e6e95-f3a1-4c06-bf59-e362426c8527",
+ "title": "Unpacking Midrash Perashat Emor Episode 5 - The Greatest Lesson of All",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Incident of the Megadef",
+   "about": "Megadef, cursing Hashem, Moshe Rabbenu awaiting instructions"
+  },
+  {
+   "at": 95,
+   "title": "Four Cases and Dine Nefashot",
+   "about": "Midrash, monetary matters versus capital cases, slowing down"
+  },
+  {
+   "at": 142,
+   "title": "Not Being Embarrassed to Ask",
+   "about": "Moshe Rabbenu admitting lo shamati, lessons for community leaders"
+  },
+  {
+   "at": 198,
+   "title": "The True Mark of Leadership and Education",
+   "about": "Parents, teachers, integrity, saying I do not know"
+  }
+ ],
+ "unsupported": [
+  "incident",
+  "placed",
+  "offender",
+  "custody",
+  "contrasts",
+  "judges",
+  "approach",
+  "monetary",
+  "rulings",
+  "versus",
+  "capital",
+  "never",
+  "seek",
+  "guidance",
+  "underscores",
+  "modeled",
+  "education",
+  "humility",
+  "dine"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the incident of the Megadef at the conclusion of Parashat Emor, where Moshe Rabbenu placed the offender in custody because he did not know the law. He contrasts how judges approach monetary rulings versus capital cases and highlights the lesson that leaders should never feel embarrassed to seek guidance. The class underscores how Moshe Rabbenu modeled true leadership, parenting, and education through the humility to admit when he did not have an answer.",
+ "subjects": [
+  "Parashat Emor",
+  "The Megadef",
+  "Moshe Rabbenu",
+  "Shelomit Bat Dibri",
+  "Four cases brought before Moshe Rabbenu",
+  "Dine Nefashot and monetary cases",
+  "Admitting I do not know",
+  "Humility in leadership and education"
+ ],
+ "questions": [
+  "Why was the Megadef put in custody after cursing Hashem?",
+  "How does the Midrash contrast financial cases with capital cases?",
+  "What lesson did Moshe Rabbenu teach future leaders by admitting he did not know the law?",
+  "How can parents and educators apply the example set by Moshe Rabbenu when asked difficult questions?"
+ ],
+ "quality": "good",
+ "terms": "answer moshe dont case rabbeinu ask lord cases financial issues admit back cant day death decisions doesnt greatest hashem kid lesson need parent question speaks willing boss brought conversation courage cursed didnt educator ever feel find four god great hes hope jail leader make man midrash particular patient penalty people publicly rule should slow someone sometimes taught teacher teaching transparency true went wonderful 18th able accolades acted additionally ahead alacrity amar amongst amount answers batevi calculated called came camp check child consequence culminate curses dan days decision deen delivers diin dineen directly discuss discusses embarrassed emor employee encounter end especially even everyone excellent explore fact family fascinating fashot future gains give greater heads highlights ill inability information initial integrity itself iyar jewish law leaders learn life lived made making mark measured megadef megadeth middle mikadef mistakes mothers name necessary needed obviously osher otherwise outside parashah parashat particularly pasuk pause perhaps position positions proceed public punishment purview quickly rabbi ravam respect response shabbat shaharim shalom shalomit shamatiti shammati shayikshelahem shisrael situation somebody someones spot still story talks thats theres thought thoughtful threw throw times today tremendous tribe turn unpacking velo virtue vishol vulnerabilities weekend whenever wisdom wisest writes yitbayishu",
+ "words": 842,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

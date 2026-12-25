@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2386753860",
+ "title": "Ki Tavo: Potential",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Misva of Bikurim and Origins",
+   "about": "Bikurim, first fruits, seven species, Arami Oved Abi, servitude in Egypt"
+  },
+  {
+   "at": 57,
+   "title": "Focusing on Beginnings",
+   "about": "Origins versus peak moments, reshit, month of Elul"
+  },
+  {
+   "at": 104,
+   "title": "Latent Potential and Rosh Hashana",
+   "about": "Inherent potential, first grade, opportunity, nature of Rosh Hashana"
+  },
+  {
+   "at": 164,
+   "title": "Yom Teru'ah and the Primal Cry",
+   "about": "Yom Teru'ah, mother of Sisera, crying, seizing opportunity"
+  }
+ ],
+ "unsupported": [
+  "tabo",
+  "emphasizes",
+  "recalling",
+  "rather",
+  "peak",
+  "achievements",
+  "relates",
+  "spiritual",
+  "elul"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the misva of Bikurim in Parashat Ki Tabo, noting that the Torah emphasizes bringing the first fruits and recalling national origins rather than peak achievements. He relates this theme of beginnings to the spiritual mindset appropriate for the month of Elul and Rosh Hashana.",
+ "subjects": [
+  "Parashat Ki Tabo",
+  "Misva of Bikurim",
+  "Reshit",
+  "Seven species",
+  "Arami Oved Abi",
+  "Elul",
+  "Rosh Hashana",
+  "Yom Teru'ah",
+  "Mother of Sisera"
+ ],
+ "questions": [
+  "Why does the misva of Bikurim emphasize bringing the first fruit rather than the best fruit?",
+  "How does the Bikurim declaration connect agricultural produce to the origins of the nation?",
+  "How does the concept of reshit relate to the preparation for Rosh Hashana during Elul?",
+  "What connection do the Hakhamim find between Yom Teru'ah and primal crying?"
+ ],
+ "quality": "good",
+ "terms": "thats potential focus time moment rosh always dealing hashanah moments opportunity youre beginning best first greatest reshit torah words bikurim circumstance crying fruits latent point roshana year yet able bring bringing caught cry describing even inherent makom means mikdash parashat per produce servitude should sorts speaking talks teaching theres true whats world absolute according actions actualized advantage agriculturalist ahead almost appropriate arami arrives articulate articulated baba babies baby back beat begins boy cant care certain certainly chachamim children comes connections cries day days describes difficult doesnt dont ecstasy educational egypt envy exactly existence existential experience facet farmer feature feels find focuses forward fruit goes grade ground haadama hakamim hasnt havent hes individuals inspire interesting kapara keep kitavo leading lies live make making makum matters midst might minds mitzvah month mother nation origins ourselves ovedavi passage past pause period pinpointing piri positive prayer primal put quran rashi react read reality refers reflect request respect retrospective rishit seven sheets sisra situation solitude somber special species specific system take tarnished teachers tells theyre thinking thought times tiroah tiroiz truth underscores understand unique using velul whos word yom",
+ "words": 791,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

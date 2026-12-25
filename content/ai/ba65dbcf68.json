@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:760a2249-3dd8-4d89-b643-e144509e5467",
+ "title": "Vayesheb: Rav Alex Israel on Temptation and Sexuality",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 42,
+   "title": "Why Yosef Is Called Yosef HaSaddik",
+   "about": "Masekhet Yoma, Eshet Potiphar, and resisting temptation"
+  },
+  {
+   "at": 335,
+   "title": "Yehuda, Tamar, and Responsibility",
+   "about": "prostitution, erabon, and taking responsibility"
+  },
+  {
+   "at": 575,
+   "title": "Rabbi Jonathan Sacks on Power and Sexuality",
+   "about": "Berit, coercion, and trust"
+  },
+  {
+   "at": 855,
+   "title": "The Shalshalet and Hilkhot Yihud",
+   "about": "Vayimaen, wavering, and protective boundaries"
+  },
+  {
+   "at": 1105,
+   "title": "Communication and Conflict",
+   "about": "speaking peaceably, avoiding demonization, and dialogue"
+  }
+ ],
+ "unsupported": [
+  "reflects",
+  "urging"
+ ],
+ "claims": [],
+ "summary": "Rav Alex Israel discusses why Yosef is called Yosef HaSaddik for resisting the wife of Potiphar in Parashat Vayesheb. He examines the story of Yehuda and Tamar, Rabbi Jonathan Sacks on power and sexuality outside the Berit, and the protective boundary of Hilkhot Yihud. He also reflects on how the brothers' inability to speak peaceably led to violence, urging open communication during conflict.",
+ "subjects": [
+  "Parashat Vayesheb",
+  "Yosef HaSaddik",
+  "Eshet Potiphar",
+  "Masekhet Yoma",
+  "Yehuda and Tamar",
+  "Rabbi Jonathan Sacks",
+  "Hilkhot Yihud",
+  "The cantillation mark Shalshalet",
+  "Communication and conflict"
+ ],
+ "questions": [
+  "Why do Hazal call Yosef by the title Yosef HaSaddik?",
+  "How does the story of Yehuda and Tamar relate to taking responsibility?",
+  "What does Rabbi Jonathan Sacks observe about encounters between members of the Berit and the outside world?",
+  "How do Hilkhot Yihud and personal boundaries protect a person from temptation?",
+  "What lesson does the brothers' inability to speak peaceably offer for modern disagreements?"
+ ],
+ "quality": "good",
+ "terms": "yosef hes people dont story time doesnt person prostitute world even responsibility sometimes tamar thats trust house judaism might question rabbi sexual sexuality woman based day goes interesting intimate israel shes somebody take temptation able alex called environment great last powerful put sexually talk thank theres used covenant different encounters find look money never podcast point situation society still takes third trying week whats wing women word yehuda yehudah alone always appropriate becomes call cant care careful chazal come continue control deal example family famous first gemara give gives greatest happens hasnt important integrity ive men name news note place potiphar power prostitutes read relationships religious sacks sadiq sarah saw seems sefer sin son sure talking talks theyre three towards try weeks whole year abuse abused act action adultery against amazing another area attitude back barnard beautiful beit believe betrayal boundaries brother brothers business charge college comes communication compromise couldnt couple demonize detail either eravon every exactly felt given god happened hard haredim hate hates hearing high hilchot hitting hold home idea incredible interested isnt jewish joining keep knows leader learning left lesson license life lindenbaum line love marriage meet message mike model moment night old order ourselves parashah past pence please poor president public quite rav reach reflection regard relationship rob sachs saddam second secular sense shalshalet should sleep sound specifically stories strong student students succumb tanakh teach teaches telling temptations terms text themselves therefore times torah unfortunately use vayimaen via visit visiting wants whatever whos wider wonderful wont wrong yichud youve yudah ability abraham absolute abusive accusation achieving acknowledging adam advice affair affront agitating ago allow allows already america analyzing ancient angry anonymous anybody anyone apartment approach aravim arguments around ashkenazi ask asks attempt attractive author avraham azaken baatzilakha bad bayetzer bdolah become beginning begins ben benjamin bereshit best bible biblical biblically binyamin binyamins blanking book breach breshit bring brit broke built busy came camp cancellation cannot card career case cases cast centred chad changed charts check checks children client coercion coming commitment compared complicated conflict connects consent consider considered contemporary continuity conversation correct covenants covered covers critical cultures dafgrits dayen deeply degrees depth differently dignity dinah discard discuss discussion distant dominate dream dreams earns easy egypt eiravon element emma end ending enjoyed episode episodes epsteins eretz eshet esses except exception excuse executed experience experienced explain face fact faculty fake fascinating father fathers feeling fellow final five follow force forced fortunate four fractious freedom frequently fun general generally gets getting good government greenest groups guess halakha hamikdash happen happening harvey hasharon hatzadik hatzadiq hatzvi heard henry highlight hillel himself honored host household however ill image inappropriate indicates insecurity intimacy invested involved irritating jeffrey jews journey judah jump justifies kabbalah keeping keeps kept key khataa kill killing kol lack later laws lchavirah learn learns least legacy legal liberation lichtenstein lights lines listen listening literally living locked long looking looks lose lovely loyalty machloket make makes man manage masechet matan may means meant midrash midrashah minutes mishpat morning moshe movement movies music need next nobody non noted nothing notion number obah observation occupy odds ones open opinion opposed opposite originally orthodox outside owe padasha padashara pahar pahashah parasha parashat part particular particularly partner passage pay peaceably perpetuating persistent pharaoh philistines piece pleased pleasure poignantly political politicians potiphars pregnant pressure pretending principles privilege problematic protect quiet quote rabbis raped rate raymond reached reading real reform refused relate relating relation relations relevant religion remain remember representing resist resistance resists responsible restraint rich righteous rising rivka rorchel round route search secluded secret seduce self sends separation shahn shemot shouldnt show sign similar sing single situations slave sleeping societies somewhat soon sorts sounds speak speaks specific sphere spies stage stages stars start starting statement stop strongly studying subscribe suddenly symbol syrian taking talmud tarun tazemimani teaching teams teenager tells tempted theyd theyve though threat thrown titanic title todays tough toxic travesty treat trop trouble trusted truth turns tzaddik tzedek ultimate understand understood usually vayeshev violence virtue virtuous visitors vulnerable wavering ways wear weinsteins welcome weve widow wife willing window wisdom wish withstanding womens words work working workplace worried wouldnt written yahshua yamaen years yehudas yisrael yitzhara yoma yosefs young younger youre yourself yudan yudha yuma zevazeh אלָבִיִם דִבְתָם וַיָבִי רַאָה",
+ "words": 3404,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

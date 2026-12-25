@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:d8ee8e0f-b0c0-4b91-b7b0-f8eb98fab580",
+ "title": "Unpacking Midrash Perashat Beha’alotekha Episode 5 - I Know How You Feel",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Moshe Prays for Miriam",
+   "about": "Miriam stricken with leprosy and Moshe screaming in prayer"
+  },
+  {
+   "at": 48,
+   "title": "The Midrash and the Heavy Collar",
+   "about": "Midrash's question on why Moshe screamed and the collar comparison"
+  },
+  {
+   "at": 192,
+   "title": "Moshe at the Burning Bush",
+   "about": "Moshe having leprosy on his hand and relating to Miriam"
+  },
+  {
+   "at": 245,
+   "title": "Sympathy, Empathy, and Helping Others",
+   "about": "Helping someone through pain when you know how it feels"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "wore",
+  "upon",
+  "someone",
+  "illustrating"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a Midrash on Parashat Beha'alotekha asking why Moshe screamed when praying for his sister Miriam after she was stricken with leprosy. He shares the Midrash's comparison of a slave who wore a heavy collar and screamed upon seeing someone else wearing it. He explains how Moshe could relate to Miriam because his own hand was covered in leprosy at the burning bush, illustrating sympathy and empathy.",
+ "subjects": [
+  "Parashat Beha'alotekha",
+  "Miriam",
+  "Moshe Rabbenu",
+  "Prayer for the sick",
+  "Leprosy",
+  "The burning bush",
+  "Sympathy and empathy",
+  "Lashon Hara"
+ ],
+ "questions": [
+  "Why does the Midrash ask about Moshe screaming when he prayed for Miriam?",
+  "What comparison does the Midrash give of a man wearing a heavy collar?",
+  "How did Moshe's experience at the burning bush help him relate to Miriam?",
+  "What lesson does the Midrash teach about having empathy for people in pain?"
+ ],
+ "quality": "good",
+ "terms": "moshe collar feel screaming help imagine hashem man pain somebody dont midrash sometimes stricken exactly experienced hand heal heavy hope leprosy literally neck shoes understand wearing wonderful ahead amar around brother came comparison completely day draw else empathy god guide guy means narefan originally painful pasuk people person please rabbeinu scream screamed shabbat shes sick speaks sympathy taken tsar weekend yoke 17th ability adonai ailment ala alahem alls amalach amazing amount aniyodah ask asks atem aze barmenan baruchul beautiful behalf bet big bothered burning bush cant carrying certain compared concept conversation covered culminate davar days dealt difficult doesnt domeh ela empathetic empathizing end eskimidash even everyone experience explain fact famously farnan fashion feels felt first genuinely gimel greatness guys hanim happens hatzoveach helping highlighting hintuna humility hunatun imperative incumbent kachaya kadosh killing lamb lashonara later lemore lesson level lmah loha mashal mental mepnei miriam moments mosheel narefana never nice nifne olam opportunity parallel parashah parashat paro pedicure physical placed point pray prayers preys put rakh relate relief result ribono sarho saw saying screams seeing seta shakolar shal shall shalom shil shirt should show side signs simple sister sivan slave spoke started stress strong sympathetic sympathize sympathizing take teaches tefillah thats therefore theres though today tremendous tsavaro tzoveach understands unique unpacking vayidpallel vayitzahak week went weve whether white whos words worry writes yod youve yudim zhe זוכה ידיד כושדת לתוכה שאני שדת שהייתה",
+ "words": 981,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:06e7d6d0-724b-4c6c-8137-f60d057a03da",
+ "title": "Bereshit: Hosts on Tzelem Elokim",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to the Podcast",
+   "about": "hosts Raymond Ashkenazi, Emma Dayan, and Henry Esses"
+  },
+  {
+   "at": 61,
+   "title": "Man Created in the Divine Image",
+   "about": "Beresheet 1:26-27, Selem Elohim, and moral history"
+  },
+  {
+   "at": 157,
+   "title": "Rabbi Jonathan Sacks on the Moral Shift",
+   "about": "the word tov, ethics over power, and partnering with God"
+  },
+  {
+   "at": 303,
+   "title": "Uniqueness and Sheva Berakhot",
+   "about": "Rabbi Yuval Cherlow, Rabbi Yitz Greenberg, and Adam created alone"
+  },
+  {
+   "at": 463,
+   "title": "Natan Sharansky and Yirat Shamayim",
+   "about": "fear of not being worthy of the divine image in Soviet prison"
+  },
+  {
+   "at": 621,
+   "title": "The Rav on Dominion and Man as Creator",
+   "about": "The Lonely Man of Faith, dominion over earth, and cosmic man"
+  },
+  {
+   "at": 724,
+   "title": "Yehuda Amichai's Poem and Conclusion",
+   "about": "Tourists poem, recognizing human dignity, and everyday actions"
+  }
+ ],
+ "unsupported": [
+  "establishes",
+  "incorporates",
+  "insights"
+ ],
+ "claims": [],
+ "summary": "Raymond Ashkenazi, Emma Dayan, and Henry Esses discuss the concept of Selem Elohim in Parashat Beresheet. They examine how being created in the divine image establishes that every person is unique, worthy of dignity, and called to partner with God. The discussion incorporates insights from Rabbi Jonathan Sacks, Rabbi Joseph B. Soloveitchik (the Rav), Natan Sharansky, and a poem by Yehuda Amichai.",
+ "subjects": [
+  "Parashat Beresheet",
+  "Selem Elohim",
+  "Rabbi Jonathan Sacks",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Rashi",
+  "Natan Sharansky",
+  "Rabbi Yitz Greenberg",
+  "Rabbi Yuval Cherlow",
+  "Yehuda Amichai"
+ ],
+ "questions": [
+  "What does the Torah mean when it states that human beings were created in the image of God?",
+  "How did the ancient Near Eastern view of kings differ from the Torah's message of Selem Elohim?",
+  "How did Natan Sharansky understand the fear of God during his KGB interrogations?",
+  "In what way does Rabbi Joseph B. Soloveitchik describe man's likeness to God in The Lonely Man of Faith?",
+  "What lesson does Yehuda Amichai's poem offer regarding how to view everyday people?"
+ ],
+ "quality": "good",
+ "terms": "god idea created image man theres fear every should torah world earth elohim made people single bereshit different equal first self look means rabbi radical thats word creation creator day hes ideas love matter ourselves parashat point saying act adam brings certain change conversation divine dust evident excited fact great guide mankind mans part power raymond sharansky someone thinking treat true universe wants whos able afraid aleph alone around come declaration dual emma gods goes good hashems henry human inner interesting jefferson life likeness live make moral nothing person reading respect selim share talk telling thomas thought time unique week weeks whole worthy activity add akim alternative ancient another answer anyone appearing arch ashkenazi baskets behemah beings blessed blessing brought build building choice concept continue creates daring days difficult dignity emphasized entire even everybody everyone evil expression faith family fish focal forward freedom generation hand harsinai hashem head help history hopefully instead judaism kedmutainu kgb kim last lives lonely lord makes men mishnah moving must myself natan need never new next opened parasha partnership pasuk perek period podcast points problem rav read rest roman ruling salam salem second selem seventh shabbat shamayim side significantly six solveitchik soviet story submit take talks tell thank times took torahs tov transformative trying tukim ufchol welcome words yet youre abed ability absent absolute absolutely account acting actions advocating allah almighty already altar always amazing american amichai animals arent aretz arrest asheet asks assumption azam back bad barachot basic basis bearing became become behold believed besalmah beyond bidgat big birds blessings bnai bought bring broader bsalim btalmenu built called cares cashier cattle celebrated central changes charismatic cherished choose classmate commentary comments compare comparing compassion completely compromising conditional conduct connected connotation conquer conquest contact cool corners cosmic couple crazy creating creative creators creep creeping cultural culture dawn dayan death definitely della dependent designated develops dialectic difference direct dissident distinctive doesnt dominance dominion doubt earn egypt elkeem emphasize encounter end endowed endowment energy english episode esses eternity ethical everyday examples explanation explore expressed expresses extent facets fail faithfulness famous fashioned fearing female finished force forced forces form formed former formulation found four fruit future gathered given goal godly greatest greenberg group haaretz hashid havedachah hayam hears heart heavy honest host hours humanity humility ill imagine immigration important imprisoned incredible independence individual inform inhabit inside instructions interact interaction interactions interrogated interrogations invite involvement israel israeli itself jail jewish justice juxtaposes kept key kindness king kings laaseh land law least left light linda listened listening literal literally longer looking lose loves loving majesty making male marker meloquim members mesopotamia missing modern myth name narrative nawak needs nine noticed notion obligations occurred offer often ohim open opportunity oroch ostensibly others overarching overcome paradigm parashah pedeq phrase placed plato play please poem poet political positive preeminent primal principles profound psalms qim question quotes rashi rashid reach reality recently recite redemption refers relationship religion remes reminded reminds repeat required resistance responsibility revelation reverence revolve rights robin romes ronnie rosh rulers russell russia sachs saloveitchiks sanctity scary science sea season seeing seeks seems sense settlement seven shall shammai shape shaul sherlock sherlow sheva shift shortcomings show showing shrugged shurlo sides significant simple simply site sits situation situations sixth sky small someones speak speaker speakers spend spoken spot spring standing states stay stems stranger striving supreme surrender tables tafkid taftiit taking target taurus tells temples term terrorists text theologically till today together tons tourists trembles truths tsalem tsalmenu typology ultimate unalienable unexpected unless unpack uof using utterly uva valuable vayam vayibra vegetables verse version vezot vigich vyiridu walk wasnt wed went whats without work worlds worth writes writing wrote years yehudah yerat yeshiva yitz yourself yubel yval",
+ "words": 2834,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

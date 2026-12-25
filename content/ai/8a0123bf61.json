@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:35e36336-21ee-4260-9510-bb86d1259cd9",
+ "title": "Unpacking Midrash Perashat Beha’alotekha Episode 2 - Why Are You Leaving?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Conversation Between Moshe and Yitro",
+   "about": "Yitro declining to go with Moshe in Parashat Behaalotekha"
+  },
+  {
+   "at": 46,
+   "title": "The Question of the Midrash",
+   "about": "Midrash asking why Yitro wanted to go home"
+  },
+  {
+   "at": 95,
+   "title": "Money Deposited with Yitro",
+   "about": "Deposits from people of the city and trust"
+  },
+  {
+   "at": 169,
+   "title": "Being an Ish Ne'eman",
+   "about": "Keeping one's word and maintaining integrity"
+  },
+  {
+   "at": 287,
+   "title": "Maintaining Reputation",
+   "about": "Avoiding motzi shem ra and valuing one's name"
+  }
+ ],
+ "unsupported": [
+  "lead",
+  "damage",
+  "highlights",
+  "guarding"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Behaalotekha addressing why Yitro says he will go back to his homeland instead of going with Moshe. The Midrash explains that people deposited money with Yitro, and leaving would lead to slander and damage his reputation. Rabbi Tobias highlights two lessons from the Hakhamim about maintaining integrity as an ish ne'eman and guarding one's name.",
+ "subjects": [
+  "Parashat Behaalotekha",
+  "Moshe Rabbenu and Yitro",
+  "Midrash on Yitro going back to his land",
+  "Ish ne'eman",
+  "Trust and money deposits",
+  "Motzi shem ra and slander",
+  "Reputation and integrity",
+  "Entering Eretz Yisrael"
+ ],
+ "questions": [
+  "Why did Yitro decide to go back to his homeland according to the Midrash?",
+  "What did the people of his city deposit with Yitro?",
+  "What lessons do the Hakhamim teach about being an ish ne'eman?",
+  "Why was Yitro concerned about motzi shem ra and his reputation?"
+ ],
+ "quality": "good",
+ "terms": "midrash yitro people moshe theyre home opportunity back hell important reputation word conversation day money come dont give hold instead integrity maintain name order put true walk years able asks believe building cant chronological city comes coming creating discuss elav end even faith first gave happen hope inasmuch lesson lessons make man nothing parashat pasuk person possibly precedes question somebody sure tell tells thats therefore theres thinking today trusted trustworthy vayomer 14th ached achieve ahead along always amazing another answer asset backtrack based basic believed birthplace broken build cannot cause chachamim chachanim continue davar debate declines deposit desert different discussion done earlier easier echa either elech ensure enter eretz este everyone father follows forego foremost forward giving great greatest haalot hachameen happens hazar hes hidro homeland imperative incredible interpretation ish jewish join lama land law learned leartzo leave leaving life limit look means mind move need neeman nisan number obvious often pesukim places priest promised pshat rabbis read reads reason reciprocate reputations request response saw second secrets shemra should skys slander spent spread stole surrounding table take taking tanakh tarnish teaching telling terms text thought topic traz trust trying unpacking untruth untruths vigilant violate wanted weeks willing words writes yisrael yitros youre yutro",
+ "words": 959,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

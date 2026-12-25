@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:20qTrtxjpjsLljiiQftw12",
+ "title": "5:4- Which sin is worse",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ten Miracles in Egypt and at the Sea",
+   "about": "Mishna Chapter 5, ten plagues, ten miracles in Egypt, Divine Providence"
+  },
+  {
+   "at": 94,
+   "title": "The Question of the Meshekh Hokhmah",
+   "about": "Parashat Beshalah, Homa without vav, Samael, Abodah Zarah under duress"
+  },
+  {
+   "at": 281,
+   "title": "Man to God Versus Man to Man",
+   "about": "two categories of misvot, character versus spiritual, death penalty, Bet Din"
+  },
+  {
+   "at": 561,
+   "title": "David HaMelech and King Ahab",
+   "about": "Talmud Yerushalmi, righteous with slander, idolaters united in battle"
+  },
+  {
+   "at": 700,
+   "title": "Unity, the Shekhina, and Robbery",
+   "about": "Shekhina dwelling with community, generation of the Flood, Hamas and stealing"
+  },
+  {
+   "at": 796,
+   "title": "The Spies and the Four Groups at the Sea",
+   "about": "golden calf forgiven, spies punished for mahloket, four groups at Yam Suf"
+  },
+  {
+   "at": 936,
+   "title": "Sinat Hinam and Rebuilding the Bet HaMikdash",
+   "about": "first Bet HaMikdash exile, second Bet HaMikdash, Sinat Hinam, love and unity"
+  }
+ ],
+ "unsupported": [
+  "occurred",
+  "insight",
+  "loss",
+  "brings",
+  "harm",
+  "destruction",
+  "sinat"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains a Mishna teaching that ten miracles occurred in Egypt and ten at the sea, looking at an insight from the Meshekh Hokhmah on Parashat Beshalah. He discusses why sins between man and man cause the loss of the Shekhina while unity brings divine protection, comparing the generation of David HaMelech with the generation of Ahab. He shows how mahloket and hatred harm the Jewish people, examining the four groups at the sea and the destruction of the second Bet HaMikdash.",
+ "subjects": [
+  "Mishna Chapter 5",
+  "Ten miracles in Egypt and at the sea",
+  "Parashat Beshalah",
+  "Meshekh Hokhmah",
+  "Samael and the splitting of the sea",
+  "Misvot between man and God and man to man",
+  "David HaMelech and Ahab",
+  "Talmud Yerushalmi on slander and battle",
+  "The Shekhina and unity",
+  "Generation of the Flood and robbery",
+  "The sin of the spies and mahloket",
+  "Sinat Hinam and the second Bet HaMikdash"
+ ],
+ "questions": [
+  "Why did the angel complain about the miracles at the sea but not the miracles in Egypt?",
+  "Why did the generation of Ahab win battles while the generation of David HaMelech suffered casualties?",
+  "How do sins between man and God differ in punishment from sins between man and man?",
+  "Why was stealing the final cause of destruction for the generation of the Flood?",
+  "How does mahloket cause the Jewish people to lose the Shekhina?"
+ ],
+ "quality": "good",
+ "terms": "man miracles ten god sea thank egypt guy jewish people hashem back theres bad look punishment question shekhinah sins meshach mitzvot plagues together angel character david didnt divided idols obvious protected protection water worse amongst battle death even find generation jews kosher men mishnah need pay person shabbat shekinah stealing take written years yet youre avodah baruch chochmah chokmah destroyed done fighting follows gossip line love mind miracle money ones protecting sin steals thats theyre time torah touch true wall whats abu against amen anger annoyed asara beit bye calf call categories community counting crossed dazara developing doesnt dont duress egyptians evil explains first golden good hakadosh hamas hamikdash hate hes impurities interesting kings learn lose lost meant mem merit meshech midrash must next obviously penalty performed put rabbi read righteous samael second seems serious serve simple since slandering sorry speak spell spies spiritual spiritually split splitting spoke talking temple ultimately understand usually violating vulnerable wild without worst wrong yerushalmi zarah accept accusation achav act affect affected agree ahab ahav alayyam aliyah allah among angry apart areas arets around ashgaha avada avotenu avzarah battles beautifully become bediin behold bemisraim bible bishalah blood blow boom bottom break breaks broke business bzad calculating came camels cant cardinal case chapter chazal chinam chochma chokhmah chord comes complaining conditions contradiction corruption course court crazy davids deep defeat denied desert desperation died different din divine division dollars dome dwell dwells earlier eat eating elu enemies enemy entire equal eser esir etc etsy ever everyone example explained failed fascinating fell fight final fine firatit flood focus forefathers forgave forgiveness four fragmented frogs gave generations gets getting give greater group groups guys half hamelech hand happened hatred hayyam hear hema heviyah hey homa homosexuality however idea idolaters idolatry immorality importance important iron israel issue judging jump kadosh khdood kill killed kippur late later lead leads learning least leave left lesson lice listen lives made mahluket mahlukit makot malea master math may medin megillah melech mesemolam meshachokmah met miminamu mishraim mishrim misraim mizvot morally morning moves naasula needed nesim nevertheless nothing number objects opposite opposites oppression overseer passage pasuk patience patient paying pekahavot perfect performing pesach pirashah place plague pocket possible prashat pray precisely prescribe prescribed problem protect providence punishable rabbis rabotai rebuilding responded response rests robbery rose ruined seeing seemingly send served severe share sheikhina shouldnt shows shul shuvah slanderers state stellar still stood studying subtle suf sum supposed surrender synod talmud teaches tell terms terror teshuvah text thought three times todd tolerance tolerant tore tried twice tzaddikim unbelievable understood united unity using vav veevlu verses version victorious violate violates volition vowels vulnerability wander warning wasnt weeks whos win word world year yisrael yom",
+ "words": 2150,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

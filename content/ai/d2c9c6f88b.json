@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:23Kk8uFh0GwqWX6pEpU5Td",
+ "title": "5:9 - Tzedakah is not a favor",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirkei Avot 5:9 and the Ma'aser Cycle",
+   "about": "pestilence, Shemita cycle, Ma'aser Ani, Teruma, Ma'aser Sheni"
+  },
+  {
+   "at": 278,
+   "title": "The Pain of Rejection for the Poor",
+   "about": "expectations of the poor, Sukkot produce, Matanot LaEbyonim"
+  },
+  {
+   "at": 419,
+   "title": "Rav Zusha and Measure for Measure",
+   "about": "Rav Zusha of Anipoli, Maggid of Mezritch, judging collectors"
+  },
+  {
+   "at": 605,
+   "title": "A Lesson from the Rosh Kollel",
+   "about": "collector in Brooklyn, Rabbi Yehuda Eliyahu, giving unconditionally"
+  },
+  {
+   "at": 746,
+   "title": "Sedaka as Justice, Not a Favor",
+   "about": "Midrash Shemuel, stealing gifts, Sedaka meaning justice, returning money"
+  },
+  {
+   "at": 976,
+   "title": "How Hashem Rewards Sedaka",
+   "about": "obligation viewed as a gift, testing Hashem, the Vilna Gaon on Venatenu"
+  }
+ ],
+ "unsupported": [
+  "emphasizes",
+  "judges",
+  "dean",
+  "cites",
+  "show",
+  "debt",
+  "repayment",
+  "voluntary"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains the Mishna in Pirkei Avot regarding four times when pestilence increases due to people failing to give ma'aser and gifts to the poor. He emphasizes measure for measure in how Hashem judges, sharing stories of Rav Zusha of Anipoli and a kollel dean giving generously to collectors. He also cites Midrash Shemuel to show that Sedaka is an act of justice and debt repayment, yet Hashem rewards it as if it were a voluntary gift.",
+ "subjects": [
+  "Pirkei Avot 5:9",
+  "Ma'aser Ani and Shemita",
+  "Sukkot produce gifts",
+  "Midrash Shemuel",
+  "Rav Zusha of Anipoli",
+  "Maggid of Mezritch",
+  "Giving Sedaka to the undeserving",
+  "Sedaka as justice and debt",
+  "The Vilna Gaon on Venatenu"
+ ],
+ "questions": [
+  "Why does the Mishna connect pestilence to specific years of the Shemita cycle and after Sukkot?",
+  "Why should a person give to a poor collector who might be undeserving?",
+  "What lesson did Rav Zusha of Anipoli teach his benefactor about divine reward?",
+  "Why does Jewish law consider failing to give Sedaka to be stealing from the poor?",
+  "What insight does the Vilna Gaon offer regarding the word Venatenu?"
+ ],
+ "quality": "good",
+ "terms": "give year youre thats dont guy person money ani expecting gave maasir take years back hashem help sukkot gift mishnah nice poor rabbi thank theyre tzedakah deserve helping jerusalem look owe paper pestilence rob times didnt even every four giving megillah next saw sure taxes ten theres another come cycle extra feel god hes matanah particular people remember sadaqah should sometimes three time zusha always baruch called came collecting dollar door father fellow heres imagine instead kindness kolel lying pulls purim rav sedakah seven siddhaqah six stealing stole tell third though wedding aaniyim already answer area ask asking average backwards barbiayt berachah biggest birthday call calls charity chums comes coming continuing divide doesnt eat end exact feeling forwards fourth gemara gifts given heart helped ill incorrect increases justice keys last leave lev looked looks maasair magir mazal measure mesrach minutes mmm need ourselves pain pesach piece please pocket politely punished read rebbe sabbatical shamayim shani shemitah shul sign sitting someone steaks supposed table taking therefore told tremendous truth trying turned wait wealth whats yet access account achag advice afford aggravation ago agriculture allah allowed amongst analyze anayim anit aniyyim annapoli annex anticipating anyways arent asked attest avot away babachar bank banks bar barmanan base basement bashe bce beautiful became bed believe bends benefactor berakha better bibi bill borrowed bought bring bringing brings brooklyn calculate calculating calendar cant car care caused causes chapter chavruta close collect commentary consider contradiction course credit david day death decided decline declined deep definition denies denying depending depends details different dig din dollars done double dreams eighth else english enu ever everyone example expect explain explained explanation expose expression eyes failing fails fair famous felt field fifth file final finally fine first following forget friends gaom general generous genius gets getting gezel gives glass gods goes good goodness gotta government great guys haag hag hagadosh hakadosh haqadosh hard harvesting havent head heavens history holiday holier holy honest honey hopes hour hurt ignores income increase increased insurance internally key kids kimcha known kohen kolil kuala lail laminated lane later laughter learning leaves leaving left legally legitimate leket lesson lessons levites life line listen liyao looking maggid maggit magid magnifying mahasir make making manot marry mata matanot matter may means mechila medayik mezrich midah midak midakenege midakir midrash might mine minnan mishraq mitra morning mostai motaeh motsae mozae murray needs neger neglects never nine notice number obligated obligation opening opposite organization outside painful palindrome parasha passes pay payback peah phone pirkei pischa plate point policy praying previous produce proposed punishment punishments push put rabotai rahim ravzusha realize realizing reasons receive receiving rejected rejection remembering responsibilities returning revuzusha rewards righteousness rishon robbing rosh rules sadakatu sadakha saddek sadiq sadiqim safra salary saman scan second sedaka sees send sensitive seventh shalita shalitiyon shamahim share sharetzion shavit shechan shemalim shemuel sheviy sideways sing sits sixth sketch soon sorry specific spread start started steal story strikes studying support sustenance tapped tat tenu teruman test text thanks theme thinking thought tidakaa till tirecha tirumah tit took translation treat treats twenty types tzadakat tzaddikim tzilecha ultimately upstairs used using usually variety vei version views vilna vir vividly vna vnat waiter walks waste wealthy week weeks went werent whos wife willingly wonder word words working world worst worthy wow yehuda yonim yorim yourself youve zel zero ושנה שבכל שנה",
+ "words": 2605,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

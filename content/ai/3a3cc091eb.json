@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:140b1c9b-b7c7-47fa-9554-626ef3f3ebcd",
+ "title": "V'zot Haberakha: Rabbi Ricky Hidary on Learning from Our Mistakes",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 105,
+   "title": "Levi's Blessing and Shimon's Missing Name",
+   "about": "Levi, Yosef, word count of 52, teachers, missing Shimon"
+  },
+  {
+   "at": 245,
+   "title": "Yaakov's Words to Shimon and Levi",
+   "about": "Beresheet 49, Shechem, weapons, anger"
+  },
+  {
+   "at": 346,
+   "title": "Different Expressions of Zealotry",
+   "about": "calf sin, Baal Peor, Zimri, Pinehas"
+  },
+  {
+   "at": 489,
+   "title": "Census Numbers and Tribal Land",
+   "about": "census drop, Yehudah, loss of tribal identity"
+  },
+  {
+   "at": 643,
+   "title": "Fixing Mistakes and Stepping Up to Lead",
+   "about": "initiative, confidence, Rambam on teaching Torah"
+  },
+  {
+   "at": 781,
+   "title": "Physical Life in the World and Sukkot",
+   "about": "Sukkot, Yom Kippur, ascetics, living in society"
+  }
+ ],
+ "unsupported": [
+  "receives",
+  "long",
+  "mentioned",
+  "traces",
+  "calf",
+  "events",
+  "showing",
+  "step",
+  "forward",
+  "living",
+  "name",
+  "expressions",
+  "tribal",
+  "stepping",
+  "lead"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ricky Hidary examines why Levi receives a long blessing in Vezot Haberakhah while Shimon is not mentioned at all. He traces both tribes from Yaakov's words in Beresheet through the sin of the calf and the events at Baal Peor, showing how Levi channeled passion into leadership and Torah teaching. The discussion also addresses the Rambam's teaching that anyone can step forward like Levi and the Torah view on living within society.",
+ "subjects": [
+  "Parashat Vezot Haberakhah",
+  "Tribe of Levi",
+  "Tribe of Shimon",
+  "Story of Shechem",
+  "Baal Peor and Zimri",
+  "Pinehas",
+  "The Rambam on Levi",
+  "Sukkot and Physicality"
+ ],
+ "questions": [
+  "Why is the tribe of Shimon left out of Moshe's blessings in Vezot Haberakhah?",
+  "How did the tribe of Levi turn their passion into positive leadership after Beresheet?",
+  "What does the Rambam write about who can become like the tribe of Levi?",
+  "Why does Judaism reject living away from society in the desert like angels?"
+ ],
+ "quality": "good",
+ "terms": "shimon levi theyre people amazing thank thats year leaders tribe beautiful torah back end exactly theres yaakov blessing dont everybody good use whole zealotry bereshit blessings come else hashem part podcast positive rabbi tribes words youre ahead always around head honor last linda live moshe needs supposed time used appreciate best better cant coming day didnt dramatic gave greatest habarachah happened hear important israel levy made make might need opportunity passion religious saying shabbat teachers thinking trait trying week went whats wrong yaakovs yosef youve zimri able angels anyone assignment bad battle brothers care chag channel comes commits community deathbed defend done drop eat education embarrassing episode even excellent excited first fixed gets getting given gods happen hes hey hope job kill land learn learning lesson life listen livy looking microphone midianite missed mistakes nation negative next nobody nothing parasha past perpetrators pinchas pretty problem promoted read reason rest sameach serve shalom shechem should sister situation sometimes sons speaker spread stay take takes teach teacher uses using vezot aaron ability accepted accomplishment achim adds agree almost already alt amen analogy angry announce applies approach asked asking assembly avodazara away baal bare becomes began behavior behind believe benachah besides bet betamithash betta biggest bless bnai bring call called came census change changed chapter character chazakim chet cheta chief chose cities city closer clothing committed compare computer confidence conquer constantly constructive continue correct cosby council count counterbalanced couple course courts credit criticism crowd curse dad dangerous decision dedication demoted desert details deyoung disconnect drink dwindling editing efforts egel egypt embrace enemies enough entire equal eventually every everyone extra fact family far farasha feel figure find fix focus foes foreshadowing forevermore front full give giving goes great group groups guest guts guys haekel halon hamas hamittash happens happy hasha hashems havo heart hello help helped henry high hint holding home hopefully host hostages hosts humanity humans hundred idea identity idolatry incite included individual inherit initiative inspiration instead instructions interesting involved irrelevant itchy jacob jews joining judaism judges judgment judiciary keeps kelech kills kippur kohanim kozimri lawlessness laws leader leaqab least less leviim lifeline line list listeners listening liviyim loins longest look lose lsimcha lyisrael mcdash mecherotehem merit message middle military mind minimum mishpattecha missing mistake mitzvah moadim mostly move nafshi never nevi new nezot northern nowadays nowhere number opposed opposite ordinary others padasha pair parashah parashat pasha passive path peor permanently person physical physicality plague point portion post princess prisoner probably program public publishing punished quality quite rabbis rambam reaching referring relationship reminded reprimanded reprimands reputation ricky ringleader ringleaders rise robin ronnie round sackcloth sael safe save scared scene school schools season seems sefer separated seton setting shachem shall share shem shul shy significant simchat similar simon sin singled sits smallest smite society solid soon sounds speaking started starting stood stop strange strength strengthened sukkot sunday sustained taking talk tauratecha teaches tells tendency test thought throughout times together tools treated tree try tuned tuning turn uberuchim undo uphold varim veleviy vesodam violence vision vizotavirachah wait wanted wants warning weapons wear weighs welcome whatever whenever whos wipe wiped wishing within without women word world worship years yehudah yom yorou yourself yourselves zahchut",
+ "words": 2539,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

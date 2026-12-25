@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2394429051",
+ "title": "Standing or Sitting While Drinking the Kiddush Wine?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Standing or Sitting to Drink Kiddush",
+   "about": "differing community customs on Friday night"
+  },
+  {
+   "at": 115,
+   "title": "The Ben Ish Hai and the Arizal",
+   "about": "Rav Pe'alim, the Arizal's practice, and Kabbalistic sources"
+  },
+  {
+   "at": 195,
+   "title": "Gemara Gittin and the Rambam",
+   "about": "Talmudic warnings on standing, Hilkhot De'ot, and medical advice"
+  },
+  {
+   "at": 355,
+   "title": "Maintaining Family Tradition",
+   "about": "consistency in practice and not altering family customs"
+  },
+  {
+   "at": 415,
+   "title": "Havdala and Small Sips",
+   "about": "Mishna Berura on Havdala, Rabbi Shmuel Kamenetsky on taking a sip"
+  }
+ ],
+ "unsupported": [
+  "versus",
+  "guidance",
+  "ruling",
+  "principles",
+  "small",
+  "sips",
+  "maintaining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores the practice of standing versus sitting while drinking the wine after Friday night Kiddush. He examines the views of the Ben Ish Hai and the practice of the Arizal, comparing them to health guidance in Masekhet Gittin and the Rambam's ruling in Hilkhot De'ot. He also discusses how these principles relate to Havdala, family customs, and drinking small sips from the cup.",
+ "subjects": [
+  "Drinking Kiddush wine",
+  "Standing versus sitting",
+  "The Ben Ish Hai",
+  "Rav Pe'alim",
+  "The Arizal",
+  "Gemara Gittin 70a",
+  "The Rambam",
+  "Hilkhot De'ot",
+  "Mishna Berura",
+  "Rabbi Shmuel Kamenetsky",
+  "Drinking Havdala wine"
+ ],
+ "questions": [
+  "Should one stand or sit while drinking the wine after Kiddush on Friday night?",
+  "What was the practice of the Arizal regarding sitting or standing for Kiddush wine?",
+  "Why did the Rambam omit standing while drinking from his health advice in Hilkhot De'ot?",
+  "Does the Mishna Berura rule that one must sit when drinking Havdala wine?",
+  "Does the preference to sit while drinking apply to people taking only a small sip of Kiddush wine?"
+ ],
+ "quality": "good",
+ "terms": "kiddush should sitting sit standing drinking theres drink regards thats writes even havdalah time friday great words youre arizal book different eating gemara night people reason stand details dont first make mentioned practice rabbi rabbis reasoning saw saying whos wine always ben certain continue family father harambam health himself households interesting jewish mention person referring relations spanish specifically suggest three understood afterwards already amen attention baghdad basing behavior chaim clear compelled corner dalet doesnt eat everybody fact feels halacha halakha hes instruction issue kabbalistic leave leaves look masechet mentions might must others pay pealim peoples proper question rab read reality remember seated sefer several shmuel shouldnt sip suggestion table talking tell theyre thought understand vital whats works writings wrote yishhai 16th abraham according activities adonai afayin against ago align alternatively amount answered anyone anytime arizah around ashkenazic ashkenazim aside ask asked assuming attest attested aware bala baruch bayit began benish bereshit best bet bir boy brief byosef came cant careful carefully case catch century certainly chanan change changing children chilek circumstance class come compelling concept conduct consistent conspicuously conversation cossack course custom customs dafain danger day deficiency deot derek differences diminish duke dweck easier else end eretz everyone exactly example extension find finish foremost friends full general generations gitin gittin giving good grandfather grandparents growing gulp hai haim hakavanot hamdat hamudaleth hand hands happens heres hilchot home homes household however hug hundred ill implication inappropriateness instead intended intents itself kamenetzky kiblo kiss leaning leolam level life live lugma lying maaseh magin makes matei medical members memhe minority mishnah mode morizal moshe mystic mystical mysticism nakasha necessary need none noted nothing notice notion nuances onset opinion ourselves parashat parents past perceived perik personality pideen pointed poll posed practices prefer preferable problematic pun purposes quoting raise rasa rather rav real realities realized realizing recitation refers result second seeming sense sensitive sensitivity separate shana sheelotu shiniah shocked short show significant siman similar sometimes son speak specific stands stood strength strong students suggesting suggests surprised take taking talked talmud terms teshuvah teshuvot though towering tradition turn went weve whenever write yam years yelling yishai yisrael yosef yotet youll young yourself youve",
+ "words": 1592,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

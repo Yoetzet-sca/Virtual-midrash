@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2385008529",
+ "title": "Marrying Someone Whose Parent Has the Same Name as You",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A Chuppah Reflection and Rabbi Yehuda HeHasid",
+   "about": "wedding story, shared names, Savat Rabbi Yehuda HeHasid"
+  },
+  {
+   "at": 170,
+   "title": "The Noda BiYehuda on Double Names and Talmudic Law",
+   "about": "appended names, Noda BiYehuda, contradictions with the Gemara"
+  },
+  {
+   "at": 411,
+   "title": "Hakham Ovadia Yosef and Rabbi Hayim Palachi",
+   "about": "Rabbi Hayim Palachi, Shem Arieh, Maharsha family tradition"
+  },
+  {
+   "at": 570,
+   "title": "Rabbi Moshe Feinstein and Rationales for the Will",
+   "about": "Rabbi Moshe Feinstein sons-in-law, deceased person's shoes"
+  },
+  {
+   "at": 756,
+   "title": "Adding a Name and Rationales for the Restriction",
+   "about": "Hakham Ovadia Yosef, Hakham Yitzhak Yosef, Kibbud Ab Va'em, Ayin Hara"
+  },
+  {
+   "at": 953,
+   "title": "Sealing Windows and Practical Community Practice",
+   "about": "sealing windows, mekubal ruling, community custom on Savat Rabbi Yehuda HeHasid"
+  }
+ ],
+ "unsupported": [
+  "injunction",
+  "shares",
+  "experience",
+  "entry",
+  "binding",
+  "nature",
+  "outlines",
+  "prohibitions",
+  "reflection",
+  "restriction"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the injunction in Savat Rabbi Yehuda HeHasid against marrying someone whose parent shares your name, using a personal wedding experience as an entry point. He reviews how authorities such as the Noda BiYehuda, Hakham Ovadia Yosef, and Rabbi Moshe Feinstein analyze this ethical will and its binding nature. Finally, he outlines the community's practice regarding these cautions, including related prohibitions like sealing windows.",
+ "subjects": [
+  "Savat Rabbi Yehuda HeHasid",
+  "Noda BiYehuda",
+  "Hakham Ovadia Yosef",
+  "Rabbi Moshe Feinstein",
+  "Hakham Yitzhak Yosef",
+  "the Hida",
+  "Rabbi Hayim Palachi",
+  "Kibbud Ab Va'em",
+  "sealing windows"
+ ],
+ "questions": [
+  "May someone marry a person whose parent has the same name as them?",
+  "Who was Rabbi Yehuda HeHasid, and why are some of his directives controversial?",
+  "How did the Noda BiYehuda and Hakham Ovadia Yosef view the authority of Savat Rabbi Yehuda HeHasid?",
+  "What solutions are proposed if a bride or groom shares a name with a parent-in-law?",
+  "Does the community observe the prohibition in Savat Rabbi Yehuda HeHasid against sealing windows?"
+ ],
+ "quality": "good",
+ "terms": "name hasid rabbi moshe law father married mother thats writes savat should son theres dont family hes window someone woman wrote youre another appropriate fact feinstein following issue question reason referring talmud yosef against chacham even individual regards shouldnt sorts suggests adhere although certain community doesnt hayim huda laws make might never others palachi rebihuda several talk turn alternatively beudah book careful century circumstances context entirely gemara great heard least man mentioned names need rav sabaah seal siman statements time uphold whose add allowed assume away beit cant cites close danger didnt double ethical everyone find first fundamental groom hatan helik known may mentions night noda person pious potential practice questions rehuda respect result sabaat second sefer sense shoes significant specific statement steadfast students talking tenler uda vadya wearing wife windows world years 18th according address ago always apparently appended argument ashkenazic asked avyeh back backward best biudah briefly business ceiling certainly chelik clear daughter david deceased discovered disease eliyahu explain explaining explicit explicitly familiar fear felt followed foremost getting gimal gimau goes hacham hahassid happens home house important impromptu interesting introduced jolted kalah kibu knowledge last likewise maharsha makes makpid makpidin masechet matters members morning niece nobody passed penei people places pose post presence primary problem push quote rab rationale rbi recently rehudah sabaa sava savaah savaat seems sheilot shemuel sickness siniut somewhat split still suggest supposed tell told tragedies udah understanding upheld vayim wasnt wedding went whatever whos winning wouldnt yehavedat yehuda yehudah yevamot yitzhak 12th 13th abba abound absolute absolutely accepted acts adhering aezer affect affected afterwards aligned alive allegedly almost amen among answer anyone applicable apply appreciate approach arieh aruch ashkenazi associated assumed assumes attention attribute authority ayin ayintet ayn bahadeh based bayad bearing beautiful become beehudah befalling begin beginning believe better bichayim biyutah bless bring bringing broke brother called care caution cautious change changed children chuckle chupa chuppah circumstance citing claims clothing coincidence come communities confusion connected counter course crowd cutting dachnun daughters deachel debate demons depth descendant direct direction directly discussing due dust earlier easier ebena echelik effect effective effectively egyptian else energy enlightening entity every example existentially expecting explained explains extension ezer famous far fashion fashkin fathers fears feel fold follow follows forward found fruit fundamentally gaon gasp generally generation german gets given good hachem hahasid halacha halakha hamira hammakpid hara hasidah hasidim hatam hatchudin hayin hazim hear hezgellanda hida himself hole household however hupa husband ibn ideal ideally ignored illness imagine immediately infection infectious initial inquiring inside instead interested interestingly interpreted invariably issues itll itself jewish jews kabbalistic kala keen keep ketubot koflamid later leave leaves left legacy legal less lessons level lived living livracha looked looking luckily machmir made mahadura mainstreamed major masech maseche matter meaning means mekubal mentioning met mid minded mitzvah moment moments move mystical needs negate new nodaa nonetheless notwithstanding omer open opinion opposite orzarua ovadia papa paradigmatic parent parents pay per perhaps persona pesuka piety place point poske prague preached prefaced present preserved previously pride principle prompted prompts published punchline purposed questioner quotes rabbinic raised ramah reasoning reb rebihudah refer remembered removed responded rifaim rokeach run sabah sakana sakantami salt scrap sealed sealing secondly seconds seem seeming semag sephardic settles shabbat shavot shbot shedding shedim sheelotu shem shes shiduch shisco shulchan sister sisters situation situations skipping smile sources speaking spoke spread stand start stated stay stepmother stepson stipele stuck suggested suggesting suggestions surahah svaradim swami taught tbiut teach tears tells terms themselves theyll theyre thinks throughout tiniana tishubot tishvah together touching tree turned type tzavah tzavat unbearded unfortunately university unless upholding vada vadah vadyas valid vazra verified vkidushin weighing whatsoever widespread words worn worth write yabia yabiyah year yeshiva yet yisur yisura yoreh young zayin zayn zichrona zigrot",
+ "words": 3324,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

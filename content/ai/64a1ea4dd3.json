@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3NvakWYRape6y29jmHuUMr",
+ "title": "5:4- Ask Your Father",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirkei Avot Chapter 5 Mishnah 4",
+   "about": "miracles in Egypt, plagues, ten tests in the desert"
+  },
+  {
+   "at": 138,
+   "title": "Ancestors Were Not Naive",
+   "about": "lashon hara, constructive lessons, rationality and stubbornness"
+  },
+  {
+   "at": 277,
+   "title": "Rav Yaakov Kamenetsky and Respect",
+   "about": "Rav Yaakov Kamenetsky, Har Sinai, evolution, respect for parents"
+  },
+  {
+   "at": 511,
+   "title": "Standing for Elders and Stubborn Faith",
+   "about": "respect on the train, B68 bus, stubborn ancestors"
+  },
+  {
+   "at": 651,
+   "title": "Demanding Proof and Believing Our Parents",
+   "about": "testing Hashem, asking your father, accepting the Torah"
+  }
+ ],
+ "unsupported": [
+  "drawing",
+  "stresses"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi analyzes the Mishna in Pirkei Avot regarding the ten tests the Jewish people gave Hashem in the desert. He explains that our ancestors were not naive or gullible, but stubborn people who demanded proof before accepting the Torah. Drawing on a story of Rav Yaakov Kamenetsky, he stresses the value of respecting parents and accepting what was good enough for them.",
+ "subjects": [
+  "Pirkei Avot 5:4",
+  "Ten miracles and ten plagues",
+  "Ten tests in the desert",
+  "Lashon Hara and to'elet",
+  "Rav Yaakov Kamenetsky",
+  "Har Sinai and Matan Torah",
+  "Respect for parents and elders"
+ ],
+ "questions": [
+  "Why does the Mishna recount that the Jewish people tested Hashem ten times in the desert?",
+  "What story did Rav Yaakov Kamenetsky share with a professor on an airplane about respect for parents?",
+  "Why does Rabbi Mizrahi describe the ancestors of the Jewish people as stubborn rather than naive?"
+ ],
+ "quality": "good",
+ "terms": "hashem father ancestors torah come god guy kids people ten times youre dont old hes person professor tested thank believe better came faith jewish mishnah smart stubborn time today accepted bring every good kid never parents rabbi should stood taught teach werent whatever always avot comes dad desert didnt doesnt enough generation gossip man megillah minutes must naive next preaching prove remember show simple sinai smarter stand talking tell wasnt world accept alayyam anyone ask bigger brought carry chapter chose closer coming cynical day dayenu egypt egyptians elderly even ever everyone excuse experience feel find five following four gemara harsinai harvard history idea ill impressed keep last lesson life listen lived miracles nothing number offered pillow plagues primitive problem rabbis raise rationalist rav realize religion respect shes showed someone sometimes speak spoke standing story sure talk technology telling testing theyll tried wow yaakov young 80th able abotenu accepting against ago aharai aid aile akkadosh allowed amazed amen another around asala asara asked asking asul atat avort avotenu avoth b68s bad bamedbar baruch baruchu beautiful beeres behind bekoli bell benebrach blindly bnai bnei brach brainer brains brak called certain challenge challenged choose chutzpah coney constructive continues country couple course credentials curve dangerous deep deeper degrees demand demanded differentiate differently dikim disconcerting divine diving drink drinking dumber east eating either elder elohea email emunah entire eser especially etamakam europe evolution experienced fact favorite finally finding first flight followed follows forget gave goetzpa great group guess gullible haasinai haisi halakhah halakhav hands har hara harah hard hashkaha head hidush hmm holy home huala ilu imagine impressive intellectual intervention involved island israel jews join joking justified kamenetsky kavo kedosh kervano khira kiddushah knew knight knows kodashim kodesh kool kosher lack lamed lashon lek lessons lest live living look losing magical makot mankind mar masechet mashiach masraim masrin matan matriarch mayom medber meet middle mind mishan misraim miss mizvah model mom monkey monkeyness monkeys morning mother munah myself natanun necha new nisimna nisu notes obviously offer offering open oti pages paruch pass pazakubaru peamim per peratit perkeh peshuta picked pirkei plane pray pre privilege proof protected protecting purim rabotai random reality realized record recorder required respectful revered rohmenu role ropes rulah saw school sea seat send shabbat shnei shon showing sitting smaller staring started starting step stories studying suf supposed take taking techa tells thats theres theyre thinking thought throughout toilet told train tribe ultimately understand unfortunate university update upon using vabta vasala vayinasu velo version via viva vote wait wants whats wherever whoever without word worry worse wouldnt yaakovs yet yitro yom yourself zeke ziruah zukher",
+ "words": 1959,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

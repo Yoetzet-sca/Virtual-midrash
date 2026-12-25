@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2uxeUQeC3XSCQy3klwg0jI",
+ "title": "5:5- The Grind",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Miracles in the Bet HaMikdash",
+   "about": "ten daily miracles listed in the Mishna"
+  },
+  {
+   "at": 140,
+   "title": "Rav Chaim Volozhin on Fire and Rain",
+   "about": "homiletic meaning of fire and geshem"
+  },
+  {
+   "at": 324,
+   "title": "Hype and Daily Grind",
+   "about": "athletes, marriage, and personal discipline"
+  },
+  {
+   "at": 463,
+   "title": "Words on the Heart in Shema",
+   "about": "the phrase al levavekha"
+  },
+  {
+   "at": 560,
+   "title": "The Mountain Over the Nation",
+   "about": "Meshech Hochma, coercion, and Naaseh Venishma"
+  },
+  {
+   "at": 936,
+   "title": "Avraham Avinu and Yitzchak Avinu",
+   "about": "inspiration versus gevurah and din"
+  },
+  {
+   "at": 1125,
+   "title": "Placing Torah on the Heart",
+   "about": "praying when uninspired and waiting for the heart to open"
+  }
+ ],
+ "unsupported": [
+  "initial",
+  "held",
+  "despite",
+  "insights",
+  "nation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explores a teaching from Rav Chaim Volozhin on the miracle in the Bet HaMikdash where rain never extinguished the fire on the Mizbeah. He discusses how a person must maintain discipline and commitment when initial excitement fades, examining why Hashem held the mountain over the Jewish people despite them saying Naaseh Venishma. He also shares insights from the Meshech Hochma on placing the words of Shema on the heart until it opens.",
+ "subjects": [
+  "Ten miracles in the Bet HaMikdash",
+  "Rav Chaim Volozhin on fire and rain",
+  "Fire on the Mizbeah",
+  "Naaseh Venishma",
+  "Hashem lifting the mountain over the people",
+  "Meshech Hochma on Shema",
+  "Al levavekha",
+  "Avraham Avinu and Yitzchak Avinu",
+  "Hakham Ovadia Yosef",
+  "Discipline versus inspiration"
+ ],
+ "questions": [
+  "Why did rain never put out the fire on the Mizbeah in the Bet HaMikdash?",
+  "What is the lesson of Rav Chaim Volozhin regarding fire and gashmiyut?",
+  "Why did Hashem overturn the mountain over the people if they already said Naaseh Venishma?",
+  "Why does the Shema instruct words to be placed on the heart rather than in the heart?",
+  "What do Avraham Avinu and Yitzchak Avinu represent regarding serving Hashem?"
+ ],
+ "quality": "good",
+ "terms": "youre heart dont never inspired life thats always easy sometimes theres abraham day hashem should thank words happens years yeshiva inspiration means cant commitment god good happen people today wow come every exciting fire guy hearts learn mountain open person rabbi shall try anymore anyways even everyone feel feeling geshem important ish lord love put stay torah week whatever yitzchak already back beautiful big comes discipline engraved gotta gym imagine israel jewish jews later married may pumped serve shot show time wants whats wish accept accepted beginning bowl certain coming committed complaining days didnt din either fall heads inspire jew level look materialism meshach miracle mishnah mistake need obviously pesach player program rain ready realistic saying shes stage summer tests wait without able according ago allow anyone bar beat came chaim chaser cheshek chochmah coercion daf doesnt element ever excited extinguish fades father filled first foot game gashmiyut geburah gone head high hours hype ill jets jogging keep kicks kids kippur last laws literally live long longer lose loving make marry matter meat middle midrash miracles mood name needed next normal opened pasuk patrol pay persons physicality place pray rav realize represents sacrifice saw shem shema side sidur strength successful sudden sure television ten tov translate true wedding wife wind word work yesod yoshev abortion abrahams accident achamovadiyah actors adrasha advice aham alihim amazing asked asks assessment athletes avino avinu away aya balazhin band barrel beach beit bessara bible biggest bills blah bless blew body boring bow bread build building bula byam bye call called card care career celebrities chamb chapter cheshach chibuk child china chochem chuppah class closer cocktail complain complained correndo course create darkness decades deep defect degree describe dies difficult direction disciplined dissipates distance dolo done drash dribbling drop dry early eki eli ellie end english enough esh eshah everybodys everyones excitement extinguished fiance fill finish finished fins flies flowing fly flying forbid force forces forget friend fulfill fun gemara general generate gershik geshamim geshek gets gevorah giit gimel girl give goes grinding grinds guys haim hamer hamikdash hamikudosh hare harke harush hatorah health heard heels hes hey hit home homiletical honey hope host hypes ibn idea impossible indoors injured inside interesting ipila isham ishim jacket jam january jerusalem job jog kaddish kafa kashmiyot keeping kid klingadol kodesh kraft lady laughter learned learning levavecha lifted light lights listed living lodging loira looks loosely loves luck man marriage masechet mejidar mejnun membership met mezbiyah middah milestone mine miscarry mishna miss mizbeyach mizvot modani moments month months morning moshe mother motivating move mullet murray muscle must naseb naseh necessary needs new newness nice nonetheless novel nurse obvious offend olden omari omer omission opens packed page passion pekah performed physical pictures pile piled pillar pirashat please prayers praying presents probably proximity psyched pull purim purpose pushing querido question quickly rabba rabbis rabotai raise randomly read reason rehah relationship religion religious remained remember remind responsibility rest resting revolver robert robotic roll rooting rosh rufkaim run school scorpion secondly seminal send shanti share sheffiel shooting shoots shul sidhu sign single sleep smelling smoke snake sneakers somehow somethings song sorry source space speak spoiled stages stand state stayed stays step stop stories straight string strong student studying subscriptions success sunday super swooshed take takes talking team tears tefillot telling teresa test thay theyll theyre thinking three ties till times tired together tonight track trim trying twenty used uvadia vavecha veayyod velazhen velazhin veneshma vil vod vote vyem wake wanted wasnt water weeks weight whenever whispers whole whos winning winter within wood world worry writing wrong yaladashashvechechayyom year yisrael yom yomi yosef youve zat zero",
+ "words": 3204,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

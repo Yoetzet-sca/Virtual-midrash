@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:8f109e01-5c9b-4828-9a25-a7b492ca6ed2",
+ "title": "Unpacking Midrash Perashat Behar-Behukotai",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Misva of Shofar in Yobel",
+   "about": "Yobel Shofar Yom Kippur Behar"
+  },
+  {
+   "at": 58,
+   "title": "The Midrash on Veha'avarta Shofar",
+   "about": "Gemara Rosh Hashanah Rav Papa backwards pasul"
+  },
+  {
+   "at": 164,
+   "title": "Focusing on the Process and Doing It Right",
+   "about": "checking the box process product ram head"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "must",
+  "matters"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Behar regarding the misva to blow the Shofar on Yom Kippur of the Yobel year. He discusses the teaching from Masekhet Rosh Hashanah that a Shofar blown backwards or turned upside down is pasul, because it must be blown the way the ram had it on its head. Rabbi Tobias explains that in life it is not enough to check the box, because the process of doing things right matters just as much as what is produced.",
+ "subjects": [
+  "Parashat Behar-Behukotai",
+  "Blowing the Shofar in Yobel",
+  "Yom Kippur of Yobel",
+  "Veha'abarta Shofar",
+  "Masekhet Rosh Hashanah",
+  "Rav Papa",
+  "Blowing the Shofar backwards",
+  "The way the ram had it on its head",
+  "Process versus product"
+ ],
+ "questions": [
+  "Why does the Torah say 'veha’abarta shofar' instead of just saying to blow the Shofar?",
+  "Can a person fulfill their obligation if they turn a Shofar backwards or manipulate its sides?",
+  "How must a Shofar be positioned relative to how it was on the ram's head?",
+  "What lesson does the Midrash teach about focusing on the process instead of just checking the box?"
+ ],
+ "quality": "good",
+ "terms": "side shofar blow midrash sound upside air blowing day done process should thats turn wrong youre backwards box coming enough make manipulate pasuk 10th big bottom came cant check comes deal doesnt dont even everybody fullest head hope kippur learn less life line made month narrow passage produced product shafat somehow sometimes thank theres towards turned whats year yesterday yom yovel 22nd ahead amara animals available bchokotai behar blank blew blown bothered care cares checked ched come connote continue conversation counting creative culminating double ela embrace everyone extend flip focus fulfill gemara getting great habche hashanah heil highlighted holiday idea item iyar job ketinoah knows land literally magnificent masei mau meaning middash mitzvah obligation papa parasha pass pasul prescribed prescriptive problem quoting ram raphapha read reason recognized rosh sefer set seventh shafad shavuot sure talked talks teaching tema throughout tishri today translates try trying turning understand unpacking veabratah verbiage vhaavarta vhavartah vikra whenever wide widen word yovil",
+ "words": 753,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

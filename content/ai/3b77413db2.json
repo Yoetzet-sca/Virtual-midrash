@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:03de2d40-d901-48f7-a03c-c16b6aa8dd6b",
+ "title": "Haye Sarah: Rav Judah Dardik on Navigating Loss & Legacy",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 48,
+   "title": "Themes of Loss and Transition in the Parasha",
+   "about": "burial grief Avraham Yitzchak"
+  },
+  {
+   "at": 211,
+   "title": "Uniting Spiritual Ideals with Mundane Daily Life",
+   "about": "ideals mundane life prayer Bet Knesset"
+  },
+  {
+   "at": 384,
+   "title": "Experiential Goodness and Moral Goodness",
+   "about": "Rashi Baba Batra Iyun Tefillah"
+  },
+  {
+   "at": 560,
+   "title": "The Marital Relationship of Avraham and His Wife",
+   "about": "Adam Hava Rambam Abarbanel marriage"
+  },
+  {
+   "at": 710,
+   "title": "Evaluating Life by Effort Not Results",
+   "about": "zaken vesabea Rav Yosef Blau catharsis"
+  },
+  {
+   "at": 974,
+   "title": "Formal Mourning and Informal Mourning",
+   "about": "Abelut hesped burial plot grief"
+  },
+  {
+   "at": 1130,
+   "title": "The Role of Mehitza in the Bet Knesset",
+   "about": "Mehitza Ramban Bet Knesset loss"
+  }
+ ],
+ "unsupported": [
+  "confronts",
+  "balance",
+  "citing",
+  "distinguishing",
+  "observances",
+  "inner",
+  "grief",
+  "transition",
+  "evaluating",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Rav Judah Dardik examines the opening of the parasha, where Avraham confronts the loss and burial of his wife. He discusses the balance between personal effort and outcomes, citing Rabbi Joseph B. Soloveitchik (the Rav) on catharsis and prayer. The class also looks into Jewish mourning, distinguishing between formal observances and personal inner grief.",
+ "subjects": [
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Rashi",
+  "the Rambam (Maimonides)",
+  "Abarbanel",
+  "the Ramban (Nahmanides)",
+  "Masekhet Baba Batra",
+  "Laws of Abelut",
+  "Formal and informal mourning",
+  "Effort and outcome",
+  "Bet Knesset and Mehitza"
+ ],
+ "questions": [
+  "Why does the Torah first present an extended description of family grief with Avraham?",
+  "What is the difference between experiential goodness and moral goodness regarding a person's life?",
+  "Why should a person evaluate life through effort instead of end results?",
+  "How do formal mourning customs differ from informal personal grief?",
+  "What role does the Bet Knesset serve when an individual experiences the loss of a spouse?"
+ ],
+ "quality": "good",
+ "terms": "life thats loss people sarah abraham theyre dont good hes different real torah mourning relationship theres avraham formal part wife died first tfilah time years burial control experience great happens never person times youre best find god hard informal judaism lives love place should take try tzorot alone appreciate avram back baruch bury cant children couple couples daughter end episode even fact family figure important interesting knesset line may often parashat plot point prayer satisfied week yitzchak zorah able abrahams adam amazing ball beautiful beit chava crying days dealing death doesnt effort efforts emotional empty eulogy everybody excellent experientially feel getting gives hashem home idea insight iyun kol learn literally living lost makes making member misped morning mundane named necessarily parasha prelude raymond results saying seeing son spouse super sure talking tefillah thank thinking tremendous tried trying wonderful world according actual ago almost already always another anymore around aspects avrahams bakol bracha burying catharsis center certain chayis church close come committed course day deeply didnt die dies distracted elderly emma encounter enjoyable every exactly excited expected express eye feeling felt friend goes goodness half happen heard henry himself historical hit ideals jewish judge kadosh keep kinds kippur land lifetime lonely long look lose loved lucky major man marital marriage married meaning meaningful messages miserable missing morally must myself next nothing outcomes partner parts pointed points pony prayerful put question rav reality realized reshit rob sarahs seat separate separated shul smachot spiritual start still students talk telling terribly theory theyll thought together trick went whats whether work writings year zaken aba abimelech abram acquire acquired acquiring act acts add agree air aligned along ancestors answer anyone archetypes areas arise ashkenazi aside asked aspect assume attempt attempts ave avelut avilut avodin away baba babraham bakkol bako barbanel based basics batra begat begats beginning beirach believe beloved berach bereshit biggest blau bocheh bowl breshib brilliance bring bringing brishit buried business call candidate canvas care carries chay chayasara chayes chayisar cherries chesed chooses circle closing comfort commitment community completely connection connective consistently contradicts core couch crown dabraham daily dardik dayan deal deals dealt deep definitely designed difference difficult dining diplomacy directs disagreements discussing distinction doctors done downs earlier eden effectuate else enjoyed entire equally essay esses ever everyone everywhere example exceptional exist existential expecting experiential explained expression failed faith falls favorites fights floor focusing football forbid forward free funeral gadosh gan gathering gathers gave gemara gifts glimpse gloss grand granted grapple greatest grieve grieved grieving grow guaranteed guide haez hand hands happened happy hashems hayasara heart helps heres highs hits hold hope however hundred husband ideal ideas ill imahot immediate immerse impacts incident individual informally inheritance inside insightful invariably isnt israel issues ive jewishly job joined joining joys kaddish kedosh keturah kids knew lands last laws learning leaves left lengthy levels liked listening live lived longtime looking looks lut made main make mark means meant mechitsa mechitzah men meshkiach message midrashim mikol mine minute mission mitzvah mood moral name near negotiating nice nobodys none nose note number objectively obviously occur offer offering old ones opening opinion opposite outstanding overly pain painful paradigm parashah parashiyot parashiyots park paro passage passing past pasuk paying periods perspective picks places plane pleasure podcast possibility pour practical practicals prey proactively progenitors project pronunciation psukim quote raising rajuda rambam rambans rashi ravon reading reads realize reason rebbe rebe rebeam recently reconnected record reflection regular relational religious remind respects respond responsibility rest result revjuda roblau roles rosaloveitchik rosenblatt roussilevichik saveah school scores season second seen sense serene serve sex shabbat shalom sharing sheep shepherding shines shirt shoulders shouldnt show showing side simply simultaneously sit slam small socializing soloveitchiks somebody sometimes sounds spaces speaks spent starters step stood story success successes suddenly suffering syrian table tazriyab teachers teaching tear tell tension terms text theme themes theories thoughtful thoughts thread three today topic totally touchdowns tragic transformation tremendously trouble true tzarot ultimate ultimately undergo unfortunately unified unite unthinkable ups variety veabraham veadonai walked wanted war wasnt watching ways weeks weight welcome weve whole whos willing without wonderland wont word words worked works wow yameim yard yeshiva yet yisra yitzchaks yosef young yourself zayi",
+ "words": 3643,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

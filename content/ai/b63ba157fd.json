@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:5ecf7f35-746c-4bf8-a03b-54b038b4a322",
+ "title": "Ki Tetse: Avi Garson on Social Justice",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Misvot of Ki Tesse and Society",
+   "about": "count of misvot, sustainable society, returning lost items"
+  },
+  {
+   "at": 197,
+   "title": "Regulating the Human Condition",
+   "about": "gradual change, Yefat Toar, eved, organic growth"
+  },
+  {
+   "at": 535,
+   "title": "Community Leadership and Solutions",
+   "about": "Sanhedrin, community action, solving crises"
+  },
+  {
+   "at": 677,
+   "title": "Covenant and Responsibility versus Rights",
+   "about": "Torah social justice, covenant, dignity, obligations"
+  },
+  {
+   "at": 907,
+   "title": "The Runaway Eved and Onaat Debarim",
+   "about": "American Civil War, Lo Tonenu, verbal abuse"
+  },
+  {
+   "at": 1001,
+   "title": "Rabbi Aharon Lichtenstein on Extreme Cases",
+   "about": "runaway eved, duties to a wife, limit on makot"
+  },
+  {
+   "at": 1138,
+   "title": "Empathy and Human Decency",
+   "about": "dignity, sensitivity, core Jewish values"
+  }
+ ],
+ "unsupported": [
+  "emphasizes",
+  "entitlements",
+  "versus",
+  "runaway"
+ ],
+ "claims": [],
+ "summary": "Avi Garson discusses how Parashat Ki Tesse addresses social justice through its many misvot. He explains that modern activism emphasizes individual rights and entitlements, whereas the Torah focuses on covenant, personal responsibility, and human dignity. He also examines laws regarding an eved, warfare ethics, and an idea from Rabbi Aharon Lichtenstein about limits set by the Torah.",
+ "subjects": [
+  "Parashat Ki Tesse",
+  "Social justice and covenant",
+  "Yefat Toar and warfare ethics",
+  "Laws of the eved",
+  "Rabbi Aharon Lichtenstein",
+  "Onaat Debarim",
+  "Limits on makot",
+  "Community responsibility and Bet Din"
+ ],
+ "questions": [
+  "How does Torah social justice differ from modern political activism?",
+  "Why does the Torah regulate slavery and warfare rather than banning them immediately?",
+  "How does Rabbi Aharon Lichtenstein explain the Torah teaching general laws through extreme cases?",
+  "What role do covenant and personal responsibility play in building a Jewish society?"
+ ],
+ "quality": "good",
+ "terms": "torah thats justice people social weeks community theres society idea laws still certain today comes perashah time different dont eved every jewish need radical saying towards truth covenant even human issues mitzvot parasha part side slavery talking theyre treat within working always doesnt extreme feel give interesting law never principles relevant thank ultimately whether woman able against another back captive change communities core deal dignity discuss example hear isnt issue learning live look makes nation north obviously parashat question responsibility rooted should situation slaves solution someone sometimes supposed true understood vulnerable week without abuse accountability act activism allowed already argument better bottom boundaries building call cant circumstances circumstantial condition context create depending didnt difference disagree enough entire entitled enu eventually everybody everyone examples fact felt first god goes gone good hasnt history home ideas important individual israel jew joining language lashes leviathan living lost make matter may mentioned might modern moshe nature number parashah period philosophy picture point political powerful protect rabbeinu rabbis reform religious responsibilities rights saw sense shabbat shalom sharing shows sides solutions solve south speaking stands stood streets structure sustainable take talk talmud teach tell tells top understand understanding upon use values wants welcome weve whereas whole whos work world worth youre 21st account addressing afflict age agree ahead allows alright amazing america answer anti applies apply applying appreciate around ask asked attack avi away baby backing balance bathwater beaten beautiful becomes beddin bedin behar behavior behaviors believe ben bet biblical big bigger bnai books brother brothers build bull came capital careful cares carry case cases century challenged changes chooses christians civil class clear clearly closely clothing cohen coming common comply conjugal conservative considered contexts conversations correct country course crisis culture daughters day days dean decency deduce definitely degrade details devarim developing difficult disappear divine document duties earlier empathy enact ends enforce enforceable equivalent ereti escapes eternal ethics evid evidence evolution evolves exists extremely fairness far finish flexibility flourish food foot forbidden forced forfeit forms forums forward foundational foundations friends fruition garson gauche gets girl gives governor gradually grows growth guess haad happen happens happy harmony harsh held hello hes hope horrific host hot humanity hummus hump identity ideological ifa ill incrementally independent influence inherent inherit instantly institution insult interpretation interpretations inviting item items jews justly karasha kingdom last leadership leaving level lichtenstein limitations limits linda line listeners listening lord lothan major makot man manner marx mask materializes matters means members men mentor message met metaphor microaggressions midbar mind minute misenai mishpatim mitzvah money move myself naturally needed needs next noach note nowhere obligation obligations often onto optional oral order organically ourselves outside overnight overreach overturning owner pasha pattern paul pay pays peoples perashai perfection personal personally pertinent pishap place pleasure podcast pointed policies power powers prascha pressures previous problems process productive protecting prove punishment puts quite quo rabbi race reached real referred regimes regulate regulating relations relationship relationships relativism religion represents republic respect restraining restrictions return returning rich ronnie runs ruv sanhedrin seem seen selling seminar sensibilities sensitive set sexual shape share shiur shouldnt simple sinner situations slow slowly small societal sold source speaks specific specifically spoke standards starts status straightforward strike stuff sudden suffering sukim super sure sustain system taking talks teaches terrible tetzeth text theyll third though thought thoughts thrive throw tikva timeless toa told ton topics torahs touching toward traditional trash trauma tuning type typical tyranny tzalof underprivileged university upset used utopia verbally vision visionary vote wages wait war warfare watch ways wealthy weaponizing werent wife woke women words worse wouldnt wrap yefah yeshiva yet youd young younger yourself",
+ "words": 3158,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

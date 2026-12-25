@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:f1570a23-2446-4133-8359-2b3e6baa6faa",
+ "title": "Unpacking Midrash Behar-Behukotai Episode 3 - Too Late",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Charity and Strengthening the Impoverished",
+   "about": "Parashat Behar, Sefer Vayikra, charity, helping the needy"
+  },
+  {
+   "at": 47,
+   "title": "The Meaning of Vehehezakta Bo and the Parable",
+   "about": "Midrash, Vehehezakta bo, mashal of donkey load"
+  },
+  {
+   "at": 94,
+   "title": "Adjusting the Load Early",
+   "about": "preventing total fall, easing burden, early help"
+  },
+  {
+   "at": 139,
+   "title": "The Burden of Waiting for Collapse",
+   "about": "donkey collapsing, needing more people, crisis mode"
+  },
+  {
+   "at": 187,
+   "title": "Applying Early Intervention in Life and Institutions",
+   "about": "emergency mode, allocating resources, fixing problems early"
+  },
+  {
+   "at": 233,
+   "title": "Strengthening Before the Slip",
+   "about": "timely support, preventing disaster, concluding lesson"
+  }
+ ],
+ "unsupported": [
+  "commandment",
+  "burden",
+  "emphasizes",
+  "importance",
+  "offering",
+  "support",
+  "someone",
+  "reach",
+  "full",
+  "adjusting",
+  "applying",
+  "intervention"
+ ],
+ "claims": [],
+ "summary": "This class examines a Midrash on Parashat Behar regarding charity and helping people in need. It explains the commandment to strengthen an impoverished person using a parable of a donkey carrying a heavy burden. The discussion emphasizes the importance of offering support early rather than waiting for someone to reach full crisis mode.",
+ "subjects": [
+  "Parashat Behar",
+  "Parashat Behukotai",
+  "Sefer Vayikra",
+  "Midrash on supporting the impoverished",
+  "Vehehezakta bo",
+  "Charity and helping the needy",
+  "Ger veToshav",
+  "Shemita",
+  "Parable of the overburdened donkey",
+  "Early intervention versus crisis management"
+ ],
+ "questions": [
+  "What does the Torah mean by the command to strengthen someone who is slipping into poverty?",
+  "Why does the Midrash compare aiding someone in financial distress to adjusting the load on a donkey?",
+  "Why is it crucial to provide assistance before a person or institution collapses completely?",
+  "What practical life lesson does the Midrash teach about dealing with problems before they become emergencies?"
+ ],
+ "quality": "good",
+ "terms": "help should wait need person donkey dont load midrash strengthen take absolute back doesnt helping impoverished people start till time crisis day emergency fix give institution less mode becomes collapse completely early easier faster feet general ger hope itll lesson life mashal money pick point resources somebody whatever whether wrong youre 23rd absolutely afraid ahead alleviates alluding already amasoi amazing anticipated anybody approach asks aziza ball bechukotay becoming begin begins behar behind bimkomo call camel care carrying case chamor charity closing come concept context continue conversation convey dava die discussed donkeys doors double eases echad eight ending erhe everyone exactly fact far first five fixing fortunate gabay gava gift gives great guys hamasuin hamisha hamor hand happens highlights holding idea ill involved iyad laaretz lend loan maamidoh magibihin maha mahu may means nafal needed needs needy ochez odehu otoh pahar parable parasha parashah parashat parashyot pasuk pasukram perekathe pressure rather read redome relevant reshift sefer sheal shemitah shift six slip stages started starting still struggling tabo takes terminology theres today toshav tremendously trickle troubles trying umata unpacking vayikra vchaimach vehechezak vehehehezakta vehiyamuch vmasoi vtoshav waiting ways weeks weight within yadaimach",
+ "words": 749,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:f1872de1-469c-4644-937d-25f907a22492",
+ "title": "Unpacking Midrash Perashat Beha’alotekha episode 1 - The GO Team",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Traveling in Parashat Beha'alotekha",
+   "about": "cloud, fire, and journeys by the word of Hashem"
+  },
+  {
+   "at": 47,
+   "title": "Contradiction in the Pesukim",
+   "about": "Moshe, the Aron, and the word of Hashem"
+  },
+  {
+   "at": 147,
+   "title": "The Cloud Waits for Moshe",
+   "about": "the cloud rising and Moshe moving the camp forward"
+  },
+  {
+   "at": 200,
+   "title": "The King, the Butler, and Signals from Bore Olam",
+   "about": "king and butler comparison and recognizing signs in life"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "journeys",
+  "directed",
+  "comparison",
+  "involving",
+  "must",
+  "sent"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Beha'alotekha concerning how the Jewish people traveled and camped in the Midbar. The class discusses whether their journeys were directed by Hashem or by Moshe Rabbenu. Rabbi Tobias explores a Midrashic comparison involving a king and his butler to explain how people must recognize signals sent by Bore Olam.",
+ "subjects": [
+  "Parashat Beha'alotekha",
+  "Sefer Bemidbar",
+  "Moshe Rabbenu",
+  "Cloud and fire in the Midbar",
+  "Traveling and camping in the Midbar",
+  "The Aron",
+  "Partnership between Moshe and Hashem",
+  "Bore Olam"
+ ],
+ "questions": [
+  "Why does one pasuk say the people traveled by the word of Hashem while another shows Moshe directing the Aron?",
+  "How does the Midrash explain the movement of the cloud when it was time to travel?",
+  "What comparison does the Midrash make between a king and his butler?",
+  "What life lesson does Rabbi Tobias draw from the signals Bore Olam sends?"
+ ],
+ "quality": "good",
+ "terms": "time moshe midrash move pasuk stop adonai based forward god happen hashem word cloud traveled aaron camped come day hes itself jewish life olam people pick travel asks best borei camp case contradiction decisions different give inasmuch incumbent led make message parasha parashat partnership recognize rest sign signals therefore traveling upon yachanu yisau 13th action allows alpi answers arouse attention back beezat behaalot bhaalotikha bmidbar bore butler camping change compared context conversation correct course create discusses echa elsewhere everyone evshar fashion fire foresight gave general gimel great haketavim halalu hands hayim heach hope ill imply king kol last learned lesson lives lkayem look messages method midbar missed moving nap night ones parashah pasukim paying perek perhaps pesukim place portray push question rabbeinu read ready reconcile resting seeming seems sefer sending shavua should shouldnt sivan sometimes stay structure supposed symbolizing take tell tet third today tov true trying uktiv unpacking use vchi veal vealpi wait wake weeks writes yud",
+ "words": 740,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

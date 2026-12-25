@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3G183AdzkH3f9cDA2LhpIT",
+ "title": "5:9 - Exile",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirkei Avot 5:9: Sins That Cause Exile",
+   "about": "Punishment of exile, three cardinal sins, Shemitah"
+  },
+  {
+   "at": 93,
+   "title": "Preserving Life and the Three Cardinal Sins",
+   "about": "Vahay bahem, exceptions to saving a life, Spanish Inquisition"
+  },
+  {
+   "at": 370,
+   "title": "Mind, Soul, and Body in Cardinal Sins",
+   "about": "Dimensions of the human being affected by murder, idolatry, immorality"
+  },
+  {
+   "at": 480,
+   "title": "The Unique Holiness of Eretz Yisrael",
+   "about": "The Ramban on direct providence, Avot keeping misvot, Yaakov and Rahel"
+  },
+  {
+   "at": 605,
+   "title": "Neglect of Shemitah and 70 Years of Exile",
+   "about": "Passuk in Vayikra, seventy missed Shemitot, Gemara Shabbat 33"
+  },
+  {
+   "at": 698,
+   "title": "The Meaning of Shemitah and the Humbling of Exile",
+   "about": "Recognizing the land belongs to Hashem, humility versus pride"
+  }
+ ],
+ "unsupported": [
+  "pirkei",
+  "specific",
+  "severity",
+  "alongside",
+  "failure",
+  "sensitivity",
+  "holiness",
+  "neglect"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explores Mishna 5:9 in Pirkei Avot, examining the specific sins that cause the calamity of exile to come to the world. He details the severity of the three cardinal sins—idolatry, immorality, and murder—alongside the failure to observe Shemitah in Eretz Yisrael. He also explains the unique spiritual sensitivity of the Holy Land according to the Ramban and how exile humbles a person to recognize that the land belongs to Hashem.",
+ "subjects": [
+  "Pirkei Avot 5:9",
+  "The three cardinal sins",
+  "Shemitat HaAretz",
+  "Holiness of Eretz Yisrael",
+  "The Ramban on divine providence in Eretz Yisrael",
+  "Yaakov Avinu and Rahel",
+  "Seventy years of Babylonian exile",
+  "Gemara Shabbat 33",
+  "Rashi on Vayikra"
+ ],
+ "questions": [
+  "Which sins cause the Jewish people to be exiled according to Pirkei Avot?",
+  "Why does Eretz Yisrael expel sinners while other lands do not?",
+  "Why must a person give up their life rather than commit the three cardinal sins?",
+  "How does the neglect of Shemitah correspond to the seventy years of exile?",
+  "What spiritual lesson is conveyed by the commandment of Shemitah?"
+ ],
+ "quality": "good",
+ "terms": "land person thank world exile shemitah sins three hashem life man people punishment dont house jewish observe adultery allowed god idolatry live youre hashems home israel jews murder thats torah worst bahim cant care commit die even exiled rest should sin years able big break explains galut gods gym help immorality kicked lands mind persons shabbat theres today vhay wake wasnt went woman yisrael zara amen aritz attention best body cardinal certain come comes commandments day destruction different doesnt done easy eating egyptians fail fails find first hashverosh head holy humbling idea immediate inquisition inside kill knew lane lesson level love made mans mishnah morning need pay place prince property punishments recognize saying sensitive seven shes sometimes soul sure takes temple therefore theyre times type unique whatever willing abde ability aboda abuda abudah accept acceptance accepted according act adopt affects afflict ahead alien allergy allow allows although always angel another anshemita apathetically appropriate arim arit attendance attendants avinu avot away baala bealhashmatata became beezat believe belongs bless block boss boundary bring brings calamities call called calls candles castle categories caused chapter child christianity circumstances commanded commitment committing constantly contact contaminates continues conversals conversos convert course created crime custom damim dead decide descendants deserve deserves desires died dimensions directly discussing disobey divine domination eat egomania emissary energize entered equating eret eretz erit esther evils exactly except exceptions expel experience extra eyes failed faith faiths feel filled final fkohi follow food foods force forced forcing forget friday fyi gazing gilo gilom good guest guimara haaretz hashgaha hear heart helps hes hidush hidushay history holdings homiletically however human humiliating hundreds hurt ideas ill important inherently inherit intellectual interesting internalize involved jew joy kedushah keep kept kili kippur kola kosher landowner learn least leave lens light limb line link lives longer maintenance make married marry masechit math means meant mine mitvot mitzvot mizvot moment monday moorings morality must nation nations necessarily night nine non nose nothing number obligated opinion opinions order originally outside outwardly oversee page parenthetically part passion pasuk pays pekah personal physical places possessions possible power presence preserve productive prowess pyramid question rahel rais ramban rashi reach reboot religions relinquish remember remove represents rests result rooted roots sabbatical sanctity saqbetoteha save saw secure semitah sends sentence sentences serious seventh severe shall shamita shemitahs shemitat shemitots shouldnt shul sisters slaves sobering someone speak special spiritual stability stake start started stay still stranger studying stumbling suffers supervision supposed symptomatic take taken temporarily though till tirzeha tolerate top transforms treat tries types ulam undecided undermine unfortunately usually vahay vaikra vayikra veal veotsem violate vod wakes wandering wants welcome weve whats wherever whole wichu wise without witness wonder work yaakov yadi yara yet yod",
+ "words": 1801,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

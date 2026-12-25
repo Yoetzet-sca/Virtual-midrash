@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2381640855",
+ "title": "Shofetim: Identity",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A Daily Class and Personal Identity",
+   "about": "meeting someone at a wedding who is inspired by a daily class"
+  },
+  {
+   "at": 128,
+   "title": "Teaching Children at the Start of Speech",
+   "about": "instructing a child with Shema Yisrael and Torah Sivalanu Moshe"
+  },
+  {
+   "at": 245,
+   "title": "The Two Sifrei Torah of the King",
+   "about": "Rashi, Targum Onkelos, and the Gemara in Masekhet Sanhedrin"
+  },
+  {
+   "at": 410,
+   "title": "Sefarim in the Office as Reminders",
+   "about": "keeping sefarim near a desk to remember values and curb anger"
+  }
+ ],
+ "unsupported": [
+  "provides",
+  "upon",
+  "guides",
+  "sefarim"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines how Torah study provides personal identity through the story of a man inspired by a daily morning class he cannot explain in detail. He looks at instructions for teaching a child Shema Yisrael upon learning to speak, as well as Rashi on the king having two Sifrei Torah in Parashat Shofetim. He explains that holding close to Torah guides a person in values and fear of God even without remembering every detail.",
+ "subjects": [
+  "Parashat Shofetim",
+  "Two Sifrei Torah of the king",
+  "Rashi on Mishneh HaTorah",
+  "Targum Onkelos",
+  "Masekhet Sanhedrin",
+  "Talmud Torah as an identity marker",
+  "Teaching a child Shema Yisrael",
+  "Sefarim in an office"
+ ],
+ "questions": [
+  "Why does the Gemara instruct parents to teach a child pesukim as soon as the child begins to speak?",
+  "Why was the king required to have two Sifrei Torah according to the Gemara in Masekhet Sanhedrin?",
+  "How can attending a daily Torah class impact someone who cannot remember the details of the lesson?",
+  "What purpose do sefarim have when placed in an office if a person is not reading them constantly?"
+ ],
+ "quality": "good",
+ "terms": "torah sefer class even dont lessons understand king moment second teach time whats words identity means mind should theyre books cant certain day hes instruct life office times values youre age another around assume beyond every explicit first hope inside learning lesson live look mishneh never perhaps put rashi read remember speak studying sure talmud thats treasury worth basic bet book changed consistently couldnt daily days describes designers different dimension explain explanations fact fear feel gemara give giving god hachamim hell himself hold ill imagine initially inspired isnt learn left levanecha long lose mentions message messages mission nonetheless open parasha pasuk rationally remind result saying sentences simple single someone stage start study tell telling thankfully told topic turn understood unless vshinantam walking war yodea ability able absolute accomplish according act active ages ago air alternatively always anger angry answer anyway approached appropriate articulately asked away back backward basis bearer beautiful behind believe braithah bumped carried catch chair child children cites citing clean cleanliness clear clutching come comment concepts conclude concrete conscious dachmin deal define defined defines design detail details didnt difficult direct direction directions directly doesnt easily easy edification education encountered engagements enough entail entirely envision envisioned exactly excited exerting expecting experience face fashion feelings fold formulate framework full fully future gemaraat genazav gives glance greatest gufam hadnt haqqamim hebrew helps holding homes honestly hopefully impacted impacts imparts important individual initial inner instead instinctively instructional instructions interior interpretation intuitively involvements inwardly irrespective issue keeps keillat kept kings kiriyah kisei knew knows laughing learned lectures lidaber looking lulav make mama mamlachto marker masechet masichet matters maturity meaningful meetings milashon mishiyodea morasha morning moshe motion name neat necessary need needed noteworthy onkelos onkelus onto opened ourselves past people per period person personally persons perspective portion potential preach precision preserve protected putting question quotes rabbi rabbis rational reaction reactions reading realize reflected regards sand sanhedrin seen seep session several shake shemai shenaim shomer side sifrei significant sitting sivalanu smaller somehow sometimes son speaking specific stand standard storehouse story strange street structure subtle sukhaan supposed targum teaching teachings tefillah tefillin temper theres theyll thought throughout understanding uphold used using vishinantam vision wasnt watch ways wealth wedding week weeks whatever whenever whether whos without working world worthwhile write written yaakov years yisrael youll",
+ "words": 1742,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

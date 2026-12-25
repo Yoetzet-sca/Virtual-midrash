@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:0cdcc79b-18f1-4d34-860e-aa24f456171e",
+ "title": "Tzav: Rabbanit Sally Mayer on Understanding the Korban Todah",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 92,
+   "title": "Shelamim and the Details of the Korban Todah",
+   "about": "shelamim eating time bread loaves hametz and matza"
+  },
+  {
+   "at": 284,
+   "title": "Shete HaLehem and Shabuot",
+   "about": "kibse atseret shete halehem hametz receiving torah"
+  },
+  {
+   "at": 384,
+   "title": "Seder Night and Ma Nishtana",
+   "about": "rav shaul of amsterdam matza afikoman eating before midnight"
+  },
+  {
+   "at": 546,
+   "title": "Publicizing the Miracle Through a Feast",
+   "about": "sforno the netziv seudat hodaya inviting guests"
+  },
+  {
+   "at": 800,
+   "title": "No Seor or Devash on the Mizbeah",
+   "about": "seor devash matza maror home as an altar"
+  },
+  {
+   "at": 1008,
+   "title": "The Four Situations and Leaving Mitzrayim",
+   "about": "four situations sea desert sickness jail the vilna gaon"
+  }
+ ],
+ "unsupported": [
+  "contains",
+  "require",
+  "exodus"
+ ],
+ "claims": [],
+ "summary": "Rabbanit Sally Mayer explores the Korban Todah in Parashat Sav, examining why it is eaten in a shorter time than other Shelamim offerings and why it contains bread with hametz. She discusses explanations from the Sforno and the Netziv about inviting guests to publicize miracles, comparing this thanksgiving feast to a Seudat Hodaya and Seder night. The discussion also addresses the four situations in the Gemara that require giving thanks to Hashem, connecting them to the exodus from Mitzrayim.",
+ "subjects": [
+  "Parashat Sav",
+  "Korban Todah",
+  "Shelamim offerings",
+  "Loaves of hametz and matza",
+  "Shete HaLehem on Shabuot",
+  "Sforno and the Netziv",
+  "Publicizing miracles",
+  "Four situations for giving thanks",
+  "The Vilna Gaon",
+  "Seudat Hodaya"
+ ],
+ "questions": [
+  "Why must the Korban Todah be eaten in only one day unlike other Shelamim offerings?",
+  "Why does the Korban Todah include loaves of hametz along with matza?",
+  "How do the Sforno and the Netziv explain having so much food to eat in a short time?",
+  "What are the four situations in which a person brings a Korban Todah?",
+  "How does the Vilna Gaon connect the Korban Todah to leaving Mitzrayim?"
+ ],
+ "quality": "good",
+ "terms": "korban eat todah brought pesach thats theres time hashem great youre eaten matzah part corban idea korbanot shlamim thank different torah bring mincha person shabbat shavuot whats beautiful beit bread day days interesting kohanim loaves question talks thanks big cant crossed every fruition opposite parashat people still sweet toda whos another blood brings case chatat chometz come community course desert dont getting halechem homes house invite kohen look might night ola parasha party put shalom somebody theyre trying unusual weeks whatever allowed almost along amount appreciate atzeret back bringing celebration chametz connection cool didnt eating else even everyone exactly fact familiar feeling food general goal hagadol half hametz hamid hamikdash healed kinds kivsei mail make miracle mitzrayim mitzvah mizbeach mizpah name never others rabbi related saying sea sharing shteh shtey sick similar special take thankful thanksgiving week yisrael afikoman always animal answer bar baseline bayi beginning behind bicata bondage build cases chameetz chameitz chamez chatzot coming connects corbanoa corbanot corners crossing date details devash egypt encourages eretz everybody excited feast feedback first forcing four free freed full gets give given giving guests halecham hameitz hamikzash healing hint inauguration indication jail laila last learn leave less list listening made making manishtana may meaning menachot minchaat minchas miracles moment notar nothing obvious often parts perhaps plan preparation prepared process publicize reason rise sally saved saw seder seor set share shows someone specific specifically table tada talking tell today together true usually ways whole without work wow aaron able accept addressed affliction ajotas altar alteration although amadayan amazing amsterdam analysis anointed argue arrested ashkenazi ask asked asking asks basic became become benot better bitter bunch burnt called came carefully catered celebrate chalev challenging chamehs change chastoch chathat checked clear colleague comell comes compelled concept connected considered corbanjlamine corbinoe corbonato corvanto couple crunch cups danger deep dekeona development doesnt done doors dressed drink duality eats eitanmayer either element emma encourage equal especially essentially everyones experience explanation eyes fascinating feature federal feel feels felt finish finished finishes fledged flour flow flower flowers focusing form found frame frankincense friends fry fully gadol gaon gemara gives glaze greatest guess hachinuch hadaan haley hamids happen happened happy haseder hashlamim hatzibur havitin hedge hedging helping herlika hizmetzah hodaya honey honored however hudah husband ideas imagine impromptu improper incarcerated individual individuals insights intended intent invitations invited inviting isnt ive joining keep key khametz kid kids kindnesses korba kufzayin kurban lambs lashem leaven left leil lessons level lindenbaum lives looks makes manis maror massa matza mayer means mekdash mentioned mepharshim mess midnight midrasha miluim minchaas mini minta misbeach misbeah misraim mizbech mizpach mosei namaste nechon need needs neesali neither next nina nitziv note occasion occasionally offering offerings oil olah olat original overcooked pancake past pedek period piece place places podcast point pointed points privilege probably prohibitions pun purpose pursu quick quickly quite qurban rabbani ramonita rath rav raymond reb rebuilt recap referring reflect relate relates relating relation remains remember remove represents research rock rosh rules sam saving scrambled second seeing seems seen self send sending seudah sforno shalami shalamim shalanim shalimim shaul shetei sheur shivaat shlameem shlameen shlamin short since sit situations sokor sons sound sounds speak spoil sretziyat standing starting starts story stretch suda suggested suggests sukkot super sure suudat svodat tahor taking talk tameh tamid taudin tawdah teacher technical tehilim tells thinking todan tonight top topic training tremendous truth tudah turn tvash tying type tzav tzedah tzibur tzodah ultimately uncover unwell use vacation vash viewing vilna volume wait wanted wanting wasnt wedding welcome went weve within wonder words wounds write yamein yasham yerushalayim yodul youd zibur",
+ "words": 3691,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
