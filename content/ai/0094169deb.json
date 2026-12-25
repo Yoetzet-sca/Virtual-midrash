@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:0e8ac3fb-a71e-4033-9e76-85d39bbc11a2",
+ "title": "Unpacking Midrash Perashat Terumah Episode 1 - The Power of One",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 35,
+   "title": "Donations for the Mishkan",
+   "about": "Moshe Rabbenu, Borei Olam, Mishkan donations"
+  },
+  {
+   "at": 96,
+   "title": "Moshe Asks Hashem About the Task",
+   "about": "Moshe, Jewish people, building the Mishkan"
+  },
+  {
+   "at": 146,
+   "title": "The Power of One Person",
+   "about": "Midrash explanation, individual devotion, accomplishing tasks"
+  },
+  {
+   "at": 207,
+   "title": "Lessons of Vision and Passion",
+   "about": "believing in oneself, passion, vision, goals"
+  }
+ ],
+ "unsupported": [
+  "description",
+  "gives",
+  "shares",
+  "asks"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the opening pasuk of Parashat Teruma regarding donations for the Mishkan. He explains why the pasuk moves from the plural to the singular in its description of who gives. He shares the lesson that one individual with passion, vision, and devotion can accomplish a great task.",
+ "subjects": [
+  "Parashat Teruma",
+  "Building of the Mishkan",
+  "Sefer Shemot",
+  "Moshe Rabbenu",
+  "Borei Olam",
+  "Midrash on Teruma",
+  "Plural and singular in the pasuk",
+  "Power of devotion"
+ ],
+ "questions": [
+  "Why does the opening pasuk of Parashat Teruma move from the plural to the singular?",
+  "What did Moshe Rabbenu ask Borei Olam about the building of the Mishkan?",
+  "How did Hashem respond when Moshe asked if the Jewish people could handle the task?",
+  "What lesson does the Midrash teach about an individual with vision and devotion?"
+ ],
+ "quality": "good",
+ "terms": "moshe hashem person done plural singular tell midrash people willing donations give great jewish should building dont even happen lord mishkan anyone borelam course heart individual lesson meaning moves new olam public take task truly turns vision wants accomplished amalek anonymous anonymously appreciated army ask baruch begin believe believes better bode borei bothered brother cant case chazak class commanded committed continue conveying couldnt dabbe day details devotedly devotion discusses donate donated dvenu either ended everyone explains fill goal habaruch hadosh handle hence himself holy honor hope important impossible incongruent involved isaiah journey king koli libo life listen lmitzvot loved meshkanah met mind moment move notes opens parasha parashah parashat particularly passion passionately pasuk pazuk place plug podcast possible power project purpose put puts rabbeinu read reason reban responded responds rest sefer semantics shashiri shavua shemot spirit sponsorship start taken taking telling tells thank thats themselves theyre tikhu time tiruma tirumah tirumati tizkei tov tremendous upon vyichu week weeks whole whos work yourself",
+ "words": 668,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
