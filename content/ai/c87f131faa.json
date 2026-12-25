@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:61addbb3-12ad-4f51-bf84-a41e96e064d2",
+ "title": "Ḥullin 64 - Caviar",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Buying Eggs from a Non-Jew",
+   "about": "nevela, terefa, seller certifying the species"
+  },
+  {
+   "at": 244,
+   "title": "Signs of Kosher Eggs",
+   "about": "tapered and rounded ends, yolk and white"
+  },
+  {
+   "at": 598,
+   "title": "Testing and Doubts on Egg Signs",
+   "about": "Rav Ase, eight birds in doubt, double-checking"
+  },
+  {
+   "at": 836,
+   "title": "Sheretz Eggs and Lashes",
+   "about": "embryo, tumah, lashes for creepy crawlies"
+  },
+  {
+   "at": 1122,
+   "title": "Boiled Eggs and Blood Found Inside",
+   "about": "boiling together, blood on the knot of the yolk or white"
+  },
+  {
+   "at": 1302,
+   "title": "The Bat Ya'ana and Non-Kosher Eggs",
+   "about": "bat ya'ana, Yeshayahu, scribe writing two words"
+  }
+ ],
+ "unsupported": [
+  "gemara",
+  "mentions",
+  "testing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the Gemara in Masekhet Hullin on daf 64 regarding buying eggs from a non-Jew and the signs that distinguish kosher eggs from non-kosher eggs. He reviews discussions about blood inside an egg, boiling eggs together, and the status of an embryo inside an egg. He also examines how the Torah mentions the bat ya'ana in Vayikra to teach that an egg from a non-kosher bird is not kosher.",
+ "subjects": [
+  "Hullin daf 64",
+  "Buying eggs from a non-Jew",
+  "Nevela and terefa",
+  "Signs of kosher eggs",
+  "Blood on the yolk or white",
+  "Boiling kosher eggs with non-kosher eggs",
+  "Embryo of a sheretz",
+  "Bat ya'ana in Vayikra",
+  "Kedor Laomer in Beresheet"
+ ],
+ "questions": [
+  "Can a person buy eggs from a non-Jew without worrying about nevela or terefa?",
+  "What signs differentiate a kosher egg from a non-kosher egg?",
+  "What should be done if blood is found on the yolk or on the white of an egg?",
+  "How does the Torah teach that an egg from a non-kosher bird is not kosher?"
+ ],
+ "quality": "good",
+ "terms": "kosher egg bird non jew yaana eggs signs even birds bat thats therefore theres white blood creepy inside crawly eat yolk called name prohibition rounded case different dont embryo fish lashes need tell theyre ask buy came cant check mixed pasuk prohibited terefa benot found look make mother referring scrambled species still sure talking together words come end rather rely rest side throw tumah worry yellow answer baraita binot children eats good line nevela pigeon tapered whole word yoke already although another bowl doesnt double earth eight however itself jewish knot liable list live means middle outside point seller sign teaches telling yaanim youre albumin alive allowed besim cause certain chick crows daughter dwell fact give hayaana healthy helpful heres impurity kedor lehu mourning offspring order pasik scribe sell selling separate simanim sing snake someone space teach torah whats able animals assume barayta become bishne cannot carcass catch certify chicken comes common comparing compound context cut dagim definitely developed developing develops distinguish eating ela ends equally examine eyes fins flies forewarned gives hashem inspect israel jackals kad laomer law lentil level lie matter may meaning mishom must necessarily next opened ostrich people prove ravina refers scales sense sherasim shitin should sick sides simane since size sometimes somewhat specify sufficient swarms tameh tapers tells tenor tevot themselves time took true uncertain understand unless without write yet youll abanan abaye abraita according across adis adonai aduashi afilu afraid agol ahashu aimbaneha alahem aleha almost amad amar amara ambiguous amen amount amre anandju anymore anyway appropriate around ase asmachta associated assuming avalacha avash baalma back badaita ball baruch based bdaita becho becomes beginning bereshit besat besatemea bessin bezira birth bishete boiled born bother bottom buying certainly challenges checked chicks chirp cholin choshishim circular clearly coming compare conjunction connected connects considered constitution contexts corrected crack crawlies creeping cruel daf dalet daughters deadameh definitively defsak den deodba deorabanan deoraita deorayta depends depressed desert detail died difference diika discard doubt dove dwells easy edible edled else embryos established exact exclude explain ezozo family far father field figure filu finds flying follow footing formed furthermore gelet geoleh gets ground guess guy habanan hagoyim halacha halbon hamanah hasheris hatam hed hell hes high hold hole honor impart imrikma include including indeed isnt istama jews kach kadaatech kaskeset katib kibnot kings knowing knows kodelet lacking laid laomed lays learned least leave leodam leona lokeh lokhin long lying mahaeno makom masachet matkif medeoraita meorabin micha midrabana min mishum mix mor mourn mutarot muzarot nameh names nami nanju narrower narrows nebelot necessary nefesh nehacha nevelah nouns old ourselves part particular perforated permitted person picture piece place practical praise praises prayta product prohibitions quoting rav reason refer reference regarding reliable remain remember require resell resells resemble round rule sad safra samech sar scramble seal sealed second seeing seems senapir shall sham shedetz shel shemaihu shemuel sheres sheretz shokhenet shores similar similarity simply small sold source specific specifically spelled split splits started state statement status strength stringy strong support swarming symane tahod tanya taste technically tehora terefot testimony theyll tismoch tochilem transmit trust truth typical uhtiv ukrab undeveloped unlikely upon use vachala valid vamen vayikra vedil vedirban vehalmon velema velo versa vessel vhaketi vice violated vrayta vsha vshachenu vshte wailing wait warning waste wasteland ways weve whereas whether whose wild within wonder wont writes written yafa yana yeshaya yeshayah youd young zebazebi",
+ "words": 4099,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

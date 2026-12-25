@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:60aa19c4-bc0e-47bc-a6df-652eba39b296",
+ "title": "Unpacking Midrash Megillat Esther Episode 1 - Vashti’s Tail",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 48,
+   "title": "Vashti's Refusal in Masekhet Megilla",
+   "about": "Vashti's refusal, Ahashverosh's party, Gemara question on her character"
+  },
+  {
+   "at": 103,
+   "title": "The Midrash of Leprosy and a Tail",
+   "about": "Rabbi Yosef Bar Hanina, leprosy, Gabriel, tail"
+  },
+  {
+   "at": 157,
+   "title": "Vanity Versus Moral Conscience",
+   "about": "vanity, physical appearance, lack of moral qualms, symbolism"
+  },
+  {
+   "at": 228,
+   "title": "Contrast with Mordekhai and Esther",
+   "about": "moral compass, Torah perspective, Mordekhai, Esther"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "concerning",
+  "queen",
+  "refusal",
+  "appear",
+  "king",
+  "traditions",
+  "struck",
+  "used",
+  "images",
+  "reveal",
+  "rather",
+  "contrasts",
+  "values",
+  "versus",
+  "contrast"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias analyzes the Midrash and Gemara in Masekhet Megilla concerning Queen Vashti's refusal to appear before King Ahashverosh. He explores the rabbinic traditions that she was struck with leprosy or grew a tail, explaining how the Hakhamim used these images to reveal her vanity rather than any moral conscience. He also contrasts the immoral character of Vashti and Ahashverosh with the Torah values of Mordekhai and Esther.",
+ "subjects": [
+  "Megillat Ester",
+  "Masekhet Megilla",
+  "Vashti",
+  "Ahashverosh",
+  "Rabbi Yosef Bar Hanina",
+  "Midrash on Vashti's tail",
+  "Leprosy of Vashti",
+  "Mordekhai and Esther"
+ ],
+ "questions": [
+  "Why did Vashti refuse to parade before Ahashverosh according to the Gemara?",
+  "What explanations does the Midrash give for Vashti refusing to go to the party?",
+  "What deeper message did the Hakhamim intend by describing Vashti with a tail or leprosy?",
+  "How does the character of Vashti contrast with Mordekhai and Esther?"
+ ],
+ "quality": "good",
+ "terms": "didnt midrash beautiful leprosy trying around enough moral reason upstanding vashti herself immoral invited moment party tail week accentuate based begin case chachamim characters class come discussing exactly eyes fact famous gemara hadef hafif highlight issue light looked mirror naked necessarily new parade people point repeat time woman world wrong accentuated achash achashverosh act ammar answer antithetical asks atay aviran bar baratah believe bernie bet bishat body came chachami children chose citizen citizens company compass conscience couple dafir dancing david day dealing dechai decided different discussed disgusting doesnt dont ehem elaine engagement ested ester esther everyone external famously feel felt find following follows found gave gone great grew hachamimah hamegila hamodbet hanina hashverosh hashvidosh hawaii honor hope human idea itkavnu jerry joey last lidvar mabruk maseich may maytama megilat megillah midrashim mifde mishnah moosh mordechai neither opposite paint parasha perhaps peritah perutza pimples piraqim qualms quotes rabbi refused refuses rishel saw saying seems sees semachot set shavua shed someone spend sponsored stage story sudden tailor thats torah tov tova understand undressed unpack unpacking vedosh walking wanted weeks willing wish words wouldnt writes yosef",
+ "words": 735,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

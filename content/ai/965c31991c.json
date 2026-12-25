@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2363906459",
+ "title": "VaEthanan: The \"Sound of Words\"",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bene Yisrael's Request at Mount Sinai",
+   "about": "Moshe recalls the people asking him to be an intermediary at Ma'amad Har Sinai"
+  },
+  {
+   "at": 93,
+   "title": "Understanding the Word 'Kol'",
+   "about": "Focusing on the phrase 'kol dibre ha'am' and the dominance of 'kol' in Debarim"
+  },
+  {
+   "at": 187,
+   "title": "Tone, Nuance, and Experiential Communication",
+   "about": "How how something is said transcends the literal meaning of the words"
+  },
+  {
+   "at": 293,
+   "title": "'Kol Dibrekhem' and the Spies",
+   "about": "Contrasting the positive reaction at Sinai with Hashem hearing lack of faith beneath the spies' protest"
+  },
+  {
+   "at": 415,
+   "title": "A Personal Lesson in Delivery",
+   "about": "Rabbi Harari's personal story about giving a class and the impact of vocal energy and demeanor"
+  }
+ ],
+ "unsupported": [
+  "phrase",
+  "highlighted",
+  "contrasting",
+  "episode",
+  "communication",
+  "conveys",
+  "deeper",
+  "tone",
+  "rather",
+  "literal",
+  "drawing",
+  "reflection",
+  "underscores",
+  "importance",
+  "express",
+  "ourselves",
+  "bene",
+  "delivery"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the phrase \"kol dibrekhem\"—the sound of your words—highlighted by Moshe in Parashat Vaethanan regarding the people's request at Ma'amad Har Sinai, contrasting it with its use during the episode of the spies in Parashat Debarim. He explains that communication conveys deeper meaning through tone, experiential nuance, and emotion rather than just literal words. Drawing on personal reflection, Rabbi Harari underscores the importance of how we express ourselves in our interpersonal relationships.",
+ "subjects": [
+  "Parashat Vaethanan",
+  "Ma'amad Har Sinai",
+  "Parashat Debarim",
+  "The Sin of the Spies",
+  "Kol Dibrekhem (sound of words)",
+  "Nuance and tone in communication",
+  "Interpersonal relationships",
+  "Moshe Rabbenu"
+ ],
+ "questions": [
+  "Why does the Torah say Hashem heard the 'sound' of the people's words rather than just the words themselves?",
+  "How did Hashem view Bene Yisrael's request for Moshe to serve as an intermediary at Mount Sinai?",
+  "What is the difference between the people's plea at Mount Sinai and their reaction to the spies in Parashat Debarim?",
+  "How does tone and delivery affect how our messages are received in personal relationships?"
+ ],
+ "quality": "good",
+ "terms": "words heard sound moment moshe baruch god kol hakadosh people speak able devarim didnt message spoke thats understand yisrael adonai call lesson maamad parashat spies thought torah understood wasnt bnai bnei context eli experience har hearing instead may nervous nuance place protest relationships remembers request sinai speaking taking together voice word 8th afterwards amen another asheh assume beyond brother came certain circumstance come conversation day describing diberu divrechem effective encounter eretz even example experiential face feel fire generation good haddad hit intuit kof make meant might needed negative night oftentimes others pasuk person proper put read realizing sefer shavuot suggesting tap tells text thinking took transmitted transpiring truly truth turn turned weeks wrong youre across act advocate akasham already alternatively altogether always amem among anxiety anyone audacity back bechananyam bedaberichem begged ben beneath better bitzror cant caught certainly chosen circumstances class coal collective commemorate comprehend comprehended connectedness couldnt cutting days dedicated demeanor described description descriptions develop devils different dimension dismiss divre divreichem doesnt dominant dont drinking earlier eating effect elecha else email emotion energy engaged erasa excuse experienced experientially explained eyes fact faith familiar fearing feeling felt focus force friday fright full gods great haam haarsinah hachayim hadnt hayin hazeh hetivu hiram honest hope hus huzeh ill ilui impart inappropriate indeed initial initially initiative intermediary interpersonal israel kadosh kenaan kivyachol kniece lack lamed last leolam listen listening longer march mention mentioned mind mistake mornings moshes new nice nishmat nishmato notice opposed parashah part passionate past phone pistachem plan playing point positive prompted prophetically protested protests quick quickly reality report return reviews sale saw scary sending sentences shamaati shema shoes simply sirurah sofia sometimes somewhat speaker specific specifically spoken stressful structured sufficient suggest suggestion supposed sure table takes tapping taught teacher teaching tehi telling terrible thank theres theyre theyve though time tiring transcended trying twice uncertain unfortunately vaishma vav vavlamit vayetchanan vayishma vayitro vayomer walking wanting whats without wives write year yet yitro yourself youve",
+ "words": 1522,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

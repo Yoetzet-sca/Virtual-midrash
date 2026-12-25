@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2362711148",
+ "title": "Eating Before The Person Who Made the Berakhah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Ruling of the Shulhan Arukh on Lehem Mishneh",
+   "about": "Shulhan Arukh Resh Ayin Dalet, eating before the mebarekh, double loaves"
+  },
+  {
+   "at": 100,
+   "title": "The Rule in Masekhet Berakhot",
+   "about": "Berakhot 47a, Rav Yehuda quoting Rav, waiting for the one who breaks bread"
+  },
+  {
+   "at": 203,
+   "title": "Rav Ashi in Mehoza and Kiddusha Rabba",
+   "about": "Pesahim 106, Shabbat morning Kiddush, the elderly man leaning to drink"
+  },
+  {
+   "at": 425,
+   "title": "Resolutions of Tosfot and the Rishonim",
+   "about": "Contradiction between Gemarot, mitzvah versus berakhat hanehenin, Ra'ah and Me'iri"
+  },
+  {
+   "at": 623,
+   "title": "The Approach of the Talmud Yerushalmi",
+   "about": "Distinction when food is directly in front of the listener, Shulhan Arukh's ruling"
+  },
+  {
+   "at": 738,
+   "title": "Applications to Kiddush and Lehem Mishneh",
+   "about": "Passing out wine cups, having one loaf versus two loaves, final review"
+  }
+ ],
+ "unsupported": [
+  "halakhic",
+  "diners",
+  "blessing",
+  "apparent",
+  "passages",
+  "concerning",
+  "taste",
+  "solutions",
+  "applies",
+  "ruling",
+  "rule",
+  "ashi",
+  "resolutions",
+  "applications"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores the halakhic question of whether diners listening to a berakhah may eat or drink before the person who recited the blessing. He examines an apparent contradiction between passages in Masekhet Berakhot and Masekhet Pesahim concerning waiting for the mebarekh to taste the food or wine. Looking at solutions from Tosfot, other Rishonim, and the Talmud Yerushalmi, he explains how the Shulhan Arukh applies these principles to lehem mishneh on Shabbat and cups of wine during Kiddush.",
+ "subjects": [
+  "Shulhan Arukh on lehem mishneh",
+  "Masekhet Berakhot 47a and diners waiting for the mebarekh",
+  "Masekhet Pesahim 106 and Rav Ashi in Mehoza",
+  "Kiddusha Rabba on Shabbat morning",
+  "Tosfot on berakhot and mitzvot",
+  "The approach of the Ra'ah and the Me'iri",
+  "Talmud Yerushalmi on having food in front of you",
+  "Drinking wine before the person reciting Kiddush"
+ ],
+ "questions": [
+  "May someone eat bread before the person making Hamosi eats?",
+  "Can listeners drink their wine before the person reciting Kiddush drinks?",
+  "How do the commentators resolve the story of Rav Ashi in Mehoza with the Gemara in Masekhet Berakhot?",
+  "Does having one's own lehem mishneh or cup of wine change whether one must wait for the mebarekh?"
+ ],
+ "quality": "good",
+ "terms": "bread drink front kiddush thats beracha eat person wait wine even gemara tosfot making youre aruch first cup need boreh rav alternatively approach berachot dont shabbat theres whos drinking make morning shohan asher context double elderly food hand berakhah circumstance distinction eating friday fulfilling grand himself night pesachim saying simple statement story talmud words yerushalmi allowed berakha certain contradiction glass great individual loaf masechet moment portion saw shulchan waiting whether ago based berachah berakhav berkata cant dealing doesnt eaten eats exactly feet fulfill gemarot grab immediately lengthy loaves meal means men might mishneh obligation order people principle prior priyagefin quick referring rishonim seems sense shehakol shouldnt significant speaking suggests wise accepted amar andav argued beit bending briefly come conflicting difference drank erusin eyes fact following forth gave hamotzi hasnt head inappropriate known leaning lechem made maseche mechadosh members midrash mind mitzvah mouth myself number partaking practical priya put putting rabbi ready should since sorts speak speech start statements talking themselves theyre though unless use visiting wasnt writes yet youve abba ability access add address adopted advance afkov agada agefen agidbe aha ain aina already amen amidah amorzi amreh analyze anothers answer answers appended approaches argument ashe ate avi ayin bar barachan barachot beautiful become berachav berader beresha berkat bewildered big body breads breaking call chidush chupa cited city comes common complicate concept consumption content continues conversation couldnt crane cream critical cups daf dalit decision didnt different differently dignity dining distinguished distinguishes dividing end engagement especially event ever every everybodys everyone example excellent excuse explains extends extension extent family famous final find follows foolish fumble furthermore gabby gahin gathered gefen gemaran general generally getting gimal give glasses gmarai goes gone good group hahusaba halacha halachan hanafshe happens harari haravah hashech hashed havule hazanut hazyeh hechakam heck hes hinging honor however ice imagine instead interestingly introduced irrespective isnt israel ive jamosi kabod kareh kiddushar kines knees knis kofvav kol kovvav kulan large leahu learned least lech lehem length line lips listen listening literally looking lost maamat man mandate masech masecheh massech massechim master meals mechanism meet mehozah memzahin memzayin mention mesubin mevarech miiri mikhteh mishnah modalf mozi name needed nehenin nothing occurrence opinion opposed osvot otherwise patience perhaps permits permitted persons pesachin pita place places play plays pleagif please point position positioning possibly pre preah preyakef problem question raa rab rabasheh raf read reality realize refer regular remember resh resolve respect role sabad saif seem seeming seemingly self set several shavad shemesh shemuel shilat shohanaruch short siman situation situations somewhat specifically speeches states stating stick stories straightforward structure sugar support swift take takes taking talk talked tells thank theory therefore third thought three thrown time told tosfots translate translated type ultimately uncomfortable understand understanding upon vav vberoshot veshateh visited voice wanted wed week whatever whats worse write wrong wrote yasa year yehuda yeshiva yishonim zakin",
+ "words": 2699,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

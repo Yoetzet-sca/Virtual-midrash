@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:742807c0-7bd4-418b-a4c4-ea44600bfc7b",
+ "title": "Unpacking Midrash Perashat Ki Tissah Episode 1 - What They Remember",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 45,
+   "title": "Purposes of the Mahasit HaShekel",
+   "about": "counting the nation communal donation forgiveness"
+  },
+  {
+   "at": 106,
+   "title": "Future Tense in the Pasuk",
+   "about": "Ki Tisa present tense versus future tense"
+  },
+  {
+   "at": 155,
+   "title": "Midrash: Hashem and Moshe Rabbenu",
+   "about": "Moshe asks if he will be remembered Parashat Shekalim"
+  },
+  {
+   "at": 247,
+   "title": "Moshe Rabbenu Raising Up the Nation",
+   "about": "eternal legacy leadership desert Chet HaEgel"
+  },
+  {
+   "at": 396,
+   "title": "Rascal Flatts Song: How They Remember You",
+   "about": "lyrics actions how people remember a name"
+  }
+ ],
+ "unsupported": [
+  "verse",
+  "uses",
+  "assures",
+  "references",
+  "deeds"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the opening of Parashat Ki Tisa and the purposes of collecting the Mahasit HaShekel. He explores a Midrash on why the verse uses the future tense, Ki Tisa, in which Hashem assures Moshe Rabbenu that reading the Parasha each year makes it as if Moshe is standing there raising up the heads of the Jewish people. He also references lyrics from a song to examine how people will remember a person's life and deeds.",
+ "subjects": [
+  "Parashat Ki Tisa",
+  "Mahasit HaShekel",
+  "Counting the Jewish people",
+  "Moshe Rabbenu",
+  "Future tense in Ki Tisa",
+  "Parashat Shekalim",
+  "Midrash on Moshe and Hashem",
+  "Chet HaEgel",
+  "Rascal Flatts song How They Remember You"
+ ],
+ "questions": [
+  "What were the multiple purposes of collecting the Mahasit HaShekel?",
+  "Why does the verse say 'Ki Tisa' in the future tense rather than the present tense?",
+  "What did Hashem say to Moshe Rabbenu when Moshe asked if people would remember him?",
+  "In what ways did Moshe Rabbenu lift up the heads of the Jewish people?",
+  "What message does the song by Rascal Flatts convey about how people are remembered?"
+ ],
+ "quality": "good",
+ "terms": "people moshe every remember jewish name legacy read hashem heads panasha parashat rabbeinu single lift midrash question remembered time whether count premise shekel tense tisa year build conversation future gave himself lived number ourselves raise rosh should torah aint ask bnai born case choose collection comes continue day die donation end extent fact forgiveness giving great hadef hafif head holiday kadosh last leader machatita make makes means mind nation parasha pasuk pause questioning rabbeinus raising shabbat shekhalim song stand standing take thats thought today week weeks wonder wondered world yisrael 13th absolutely according adar amenelu amman answer answers appear asks baruch beginning bernie blowing bridge bunch call called carved challenging chayecha chet childrens class collecting coming communal conjure cottonwood country course create creating cry daddys david days desert despite different discusses discussing doesnt dont dreams elaine eman engagement enough essentially ested esther eternal eternity ever everyone except fall famously far figure find first flatts follows forget forgotten free freedom funds give good greatest guided haegel haki half hashekel hatidah hear hes hide high history hold honor hope hour hushab impact important incredible instead jerry joey kittisa knew known kshem lahem large laugh lepna lesson life lifted lifting live longer look love lshon lyrics machasit made mahatita man may meaning meant mention mentioned migilat mimash minain minds mishaa mishanimet mitzvot molded moment month morbid moving multiple mutslahat need neemar never next nonetheless nouten numbers olam old opens packed panashat parashiyot paruch person picks picture plague prashat present purim purposes putting quit rabinu rachelle rascal ribbono rosham rosi saw saying school sefer semachot shakalim sheel shekalim shemot shetaaamad signed sin sins slavery speaks spend sponsored sprayed starting starts stone symbolism taanit takes taking talking talks task taught tava teach text theres third though throughout thus took tower tree tremendous try unfortunately unpacking used usher vataazokep verb wall wanted wasnt water wedding whatever whoever wondering words wouldnt yearbooks years",
+ "words": 1397,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

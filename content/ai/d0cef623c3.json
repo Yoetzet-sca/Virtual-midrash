@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2379583499",
+ "title": "Inheritance 37",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Burial in Israel and Misva Lekayem Dibre HaMet",
+   "about": "burial requests in Israel, conditions of Misva lekayem dibre hamet"
+  },
+  {
+   "at": 243,
+   "title": "Third-Party Possession and the Maidservant Precedent",
+   "about": "giving assets to a shlish, freeing a shifha, rabbinic opinions"
+  },
+  {
+   "at": 348,
+   "title": "Enforceable Obligation versus Voluntary Misva",
+   "about": "coercion versus misva, reburial in a family plot"
+  },
+  {
+   "at": 583,
+   "title": "Civil Wills and Halakhic Inheritance Rights",
+   "about": "sava'ah beerkaot, silence of inheritors, mehila, Din Torah"
+  }
+ ],
+ "unsupported": [
+  "halakhic",
+  "principle",
+  "deceased",
+  "burial",
+  "voluntary",
+  "necessity",
+  "precedents",
+  "introduces",
+  "concerning",
+  "validity",
+  "beneficiaries",
+  "distributed",
+  "contrary",
+  "remained",
+  "precedent",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the halakhic principle of Misva lekayem dibre hamet through the case of a deceased mother who requested burial in Israel when her son was not present. He analyzes whether such instructions create an enforceable obligation or a voluntary misva, discussing the necessity of transferring assets to a third party and precedents regarding freeing a maidservant. He then introduces a question concerning the validity of civil wills and whether beneficiaries may keep assets distributed contrary to Din Torah if the inheritors remained silent.",
+ "subjects": [
+  "Misva lekayem dibre hamet",
+  "Burial in Israel",
+  "Transferring property to a shlish",
+  "Freeing a maidservant (shifha)",
+  "Reinterment in a family plot",
+  "Civil wills (sava'ah beerkaot)",
+  "Mehila of inheritance rights",
+  "Din Torah regarding inheritance"
+ ],
+ "questions": [
+  "Is a person obligated to fulfill a parent's request to be buried in Israel if the parent did not tell them directly?",
+  "What criteria must be met for Bet Din to enforce the principle of Misva lekayem dibre hamet?",
+  "Is it permitted to reinter a deceased person to move them to a family plot or to Israel?",
+  "How does Halakha view inheritance distributed through a secular civil will rather than Din Torah?",
+  "Does an inheritor's silence when a secular will is executed imply that they forgave their halakhic rights?"
+ ],
+ "quality": "good",
+ "terms": "person mitzvah thats fulfill told away question dont able given party passed third time advance cant miracle people whatever doesnt even force good guy israel page reason scenario should agree answer ask buried country dvas family give hes inheritors instructions item letter maidservant means nothing obligation opinion shes someone transferred back couldnt criteria dangerous directly free handed hell jews make mother move nobody none plot receive request room somebody theres theyre torah transfer wants wasnt werent wrote youre afford american apparently asked asking august case chiyuv comes death didnt document everybodys fit grandmother hand happy holding keep knows left looks men moved need never object obligations ones opinions place release requests shell son started story sure take tell thank today tomorrow trustee verbal willing wishes written year yesterday 11th 28th ability acquired adaiin admit adonai against aleha alive alright amar amen amet among anyone apil apotropos apply appointed around asheikabel asher asset assets assume aval avotav background bari baruch baz berkaot bina bitzvah biyad body bones born bury called came chasek chuf column combined commanded conformity contested contesting created day decomposed deflect depending desire devereh devin devre dies dintora discussing divided divrei either elah elo else end etzle everybody everyone exist explain explaining fathers fear felt find fine first forever forgiving freedom freeing gave gemara gets glee goes gone government grandparents group guys hadaloshaych hainul halakha hamet hamid happen happened hard heart hebron heirs hold however humra inheritance instructed intentions isnt ive jewish katav kemo khaym kibala knew kufin lama last law legal lemiman letting leulam lines lisao listen lkam lkim lmah locally long made maids main majority makes mamon married meaning met meti mille minah mine mirushato mishu mitzvahelk mitzvahs mochil money moser motor needs obligated old order ownership part partys patient physically pick plots possession possibility power presses probably problem proof put qayyim rabbi rav read ready received regular requesting requirements resolve rights rishum rule sabaa saw saying sense service sferot shalano shamayim shater shayich sheasa shemaim shetsival shivcha shlish shop shtar side silent sin six sleinaud state stay still sun talk technically telling therefore three together tour transgressing transit travel traveling truth tsivam tuesday turn umimela umina uncles unless upon used veamir venidon wanted wed weimken whats whoever whole wills without wont world writes yallah years yok yomkin zakhat zchubhashamayim",
+ "words": 2153,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
