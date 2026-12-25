@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2339616575",
+ "title": "Women & Eating Before Kiddush on Shabbat Morning",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Dispute Over Eating Before Morning Kiddush",
+   "about": "Rambam Raavad and Shulhan Arukh on Shabbat morning Kiddush"
+  },
+  {
+   "at": 95,
+   "title": "Eating Between Shahrit and Musaf",
+   "about": "Obligation to recite Kiddush and women who pray"
+  },
+  {
+   "at": 158,
+   "title": "Women Who Do Not Pray",
+   "about": "Exemption from tefilla for women raising children"
+  },
+  {
+   "at": 268,
+   "title": "Hakham Ovadia Yosef on Morning Kiddush for Women",
+   "about": "Safek sefika Maharam Halava and drinking before Kiddush"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether women may eat or drink before Kiddush on Shabbat morning. He reviews the dispute between the Rambam and Raavad about eating before morning Kiddush, as well as the view of the Shulhan Arukh. He then examines opinions from Hakham Ovadia Yosef and other poskim regarding women who do not pray because they are raising children.",
+ "subjects": [
+  "Kiddush on Shabbat morning",
+  "the Rambam (Maimonides)",
+  "Raavad",
+  "Shulhan Arukh",
+  "Hakham Ovadia Yosef",
+  "Maharam Halava",
+  "Rashba",
+  "Masekhet Berakhot",
+  "Masekhet Pesahim",
+  "Safek sefika",
+  "Raising children and tefilla"
+ ],
+ "questions": [
+  "When does the obligation to hear or recite Kiddush begin on Shabbat morning?",
+  "Is a person permitted to eat between Shahrit and Musaf on Shabbat?",
+  "Does a woman who prays Shahrit and Musaf have the same status as a man regarding morning Kiddush?",
+  "Why might women who are raising children be exempt from praying Shahrit and Musaf?",
+  "May a woman who does not pray drink coffee or tea on Shabbat morning before Kiddush?"
+ ],
+ "quality": "good",
+ "terms": "shabbat kiddush morning praying eat woman even musaf obligated women obligation youre thats theres discussed doesnt drink gemara saying shachrit theyre poskim pray regards yosef able first halacha man raavad set time whos certainly children coffee dispute eating exempt foremost halachot hes ideally kiddusha leniency masechet mentioned mitzvah night order period rabbi rashba sets shes should tea whats without words yet allowed amen another aruch based basis ben berachot bet breakfast chacham circumstance consistent dont elaborate finish food forth gidul great halava harambam havent hearing idea identical indeed intricate maharam maintain maintains majority meal medieval mishnah past pesachin point question rishonim shahrit shohan side strengthen suggests talked tefillah terms themselves vadya view wine writes yiladim according additionally adds aderet adonai alav alive already among answers apply aseh baboker bank baruch bashaolem bat best betet boreh bottom brief call called cant chalik chamvad change chazon chinuch chodesh cites class classes clear commentary commentators considered conversation core dachkovav daf david davkaf deal dealing debated dedicated developed didnt eddie either encourage establish explained explicit explicitly extension falck finished followed following foods forbidden forgotten found friday friends full fully fundamentally general gerama give good grape ground haam hacham hakam halakhala hand handling harambams hard hasnt hayim hears herself hiddusha hilchot home however immediately important importantly involved irrespective issue jew juice kafa kafei karambam kelal kof kovea lai large later lean least lehalacha leilui leolam lightly line list listening long longer lsion lsmocha maasai machlok makes maram masech matter matters mdav mechilek men metapelot middle might miiri mine mishnan mitpalot mitzfat moment mornings mutbet name nishmat nishmatasur nonetheless obligatory occasion osik others otherwise ourselves ovadia page parentheses patum perekav perkat permitted place posek posgim posik position positive potentially prayed prays preagif previous principle probably prohibitive questions rabba rabbah rabbeinu rabbits rahameninu raising ramban refer regardless remember resh result rokha routine safeik safeq safik samech satiated sefeqah sefika seuda several shachit shachrish share shazman shed sheeinan sheelat sheesh shel shevangency sholomo shoshana sifika siman simchatihi siona situation somewhat speaking specifically status still strength student suffix summarize supposed taaseh talk talking tetevichot tetvav therefore theyd though throughout tov treat trying tzukan ultimately understand unideal used vada vadiyah veamen venashim verachah vshamor wants water week whether whole wives works wouldnt yergesa yod zachor zayim אבל אישה להתפלל רגילה שאין שתקדש תשתה",
+ "words": 1474,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

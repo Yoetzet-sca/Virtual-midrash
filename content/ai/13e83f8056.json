@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:20erZ1XMJsixxYdXPDN2sF",
+ "title": "Hobot HaLebabot Episode 61",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "First Level: Lip Service Repentance",
+   "about": "Hobot HaLebabot, superficial repentance, repeating sin"
+  },
+  {
+   "at": 101,
+   "title": "Empty Korbanot in Sefer Yeshayahu",
+   "about": "Sefer Yeshayahu, meaningless sacrifices, lack of change"
+  },
+  {
+   "at": 197,
+   "title": "Second Level: Repentance With Struggle",
+   "about": "heart, actions, fighting desires, falling prey"
+  },
+  {
+   "at": 292,
+   "title": "Third Level: The Ultimate Teshuva",
+   "about": "overcoming desire, shame, regret, learning from mistakes"
+  },
+  {
+   "at": 401,
+   "title": "Review of the Three Levels and Regret",
+   "about": "three levels of teshuva, moving forward, greatest regret"
+  }
+ ],
+ "unsupported": [
+  "arranged",
+  "differences",
+  "accompanied",
+  "battles"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the three types of repentance outlined in Hobot HaLebabot, arranged from the least authentic to the most authentic level. He explains the differences between superficial lip service accompanied by empty korbanot, an authentic struggle where a person still battles their desires, and the ultimate level of repentance where one completely overcomes their missteps.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Teshuva",
+  "Three levels of repentance",
+  "Sefer Yeshayahu",
+  "Korbanot",
+  "Yetser Hara"
+ ],
+ "questions": [
+  "What are the three levels of repentance in Hobot HaLebabot?",
+  "Why does Sefer Yeshayahu say empty korbanot are meaningless?",
+  "How does Hobot HaLebabot describe a person whose repentance is only lip service?",
+  "What characterizes someone who repents in their heart but still struggles with temptation?",
+  "What marks the ultimate level of teshuva?"
+ ],
+ "quality": "good",
+ "terms": "hes person prey repentance desire mistakes overcome authentic falls youre able change day desires done first heart house level lip opportunity service sins still superficial teshuvah chavot falling korbanot longer lord sense shame sin teshuva though thought time truly arises asking borei cant constantly defaults doesnt dont empty himself hope inauthentic intellectually looking meaningless middle mouth olam question real recognizes regret regrets repent saying second sometimes theft therefore three tongue towards ultimate velo wants 12th abed action actions admitting adultery ahead alan although antiskul ascending attracted avoreit back barach becomes begins behind better bfihu biliboh bmaasehu body bouncing bring bringing changing chaya class come commit completely continue continues control course dead deeds default different discuss distanced else essentially even everyone fake fall famously fashion feel fight fighting foreign forgiveness forth forward god gods goes good great greatest guilt halevavot halivavot hard hearts helene home honor human humbling hump idea improve improvement inclined incredibly inner jewish keneged last lastly leaning learn learned learning least levels liable limbs list made makes meaning missteps mitzvot moment months motions move murder necessarily neviim note ones order outlines overcoming overpowers past path people pragmatically process punishment rabbis remembering remembers repeat repents robotic seem seferi shama shayahu should sivan slaughtering someone sorry soul sponsored stop striving struggling swearing tells terms teshubah thank thats theres thievery thieves thirdly tishuma tishuvah today torah tuck type types ubirshono understands vain vavot vehu veomed veonesh vowed vsichlo vzeshav wanted wonderful words writes writing wrong yitzro",
+ "words": 996,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

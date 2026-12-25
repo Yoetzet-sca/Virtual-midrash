@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0Jpd48q8RcoAR8fcmeENF8",
+ "title": "Hobot HaLebabot Episode 64",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Advice on Teshubah",
+   "about": "persistence in small sins and seeking forgiveness"
+  },
+  {
+   "at": 102,
+   "title": "The Greatness of Borei Olam",
+   "about": "sins committed in private and Hashem remembering"
+  },
+  {
+   "at": 247,
+   "title": "Planning to Sin and Repent Later",
+   "about": "Masekhet Yoma on relying on repentance"
+  },
+  {
+   "at": 357,
+   "title": "A Rebuke on the Shortness of Life",
+   "about": "poem advising not to delay repentance"
+  },
+  {
+   "at": 515,
+   "title": "Interpersonal Sins and Partial Repentance",
+   "about": "Ben Adam LaMakom and Ben Adam LeHavero"
+  },
+  {
+   "at": 608,
+   "title": "Moshe Rabbenu and Both Luchot",
+   "about": "Kri UKtib and the Egel HaZahav"
+  }
+ ],
+ "unsupported": [
+  "planning",
+  "solely",
+  "neglecting",
+  "demonstrate",
+  "categories"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias presents advice from Hobot HaLebabot regarding Teshubah, persistence in small sins, and the problem of planning to sin and repent later. He examines why a person cannot focus solely on sins against Hashem while neglecting sins committed against other people. He also discusses Moshe Rabbenu throwing down both Luchot after the Egel HaZahav to demonstrate that both categories of law are equally important.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Teshubah",
+  "Masekhet Yoma",
+  "Ben Adam LaMakom",
+  "Ben Adam LeHavero",
+  "Moshe Rabbenu",
+  "Luchot",
+  "Egel HaZahav",
+  "Kri UKtib",
+  "Borei Olam"
+ ],
+ "questions": [
+  "Why does a small sin become serious when a person persists in it?",
+  "Can a person plan to sin with the thought of doing Teshubah afterward?",
+  "What does Hobot HaLebabot say about sins committed behind closed doors?",
+  "Why is repenting only for sins between man and Hashem considered incomplete?",
+  "Why did Moshe Rabbenu throw down both of the Luchot after the Egel HaZahav?"
+ ],
+ "quality": "good",
+ "terms": "dont olam sin borei never people later against day cant ill need person small threw great repentance take teshuvah care fact focus sometimes thought written back big deal end forgiveness hand important luchot may meaning place read sinned sins time adam always becomes ben doesnt done fade good ground hands hes moshe thank thats violated advice ask came come continues didnt equally fellow greatness hashem himself humbling life man matter perhaps rabbeinu remember smashed teshubah though thrown today tomorrow vayashlech write writes away book bore bring case chavot comes commit delay eyes face feel fill following forget gives gods habit highlight hope jewish journey lamakom last left longer luach make miyadav miyado moment nobody open paradigm pasuk persist piece rabbis return saw saying sees shav shavua somebody sure system theres thoughts tishubah tov treat true trying violate violation whos wisdom without word worse wrote yourself 17th ability abirot abonotav accepted ach adultery ahead air alan almost alo already arrows ashrim aside assume ate aware bad becoming behind best bet bird bnadam bodei bone broa called cast change chapter cheat choice chovot class clear closed complete conclude conclusion consider continue couldnt courage death deceiving dedet default defeated describe desire desires different dire disappears discussing disrespectfully door doors drink eat egel elavavot else enjoy enough essentially ever every everyone exactly feels first fix flip forgive friend fulfill fundamental gam geneva genuinely gets give given god gotta greater growth hakini halevavot hamitzvot hashems hatmada hayom hazahav heart helene hell highlighted honor hours imha instead intact inyan itll ive kamoha katnut ken ketana ketib kidnap kina kitzatam knows kosher kri kriu laad lama larov lchavero lechaverot lgidulat lie long look lsichlut luchon made masechet matters matzponecha mayyeled measured mentions merry migazel might mikzat min months morbid mourn murder nafshi neemad nemar nest next note notice overcome panah partial particularly pearls permissible persists personal poem possible preparations priests private problem procrastinate profound public pursue put quickly quotes quoting raveinu reason rebuke rejoice relationship rely remembers respectful responsibilities rollercoaster second section seek seeking seem seems shamm sheasita shhatat shiashav shift shirk shoots short should show shuvah side sivan sketch speculation sponsored steal still taavatobahen tabet talalecha talking task tedi tell temo terms thabit thinks throw throws tiskul tismach together token torah triviality tzedah tzipur udii uktiv ukvar ukvaru umatmid umimavsideh understand unfortunately use val vavot vayashnech veahav vehadomena velo veonaa vindicate wander wanders wanted wants weighed whatever whats wonderful words work works worshipping writing wrong wronged yashuv yesterday yirmiyahu yishayahu yod yom yoma young המוות חַי יום מִחָּסִי מִכוּל",
+ "words": 2102,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

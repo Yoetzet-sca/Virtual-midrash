@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5rsafcrzTM6Cxys6C0Vqff",
+ "title": "Rabbi Moses Hidary | He Left and He Went, Vayetze | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A Question on the Pasuk in Perashat Vayesse",
+   "about": "Yaakov leaving Be'er Sheba and going to Haran, Beit HaLevi"
+  },
+  {
+   "at": 57,
+   "title": "Reasons to Move From Place A to Place B",
+   "about": "leaving place A versus wanting to reach place B"
+  },
+  {
+   "at": 171,
+   "title": "Rivka Tells Yaakov to Leave",
+   "about": "Berachot, Esav's anger, Ruach HaKodesh"
+  },
+  {
+   "at": 298,
+   "title": "Combining Both Motivations",
+   "about": "getting married, listening to his father and mother"
+  }
+ ],
+ "unsupported": [
+  "perashat",
+  "states",
+  "moving",
+  "someone",
+  "combining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Moses Hidary examines why the pasuk in Perashat Vayesse states both that Yaakov left Be'er Sheba and that he went to Haran. He explains a thought from the Beit HaLevi about moving from place A to place B, comparing someone who wants to leave place A with someone who wants to reach place B. The class explains how Yaakov listened to his mother to leave and obeyed his father to go get married in Haran.",
+ "subjects": [
+  "Perashat Vayesse",
+  "Yaakov",
+  "Beit HaLevi",
+  "Be'er Sheba",
+  "Haran",
+  "Rivka",
+  "Berachot",
+  "Ruach HaKodesh"
+ ],
+ "questions": [
+  "Why does the pasuk in Perashat Vayesse say both that Yaakov left Be'er Sheba and that he went to Haran?",
+  "What explanation does the Beit HaLevi offer about moving from place A to place B?",
+  "Why did Rivka tell Yaakov to run away from home?",
+  "Why did Yaakov's father tell him to go to Haran?"
+ ],
+ "quality": "good",
+ "terms": "place yaakov come mother told youre esav haran away goes good hes house leave left objective went bathroom beer brother class doesnt dont example father great home kill listen sheva sometimes theres angry answer back better fathers gives guys happy heard hot idea leaving married motivations parashah passage pasuk person pick probably question rivkas run shul sitting son stay thats tonight vayetze wanted wants whats abi action ago ahim alavi another beautiful bechorah bedroom begins beit belibo believe beracha berachot board breakfast call calls calms came cannot child connect couch days depends didnt die different dinner disappears discuss end explanation famous following gets getting give gotta guessing hakodesh halevi happens haq haram harana hawaii hear heart hopefully hoping ill important intro isha israel kahlicha keep kid kids knows learn leaves listening listens look main make man mary mebeer meev memiro mind misham moment mourning move noise noisy office old paddan parasha picks previous problem questions quick rabbi rahel ral ravka read reasons relaxing reservations return room ruach shabbat shava shes shot side sniff soon stand starts stayed stole story struck sudden sure table take talk tell thought time times together tomorrow torah ulam vanachimecha vayelech vayishma vayomer veargat veyimor wheres whole yaakovs year yiknubuy youll",
+ "words": 984,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

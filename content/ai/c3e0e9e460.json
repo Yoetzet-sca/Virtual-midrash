@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1lVu02MmoRoFNFIbHlHYza",
+ "title": "Hobot HaLebabot Episode 60",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ibn Pakudah on Teshubah",
+   "about": "Teshubah returning to Borei Olam"
+  },
+  {
+   "at": 99,
+   "title": "Reasons a Person Loses His Way",
+   "about": "Ignorance desire and peer pressure"
+  },
+  {
+   "at": 147,
+   "title": "Positive and Negative Commandments",
+   "about": "Correcting positive versus negative commandments"
+  },
+  {
+   "at": 298,
+   "title": "Mashal of the Doctor",
+   "about": "Doctor food and diet mashal"
+  },
+  {
+   "at": 344,
+   "title": "Steps to Return",
+   "about": "Review and thought for the day"
+  }
+ ],
+ "unsupported": [
+  "lose",
+  "serves",
+  "loses"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the introduction to Teshubah by Ibn Pakudah. He explains how a person can lose his way through ignorance, desire, or peer pressure, and how Teshubah serves as the path back to HaKadosh Baruch Hu. He also examines how correcting one's ways depends on whether one is negating positive commandments or doing what God told him not to do.",
+ "subjects": [
+  "Ibn Pakudah",
+  "Teshubah",
+  "Borei Olam",
+  "Positive commandments",
+  "Negative commandments",
+  "Desire overcoming intellect",
+  "Peer pressure and environment",
+  "Mashal of the doctor and diet"
+ ],
+ "questions": [
+  "What is the reason for Teshubah according to Ibn Pakudah?",
+  "Why might a person go off the derech and lose his way?",
+  "How does the approach to Teshubah differ between positive and negative commandments?",
+  "What mashal does Ibn Pakudah give about a doctor and a sick person?"
+ ],
+ "quality": "good",
+ "terms": "hes needs commandments person astray god gone supposed find positive process ways back day lost negating wrong desires doctor ignoring lord negative path people reason sick terms teshubah teshuvah therefore violating anyway around asked away baruch better change check continue desire diet different either falling forward great hanging himself hope identify identifying ignorant introduction moving order prey prone recognize repentance stay tishubah today told understand willpower word ahead alan approaching asking avoid avoided awesome beautifully become began beit bilvad borei brings categories cause chapter cheesecake chips class combination commanded considering continues correct decisions depending derech didnt discuss discussed done dont eat echari eleventh environment everyone failing fehashavat finding fix gavar goes hakadosh happened haqadosh healthy helene honor however ibn ignorance ignored important items lachsatou learn learned led life machshiswa made make making man mashal may meaning mena might mistake mitzvot mmeina months motivation myself note olam ourselves overcame overcome pakudah peer plan poor potato potentially prescription pressure principles problem properly rabbis reasons recalibrate recognized required returning shama sheavad sikhlo sivan solution sponsored steps struggle success sure surrounding talks tells thank theres thought topic torah tziyato underlying value vchata violate wants whatever willing within work works worship writes yesterday yitzro yourself",
+ "words": 995,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

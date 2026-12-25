@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2UYzSxMPiWYYqg1xfVZhZi",
+ "title": "Daily Mishna #87: Peah 4:11",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Grains in ant holes before harvest",
+   "about": "ant holes, kernels, Baal Habayit, leket"
+  },
+  {
+   "at": 96,
+   "title": "Kernels after the harvest starts",
+   "about": "harvest started, grains on top, grains on the bottom"
+  },
+  {
+   "at": 196,
+   "title": "The view of Safek Leket",
+   "about": "safek leket, doubt, grains for the poor, ani and ger"
+  }
+ ],
+ "unsupported": [
+  "categorized",
+  "holding"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 4:11, which discusses grains dragged by ants into holes in a field. It considers whether the kernels are categorized as leket for the poor or whether they belong to the field owner before and after harvest. The class also reviews a view holding that when there is a doubt about leket, it is left for the poor.",
+ "subjects": [
+  "Mishna Peah 4:11",
+  "Leket",
+  "Grains in ant holes",
+  "Baal Habayit",
+  "Anim",
+  "Harvesting a field",
+  "Safek leket"
+ ],
+ "questions": [
+  "Are grains stored by ants in field holes considered leket?",
+  "What happens to grain in ant holes if the harvest has not started?",
+  "How are kernels on top and at the bottom of an ant hole treated once harvest starts?",
+  "What happens when there is a doubt whether grain is leket?"
+ ],
+ "quality": "good",
+ "terms": "harvest holes leket brought field ants leave ones started people poor probably baal bottom grains habayit even kernels mishnah owner part point question take time back considered dont ground thats therefore theres theyre top allowed aniim didnt doubt entire entitled found harvested home keep left made person post since situation still tell yet action actual ago already ani anim aniyim ant argues automatically baalabayit balabayit belong bring brook concept consider deep different dig discuss doesnt dragged drops eat eid elionim extra families farm find ger give grab grain habitats haelyonim hanem happens harvesting hasnt hatachnonim himself hole house ilyonim itd jore kept kocirim laaniyim later lechicht lick limud long malim matter may midst money next nothing obligated onto opinion provide reapers rebim rishnah safeq safik safiq scrounge season separate shall shel shelaachar somebody stalks standing start suffix sustenance tachtonim taken talk talking though trying valhavais werent whatever wheat whether whole youre",
+ "words": 803,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
