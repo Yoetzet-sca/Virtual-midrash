@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:5621b120-d518-4883-928a-f7b21a147c21",
+ "title": "Unpacking Midrash - Vaera, Episode 1",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Frustration at the End of Parashat Shemot",
+   "about": "Moshe Rabbeinu, Paro, and the workload in Mitzrayim"
+  },
+  {
+   "at": 45,
+   "title": "The Makot and the Singular Frog",
+   "about": "Pasuk in Perek Het, Makat Dam through Barad, and Sefardea"
+  },
+  {
+   "at": 142,
+   "title": "Rabbi Akiva and Rabbi Azar ben Azariah",
+   "about": "Agadot, hitting the frog, and the mating call"
+  },
+  {
+   "at": 191,
+   "title": "A Life Lesson from Hitting the Frog",
+   "about": "Solutions, pushing harder, clarity of mind, and different approaches"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "refers",
+  "citing",
+  "derives",
+  "rather",
+  "frustration"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses Parashat Vaera and the plague of frogs in Mitzrayim. He shares a Midrash explaining why the pasuk refers to the frog in the singular, citing Rabbi Akiva and Rabbi Azar ben Azariah. From the Egyptians hitting the frog over and over, Rabbi Tobias derives a lesson about finding a different approach to problems rather than pushing the same solution harder.",
+ "subjects": [
+  "Parashat Vaera",
+  "Sefer Shemot",
+  "Makot",
+  "Makat Sefardea",
+  "Rabbi Akiva",
+  "Rabbi Azar ben Azariah",
+  "Agadot",
+  "Egyptians hitting the frog"
+ ],
+ "questions": [
+  "Why does the pasuk describe the plague of frogs in the singular?",
+  "What happened when the Egyptians hit the frog according to Rabbi Akiva?",
+  "How did Rabbi Azar ben Azariah explain the arrival of the frogs in Mitzrayim?",
+  "What lesson does Rabbi Tobias take from the Egyptians hitting the frog over and over?"
+ ],
+ "quality": "good",
+ "terms": "solution frog problem akiva came frogs change different midrash time dont frustrated harder life moshe results trying work aharon approach day doesnt egyptians every fact giving hitting hope keep land mitzrayim need parasha parashat pasuk rabbi ribi singular stop worse agadot asks away back begin clarity come covered creative differently first hand happens headspace help hit instead jewish kept learned makat mitsunayim moment new paro people pushing put rabbeinu second separate seven shemot should simple theyre water whacking yielding 19th according ador ahead another answers aside assuming azar azariah barad beautiful begins ben bet better blazar boreola breath build call case changing chet coming continue conversation daira dam deep definition demands derashot elementary end entire essentially everyone everywhere exacerbating exactly fall famously fantastic faradeah filled find follows fun games gentlemen gets great haaretz happening hey hopefully including insanity kids kill ladies last leave lesson make makot materials mating means meme mind name needed number obvious often original ourselves pasha perek pirush plague plural point prey procreated push pushed question quota quotes rabbe raises running saying school sefaradea sefir send sephardia set shavua situations solve stays stick stopping sucked symbolic take takes taking teaching tells ten tevet thought today tov try using vaira vatecha vayet veera waters week weeks whack whats wherewithal whole working worry writes yet yielded",
+ "words": 967,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

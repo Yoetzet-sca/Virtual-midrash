@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2347645859",
+ "title": "Why Do We Say \"Va-Yikhulu\" Three Times on Friday Night?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Saying Vayikhulu on Friday Night",
+   "about": "Gemara, creation, angels, and atonement"
+  },
+  {
+   "at": 148,
+   "title": "The Midrash and Saying It Three Times",
+   "about": "Rishonim, lost Midrash, kapara, Arizal"
+  },
+  {
+   "at": 252,
+   "title": "Tosafot and the Rosh: Practical Explanations",
+   "about": "Yom Tob on Shabbat, Amida, family at home"
+  },
+  {
+   "at": 363,
+   "title": "Vayikhulu as Testimony",
+   "about": "Standing, Shulhan Arukh, two witnesses"
+  },
+  {
+   "at": 423,
+   "title": "Perashat Hukat and Yeshuot Yaakov",
+   "about": "Rabbi David Abu Dharam, Para Aduma, rasha testimony"
+  },
+  {
+   "at": 593,
+   "title": "Reflecting on God's Role in Creation",
+   "about": "Lightheadedness, sin, recognizing God's involvement"
+  },
+  {
+   "at": 705,
+   "title": "Traditions and Finding Meaning",
+   "about": "Pesah Seder story, grandmother, custom"
+  }
+ ],
+ "unsupported": [
+  "sharing",
+  "seder",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the custom of saying Vayikhulu three times on Friday night, in the Amida, after the Amida, and at home during Kiddush. He explores explanations from the Gemara, Rishonim, a Midrash, and later authorities, including concepts of testimony and atonement for sin. He also discusses how communities find meaning in long-standing practices, sharing a story about his grandmother at the Pesah Seder.",
+ "subjects": [
+  "Saying Vayikhulu on Friday night",
+  "Gemara on partnering in creation",
+  "Atonement for sin",
+  "Tosafot and the Rosh in Masekhet Pesahim",
+  "Standing for testimony after Amida",
+  "Tur and Shulhan Arukh",
+  "Rabbi David Abu Dharam",
+  "Yeshuot Yaakov",
+  "Perashat Hukat and Para Aduma",
+  "Pesah Seder family story"
+ ],
+ "questions": [
+  "Why do we say Vayikhulu three times on Friday night?",
+  "What does the Gemara say about a person who says Vayikhulu on Friday night?",
+  "Why do people stand and say Vayikhulu out loud after the Amida?",
+  "How does Rabbi David Abu Dharam connect Vayikhulu to Perashat Hukat?",
+  "What does the book Yeshuot Yaakov explain about testimony and atonement?"
+ ],
+ "quality": "good",
+ "terms": "thats three times saying vaychulu friday night testimony amidah gemara asher mention mentioned always grandma midrash moment youre atonement interesting later should afterwards dont first person speak theres certain creation even eyes individual kapara practice rabbis reason already came cant clever doesnt earlier gods nature notion others per place reality rosh second significant sin statement whats abu another appropriate business chukat cites david dharam existence fact home idut involvement jewish law meaning need never parasha people practical rabbi rather return rishonim several silan simple speaking standing tell testify testifying throughout uma understand yaakov yom achieve achievement adonai ago amida angle answer approach attest authorities back baruch began beginning certainly chachamim cite class created dam debate earth else end envisioned experience explanation falter familiar father find finish finished focused front fundamentally give goes grandmother hakadosh heavens hundred idea initial knew life lightheaded maintain make meant mentioning mind para places positive post pray reasons regards result sense sfardea shabbat significance silliness sit somehow sorts sourcing specifically success suggest supposed talked talmud tosfot try tur umasilan understanding vision word write years yeshuaot zechel 17th able accept achieves addition aduma ailui akinim alav alea alternatively altogether amazing amen ancient angels angles anyone appended appreciate arizal artificial aruch asa assisting assumed atoned attesting attributed audible average avi avonot bahmum bara basic became becoming begin ben bereshit big bilo biriat birthed book breakfast breaking briefly bring brings bshabbat btron byyom canon carefully catch century chalas chazakah chulu chulut circumstances cited claim clean clear collective come commentaries commentary communal community concept conceptual conclude congregation continuing convincing creating creativity custom davkov debating dedicated dementia derashot didnt different digest dignified droplets early easier edition egyptians elohim embrace enactment engagement excited expect explanations explicit family felt five follows folly foremost forget fruition fulfillment full fully generations genius german gets getting gleaning god granted hachayim hadirashot hahagahot hand haqamim hard harmfully hashalam hatorah head heard household hukah ignorance ignore ignoring ill import indeed influence initially inject injected inserted insignificant interpretation invalidated ironic isiyat issue jackson kaparat kept kiddush kingship knis known laasot leaol least leil level lightheadedness line lines literal literature loala locate located long longer looking maaseh magical maimonim maseche means medieval melachto melech members mentions mephashim mequbalim midrashim might minds misraim missing mornings mother mumbling mystical mysticism mystics name nation nishmat nishmatos notwithstanding often oftentimes onset open opinion orzaru ourselves owed parashat partner partnering past pause personal persons pesach pesachim pesachin point powerful prayer presence present primary proficient proved proves purity purposeful question questioned quoting raavya rabbinic rahmana raise rasha read realizing reasoning rechulu reflect reflects reichulu relationship remez remind repeatedly resh rishoni samechet saved saw scratching search searching seek seems segment segue semi senior seven shabbats shaloms shamaim shechaliyot shehaliot shohan shualina silently siman single sins sirurah situation siva six smile someone sometimes spanish speaks spoke stand start still stopped story strength striking stupid suggested suggestion suggestions suggests summarize sure swallow table take talk talking tefillah teshubah threefold tihi tired tob tobe took top torah tosvot totality trace tradition traditional traditions transform transgressed tremendous turn twice type underlying unfortunately vaaretz vav vaykhulu voice wanted wasnt week weeks werent wine without wont words writes year yeshua yesterday yourself",
+ "words": 2482,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

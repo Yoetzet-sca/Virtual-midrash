@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:e14c9264-ff02-4562-a4c2-8d6dff8798bf",
+ "title": "Ḥullin 20 - A Head of the Game",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Moving the Simanim to the Back",
+   "about": "B'nei Rabbi Hiyya, melika from the back, moving pipes"
+  },
+  {
+   "at": 238,
+   "title": "Rabbi Yannai's Proof from the Mishna",
+   "about": "Mishna differences between shehita and melika, sawing motion"
+  },
+  {
+   "at": 650,
+   "title": "Shemuel's Rule and Ikur in Birds",
+   "about": "Shemuel, ikur of pipes, melika at the head slope"
+  },
+  {
+   "at": 1178,
+   "title": "Ze'iri on Broken Neck and Cut Flesh",
+   "about": "Ze'iri's rule, nebelah, tum'ah, Masekhet Zebahim proof"
+  },
+  {
+   "at": 1476,
+   "title": "Melika with a Knife, Halada, and Dores",
+   "about": "Invalid melika with a knife, halada, dores"
+  },
+  {
+   "at": 1725,
+   "title": "Questions Against Ze'iri and Havdala",
+   "about": "Rava and Abaye, Olah bird, cutting two pipes, havdala"
+  },
+  {
+   "at": 2013,
+   "title": "Rabbi Zera and the Baraita",
+   "about": "Rabbi Zera in Eretz Yisrael, Rabbi Ammi, baraita on cutting flesh"
+  }
+ ],
+ "unsupported": [
+  "zera"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines teachings on the laws of melika and shehita from Masekhet Hullin daf 20. He discusses whether a Kohen may move the simanim to the back of the neck and how shehita rules apply to birds. He also explores Ze'iri's rule about a broken neck and cut flesh, and how melika can be done without making the bird a nebelah.",
+ "subjects": [
+  "Differences between shehita and melika",
+  "Moving simanim to the back",
+  "Ripping out pipes (ikur)",
+  "Ze'iri on broken neck and cut flesh",
+  "Melika done with a knife",
+  "Halada and dores",
+  "Havdala in a bird for an Olah",
+  "Rabbi Zera and Rabbi Ammi"
+ ],
+ "questions": [
+  "Can a Kohen move the neck pipes to the back before doing melika?",
+  "Does the rule of ikur apply to birds as it does to animals?",
+  "Why does melika done with a knife make a bird a nebelah?",
+  "How can melika be done without making the bird dead before the pipes are cut?",
+  "What cuts are needed when separating the head of an Olah bird?"
+ ],
+ "quality": "good",
+ "terms": "shechita melika thats back pipes good cut bird youre animal majority mishnah knife problem already flesh neck according coming even dead head case forth teach torah move should theres answer bone first simanim comes cutting law opinion rabbi still therefore against fingernail ikur means regarding kosher nail necessary pipe proof separate straight true cause doesnt either hes nevela second shemuel statement alive birds body cuts dont place point rav save sense teaching terefa tumah use amar bshita cannot chiyah come different enough ikor last leave make makes meaning moving need proper sages side skin taught went whole words allowed amad ask broken called considered dores exclude follow front high instead kohen kol live milika nebelah nevelah ones part pasul pressing question rami ripping saying siman similar sons started take teaches whatever animals apply avdalah banan bmelika bnei bones break concealing dislodged ela end halada infer injury kashir korban laws line long machazir miut motion ola options press rabbanan rather rava reason rebi roshua rule ruling separating shechitah shekita since slope sufficient thumb valid wait yesh zeidi ababa abiyad able add adjacent although amiyah amre anayi another applies around attached author avchista bad bar baraita barayta barchanah biologically bni breaks bshechita bshichita column continue davka definition degree derive diverted eat entirety equivalent explain fact fine gets goes help heres however ikud intact invalid invalidate iri kana learn maneuver masechet meant minority mitzvah name nevertheless olah opinions order possible process properly ramiya ravina ravine read rest saw sawing sever shi spinal spine state summary talk talking tameh taof terabanan third thirds though thought throat time tooth totally uses version vertebrae wants whos wrong yanay yechezkel youll young zehidi abayah abhi abin abiyil abraita accept accounting action adonai afana ago allah always ama amen amir amri answers anymore anyone anytime anyways applied areas asseh assuming astonished avdala avkana azabar barich barkisi baruch basement becomes becoming bemelika bemilikah beroshua better biameh bishimon bmalikah byirmiah calls cant carries cases certainly chaf chata chidush cited coin compare confirm consider continued continues copying daf dala damar dapim deamar demolich didnt difference differences directly disagree disagrees discussion disease distinction distinctions done downwards edi eidi elah else ends entire eretz eskel ever exact example excludes explicitly exposed extra figured find fix follows found garments general gives giving great gullet haamre habdalah hachemana hakom halachically haomedu haoref hapapa happened hatam hatat havdala havdalah healthy heard hell heskels hides hiding holin house huna hunah ikad immediately incline including inference insert inside institute interpretation invalidates itll itself jaw kane kasher kashyat kekulo keman kibhehmaa kibishita kideh kinegdo kiz kola kula lachore lama language leah learabhi learned learning least leaves left leman lenient leof leolam limeutei list listed lkayem lmeuteh look machloket mahalid maik main maki makiv maneh meat medoraita meechagimidila meets memad mention mentioned merlika mibhehmaa mideoraita midivre might mikom milikan milita mimolol min mind minds misbab misvat mitanena mitzvat miyab mla modify molek molichum moment months moved must namehi nape near nearby nebuchadnezzar never nevi next nice nikabelu nimsa normally obligated odif opposed opposite option origin otherwise pasu pasuk pasur paw peliga performed perhaps person peshita polpo previous prove pulled punch push pushing putting quoted rabbis rapaapa rat rebichiyah rebizadah reconcile refutation regular reject remains removed repeating repetition require required response ripped rovin rubo rulings sabah sabrila section seiri separated seven severed sewing shanaim shechitata shekent shen shenayim shimuel shot simple sitting slanted sofrim solve somehow someone someones somewhere source special stabbed stabbing start starts sticks story stringent stuff supports supposed sure taaf takes taking talks tanyam tazohi tekataneh telling teshuvatan thinks told top touches towards typical umarabhi umolek underneath unlike usable using utzimani vamen vechimet velo versa veshet vice vikad vsipodin ways wearing whats whenever windpipe without wont word wouldnt yech yesterday yet yisrael youd zavachim zeidis zerah zeridis",
+ "words": 5505,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

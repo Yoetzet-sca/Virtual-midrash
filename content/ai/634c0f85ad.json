@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:bd619c40-9f1a-4ebd-94f1-e4eda385d79b",
+ "title": "Ḥullin 25 - Tuna Skin Used for Ancient Sandpaper",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Airspace and Exterior Tum'ah in Earthenware",
+   "about": "keli heres, airspace, sherassim, exterior contact"
+  },
+  {
+   "at": 320,
+   "title": "Challenging Qal Vahomer with Sealed Vessels",
+   "about": "samid patil, corpse tum'ah, qal vahomer derivations"
+  },
+  {
+   "at": 605,
+   "title": "Four Derivations from 'Tocho'",
+   "about": "airspace of earthenware, inner vessels, protection from tum'ah"
+  },
+  {
+   "at": 860,
+   "title": "Unfinished Wooden and Metal Vessels",
+   "about": "golem, flat vessels, susceptibility to tum'ah"
+  },
+  {
+   "at": 1012,
+   "title": "Finishing Stages and Tuna Skin Sandpaper",
+   "about": "smoothing wood, tuna skin, hollowing out vessels"
+  },
+  {
+   "at": 1188,
+   "title": "Metal Standards and Bone Vessels",
+   "about": "reasons for metal rules, bone vessels, goat horns and hooves"
+  },
+  {
+   "at": 1410,
+   "title": "Teruma and Ma'aser for Bitter and Sweet Almonds",
+   "about": "bitter almonds, sweet almonds, stages of development"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "exterior",
+  "contrast",
+  "scriptural",
+  "stages",
+  "status",
+  "vahomer",
+  "derivations",
+  "standards"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the laws of tum'ah concerning the airspace and exterior of earthenware vessels in contrast to other vessels, analyzing the scriptural sources in Vayikra. He details the stages at which unfinished wooden and metal vessels become susceptible to tum'ah, noting the ancient use of tuna skin for smoothing wood and the status of bone vessels. He concludes with a discussion of the Mishna regarding when bitter and sweet almonds become liable for Teruma and Ma'aser.",
+ "subjects": [
+  "Earthenware vessels and airspace tum'ah",
+  "Derivations from Vayikra 11:33",
+  "Sealed vessels and corpse impurity",
+  "Unfinished vessels (golem)",
+  "Wooden vessels versus metal vessels",
+  "Tuna skin as ancient sandpaper",
+  "Susceptibility of bone vessels to tum'ah",
+  "Teruma and Ma'aser for almonds"
+ ],
+ "questions": [
+  "How does an earthenware vessel differ from other vessels regarding tum'ah contracted through its airspace?",
+  "Can a secondary vessel inside an earthenware oven protect items within it from tum'ah?",
+  "At what point in the crafting process do wooden and metal vessels become susceptible to tum'ah?",
+  "How was tuna skin utilized in the finishing of wooden vessels?",
+  "When do bitter almonds and sweet almonds become liable for Teruma and Ma'aser?"
+ ],
+ "quality": "good",
+ "terms": "tameh vessel thats become inside earthenware theyre even airspace metal vessels made tumah outside touching becomes liable tahor tocho food yet finished pasuk small talking another doesnt almonds bitter itself learn cover different make open receive rim useful wood edible means still sweet touches wooden word already bone closed dead developed fastened golem law oven put rabbi should since situation state therefore unfinished apply big cannot comes difference mustard nachman take theres touch wall answer ask base becoming bekle called didnt expensive fact first fully general goats handle impurity include kavachomer kol learned mishnah mouse ones opening part prove rab regarding smooth susceptible tahol toho use version wants applies argue bones case chomer completely corpse dont explain flat gems haaser hammer hand hollowed horns kav kava kelim lacking meaning mit next ornaments plans raw second seeds shape source stone tahod tamay tamein teach teme tirmam top twice usable vchad whats yoseh according adorn amad animals banan barahava based bklicheres bkola board bowl category continue convey dangles domesticated easier father following four gaban gemara goes goleme grow haamor haneh hatita hold hollow hollowing honorable hooves imagine infer keleaetzem kelicheres kifiza klicheres last leather level liquid log maased maishina matacho matachot material materials matter mechusar mikveh missing naga non notice obvious parallel patil patur plain purify received receives rest ripen samid sealed seed shel strike teaches temein tent test though totally true trumah try tube tucho ummin upon velo wait whether youre abtolmos ached adonai afa against agrees ahalacha alav amar amen analogy ancient answers anymore asher asheri asks available avir aviran avirov ayetz back baraita baruch bekava ben betocho betochow betta bird birds blech body bottom braita branch break bring call cant cause certain certainly chad challenges che cheres chomed clear come coming common considered consumption context covered cup cutting damu dangled dangling davar decorations defect detanor dignitaries disagree disagrees earthen eaten ekshavav ela else eno entering esparaita establish etz every except exclude explains extent extra falls false fasten filu final find finishing fire fruit gabo gemadai generally gets gizara goat golmeh grooves gufeh haba habanan hachomed haizim hakarnaim hakelim halacha half halfway haomer harder hasnt hatelafayim havent havey hes hoilve homet honor hose however immediately important included includes inner insert instance intending intends iqabenaihu ishmael isnt israel item items izim jar jut kamani kavach kechlea kele kelea keleayas kenaga kereh kili king kisui klishetef large lavi laws layer leolam leravadah lesher letaameed letame lid lim lomar long looks lravah maah maasad maaseh maaser main making man marim market maser mechusad meel mehen mentioned middle migabo might mikavachomer mikdash min minahanemileh mishnayot mitameh must name need nevertheless new nimsa nimsar nodin obviously opposite ornament ornamental ortherware owner pasug people person peshita peshutahem piece pishelonaga primary protect protected protects proved pure purified purposes rat rav ravadah ravah reach receptacle reject rejects remains requirement rinsed ripe roast room rub sandpaper scenarios seen sell separate series set shall shava shave shelonaga shemit sherasim sherez shetef side significant similar situations six skin skipped smoothed sold son specific spread started statement steps sure sweeten sweeter taamud talks tanakh tanya taumet tehorin tenor teruma third three tinur titchatau transfers tray truman tuman tumar tumat tuna type types ulecha usage used using vamen vapapii vayikra veafilu veazdaa vechol veiluhen versa vice vihekeli vviochanan walls ways within work works wouldnt wrong yisrael yitma yohanan yonatan",
+ "words": 4037,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

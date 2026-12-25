@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1IP4bn0MCt4fHxJlhQtLlR",
+ "title": "Hobot HaLebabot Episode 84",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to the Summary of Hobot HaLebabot",
+   "about": "Ahabat Hashem, concluding the book, ten headers"
+  },
+  {
+   "at": 102,
+   "title": "Reminders for Worldly Matters, Difficulties, and Ego",
+   "about": "worldly matters, bitahon, obstacles, humility"
+  },
+  {
+   "at": 151,
+   "title": "Reminders for Free Time, Happiness, and Pleasure",
+   "about": "free mind, beauty of the world, abstinence, self-control"
+  },
+  {
+   "at": 197,
+   "title": "Repentance, Tefillah, and Self-Control",
+   "about": "repentance, tefillah, guarding tongue, controlling limbs and senses"
+  },
+  {
+   "at": 294,
+   "title": "Carrying Reminders Through Life",
+   "about": "roller coaster of life, Bore Olam, upcoming summary"
+  }
+ ],
+ "unsupported": [
+  "maintain",
+  "help",
+  "matters"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias reads the conclusion to the final chapter on Ahabat Hashem in Hobot HaLebabot, which introduces a summary of the ten chapters. He reviews various life situations where these short headers remind one to maintain bitahon, humility, self-control, and repentance. Rabbi Tobias explains how these reminders help one guard the tongue, control thoughts and limbs, and cling to Bore Olam.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Ahabat Hashem",
+  "Kotarot (headers)",
+  "Bitahon",
+  "Humility",
+  "Self-control and abstinence",
+  "Repentance",
+  "Tefillah",
+  "Guarding the tongue"
+ ],
+ "questions": [
+  "Why does Hobot HaLebabot boil its ten chapters down into short headers?",
+  "What reminder is given when one faces difficult challenges or obstacles in life?",
+  "What should be remembered when one has an ego or feels pleasure and happiness?",
+  "How do the headers address tefillah, speech, and controlling one's senses and limbs?"
+ ],
+ "quality": "good",
+ "terms": "should reminded summary hashem remind youre book control day discussed kotarot life yourself dont find free god headers involved mentioned remember ten time writes angry bore challenges chapter chavot coaster culminating facing great hope hopefully later meaning olam roller situation thank torah week worship 16th abstinence act actions acts ahavat ahead ala alan amen around asar astray awesome bbitachon bdivrei beautifully beauty best binyan bitachon boil boils btamuz carry celebrating challenge chapters chushecha class cling conclusion contemplating culminates defiant desires different difficult divre ego elohim else end essentially everyone excitement face fashion first focus forget getting give glory graced greatness guard halevavot handy happiness harness high honor humility ideas inside introduces introduction kiruchah knowledge lachsom larger last levavot levy limbs look love lshoncha make may meaningful measure mentions mercy michelle mind mitzvot moment months narrow need notes obstacle olamcha oneness particular pick pleasure position practices proper put read reflected reflective relationship religion reminders repentance revelry rule sar scenarios secular self senses share shiva short shortened sponsored state stay straight summarize sure take tammuz tefillah thanks thought thoughts tihyeh times tizkeh today tomorrow tongue topics uniqueness using veleesor vim virtuous ways whether wholehearted wholeheartedly wife world worldly worries yaz",
+ "words": 759,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
