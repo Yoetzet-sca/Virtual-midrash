@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1cZQWyeS6Cjwet7QkcJtVK",
+ "title": "Hobot HaLebabot Episode 65",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "A Person Who Sinned versus a Saddik",
+   "about": "Hobot HaLebabot and Gemara question on repentance"
+  },
+  {
+   "at": 46,
+   "title": "Repentance for Positive Commandments",
+   "about": "Masekhet Yoma and equal footing after Teshuba"
+  },
+  {
+   "at": 140,
+   "title": "Repentance for Negative Commandments",
+   "about": "Humility before Bore Olam and being superior"
+  },
+  {
+   "at": 239,
+   "title": "The Trap of Pride and Pretentiousness",
+   "about": "A wise man's teaching on arrogance versus humility"
+  },
+  {
+   "at": 352,
+   "title": "Willpower and Permanent Change",
+   "about": "Pulling away from desire and learning from mistakes"
+  }
+ ],
+ "unsupported": [
+  "difference",
+  "perform",
+  "protects",
+  "versus",
+  "trap"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a question from Hobot HaLebabot regarding whether someone who sinned and did Teshuba is equal or superior to a Saddik who never sinned. He explains the difference between failing to perform a positive commandment and violating a negative commandment not punishable by karet. He also addresses how humility from repentance protects a person against pride and pretentiousness.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Teshuba",
+  "A Saddik who never sinned",
+  "Positive commandments",
+  "Masekhet Yoma",
+  "Negative commandments",
+  "Bore Olam",
+  "Humility and pride"
+ ],
+ "questions": [
+  "When is a person who did Teshuba considered equal to someone who never sinned?",
+  "Why can someone who repents from a negative commandment become superior to a Saddik?",
+  "What did a wise man tell his students is worse than sinning?",
+  "How can making mistakes act as a catalyst for permanent change?"
+ ],
+ "quality": "good",
+ "terms": "sinned never someone person commandment day fight punishable question equal feel humility meaning positive sin teshuva therefore able away case catalyst chavot complete desire didnt gemara greater may negative teshubah answer arrogance change fact footing halevavot himself hope keep leaf mistakes new place pull sense shame sinning sins stands superior tasted teshuvah thought 18th afraid against ahead alan allow allows already anecdote ashim asked asset ate avoided back based beth better bore brings candle category chapter classes committing considered considers constant credit cut delete derech different doesnt downfall dululav ego eno even everyone failing failures fantastic fighting first forever forgiven forward front fulfill fully future gave gives great greatest grounded grow guy guys halin harder hashav hata helene hes high hold holds honor hora humbled idea identifies interesting itself journey joy karet karit kmi knows kosher leading leaves less life livavot look making man masech mentioned mikomo missteps mitzvah mnahed months narrow negated next olam opens opposed overcame permanent pleasure pretentiousness pride process rabbi rabbis regard remembers reminded repentance repented righteous sadiq satiation saw saying scenarios second section shammah sheikh shlo sit sivan sometimes sources sponsored spot stand staying still straight students sukkah sukkot teshumbah thank thats time tishubah today turned turns tzaddik tzitzit use vehicle violated violates violating wear went whatever whenever willpower wise worse writes yoma zaz",
+ "words": 924,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

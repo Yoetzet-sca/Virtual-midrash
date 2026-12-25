@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:8e147cfb-2b1f-42af-ac59-128f4ce2ccbb",
+ "title": "Menaḥot 105 - Donating All 1,830 Possibilities",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 6,
+   "title": "Which Mincha Fulfills an Open Vow",
+   "about": "Rabbi Yehuda, minchat solet, and biblical order"
+  },
+  {
+   "at": 340,
+   "title": "Singular and Plural Vow Language",
+   "about": "mine mincha and inferring one or two offerings"
+  },
+  {
+   "at": 754,
+   "title": "When the Vowed Type Is Not Remembered",
+   "about": "bringing five types versus fourteen possibilities"
+  },
+  {
+   "at": 931,
+   "title": "Abaye on Making a Condition",
+   "about": "Rabbi Shimon and bringing twenty loaves with a condition"
+  },
+  {
+   "at": 1056,
+   "title": "The Safek Mesora Case",
+   "about": "bringing an Asham that may be a Shelamim"
+  },
+  {
+   "at": 1439,
+   "title": "Vessels, Kemisa, and Leftover Oil",
+   "about": "taking the komets and oil given to Kohanim"
+  }
+ ],
+ "unsupported": [
+  "without",
+  "clearly",
+  "additional",
+  "taken",
+  "done"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the teachings in Masekhet Menahot regarding someone who vows a Korban Mincha without clearly specifying the type or number. He analyzes how someone who does not remember which meal offering he specified can fulfill his vow according to Rabbi Yehuda and Rabbi Shimon, including whether five offerings or additional possibilities are needed. He also explores whether one can make a condition when bringing loaves, how Kemisa is taken from separate vessels, and what is done with the leftover oil.",
+ "subjects": [
+  "Korban Mincha",
+  "Minchat Solet",
+  "Rabbi Yehuda and Rabbi Shimon",
+  "Wording vows in singular and plural",
+  "Halot and Rikikin in an oven-baked Mincha",
+  "Safek Mesora offering an Asham",
+  "Making a condition on offerings",
+  "Kemisa from separate vessels",
+  "Leftover oil for Kohanim"
+ ],
+ "questions": [
+  "Which Korban Mincha must someone bring if he vows an unspecified meal offering?",
+  "How does the law treat a vow that combines singular and plural words like mine mincha?",
+  "How many offerings must a person bring if he does not remember which specific type of Mincha he vowed?",
+  "Can someone bring twenty loaves and make a condition to cover multiple combinations according to Rabbi Shimon?",
+  "What is done with the leftover oil when halot and rikikin are brought together?"
+ ],
+ "quality": "good",
+ "terms": "bring mincha thats halot menachot type mishnah plural therefore five types shimon half rabbi first korban loaves singular even ten hes should vow rikikin condition different dont min make oven animal doesnt baked baraita case komets means modifier oil someone theres vessel youre according answer bishimon either however kohanim mine take talking youll altogether chapter follow goes mentioned minchat part problem already amar ask fact fried hashem kolban lecha look offering possibilities shalim special tehillah though vowed alay beudah braita bringing brings called cannot comes comet day fulfill good hell help infer inference leftover log makes multiple opinion person pesukim plain reject remember rikikim saying second separately shalamim solet takes tell uda wafers whatever amount author back bimeir cant category days eat entire keribi language lugim made mesorah might minchas mix next notable offerings ola pan possibility rather specified split taking tzolet understand upon voluntary wants within word yavi able agree alright among another badaita beginning ben bird bowl brayta bull cases clause damar deep gave give goat hare hasolet hed indicate kaamar kevan kikin kodashim komet komis korbanot lamb land least limiting long lots match matter mechesa mesodah methodology mevi minachot misura myself nine number obligation ones order patach perhaps promise purification put reconcile rekikim separate sheteh since small specify still stringencies takrib tanah teaches techila telling three thumb toe toreem try vayikra work wouldnt yehudah yudah abai acer add adonai afilu against alba amen analyze animals anybody anyone application appropriate argue around asefah assume assuming avad aval avowed azai azariya baama baed baka banan barita baruch based bdi beama beavad better big birds bishavon bnai breast brought calculation certain chadah chadas challenge changed combination combined commentary conclude conclusion considered continuation cooked correct covered deal declared definite dei dekula designated destroy destroying diavad didnt difference dikhti dilma disagreement donates easy eaten eating ebreitah echad eight ela ended esre esronot every everybody expensive explains explanation explicitly extra fatah fit flock focus following foolproof fulfills full gets gift guy hadah haikra hakatub hand hands haof haomer hapapa harte hasan hatechila hechikamat heres hihi himself hoil hoilu ideally ika ill ilu important ina includes increase interpretation irmia isnt itself kaamad kama karyan kemasim kikim kimizah knows kodba kodesh kol korbanoh ladonai later law leave left lesser libation listed logical machavat machloket mafei mahu majority male man mark masechat mateu matne may meal meaning meant meat meata meir mentions mesabar mimine mind mineh minimum minority mixed mnemonic msodah must nam name nasham necessarily need nevesh nice night north obvious olam open otherwise ourselves outcome pasuk peace people perfectly permitted peshita pick pisukim placed plus possibly proof purified putting question questions quoting rabbanan rabbis read rebiy refer refers regarding rejected rekikin rely remind representation resolved rest safek sages sapukah saw seems sefeq semicha sense separating shaminan shechitat shouldnt sides simana simicha single slaughter solves sorry soult sound sounds specific status stick stipulation stringency sub subcategory sufaiset sure tachila tamincha tanaho tanakh tanur taught tells terms thatll theyre thigh throw till time together took top torah torim tradition treat trying tub twenty tzafek umay umikamat unanimous use used vamen various veha vessels vezot vows vrata vuhakatub wait wave wed whether whichever whole wine wonder words worse yavishetayim yisadon yonah youd zevachim",
+ "words": 4356,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

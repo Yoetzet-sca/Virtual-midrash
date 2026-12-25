@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7pUfcMhfYO6JV8kPKQ80ZD",
+ "title": "Daily Mishna #89: Peah 5:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Forgotten Standing Stalks",
+   "about": "standing stalks overlooked during harvest"
+  },
+  {
+   "at": 51,
+   "title": "Proximity to the Uncut Section",
+   "about": "stalk bending toward uncut grain and handful cutting"
+  },
+  {
+   "at": 158,
+   "title": "A Stalk of Leket in a Pile",
+   "about": "leket mixed in a pile and tithing rules"
+  },
+  {
+   "at": 253,
+   "title": "Possession and Exchanging Leket",
+   "about": "question of poor person taking possession"
+  },
+  {
+   "at": 300,
+   "title": "Granting Ownership of the Entire Pile",
+   "about": "solution of granting the pile and returning it"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "concerning",
+  "must",
+  "proximity"
+ ],
+ "claims": [],
+ "summary": "This class analyzes a Mishna in Masekhet Peah concerning forgotten standing stalks and stalks of leket. It examines how close an overlooked stalk must be to uncut grain for it not to belong to the poor person. It also addresses how a farmer handles a stalk of leket that is mixed into a pile of grain.",
+ "subjects": [
+  "Mishna Peah",
+  "Forgotten standing stalks (shikhah)",
+  "Proximity of overlooked stalks to uncut grain",
+  "Cutting grain with a sickle in one handful",
+  "A stalk of leket mixed into a pile",
+  "Tithing produce and exemptions for leket",
+  "Exchanging a stalk with the poor person",
+  "Granting ownership of a pile to the poor person"
+ ],
+ "questions": [
+  "When is a standing stalk of grain considered forgotten and left for the poor person?",
+  "How close must an overlooked stalk be to the uncut section to stay with the farmer?",
+  "What should a farmer do if a stalk of leket gets mixed into a pile of grain?",
+  "Does grain given to a poor person as a substitute for leket need to be tithed?",
+  "How can a farmer exchange a stalk with a poor person who never took possession of the leket?"
+ ],
+ "quality": "good",
+ "terms": "person leket stalk poor pile ani giving field section forgotten grain hes thats unharvested consider give mishnah rest standing stock another close considered enough far keep obligated part take wasnt already away bottom cannot chapter entire farmer harvested liquid owner piece possession transaction whole youre answers area assume baal blian cant cut exchange fell first forgot grab harvest item left leketh lick maasad make mixed next overlooked real return saying still together whatever wouldnt abayit achat afterwards albaa allowed aniyim assumption back barn bchol becomes begadish belongs bent ble bolet brought bundle bundles called case change collected comes commentaries course cutting deal doesnt done ela end even exchanging exempt fair farmers gave gemma gives grant ground habayit handful happen happens harehi hasnt himself ill isnt isr jump kadishh lav leader legged lekhet letting likit maased maaser maasir making man mention mind mine missed missionaries mizaketa moved nebiyal never ninta non onto order others ownership patul people picking pluck point portion possibility prepared problem produce question random rather reaches replaced returning rich rightful rights sheikha shel shibboleth shichah sickle single small solution somehow stalks stem stocks substitute substituted takes taking talking temporary thanks therefore theres tip tithe took trade trading uncut used usually vinoten wheat yet yield",
+ "words": 1129,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

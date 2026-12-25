@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0U4gkr6LgIN0p5Wdlor3PH",
+ "title": "Daily Mishna #88: Peah 5:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A pile of grain placed over leket",
+   "about": "farmer leket wheat pile of grain"
+  },
+  {
+   "at": 45,
+   "title": "A knas on grain touching the ground",
+   "about": "knas poor stalks touching the ground"
+  },
+  {
+   "at": 112,
+   "title": "Wind scattering bundles across the field",
+   "about": "wind scattered grain bundles estimation"
+  },
+  {
+   "at": 158,
+   "title": "Rabban Shimon ben Gamaliel on field estimation",
+   "about": "Rabban Shimon ben Gamaliel field size yield estimation"
+  }
+ ],
+ "unsupported": [
+  "happens",
+  "incurs",
+  "requiring",
+  "given",
+  "across"
+ ],
+ "claims": [],
+ "summary": "This class explains a Mishna discussing leket that becomes mixed with grain in a field. It examines what happens when a farmer makes a pile over leket and incurs a knas, requiring that everything touching the ground be given to the poor. It also addresses how to estimate the amount given to the poor when wind scatters bundles across a field, including the opinion of Rabban Shimon ben Gamaliel.",
+ "subjects": [
+  "Mishna Peah 5:1",
+  "Halakhot of Leket",
+  "Grain piled over leket (Gadish)",
+  "Knas on a farmer who covers leket",
+  "Bundles scattered by the wind",
+  "Estimating the amount of leket in a field",
+  "Rabban Shimon ben Gamaliel"
+ ],
+ "questions": [
+  "What is the halakha if a farmer piles grain on top of leket?",
+  "Why does grain touching the ground go to the poor when a pile covers leket?",
+  "How is leket determined when the wind scatters bundles of grain across a field?",
+  "What is the view of Rabban Shimon ben Gamaliel regarding how to estimate leket?"
+ ],
+ "quality": "good",
+ "terms": "leket field covered grain ground pile dont farmer give produced scattered top amount baal ben came case considered floor lick mishnah poor shimon situation take talking therefore theres wind ani automatically bundle characteristics didnt estimate gamaliel goes grains habayit knas liquid made making mixed need point since stalks terms thats touches watered whats wheat aban account act allow analysis anim ashbaag bchten becomes behind big bundles causing collected come continue crops deen deep disagrees dropped efilada estimation every everythings exactly example fall farmers fatter fine fining full gadish general hala hands hashem hes itll kanas laaniyim left less likely lomed make measurement mishnahiyot mix neghel next noten number opposed penalize penalizing people person pieces piling place previous purposely question rabban reason reb science shilolukat size specific spots stalk start tahtav taking talk tells time took touching type types unable underneath wasnt weve within wrong yet yield yielded youre",
+ "words": 680,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5XD2oRjj61ITG1Y6CLVyD4",
+ "title": "Hobot HaLebabot Episode 63",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Elements of Teshubah",
+   "about": "Hobot HaLebabot, remorse, turning from sin, Rambam"
+  },
+  {
+   "at": 151,
+   "title": "The importance of verbal confession",
+   "about": "audible Viduy, Yom HaKippurim, positive and negative misvot"
+  },
+  {
+   "at": 231,
+   "title": "Teshubah Gemura",
+   "about": "Rambam on complete repentance, facing the same situation"
+  },
+  {
+   "at": 294,
+   "title": "Reasons that inspire repentance",
+   "about": "runaway servant parable, rebuke, observing tragedy"
+  },
+  {
+   "at": 518,
+   "title": "Thought for the day",
+   "about": "life-altering conversations, personal impact and change"
+  }
+ ],
+ "unsupported": [
+  "concept",
+  "cited",
+  "lead",
+  "receiving",
+  "guidance",
+  "importance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores the subject of repentance in Hobot HaLebabot, explaining why verbal confession is essential to make one's sins real and describing the concept of Teshubah Gemura cited from the Rambam. He also discusses several different life experiences that lead people to change, including witnessing suffering or receiving guidance from someone they respect.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "the Rambam",
+  "Hilkhot Teshubah",
+  "Teshubah Gemura",
+  "Viduy",
+  "Yom HaKippurim",
+  "Parable of the runaway servant",
+  "Personal growth and self-reflection"
+ ],
+ "questions": [
+  "Why is audible verbal confession necessary rather than just internal regret?",
+  "What constitutes Teshubah Gemura according to the Rambam?",
+  "How does reflecting on God's kindness inspire a person to return?",
+  "What kinds of life experiences can motivate someone to pursue repentance?"
+ ],
+ "quality": "good",
+ "terms": "change person fact might teshuvah conversation away catalyst comes confession good myself recognition sin someone teshubah wants commitment day four god inspired misfortune repentance sins somebody wrong come continue dont elements first life made make master real reality recognizes regret relationship remorse second today verbal viduy words writes absolute aser audible back better called chavot commandments difficult doesnt done else elses epiphany external gemurah himself hope impact important inspires levavot mitzvot number observing opportunity process profound rambam realize realizes recognize reminiscent similar step suffering teshuva testament therefore time tragedy truly wasnt ways witnessing 14th acceptance act adding adds affect ahead alan aleph allow allows alluded altering ama ambam announce anyone apologizes ask authentic authentically bad become becomes begins beit beneficence bet brings chastisement chavote chovot clarity class colleague committed complete confess continues convince crystallized deeply despite didnt different dimension discuss discussed discusses discussing element error errors essential everyone excuses experiences eyes fantastic felt fifth finally fix fleeting forgiveness fourth friend genuinely gods goes gone great growth haavonot hacharatah hagadol hakippurim halachah halakha hamevavot harishon head hear helene hilchot honor house idea identifies identifying imperative ingredients inspiration internal khovot kinds later layer leaf left level lmizvot loud makes mashal masters mehem mend min mistake mistakes months nabam need negative new note obviously parent part patek path people persons perspective position positive problem rabbi rabbis rationalize reason rebavot rebuke recreate reference removal remove reproach respects running runs sala sees sense servant shama shekadam sheyazvim situation sivan speak sponsored standing strong take takes teacher thank theres thinking thinks third thought tishuvah tizku took torah towards true turn ultimate understanding upon vavot verbalization verbalize verbalized verbalizes veyasur vhasheni vidoi violated washy watching went wishy world wronged yesterday yom",
+ "words": 1280,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

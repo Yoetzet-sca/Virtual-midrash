@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2341085285",
+ "title": "Women's Obligation in Tefilah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Question of Women and Tefillah",
+   "about": "Kiddush on Shabbat, women's obligation in tefillah, time-bound mitzvot"
+  },
+  {
+   "at": 111,
+   "title": "Torah Law vs Midrabbanan: Rambam and Ramban",
+   "about": "Avodah ShebaLev, Hilkhot Tefillah, Sefer HaMitzvot, bish'at sarah"
+  },
+  {
+   "at": 174,
+   "title": "Masekhet Berakhot and Reasons for the Obligation",
+   "about": "Mishna Berakhot, tefillah as rahame, Rif, non-time-bound mitzvah"
+  },
+  {
+   "at": 276,
+   "title": "Magen Avraham and Mishna Berura on Women's Prayer",
+   "about": "Magen Avraham Siman 106, personal request, Shaharit and Minha"
+  },
+  {
+   "at": 444,
+   "title": "Hakham Ovadia Yosef and Hakham Ben Sion Abba Shaul",
+   "about": "Yabia Omer, Or LeSion, Amida obligation for Sephardic women"
+  },
+  {
+   "at": 581,
+   "title": "Exemption for Raising Young Children",
+   "about": "Tipul bi-yeladim, chinukh, Hafetz Hayim story, tsitsit"
+  }
+ ],
+ "unsupported": [
+  "concerning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the sources concerning women's obligation in daily tefillah. He contrasts the views of the Rambam and the Ramban on whether prayer is min ha-Torah or mid-rabbanan, reviewing the opinions of the Magen Avraham, the Mishna Berura, Hakham Ovadia Yosef, and Hakham Ben Sion Abba Shaul. He also discusses exemptions from tefillah due to raising young children and tipul bi-yeladim.",
+ "subjects": [
+  "the Rambam (Maimonides)",
+  "the Ramban (Nahmanides)",
+  "Hakham Ovadia Yosef",
+  "Hakham Ben Sion Abba Shaul",
+  "the Hafetz Hayim",
+  "Mishna Berura",
+  "Magen Avraham",
+  "Masekhet Berakhot",
+  "Shevah, bakasha, and hoda'ah",
+  "Tipul bi-yeladim"
+ ],
+ "questions": [
+  "Is tefillah considered a commandment from the Torah or mid-rabbanan?",
+  "Why are women obligated in tefillah if it might be considered a time-bound positive commandment?",
+  "How many times a day are women required to pray according to the Rambam versus the Ramban?",
+  "What do Hakham Ovadia Yosef and Hakham Ben Sion Abba Shaul say regarding women praying the Amida?",
+  "How does raising young children affect a person's obligation to pray?"
+ ],
+ "quality": "good",
+ "terms": "women tefillah mitzvah obligated thats pray torah gemara should time writes daily need harambam men morning children mishnah fact man ramban request theres abraham exempt haram however kiddush make nachmani positive rabbi specific woman bam contrast day doesnt exemption generally great matter obligation others praying rabbinic reason set shachrit young according ago arbit ashkenazic ask bakasha beautiful bound call class days discussed even explains fulfill hafez hodaah interesting level magian mentioned midr must nature place rabbanan regards result sephardic shabbat shes siman speaking structure talked theyre vav version words youre abbanan able aharonim aleph almost alternatively amida amidah among another approach based berra bet book called certain circumstance circumstances classes conversation different dispute eating explain find first following forcefully girsah halakha hayim helik least maintains mani masechet matters mentioning mid min mincha mitzvot oftentimes order part pointed prayer proper schools shevach since sion supposed taaseh tefillot themselves therefore three times told turn understands wasnt wrote yadayim yet yosef abba abbanam absolutely accepted afkaf age allowed alluded alph although amongst angle anyway apply aruch asked asmachta attested authorities avoda ayin back bakashan bama bare baru baruch basing basis bchoyom bealma began beginning behaved ben berachot berkot better biblical bishat black boy brah byeladim camp capable care chachamu chaim chambensyon chinuch chutzpah clear clearly comes command commandment complicated consistent consistently contemporary continuing counts dal dehu derasha details difference differently difficult disagrees domain donated dont doresh dust eat eddie education either emerges encourage encouraged encouraging especially exactly exceptional explanations extent ezra falck family famous fast father felt filah fills follow foremost forth fulfilling full fully fundamentally gerama girama goes good grama hacham haim hakadosh halacha halachot hamitzvot hamudal harambams hasnt hayavot hear heart hebrew hei hes hevei hilchot himself hoda home idea important include initial instructed involved irrespective isnt itself katan kiriach kof kol kovdav kuzman later law leave leaves leniencies lev litpaleu long look magin maginah mahlokin mban mealtime means member mercy meshach midrabbanan midrash midst might mind mindful mine minha minhanat minimum minutes mit nahmani name nap nashim needed netilai netilat nine non nonetheless note obdo obligations older omeh omer ones opposite ora orl orlesyon otherwise outside page pants pasuk perek period personal pesach plea pneis point points posgum praise prayers primarily probably purposeful purposes put quantified questioned questions quickly rabbinically rabbis rachameh rahameh raising rambanah ramifications rationale read reading reality realize refer referred remember reshut respect restructure rif rishonim sarah sarif saying seat second seen sefer segment sense separate separately servants settles sfaradim shahazman shaul sheba shehaz shema shevah shohan shul significant significantly sissit situation skipping someone son sorrowful sorts speak specifics split status step stood stringency stringent structured suggests take taking tefilat tefillit ten tended tepila terfilah third tipul todays together tremendous twice tzichot understand utfilat vadya versions wear wearing went whatever whats whether whichever white wife word worship wright write writing yabiyah yisrael yodzai youll zone zoning",
+ "words": 2130,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

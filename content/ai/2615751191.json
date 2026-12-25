@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0AavMJrZozPUAwjuzzrG64",
+ "title": "Hobot HaLebabot Episode 62",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ingredients for True Teshuba",
+   "about": "Hobot HaLebabot, repentance process"
+  },
+  {
+   "at": 47,
+   "title": "Recognizing Wrongdoing and Feeling Shame",
+   "about": "acknowledging mistakes, sense of shame"
+  },
+  {
+   "at": 94,
+   "title": "Consequences and Free Will",
+   "about": "actions having consequences, Sefer Kohelet"
+  },
+  {
+   "at": 212,
+   "title": "Believing in the Power of Teshuba",
+   "about": "repentance embedded in creation"
+  },
+  {
+   "at": 264,
+   "title": "Weighing Reward and Punishment",
+   "about": "misva, sin, Sefer Yehezkel"
+  },
+  {
+   "at": 357,
+   "title": "Self-Restraint and Sefer Yoel",
+   "about": "self-discipline, tearing hearts, regrets"
+  }
+ ],
+ "unsupported": [
+  "yehezkel",
+  "yoel",
+  "human"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the teachings of Hobot HaLebabot regarding the ingredients needed for true repentance. He reviews recognizing wrongdoing, feeling shame, understanding consequences, believing in the power of teshuba, and practicing self-restraint. He also presents verses from Kohelet, Yehezkel, and Yoel about how Hashem views human choices and change.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Teshuba",
+  "Recognizing wrongdoing and shame",
+  "Consequences of actions",
+  "Free will",
+  "Sefer Kohelet",
+  "Creation of teshuba",
+  "Reward of a misva versus punishment",
+  "Sefer Yehezkel",
+  "Self-restraint and self-discipline",
+  "Sefer Yoel"
+ ],
+ "questions": [
+  "What ingredients does Hobot HaLebabot list for doing true teshuba?",
+  "Why do consequences for sins not always happen immediately?",
+  "What does Sefer Yehezkel say about Hashem's desire regarding punishment?",
+  "How does learning self-restraint help a person avoid repeating a sin?"
+ ],
+ "quality": "good",
+ "terms": "process wrong consequences recognize need come writes dont sin change day feel life self shame teshuvah tishubah understand actions immediately power punishment recognizing regrets repentance reward true back consider continue experience hope immediate ingredients interested learning might mitzvah people person powerful restraint sense teshubah time tishuvah whatever able appreciate believe changes changing creation desire discipline doesnt even fact first foremost gone halevavot important incorporate keep learn looking mitzvot part pasuk quick quickly quotes rip sefer shamed should superficial talked teshuva theyve three today torah truly versus weigh yesterday 13th adam additionally age ahead alken aninu answer approaching attracted away baruch beautiful begins beishub bemot better bhim bigdeichem bine bless borei bring calls care case catalyst certain chavot chaya cheskel chobot choices clothing coming completely considering continuing conversation course created decisions desirous despite discussed discusses dissipating done effect embedded emboldened emboldens emotional essentially everyone evil experiencing fall far fashion fills find fixing fooled forth foundational free getting giving god goes gracious grasp great hakadosh happened harasha hashem heart hearts hes hold honest hump ilohim imagine ime inclined include ingredient involved khai khpots kiim knowing kohelet last lastly lev levavchem levels look maasotara madana made mans meaning meaningful means meeting meted midarko mishnah mistakes myself necessary needed next note nothing number olam ones pasuf path point practice prey programmed psychological punish rasha real realize reason reasons recognizes regretted relationship repent responses rid second shameful sifari significant sivan sometimes spiritual steeped still struggle struggling talking tell therefore theres thinking though thoughts thus todays top tremendous trying ultimate veal vkhaya vkiduol wants wasnt wholehearted wonderful world writing yohel yourself youve",
+ "words": 1276,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

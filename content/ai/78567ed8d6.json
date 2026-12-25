@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2340398306",
+ "title": "The Misvah to Live in Israel",
+ "topic": "Land of Israel",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Honoring Congregants Making Aliyah",
+   "about": "members leaving for Eretz Yisrael"
+  },
+  {
+   "at": 48,
+   "title": "Pesukim in Bemidbar and Debarim",
+   "about": "conquest and settling the land"
+  },
+  {
+   "at": 121,
+   "title": "Ramban and the Positive Misva",
+   "about": "misvat aseh from the Torah"
+  },
+  {
+   "at": 181,
+   "title": "Megilat Ester on the Rambam",
+   "about": "Yehoshua and the Bet HaMikdash"
+  },
+  {
+   "at": 292,
+   "title": "Mishne Torah and Later Decisors",
+   "about": "signing a deed on Shabbat"
+  },
+  {
+   "at": 352,
+   "title": "The Misva Kolelet Approach",
+   "about": "Rabbi Abraham Isaac Kook and Sis Eliezer"
+  },
+  {
+   "at": 529,
+   "title": "Tosafot in Masekhet Ketubot",
+   "about": "road danger and hiyub versus kiyum"
+  },
+  {
+   "at": 691,
+   "title": "Living in Eretz Yisrael Today",
+   "about": "the Ramban moving and national settlement"
+  }
+ ],
+ "unsupported": [
+  "decisors"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether there is a misva to live in Eretz Yisrael and why the Rambam did not count it in Sefer HaMisvot. He examines the views of the Ramban, Rashi, Megilat Ester, and Tosafot in Masekhet Ketubot. He also presents explanations from later rabbinic authorities, including Rabbi Abraham Isaac Kook and Rabbi Eliezer Waldenberg.",
+ "subjects": [
+  "Misva of Yishub Eretz Yisrael",
+  "the Ramban on positive misvot left out by the Rambam",
+  "Megilat Ester on the Rambam",
+  "the Rambam on buying property in Israel on Shabbat",
+  "Hakham Ovadia Yosef in Yehave Da'at",
+  "Concept of a misva kolelet",
+  "Rabbi Abraham Isaac Kook in Toldot Yaakov",
+  "Rabbi Eliezer Waldenberg in Sis Eliezer",
+  "Tosafot in Masekhet Ketubot",
+  "Difference between a hiyub and a kiyum"
+ ],
+ "questions": [
+  "Is there a Torah misva to settle in Eretz Yisrael?",
+  "Why did the Rambam leave settling the land out of his Sefer HaMisvot?",
+  "How does Megilat Ester explain the Rambam's view on living in the land?",
+  "What evidence from Mishne Torah shows that the Rambam views settling the land as a misva?",
+  "Why does Tosafot suggest that settling the land does not apply today?",
+  "What is the difference between a hiyub and a kiyum regarding moving to Israel?"
+ ],
+ "quality": "good",
+ "terms": "mitzvah yisrael thats israel land mitzvot sefer writes haram harambam ramban should torah youre eretz several theres time bam dont even fact pesukim reason statements end left mentioned nachmani rabbis settle settling aliyah approach bet commentary conquering description hamitzvot important maintain maintains perek place rabbi rabbinic season theyre tickets tosfot yeshua always appropriate beit bmidbar book bzman certain chiyub cites close conquer conquest doctor everyone fulfillment haaretz halacha hazeh knesset later living megilat members morning per perk reality technical tester turn understand yod youll according afterwards alph among bams called cant century circumstances congregants contrast dangerous days defends describe devarim eliezer erez ester explaining eyes famous first furthermore games generations gimbal halakha hamikdash hand hilchot holy hopefully initial instead involved ketubot lamid leaves level likewise live look mabruk masechet mention migilat mishneh moshe movement nature opinion order perform period pisukim places points possession primarily principles push rashi reasoning recent seriously sfaradim shabbat single sorry speak statement strong take talk teeris today understanding veres vhorashtem wanted words wrote yet yishu yosef 12th 20th abandon abinu absolute accept acheno action addition admiration agatic aharonim ahmany almost although amen amut angles another anyone anyway approaches argue aseh ashkenazic authorities avadim avodah baa back bait baruchu basis beautiful begin beginning better beyond biblical bid binding bnai bnei breakfast buried businesses call capable chachadad chachamim chaim championship chet chodesh cite class clear clearly come command comment commentators comments community composed connected consistent couldnt count counted counting course daughter davkov deal decades defend defending denying derivatives describing descriptions detail diika distance distinction divide document doesnt doubt draft dweck dwell easy effectively else elsewhere embrace encompass encompassing endanger enon enumerating eres every exceptionally existential explain explained extent eyebrows family far farewell felt finals financially find forcefully foremost forgot former forward fourth fraction france french friends fulfilling game gemara general gentle gimal gimam goes good great hacham hakadosh halachatet hamisvot hands hang haraba harakia hard hashim hatzla hayims hearing hearts hebrew hege helix heno hes hile himself history homes honor hung imagine imagined included includes including independent initially inkling inspiration interesting ishut issue jew joseph kibush kol koleh kolelit kolerit kook laaris late learning least leaving leon life listen lived lives longer loved maintained maintaining make making mandate marlene maseche matter meaning medieval megillat memhet mentioning mentions michael midbar might mind minds mornings move moved nahmani nahmanis name nation national need needs nobody nobodys noheg non northern noteworthy notwithstanding obligation oli olim omitted operation opinions others outside ovad oved overtly pasuk paying performing person pesuchim pesuk physically point porat positive potential pressures problem proper qiyum question rabenu raise rambam ramifications rationale rationalize rav read recounting references referring regards result reviewing rishonim roots sakana salem samechetet searching second seem seemingly sefah setchem settled settlement sfot shalom sheelotot sheelotu shesha shor shouldnt shtar significant significantly sima siman simple since situation sitz someone somewhat sources spiritually stating steven struggle students suggest suggestion support taaseh takes taking talking teiris tell terachim teshubot themselves thinking though thought throughout tishbot toaseh tob toldot took tosfat trying understands upholding value veer veretz vishavtem vivian voldenberg vracha waba wait waldenberg wants whats whether whole whos withstanding won wonderful world worth wouldnt write writing yaakov yehavedaat yehoshua yehuda yeshubat yeshuv yissel yitzhak yodal yoshere youd zarah zayin zeke zichron",
+ "words": 2244,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

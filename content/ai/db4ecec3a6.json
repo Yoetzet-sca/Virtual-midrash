@@ -1,0 +1,86 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:27vMSDAM3WfhD6cJJPNHvG",
+ "title": "Hobot HaLebabot Episode 67",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Rambam on Teshubah",
+   "about": "Hobot HaLebabot Hilchot Teshubah 24 situations"
+  },
+  {
+   "at": 50,
+   "title": "Severe Sins That Hold Back Teshubah",
+   "about": "causing others to sin negative influence"
+  },
+  {
+   "at": 157,
+   "title": "Correcting Others and Sinning on Purpose",
+   "about": "rebuking a child HaOmer Ehte VeAshub"
+  },
+  {
+   "at": 268,
+   "title": "Actions That Lock the Gates of Teshubah",
+   "about": "separating from kahal arguing with Hakhamim"
+  },
+  {
+   "at": 372,
+   "title": "Disgracing Misvot and Hating Rebuke",
+   "about": "disgracing Rabbis ignoring feedback"
+  },
+  {
+   "at": 423,
+   "title": "Sins Against Others Where Return Is Hard",
+   "about": "cursing a group stolen goods Hashabat Abedah"
+  },
+  {
+   "at": 569,
+   "title": "Stealing from the Destitute and Taking Bribes",
+   "about": "poor person widow orphan shohad"
+  },
+  {
+   "at": 674,
+   "title": "Thought for the Day on Feedback",
+   "about": "openness to critical feedback personal growth"
+  }
+ ],
+ "unsupported": [
+  "separating",
+  "injured",
+  "reached",
+  "amends",
+  "receiving",
+  "tool",
+  "purpose",
+  "actions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the fourth perek of Hilchot Teshubah in the Rambam, which outlines situations that make attaining Teshubah difficult. He reviews categories that include causing others to sin, separating from the kahal, disregarding rebuke, and committing sins against others where the injured party cannot be reached to make amends. The class concludes with a thought on receiving critical feedback as a tool for personal growth.",
+ "subjects": [
+  "the Rambam",
+  "Hilchot Teshubah",
+  "HaMakhdi et HaRabim",
+  "Abodah Zarah",
+  "HaOmer Ehte VeAshub",
+  "Separation from the Kahal",
+  "Disgracing Misvot",
+  "Hashabat Abedah",
+  "Taking Bribes",
+  "Accepting Rebuke"
+ ],
+ "questions": [
+  "Which actions make it difficult for a person to attain Teshubah according to the Rambam?",
+  "Why does separating from the kahal lock the gates of Teshubah?",
+  "Why is full Teshubah hard when a person takes a cut of stolen goods or accepts a bribe?",
+  "How should a person respond to rebuke and critical feedback?"
+ ],
+ "quality": "good",
+ "terms": "someone people therefore teshuvah person category feedback teshubah back doesnt attain difficult sin situations change choices day forgiveness hes make others takes able ask cannot causes fact give growth later mitzvot number object open part take against bribe causing decision dont five friend friends group listen making may mentioned might mouth poor rabbis rambam sins stand today wrong along announce approach around asking baruch better cant case catalyst categories child city comes community crime critical curses defames derech didnt discusses eats fashion first four full gets given great guilty harabim himself hope ill kadesh knows lastly literally lost made mitzvah negative owner particular path pay personal persons place positive ramifications responsibility returned rightful sees share standing stolen sure taking teachings teshuva thank themselves theyre third thought three together took wants yesterday yourself 20th 4th ability abudah accepting ach acharehen act adam adinut advice ahead ala alan aleha aleph allow although another anymore anyone argues attaining aveda avedah away awesome baaleha bad banav based becomes bema bet betchuvah bilo break cause certain chachamim chamim changing chasing chavot cheap chest cheta cheto childs cholek claiming class come commits committing complete considered contains correct costs course crimes critique curse cut debating decides decisions desire destitute details devarim different din direction discuss discussed disgraces disgracing disregarding disregards done eat efshar ela embarrassed enayadea encourages encouraging enforces eno enough every everybody everyone exactly eyes fellow fill financial finds food foremost forget found fourth front fully gates general getting gimura gives god godel goods grave grow growing habonzeh hakadosh hamakhdiyat hamaligat hamekalilat hamid hamidzvot hamishad hands hanoalim haomede haoseotan happen happens harambam hard hashavat hashubah hasone hataya hates hear hechan helene help higiya hilchot hiniach hold holds holy honor hora ibrecha ignoring immediately important included incorporate individual influence influenced influencer influencing injustice instead isolate isolated isolating jump kabbal kadosh kahal kapara kilil kocha laasot learn least lefi lepi life line lines locked look looking lord makhriz man manipulate manipulating maspik meaasot meakebe meaning means mention merits mindset mistakes money months move mozeh mpifneosehen mwen nacha necessarily needed negates negating netbezu never next opens orphan osan otherwise paying peoples peric personally piyado play power preclude proper push puts rather reason rebuke recaptured repay respect respectful return rodep saw second section seem settled severe severity sham shekivan sheyachzid shiach shiezre shirk shiyashu shohad similar single sinned sits sivan smaller sometimes sons specific spirit sponsored steals step stunting surprised tarabim tarchei tatohahot taught teach tells thats time tishu tishuvah tizkul token tomorrow true tshubbath unimportant use used vavot veashuv veem veenu vekama velo violations weve whole widow widows within words work worry worship wubikhlal yaduwa yaseh yimenu yisham yizkeh youre zarah zichuyot zire גורמת דרכי הועדה ואין לפרוש מהן שמחלקותו תשובה",
+ "words": 1838,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

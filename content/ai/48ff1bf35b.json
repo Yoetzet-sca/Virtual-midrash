@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:76BfB42YTOCjV5gcwUavAd",
+ "title": "Daily Mishna #90: Peah 5:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Flooding a field before leket is collected",
+   "about": "flooding field, next season, water channel, soil, aniyim, leket"
+  },
+  {
+   "at": 47,
+   "title": "Deducting damages from leket",
+   "about": "baal habayit, field damage, keeping leket, farmer losses"
+  },
+  {
+   "at": 109,
+   "title": "The view of the Hakhamim",
+   "about": "Hakhamim, farmer livelihood, assessing damage, bundles for aniyim"
+  }
+ ],
+ "unsupported": [
+  "restricts",
+  "delaying",
+  "caused",
+  "compensates"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 5:3 regarding whether a farmer can flood his field to prepare the soil for the next harvest before aniyim collect leket. It discusses the view that restricts flooding and allows a baal habayit to keep leket if delaying caused damage to his field. The class also explains the view of the Hakhamim, who permit flooding the field when the farmer assesses the loss and compensates the poor with his own produce.",
+ "subjects": [
+  "Mishna Peah 5:3",
+  "Flooding a field after harvest",
+  "Preparing soil for the next season",
+  "Leket for aniyim",
+  "Baal habayit deducting field damage",
+  "View of the Hakhamim",
+  "Assessing damage to the poor",
+  "Compensating aniyim with bundles of produce"
+ ],
+ "questions": [
+  "Is a farmer permitted to flood his field before aniyim collect leket?",
+  "Can a baal habayit keep leket if waiting causes damage to his field?",
+  "Why do the Hakhamim permit a farmer to flood his field before the poor collect leket?",
+  "How does a farmer assess and compensate for leket destroyed by flooding?"
+ ],
+ "quality": "good",
+ "terms": "field leket flood allowed damage hes make give person take bundles come even poor sure collect farmer harvest next soil water able allow aniyim assess damaged doesnt fact farm generally himself hurting keep livelihood may order pool potentially produces properly thats therefore though time wet whole worth youre ability anin baal best big cant certain channel collecting deduct destroy dont finishes flooding floods following general good grow guys habayit hachamim harvesting ifshan ill irrigation keeping kittizan liked losses math matirim mishnah miss mpeneh needs part people period permit plant point prematurely prepared preparing procedure produce punish reket rich season sees sheefshad sink situation size stalks stocks sudden suffer system technically terms unique usually vachamim wanted watering whats wheat willing year years",
+ "words": 596,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

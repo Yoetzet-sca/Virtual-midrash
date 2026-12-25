@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3RFpClFUHYZwfP5mcF42ZU",
+ "title": "Mr. Sammy Saka | Pirke Abot 3:15 \"Respecting Holiness\"",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reading Pirke Abot 3:15",
+   "about": "Mishna text, Rabbi Elazar Hamudai, sacred things, world to come"
+  },
+  {
+   "at": 95,
+   "title": "Respecting Holy Objects",
+   "about": "tefillin, Hebrew books in the house, televisions"
+  },
+  {
+   "at": 282,
+   "title": "Respecting Shabbat and Holidays",
+   "about": "holidays connected to Shabbat, togetherness, appreciation"
+  },
+  {
+   "at": 405,
+   "title": "Humiliating a Fellow Person in Public",
+   "about": "holiness of people, Perasha Kedoshim, treating others"
+  },
+  {
+   "at": 607,
+   "title": "Halakha and Acts of Respect",
+   "about": "following Halakha, acts of respect, gifts for school staff"
+  }
+ ],
+ "unsupported": [
+  "kindness",
+  "reading",
+  "acts"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka teaches Mishna 15 in the third perek of Pirke Abot, examining what it means to respect sacred things. He discusses showing respect to holy objects like tefillin and books, appreciating Shabbat and holidays, and never embarrassing another person in public. He also explains how treating people with kindness and having more holy items in one's house connects to holiness.",
+ "subjects": [
+  "Pirke Abot 3:15",
+  "Rabbi Elazar Hamudai",
+  "Desecrating sacred things",
+  "Disgracing festivals",
+  "Humiliating another person in public",
+  "Berit of Abraham Avinu",
+  "Perasha Kedoshim",
+  "Tefillin and holy books",
+  "Respecting Shabbat and holidays",
+  "Interpreting Torah contrary to Halakha"
+ ],
+ "questions": [
+  "How does Rabbi Elazar Hamudai describe someone who disrespects sacred things or festivals?",
+  "What does it mean to respect holy items like tefillin and books in one's house?",
+  "Why is humiliating another person in public connected to holiness?",
+  "How are Shabbat and the holidays connected in the Torah?",
+  "What lessons about treating people come from Perasha Kedoshim?"
+ ],
+ "quality": "good",
+ "terms": "dont thats holiness holidays respect people hes holy giving shabbat give important torah good sacred thank time house enough mishnah person respecting trying class games hashem nice sometimes spending together treating another even family fellow great idea make might rabbi sure take though wants words appreciate books called come connect day disgrace disgraces everyone example gave gift hillel holiday human intentionally items kedoshim less looking making objects perhaps sending should theres theyre today todays used abraham amount attention back barkay basement beg buying calling charles closer continue deeds desecrate dollars else everybody exact feel festivals first four friend game happen humiliates ill knick kudos library listening may means nothing panim parasha public quality saying serious share six someone special spend sponsor strong talk tell telling topic treat try tvs type understand whats world worthy abin act afternoon ago ahead allah allowed almost always amgale apply appreciation area ask assure atalar avinu away bad bags bamidbar barabim batorah batrash bayikra becomes benefit bereshi best birito birthday bomb bombarded bowl brenda built caretakers carry certain chakamocha chalel charity chas chesed childs codemano comes community contrary conversation covenant crazy daughter days deal desecrates details devarim die disgracing disrespect disrespects doesnt done donkey doubt downstairs easy elazah elazar embarrass entire every everyday exactly explain extra falls figure finances fine five folks forbid forefather friends gale getting god grade granted gris grow guys hachelak halacha halakha halakhah hamifah hamudai happy hard hat havero hebrew high houses however humiliate hurt immediately inside interpret interpreted interpreting invest involved ive kankshalecha kera khan kiddushim kids kim kudashim labanetrog labi lava learned learning least lim literal lives long look looked love mabari made man meaning meeting memphis men million money musician never next nullifies number omen opposed parashah parashiot pekirah penech perverse phone positive possible prayer pretty proper put recall related relevant religiosity road room routine school screen season security selemen seven sha shemur shilok shock show shulokalecha single sitting small son spa spark spinoff spirit spoken start starts stepheline stop subject successful super tadvav taking talks tattletaler teach teacher teaching tefillin text texts theater thinking third three ticket tiffy times togetherness toilet told tough tov trust tzitzit unbelievable vaihikrah valle vam vod vshalom walk watch watched watching week went west word wrong years young youre zero",
+ "words": 1949,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

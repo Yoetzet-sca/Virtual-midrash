@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2341764755",
+ "title": "Do You Need Separate Salt Shakers for Meat & Milk?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Question of Separate Salt Shakers",
+   "about": "Rabbi Feibel Cohen and stringency for salt utensils"
+  },
+  {
+   "at": 135,
+   "title": "The Rosh on Steam in an Oven",
+   "about": "Rosh on pots in an oven and ze'ah from Masekhet Makhshirin"
+  },
+  {
+   "at": 242,
+   "title": "Shulhan Arukh and Steam on Salt Shakers",
+   "about": "Shulhan Arukh Siman Sadi Bet and steam rising onto utensils"
+  },
+  {
+   "at": 314,
+   "title": "Mishkenot Yaakov and Yad Soledet",
+   "about": "Mishkenot Yaakov on basar behalav and steam heat at Yad Soledet"
+  },
+  {
+   "at": 424,
+   "title": "The Bach and Open Steam",
+   "about": "The Bach on steam that is not trapped in an enclosed cavity"
+  },
+  {
+   "at": 484,
+   "title": "Reasons for Leniency at the Table",
+   "about": "Hakham Yitzhak Yosef, soup croutons, and falling salt"
+  }
+ ],
+ "unsupported": [
+  "keep"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether someone should keep separate salt shakers for meat and dairy. He reviews sources on steam, known as ze'ah, including discussions by the Rosh, Shulhan Arukh, the Bach, and Rabbi Feibel Cohen. He also explains why many authorities permit using one salt shaker at the table.",
+ "subjects": [
+  "Separate salt shakers for meat and milk",
+  "The concept of ze'ah (steam)",
+  "The Rosh on pots of meat and milk in an oven",
+  "Shulhan Arukh Siman Sadi Bet",
+  "Heat intensity of Yad Soledet",
+  "Mishkenot Yaakov on ze'ah and basar behalav",
+  "The Bach on steam in open areas",
+  "Rabbi Feibel Cohen",
+  "Hakham Yitzhak Yosef"
+ ],
+ "questions": [
+  "Do people need to have separate salt shakers for meat and milk?",
+  "What is the halakhic concern regarding steam, or ze'ah, when shaking salt over hot food?",
+  "What did the Rosh say about placing a milk pot underneath a meat pot in an oven?",
+  "How does the level of heat known as Yad Soledet affect the status of steam?",
+  "Why do many authorities permit using a single salt shaker on the table?"
+ ],
+ "quality": "good",
+ "terms": "salt youre steam meat shakers thats zeah issue pot soup dairy dealing milk rosh dont onto shaker should theres yad conversation separate youll apply even far following hand oven siman stringent words circumstance croutons fear heat important maintains majority means put question result safik simple stringency top underneath utensil bet beyond book closed concept context cooking empty higher hot knesset lenient level maintain outside poskim problem rabbi reality regards shohan situation tahara writes yaakov zea affecting ago another applies arise aruch asked assumption away bach badeha basar burn certain certainly chicken cites coming dea defilement deoraita dish doesnt emptying explicitly fact find food foods friday gemara goes good great hevel house imagine intensity kaf ledet leniency makes matter mention mentioned might mix morning nervous night nobody ones open particles per permit person plate prohibited putting real realize reason rise shulchan soh soled table today uncertain upward use used vast victor yisur yosef 17th accept accepts actual address affect allude alternatively although always angle applying area arent arguments arises around ask assume authority avenue bachs badei badia baruch basah bechalav bed beginning begins behalav bellow ben bhalav binding bkedira bmoshe breakfast briefly call called cant careful case cavity century channel chidush children chulin circumstances class cleanly clear clearly codify cohen comfortable dach day days deals decided dedicated dedication dip dipped disagrees dishes doubts dweck early eating effect effectively end entailed enter entirely entity every everyone exceptionally explains explicit exposed feibel first forbidden foremost front full general generally gets gimal ground habah hacham hadaku hadin halachic halakha halakhic halav hamid hard hashem hashulchan hayat hele hetev honor however humra ill imagining immediately importantly including instead issues isulish item kalacha karolin kelal key kids kitchen known kofchid konyal kula lamedaled laws learning least leftover lehumra leniencies literally love mahavach mai make makshirin man maneno manners masechet meikar mentions mishkenot mishkinot mishnah moment mornings moshe moves moving myself needs none ochalin oli opposite organization others pan parts passed past pechet piping poschim pose posed poshki poskes posse potentially praying pretty probably purify push puts qualifications questioner questions rabbeinu ramah ramar rarely rather rationale reasoning refers renders respect response return rises rites ritual sadi sadibet safek saif saifhet saw sechet section seemed sefarim sefarin sense several shailot sheelot sheelotu shelf shouldnt simant small smile soledet soleil someone speaking specific splashing spreading spreads start steaming stovetop strict strong suggests summarize swallowed take taking talking talmud teach tefillah temperature terms teshubot thank theyll thinks tobel torah touched touching trying tumaan tumah tushbot tushvot type tzadibet tzoledet understand understanding unless vav veheter veosarta vnivla vracha wants went whatever whats whole wife word world write written yarkut years yechiel yisraelich yisuvah yitzhak yore yoreh young zeat zichron",
+ "words": 1950,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
