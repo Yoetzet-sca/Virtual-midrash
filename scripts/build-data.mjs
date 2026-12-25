@@ -206,11 +206,12 @@ for (const y of settings.youtube || []) {
     const kept = settings.skipArabicTitles ? all.filter((v) => !/[\u0600-\u06FF\u0750-\u077F]/.test(v.title)) : all;
     if (kept.length < all.length) console.log(`  (left out ${all.length - kept.length} videos with Arabic titles)`);
     const videos = whole ? kept : kept.slice(0, settings.maxVideosPerChannel || 15);
+    const others = new Map(); // on a shared channel: the people named in titles who are not on our list, for the SCA to choose from
     for (const v of videos) {
       // A teacher's own channel files everything under that teacher; a shared channel goes by the name in the title.
       let teacherId = (y.teacherId && teachers.some((t) => t.id === y.teacherId) ? y.teacherId : null) || whoIs(v.title);
       // A shul's or school's channel ("onlyNamed") brings in only the classes whose title names one of our teachers.
-      if (!teacherId && y.onlyNamed) continue;
+      if (!teacherId && y.onlyNamed) { for (const m of v.title.matchAll(/\b(?:Rabbi|Rav|R'|Hacham|Rabbanit|Mrs\.?|Dr\.?)\s+[A-Z][\w'’.-]+(?:\s+[A-Z][\w'’.-]+){0,2}/g)) others.set(m[0], (others.get(m[0]) || 0) + 1); continue; }
       if (!teacherId) {
         teacherId = 'sca';
         if (!teachers.some((t) => t.id === 'sca')) teachers.push({ id: 'sca', name: 'Sephardic Community Alliance', title: 'Classes and events from the SCA', bio: '', photo: '', affiliations: [], feed: '', defaultTopic: '' });
@@ -224,6 +225,7 @@ for (const y of settings.youtube || []) {
       console.log(`  Filed by the name in the title: ${mine.length - (by.get('sca') || 0)} videos under ${named.length} people; ${by.get('sca') || 0} left with the SCA (no single name in the title).`);
       console.log(`  ${named.map(([id, n]) => `${teachers.find((x) => x.id === id)?.name} ${n}`).join(' · ')}`);
     }
+    if (others.size) console.log(`  Named in titles but not on our list (videos): ${[...others].sort((a, b) => b[1] - a[1]).slice(0, 40).map(([n, c]) => `${n} ${c}`).join(' · ')}`);
     console.log(`✓ YouTube ${y.url}: ${videos.length} videos${whole ? ' (whole channel)' : ' (newest only)'}` + (videos[0] ? ` — newest: "${videos[0].title.slice(0, 60)}" (${videos[0].date.slice(0, 10)})` : ''));
   } catch (e) {
     ytFailed++;
