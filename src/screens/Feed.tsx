@@ -392,7 +392,8 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
         </div>
         <div className="chips scroll">
           {/* One tap each, for the car: only classes that simply play, and straight back into the last one. */}
-          <button className={'chip audio-toggle' + (audioOnly ? ' on' : '')} aria-pressed={audioOnly} aria-label="Audio only" title="Audio only" onClick={() => setFilters({ format: audioOnly ? 'all' : 'audio' })}><IWave size={18} />{audioOnly && <span>Audio only</span>}</button>
+          {/* Audio only is chosen under Filters (Explore, or Home's list). When it is on, it shows here so it is never working unseen, with one tap to turn it off. */}
+          {audioOnly && <button className="chip on" aria-pressed="true" onClick={() => setFilters({ format: 'all' })} aria-label="Audio only is on. Tap to turn it off."><IWave size={16} />Audio only ×</button>}
           {others > 0 && <button className="chip on" onClick={() => setFilters(audioOnly ? { ...NONE, format: 'audio' } : NONE)} aria-label={`${others} more ${others === 1 ? 'filter is' : 'filters are'} on. Remove.`}>{others} {others === 1 ? 'filter' : 'filters'}<IX size={14} /></button>}
           {topics.flatMap((t) => [
             <button key={t} className={'chip' + (t === topic ? ' on' : '')} aria-pressed={t === topic} onClick={() => setTopic(t)}>{labelOf(t).replace(/^Today’s daf: /, 'Daf: ')}</button>,
