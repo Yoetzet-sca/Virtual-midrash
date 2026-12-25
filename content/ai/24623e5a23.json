@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:9580853c-28b8-49ad-b40c-f739ee01bbda",
+ "title": "Unpacking Midrash - Bo, Episode 4",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Examining the Word Hazeh",
+   "about": "Rosh Hodesh, pasuk in Bo, peshat versus Midrash"
+  },
+  {
+   "at": 95,
+   "title": "Rabbi Akiva and Three Difficult Concepts",
+   "about": "Rabbi Akiva, things Moshe found hard to grasp, Hashem pointing"
+  },
+  {
+   "at": 145,
+   "title": "Tuma and Tahara, Menora, and Shehita",
+   "about": "Sefer Vayikra, one piece of gold, shehita on the Mizbeah"
+  },
+  {
+   "at": 242,
+   "title": "The Strength in Asking for Help",
+   "about": "Moshe Rabbenu, saying I do not know, honesty and integrity"
+  },
+  {
+   "at": 343,
+   "title": "Being Explicit in Communication",
+   "about": "giving instructions, avoiding assumptions, being specific"
+  }
+ ],
+ "unsupported": [
+  "humility",
+  "strength",
+  "communication"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the Midrash on the word Hazeh in the pasuk about Rosh Hodesh in Perashat Bo. He discusses how Hashem showed Moshe Rabbenu the new moon, the Menora, and the laws of Tuma and Tahara when Moshe had a hard time grasping them. From this, he draws lessons about having the humility to ask for help and being explicit when communicating instructions to others.",
+ "subjects": [
+  "Perashat Bo",
+  "Rosh Hodesh",
+  "The word Hazeh",
+  "Rabbi Akiva",
+  "Moshe Rabbenu",
+  "The Menora of gold",
+  "Laws of Tuma and Tahara",
+  "Laws of Shehita",
+  "Asking for help",
+  "Communication and instructions"
+ ],
+ "questions": [
+  "What does the Midrash learn from the word Hazeh in Perashat Bo?",
+  "Which three things did Hashem point out to Moshe Rabbenu with His finger?",
+  "Why was the building of the Menora hard for Moshe Rabbenu to grasp?",
+  "What lesson about asking for help can be learned from Moshe Rabbenu?",
+  "Why is it important for leaders and parents to give explicit instructions?"
+ ],
+ "quality": "good",
+ "terms": "exactly month look moshe need word dont hashem understand should hazeh help supposed chodesh day pasuk people show sometimes spell ask explicit giving last midrash new number rabbeinu rosh three time borei case didnt end give grasp hard hazer important instructions laws learn lesson moon needed olam person used according always another asks assume beginning bet brilliant cases concept days even fact finger gold head hero lachem leaders life meant menorah minora nisan ourselves piece point points pshat showed tahara talking tells theres told torah turn 29th able akiva argue assuming assumptions away beautiful begins best better bor bottom brainchild brings build building built business cant certain chodashim communicate communicators complicated continue conversation couldnt couple created declaration define difficult discuss doesnt draw educators establishment evening everyone expectations expert experts explicitly fail fashion field first focus focused foremost fresh fully good grasping hachodesh hadash haze hazih honesty hope however idea identify image imagined inferiority information instructors integrity jewish leaf level line looked made mahu make meaning might mitzvah mizbech moses nosh opportunity opposite orders overly parashat parents particular pederkitt perfect peshat picturing rabbi reads reason redundant renewal scenarios seen sefer segue sense shabbat shechita shekhita sheneimat showing shy simple slaughtering sliding speaking specific spelled spent start starting superfluous superiority tell telling tevet thats therefore today tomorrow tonight tov truth try tuma tuman understands unpacking vaikra vein whenever wish without wonderful writes wrong year youre",
+ "words": 1256,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

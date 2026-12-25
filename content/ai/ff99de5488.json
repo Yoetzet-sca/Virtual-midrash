@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:a8e9dcaa-2fa1-4ac2-8a8f-b519f89de063",
+ "title": "Unpacking Midrash - Vaera, Episode 6",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Returning to Perek Chet After Makat Arov",
+   "about": "Moshe, Paro, and the aftermath of the plague of Arov"
+  },
+  {
+   "at": 97,
+   "title": "The Midrash on Moshe Using Anokhi",
+   "about": "Why Moshe Rabbeinu responded with Anokhi instead of Ani"
+  },
+  {
+   "at": 146,
+   "title": "The Way of Wise People",
+   "about": "Derekh HaHakhamim and answering in kind"
+  },
+  {
+   "at": 191,
+   "title": "A Life Lesson: Answer the Question",
+   "about": "Avoiding dancing around questions and peripheral answers"
+  }
+ ],
+ "unsupported": [
+  "exchange",
+  "using",
+  "instead",
+  "shares",
+  "without",
+  "adding",
+  "returning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the exchange between Moshe Rabbeinu and Paro following the plague of Arov in Perasha Vaera. He explains why Moshe responded using the word Anokhi instead of Ani, following the way of wise people who answer in kind. He then shares a life lesson about answering questions honestly without dancing around them or adding peripheral information.",
+ "subjects": [
+  "Perasha Vaera",
+  "Makat Arov",
+  "Paro and Moshe Rabbeinu",
+  "Anokhi versus Ani",
+  "Derekh HaHakhamim",
+  "Answering in kind",
+  "Answering the question"
+ ],
+ "questions": [
+  "Why did Moshe Rabbeinu use the word Anokhi when answering Paro?",
+  "What does the Midrash teach about the way of wise people?",
+  "What took place between Moshe and Paro after the plague of Arov?",
+  "What life lesson does Rabbi Tobias offer about answering questions?"
+ ],
+ "quality": "good",
+ "terms": "question answer dont paro moshe give asked midrash youre anokhi hashem make word aftermath around arov ask asking back important information point pray subtle today ashalach baanukhi conversation dance didnt etchem figure following god makat mind people peripheral person plague rabbeinu responds response time use 24th almost amman anahu ani anochi answered answering answers anukhi anxiety art asks away baadi bamidbar barad behalf blowing boil cards chachamim chet dances day derich desert discuss discussing done educator either ella eloheichem end everyone exactly eye far first forth games gave goal grading haatiru happens harhek hes highlighted honest hope importantly integrity ken kids knowledge korbanot laadonai lalechet lanot learned learning lesson life lord lost mask may meaning medaber midbar min mush naked nation necessarily necessary notice notices nuance opposed originally panashat papers parasha parot pasuk perek politicians prayer rabbenu rabbis rak reached read remove respond responder responses sacrifices seem send servants shabbat shalom shelo show skill spoke suit taken tarkhiku tell testing tevet thats theres times tomorrow trying unpacking used uses uzvakhtem vaera vayom whatever wise wish wrap yesterday yotar",
+ "words": 725,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

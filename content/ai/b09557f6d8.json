@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:957e0c53-0eee-4486-a87e-d0b76168895e",
+ "title": "Unpacking Midrash - Bo, Episode 5",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Putting Blood on the Doorposts in Misrayim",
+   "about": "Perashat Bo, Makkat Bechorot, blood on doorposts, Korban Pesah"
+  },
+  {
+   "at": 94,
+   "title": "The Midrash on Why Hashem Chose Ezov",
+   "about": "Lama Ezov, lowly branch, erez, cedar, Taharat Mesora, Para Aduma"
+  },
+  {
+   "at": 198,
+   "title": "Lesson One: Big and Small Are Equal to Hashem",
+   "about": "equality before Bore Olam, rich and poor, powerful and not powerful"
+  },
+  {
+   "at": 302,
+   "title": "Lesson Two: Where Greatness Comes From",
+   "about": "miracles with small things, David HaMelech, stone cast aside, Sefer Beresheet"
+  }
+ ],
+ "unsupported": [
+  "bene",
+  "yisrael",
+  "pesah",
+  "human",
+  "performs",
+  "shares",
+  "comes",
+  "putting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Perashat Bo regarding why Hashem commanded Bene Yisrael to put the blood of the Korban Pesah on their doorposts using ezov. He explains that things which seem lowly to human eyes are equal to great things before Hashem, who performs miracles through small things. He shares two life lessons from this teaching about human equality before Hashem and where greatness comes from.",
+ "subjects": [
+  "Perashat Bo",
+  "Midrash on Ezov",
+  "Korban Pesah blood on doorposts",
+  "Ezov and Erez",
+  "Taharat Mesora",
+  "Para Aduma",
+  "David HaMelech",
+  "Younger brothers in Sefer Beresheet"
+ ],
+ "questions": [
+  "Why did Hashem command Bene Yisrael to use ezov to put blood on the doorposts in Misrayim?",
+  "In what other misvot does the Torah command using ezov along with erez?",
+  "What does the ezov teach about how Hashem views big and small things?",
+  "How does the story of David HaMelech illustrate that greatness can come from the unexpected?"
+ ],
+ "quality": "good",
+ "terms": "dont great eyes ezov hashem never people blood greatness insignificant powerful tree come david midrash person put small enough thats aside big borei doorposts ever hamelech hyssop jewish lowly mitzrayim number olam paint redemption specifically used cast chodesh commanded day equal important king leave mitzorah mitzvah mitzvot olams pasuk should strong theres together always amazing asks basket beautiful became began branch cedar count doesnt example good guy homes hope house laugh left lessons matter miracles morning multiple nobody purification regal role rosh seems significant take talks therefore today type use adam adumah agudat ahead already animal answers ashal ashe asot atol baruchu basah becharot become becomes beezov beginning bode bore boreo breshiq brother brothers btaharat builders burning called cant care case categories certain chorus chose chosen classes combination compared continue conversation cornerstone country course days definition differentiate differentiating dip discussed doorpost dopos eat ediz else end erez even everybody everyone factors first flimsy follows freedom fulfill fulfilling gods gone ground hakadosh halil hashems help hesop hesuk inside kama korban laasot lama last least leediz life likely lintel low lukach make makes makkah mark matters meant mehen midrashim mina miracle mitzot month move naught navi neemar nevi nimidash none nonetheless obvious often old painted parah parasha parashat part passed perfect pesach places poor power process reads recommend responds rich saw saying sects seemed sefer sheep shem shivat short sivan slaughtered smart someday song sprinkle step steps stone tahor tall teach tehillim teim tells thank theyre thought told top torah tov trample trampling truth unpacking vetsiva wills wings younger youngest youre yourself zez zezn zov",
+ "words": 1160,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

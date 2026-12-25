@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:e1bb2185-6a0d-44d2-b6cd-2be8d2426bb4",
+ "title": "Unpacking Midrash - Bo, Episode 2",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 18,
+   "title": "Misva of Rosh Hodesh in Perashat Bo",
+   "about": "Perashat Bo, Shemot Perek 12, Rosh Hodesh"
+  },
+  {
+   "at": 48,
+   "title": "Nisan as the Head of Months",
+   "about": "Nisan, Pesah, leaving Misrayim, Tishri"
+  },
+  {
+   "at": 95,
+   "title": "The Midrash on the Word Lachem",
+   "about": "Midrash, Lachem, determining the new month, leap year"
+  },
+  {
+   "at": 195,
+   "title": "Shabbat and the Holidays",
+   "about": "Mekadesh HaShabbat, Mekadesh Yisrael VeHazemanim, calendar"
+  },
+  {
+   "at": 248,
+   "title": "Mistakes Made by Bet Din",
+   "about": "Bet Din, declaration of the month, repeated word Lachem"
+  },
+  {
+   "at": 294,
+   "title": "Time as a Limited Commodity",
+   "about": "defining time, capitalizing on time, making time holy"
+  }
+ ],
+ "unsupported": [
+  "gave",
+  "difference",
+  "limited"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the Midrash on the misva of Rosh Hodesh in Perashat Bo, focusing on the word 'lachem' in the pasuk. He explains how Borei Olam gave the Jewish people the job of establishing the calendar and determining the new month and holidays. He discusses the difference between Shabbat and the holidays, as well as the lesson that time is a limited commodity to make holy.",
+ "subjects": [
+  "Perashat Bo",
+  "Misva of Rosh Hodesh",
+  "Month of Nisan",
+  "The word Lachem in the Midrash",
+  "Determining leap years",
+  "Mekadesh HaShabbat and Mekadesh Yisrael VeHazemanim",
+  "Decisions of the Bet Din on the calendar",
+  "Time as a limited commodity"
+ ],
+ "questions": [
+  "Why does the pasuk in Perashat Bo say that the month of Nisan is 'for you' (lachem)?",
+  "How does the establishment of Shabbat differ from the establishment of the holidays?",
+  "What happens if a Bet Din makes an error in determining the new month?",
+  "What lesson does the misva of Rosh Hodesh teach about how to use time?"
+ ],
+ "quality": "good",
+ "terms": "month time new jewish people rosh chodesh calendar word year concept day define midrash months pasuk borei head lachem olam shabbat asks capitalize charge commodity determine determined establish first holidays incredible make need baruch celebrate defined defining determining dont establishment hashabbat hope mekadesh mitzvah moshe nisan ones squander telling tishri today twice unpacking yisrael 27th agree ahead arad away ayom based bat beginning bet beth body bore cannot challenged changed choice comes continue conversation count create cycle days declaration delivered dinah dinh discusses egypt either essentially established even everlasting every everyone fact following forward give given giving gone grabs great haaron hakavod hare haron hashanah hashem hazimanim holy however infinite introduction jurisdiction ketiv khadashim kol land later leap learn left lemor lesson lifetime made mashlim maskim may meaning means mess mimachem misraim mistake mitzvahim nekach next obvious obviously osh parashat paseuk past pasu pasukh pelek pesach proper prophet put question raya runs sanctifies sanctify saying seventh should since spend still talking task terms tevit therefore throw thursday true turn ulam unbelievable understand veel veeret versa vice vilood vyisrael waste yudbet",
+ "words": 865,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
