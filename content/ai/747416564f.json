@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1hKovN3oEjp4FqRFgtxu29",
+ "title": "Mr. Sammy Saka | Pirke Abot 3:16 \"Developing Tomorrows Leaders\"",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Ishmael's Teaching in Pirke Abot",
+   "about": "Pirke Abot 3:16, Rabbi Ishmael, yielding to superiors, receiving people with happiness"
+  },
+  {
+   "at": 102,
+   "title": "Learning by Listening at Hillel",
+   "about": "joining the Hillel board, observing experienced leaders, learning quietly"
+  },
+  {
+   "at": 245,
+   "title": "Directing Energy and Yielding to a Father",
+   "about": "youth energy, argument with father, Hawaii, realizing father was right"
+  },
+  {
+   "at": 440,
+   "title": "Teaching Youth and Inspiring Leaders",
+   "about": "teaching eighth graders, Tefilla and Pizmonim, 75th anniversary dinner"
+  },
+  {
+   "at": 646,
+   "title": "Lessons from Erwin Schaib and Joe Bitesh",
+   "about": "respecting a father, raising money at Deal Sephardic Youth Center"
+  },
+  {
+   "at": 746,
+   "title": "Kindness to Caretakers at Hillel",
+   "about": "gifts for school workers, flood cleanup, treating every person with respect"
+  },
+  {
+   "at": 891,
+   "title": "Developing Tomorrow's Leaders",
+   "about": "listening, being silent, inspiring young people, receiving all with happiness"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "students",
+  "workers",
+  "kindness"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses the teaching of Rabbi Ishmael in Pirke Abot about yielding to superiors, being pleasant to the young, and receiving every person with happiness. He shares stories from business, working with his dad, and community fundraising at Hillel to show the value of listening to experienced people. He also explains how inspiring young students and treating workers with respect helps develop leaders.",
+ "subjects": [
+  "Pirke Abot 3:16",
+  "Rabbi Ishmael",
+  "Hillel Yeshiva",
+  "Respecting experienced leaders",
+  "Listening by being silent",
+  "Teaching Tefilla and Pizmonim",
+  "Deal Sephardic Youth Center",
+  "Kindness to school caretakers"
+ ],
+ "questions": [
+  "How does Rabbi Ishmael explain how one should act toward superiors and the young?",
+  "What lesson did Mr. Sammy Saka learn after an argument with his dad?",
+  "How does inspiring young students help them become community leaders?",
+  "What happened at Hillel after gifts were given to the caretakers?"
+ ],
+ "quality": "good",
+ "terms": "people young dad smile thats great listen years yielding always give saw should thank called didnt learned morning night someone come every learn never next older pleasant superior time told ago company day dont enjoy first goes joe leaders nice receive sure theyre thursday used willing came cant dinner father floor good guess important inspire mishnah money person pounding put realized respect rest school sometimes started still sunday today work youre another back best build building consider days develop different dozens ever everybody everyone experience finally fire gave happiness harry hawaii hillel house ill leaving letters life make men old ourselves rain raise raising remember security taught teaching top walked wanted wednesday went year 75th able achieve almost around board boy brand brenda bunch caretakers class connected couple course daughter drives earlier ended energy erwin experienced families feel franco friday generation generations giving graders happen happy hard hear hours inflate ive kal kalerosh last later left light lives manager meetings might morris needed oclock office opinion place probably raised rearrange sat second show shul silent simple since single sorry story supposed teach thanksgiving theres third ties times tomorrows understand weeks whatever whole word world yet younger youth 1800s 8th accent adam adis adjami afternoon although amazing amount anniversary appreciation argue arguing argument arrived asher ashkenazi asking australia beach become begins better big bismcha bitesh bought bucks buddies budget business businesses call car carry cells center channel charge charger clapping clear coffee community comparison confidence connect continue cow crazy current customer dar darren david decided deed deserve developing diel difference direct disagreement distributor dividends dweck either elomer email enough even everyday everywhere example excited exhibit explain extremely eyes felt figure fit flight flood flooded fly forgot friend front gallo getting gift gifts giveaways gives god grow guy guys harrys hashem hasnt hat heart hed hello help hes hevel hey high hong however huge humble idea images inches incredibly inspiration inspired invite invited involved ishmael jeff jeffrey job jojo joseph judge kaledosh keep key khalidosh kids kinds kit knew kong leader leave lerosh lesson lightweight lightweights listening literally lived lobby look love maddox made mark mars math means meeting mekabel member message mic millions minyan mistake mizrahi monday mornings mouth must myself name names neil network new newark nine noah nothing offices online open opened outside part parts past pay peace pedeck pedx penny phone pick pismonim pleasure pour powerful prayer presence pretty problem quiet quothal rabbi raffle raffles raining reached ready reality recruited relax rely reservation rooge room safar salespeople sam schaib sell serious set shabbat shabe shall shaman shamayi shodeth short shouldnt shows simcha sipa sit situation small solicit soon speeches spoke stage start stature stay stayed stop stopped stores straight strength strengths strong stronger stupidity subservience succeed successful sun superiors surrendered sweatshirt talents talk talking tape teacher tell thankful thanks theyll theyve tifilah till titled tobias todays took torah towards travel traveled treat tuesday unbelievable use useful van veaveh videos visit voice walk wasnt watched water weekend weve whether whos wife woke woman words worth wouldnt wow wrong yield yielded youll",
+ "words": 2707,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

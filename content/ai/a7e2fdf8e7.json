@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1iNnKLxbriCY0h2PXNM2de",
+ "title": "Rabbi Ike Hanon | Pesahim 67a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A metzora entering the camp",
+   "about": "exemption from lashes, badad yeshev, and camp boundaries"
+  },
+  {
+   "at": 96,
+   "title": "Concept of lav hanitak la'aseh",
+   "about": "prohibitions paired with positive commandments as remedies"
+  },
+  {
+   "at": 282,
+   "title": "Tattoos and cosmetic surgery",
+   "about": "nephew's question, Hakham Ovadia Yosef, and wounding the body"
+  },
+  {
+   "at": 588,
+   "title": "Rules of lav hanitak la'aseh",
+   "about": "theft, returning stolen property, and specific remedies"
+  },
+  {
+   "at": 786,
+   "title": "Rashi and Gemara Makkot",
+   "about": "badad yeshev, camp divisions, and standalone commands"
+  },
+  {
+   "at": 1111,
+   "title": "Rashi on Pesahim 67a",
+   "about": "reading Rashi inside, walled cities, zav, and tameh met"
+  },
+  {
+   "at": 1399,
+   "title": "The phrase kol yamav",
+   "about": "continuous obligations and remedying violations by leaving"
+  }
+ ],
+ "unsupported": [
+  "property",
+  "text",
+  "rules"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon discusses the Gemara on Pesahim 67a regarding a metzora who enters the camp and is exempt from lashes. He explains the rule of a lav hanitak la'aseh, where a negative commandment is repaired by a positive commandment, comparing it to theft and returning stolen property. The class also addresses questions about tattoos and cosmetic surgery, along with Rashi's commentary on the text.",
+ "subjects": [
+  "Pesahim 67a",
+  "Metzora entering the camp",
+  "Lav hanitak la'aseh",
+  "Malkut and exemptions",
+  "Returning stolen property",
+  "Tattoos and havbalah",
+  "Hakham Ovadia Yosef",
+  "Rashi on Pesahim 67a"
+ ],
+ "questions": [
+  "Why is a metzora who enters the camp exempt from lashes?",
+  "What does the Gemara mean by a lav hanitak la'aseh?",
+  "How does returning stolen property rectify the negative commandment of theft?",
+  "What was the ruling of Hakham Ovadia Yosef regarding cosmetic surgery?",
+  "How does Rashi explain the phrase kol yamav regarding leaving the camp?"
+ ],
+ "quality": "good",
+ "terms": "thats dont camp commandment hes negative theres meaning positive torah mitzvah lashes badad question sin yeshev doesnt example rashi remedy remove removed thank outside even give shall should solution stealing asked body city continuous lav law sit time violation youre back cant days every exempt fact first leave love malkut married return send steal supposed sure tattoos violated alone based heart inside laseh living machanei mitzorah muse pasuk problem saying take tattoo though whatever without call case chastah fulfill goes hanitak kol learn must never obligation person remedied thinking thought wasnt went yisrael allowed anyway applies ase away called camps classic coming considered day didnt getting gives gone good lavanitak look make man marry needed nephew next object page penalty place prohibition punishment religious second sent sometimes somewhere stays stole stolen unless walls words written wrong yamav yesterday 15a act action alav already answers around art asah assay asset background banished beit boundary brother chat concept constructive contaminate criteria cuff different divorced divorcee duty dwell dwelling earn eat else ever exactly excuse extra gave hamavadiyah hamikdash hang honey isolation jews kingdom kosher lasers lasev lavhani leaving left leviah machane made makut malkuth means mentioned might mishkan mitzvot nav nitak northern nose ongoing pasouk passouc prohibited punished purpose rashis recollection rectify researched returning sarat school seh sentence sheet shows since somebody soon sorry source specifically standing status stay taaseh takla teach third three trying understand unnecessarily uses violates violating vishalechu walled whats whole wilderness within wound yerushalayim zav 10s add advise affliction ahmed aleph allah almost amar amud analyze anesthesia another answer antidote anueh anybody applied apply arachachamim aseh asher asin ask assets atah ate attach azav baal bai bamidbar banishment banned basuk bear beating became besides bleeding broad calling came camera categories category causes chavalah china class clear clue cohen come command commanded commandments commence commentaries commentary commitment commitments confident connection constant contaminating context continue cool correct cosmetic courtyard cut cutting dadya danger danny debate dermatologist desecrating despite detached detective differently discuss divorces done easier elective elisha embarrassed end enter entered entering enters entire especially essence etim evil exempted explain explains extensively fail famous fascinating fasda feels fix fixable fixed followed following follows forbidden force forced forgiving forms found fully fun furthermore game gash gemara gemini general gets gmara gpt grew haitah hakatur hakot halakha half halfway hamavadiad hanging happens hard havent hayitak heaven hebrew help hey hit hold huge illegally impurity information initially injection instructions interesting involved isnt israel job jobs judean kakala keep khloe korchak koyamav koyumit kut laaseh lafayette lash lashed last laver lavhanitak lavini lavni laws learned learning leaseh leaves lefni leh lelaveh lepers leprosy levim life limits lit live lnatuke loki looked looks low maana machaneh machanehem machanesh mad maiden main making makkah makot markov marries maseche masechem mayor meant memekhitzato men midrash million mimalkut min minatekeh mitzvotah money moves multiple mutilation myth napsukim natural need needs neemar nega negah newest news night niknas nitiko nowadays nuance obvious obviously oneea opens opposed order others otherwise pairs parentheses partool pasukah patu patur people perform performed phrase phrases play point probably qualifications qualify questioned quote quran rapes read regarding regret remarry remedial removes removing repaired replant rule salat samech scriptural scrolls seem seemingly separate shechina shev shouldnt sides sidetracked sifre sinned sitting situation skipping smack soda someone southern standalone state stated stayed still stop story superfluous surashi surgery taasa taashor tackle tak takh taklasa taklaseh talk tameh tamehmet tamil tangent taseh teaches teetuh tell terms teshuvah test theft theyll theyre times tmeam todasas told topic transgressed transgression translate tried trip trouble true twadah type typical tzanaat undo undoes undoing unlike unmarried unnecessary uproot uprooted use usual usually vadad valuable violate vyedzeh wants weve whenever whether whose woman worker world wouldnt wounding yahshua yahzor yamab yesheh yitameu zavin zayin",
+ "words": 3983,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

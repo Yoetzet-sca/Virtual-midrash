@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5JjTXYz9bm6Wzoxdzdc3KR",
+ "title": "Daily Mishna #133: Demai 3:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Leniencies for Demai",
+   "about": "Demai is deRabbanan, Hakhamim requirements, metukan food"
+  },
+  {
+   "at": 47,
+   "title": "Feeding Demai to Poor People and Soldiers",
+   "about": "feeding a poor person, Jewish soldiers, Rabban Gamliel feeding workers"
+  },
+  {
+   "at": 93,
+   "title": "The Gabai Sedaka and Food Piles",
+   "about": "Gabai Sedaka, single meals, making two piles of food"
+  },
+  {
+   "at": 186,
+   "title": "Giving From One Pile",
+   "about": "one pile of Sedaka, feelings of donors, poor people separating Demai"
+  }
+ ],
+ "unsupported": [
+  "handles",
+  "given",
+  "keep"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Demai 3:1 regarding leniencies that apply to Demai because it is deRabbanan. It discusses feeding Demai to a poor person for a single meal or to Jewish soldiers, as well as Rabban Gamliel feeding Demai to his workers. It also explores how a Gabai Sedaka handles food given to poor people and whether to keep food in separate piles.",
+ "subjects": [
+  "Mishna Demai 3:1",
+  "Demai",
+  "Demai being deRabbanan",
+  "Feeding Demai to a poor person",
+  "Jewish soldiers",
+  "Rabban Gamliel",
+  "Gabai Sedaka",
+  "Hakham, Neeman, and Haver"
+ ],
+ "questions": [
+  "What leniencies apply to Demai because it is deRabbanan?",
+  "When is a person allowed to feed Demai to a poor person or to Jewish soldiers?",
+  "Why did Rabban Gamliel feed Demai to his workers?",
+  "How should a Gabai Sedaka handle food given to poor people?"
+ ],
+ "quality": "good",
+ "terms": "give poor theyre separate food person receive sure youre allowed dont everybody make pile take come demay different feed giving people put sidaqah care certain charity comes correct demai eating everyone feeding gamliel gemay hachameen haver job leniencies maiz meal mind mine neeman produce raban sedaka separating significant single taken talking therefore town whos workers abadis abharif according adits akham aksaniyat already amha amhaaret amhaarif amharites ami another anybody anymore applies apply asloth asrat asroth banan benjamin big cant careful collecting collector concept correctly daka day dealing demise demite dima dimae dira discussed divvy doesnt end eno finished first fixed fully gabaise gabay gave generally gets gimel haasroth habeb hacham hadid hakam halakhically halaqah halem haqam hastana hayamakir heise hospital imam iman jewish kosher last less long look made majority maklish man maqah masse massive master means mentioned metukan metukar might minority mishnah motor motum multimaso muslim mutum neiman order passing patu pentech peoples piles pinnock probably product production properly putting rabbanan receives regular righteous sadakal sebaka should siddhaqah siddhaqahs signed since soldiers strict takes taking talk thats time tohalav townspeople trust usually vishnal warren whats whenever whole year",
+ "words": 715,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

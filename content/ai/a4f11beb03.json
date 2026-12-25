@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:40hFb13NVgKtqz8sK0lYeM",
+ "title": "Daily Mishna #142: Demai 4:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Designating and Separating Tithes",
+   "about": "Keri'at Shem, Hafrasha, and tithe types"
+  },
+  {
+   "at": 48,
+   "title": "Delivering Terumat Ma'aser and Ma'aser Ani",
+   "about": "prohibition of delivery on Shabbat"
+  },
+  {
+   "at": 143,
+   "title": "Marit Ayin and Other Tithes",
+   "about": "reasons other portions are not discussed"
+  },
+  {
+   "at": 238,
+   "title": "Inviting Guests to Eat Tithes on Shabbat",
+   "about": "rules and exceptions for home guests"
+  }
+ ],
+ "unsupported": [
+  "stemming",
+  "appearance",
+  "rules"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Demai 4:4, discussing whether a person may deliver Terumat Ma'aser of Demai or Ma'aser Ani of Vada'i to a Kohen or a poor person on Shabbat. It explains the prohibition stemming from the appearance of tithing on Shabbat, as well as the rules regarding portions like Terumah Gedolah and Ma'aser Rishon. The class also discusses whether a Kohen or a poor person may be invited to eat designated tithes in a home on Shabbat.",
+ "subjects": [
+  "Mishna Demai 4:4",
+  "Terumat Ma'aser of Demai",
+  "Ma'aser Ani of Vada'i",
+  "Keri'at Shem and Hafrasha",
+  "Delivering tithes on Shabbat",
+  "Marit Ayin",
+  "Terumah Gedolah",
+  "Ma'aser Rishon",
+  "Inviting a Kohen or ani on Shabbat"
+ ],
+ "questions": [
+  "Why is a person not permitted to deliver Terumat Ma'aser or Ma'aser Ani on Shabbat even after designating them?",
+  "Why does the Mishna specifically discuss Terumat Ma'aser of Demai and Ma'aser Ani of Vada'i rather than Terumah Gedolah?",
+  "Why can a person not deliver Ma'aser Rishon to a Levi on Shabbat?",
+  "When is a Kohen or an ani permitted to come eat designated tithes at a home on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "shabbat allowed give youre kohen people maaser person theres levi deliver designated eat poor situation ani dont gedolah generally home make mention tirumat cant didnt first goes maasir maasot mishnah nervousness portion problem take talking theyre tirumah tithing answer around case done either even food given giving harvest hashem hes hishon house invite levy maaseer maasen maaseraf mishikara need physically prohibited reason received separate shem situations supposed talk technically terumat tevel therumat time tiramotu unedible already amar applicable applies arent aretz assort ate ayin basabbat bimafrish bring call cases certain come comes coming completed component components course definitely demai demay depending designate designating different earlier end entitled every exception explained fixing fully funny general getting hafrasha happening itself jerusalem kediach kiriath kohenu lishon look loud maasau maaseed maaseh maasrot marit may means melaka mentioned mentioning metakken mikshir mind mishna motto name nishon often order owe owner prohibition purpose qal quick ready receives removing review rishon rule separates separating shel sheodemai shini showed single somebody stated straight taking tease telem terumah thank thats therefore thinking though tidamotu tilumat tirumagidolah tirumoto trip unique vadai veochilu veterumat werent weve whatever whatsoever without work worried yavuu year years yisrael",
+ "words": 939,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

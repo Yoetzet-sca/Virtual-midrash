@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4lgl7iZs6naEzQyNKMPdtl",
+ "title": "Daily Mishna #135: Demai 3:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 3,
+   "title": "Lifting Found Produce to Eat",
+   "about": "kinyan intention to acquire apples on the road"
+  },
+  {
+   "at": 49,
+   "title": "Tithing Demai Before Putting Food Back",
+   "about": "separating Terumot and Ma'asrot Am HaAretz"
+  },
+  {
+   "at": 105,
+   "title": "Lifting Produce Only to Protect It",
+   "about": "protecting food without acquiring ownership"
+  },
+  {
+   "at": 155,
+   "title": "Gifting Demai and Tevel to a Friend",
+   "about": "selling versus sending untithed food as a gift"
+  },
+  {
+   "at": 204,
+   "title": "Notifying a Friend About Tevel",
+   "about": "giving definite Tevel when providing notification"
+  }
+ ],
+ "unsupported": [
+  "lost",
+  "requires",
+  "putting",
+  "versus",
+  "determines"
+ ],
+ "claims": [],
+ "summary": "This class explores Mishna Demai 3:3, examining when lifting lost produce requires a person to separate Terumot and Ma'asrot before putting it back. It explains how having the intention to eat versus the intention to protect the food determines whether ownership was acquired. It also discusses whether a person may give Demai or Tevel produce as a gift to a friend.",
+ "subjects": [
+  "Mishna Demai 3:3",
+  "Demai",
+  "Tevel",
+  "Terumot and Ma'asrot",
+  "Kinyan through lifting",
+  "Produce found on the road",
+  "Am HaAretz",
+  "Gifting untithed food"
+ ],
+ "questions": [
+  "What must someone do if he picks up apples on the road intending to eat them and then changes his mind?",
+  "Does a person have to separate Terumot and Ma'asrot if he lifted produce solely to protect it?",
+  "Why does unknown produce found on the road have the status of Demai?",
+  "Is a person allowed to send Demai produce as a gift to an Am HaAretz friend?",
+  "How does notifying a friend affect whether one may give him food that is definitely Tevel?"
+ ],
+ "quality": "good",
+ "terms": "eat allowed friend person take hes may back definitely doesnt maasrat road separate without demai demay gift item make mishnah produce put side tevel tiramotu wants youre apples cant comes give haaretz hell long motor sell selling separating since small somebody sure taken takes took usually wanted amount applies basket destroyed dimae else finds giving intention lifted mahasot margins mind never next notify ownership previous rebiyosei sheltered spot teber therefore tidamotu unknown according acquire acquires agrees ajia allowing anam anyone asrok away became become benim big bigger bilval bishvir care certain changes clue considered course decides definite demah didnt disagrees dont eating egregious either even final find food found friends good halacha hed hold hungry intent items itll kavanah keep kinyan knia knows lach large learned leave lehas lifting maai maasot maasrot maasur maasurat maaswat maso matir meant mood motu motum myself negligent nobody nothing obviously opinion opposed order owned part people place prohibition protect protected push puts quantity recognition retail seller sells send separated shiloh shiyodienu sinful situation solat sold surimotu taking talan tanaka temel tenu terumotu thats theres tilumotumahs tithing transfer try vadai vavadai violate vyomitahilan waste werent wholesale wotah yasnia yobedu",
+ "words": 839,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

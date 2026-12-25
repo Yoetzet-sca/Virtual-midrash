@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3PoVez3AUMO1PdNgLCufS0",
+ "title": "Daily Mishna #134: Demai 3:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Demai 3:2 and food reaching an am ha'ares",
+   "about": "tevel, demai, am ha'ares, terumot u'ma'asrot"
+  },
+  {
+   "at": 48,
+   "title": "Throwing vegetable leaves by the side of the road",
+   "about": "heavy load, edible vegetable leaves, separation"
+  },
+  {
+   "at": 95,
+   "title": "Hefker before and after processing",
+   "about": "hefker, processing vegetables, obligation for ma'asrot"
+  },
+  {
+   "at": 194,
+   "title": "Returning vegetables to an am ha'ares seller",
+   "about": "marketplace, kinyan by lifting, returning bundles"
+  },
+  {
+   "at": 294,
+   "title": "Changing mind before lifting vegetables",
+   "about": "seller separating vegetables, returning before lifting"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "reach",
+  "reaching"
+ ],
+ "claims": [],
+ "summary": "This class examines Masechet Demai Perek Gimel, Mishna Bet, focusing on situations where items must not reach an am ha'ares without terumot u'ma'asrot being separated. It explains why someone carrying a heavy load of vegetables who wants to throw edible leaves on the side of the road must separate ma'aser first, comparing this to the law of hefker. It also discusses a buyer in the marketplace who lifts vegetables from an am ha'ares seller and then changes his mind about returning them.",
+ "subjects": [
+  "Masechet Demai Perek Gimel Mishna Bet",
+  "Separating terumot u'ma'asrot",
+  "Tevel and demai",
+  "Food falling into the hands of an am ha'ares",
+  "Lightening a heavy load of vegetables",
+  "Edible vegetable leaves on the side of the road",
+  "Hefker before and after processing",
+  "Kinyan by lifting an item in the marketplace",
+  "Returning vegetables to an am ha'ares seller"
+ ],
+ "questions": [
+  "Why must a person separate terumot u'ma'asrot before throwing edible vegetable leaves by the side of the road?",
+  "When does an item made hefker become exempt from terumot u'ma'asrot?",
+  "How does lifting vegetables in a marketplace complete a transaction before paying?",
+  "Can a person return vegetables to an am ha'ares seller after lifting them up?",
+  "What happens if a buyer changes his mind before picking up vegetables separated by the seller?"
+ ],
+ "quality": "good",
+ "terms": "person hes vegetables make mishnah doesnt return vegetable maasrat owner part thats allowed apples bundles edible item leaves never separating sure taken tiramotu wants without already amhaaret complete considered demay didnt even first haaretz hefked lifts load main processed road separates transaction yet apple back buying careful case cautious count counts dollar eat eating hasnt heavy hefker insignificant knows leafy maasrod maasrot maasur makes marketplace nervous next obligated obligation overly owns pay paying per separate shop side situation take talk tevel throw trims unit violate whos actively amha amhaadit amharadiz amharids amount another arath asrat basket becomes bet better block bonus bundle burdens buy cant carry carrying certain changes chiyuv coming component costs deal definitely djmai dont either else food furumotu generally gimel gives giving grabbed haaditz haasrat halokeach hands happens hazir himself instead items kenyan ketsev kicked kinyan lacking laha law leaf lift lifted lifting lighten lighter looked maasual made mafresh mafrishti masechet maseret means minashuk mind morte motor nam negotiations number original owned ownerless ownership parts peret pick picks point price probably product prohibited prohibition properly purchase saw saying seller shopkeeper situations somebody someone spoke standing started still street takes taking talking teaching teremotu terms terumoto therefore theres tilimotu tirmu tirumotu tithed torah touched trim tum type unlikely venimlach violating wanted wasnt work yaasel yarach yashlich",
+ "words": 946,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

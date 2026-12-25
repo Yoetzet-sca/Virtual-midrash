@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3lZtEBhfOj3ADfVoh9dSRc",
+ "title": "Daily Mishna #144: Demai 4:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Relying on an Am HaAretz About Others",
+   "about": "traveler in a city, nogea badavar, reliance on testimony about someone else"
+  },
+  {
+   "at": 109,
+   "title": "The Law of Yashan and Hadash",
+   "about": "buying flour, laws of Yashan, Korban HaOmer on Pesah, suspicion of an Am HaAretz"
+  },
+  {
+   "at": 206,
+   "title": "Townspeople Returning Favors",
+   "about": "two people endorsing each other, leniency granted to a traveler"
+  }
+ ],
+ "unsupported": [
+  "nobody",
+  "haaretz",
+  "find",
+  "someone",
+  "appear"
+ ],
+ "claims": [],
+ "summary": "This class analyzes Masekhet Demay 4:6, which discusses a traveler who enters a city where he knows nobody. It examines when the traveler may rely on an Am HaAretz to find someone trustworthy who separates Terumot and Ma'asrot, as well as someone who sells Yashan grain. The discussion also addresses whether the traveler may rely on two townspeople who appear to be returning favors to each other.",
+ "subjects": [
+  "Masekhet Demai 4:6",
+  "Am HaAretz",
+  "Ne'eman",
+  "Terumot and Ma'asrot",
+  "Yashan and Hadash",
+  "Korban HaOmer",
+  "Pesah",
+  "Bartenura"
+ ],
+ "questions": [
+  "When can a traveler rely on the word of an Am HaAretz about someone else in town?",
+  "Why can a person not testify about his own trustworthiness regarding Terumot and Ma'asrot?",
+  "What must a traveler do if he already knows a trustworthy individual in town?",
+  "Can a traveler rely on a seller who points him back to the original Am HaAretz for Yashan grain?"
+ ],
+ "quality": "good",
+ "terms": "person hes rely allowed grain therefore town eat traveler trustworthy word yashan mishnah reliable told unique buy cannot considered doesnt maasrot produce scenario second sells situation somebody testimony theres youre amad amha amhaaret another else even first gets guy hadash individual mahasrat make man mimenu neeman old people personal previous saying separate separates sure suspect tells terumoto theyre though tiramotu went years adam adet aditzs allow ameha amharatas amharic ami anybody aritz ashan asot back badavar bartanura benefit brought buys cahoots cant careful city continues dalad day deen demay dont earlier enters etli favors flour food forbidden gain gaining haadits haaditz hacha hachamin hakir halach halakh halakha haniknas haomed harvest himself kan keeps knows korban lair land law leniency likach likah live looks lying maasrat maasroth mahal majority masechet mocher motu mumcheh new noya offered omed ordinary perek perfect permitted pesach place plan previously problem properly put rabbi rabbis recognize recommending regular relied returning root seems sent sham sheshel since strict stringency takes taking talks talmud teach tehra tell telling tenuotu terms terumotu throws torah townspeople travelers trust understands vav venum wants whos year",
+ "words": 749,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

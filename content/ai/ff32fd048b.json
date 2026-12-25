@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6wdWWUQ9Uve8y3wzMcSxhs",
+ "title": "Daily Mishna #138: Demai 3:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Giving Food to a Mother-in-Law to Cook",
+   "about": "separating Terumot and Ma'asrot before and after"
+  },
+  {
+   "at": 92,
+   "title": "Rabbi Yehuda's Reasons for Exchanging Food",
+   "about": "daughter's well-being and son-in-law relationship"
+  },
+  {
+   "at": 140,
+   "title": "Mahloket Between Rabbi Yehuda and Hakhamim",
+   "about": "Hakhamim view on returning burned food"
+  },
+  {
+   "at": 187,
+   "title": "Agreement on Shebi'it and Shemitah",
+   "about": "Rabbi Yehuda agreeing regarding Shemitah laws"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "exception",
+  "agreement"
+ ],
+ "claims": [],
+ "summary": "This class examines Demai 3:6, focusing on a Haber who gives raw ingredients to his mother-in-law who is an Am Haares to cook. It explores Rabbi Yehuda's view that she will exchange spoiled or burned food for her own, meaning Terumot and Ma'asrot must be separated before and after cooking. The lesson also explains the view of the Hakhamim and an exception regarding Shebi'it where Rabbi Yehuda agrees with them.",
+ "subjects": [
+  "Demai 3:6",
+  "Mishna",
+  "Terumot and Ma'asrot",
+  "Haber",
+  "Am Haares",
+  "Rabbi Yehuda",
+  "Hakhamim",
+  "Shebi'it",
+  "Shemitah"
+ ],
+ "questions": [
+  "Why does a Haber separate Terumot and Ma'asrot before giving raw food to his mother-in-law to cook?",
+  "Why does Rabbi Yehuda say a mother-in-law will exchange food if she burns it?",
+  "How do the Hakhamim view food returned cooked by a mother-in-law?",
+  "In what case regarding Shebi'it does Rabbi Yehuda agree with the Hakhamim?"
+ ],
+ "quality": "good",
+ "terms": "food law mother back shes son suspect eat give separate shell sheviit burned daughter maasot somebody yehuda cook exchange exchanging kosher mishnah rabbi shemitah tiramotu burn cant careful comes destroyed doesnt embarrassed gave gets maasrot nervous product rest spoiled wants according agrees already amharic behuda change cooked different dont even first getting gives haaretz hachamim hand hands hes ingredients laws motu number order properly put raw reason reasons relationship rely saying separated take therefore though abu ago allow ami arent becomes binoten biudah burning burns case cause concerned continues cooking else explain fully fur generally giving haarat hakims halakhically happen happens haver haveri jokes kitchen lhammoto maaslot mahloquit manner may mishnayot modeh nan need neeman never non normally nowadays opinion part person portion possibly prepared processed question regular returned secondly serious shabit shavii shavite shnat shviit situation someone spoil switch taking talk teremon terms thats theres tiramot tirumotu took tzir unlawful untied whats",
+ "words": 839,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

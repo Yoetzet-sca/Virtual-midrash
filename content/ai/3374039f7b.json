@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5dwiPPFvt9jXO48qZRA166",
+ "title": "Rabbi Ike Hanon | Vayishlah: The Sun Revolves Around Yaakov | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yaakov's Battle with the Angel",
+   "about": "Yaakov Avinu, Haran, battle with the angel of Esav, limp, sunrise"
+  },
+  {
+   "at": 46,
+   "title": "Why the Sun Rose for Him",
+   "about": "Rashi, vayizrah lo hashemesh, conversational speech, healing the limp"
+  },
+  {
+   "at": 139,
+   "title": "Making Up Daylight Hours",
+   "about": "Midrash, Har HaMoriya, tefilla, sunset early, sunrise early"
+  },
+  {
+   "at": 234,
+   "title": "Creation Revolving Around the Sadik",
+   "about": "divine assistance, stones combining, rocks elevated, miracles"
+  }
+ ],
+ "unsupported": [
+  "esav",
+  "specifically",
+  "restoring",
+  "supports",
+  "high",
+  "making"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon discusses Rashi on the pasuk where the sun rose for Yaakov Avinu after his battle with the angel of Esav. He examines explanations of why the sun rose specifically for him, including healing his limp and restoring lost daylight hours from when he prayed at Har HaMoriya. He explains how creation itself supports a sadik who reaches a high level.",
+ "subjects": [
+  "Yaakov Avinu and the angel of Esav",
+  "Vayizrah lo hashemesh",
+  "Rashi",
+  "Healing through the sun",
+  "Har HaMoriya and the Akeda",
+  "Early sunset and sunrise",
+  "The Midrash of the stones",
+  "Divine assistance for a sadik"
+ ],
+ "questions": [
+  "Why does the pasuk say the sun rose specifically for Yaakov Avinu?",
+  "How was Yaakov Avinu healed after his battle with the angel?",
+  "Why did Hashem make the sun set early when Yaakov Avinu left Israel?",
+  "What is the deeper meaning of the stones arguing to be under Yaakov Avinu?"
+ ],
+ "quality": "good",
+ "terms": "yaakov hashem sun made thats even rose avinu early people place around famous literally midrash morning pasuk pray prayed rise sadiq stones talk able amazing avino hours idea meaning sunset thank theres traveling whats world akedah amen angel back behind brings certain continue deeper dont forced great happened haran head healed healing hed hes injured israel last level needs night put rashi reaches rocks sleep though trying using went working yitzchak abraham accomplish adamhu agadah almost along another apanim arguing assistance avaret ayerechov based battle battling beautiful billions bnei bothered brought call called came cant chachameen combined comes coming conversationally course creation crossing cure daylight defeat didnt divine effect elevated elevates elsewhere encounter erev eubhishu everybody explanations fair fight first forefather gemara give god good hadeshmayah hakarim haleh harabayit haramoriah haramoriya hasav hashemesh heart help hmm house inanimate injures inn ishi itself journey kemah kovach ksher laavans language later leaving left life limp limping lived loa long lost lshom lymph make means medirash messiah middle midrashim millions miracle miracles miraculously mount name named normally objects olympic ones order paid panim parasha parashah passage pemidrash perahah peshach pinuel pinwheel praying prays pushing quick quickly quotes rah rays reported rest revisited revolved ritka saav salatov sarosh saw schedule service set shemesh shnathayah siat sidkut similar sold soleh son sons stone stop stopped suach sunlight sunrise takes talking tell tema temple theyre thought time took tzedakah umay universe vaite vasadeh walk weeks whu wont yisrael yisraqla",
+ "words": 942,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

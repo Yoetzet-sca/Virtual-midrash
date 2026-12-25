@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2nJyrYaWHCRJc9y3eXOvqY",
+ "title": "Daily Mishna #99: Peah 6:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bundles at the End of a Row",
+   "about": "Peah 6:4, bundles at the end of rows, directions of rows"
+  },
+  {
+   "at": 49,
+   "title": "Two Workers Starting in the Middle",
+   "about": "north and south directions, ten bundles, starting from the middle"
+  },
+  {
+   "at": 157,
+   "title": "Jurisdiction and Miscommunication",
+   "about": "why the middle bundle is not shikha and bypassed bundles are shikha"
+  },
+  {
+   "at": 210,
+   "title": "A Single Worker in a Ten-by-Ten Grid",
+   "about": "one hundred bundles, starting from the corner, bundles left in front and behind"
+  },
+  {
+   "at": 306,
+   "title": "Passing Over a Bundle in the Middle",
+   "about": "skipping a bundle, turning back to retrieve it, shikha"
+  },
+  {
+   "at": 359,
+   "title": "The Rule of Not Turning Back",
+   "about": "the pasuk forbidding turning back, final rule of the Mishna"
+  }
+ ],
+ "unsupported": [
+  "moving",
+  "hundred",
+  "prohibits"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 6:4 regarding bundles left behind during work. It discusses a case of two workers starting in the middle of a row and moving in opposite directions, as well as a single worker collecting from a ten-by-ten diagram of one hundred bundles. The lesson explains the general rule connected to the pasuk that prohibits turning back to take a bundle.",
+ "subjects": [
+  "Mishna Peah 6:4",
+  "Laws of shikha",
+  "Bundles left at the end of a row",
+  "Two workers starting from the middle of a row",
+  "Harvesting a grid of one hundred bundles",
+  "Prohibition of turning back to collect a bundle"
+ ],
+ "questions": [
+  "What is the status of a bundle left between two workers who started in the middle of a row?",
+  "Why is a bundle at the end of a row not treated as shikha if it can be collected in another direction?",
+  "What makes a skipped bundle in the middle of a row subject to the rule of shikha?",
+  "How does the biblical command not to turn back define what is considered shikha?"
+ ],
+ "quality": "good",
+ "terms": "row bundle number left front mishnah middle thats collect considered take part last sheikha back backwards bundles north turn doesnt east forgot shicha south west collecting corner example forget friend sheikah therefore theres wasnt working different end means passed plow situation start top another bring case diagram direction elaborate facing five forgets forgetting forgotten harvest hes leaves may never northwards opposite panav pen person picture planning point road scenario skipped southwards started theyre thought turning wanted whos zeh 10th ability accord actual ahar aharahim analyze angle ashurab assumed bandle beginning behind bottom brought bypassed call called cant cases caught chilu choosing collected connects consider dalet didnt directions dont downward downwards edge eight eno even every exact farmer farmers finishes four general give grid guy haam happening harav harvesting heilu individual itself jurisdiction khalifana later leave lefanav look looked masechet matter meemstah men minosh miscommunication mochiach next passes pasuk peah people perek picked plowed plowing previous probably prohibition proves rashi reality relied relying rest retrieve rofai rope rows rule safon scenarios second shanaim shecha shed shelea shid shulot shurah shurot similar single solely spot starting starts stopped subject talking though together total vasheh vav veiluhen vlaacharab whenever within without work worker yahid",
+ "words": 1268,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

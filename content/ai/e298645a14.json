@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3CdtNjB715demZL7kREnS8",
+ "title": "Daily Mishna #121: Peah 8:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Providing Bread for a Poor Traveler",
+   "about": "Peah 8:7, traveler bread amount, pundiyon, wheat price"
+  },
+  {
+   "at": 46,
+   "title": "Overnight Sleep and Shabbat Meals",
+   "about": "sleeping needs, bed, bedding, three meals on Shabbat, se'uda shelishit"
+  },
+  {
+   "at": 95,
+   "title": "The Tamhuy Charity Plate",
+   "about": "soup kitchen, collecting from townspeople for travelers"
+  },
+  {
+   "at": 144,
+   "title": "Conditions for Taking from the Tamhuy and Kupa",
+   "about": "two meals limit, weekly Friday collection for town poor, 14 meals"
+  },
+  {
+   "at": 194,
+   "title": "Collecting and Distributing the Kupa",
+   "about": "fourteen meals threshold, two collectors, three distributors"
+  }
+ ],
+ "unsupported": [
+  "support",
+  "conditions",
+  "taking"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 8:7, discussing charity funds and food provided to poor travelers and poor townspeople. It explains the support given for daily meals, overnight sleep, and three meals on Shabbat. It also describes the tamhuy charity plate and the kupa charity box, including who may take from them and how they are collected and distributed.",
+ "subjects": [
+  "Mishna Peah 8:7",
+  "Ma'aser Ani",
+  "Charity for poor travelers",
+  "Parnasat lina",
+  "Three meals on Shabbat",
+  "Se'uda shelishit as a bread meal",
+  "Tamhuy charity plate",
+  "Kupa charity box"
+ ],
+ "questions": [
+  "What must a town provide to a poor person traveling from place to place?",
+  "How many meals does a poor traveler receive for Shabbat?",
+  "What is the difference between the tamhuy and the kupa?",
+  "Who is permitted to take food or money from the charity plate?",
+  "How many people must collect and distribute the kupa?"
+ ],
+ "quality": "good",
+ "terms": "meals town poor charity money bread amount give shabbat three collect enough hes mishnah people person provide travelers certain distributed kupa needs place plate sleep supply townspeople wheat allowed around box bring cant care city collected continues costs distribution doesnt dont eat food four friday funds less loaf meal next obligated order somebody still sustain take tamchuy terms therefore theyre time traveler traveling week according account allow ani another applies arriving bed bedding besela calculations called chet collectors come coming commentaries committee cost day days designate different discussing dollars every existed fund funding gets given goes haover himself involved kitchen lamakom lan last local maaser maasir makom man masecheh means mearba measurement members mezon mikikara naani necessarily need nin notnin ones opposed overnight panasalina pea per perek pohatim position price proof pundion pundiyon quickly rabbis random rather reading reayah seaz seeen selah seudash seudot shilosh slash soup spoke stay talk team tell teudot thank thats together trying type types visitor weve words works worth wouldnt yishit zion",
+ "words": 694,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

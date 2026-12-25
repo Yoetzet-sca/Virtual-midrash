@@ -1,0 +1,90 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6IYVROtcyd9kWmK7jmQYva",
+ "title": "Rabbi Ike Hanon – Pesahim 69a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sprinkling water on an impure person",
+   "about": "Rabbi Eliezer sprinkling purification water"
+  },
+  {
+   "at": 99,
+   "title": "Mitaken mana and Derabanan levels",
+   "about": "mitaken mana fixing status Deoraita"
+  },
+  {
+   "at": 147,
+   "title": "Concern of carrying in Reshut HaRabim",
+   "about": "carrying in public domain Rabba"
+  },
+  {
+   "at": 364,
+   "title": "Rabbi Eliezer on makhshire misva",
+   "about": "makhshire misva Berit Mila carrying"
+  },
+  {
+   "at": 459,
+   "title": "Requirement of personal eligibility",
+   "about": "eligibility for korban obligation"
+  },
+  {
+   "at": 506,
+   "title": "Heating hot water for a baby",
+   "about": "Berit Mila hot water healthy baby"
+  },
+  {
+   "at": 705,
+   "title": "Status of a baby as a holeh",
+   "about": "Rava baby holeh carrying knife"
+  }
+ ],
+ "unsupported": [
+  "talmudic",
+  "concerning",
+  "purification",
+  "impure",
+  "permitted",
+  "holy",
+  "rest",
+  "position",
+  "makhshire",
+  "distinguishing",
+  "individual",
+  "analysis",
+  "prior",
+  "treated",
+  "differently",
+  "levels",
+  "concern",
+  "requirement"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon analyzes Talmudic discussions concerning whether sprinkling purification water on an impure person is permitted on the holy day of rest. The Gemara explores Rabbi Eliezer's position on makhshire misva, distinguishing between an individual who is already eligible for the korban and one who is not. The analysis also addresses heating water for a baby prior to Berit Mila and why carrying a knife is treated differently.",
+ "subjects": [
+  "Rabbi Eliezer on makhshire misva",
+  "Sprinkling purification water",
+  "Carrying in Reshut HaRabim",
+  "Mitaken mana",
+  "Eligibility for the korban",
+  "Berit Mila on the holy rest day",
+  "Heating water for a baby",
+  "Carrying a knife for mila"
+ ],
+ "questions": [
+  "Why is sprinkling water on an impure person not permitted on the day of rest?",
+  "How does Rabbi Eliezer view actions enabling a misva to take place?",
+  "Why does eligibility matter when deciding if a misva overrides the day of rest?",
+  "May hot water be heated on the day of rest for a baby having a Berit Mila?",
+  "Why is carrying a knife for Berit Mila permitted according to Rabbi Eliezer while heating water is not?"
+ ],
+ "quality": "good",
+ "terms": "het dat een niet hij water dus shabbat gaan maar baby question van voor wat meaning kunt milah goed hebben hot kan als verhaal warm zijn carry carrying healthy even gegeven pesach according bring cant dit eliezer fresh gezegd hem met obligated order rabbi zeggen zei dan doesnt eligible guy hebt jaunders make mila mitzvah need person thats vraag waar aan die hes hoe ineligible korban schofad torah true zouden already animal babyen back based bath bent big bij brit denk doen dont echt elige fix heb heel knife makes mechal mitaken omdat rabah sense since voorzure without youre able allowed allowing amar answer antwoord ava beeliezer belangrijke beliezer ben berit broken come crazy deal deoraita ding dry else enough every example fixing formula gaat geen gewoon give haim hashabbat healthier heat himself idee kivadat knijf laatste leave live machshedin mana mcveer mention metakeven mijn moet naar near nibi obligatet obligatorie oraita perek persoon possibility real rinz saying shofar somebody sprinkel sprinkling take tamer tijd time toen trying uit uitgeven violation waarom weet whats wil worried zal zien abad actual add aflijf ahem akeli alerig alkana alle alles allow alma alright amot amre answered anybody anyway anywhere appears aqua arabim arbaa arises ashii assuming avmelacha award babies bad banan bari bator baumum beautiful beekheba beheer beinigde beinsen bel believed bemechal best bia bielea blow boom bref brimila bringing brush bshabat calling came carrie case changing chaze chifan choleh chuyul clues code comes considered correcten couldnt cutting dana danny dehala deoreita dera determinatie deze didnt discrepanie doan docheinet doe doerah domain done door dooraita dooraitah doraita eens elahmarabha eligibility elisigbaar elsewhere eraf erbij eretz erev erich erlige eruitas ervoor everybody exactly except exempluige explains ezekiel fact fear finishen finishing friday geest gelderland gezera goede good grote gufei gwana haar haarau halachad hamenehavroto hanemileh havaroto hazeh hear hecha heeft heet hele hoelds hold holds holdt ineligibelt initially interessant javt jonger jullie kaling kamer katan keeps kelly kijken kiva kmartat komen korea kouwnaar kunnen kurban kwaliteit laatst lahavroto lama lava lehamin letting limitations list lochamin logic lulav maashek maayim major maken makshireh man manier maqshidah mark masak maseichat means mechala mechalal mechamin medicina meening meentime meet mehameen mentioned mere michthi might migilav milan minute minuut mishnah mishun mitakken moeten moon moot nabi nabiliezer name navazes nekmara nice nobody none nowhere obligatie obligation often oke ond ongenen ons ook opedegaschast oraites orde oren outside overridden paar paradumah pas patuur pedek per peraadumah perform performen permittingen pesaf point potentialen practice preparaties preparation preparations preparatory progression proper public punt questions quo quote rabanans rabasset rabbis rabim rashi rava rebiel reden reel rejecten rejoui remind reminded reminding removed replenish revi rid rishut sabbat schofita schrijf semaierdiening shemeyi sheni shirov should shud shul sick similar sinds small sorry speak status still strong suspens tahor talk talking tameh tarog tauraita tauravim technically telena tell tethe therefore theres thermos theyre three times tomb totally twee uitkennen ulaa ver verktaar vgavra via vibaruhu violated violen vlumulo wait warden warmen weer wel wereld whether whole win worry wow wrong yerbeno yezudemila zavar zegt zek zet zihah zodat",
+ "words": 2419,
+ "language": "nl",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

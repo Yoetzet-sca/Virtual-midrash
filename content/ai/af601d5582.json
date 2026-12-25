@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:137IDZjhbMcVmTKFM0Vlg0",
+ "title": "Rabbi Ike Hanon – Vayehi, The Burial of Rachel | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yaakov's Discussion with Yosef",
+   "about": "burial in Mitzrayim, Merah Tamachbelah, death of Rahel"
+  },
+  {
+   "at": 95,
+   "title": "Rashi: Rahel as Melisat Yosher",
+   "about": "Sefer Yirmiah, children led out, nivoa from Hashem"
+  },
+  {
+   "at": 187,
+   "title": "Ramban: Protecting Family and Kavod Hamet",
+   "about": "journey to Hebron, delaying burial, protecting animals and wives"
+  },
+  {
+   "at": 333,
+   "title": "Ramban: Marrying Two Sisters",
+   "about": "embarrassment before the Avot, Leah married first"
+  },
+  {
+   "at": 427,
+   "title": "Kever Avot and Explaining to Yosef",
+   "about": "burial near forefathers, Leah in the Me'ara"
+  }
+ ],
+ "unsupported": [
+  "rather",
+  "nebuzaradan",
+  "together",
+  "cave",
+  "yosher",
+  "protecting",
+  "kever"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon discusses why Yaakov explains to Yosef in the Perasha why Rahel was buried on the way to Beit Lechem rather than in Merah Tamachbelah. He reviews the explanation of Rashi, where Hashem told Yaakov through nivoa that Rahel would advocate for her children when led out by Nebuzaradan. He also presents reasons from the Ramban, including travel with the family, kavod hamet, and not burying two sisters together in the cave.",
+ "subjects": [
+  "Burial of Rahel",
+  "Merah Tamachbelah",
+  "Rashi on Sefer Yirmiah",
+  "Melisat Yosher",
+  "The Ramban on the journey to Hebron",
+  "Kavod Hamet",
+  "Marrying two sisters",
+  "Kever Avot"
+ ],
+ "questions": [
+  "Why did Yaakov explain the burial of Rahel when speaking to Yosef?",
+  "What reason does Rashi give for why Rahel was buried in Beit Lechem?",
+  "Why could Yaakov not rush ahead to Hebron to bury Rahel?",
+  "How does the Ramban explain why Leah was buried in the cave instead of Rahel?"
+ ],
+ "quality": "good",
+ "terms": "yaakov buried dont didnt hes yosef bury rachel body couldnt explaining take thats good rahel time asking burial married marry might ramban saying should sisters whole agrees allowed children died done explanation fundamentally hebron idea kavod knew merah near question rashi reason starts sudden telling yesterday against animals another avino away big brings call coming crying dad delay different discussed discussing distance efrat especially even family father first forefathers given hadash hold israel jewish kevachal lea leah leave manat meara mom people perhaps possibilities put rashid talk thank theres though turn wasnt went woman yakov according addresses adva advocate afar ahead ahel akvela aleinu although amarat answers anticipating anyway apologizing appearance avina avot back background ban based beginning beit belechim bethlehem betlachem better bought bring calls came certain choose come commitment concerned considered consoled conversation courtesy cove dan death decay decaying defending derek dignity disrespect doctors doesnt efforts egypt egyptians embalm embarrassed ephrat erez everybody exoning explained explains express extend fact famous far favor gawqov general give gives gone hadnt halacha hamachvela hamakpila hamit hashem hatamachvelah heard heart hed hell hii hill himself holy home house hypocritically imagine imenu inheritance instead ira jacob joseph journey kanaan katan kevin kid lavans lechem led living long loved machpelah made makes makvila man manners marat meanat meantime medication mentioned metaalay miara middle midrash militzat mitzrayim money morea morning mother mummify myself myth nabi nahil name nebuchadnezzar negotiate never night nivoa padan padaw parashah passes pasuk perfect period place point precedence prevent prolonged promised quote quotes refuah refuses relevant resent respectful responds reward rino road rufim rush sadiq science seems sefer share shimon speak spot stay stuff taken takes talking tamachbelah terms therefore theyre told torah totally traveling understood unprotected unquote vederach vegbaraimasechem vino visit vous wants whichever without wives yacov yirmiah yisrael yosheh youre yourself zichut בדerech",
+ "words": 1316,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:65qklN9gWsngkDcWI14Gn3",
+ "title": "Rabbi Ike Hanon – Vayehi, Yaakov’s Burial Plan | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yaakov's Burial in Eretz Yisrael",
+   "about": "Yaakov Avinu, Yosef, burial near forefathers"
+  },
+  {
+   "at": 95,
+   "title": "Three Reasons from Rashi",
+   "about": "plague of lice, gilgul mehilot, Abodah Zarah"
+  },
+  {
+   "at": 237,
+   "title": "Embalming Yaakov's Body",
+   "about": "mummification, saddikim, avoiding Egyptian worship"
+  },
+  {
+   "at": 283,
+   "title": "Eretz Yisrael as the Real Home",
+   "about": "prosperity in Mitzrayim, Galut, Rabbi Moshe Feinstein"
+  }
+ ],
+ "unsupported": [
+  "perashat",
+  "told",
+  "brought",
+  "underground",
+  "preventing",
+  "idol",
+  "emphasizes"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon discusses Perashat Vayehi and the reasons Yaakov Avinu told Yosef not to bury him in Mitzrayim. He explains the three reasons brought by Rashi, including the plague of lice, rolling through underground tunnels, and preventing the Egyptians from making him into an idol. He also emphasizes Yaakov's message that Eretz Yisrael is the real home of the Jewish people, even during prosperity in Galut.",
+ "subjects": [
+  "Perashat Vayehi",
+  "Yaakov Avinu",
+  "Yosef",
+  "Rashi",
+  "Plague of lice",
+  "Gilgul mehilot",
+  "Abodah Zarah",
+  "Embalming of Yaakov",
+  "Rabbi Moshe Feinstein",
+  "Galut and Eretz Yisrael"
+ ],
+ "questions": [
+  "Why did Yaakov Avinu refuse to be buried in Mitzrayim?",
+  "What three reasons does Rashi offer for Yaakov's burial instructions?",
+  "Why did the family permit the Egyptians to embalm Yaakov?",
+  "What message did Yaakov send to his descendants regarding life in Galut?"
+ ],
+ "quality": "good",
+ "terms": "yaakov egypt buried thats yosef body didnt israel jewish famine hashem home doesnt leave people years baruch tells worship avinu come dont eretz everybody important reason theres wanted whole yisrael came commentaries end ended family flourished good idea land last lice message mitzrayim need number parasha place saying should year amen america anybody avino bad bereshit big cant change decay egyptians either explain forefathers forever happen happens hmm inu later learn left lesson level live mummification next paro pasuk peoples permission person plague prophetically real sadiq saw seven simple still succeeding success swore take tunnels unfortunately wasnt weeks worried wouldnt yourself abu advantages ago agreed aint allowed ancestors ashkenaz asks avina avoid away back behind besar blessed bones boss break bring brings brothers burial bury call calls cave chachamim chaharim children chut civil current day dazara dead decaying definitely desecrated die dirt distress dream edith ela embalm embalmhood enjoyed enough equivalent ereti erez even events explained explains fact father feinstein final first five flourish forget future gakob galut gets gigol gigul gilis god grants hachesed hakeem happened hard hasid hayyim height hes however hualaim imarat interesting interpretation jacob jeffries kindness kinds king kinin knew lastly lay liberties likely living look maala machpelah main majors make makes mashiach matter meaning mechilat mechilot medinat meiratamakhpila metahut mino miracle moreover morning moshe multiplied mummify must nashi naturally near needed neshama never new nile occur odazara opens order outside overflowed padaa padua pain parashah pass passes perfectly plenty points pope possible prosperity rabbis rashi realized reasons remember revives righteous roll rolling saad saddiki safe sand scare second secular seemingly sefer sell send sending shelo somebody speak special spend sraim start started successful summoning sunim supposed sure swear sworn syrian tadiq talk teach telling temporary therefore theyre though three today trying turn turned used viceroy violated wanting wants wealth weapons week wherever whether wish word worked worshipping yacobo yakhlouf yet yosefa yosefs youre zikhuta",
+ "words": 1387,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

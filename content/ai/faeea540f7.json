@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5rueF2VwBMn5EKTTHkWyFb",
+ "title": "Daily Mishna #150: Demai 5:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Demai Taken from Different People",
+   "about": "separating Terumot UMa'asrot from individual piles"
+  },
+  {
+   "at": 49,
+   "title": "An Ani Collecting Bread and Fig Cakes",
+   "about": "the ani exemption and separating from each piece"
+  },
+  {
+   "at": 95,
+   "title": "Bolel Venotel with Dates and Dry Figs",
+   "about": "mashing items together into an even mixture"
+  },
+  {
+   "at": 199,
+   "title": "The Limitation of Rabbi Yehuda",
+   "about": "large donations and equal proportions"
+  }
+ ],
+ "unsupported": [
+  "umaasrot",
+  "limitation"
+ ],
+ "claims": [],
+ "summary": "This class analyzes Masechet Demai, Perek 5, Mishna 5, focusing on separating Terumot UMa'asrot when food is collected from different people. It explains how an ani who wants to be scrupulous separates from each piece of bread or pressed fig cake, or mashes dry figs and dates together into one mixture. The teaching concludes with the ruling of Rabbi Yehuda regarding large and equal donations.",
+ "subjects": [
+  "Masechet Demai Perek 5 Mishna 5",
+  "Demai from different people",
+  "Terumot UMa'asrot",
+  "Exemption of an ani",
+  "Pieces of bread and pressed fig cakes",
+  "Dates and dry figs",
+  "Bolel venotel",
+  "Rabbi Yehuda on equal donations"
+ ],
+ "questions": [
+  "Why is an ani exempt by rabbinic law from separating tithes on Demai?",
+  "How does an ani separate Terumot UMa'asrot if he wants to be scrupulous?",
+  "When does the concept of bolel venotel allow dates and dry figs to be mashed together?",
+  "Under what condition does Rabbi Yehuda permit mixing donations together to separate tithes?"
+ ],
+ "quality": "good",
+ "terms": "people different hes maasot maasrat person gave pile separated situation poor take certain collecting dont fig individual items large separate taken tirumotu wants able already cake cant equal given keremotu mishnah mixture motu murtu ratio somebody tehrumotu together ability allowed ani bolel bread came contribution dealing demai didnt doesnt donation ematai entire entity equally even every maffirish mix mixed piece piles pressed problem proper properly proportions single small taking theres tides took amar another anyway barely becomes beeuda behind ben beyond big blend bought cakes chunks come continue course dates demay donations done dry eat effect evenly everybody exempt family fashion figs first food gets give giving hasa himself history homes letter limits liquidy logic lord maffreech mafresh make masechet mash masut may moth motor opposed otel part perfect perfectly perk pieces pilets place possible practice practices previous qualifies rabbinic ratios realize ruling scrupulous separates separating shana situations smashing someone soup source spot spread strict sure takes talking thats theyre thick thoroughly throughout tidu time tithes type understanding use venotel without yehuda",
+ "words": 770,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6ohjciAe5jVLVWzSR0qjF2",
+ "title": "Daily Mishna #101: Peah 6:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A Bundle Measuring Two Se'ah",
+   "about": "shikha grain bundle farmer retrieval"
+  },
+  {
+   "at": 49,
+   "title": "Two Bundles Combining to Two Se'ah",
+   "about": "machloket Baal HaBayit Hakhamim poor people"
+  },
+  {
+   "at": 98,
+   "title": "Increasing the Rights of the Baal HaBayit",
+   "about": "argument more bundles retrieval rights"
+  },
+  {
+   "at": 213,
+   "title": "A Pile Compared to Small Bundles",
+   "about": "gadish pile Hakhamim sa'atayim response"
+  }
+ ],
+ "unsupported": [
+  "measuring",
+  "receive",
+  "presented",
+  "response",
+  "compared"
+ ],
+ "claims": [],
+ "summary": "This class examines the law of shikha regarding a bundle of grain measuring two se'ah that was forgotten by a farmer. It explores a case where two bundles add up to two se'ah and whether the Baal HaBayit or the poor people receive them. The explanation reviews the argument presented to the Hakhamim and their response regarding a pile compared to small bundles.",
+ "subjects": [
+  "Mishna Peah",
+  "Shikha",
+  "Bundle of grain",
+  "Measurement of two se'ah",
+  "Baal HaBayit",
+  "Hakhamim",
+  "Rights of the poor",
+  "Gadish (pile)"
+ ],
+ "questions": [
+  "Can a farmer retrieve a forgotten bundle of grain that measures two se'ah?",
+  "What happens if two forgotten bundles add up to two se'ah?",
+  "Do the rights of the Baal HaBayit increase when more bundles are left behind?",
+  "Why do the Hakhamim distinguish between one pile of two se'ah and two small bundles?"
+ ],
+ "quality": "good",
+ "terms": "bundle bundles back retrieve thats baal considered course seah big habayit increase shikha since allowed forgotten measurement sheikha situation together amount anymore apply behind farmer forgot grain hachamim question seahs talking theres told youre applies asks basic divided doesnt hes high huge lachamim less owner payal person reason rights saatayim scenario shichah small tells ability add adds agreed aliyim amrulo answer argument becoming behem better case certain chances collect collective combination combine connect consider cumulative defend discuss effect even farm first forget forgetting gabriel gadish gets getting goes grab guys habaydu homet joined kalvach laaniyim last leaves left limit machloket matter mishnah never nothing omariyim omerim people pile poor position rabag rabban rabbi rather rules saat seaz sheah sheikah shnei siaz smaller stay stays stuff tayyim tell therefore theyre tied trying type viewed weigh within wouldnt wrong yemaliel yupikoho",
+ "words": 798,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4abJ9teJ0wfVmqPoPXbVma",
+ "title": "Daily Mishna #124: Demai 1:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Demai, Terumot U Ma'asrot, and Tevel",
+   "about": "Masekhet Demai, Terumot U Ma'asrot, Am HaAretz, Tevel, death by heaven"
+  },
+  {
+   "at": 92,
+   "title": "Agents of Yohanan Kohen Gadol",
+   "about": "Yohanan Kohen Gadol, agents across Eretz Yisrael, takana of Demai"
+  },
+  {
+   "at": 240,
+   "title": "Accepting a Ne'eman before Bet Din",
+   "about": "Am HaAretz, witnesses, pledge before Bet Din, Ne'eman status"
+  },
+  {
+   "at": 378,
+   "title": "The order of Terumot and Ma'asrot",
+   "about": "Terumah Gedolah, Ma'aser Rishon, Terumat Ma'aser, Ma'aser Sheni, Ma'aser Ani"
+  },
+  {
+   "at": 493,
+   "title": "Exemptions due to Hefker and Safek Sefeka",
+   "about": "Mishna 1, double doubt, hefker produce, exempt fruits, the Rambam"
+  },
+  {
+   "at": 614,
+   "title": "Produce in the Galil and Yehuda",
+   "about": "Galil, Yehuda, local importance of crops, sumac, vinegar, coriander"
+  },
+  {
+   "at": 702,
+   "title": "Rabbi Yehuda on wild figs and gardens",
+   "about": "Rabbi Yehuda, wild figs, lotus of Shikmonah, private orchards, the Rambam"
+  }
+ ],
+ "unsupported": [
+  "rules",
+  "apply",
+  "taught",
+  "accepting",
+  "order"
+ ],
+ "claims": [],
+ "summary": "This class covers the opening of Masekhet Demai, explaining the takana regarding produce received from an Am HaAretz and the severity of eating Tevel. It reviews the stages of Terumot and Ma'asrot, and examines Mishna 1, which lists species exempt from Demai because they are assumed to be hefker. The discussion also details how these rules apply in the Galil and Yehuda, along with exceptions taught by Rabbi Yehuda.",
+ "subjects": [
+  "Masekhet Demai",
+  "Terumot U Ma'asrot",
+  "Prohibition of Tevel",
+  "Yohanan Kohen Gadol",
+  "Status of an Am HaAretz and a Ne'eman",
+  "Safek sefeka",
+  "Produce assumed to be hefker",
+  "Galil and Yehuda",
+  "the Rambam",
+  "Rabbi Yehuda"
+ ],
+ "questions": [
+  "Why did the Hakhamim make a takana regarding produce received from an Am HaAretz?",
+  "What did the agents of Yohanan Kohen Gadol report about how people gave tithes?",
+  "How does an Am HaAretz take a pledge before Bet Din to be trusted as a Ne'eman?",
+  "What are the stages of separating Terumot and Ma'asrot?",
+  "Why are certain species of produce exempt from Demai due to a double doubt?",
+  "How do the exemptions in Mishna 1 vary between the Galil and Yehuda?"
+ ],
+ "quality": "good",
+ "terms": "therefore person produce give comes assume kohen considered maasrat people tree thats came demai gave first given properly separate doesnt even exempt owned owner tevel tirumah certain dont either grown levi list maaser maasrot masechet ownerless private receives theres tirumotu type wild word wouldnt aritz cant common didnt eat galil haaretz hes important israel items judea kol never obligated shikmonah species taken theyre types yehudah according aleph allowed another called careful dates demay except giving grow harvested lotus maasot made majority means mishnah number open part percent property severe shani split stage tenth terumot though tiramotu tithe trust twice years 40th 50th 60th across agents already ameha amharic ani anybody apples bring cannot chestnut chutz complicated dealing death detail details doubt dufra earlier eating eretz every fact fig figs gadol generally good halakha hayav hefker hybrid keep known late maasar maasir maasor mahasrat may mentioned mita neeman obligation orchard others poor portion prohibition rambam rebihuda safik second sent separated separates since situation somebody still takana takes ten terumah terumat tidumotu werent whole works year yisrael ability able actual additions afterwards ameh amha amhaadith amhaaret amharitz ami amih ammar amongst amount anayim anymore applies asrat assuming assumption asur away back bat beginning behanaah beit benefit benot bet better beyuhuda bhu bide bishnah blew bottom brief bshlaqetians buy call capers care cared children city claim come consider continues coriander correctly crops deals decree definitely demayi designate destruction din distribute double doubled edith ends entire exceptions explain farm farmer farmers field following follows food foods found fruit fruits fulfill fully gain galilee ganot gardens gather gedolah getting gives goes gotten grapes grew gufnin haadahs haaditz haaret hachamim hachomesh hakusbar half hamikdash hands haog harimin hashitim heaven hefkeh hefkir himself honest honey hudah hundred individual initially interest introductory inverse jerusalem jew judean kept key kids knew knows kosher lashon lastly later lenient levels levites life line listed listen listening lived livy locale location low maam maasad maased maaseh maasraf mahaseri make maseche matanat meaningless mechanism medimeh might minority mishnayot monetarily motoma motu mustafot name need negligent nieman nispa non north northern observe omer onerless ones original originally parts penalty perek persons peturin piturin piturot place plants pledge practices privately process prove put quality rebot receive received recording redeem referring related remaining remarks report ripened rishon role rumah rumut safika sanctity season sefeq sefeqah sell severity shamaim shared shebihuda shikma shikmah shon shown significant situations six small sold someone sounds source southern spa speak special sprout start strict sumak sure svekot take taking tanar tavla tch technically tell terumoto terumotu thank third three throughout time times tiramot tirmotu tirumat tirumot torah trees trusted tzirumot ubnot unimportant unless unlike used using usually vha vinegar wasnt water went whenever white whoevers wildly wind without witnesses work worked writes yehuda yohanan youd youre",
+ "words": 2238,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

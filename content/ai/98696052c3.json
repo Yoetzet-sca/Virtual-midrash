@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0nqSQpFJH9fahUOb8lsPrN",
+ "title": "Daily Mishna #122: Peah 8:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The 200 Zuz Rule",
+   "about": "Leket Shikha Peah Maaser Ani 200 Zuz Bartinura"
+  },
+  {
+   "at": 45,
+   "title": "Having 199 Zuz and Receiving 1,000 Zuz",
+   "about": "199 Zuz receiving one thousand Zuz at once"
+  },
+  {
+   "at": 96,
+   "title": "Debts and the Ketuba",
+   "about": "money owed for debts Ketuba payments"
+  },
+  {
+   "at": 146,
+   "title": "House and Utensils",
+   "about": "house utensils cash calculation"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "rule",
+  "oneself",
+  "cases"
+ ],
+ "claims": [],
+ "summary": "This class examines a Mishna discussing how poor a person must be to collect gifts such as Leket, Shikha, Peah, and Maaser Ani. It explains the rule regarding having 200 Zuz to clothe and feed oneself for an entire year, including cases where money is owed for a debt or a Ketuba. The class also reviews whether a person's house or utensils count toward this amount.",
+ "subjects": [
+  "Mishna Peah",
+  "Leket, Shikha, and Peah",
+  "Maaser Ani",
+  "200 Zuz",
+  "The Bartinura",
+  "Ketuba",
+  "Paying debts",
+  "House and utensils"
+ ],
+ "questions": [
+  "How much money can a person have and still be allowed to collect Leket, Shikha, and Peah?",
+  "What does the Bartinura say 200 Zuz provides for a person?",
+  "Can a poor person accept a gift of one thousand Zuz at one time?",
+  "How do debts and money set aside for a Ketuba affect the 200 Zuz count?",
+  "Do a person's house and utensils count toward the 200 Zuz amount?"
+ ],
+ "quality": "good",
+ "terms": "hes person money allowed amount collect leket poor zoos zuz considered aside gifts house ketubah mishnah order peah set shicha thousand worth certain clothe death debt either entire entitled feed give given himself husband net obligated owed owes paah pay shecha shot take thats wife year absorbs accounting actual ani apply avoid back bartinura calculating cash children come count currency designated dies divorces doesnt dont else enough even farmer figure finishes fully giving harezayi hayivinoto housewares inside kitubah limkoret living maaser man missing moment obviously paa pea persons peto point receiving regular sheikah sheikha shes situation somebody sticky still talk tashmisho thank therefore time toh towards trying use used usually utensils veetkele whos wifes wouldnt zouz zuls",
+ "words": 545,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

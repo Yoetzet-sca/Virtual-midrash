@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7dx48c6womG5XRZpMycFzk",
+ "title": "Rabbi Ike Hanon | Vayishlah: Ramban on Yaakov Reaching Out to Esav | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Why Yaakov Sent Messengers to Esav",
+   "about": "peshat, Edom, route to Yitzhak, anticipating conflict"
+  },
+  {
+   "at": 50,
+   "title": "The Midrash and Grabbing a Dog's Ears",
+   "about": "Mishle, Midrashic critique, instigating Esav's army"
+  },
+  {
+   "at": 145,
+   "title": "The Roman Alliance and Its Consequences",
+   "about": "Maccabees, Hashmonaim, Rome delegation, destruction of Bet HaMikdash"
+  },
+  {
+   "at": 240,
+   "title": "Relying on Hashem vs. Foreign Alliances",
+   "about": "Ramban in Spain, alliances backfiring, reliance on Hashem"
+  },
+  {
+   "at": 286,
+   "title": "Three Preparations and Balancing Hishtadlut",
+   "about": "gifts, prayer, battle, two Midrashim, knowing when to act"
+  }
+ ],
+ "unsupported": [
+  "commentary",
+  "perashat",
+  "initiative",
+  "illustrates",
+  "seeking",
+  "highlights",
+  "balance",
+  "engaging",
+  "hishtadlut",
+  "conflict",
+  "consequences",
+  "relying",
+  "foreign",
+  "preparations",
+  "balancing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon explores the Ramban's commentary on Perashat Vayishlah regarding Yaakov sending messengers to Esav. He examines a Midrash comparing Yaakov's initiative to grabbing a dog by the ears, which the Ramban illustrates through the Hashmonaim seeking an alliance with Rome after their rebellion against Greece. The class highlights the balance between engaging in hishtadlut and knowing when it is better to avoid instigating a conflict.",
+ "subjects": [
+  "Perashat Vayishlah",
+  "the Ramban (Nahmanides)",
+  "Rashi",
+  "Yaakov and Esav",
+  "Mishle",
+  "the Hashmonaim",
+  "alliance with Rome",
+  "Bet HaMikdash",
+  "hishtadlut"
+ ],
+ "questions": [
+  "Why did Yaakov choose to initiate contact with Esav according to the Ramban?",
+  "What critique does the Midrash make regarding Yaakov's messengers?",
+  "How does the Ramban connect Yaakov's outreach to Esav with the Jewish alliance with Rome?",
+  "What three preparations did Yaakov make for his encounter with Esav?",
+  "How does one determine when to pursue hishtadlut versus when to refrain from acting?"
+ ],
+ "quality": "good",
+ "terms": "yaakov saying hes midrash ramban thats try nothing meaning dont esau esav greeks involved israel jewish make messengers people prepared quotes romans sometimes theres able behind coming done encounter ends first help jews land learn nation place reliant rome sent supposed times true trying whats against another appropriate backfiring become beit better book chachamim comes day deal destroyed didnt dog ears edom empire even every exactly explains fight goes hamikdash hishtalut hold interesting isav maccabees men miyad never pass person pick placate prepare pull rabbis scenario sending should south still time took went whole youre alliance ally alone amban america anticipates anybody appease apply apropos asa atov attack avoided avot away back backboring battle beer best biddy bite bother bound brings brother brought business came camp cant chahamim christians confront course criticize dan danger dealing decrees delegation destroy divided dogs end ended enemy eventually ever exiled fact famous fascinating fast father fit flow forward front full gentile gets gifts glass global gone good gotten greece guess hachamim hachi hakarat hand hanukkah happened happening hashem hashmonaim hatzileinina hear hebron history however idea imagine initiated initiating instigated issue itll kalev kill killed knew known left lessons life live lived look looking lover maccabeam machazik metaphor midrashim milchama mind mishlea morning nachas necessarily need next nobody north offensive ones opens order ourselves pact parasha passukh pasuk peace peoznech persecution peshat possible practice prayed praying quote rabbi raman rashi reading readying rebellion reconcile relevant repealed return roman run sede seir senate send sends sheva simple since situation somebody southeast sovereignty spain speaking started stood story suffering superpower sure talking talut teaching terrible thank thay theyre thinking though three together tortured treaty trusting uses versus vshalom walker war wasnt ways whichever wisdom without won worried wrongs yachov yitzchak yourself",
+ "words": 1297,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

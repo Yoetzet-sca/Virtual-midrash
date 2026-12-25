@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3p58dKWoYABdyUwPZenBqL",
+ "title": "Daily Mishna #116: Peah 8:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Trusting an Am HaAres on Terumot and Ma'asrot",
+   "about": "Am HaAres, separating Terumot and Ma'asrot"
+  },
+  {
+   "at": 46,
+   "title": "Claims of Leket, Shikha, Peah, or Ma'aser Ani",
+   "about": "poor Am HaAres, exemptions from Terumot and Ma'asrot"
+  },
+  {
+   "at": 92,
+   "title": "Belief during the harvest season",
+   "about": "bi-she'atan, abundance during harvest, Leket and Peah"
+  },
+  {
+   "at": 162,
+   "title": "Ma'aser Ani throughout the year",
+   "about": "Ma'aser Ani distribution, year three and year six"
+  },
+  {
+   "at": 209,
+   "title": "Believing a Levi on Ma'aser Rishon",
+   "about": "Levi, Ma'aser Rishon, Terumat Ma'aser to the Kohen"
+  },
+  {
+   "at": 263,
+   "title": "Produce offered in the customary manner",
+   "about": "qualifications, wheat versus flour"
+  }
+ ],
+ "unsupported": [
+  "perek",
+  "distinction",
+  "versus",
+  "belief",
+  "offered",
+  "customary",
+  "manner"
+ ],
+ "claims": [],
+ "summary": "This class explores Masekhet Peah, Perek 8, Mishna 2, regarding whether an Am HaAres who is poor is believed when claiming produce is Leket, Shikha, Peah, or Ma'aser Ani. It discusses the distinction between believing him during the harvest season versus throughout the rest of the year. It also examines why a Levi is believed when claiming produce is Ma'aser Rishon and that Terumat Ma'aser was separated.",
+ "subjects": [
+  "Masekhet Peah Perek 8 Mishna 2",
+  "Am HaAres",
+  "Terumot and Ma'asrot",
+  "Leket, Shikha, and Peah",
+  "Ma'aser Ani",
+  "Harvest season (bi-she'atan)",
+  "Levi and Ma'aser Rishon",
+  "Terumat Ma'aser"
+ ],
+ "questions": [
+  "Is an Am HaAres who is poor believed when claiming produce is Leket, Shikha, or Peah?",
+  "Why is a poor person believed throughout the entire year regarding Ma'aser Ani?",
+  "Why is a Levi believed that Terumat Ma'aser was given to the Kohen?",
+  "Why does the status change if produce is offered as flour instead of wheat?"
+ ],
+ "quality": "good",
+ "terms": "levi ist trust nicht produce dass hes wir year believe der die given giving maaseh rishon ani das dont leket maasot poor und even give kohen mishnah person sheikha wenn amha aritz entire flour general haaretz maasrat number oder peah season sie sind somebody therefore theres tirumat uns wurde yield away becomes ben careful claiming diese doesnt ein eine farmer geben getting glauben hands harvest hat ich lief maaseb motu next nur pea possession question separate share time tiramotu usually werent wheat aber ability abundance actual allowed als always amhaaret amharitz ami asrat asrot authentic bet bishahatan bishatan buyer buying called came caveat claim claims come completely continue continuously dank details dieser dinge discuss ehrlich eigentlich elaborate emane every example exempt food gave gebeten gedulah giftig gloss goes haben hand happens hei hell hier ihm ihn immer jemandem knew knowledgeable laws learned lechth leke maaseir maasel maaser maasir make massechet mehr meticulous miles mishna mit moment multiple new normal numbers observe often par perekhet persons piah plenty point poorer problem produkte properly prozent qualify rather reason remainder rest rosh rumotum salt sehr seite severity shecha sheikhah shikha shot sich similar since single situations someone sure sustained take takes taking tehrmotu telemotum tellen telling tells tenu teremotu thats though throughout tirmotu tiro tirumah tirumotu torah tough trusted truth uberwenden verletzen vielen vielleicht von wanted wants war weise welche welt wird",
+ "words": 888,
+ "language": "de",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

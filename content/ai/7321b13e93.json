@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4aFvMwGTVx5qVGbo4yiBr7",
+ "title": "Daily Mishna #118: Peah 8:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Belief regarding matanot anim and tithes",
+   "about": "matanot anim, separating tithes, raw items"
+  },
+  {
+   "at": 55,
+   "title": "Raw vegetables versus cooked vegetables",
+   "about": "yarak hai, hamebushal, ma'aser ani"
+  },
+  {
+   "at": 109,
+   "title": "Exception for a small amount of cooked food",
+   "about": "davar mu'at, ba'al habayit, forgotten ma'aser"
+  }
+ ],
+ "unsupported": [
+  "requirement",
+  "belief",
+  "versus",
+  "food"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 8:4 regarding what a poor person is believed on when claiming an item is from matanot anim. It explains that a person is believed on raw vegetables but not cooked vegetables regarding the requirement to separate tithes. It also details the exception where a farm owner gives a very small amount of cooked vegetables after realizing he forgot to give ma'aser ani.",
+ "subjects": [
+  "Mishna Peah 8:4",
+  "Matanot Anim",
+  "Leket, Shikha, and Peah",
+  "Ma'aser Ani",
+  "Separating tithes (Terumot U'Ma'asrot)",
+  "Raw vegetables versus cooked vegetables",
+  "The credibility of an ani",
+  "Ba'al Habayit"
+ ],
+ "questions": [
+  "What items is a poor person believed on when claiming they received gifts of the poor?",
+  "Why are people not believed if they claim cooked vegetables were received as ma'aser ani?",
+  "Under what circumstances is someone believed regarding a small amount of cooked vegetables?"
+ ],
+ "quality": "good",
+ "terms": "cooked vegetables ani theyre believed give situation already dont items person amount believe item mishnah need raw receive separate small baal given habayit matanot neemanin pea realize somebody take therefore theres usually whos ali aniim anim apply becomes buyer chet claim claiming comes cook dalet davar deductible derech didnt ela else exception farm forgot generally gifts giving hai hamebushal haya hayarak hell hes imken ken last lehiyot leket maaseed maaseir maasen maasid maasir maasr maasrat maasrot mafrisht massechet means melefasoh mishnayot motzi muat new owner people perek poor previous processed proper question received reselling rule rumat sharing sheikha times tirumotu tithes veen weve wouldnt",
+ "words": 390,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

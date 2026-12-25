@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3PeMbUIaXBA3s4KKwpGx9t",
+ "title": "Daily Mishna #105: Peah 6:10",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Grain and Shoots Used for Animals or Tying",
+   "about": "shahat, aluma, tying grain, shoots of garlic"
+  },
+  {
+   "at": 45,
+   "title": "Small Bundles and Gemar Melakha",
+   "about": "bundles of onions and garlic, final stage of the process, shikha"
+  },
+  {
+   "at": 99,
+   "title": "Vegetables That Grow Underground",
+   "about": "haluf, luf, garlic, onions, Rabbi Yehudah, sadecha"
+  },
+  {
+   "at": 161,
+   "title": "Pesukim and Mi'ut Ahar Mi'ut",
+   "about": "sadecha, kesirekha, visible vegetables, rule of mi'ut ahar mi'ut, Hakhamim"
+  }
+ ],
+ "unsupported": [
+  "cases",
+  "tying",
+  "reached"
+ ],
+ "claims": [],
+ "summary": "This class examines cases where grain or bundles are not left as shikha, such as grain designated for animal food or used for tying. It explains why bundles that have not reached their final stage are not shikha. It also reviews a mahloket between Rabbi Yehudah and the Hakhamim over whether vegetables that grow underground are left for the poor.",
+ "subjects": [
+  "Mishna Peah 6:10",
+  "Laws of shikha",
+  "Grain for animal food",
+  "Bundles of garlic and onions",
+  "Gemar melakha",
+  "Rabbi Yehudah",
+  "Hakhamim",
+  "Vegetables that grow underground",
+  "Mi'ut ahar mi'ut"
+ ],
+ "questions": [
+  "Does shikha apply to grain used to feed animals or used to tie other bundles?",
+  "Why does shikha not apply to small bundles that are waiting to be made into bigger bundles?",
+  "Does shikha apply to vegetables that grow underground according to Rabbi Yehudah and the Hakhamim?",
+  "How do the Hakhamim interpret the words in the pasuk using the rule of mi'ut ahar mi'ut?"
+ ],
+ "quality": "good",
+ "terms": "left visible garlic use bundles field pasuk theyre miut onions sheikha wanted apply certain grain hachamim people seem seems shichah therefore tie underground vegetables already animal back behind bigger bind byehudah called considered different final food form grown harvested mishnah negates onion order poor rather sadecha sheikah shekha situation stage thats theres types used whatever add ahad ahar always anim animals another applies applying baaret bad binding brings bundle bundled case cloves comes concept covered designated doesnt dont earlier eat eaten end even farmer feed first forgot galui gemar ground grow grows hakhamim haluf harvest himself hudah ironically kegon ketzidecha laaluma laluma later laws learn leave likewise lshachat lufth mahluket means melacha munim number obligated outside peah pesukim process quality rambam reason rebbe regards regular represents rule saying scenarios second shahat shenit shicha shikha shoots shum since situations small somebody subject take talk talking tena terms tevuaa tirura tivuah together turn twice twine type vachamim variation veashum waiting wheat whether word",
+ "words": 701,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

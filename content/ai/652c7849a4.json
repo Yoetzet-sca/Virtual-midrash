@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1vV0pqcpv3jpvuZuIlOEeS",
+ "title": "Daily Mishna #123: Peah 8:9",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hamishim Zus in Business and Peah",
+   "about": "Peah 8:9, hamishim Zus, business, Leket and Shikha"
+  },
+  {
+   "at": 47,
+   "title": "Taking Sedaka Without Need",
+   "about": "taking charity, becoming dependent on others"
+  },
+  {
+   "at": 94,
+   "title": "Supporting Oneself and Trusting Hashem",
+   "about": "working hard, trust in Hashem, misva to take when endangered"
+  },
+  {
+   "at": 143,
+   "title": "A Judge Who Judges Truthfully",
+   "about": "judging for the sake of heaven, trust in Hashem"
+  },
+  {
+   "at": 188,
+   "title": "Pretending to Have a Disability",
+   "about": "lame, blind, piseah, Sedek Sedek Tirdof"
+  },
+  {
+   "at": 242,
+   "title": "Bribery in Judgment",
+   "about": "bribes, blinded eyes, concluding Masekhet Peah"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "rules",
+  "receiving",
+  "happens",
+  "without",
+  "strives",
+  "versus",
+  "oneself",
+  "pretending"
+ ],
+ "claims": [],
+ "summary": "This class studies the final Mishna of Masekhet Peah, examining rules for receiving Leket, Shikha, Peah, and Sedaka. It describes what happens to a person who takes charity without needing it, as well as a person who strives to support himself rather than depend on others. The lesson also addresses judges who judge truthfully versus those who accept bribes.",
+ "subjects": [
+  "Mishna Peah 8:9",
+  "Hamishim Zus in business",
+  "Leket, Shikha, and Peah",
+  "Taking Sedaka without needing it",
+  "Trust in Hashem",
+  "Judging truthfully for the sake of heaven",
+  "Pretending to have a disability",
+  "Bribes blinding a judge",
+  "Sedek Sedek Tirdof",
+  "Completion of Masekhet Peah"
+ ],
+ "questions": [
+  "What rule applies to a person conducting business with hamishim Zus regarding Leket, Shikha, and Peah?",
+  "What happens to a person who takes Sedaka when not truly in need?",
+  "How is a person rewarded if he works hard to support himself instead of taking charity?",
+  "What occurs to a person who pretends to be blind or disabled to receive Sedaka?",
+  "What does the Torah say about a judge who accepts bribes?"
+ ],
+ "quality": "good",
+ "terms": "hes person charity hashem people youre doesnt mishnah take collect die life needs order pasuk sedeq zus bribes god good later make making need pea support therefore theres trust able age amount anybody blessed cant correctly disabled dont entitled hard himself judge judging justice lame last less masakhet masechet means money obviously old peah piseyach poor problem problems promising putting saying shecha should swayed taking thats trusts unable walk works ability accepts allowed alshyeyekeahahad anymore anyway arrive automatically bahem barach baruch beazat become becomes blind blinds bribe business buying care chat cite collecting comes concerns continues correct dead demai dependent depends dim disabilities discussed discussion either eligible endanger enough esh even eventually everybody everyone exception extravagant eyes fact finishing forbid forward full give goes goods hare hasuk heaven het idol issue jazakou judges judgment keeps leaning leave leg legitimately legs lekesh leket lekez lifestyle live lochamishim look lying makes man manages manner meh mehem mercy minehazikna mitzvah name nicer nooseh nooten objectively obligated osyaa perek possessions praising purposes pursue rather resort reward rich rule sake sedaqah seek selling shall sheikha shenamal shi siddhaqah side simply smokeyahad somebody source starting supported supports supposed sure sustain sympathy takes terms tet though tirdof tomorrow totally true truth trying using vehu wealthy wont world yitol zeh",
+ "words": 860,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

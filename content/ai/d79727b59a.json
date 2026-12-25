@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6qKgUE083yYw9xVDCFc7Ip",
+ "title": "Daily Mishna #127: Demai 1:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Using Demai for Eruv Tehomin and Eruv Hatserot",
+   "about": "eruv tehumin 2000 amot residence eruv hatserot shared courtyard bread"
+  },
+  {
+   "at": 106,
+   "title": "Shituf Meboot and Reciting a Beracha on Demai",
+   "about": "chituf mevoot common alleyway beracha b'katamazon zimun ani poor person"
+  },
+  {
+   "at": 271,
+   "title": "Separating Demai Unclothed and at Ben Hashemashot",
+   "about": "separating without clothes no beracha Ben Hashemashot safeq hashecha Bame Madlikin"
+  },
+  {
+   "at": 379,
+   "title": "Order of Tithes and Viduy Ma'aser",
+   "about": "viduy ma'asir fourth and seventh year Shemitah order of tithes ma'aser sheni"
+  },
+  {
+   "at": 429,
+   "title": "Obligations on Oil for Fingers and Wool",
+   "about": "shemen ha-gardi weaver rubbing oil on fingers combing raw wool"
+  }
+ ],
+ "unsupported": [
+  "setting",
+  "aside",
+  "tithes",
+  "obligations"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Demai 1:4 and cases where one is permitted to be lenient with demai produce. It covers using demai for an eruv tehumin, an eruv hatserot, and shituf meboot, along with reciting a beracha and zimun. The teacher also explains separating demai without clothes, setting it aside during Ben Hashemashot, viduy ma'aser declarations, and using oil on fingers or wool.",
+ "subjects": [
+  "Mishna Demai 1:4",
+  "Eruv Tehomin",
+  "Eruv Hatserot",
+  "Shituf Meboot",
+  "Zimun with Demai",
+  "Ben Hashemashot",
+  "Viduy Ma'aser",
+  "Shemen HaGardi"
+ ],
+ "questions": [
+  "Can demai produce be used to establish an eruv tehumin or an eruv hatserot?",
+  "Does a person recite a beracha and join in a zimun after eating demai?",
+  "Why is someone permitted to separate demai without clothing or during Ben Hashemashot?",
+  "How does switching the order of tithes affect the declaration of viduy ma'aser for demai?",
+  "When is oil used by a craftsman obligated in the laws of demai?"
+ ],
+ "quality": "good",
+ "terms": "person demai food allowed courtyard hes order separate shabbat theres using called demayi eruv obligated within cant comes courtyards hashem proper put shared spot use wool another ben carry eating end hatzer homes kosher laws mishnah night prohibited situation allow amot beracha clothes different doesnt edible hashot lab make oil poor purposes since technically walk youre alleyway already area ate bdemai berachah bkatamazon bodily bread bring carrying cases common day dehemiah didnt either eruf fingers fourth friday generally give hait hashecha hatserot hatzerot himself home house humin maaseer maasrat madlikin making mavoi mevoot new next number part permitted process rabbinically residence residents safeq saying seventh shani shemitah space strict teh tevel therefore theyd three tiramotu together turn wants weaving year years zamini zimun ability access actual alav aleph amharitz ani answer anybody ashot asur away back bame bami barchina basket becomes beforehand bekach betsbeotav bikurim bless bringing bzayon case certain chituf clothing collected comb combing come confession considered contribute cycle dalev declaration declare declares demiproduce disgrace done easier eat eaten entire eruvin everybody famous fit forbidden gardi given god goes hademai hands happen hatser hayab hayah hayahid hayav holy hybrid insult iruvine ishon ive kadosh khatavazon kiddush klum last later law lenient level lives maaseh maasir maaslot maasrot mahanecha makes masichat masotah massechet means measirin men mid need needs neruh ones pasuk pauper people perak perek permit persons pesach possessions problem processed prohibition properly protect puts putting question quote rabbanan rabbis raw reality receives recite rectangle regular required rishon rishut rubbing sakh second secondly separated separates separating set shekhinah shemen shifts shitoof sides similar situations skin spreading spreads square stars starts still strands strictly stronger subject sunset super sure talking tehomin tenomoto teruma thank thats theyre though thousand tihumin tikkun time times torah town treat types umezaminin umishtatefin unclothed unquote used usually vidoui viduhi viduy weaver went whos without yav אבל הדמי מעשר",
+ "words": 1463,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

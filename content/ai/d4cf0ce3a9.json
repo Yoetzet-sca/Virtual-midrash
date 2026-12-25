@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:18BGY72V267yXxQVrjG5IV",
+ "title": "Daily Mishna #111: Peah 7:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Thinning out grapevines",
+   "about": "cutting vines to allow proper space to grow"
+  },
+  {
+   "at": 46,
+   "title": "Rabbi Yehuda on poor people as partners",
+   "about": "olelot cut for the betterment of the field"
+  },
+  {
+   "at": 95,
+   "title": "Rabbi Meir on individual ownership",
+   "about": "olelot clusters and explicit permission to cut"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "treats",
+  "must",
+  "give",
+  "people"
+ ],
+ "claims": [],
+ "summary": "This class studies Mishna Peah 7:5, which discusses thinning grapevines so that the other vines have room to grow properly. It explains the view of Rabbi Yehuda, who treats the poor person as a partner who agrees to thinning vines with olelot for the benefit of the field. It also presents the view of Rabbi Meir, who views the poor person as an owner of individual clusters who must give explicit permission before cutting.",
+ "subjects": [
+  "Mishna Peah 7:5",
+  "Thinning grapevines (medel b'gefanim)",
+  "Olelot",
+  "Gifts to the anim",
+  "Rabbi Yehuda",
+  "Rabbi Meir",
+  "The poor person as a partner",
+  "Ownership of individual clusters"
+ ],
+ "questions": [
+  "Why does a person thin out grapevines in a field?",
+  "Can a farmer cut vines that have olelot according to Rabbi Yehuda?",
+  "How does Rabbi Meir view the poor person's ownership of olelot?"
+ ],
+ "quality": "good",
+ "terms": "hes cut field vines allowed certain poor partner allow cant grapevines individual owns person thin amount away belong considers good grapevine greater grow growing mishnah olelot owner rabbi somebody somebodys technically adel adequate agree ani anim appropriate automatically benefit better betterment bgefanim clusters combination consider create cutting destroyed doesnt even explicit full getting hamidel kashem loads long losing make masifat medel meir obviously ole opinion permission potential prgzayin probably properly rather regular rest rid room shehum sitting situation stuck sure talk term thats therefore theyre thinning though together unless vgifanim vine wants wasted whatever within wouldnt yehuda",
+ "words": 384,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

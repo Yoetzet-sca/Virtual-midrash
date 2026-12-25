@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6lcUdF7mm9379fJLGlnubN",
+ "title": "Rabbi Ike Hanon | Vayeshev: Yehudah's Confession | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Sale of Yosef and Ketonet Pasim",
+   "about": "Mekhirat Yosef, Yaakov Avinu, ketonet pasim, Haker na"
+  },
+  {
+   "at": 96,
+   "title": "Yehuda and Tamar",
+   "about": "Tamar, Haker na, signet ring, Sadkah mimeni, admitting"
+  },
+  {
+   "at": 194,
+   "title": "Peres, Zerah, and the Kingdom",
+   "about": "Yehuda, Peres, Zerah, Binyamin, Mashiach"
+  },
+  {
+   "at": 241,
+   "title": "David HaMelech and Admitting Sin",
+   "about": "David HaMelech, Batsheva, the Navi, admitting without excuses"
+  },
+  {
+   "at": 338,
+   "title": "Shaul HaMelech Arguing with Shemuel",
+   "about": "Shaul HaMelech, Shemuel, arguing, losing the kingdom"
+  }
+ ],
+ "unsupported": [
+  "haker",
+  "connects",
+  "peres",
+  "zerah"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon speaks about Yehuda admitting to Tamar after she said Haker na. He connects Yehuda's midah of admitting immediately to David HaMelech when confronted by the Navi. He also contrasts David HaMelech with Shaul HaMelech, who argued with Shemuel instead of admitting he did wrong.",
+ "subjects": [
+  "Mekhirat Yosef",
+  "Yehuda and Tamar",
+  "Haker na",
+  "Sadkah mimeni",
+  "Midah keneged midah",
+  "David HaMelech and Batsheva",
+  "Shaul HaMelech and Shemuel",
+  "Admitting wrong and fixing it"
+ ],
+ "questions": [
+  "What happened when Tamar said \"Haker na\" to Yehuda?",
+  "How was Yehuda's experience with Tamar a measure for measure for what occurred with Yaakov Avinu?",
+  "How did David HaMelech respond when the Navi confronted him?",
+  "Why did Shaul HaMelech lose the kingdom according to the Navi?"
+ ],
+ "quality": "good",
+ "terms": "yehuda wrong recognize ability away david idea yaakov fix hashem please yosef important king admit hamelech hes listened midah ultimately argued done exact great sinned take thats told wasnt able admits arguing avinu back blamed bring brothers comes confess confronted corrects course didnt die different first gave hakerna immediately instead kingdom knew mashiach measure middah moment nobody person point read relationship sell shaul sins sons soon theres thought torah true ways weve words yehudah yesterday yudah abinu admitted admitting allow apply argue arise avino became becoming belong benjamin best bhatsheva binyamin blood bnei born boys call cant case caused chachamim chachamin check children choice clothing coat come commentary conceived consistently consoled contrast couple criticizes daughter day deal death deathbed debate deny depression descendant detail dip doesnt downfall earlier egypt emotional end ends episode even excuses fake family former forth forward garment gets gives goat goes grandfather greatness hachamim happened happens hard hasadzik hero history house identify inability inform intercedes interpersonal israel itself jewish ketonet killed knege lack law leading learn learned left letting level line listen look lose machut madras makes making mechidat mention midav middot mimeni mistake mitigate morning motion mourning move nadi navi negotiate never newborn next opposed others pains parasha particular pasim pasu pasuk path people petavid pettit pit positive praying pregnant psukim pure purity put quickly rabotai rap refusing relate relationships represents rescue responds return righteous ring ruven sadeqah sale salim second sentence sets shemuel shes shmuel signet similarities speak special started starts step stories story suffered swing takes taking tamar tearing thank time times tzaddik uda understand union upset upswing wanted whatever whether whose word wow write yehudas yisrael yourself youve zeraf",
+ "words": 1168,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

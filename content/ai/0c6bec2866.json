@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7MoUAZTG1PB4Ej1eySzOVC",
+ "title": "Daily Mishna #152: Demai 5:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Buying Produce from a Wholesaler",
+   "about": "separating Terumot uMa'asrot from two visits"
+  },
+  {
+   "at": 93,
+   "title": "Purchasing from a Baal Habayit",
+   "about": "homeowner selling produce from his own home"
+  },
+  {
+   "at": 187,
+   "title": "A Baal Habayit Selling in a Shuk",
+   "about": "investigating whether vegetables come from his garden"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "umaasrot",
+  "must",
+  "investigate"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Demai, Perek He, Mishna Zayin, regarding someone who buys produce from a Baal Habayit on two visits. It discusses whether one is allowed to separate Terumot uMa'asrot from one purchase on behalf of the second purchase. It also addresses what a buyer must investigate when a homeowner sells vegetables in a shuk.",
+ "subjects": [
+  "Masekhet Demai 5:7",
+  "Terumot uMa'asrot",
+  "Demai",
+  "Baal Habayit",
+  "Purchases from a wholesaler",
+  "Selling vegetables in a shuk",
+  "Investigating produce sources"
+ ],
+ "questions": [
+  "Can a buyer separate Terumot uMa'asrot from one purchase for another when buying from a Baal Habayit?",
+  "How does buying produce from a homeowner differ from buying from a wholesaler?",
+  "What must a person ask if a Baal Habayit is selling vegetables in a shuk?",
+  "When must Terumot uMa'asrot be taken separately from each pile of produce?"
+ ],
+ "quality": "good",
+ "terms": "produce different pile homeowner maasrat separate hes mishnah purchase second behalf first selling situation somebody taken vegetables allowed assume back bringing came equal garden habayit may purchases question ramotho reliable status tereumotu tiramotu wholesaler already ask baal becomes cant demai either even farmers finds gardens grows motto nervous practice retailer sale sells separated soul supplier suppliers take therefore theyre visit went afilu always alzeh another answer answers asrat bashup baskets bayit became bought buy buyer buying buys cannot clearly consistent continues demay discussed doesnt done dont eventually find generally goes goods grain halachically halokeh happened home house includes including investigation later maasot maasra made maia manner masseichet masters measel met meval mishteku mizeh mochel next occasions order perek person piles places possibly pot previous remote research rod scale separately separates separating shaya shuk shukh since small stop talking teremoot terumoto terumotu thats times took traveling trip twice used usually val vegetable visits werent whos works wouldnt yarach youre zayin",
+ "words": 715,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

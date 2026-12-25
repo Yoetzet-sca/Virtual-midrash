@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6B6UoamgQcGmpB7F5y2oiu",
+ "title": "Daily Mishna #130: Demai 2:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Accepting someone as a Haver",
+   "about": "Ne'eman versus Haver, accepting purity in front of three Talmide Hakhamim"
+  },
+  {
+   "at": 103,
+   "title": "Seven liquids and food becoming tameh",
+   "about": "Hullin, seven liquids abbreviated Yad Shahat Dam, wet and dry foods"
+  },
+  {
+   "at": 198,
+   "title": "Buying and selling food with an Am Ha'ares",
+   "about": "Rules against selling wet or dry food, buying dry food"
+  },
+  {
+   "at": 245,
+   "title": "Visiting and hosting an Am Ha'ares",
+   "about": "Being a guest, clothing of an Am Ha'ares, providing a change of clothing"
+  },
+  {
+   "at": 302,
+   "title": "Rabbi Yehuda's conditions",
+   "about": "Raising small animals in Eretz Yisrael, making vows, sehok, tum'at met"
+  },
+  {
+   "at": 401,
+   "title": "The Hakhamim disagree with Rabbi Yehuda",
+   "about": "Ashes of the Para Aduma, Bet HaMidrash, Halakha follows the Hakhamim"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "buying",
+  "entering",
+  "suggested",
+  "visiting",
+  "hosting"
+ ],
+ "claims": [],
+ "summary": "This class explains Mishna Demai 2:3, which details how someone becomes a Haver and commits to eating even hullin in purity. It covers buying and selling food with an Am Ha'ares, as well as entering an Am Ha'ares's home. It also examines the practices suggested by Rabbi Yehuda and why the Hakhamim disagree with him.",
+ "subjects": [
+  "Mishna Demai 2:3",
+  "Haver",
+  "Ne'eman",
+  "Am Ha'ares",
+  "Hullin",
+  "Seven liquids (Yad Shahat Dam)",
+  "Rabbi Yehuda",
+  "Hakhamim",
+  "Para Aduma",
+  "Raising animals in Eretz Yisrael"
+ ],
+ "questions": [
+  "What conditions allow someone to be accepted as a Haver?",
+  "Why is a Haver forbidden to sell wet or dry food to an Am Ha'ares?",
+  "Under what condition may a Haver host an Am Ha'ares in his home?",
+  "What rules did Rabbi Yehuda suggest adding for a Haver?",
+  "Why did the Hakhamim reject the extra rules of Rabbi Yehuda?"
+ ],
+ "quality": "good",
+ "terms": "food hes person impure wet haver cant allowed become even somebody accept clothing comes haaretz hachamim mishnah state amharat dry first himself therefore touch always animals eventually foods rabbi sell trust tumah upon whether became becomes becoming contact dead different dont following guest haaditz house impurity item liquids make nothing pure tahara take tameh tanakh touching usually amru ashes avoid body call certain change chulin considered criteria dam days details didnt dried duma dvash eat freely gives haadat halakha hamah home likely makes need nervousness paraa point practices probably produce purity raise rules sage seven somebodys taharot tahor talk talmud thats theres though touched tough uda vows whos without youre abbreviation accepting acting agree already amha amhaaretz amharaditz amongst another answer arat associate automatically back bar beet behavior behuda bet biblically blood bring brought bshok called camaraderie cannot causing character come commit common condition conditions consumed dealing demai demaih dew disagree doesnt domesticated doubt eating either else end eretz fellowship fields fit five folk four friend front funeral gimel goats graze group haadis hacham halav hamachamim hamad hamidash happen happens haved holin honey immoral including individual invite involved involvement isnt jokey joking keep kinship lametim laughing level lightheaded list maasrat manner masechet matter megveh met midrash milk mitzvah mitzvot moment motto neeman nemai nervous never non obvious obviously occupation oil onto people peoples perek perfect permissible potential previous primary problem publicly purge purify putting rambam rare rather reputation responsibility ruling sacred saying scenario scholars separate separated shachat shahat shamesh sheep shemen similar simple small specific spoke sprinkled steal sterling still super sure susceptible swears tadak takes tal talks talmideh talmudin technically telling tells tenura terms three throwing time together told totally touches transgress trustworthy tumat type unnecessary upkept used vlo wander wants wasnt water wearing whatsoever wine word yad yain yehemet yehuda yehudah yisrael",
+ "words": 1409,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

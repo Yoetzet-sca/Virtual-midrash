@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4dqAgkq0OC8YvsTIjd3SPf",
+ "title": "Rabbi Ike Hanon | Pesahim 65b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Skinning and the Emurim",
+   "about": "skinning, innards, role of Yisrael versus Kohen"
+  },
+  {
+   "at": 90,
+   "title": "Carrying the Animal on the Back",
+   "about": "Rabbi Ilish, carrying in skin, love of the misva, Rashi"
+  },
+  {
+   "at": 275,
+   "title": "Actions That Override Shabbat",
+   "about": "shehita, zerika, squeezing intestines, burning fats"
+  },
+  {
+   "at": 645,
+   "title": "Actions That Do Not Override Shabbat",
+   "about": "roasting, rinsing intestines, carrying, removing a wart"
+  },
+  {
+   "at": 1084,
+   "title": "The Argument of Rabbi Eliezer",
+   "about": "Rabbi Eliezer, kal vahomer from shehita to derabbanan"
+  }
+ ],
+ "unsupported": [
+  "people",
+  "detailing",
+  "argument",
+  "presented"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon explains the conclusion of the chapter in Pesahim regarding carrying the Korban Pesah home in its skin and why people carried it on their backs. He then examines a new Mishna detailing which parts of offering the Korban Pesah override Shabbat, including slaughtering, sprinkling blood, and squeezing the intestines. The lesson also explores which actions do not override Shabbat, such as roasting, carrying, or removing a wart, along with the argument presented by Rabbi Eliezer.",
+ "subjects": [
+  "Korban Pesah",
+  "Shabbat",
+  "Shehita",
+  "Zerikat Damo",
+  "Mihui Keravav",
+  "Haktarat Halavav",
+  "Rabbi Eliezer",
+  "Rashi",
+  "Removing a Wart from an Animal"
+ ],
+ "questions": [
+  "Can a Yisrael skin the Korban Pesah and remove the innards for the Kohen?",
+  "Why did people carry the Korban Pesah on their backs in its skin?",
+  "Which parts of offering the Korban Pesah override Shabbat when Ereb Pesah is on Shabbat?",
+  "Why does Rabbi Eliezer argue that additional tasks should override Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "thats shabbat animal youre dont done mishnah allowed back pesach though carrying even theres wait meaning override skin thank carry cook didnt hang put walk anyway bring city skinning waste cant dead different first guess hes home intestines korban melacha night question squeezing still theyre three whats blood bowl burning chapter cooking cross cutting dark discussion last list look love mitzvah must need potentially rip roasting saying shechita slaughtering stay using wagon wart wrong against area bag clear either explain fats good group involved koran later long mention mentioned moom otam outside place qurban rashi read regular spread take tamid world 14th akiva alive amar animals answer argues believe ben borer bringing burn bye call carried commentaries course cut dash day discuss eat emurim end essential everybody five fixed four friday gets goes gozez gross guys halavav idea ilish jerusalem keravav kill korbanotatikwani kravav logic matzah might mishar nothing offering ones onto order part pick pisa probably putting real ribi rinsing samech saturday shalayim shil slaughtered spoiled sprinkling stuff talib thousands till toh whatever yerushalayim yil youve acha achieve achieved actions afternoon agreed airbnb akarat aliyazer allow already amel amongst amud anan apparently appreciate arab arabs arbaim arguing arm ashikmaham asked asurita atohu atsmo aval azara azirika baix banana bananas baruch bear beautiful become beit benetton bet bharabayit big bishul blemish body bothering boundary broadly bucket built called cannot carmelite carries case categories category celia chachamim chaff chai chart chat check checked chil cilia clean cleaning clearly cohen comes coming communal concept contemporaries cool corban cordon couldnt couple cow crazy daily damo deal degrading derabanan diagram discusses discussing dishonim docheyat doesnt dog dohid doihin domain donts dooraita dos dots downs drabanaans dry easy eating edith eliezer elisha else emma enthusiasm erepeza especially everybodys exactly explains ezzel facts falls feces feel fine finished fix fixing flies folio food forbidding forth fum gemara getting give gmanah gmarai gufeh guts guy habshatah hachel hadahat hak haktarat hamikdash hands haqdiram har harabayit harkava harkavah harvayim hashabbat hashem hashichah hatishonav hava hell helps heroes hey high himself hisach hmm hold holding honourable hope husk ibn implies imunim including innards inside instead invalid involve israel issue jews kapara karen karu katchnya kati katirishonah kava kelly kernel kesa killed killing kiravav kurvan least leave lechabbat length lines lived logical luggage made magis main makshitid mchui meat mechui megis melakot melechah midrash mihoi mihoikravav miktar milking miracle misbeaf misbeil mise mitakeb mitaken mitakenmana mizbah moist mount multipurpose muqsa musafir myself nabi never nevertheless new next nithanan noah none omer open oraita oraitas oreita organs oshua others otherwise overrides owner page panakamah partial parts plan poetic poselous possibility possibly prepare problem public purpose questions quite rabbinans ran rat rayta rebili reminds remove removed removing rinse rounds ruin sabbath sack sacrificed sacrificial sacrificing sadrof samecheh second servants set seven sewer seyat shachar shana shearing shechika shehim shekita shell shniyab shohitato should significant since sitting situation six sliato smelled smuggle somebody somewhat sorry sounds speaking special spoil stand stop sudden talk talked tana tanakhama tear technically teeth tell temple theory theyd theyll third thought tilia time tiram toa tolinu tomb tosafot trying tuchin umihui understand unfixable ups use utensil uzerika valid vayi vehakta videos waist waited wake wall walled wants weight wheat wherever whole without worked wouldnt yashvala yatsudah yishum yisim yisrael yitzhak youll yourself zidika zidikad zidikar",
+ "words": 3103,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

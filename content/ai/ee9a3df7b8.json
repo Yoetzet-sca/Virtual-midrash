@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5MnakxeHqWFU0rQiimuIZp",
+ "title": "Daily Mishna #128: Demai 2:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Borders of Eretz Yisrael and Demai",
+   "about": "Ole Bavel, second Bet HaMikdash borders, Demai applicability"
+  },
+  {
+   "at": 51,
+   "title": "Unique Israeli produce outside the borders",
+   "about": "Bartenura, pressed fig, dates, carobs, rice, cumin"
+  },
+  {
+   "at": 109,
+   "title": "Imported food and the exception for rice",
+   "about": "Hakhamim, gezera on imported food, distinct rice of Israel"
+  }
+ ],
+ "unsupported": [
+  "require",
+  "rule"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Demai 2:1, which discusses the borders where Demai applies based on the land settled by the people coming from Babylonia. It addresses items purchased outside Eretz Yisrael, including pressed fig, dates, carobs, rice, and cumin, which require separating Demai due to their distinct quality. It also explains the rule of the Hakhamim regarding produce imported into Eretz Yisrael and the exception for imported rice.",
+ "subjects": [
+  "Masekhet Demai",
+  "Borders of Eretz Yisrael",
+  "Ole Bavel",
+  "Second Bet HaMikdash",
+  "Bartenura",
+  "Produce outside Eretz Yisrael",
+  "Imported produce in Eretz Yisrael",
+  "Exemption for imported rice"
+ ],
+ "questions": [
+  "Which borders determine where Demai applies to produce?",
+  "Why do certain foods purchased outside Eretz Yisrael require separating Demai?",
+  "What did the Hakhamim require when produce is imported into Eretz Yisrael?",
+  "Why is imported rice exempt from Demai in Eretz Yisrael?"
+ ],
+ "quality": "good",
+ "terms": "israel outside eretz theyre yisrael rice land separate demai eating hes person grown thats therefore youre assume borders came comparison dimae even food fruits imported separating unique within applies boundaries different importing mishnah patur people perak persons produce reason special theres type whatever wont aleph another automatically babylonia back bar bavel beed beit beret besides build cake call carobs clear come comes coming concerned confuse conquered considered country cumin dates difference distinct dont dug ela elit entities eri ever everyone exception exempt fig gezera give goods grew grow hachami hadevelah hamikdash haruvim hell individuals item items jewish kenan kmun knows last lives look make masechet matan meire min mind north obligated obligation observing obviously ole olem orez pressed purchased quality sassuel second settled sheen south technically tenura theyll though took types vatemarim vhaqamon whats whos without yitzrayim youll zizayah",
+ "words": 587,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

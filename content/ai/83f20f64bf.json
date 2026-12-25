@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2YjULebFGZkxAhgVCu1glU",
+ "title": "Daily Mishna #100: Peah 6:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shehikha Limits for Bundles of Grain",
+   "about": "bundles, shehikha, limits, Hakhamim"
+  },
+  {
+   "at": 51,
+   "title": "Piles of Olives and Carobs, and Flax Stalks",
+   "about": "small piles, carobs, olives, stalks of flax"
+  },
+  {
+   "at": 105,
+   "title": "Definitions of Peret and Leket",
+   "about": "peret, leket, grapes, stalks of grain, aniyim"
+  },
+  {
+   "at": 154,
+   "title": "Bartenura on Field Sections",
+   "about": "Bartenura, harvesting sections of a field, Bet Hillel pattern"
+  },
+  {
+   "at": 199,
+   "title": "The Opinion of Bet Shammai",
+   "about": "Bet Shammai, baal habayit, quantities for aniyim"
+  },
+  {
+   "at": 256,
+   "title": "The Rambam on the Source of the Machloket",
+   "about": "Rambam, Bet Hillel, Bet Shammai, words in the verse"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "fruits",
+  "shehikha",
+  "cases",
+  "involving",
+  "dropped",
+  "amounts",
+  "definitions"
+ ],
+ "claims": [],
+ "summary": "This class studies Mishna Peah 6:5, discussing the limits on how many bundles, stalks, or fruits left behind in a field are considered shehikha, leket, or peret. It examines cases involving bundles of grain, small piles of olives or carobs, stalks of flax, and dropped grapes according to Bet Hillel and Bet Shammai. The class also brings explanations from the Bartenura and the Rambam regarding these amounts and their sources.",
+ "subjects": [
+  "Mishna Peah 6:5",
+  "Shehikha of grain bundles",
+  "Piles of olives and carobs",
+  "Stalks of flax (hutse pishtan)",
+  "Peret of grapes",
+  "Leket of grain stalks",
+  "Bet Hillel and Bet Shammai",
+  "Commentary of the Bartenura",
+  "Commentary of the Rambam"
+ ],
+ "questions": [
+  "How many forgotten bundles in a field count as shehikha according to Bet Hillel?",
+  "What are peret and leket, and how many items left behind belong to the poor?",
+  "How do Bet Hillel and Bet Shammai differ regarding the quantities left for the poor?",
+  "How does the Rambam explain the biblical basis for the positions of Bet Hillel and Bet Shammai?"
+ ],
+ "quality": "good",
+ "terms": "considered leave three field person retrieve leket allowed behind comes piles poor bet mishnah shammai sheikha back bundles grapes hillel peret shecha small talking thats collect different fell harvested learns leaves limit olives people pet theres aniyim beth cant carobs cluster continues course drops enam entire farm farmer grain habayit harvest individual left less pattern section sheikah shicha shichah shineh stalks stranger terms ushlosha word ability according ambam another anytime argument available baal bartinura beet bethelel betis big bishrak bring carrots case chutzne cutting disagreement doesnt drop enad enan federal first fishtan flax forgot forgotten four galgirim gargirim hachamin hes kulan laani laanihim large latom learn leaving lebal lged machloket make masechet mentioned multiple number numbers obviously omnim opinion orphan parcel parts peah perk permissible pile put scenarios sections sheikhah shene shibulim shilosha shlohshah shloshah shne shnei siburei smaller stated take talk tell throws types uses ushlusha val vav vearbaa veharuvin vralmana widow words work writes youre zetim",
+ "words": 863,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

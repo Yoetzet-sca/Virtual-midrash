@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5GmlJZscl1OLHJtzCT8t5T",
+ "title": "Daily Mishna #145: Demai 4:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Donkey Drivers Arriving in Town",
+   "about": "traveling merchants selling produce"
+  },
+  {
+   "at": 51,
+   "title": "Statements on Terumot uMa'asrot and Yashan",
+   "about": "recommendations for produce and Am Ha'ares"
+  },
+  {
+   "at": 109,
+   "title": "Suspicions of Working Together",
+   "about": "talking down own goods and previous Mishna"
+  },
+  {
+   "at": 205,
+   "title": "Food Supply and Rabbi Yehuda",
+   "about": "dispute regarding testimony and food shortages"
+  }
+ ],
+ "unsupported": [
+  "selling",
+  "praise",
+  "speaking",
+  "dispute",
+  "prevent",
+  "statements",
+  "suspicions"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Demai 4:7, focusing on traveling donkey drivers who arrive in a town selling produce. It explains why merchants who praise each other's goods regarding Terumot uMa'asrot and Yashan while speaking down their own produce are suspected of working together. The lesson also presents the dispute between Rabbi Yehuda and the first opinion regarding relying on their testimony to prevent disruption of the food supply.",
+ "subjects": [
+  "Mishna Demai 4:7",
+  "Traveling donkey drivers",
+  "Am Ha'ares",
+  "Terumot uMa'asrot",
+  "Hadash and Yashan",
+  "Merchants in cahoots",
+  "Food supply and famine",
+  "Rabbi Yehuda"
+ ],
+ "questions": [
+  "Are traveling donkey drivers believed when they recommend each other's produce for Terumot uMa'asrot?",
+  "Why are merchants suspected of being in cahoots when they speak down their own merchandise?",
+  "How does the situation of traveling merchants differ from the traveler in the previous Mishna?",
+  "What is the dispute between Rabbi Yehuda and the first opinion regarding relying on traveling merchants?"
+ ],
+ "quality": "good",
+ "terms": "people rely town mishnah food therefore allowed dont goods merchants previous reliable seem terms testimony theres theyre together traveling cant donkey drivers friends hamah maasrot produce reason situation tanakh theyd tirumotu traveler went according entering even favors fixed friend grain halakhically ill nervous person place promote rabbanan show somethings stop suspect though towns townspeople word words working yashan amha amhaadet amhaaret amharis amharit another anybody appear arat arrive ask asrat away back becomes believe believed bring buy cahoots cannot cheap city clear come commentaries competitors concept continues crazy dalet days demay didnt different dimai disrupt donkeys door eat eaten eating edible edut enough famine favor first forbid getting god hadash halachically happen hed higher idea itll kahoots kosher land lay load maasrat mahlokya make masechet mehaaret mehaaretz merchandise merchant motu need new next odd old opinion order perek permitted price problems qahouts question rabbis real recommendation recommended regards relied salesmen scheming secondly seems separate separated seriously shalit shortage strange strict supply sure suspected talk talking tanakhama thats theyll townsperson trade travelers trusting turumoto tziru using whole work yahshan year yehuda yehudah youll zion",
+ "words": 746,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7eqW3eqn3vmpHZmG4HAJwJ",
+ "title": "Daily Mishna #146: Demai 5:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rules for Bread Bought from a Baker",
+   "about": "terumah maaser rishon ame haaretz"
+  },
+  {
+   "at": 49,
+   "title": "Terumat Ma'aser and Halah for a Kohen",
+   "about": "kohen gifts halah terumat maaser"
+  },
+  {
+   "at": 101,
+   "title": "Marking the Loaf and Verbal Separation",
+   "about": "mishna text marking bread maaser rishon"
+  },
+  {
+   "at": 207,
+   "title": "Giving to the Kohen and Ma'aser Sheni",
+   "about": "kohen halah maaser sheni yerushalayim coins"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "someone",
+  "bought",
+  "remains",
+  "speaker",
+  "rules",
+  "separation",
+  "giving"
+ ],
+ "claims": [],
+ "summary": "This class studies Mishna Demai 5:1, which explains how someone separates terumot and ma'asrot from bread bought from a baker. It reviews why Terumat Ma'aser and Halah are physically given to a Kohen while Ma'aser Rishon remains with the owner. The speaker details how to mark the loaf, verbally separate the portions, and redeem Ma'aser Sheni onto coins for Yerushalayim.",
+ "subjects": [
+  "Mishna Demai 5:1",
+  "Terumot and ma'asrot from bread",
+  "Ame haares and demai",
+  "Ma'aser Rishon",
+  "Terumat Ma'aser",
+  "Halah",
+  "Ma'aser Sheni and Yerushalayim"
+ ],
+ "questions": [
+  "Why is Ma'aser Rishon from demai bread not given to a Levi?",
+  "Which portions of a loaf of bread are handed over to a Kohen?",
+  "How does a person mark a loaf to separate Terumat Ma'aser and Halah?",
+  "How is Ma'aser Sheni redeemed onto coins for Yerushalayim?"
+ ],
+ "quality": "good",
+ "terms": "side loaf bread mark kohen maasair rishon given ishon maaser mishnah halah maasir part portion rest take tenth terumat count designate designated entire first hala maase maasrat taken 148th care chala coins comes depending doesnt dough earlier give goes hundredth includes left line maased made make person process redeemed saying separate separated somebody talking tirumat tirumotu took whats additional alav alef already ame ani another anybody around aside asui baked baker bishnah buying called continues demai demay eat edible eighth either enough fill food forbidden forty fulfill full fully getting gift haaretz hereby hes imagine including ive jerusalem kit levi livy maas maasad maasayi maaseir maasrot making marked masechet maserishon may motto need needs next non north note obligation obligations onto order original owner perek physically point poor property proving purpose ready remainder samukhla section set shani sheasit shenii should south spent stays still sure takes talk teases terumah terumot thank thats therefore theres tilumat tirumah trusted type ushaar ushar veomir verbally wasnt werent weve whatevers work year yerushalayim yishon zeh בסד הרי כאן ממאה ממה מעשד שיש",
+ "words": 821,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4a6GejZVGBVxg4CEITtk3d",
+ "title": "Daily Mishna #139: Demai 4:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Majority of Ame HaAres and Demai",
+   "about": "rov, safek, demai, and strictness of Hakhamim"
+  },
+  {
+   "at": 93,
+   "title": "Relying on an Am HaAres on Shabbat",
+   "about": "forgetting to separate, tikkun, and Shabbat fear of lying"
+  },
+  {
+   "at": 148,
+   "title": "Saturday Night and Secondary Testimony",
+   "about": "Mosa'e Shabbat, eating demai, and asking another Am HaAres"
+  },
+  {
+   "at": 250,
+   "title": "Terumat Ma'aser in a Mixture",
+   "about": "one percent falling back and meduma mixture"
+  },
+  {
+   "at": 348,
+   "title": "Believing an Am HaAres on a Weekday",
+   "about": "relying on the seller and fear of feeding Terumah"
+  }
+ ],
+ "unsupported": [
+  "dalet",
+  "alef",
+  "still",
+  "relied",
+  "upon",
+  "secondary"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Demai Perek Dalet Mishna Alef, exploring when one may rely on the word of an Am HaAres regarding Terumot and Ma'asrot. It discusses asking an Am HaAres on Shabbat when one forgot to separate before Shabbat, and whether his word can still be relied upon after Shabbat ends. The discussion also addresses whether an Am HaAres can be believed on a weekday when separated Terumat Ma'aser falls back into a mixture.",
+ "subjects": [
+  "Masekhet Demai 4:1",
+  "Terumot and Ma'asrot",
+  "Am HaAres",
+  "Shabbat",
+  "Asur Mishum Tikkun",
+  "Bartenura",
+  "Meduma mixture",
+  "Terumat Ma'aser"
+ ],
+ "questions": [
+  "Why did Hakhamim demand strictness regarding Demai if a majority of Ame HaAres separated Terumot and Ma'asrot?",
+  "Can a person rely on an Am HaAres on Shabbat if produce was not separated beforehand?",
+  "What must be done on Saturday night after relying on an Am HaAres during Shabbat?",
+  "Can one ask another Am HaAres if the original seller cannot be found on Shabbat?",
+  "Why is an Am HaAres believed on a weekday if Terumat Ma'aser falls back into a mixture?"
+ ],
+ "quality": "good",
+ "terms": "shabbat rely allowed eat even separate mixture person separated tirumat haaretz hes maasad mishnah people somebody therefore already cant didnt food tell though ami ask demai eating since situation tiramotu told weekday word youre back careful dont else hundredth lie maasrata majority nervous sanctity start strict tenth testimony theyre tirumah allow extra fell gedolah give haadit haaritz haasot kohen maasir maasot maasrot masechet medumah need night order original originally percent persons pile problem produce regarding reliable saturday seller shabbats special started technically tells ten terumah theres tirmu torah trusted wasnt whole wouldnt able act actual aleph ame ameh amhaaretz amharat amiha answer anyway arits aseran asroth asur away bartonuda beautiful become becomes beginning believe biblically brief called calling certain change charge claimed comes common continue correct couldnt crop daler demay doesnt earlier eats edible entire exceptions face falls false fearful find finishes fix forbidden forgot friend fruits gedula general generally haadetz haadis haaditz haaret haarit hachamim hachamimu hakhamim hand happens hits huleen information introduction involved kedushah kheil kirmat knowledgeable kodesh least left lenient lying maased maasin maasrat mahasir mai make maso matter may messah minority mishum mosay mutum nothing nullify perek piece piv point portion principle probably problematic product properly question rabbi rabbis reason receiving removes rest rov ruhmat rule safek sanctified secondhand sellers separating shakhakh significant situations small sold spoiled straight take taken takes terimotu terms thank thats theyll throws tidumotu tikun tirmoto tirumotamaasot tithed tremoto trust understand uniquely violating weekdays went werent whos worried",
+ "words": 1273,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

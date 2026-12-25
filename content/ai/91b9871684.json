@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:29gQqBQkbQtjNDwMwRGsM4",
+ "title": "Daily Mishna #136: Demai 3:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Produce Given to Watch or Process",
+   "about": "giving produce to someone untrusted for Ma'asrot"
+  },
+  {
+   "at": 50,
+   "title": "Wheat Given to a Kuti or Am Ha'aretz",
+   "about": "millers, Kutim history, retaining original status"
+  },
+  {
+   "at": 104,
+   "title": "Wheat Given to an Oved Kokhavim to Process",
+   "about": "concern of switching wheat, demai and tebel"
+  },
+  {
+   "at": 154,
+   "title": "Safekeeping with a Kuti or Am Ha'aretz",
+   "about": "safekeeping apples, assumption against switching"
+  },
+  {
+   "at": 203,
+   "title": "Safekeeping with an Oved Kokhavim",
+   "about": "produce of a non-Jew and Terumot and Ma'asrot"
+  },
+  {
+   "at": 249,
+   "title": "The View of Rabbi Shimon",
+   "about": "Rabbi Shimon opinion, concern of other Jewish customers"
+  }
+ ],
+ "unsupported": [
+  "fruits"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Demai 3:4, which discusses produce that had Terumot and Ma'asrot separated from it when it is given to another person to watch or process. It considers whether wheat or fruits given to a Kuti, an Am Ha'aretz, or an Oved Kokhavim keep their original status or are suspected of being switched. It also addresses the view of Rabbi Shimon regarding produce given to an Oved Kokhavim for safekeeping.",
+ "subjects": [
+  "Masekhet Demai 3:4",
+  "Terumot and Ma'asrot",
+  "Am Ha'aretz",
+  "Kutim",
+  "Oved Kokhavim",
+  "Rabbi Shimon",
+  "Safekeeping produce",
+  "Processing wheat into flour",
+  "Status of Shebi'it"
+ ],
+ "questions": [
+  "What happens to the status of wheat given to a Kuti or an Am Ha'aretz to make flour?",
+  "Why is wheat given to an Oved Kokhavim to process suspected of being switched?",
+  "What is the status of produce placed with a Kuti or an Am Ha'aretz for safekeeping?",
+  "Why does Rabbi Shimon view produce kept by an Oved Kokhavim as demai?"
+ ],
+ "quality": "good",
+ "terms": "produce wheat hes back gave assume maasrot switched already apples gives idol person somebody taken either kuti maasot original people watch demai dont give giving kochavim may obligated process rabbi shimon status switching worshipper bucket even given haaret mishnah motul ovet problem therefore tirumotu tohen whos barrel becomes careful case elses end etzel eventually flower goy jew jews keeping ketan kutim matter mill nervous non oved perek regards remains safekeeping slice someone suspect switch take theres theyll theyre though tirumot took watching whats youre amhaad amharit another arent argues avodah became behes bhez bring came coming concerned converted customers dalev dei doesnt erez every exact exile fila flour following found generally gimel goi guy haaretz hakuti halakha hamafkid hell hitim honorable judaism koti kuchavim leave lmaasrot maai maasra maasur mafrishti masechet maso masrat massor miller mimanach molich mootu motha motto motu muhtar next observed omed owner perot persons pirotav possibility probably profession properly put puts question regarding retain returns safe saying self separated shach shes sheviit showing shviit siru small still switches takes talk ten terms terumoto tevel thats theft till tiramotu towards tribes trust trusted trustworthy turn tziru vishnu wants wasnt world worshiper worshippers worshipping worst yisrael yot zarah",
+ "words": 1005,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

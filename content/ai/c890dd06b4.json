@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6KbILBNRuRZQ49Fn6sOUce",
+ "title": "Rabbi Ike Hanon | Pesahim 66b-67a (recap) | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tamid and Pesah Overriding Shabbat and Tumah",
+   "about": "Bemoado, Tamid, Corban Pesah, Shabbat, Tumah"
+  },
+  {
+   "at": 143,
+   "title": "Rabbi Yohanan and Resh Lakish on Ish Ish",
+   "about": "Ish Ish, Pesah Sheni, Sibur, sending out from the camp"
+  },
+  {
+   "at": 334,
+   "title": "Abaye Questions the Proof of Resh Lakish",
+   "about": "Tameh Met, Zav, Mesora, Pesah Abad Betuma"
+  },
+  {
+   "at": 615,
+   "title": "The Meaning of La Nefesh in the Pasuk",
+   "about": "Pesah Sheni, Derech Rehoka, all types of Tumah, La Nefesh"
+  },
+  {
+   "at": 806,
+   "title": "Who Brings Pesah Rishon Betuma",
+   "about": "Congregation, Pesah Rishon, Tameh Met versus Zav and Nida"
+  },
+  {
+   "at": 900,
+   "title": "Sending the Impure Out of the Camp",
+   "about": "Camp prohibition, Perashat Behaalotekha, entry into the Bet HaMikdash"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "verses",
+  "proof"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon reviews the Gemara in Pesahim regarding how the Tamid and the Corban Pesah override Shabbat and Tumah. The class examines the explanations of Rabbi Yohanan, Resh Lakish, and Abaye concerning the verses for Pesah Sheni and sending impure people out of the camp. It explains which forms of Tumah permit a congregation to bring the Pesah in a state of impurity.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Corban Pesah",
+  "Tamid",
+  "Pesah Sheni",
+  "Pesah Ba Betuma",
+  "Tameh Met",
+  "Zav and Mesora",
+  "Rabbi Yohanan",
+  "Resh Lakish",
+  "Abaye",
+  "Perashat Behaalotekha"
+ ],
+ "questions": [
+  "How does the Gemara learn that the Tamid and the Corban Pesah override Shabbat and Tumah?",
+  "Can an entire congregation be deferred to Pesah Sheni, or must they bring the Pesah in a state of Tumah?",
+  "Why does the pasuk mention being impure to a dead body if all forms of Tumah allow someone to do Pesah Sheni?",
+  "What is the difference between a person who is Tameh Met and a Zav or Mesora regarding entering the Bet HaMikdash for Pesah?"
+ ],
+ "quality": "good",
+ "terms": "pesach shani thats pasuk zav list allowed mitzvah people tumah tameh ish theres forms teach body dead form meaning mitzorah congregation impure met nefesh saying send theyre time true allow camp dont learn sent tamid impurity never tamemet word youre amar based cant cast everybodys harsher hes lighter man state talking anybody betuma brought ebi hamikdash lakish learned need perform pushed rabbi rather shabbat tamimit whats whole abaye beit ben case correct didnt distance ela figure giving good hameh ill individual lightest long mitzurah overrides question read tamimet unnecessary yochanan zavin abaya abiyah answer bet cannot come commandment connected corban crazy deferred dot dots explain extra fake fasuk following function gave gets give great group harshest individuals later lnefesh lord means mentioned mentioning mitzorayin month name needed next nishon ones prove rishon sheni should shuman stay sure teaches three using wait women yohanan zavina zaviyin ziva abad abba admit against agree alif always amre amud anefesh aniyomer answered applies appointed ashkechan avashar ayah back balani barrier barriers basuf bderech beautifully betumah birth bmoadoa bodies bpesach break bring btumah btumar call cases check circumstances coming concept conclusion couldnt cut daily dal defer derasha derech derek difference dirasha discussion eash eat echa elat ella emet emetim emission emma enter entire even everybody exactly exception exempt explaining explains explanation explicit explicitly expresses ezeh fancy first footwork forgetting general gives goes haalot hachi halacha halakha hamamet hanan hashem hechidi help idea included including incorrect issue itself jewish kamar keep keeping kera kill kinameh kish korban koshekin koshikin kurvan lacking ladefesh lamali lanefesh lead lechokah leer leh lehutakanta lishon look lost majority menstruant mertime metim milayin minute mish mishnah mitamid mitzvahite must mutzorain necessarily needs neither neshachish nida nidot normal original ossim otameh overridden override page parashat parentheses participate passage pasu pen permitted person pesah point possible problem prohibition proved pure pursue push put raien rakesh rav reading reason rechoka rehoka rejects reply resh rish sarat sarech saruah satisfied second secondary seemed seemingly shaa shall shanih shema sheva show sibur solution somebody somebodys sometimes sorain source speak starting straighter supposed sword take tamah tamameh tamel tamela tamem tamer tamim tamimed tamimeth tammut tell thank though tidachu timein times timiimiti topic torah tradition trigger tuma type types tzibur understood use vayyom vchitema vedayta veezeh vesrakish vetumah vishaya wanted whoever wont work works wouldnt written yad yahu yehu yesterday yet yohanans youd youve yumar zab zavi zavian zavim zavinim zavinu zavot zavut zeepesach zoraim",
+ "words": 2493,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

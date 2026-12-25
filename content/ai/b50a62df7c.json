@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2350522103",
+ "title": "Can a Woman Be a Sandak?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Can a Woman Be a Sandak?",
+   "about": "Rama, Tashbets Katan, Maharami Rotenberg"
+  },
+  {
+   "at": 103,
+   "title": "Maharami Rotenberg on Practices in Germany",
+   "about": "synagogue lap, mohel, modesty, Azara"
+  },
+  {
+   "at": 207,
+   "title": "Commands of Mila and Masechet Kiddushin",
+   "about": "Abraham Avinu, men, mitzvah, protest"
+  },
+  {
+   "at": 324,
+   "title": "Maharil on Intermingling",
+   "about": "men and women, bringing the baby, Bet Keneset"
+  },
+  {
+   "at": 371,
+   "title": "The Ben Ish Hai and the Mizbe'ah",
+   "about": "Rav Pe'alim, single man, incense, midrashic idea"
+  },
+  {
+   "at": 483,
+   "title": "Connection Between Sandak and Mila",
+   "about": "father, berakha, mohel, Masechet Abodah Zarah"
+  },
+  {
+   "at": 646,
+   "title": "Community Practice and Traditions",
+   "about": "Sefer Hasidim, Bet Keneset, community customs"
+  }
+ ],
+ "unsupported": [
+  "connections",
+  "authorities",
+  "connection"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores whether a woman may be a sandak at a Berit Mila, examining sources such as the Rama and Maharami Rotenberg. He reviews discussions regarding modesty, intermingling in the Bet Keneset, and connections between holding the baby and the Mila itself according to authorities like the Ben Ish Hai. He also discusses traditional customs and how these practices are maintained in the community.",
+ "subjects": [
+  "Rama on a woman as sandak",
+  "Maharami Rotenberg in Tashbets Katan",
+  "Intermingling in the Bet Keneset",
+  "Gemara in Masechet Kiddushin",
+  "Maharil on the sandak",
+  "Ben Ish Hai in Rav Pe'alim",
+  "Masechet Abodah Zarah on Mila",
+  "Customs of the community at a Berit"
+ ],
+ "questions": [
+  "Can a woman hold the baby as a sandak during a Berit Mila?",
+  "What did Maharami Rotenberg write about women acting as a sandak in Germany?",
+  "Why does the Ben Ish Hai compare the sandak to the Mizbe'ah?",
+  "How did Maharil understand men and women entering different areas in the synagogue?",
+  "What does the Rama say about whether a woman should perform a Berit Mila?"
+ ],
+ "quality": "good",
+ "terms": "sandak milah should woman writes maharam baby thats women even time words hes man practice ben men mitzvah person ramah yesterday century clear father holding inappropriate siman terms upon whats amidst certainly community different generally germany intermingling involved maharami meaning midst permitted rama seems shouldnt speaking 13th abraham against although book certain crazy extension himself husband interpretation might mila mohel others per performance place prefer rabbi reason resh seen sourcing specifically standing truth whos accepted according afterwards aside asked avinu azara best bet bring called child cited citing comes conduct connected context course dalit direction divrem doesnt dont either everybody exist extent fact feeling focused front frowned gemara give good great haanashim halakha happening honorable instead ish itself kiel knowledge maharil make makom masechet mentioned mistama mizbeach moment morning mother name nonetheless obligated part people pity places practices precedence pretty proper reading rotenberg rottenberg section shes side sod son suit talked tefillah theres tradition traditional vision wont yourself 16th 19th 20th ability able absolutely abstain acha addition address adonai affect aisha akin akov albert aleph alluding amar amen angry answer appointed appropriate areas ashkenazic assist attempted avia avodah avodazaran baal baazaram back baghdad bahur baruch based basing beamain beavera become becomes beginning behind beosef berachah berit bibrito bish bishlochot blessed bmakum breaching briefly bringing brother call calls case cautioned cautions changing christian circumciser circumstance circumstances cites class commanded considerations continue continued continues conversation customs dalid davkavzayin decide derasha descendants dibrem direct discussed divremakiel dizayn done dressed duck earlier early else elsewhere end engaged engagement enter entering entirely envision evidence exceptionally existed explains extend extra extreme eyes familiar far feet felt find finished first following forcefully forum found furthermore gamken gift giving grounds habaa habirit hai halacha halachic halachot hamachmir hamitzvah happy hasidim hatam hatzibor hayim helek hilik hilkhot historically history ideal identical ill imagine imenu immediately important incense indeed individuals initially injected interchanged interesting interestingly invalidate invalidated involvement iserlish ishay ishhay issue kadosh katan kavod kavteta kedushah kevot kiddushin kinesit knesset knis known knows kohanim lachetof lachniso lack lanashim lap lastly leads lealam least lend letokhikah letting lisha lithuanian lived liyot looked looking maharams mainstream maintains malkiel married matter mention midehikpid midrashic mikdash mistaken mitzvot moline moshe muda mystical need nice nobodys non notably notion notwithstanding opportunity optics orthodox otah otherwise oto parenthetically pasuk pealim peh performed personality perspective pisula points poland position presence present prohibited proposal protest protesting public purposed pushing qualifies quickly rabbis rationale rationales rav read real reality rebuke recall remember reporting reprimanding response rottemberg saif samech sameche samecheh sandaks sandkaut sarah scathing scored seeing sefer send separately several sheelotu shefshad shekhinah shinza sibur sin since single siniut siniyut sits situation social sofer someone sons sorts speak stand statement states stringency stringent strong strongly structure student sugiah summarize sun sunday supporting take takes taking tashbets telling teshubah teshubot theyll tikanes tinok torture tosfot touched touching towering traditionally trying type understanding unless uproot usually vav velo ven warns weighing weve whether womens word wording world writing written yesharim yikanes yishayin yod yotem young",
+ "words": 2091,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0w9DKAjo2Ql6pzg15MSXoj",
+ "title": "Daily Mishna #104: Peah 6:9",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Combining uprooted and un-uprooted wheat",
+   "about": "two se'ah threshold, akura, forgotten bundles, shikha"
+  },
+  {
+   "at": 46,
+   "title": "Cases of tree fruits, garlic, and onions",
+   "about": "tevu'ah, fruits, garlic, onions, picked and unpicked"
+  },
+  {
+   "at": 93,
+   "title": "Grouped together or belonging to the poor",
+   "about": "saatayim, exemption from shikha, piles for the poor"
+  },
+  {
+   "at": 144,
+   "title": "Separation between piles by leket",
+   "about": "Bartenura, gifts to the poor, separation, combining bundles"
+  }
+ ],
+ "unsupported": [
+  "items",
+  "cited",
+  "cases"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 6:9 regarding whether a seah of uprooted wheat and a seah that was not uprooted can be grouped together. It discusses if detached and unpicked items, including garlic, onions, and fruits of the tree, combine to count as two seah exempt from shikha. The class also reviews an opinion cited in the Mishna and the explanation of the Bartenura when leket separates the two piles.",
+ "subjects": [
+  "Mishna Peah 6:9",
+  "Shikha",
+  "Tevu'ah",
+  "Akura (uprooted)",
+  "Two se'ah threshold",
+  "Garlic and onions",
+  "Fruits of the tree",
+  "Leket as a separation",
+  "Bartenura"
+ ],
+ "questions": [
+  "Can an uprooted seah of wheat combine with a seah that was not uprooted?",
+  "Does a forgotten bundle of two seah become shikha?",
+  "Do the same rules apply to picked and unpicked garlic or onions?",
+  "What happens if leket separates two piles left in the field?"
+ ],
+ "quality": "good",
+ "terms": "seah together grouped akura considered next question theyre uprooted become big bundle cannot mishnah onions piles sheikha shichah thats worth aniyim combine detached ela forgotten fruits leket mstarifin picked poor sea seaworth shel tevua theres unpicked wheat already ani aniim another apply bartinura becomes belong bigger btsalim continues count counted doesnt elu enan example exempt field garlic gifts grain ground groups happens hare imlav left lsaatayim mishnahs mishnayot mistalefin none overlooked owns perek piece pile previous probable rather read rebiyosee saatayim seas separating separation sheena shichai shichat shikha should shum tebuah tell tevuah therefore time tree united wasnt",
+ "words": 434,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

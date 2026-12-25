@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:652TO7VRa8TXqQgJXIFdA7",
+ "title": "Rabbi Ike Hanon – Pesahim 68a, Ephraim and Menashe | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 138,
+   "title": "Mihuy Keravav in the Mishna",
+   "about": "Rav Huna, Hiyya bar Rav, puncturing and scraping intestines"
+  },
+  {
+   "at": 290,
+   "title": "Rav Yosef's Translation and the Sadiqim",
+   "about": "Mehim, Rav Yosef, Sadiqim and Reshaim, Mashiach"
+  },
+  {
+   "at": 583,
+   "title": "The Meaning of Ephraim",
+   "about": "Ephraim, efer, Abraham and Yitzhak"
+  },
+  {
+   "at": 681,
+   "title": "Menashe and Children in Galut",
+   "about": "Rabbi Samson Raphael Hirsch, noshe, Yaakov, Galut"
+  }
+ ],
+ "unsupported": [
+  "contrasting",
+  "huna",
+  "hiyya",
+  "translation",
+  "receive"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon examines a Gemara discussion on the procedure of Mihuy Keravav, contrasting the opinions of Rav Huna and Hiyya bar Rav on whether the intestines were punctured or scraped. He explores an Aramaic translation by Rav Yosef about Sadiqim taking over property from Reshaim in the time of Mashiach. He also explains the meaning of the names Ephraim and Menashe through teachings on Abraham, Yitzhak, and Yaakov, noting why children in Galut receive their blessing.",
+ "subjects": [
+  "Mihuy Keravav",
+  "Rav Huna and Hiyya bar Rav",
+  "Rav Yosef",
+  "Sadiqim and Reshaim",
+  "Ephraim and Menashe",
+  "Rabbi Samson Raphael Hirsch",
+  "Abraham and Yitzhak",
+  "Children in Galut"
+ ],
+ "questions": [
+  "What is the disagreement between Rav Huna and Hiyya bar Rav regarding Mihuy Keravav?",
+  "How does Rav Yosef translate the term mehim in the Pasuk?",
+  "What do the names Ephraim and Menashe reflect about Yosef's memories of his fathers?",
+  "How does Rabbi Samson Raphael Hirsch explain the name Menashe?",
+  "Why are children blessed to be like Ephraim and Menashe?"
+ ],
+ "quality": "good",
+ "terms": "yosef word hashem ashes explains means sadiqim trying first intestines knife ones pasuk rabbi raised rav spoken 2nd abraham back bsakin dibur disgusting eat ephraim galut great harav hayab house literally machaneh made meaning mihuy mishnah override part puncture ravuna saw saying thats translate understand used usually according accountable aim ammar amor aramaic ashe assume away bad balkhediwe basuk become beit bless blind born canim cant children come command connection continuere copy creditor dada destroyed didnt dirash dubarbam effort fact far farva fat feel figure getting giants graze greatness haba half ham hamikdash hanukkah heriting hirsch hot houses inheriting innards inside intensiveyou interesting intestinesto itsounds jew kedabiram kedovram keravav khorvot kid kim kirbayim labor literal live lived lost machloket mahloket makes mashiach menashe michuy minakvan minakvin mitargem naira names nashani need never noshe offi outranged pasuf people press procedure property prove qara questioned quote rabbis rashaim rashim raw refers remembering reminder removing rishayim sayskihifrani scared scrape scraping sensitive shabbat sheep sheh slime son sounds stuff survived take takes term thewhat theyre thinking time translates twice ulam uses vanochi vav waste weve without work yaakov yaakovs yitzchak yitzhak",
+ "words": 593,
+ "language": "ja",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3Hp8MchDduTsxSnWV1cML7",
+ "title": "Daily Mishna #147: Demai 5:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Separating Definite Tevel All at One Time",
+   "about": "Mishnah Demai 5:2, definite tevel, separating Teruma and Terumat Ma'aser"
+  },
+  {
+   "at": 74,
+   "title": "Designating Teruma",
+   "about": "marking off parts of the pile, cholin, Teruma for the Kohen"
+  },
+  {
+   "at": 130,
+   "title": "Designating Ma'aser Rishon",
+   "about": "Ma'aser Rishon for the Levi, marking the rest of the pile"
+  },
+  {
+   "at": 223,
+   "title": "Giving Terumat Ma'aser to the Kohen",
+   "about": "taking Terumat Ma'aser from Ma'aser Rishon directly to the Kohen"
+  },
+  {
+   "at": 274,
+   "title": "Ma'aser Sheni and Redeeming with Coins",
+   "about": "Ma'aser Sheni in the north or south, redeeming coins for Jerusalem"
+  }
+ ],
+ "unsupported": [
+  "studies"
+ ],
+ "claims": [],
+ "summary": "This class studies Masekhet Demai, perek he, mishna bet, discussing how an owner separates tithes from definite tevel all at one time. It explains how the owner designates Teruma and Terumat Ma'aser for the Kohen, Ma'aser Rishon for the Levi, and Ma'aser Sheni to redeem with coins and bring to Jerusalem.",
+ "subjects": [
+  "Masekhet Demai 5:2",
+  "Definite Tevel",
+  "Teruma",
+  "Terumat Ma'aser",
+  "Ma'aser Rishon",
+  "Ma'aser Sheni",
+  "Kohen and Levi",
+  "Redeeming Ma'aser Sheni"
+ ],
+ "questions": [
+  "How does an owner separate tithes from definite Tevel all at one time?",
+  "How much does the owner mark off to separate Teruma and Terumat Ma'aser together?",
+  "How is Ma'aser Rishon divided between the marked section and the rest of the pile?",
+  "What does the owner do with Ma'aser Sheni and the coins used to redeem it?"
+ ],
+ "quality": "good",
+ "terms": "pile kohen care maaser give side third hundredth levi area hes loaf maaset portion rishon take terumah wants maasair maase marked mishnah next supposed takes tirumat coins designated entire goes ishon original owner part person shani small tenth tevel thats three tirumah away bring cholin component count dealing definite done easier echad given giving jerusalem maaseri make mass obligation percent point produce redeems remainder rest section shon situation taken thirds time took ushar whole zhe 10th additionally alav along ani another asuiti back became bedromo besadze beth big bisfano bsad bshalosh certain comes confusing demay didnt edition end equals first food gave gives guarantee hakol hamasrat hareh hareze hasnt himself holin hundred includes involved itll job kedushah kiruma last line maasfer made makes mark marking marks masechet master mima mimea mishloshim momentarily money north notel nothing obligations owed perek process ready rumat separate separated session set several sheasiti sheyeshkan somebody south spend step steps surumat taking talk tebel temporarily teremot terumahs thirty thirumat tiruma tithed trying unsanctified ushlish using veomer whatsoever without wrote years zeh",
+ "words": 945,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

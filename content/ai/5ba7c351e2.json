@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1uRevyDI2HBXvfrLu95efm",
+ "title": "Rabbi Ike Hanon – Pesahim 68b-69a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Celebrating Torah Learning",
+   "about": "Rav Yosef, Rav Sheshet, learning for oneself, sustaining heaven and earth"
+  },
+  {
+   "at": 204,
+   "title": "Rabbi Eliezer and Rabbi Yoshua on Rabbinic Actions",
+   "about": "Korban Pesah, shehita on Shabbat, comparisons to Yom Tov"
+  },
+  {
+   "at": 390,
+   "title": "Rav Asher's Argument on Shabbat and Yom Tov",
+   "about": "Comparing optional actions on Yom Tov to misva obligations on Shabbat"
+  },
+  {
+   "at": 747,
+   "title": "Preparations Before and After Shehita",
+   "about": "Machshire misva, cleaning intestines, burning fats on the misbeah"
+  },
+  {
+   "at": 933,
+   "title": "Rabbi Akiba's Counterarguments",
+   "about": "Actions before shehita versus after shehita, concern that the animal is pasul"
+  }
+ ],
+ "unsupported": [
+  "actions",
+  "arguments",
+  "concerning",
+  "occur",
+  "argument",
+  "counterarguments"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon examines Gemara Pesahim 68b and 69a, starting with stories of Rav Yosef and Rav Sheshet celebrating their Torah study. The class then explores the disagreement between Rabbi Eliezer and Rabbi Yoshua regarding rabbinic actions permitted on Shabbat for the Korban Pesah. It concludes with Rabbi Akiba's arguments concerning preparations that occur before shehita.",
+ "subjects": [
+  "Rav Yosef and Rav Sheshet celebrating Torah study",
+  "Learning Torah for oneself versus sustaining the world",
+  "Korban Pesah overriding Shabbat",
+  "Rabbi Eliezer and Rabbi Yoshua on Yom Tov and Shabbat",
+  "Rav Asher's analysis of Rabbi Yoshua's argument",
+  "Preparations for a misva (machshire misva)",
+  "Rabbi Akiba on actions before shehita versus after shehita",
+  "Risk of an animal being found pasul",
+  "Sprinkling water of the Parah Aduma"
+ ],
+ "questions": [
+  "Why did Rav Sheshet celebrate every thirty days by rejoicing for his own soul?",
+  "How does learning Torah for personal growth connect to sustaining the world?",
+  "What is the disagreement between Rabbi Eliezer and Rabbi Yoshua regarding rabbinic rules on Shabbat and Yom Tov?",
+  "Why did Rabbi Eliezer argue to permit preparations for the Korban Pesah before shehita?",
+  "How did Rabbi Akiba respond to Rabbi Eliezer regarding preparations before shehita on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "shabbat saying thats allow mitzvah should question hes animal even rabbinic rabbi torah dont tov yom meaning theres allowed obligation optional yoshua back slaughtering still violated world already first good happen next pesach shechita thank youre day difference eliezer holiday learning logical slaughter trying allows broke doesnt make mishnah point rav shekita shouldnt soul theyre akiva carry come didnt done expected fake guys happy milah override permit pre retroactively sure talking true understand violating violation water works yesterday allowing another answer asher based confusing couple days end exactly example fact gmanah guess intention korban kosher learn level machshire makes matters melacha might never number read rebieliaz sounds though violate whats word yakiba always amad ask bad belizeed better biblical blood bothered bottom call cant care carrying celebrate certain chaday cleaning comes comparing connected consider cooking cutting discussion earth every everybody famous find fulfill goes happening hard heaven himself holds intestines isnt joshua keraeh lach last laws leaves limitation line machshir matter means message mitzvot nafshay nebi night nothing outside overrides pasul perform performed post preparations prepare priest principles questioning rabbis refutation responded rest reveal saturday seem shakita shavuot shelo simchat somewhere sorry story stricter stronger stuff sustained system turns use versus violates wait whole yeshua yosef 68b abeliezer abi able abraham according adifle aduma ago agree aher ahmad akarta alet allah allaha along amarav amare amari amod analyze argue around asked assistant assisting automatic avashah away azad baela bag battle become beforehand beglai belezer believe believes benefit berit besides best bet biela big biggest bil birayta bolt boreban bosh bothering boundary break breakthrough bringing brings brit broader broken burning buy bye calling cannot cause caused celebrating celebration change cheering chita christian clarify collect collected coming conversation cook couldnt created dam davar debiakiva decide decided definitely deoraita desha dibyakiva different discusses door dots double dravanas duma dumah dumb eat eating ebelezer element ella else emphasizing enjoy enjoying evadim exact exclusive excuse expect expensive explicitly extent extra eyes factor fasul fats feel feeling fight figure fine finish food forbid forget fulfillment geniuses gmarah gmarayah great growth guanao gverna haimah hakomed happiness harkavatoh hashem hashems havatoah hekted hell help hitir hold homer homid honest humayun idea idhu ilaha ill ima impact inni interesting involves issue ita itd itself joe kagarim kavahomet keep keeps khalil knife koran korbanot koron korvanot lady lars lean leh lepircha limbs limiting list logic lohi look looked looking lor machlokir machshidah machshirah machshireh made mara maris marketplace mars masech may mazza meat melechah mention minute misbeach mitwaa mohel morning move mubit must mutually narrow nazar nebeliezer nebiyah necessarily needed negative nekim nunchet obligatory oom opens opinion opposite order ourselves overridden overwrite padaa page para parah parquet part pass pasual permission person perspective philosophical place pointed ponder possibility possible pour prove pumps purely qalva raba rabbanan rabbins rashi rashia reading real rebbe rebbelazer receive regular remember reshoot responds result retort retorted retroactive reviewing round sake samecheh sanechel saw second seems selfish selfishly selfishness selfless sent shal shareh shechitah shehitah shemeh shishat shivucha shvuch singing somethings song special spiritual sprinkling stand started starts statement stories strict strong studied sustain tachetash take takes tamid tanya tatir tchum tells tension teoraita themselves thinking thinks third three til time tir tomad topic tosfo total transgress transgressions try type types ulemai useless using usually value vamar vchalavim vfqs vha violations vtavid warts went weve wherever whether wide within wouldnt wow wrapping write wrong yasser yerushalayim yet yezer yezraels yezud yma yomad yosefs youve השבת שחיתה שלפני",
+ "words": 3569,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

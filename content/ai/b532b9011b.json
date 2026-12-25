@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4rmPhqLQXvtG2cr06lYAV2",
+ "title": "Daily Mishna #119: Peah 8:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Distributing Maaser Ani at the Threshing Floor",
+   "about": "threshing floor Maaser Ani two meals"
+  },
+  {
+   "at": 55,
+   "title": "Amounts for Wheat, Barley, Spelt, and Figs",
+   "about": "kav wheat barley spelt dried figs pressed fig cake"
+  },
+  {
+   "at": 110,
+   "title": "Amounts for Wine and Oil",
+   "about": "wine oil log Rabbi Akiva"
+  }
+ ],
+ "unsupported": [
+  "amounts",
+  "provide",
+  "produce",
+  "cakes",
+  "evaluate",
+  "distributing"
+ ],
+ "claims": [],
+ "summary": "This class explains Mishna Peah 8:5 regarding how a farmer gives out Maaser Ani to poor people at the threshing floor. It discusses minimum amounts to provide two meals from produce such as wheat, barley, spelt, dried figs, pressed fig cakes, wine, and oil. The discussion also addresses the opinion of Rabbi Akiva and how to evaluate other fruits based on market value.",
+ "subjects": [
+  "Mishna Peah 8:5",
+  "Maaser Ani",
+  "Threshing floor",
+  "Wheat and barley",
+  "Spelt",
+  "Dried figs and pressed fig cake",
+  "Wine and oil",
+  "Rabbi Akiva"
+ ],
+ "questions": [
+  "How much Maaser Ani must a farmer give each poor person at the threshing floor?",
+  "How much wheat, barley, or spelt is considered enough for two meals?",
+  "What amounts are given for wine and oil according to the Mishna and Rabbi Akiva?",
+  "How is the amount determined when a farmer gives out other fruits?"
+ ],
+ "quality": "good",
+ "terms": "give kav enough half comes meals ani farmer floor poor threshing akiva eat giving log maneh barley day figs full generally maasir market measurement mishnah oil ounces people person pressed rebik spelt terms wine years abashul around buy cake care certain come crop develah different directly disagrees discuss distribution dont dried eighth even farmers fig finished fruit fruits gerogrot given hamas harvest hed himself kusemin least liquid list maasey maaseyra may means minimum money obligated omer opinion opinions pasuk peras point portion process put quarter rabbi regards satisfied sell separating shemen sixth spot take takes tanakh thats third three value vhatsi walks went wheat worked worth youre",
+ "words": 463,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

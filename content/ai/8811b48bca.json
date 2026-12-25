@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1pHRu1zrmkr50jDIPvgK4O",
+ "title": "Daily Mishna #114: Peah 7:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Consecrating a vineyard before olelot are formed",
+   "about": "Bet HaMikdash treasury, exemption, olelot, aniim"
+  },
+  {
+   "at": 58,
+   "title": "Consecrating after olelot are recognizable",
+   "about": "rights of the aniim, vineyard consecrated later"
+  },
+  {
+   "at": 106,
+   "title": "Rabbi Yosea on paying rent to the Beit HaMikdash",
+   "about": "nourishment from the soil, vines, ani paying rent"
+  },
+  {
+   "at": 163,
+   "title": "Forgotten grapes on a trellis (aris)",
+   "about": "aris trellis, intertwined vines, reaching back"
+  },
+  {
+   "at": 263,
+   "title": "Forgotten vines on the ground (nogliot)",
+   "about": "nogliot, individual vines, passing over a vine"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "determined",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "This class examines a Mishna in Peah concerning a vineyard consecrated to the Bet HaMikdash and whether the olelot belong to the aniim or to the treasury. It explains the opinion of Rabbi Yosea regarding an ani giving rent to the Bet HaMikdash for nourishment received from its soil. The class also discusses how forgotten grapes are determined on a trellis versus vines spread across the ground.",
+ "subjects": [
+  "Mishna Peah",
+  "Consecrating a vineyard to the Bet HaMikdash",
+  "Olelot for the aniim",
+  "Exemption of the Bet HaMikdash from poor gifts",
+  "Rabbi Yosea on rent for soil nourishment",
+  "Forgotten grapes on a trellis (aris)",
+  "Vines spread on the ground (nogliot)"
+ ],
+ "questions": [
+  "What happens to olelot if a vineyard is consecrated to the Bet HaMikdash before they are recognizable?",
+  "Why does Rabbi Yosea require an ani to pay rent to the Bet HaMikdash for certain olelot?",
+  "When are grapes on a trellis considered forgotten if the harvester walked past them?",
+  "How does the rule of forgotten grapes differ between vines on a trellis and vines on the ground?"
+ ],
+ "quality": "good",
+ "terms": "beit hamikdash vine grapes vines olelot take considered person therefore different even ground thats theyre already aniim forgotten given grow haolelot mishnah point property trellis allowed case grab intertwined known owned passed picking poor sheikha shichah since spread talk though whos avor benefited big cannot come consecrated first full gifts hand hemena hes interwoven itll keep laaniyim moment moshiach moves obligated onto oolelot passes past potential process rabbi recognizable soil stretch terms time vineyard weeks yosea aaniyim across adshelot ani anii answers applies apply aris ayin back baris bearis became becomes behind belonged biaris bundle cant cases certain chidush comes continues correct distinct done early eat eventually every exempt ezo ezohi far farm field formed fully gives grain grape grew growing grows hamakdish handed hekadesh horizontal individual jurisdiction karmo laaniim laws leave longer looked made nourishment nudo olalot opinion ovelot owner part pay period place plucked previous reach received regular rent second sense separate shecha shicha situation somebody spray stay still temples thank theres treasury types ubenogliot upwards whatever within",
+ "words": 850,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

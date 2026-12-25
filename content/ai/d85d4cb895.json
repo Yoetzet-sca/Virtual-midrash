@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3lGmYXQ7r7m8i2iV47sNN6",
+ "title": "Rabbi Moshe Tobal – Vayechi | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Diamond and Glass Mashal",
+   "about": "examining diamonds loop Avot imperfections"
+  },
+  {
+   "at": 190,
+   "title": "The Mashal of the Ants",
+   "about": "ants human walking by understanding the Avot"
+  },
+  {
+   "at": 351,
+   "title": "Yaakov and Yosef in Perashat Vayehi",
+   "about": "Yaakov Yosef sons berakha Ruah HaKodesh"
+  },
+  {
+   "at": 447,
+   "title": "Yaakov Speaks to Reuben, Shimon, and Levi",
+   "about": "Yaakov criticizing sons before passing away"
+  },
+  {
+   "at": 504,
+   "title": "Chinuch Lessons from Abraham, Yitzhak, and Yaakov",
+   "about": "Midrash chinuch of Yishmael Esav and the twelve sons"
+  },
+  {
+   "at": 601,
+   "title": "Teaching Children the Right Way",
+   "about": "chinuch balance smile teaching right behavior"
+  }
+ ],
+ "unsupported": [
+  "spoke",
+  "educated",
+  "speaks"
+ ],
+ "claims": [],
+ "summary": "Rabbi Moshe Tobal explains why the Torah and Hazal criticize the Avot and the Shebatim, using the mashal of looking at diamonds with a loop and the mashal of ants. He examines why Yaakov spoke strongly to Yosef, Reuben, Shimon, and Levi before he passed away. He also discusses lessons for chinuch learned from how Abraham, Yitzhak, and Yaakov educated their children.",
+ "subjects": [
+  "Perashat Vayehi",
+  "The Avot and the Shebatim",
+  "Mashal of the diamond and glasses",
+  "Mashal of the ants",
+  "Yaakov and Yosef",
+  "Yaakov speaking to Reuben, Shimon, and Levi",
+  "Chinuch of children",
+  "Abraham, Yitzhak, and Esav"
+ ],
+ "questions": [
+  "How should we understand criticisms of the Avot in the Torah?",
+  "Why did Yaakov criticize Reuben, Shimon, and Levi before he passed away?",
+  "What does the Midrash teach about why all twelve sons of Yaakov turned out righteous?",
+  "How should a father or mother teach a child who behaves badly?"
+ ],
+ "quality": "good",
+ "terms": "thats hes son used away yitzchak give imperfection perfect always dont children ants glasses make turned weeks whole yaakov chazal diamonds doesnt even getting rabbi theyre whatever youre avot cant esav every garbage imperfections making married rabbis sitting sons sure torah understand wasnt yishmael abraham ant criticized day diamond explain eyes far food glass goes guy hashem jealous kill level looking loop man mechanech millimeter party person point scratch slight sometimes take talking teach teaches tell tells turn whats world wrong adoniah analyzing angry another bad best bring came care child chinuch come costs criticize criticizes david dollars dying eating good interesting kills learned less love marry mashal matters midrash million musa nachat needed nothing parashah parashat preface proper properly remember ruin running scold sees shimon should show showing slightest smile start store talk theres three truth whenever years yitzhak yosef abba abby accurate act apply appreciate army around aunt avinu avshalom back balance bar barashah beds berecha bishop blamed brethren burst charlie cousin crazy criticism criticisms damam davut dealing detail didnt difference district dog explanation father fault felt finally fine fool fresh fun gentle goal god grew guys hakeem hakodesh haktama happen harsh holy honey howd hundreds imagine imperfect impossible improperly inadvertently instructions internalize jacob joining kriyat last leaving left lesson levi likes look looks lose magnifying mamish means meet menani microscope midan minor money must name need needs neshama nicely obviously otherwise ourselves outside parasha paro parting pass passing pechorah perceive pile pish possible prayed rabble rashi realize refund remaining respect ruach ruined ruins ruvan saying scolding scratches scream searching senses separated seudah seum shabbatim shabble shalem shalom shambling shame shell shema shivatim shoulder showed sick sidewalk significantly smooshes smush someone steps strained straining strong supposed svadash takes talked taps teacher teaching tears teddy thank theyll thousands told tons took try trying turns twelve unknown use vented vote vyihav walk walks wanting without works wouldnt yaakovs yacobos yourself",
+ "words": 1791,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

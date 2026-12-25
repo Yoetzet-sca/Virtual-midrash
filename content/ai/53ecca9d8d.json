@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4cAdnIO18q7yS2bPA0dSE4",
+ "title": "Daily Mishna #131: Demai 2:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sellers and buyers in tevel and demai",
+   "about": "separating Terumot and Ma'asrot"
+  },
+  {
+   "at": 49,
+   "title": "Obligations of the baker",
+   "about": "Halah and Terumat Ma'aser"
+  },
+  {
+   "at": 95,
+   "title": "Ma'aser Sheni and small margins",
+   "about": "bakers, Jerusalem, Ma'aser Ani"
+  },
+  {
+   "at": 266,
+   "title": "Retail shopkeepers",
+   "about": "selling in small quantities"
+  },
+  {
+   "at": 321,
+   "title": "Wholesalers and large measure",
+   "about": "mida gasa, sitonot, grain sellers"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "speaker",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Demai 2:4, focusing on whether a seller or a buyer must separate Terumot and Ma'asrot when dealing with demai. The speaker details why bakers separate Halah and Terumat Ma'aser while leaving Ma'aser Sheni to the buyer, because of small profit margins. The discussion also covers retail shopkeepers who sell in small quantities versus wholesalers who sell in large measure.",
+ "subjects": [
+  "Mishna Demai 2:4",
+  "Tevel and demai",
+  "Terumat Ma'aser and Halah",
+  "Bakers and profit margins",
+  "Ma'aser Sheni and Jerusalem",
+  "Ma'aser Rishon and Ma'aser Ani",
+  "Retail shopkeepers",
+  "Wholesalers selling with large measure"
+ ],
+ "questions": [
+  "What portions is a baker obligated to separate from dough?",
+  "Why did the Hakhamim place the obligation of Ma'aser Sheni on the buyer instead of the baker?",
+  "How do the requirements for retail shopkeepers differ from wholesalers selling in large measure?"
+ ],
+ "quality": "good",
+ "terms": "obligated baker demai hes mishnah sell separate kohen bring burden buyer jerusalem maasir money obligation comes first gets halah margins mixture people remove therefore designating food large levi maasad maaser maasrot make motu original process proof put rishon seller sheni state tiramotu tirumat ani cant definite designate didnt either even give gives halai hands hundredth item keep maase maasrat made masot measure merely originally person quantities rabbis redeem shopkeeper since small somebody terumot theyre tiro 140th 48th 50th 60th afterwards allowing amhaaretz amount another anybody arrives asrat bakers baking bar became beforehand bet bringing case certain comments considerably consumer continues cost course daliv dealing demay demise derabanan discussion dollars dont dough eats effort else ends expensive fact farmer finishes flour gasa generally generous goes grain great hachamim hakamim hakarim hakhamim handle hasit himself including introduction keeping kol lastly leave limkor maased maasot mandate mandating maseche mashpiin maso master math mentioned mida might nervous nothing obligate obligating perek permitted poor portion product profit profits puts putting rashain reaches receives regards remember removing requiring responsible retail scenario sellers selling sells send separated shemi shini simple situation somehow start substantial takana taken talk talking tenth tenu tenuna terumat terumotum tevel thats theres thin tiny tirumotu together tonot trusted types untied usually water werent wholesalers without work worked working",
+ "words": 941,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

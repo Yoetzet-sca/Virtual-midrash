@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:14lA1ext3J6etfx6xsInKj",
+ "title": "Rabbi Ike Hanon | Vayishlah: Ribbi + Gid Hanasheh | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ribbi Yehuda HaNasi and Antoninus",
+   "about": "shnei goyim midrash, prophecy given to Rivka, Ya'akov and Esav"
+  },
+  {
+   "at": 94,
+   "title": "The Trial in Rome and Swapping the Babies",
+   "about": "ban on Brit Mila, Rabban Shimon ben Gamliel, switching infants"
+  },
+  {
+   "at": 190,
+   "title": "Redacting the Mishna and the Holiness of Ribbi",
+   "about": "Tosafot, redacting the Mishna, wealth of the Nasi, Rabbenu HaKadosh"
+  },
+  {
+   "at": 286,
+   "title": "The Prohibition of Gid Hanasheh",
+   "about": "Ya'akov wrestling the angel, sciatic nerve, meaning of gid"
+  },
+  {
+   "at": 385,
+   "title": "Ya'akov Left Alone and the Misva of Halvaya",
+   "about": "Ya'akov levado, harm from being alone, escorting people"
+  },
+  {
+   "at": 432,
+   "title": "Hakham Ovadia Yosef and Halvaya",
+   "about": "Hakham Ovadia Yosef walking out a visitor, care for others"
+  }
+ ],
+ "unsupported": [
+  "speaks",
+  "relationship",
+  "work",
+  "without",
+  "connects",
+  "recalls",
+  "home",
+  "swapping",
+  "holiness"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon speaks about Ribbi Yehuda HaNasi, his relationship with the Roman emperor Antoninus, and his work redacting the Mishna. He then examines the prohibition of Gid Hanasheh, explaining that Ya'akov was injured after being left alone without an escort. He connects this lesson to the misva of halvaya and recalls Hakham Ovadia Yosef walking a guest out of his home.",
+ "subjects": [
+  "Ribbi Yehuda HaNasi",
+  "Antoninus",
+  "Rabban Shimon ben Gamliel",
+  "Mishna",
+  "Gid Hanasheh",
+  "Ya'akov Abinu",
+  "Angel of Esav",
+  "Misva of Halvaya",
+  "Hakham Ovadia Yosef"
+ ],
+ "questions": [
+  "How did the mother of Antoninus save the life of Ribbi Yehuda HaNasi as an infant?",
+  "Why did Ribbi Yehuda HaNasi decide to redact the Mishna?",
+  "What deeper lesson is connected to the prohibition of eating the Gid Hanasheh?",
+  "Why is leaving a person alone considered dangerous in the story of Ya'akov?",
+  "How did Hakham Ovadia Yosef show personal dedication to the misva of halvaya?"
+ ],
+ "quality": "good",
+ "terms": "somebody alone never father thats yaakov gid part rabbi theres jewish jews leave left mitzvah night cant course didnt dont eat family mother put roman theyre torah antoninus around baby became behind body chief descended doesnt great hip israel killed life lifelong ligament nasi nerve path people person rebbi spent story thank trial turned wealthy whole amazing angel animal asher based beat beautiful bee ben brit chachamim consult converted day emperor encounter escort ever every famous friends gave gideon good halvaya harm idea ill lezav looking lower means milah mishnah parasha pasuk personal position prohibition romans rome saying sciatic sensitivity shimon small stuck talk time today toe told travel walked whats wife aban accessible accountability amelis amikdash anatomy anthony antoine antoinus antonius anyway apartment asheh atoniuss attacked attention attribute avocs away babies bad benefit beth big birdie birth book books brethren bright bring brothers bunch bye called came cared career chance chasset children come compiled conclude couple creates crossing danasi david days deadlock debi debt debut decided deeper derive destroyed dibis disappeared dislocates dispatched elderly empire end ended enjoy estav even eventually everybody example exceptional exiled explanation explanations fact failed fake fancy fate filoni finished forbid friend friendship fun funny gam gamliel gein getting gidhan gidwalim give god goes goyim gratitude greatness greats guest guests hachamin hamavadia hamavadyah han hanasheh hand happens hashem hasnt hears hebrew helping history holy horrible hotel house hshea husbands imenu increase injected injured jesus jew kadosh kalavadia kill last later law leading learning leo lesson levado line literally live long lost make man massive meaning medicine met midah midrash might miraculous modern moment morning move nations need needs news next nickname nobodys nursed oblivion ones opinion outlawed owe parashah party passageway passed personable personally physical pleasure pleasures point poke politics privilege professor prophecy proud punches pure quick quite qurayshaba rabban rabbenuah rabbis ran read rebih redacted reference referring related remind removed rest ribbi ribis rivka royally rule sadjiket safot santoni sarosha saved saw seat second secret seeing sending separated servants shalom shem shes shnei should shows single site somebodys son sons specifically spelled spot stand start stature stories stubbed studying suffer summoned sure switched tell tendon term testified therefore thigh though thought tidusha tons tony took topic tormentor trajectory translate traveling trying turn uncared understand unfortunately upper vaeved vai view visit visiting vtediyevah waist walk wasnt watch ways wealth weeks went whatever wives women word words writing wrong wrote yaakovs yavut years yeshivat youre",
+ "words": 1570,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

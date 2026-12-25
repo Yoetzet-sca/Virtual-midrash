@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1vMBqH2Hb36lNqK2OLE2iy",
+ "title": "Daily Mishna #141: Demai 4:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Demai and Tevel with Ma'aser Rishon",
+   "about": "Ma'aser Rishon, Demai, burden of proof on the Levi"
+  },
+  {
+   "at": 107,
+   "title": "Ma'aser Sheni and Ma'aser Ani",
+   "about": "designating Ma'aser Sheni and Ma'aser Ani"
+  },
+  {
+   "at": 180,
+   "title": "Why an Am HaAres Separates Ma'aser Ani",
+   "about": "removing Tevel, Terumat Ma'aser, hassle of Jerusalem"
+  },
+  {
+   "at": 297,
+   "title": "The View of the Hakhamim",
+   "about": "Hakhamim saying to separate and designate to ensure certainty"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "handles",
+  "necessary",
+  "already"
+ ],
+ "claims": [],
+ "summary": "This class studies Masekhet Demai, Perek 4, Mishna 3, regarding produce received from an Am HaAres. It explores how one handles Ma'aser Rishon, Ma'aser Sheni, and Ma'aser Ani when dealing with Demai. The discussion examines whether designating Ma'aser Ani is necessary or if one may assume the Am HaAres already separated it.",
+ "subjects": [
+  "Masekhet Demai",
+  "Terumot uMa'asrot",
+  "Am HaAres",
+  "Ma'aser Rishon",
+  "Ma'aser Sheni",
+  "Ma'aser Ani",
+  "Tevel",
+  "HaMotsi MeHavero Alav HaRe'ayah",
+  "Hakhamim"
+ ],
+ "questions": [
+  "What must a person do when dealing with Ma'aser Rishon from Demai produce?",
+  "How does Demai differ from Tevel regarding giving produce to a Levi or Kohen?",
+  "Why might an Am HaAres separate Ma'aser Ani but not Ma'aser Sheni or Ma'aser Rishon?",
+  "What do the Hakhamim say regarding designating Ma'aser Ani of Demai?"
+ ],
+ "quality": "good",
+ "terms": "separate ani rishon levi even maaser original produce separated designate assume doesnt need take cant demai himself keep knows long maaseil person comes considered dont give jerusalem maase mixture since technically thats therefore theres eat ezer goes haadit haaretz item kohen least maaseh point poor rebili sanctity though whatsoever youre amharat anybody bring burden certain certainty demay designates different eaten end enough gets hes ishon korea maased maaseir maaseyr maasir masechet mishnah owner proof properly property prove redeem shini somebody tchirumat tevel tevil yourself able according adam alaav ali allowed amharad amharids answer applies away ayah becomes belongs called caution chaviru complicated dalir day dealt deamai detail difference dimai disagree done edible either err example fully gimel given gives giving guarantee haanetz haaret hachamim halakhic hamotsime hare hassle ill instances introduction israel issues itself knew lehasheh lehashem lemaaser likrot maasad maasot maasrot maay mai making masot minah money motto nafka nebil never omer opinion order originally part people perik portion possibly question read receives remains sacred sanctified sarek saying separating shani shared shel shem sheni side sixth status stays steps still taking terumotu third tiramatu tiramotu towards town wants whole whos work wouldnt year years yezid",
+ "words": 1020,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

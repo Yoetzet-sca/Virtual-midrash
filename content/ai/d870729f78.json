@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0EXtCJsNhexApNDAANv4sX",
+ "title": "Daily Mishna #151: Demai 5:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Purchases from a Grain Wholesaler",
+   "about": "Mishna Demai 5:6 siton two purchases"
+  },
+  {
+   "at": 46,
+   "title": "Being Mafrish Between Piles",
+   "about": "mafrish Terumot U-Ma'asrot different farmers"
+  },
+  {
+   "at": 96,
+   "title": "Refilling Grain from Another Farmer",
+   "about": "wholesaler refilled bin grain varieties"
+  },
+  {
+   "at": 142,
+   "title": "Ne'eman HaSiton",
+   "about": "trustworthy siton same farmer one pile"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "buys",
+  "twice",
+  "believed"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Demai 5:6 regarding someone who buys grain from a wholesaler twice. It explains why one cannot put grain from both purchases into one pile to be mafrish Terumot U-Ma'asrot together. It also discusses when a trustworthy wholesaler is believed if he says both purchases came from the same farmer.",
+ "subjects": [
+  "Mishna Demai 5:6",
+  "Halokeah min ha-siton",
+  "Terumot U-Ma'asrot",
+  "Demai",
+  "Being mafrish from one pile to another",
+  "Ne'eman ha-siton",
+  "Purchasing grain from a siton"
+ ],
+ "questions": [
+  "Can someone buy grain from a wholesaler twice and be mafrish Terumot U-Ma'asrot for both purchases together?",
+  "Why might grain from two purchases from the same wholesaler come from different farmers?",
+  "When is a wholesaler believed if he says two purchases came from the same farmer?"
+ ],
+ "quality": "good",
+ "terms": "grain different pile maasot even farmer wholesaler came tiramotu allowed bought hes take back mafrishti may person piles purchases taken together another bin buyer cant careful doesnt exact himself large lentils maasroth mafrish mishnah motu neeman possible purchase put refilled siton situation tirmu wata youre ahad already becomes born brought buy buying cannot certainty dealing demayi done extra farmers first guy halokeh hasiton home huge ill individually information job kernels knows last left lomad maai maasrat made massecha matter mimenu min mishel mishnayot motha operation original perkeh place point previous problem red relays reliable rely saying scooping sheniyah since somebody soul supplier thats though time took totally trustworthy type variety vav vechazar velakach went weve whatever white wholesalers work",
+ "words": 541,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

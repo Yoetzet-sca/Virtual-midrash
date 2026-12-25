@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4DKjWFRLk2VYltpQnr8U1S",
+ "title": "Daily Mishna #113: Peah 7:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A vineyard of entirely olelot",
+   "about": "underdeveloped grapes Rabbi Eliezer and Rabbi Akiva"
+  },
+  {
+   "at": 51,
+   "title": "Rabbi Eliezer and the pasuk in Debarim",
+   "about": "proof from harvest pasuk in Debarim"
+  },
+  {
+   "at": 108,
+   "title": "Rabbi Akiva and the pasuk in Vayikra",
+   "about": "pasuk in Vayikra forbidding olelot"
+  },
+  {
+   "at": 160,
+   "title": "Poor people claiming olelot",
+   "about": "harvest time and claims of the poor"
+  },
+  {
+   "at": 208,
+   "title": "The owner taking before harvest",
+   "about": "Rabbi Eliezer understanding of pasuk in Vayikra"
+  }
+ ],
+ "unsupported": [
+  "citing",
+  "commentary",
+  "rule",
+  "taking",
+  "early"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 7:7 about a vineyard where all the grapes are olelot, meaning underdeveloped. Rabbi Eliezer and Rabbi Akiva examine whether the owner keeps them or leaves them for the poor people, citing pesukim from Vayikra and Debarim. Rabbi Akiva explains that poor people cannot claim olelot before harvest time, and a commentary explains the rule for an owner taking grapes early.",
+ "subjects": [
+  "Mishna Peah 7:7",
+  "Olelot (underdeveloped grapes)",
+  "Rabbi Eliezer",
+  "Rabbi Akiva",
+  "Debarim",
+  "Vayikra",
+  "Aniim (poor people)",
+  "Harvest rules for vineyards"
+ ],
+ "questions": [
+  "What happens if an entire vineyard consists only of olelot?",
+  "How does Rabbi Eliezer derive his view from the pasuk in Debarim?",
+  "How does Rabbi Akiva explain the pasuk in Vayikra about olelot?",
+  "When are poor people allowed to collect olelot from a vineyard?"
+ ],
+ "quality": "good",
+ "terms": "harvest olelot pasuk vineyard dont take theres grapes akiva harvesting poor telling theyre time vayikra youre allowed hes owner proof underdeveloped according aniim answers bakivah bring devarim discussed doesnt edible even ezzet happens law leave mishnah nothing pesukim rebi situations actual additional ago alelot almanah amar another applying arent ask back baqiva barat behind beliezer belong beolelot biakiva bili brings brought byakiva cant care chumash claim comes concept continue dechar drippings ebi either elie eliezer entirely entitled fallen farmer field full gather ged generally getting glean ground guy habat hanurah happening harvested himself implications keep kodem laaniim laws learn learned left lots made mass matured may mecha mention mishnayot oleiloth olive ones opinions pasouk pasukh people pick point production properly rabbi real saying seemingly sefe sefer should shoulder sier sold somebody still support talk teach tell teolel tevarim therefore theyll though throws twice twigs usually views whatsoever worth yatom",
+ "words": 624,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

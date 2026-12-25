@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4l8lFODy64t7l6E5RHU9pT",
+ "title": "Daily Mishna #143: Demai 4:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Using an Agent Who Is Not Ne'eman",
+   "about": "middleman buying produce for a Haver"
+  },
+  {
+   "at": 45,
+   "title": "Telling an Agent to Go to a Specific Store",
+   "about": "fear of getting caught and excuses"
+  },
+  {
+   "at": 91,
+   "title": "When the Middleman Does Not Find the Person",
+   "about": "claims of not finding the person and going elsewhere"
+  }
+ ],
+ "unsupported": [
+  "perek",
+  "someone",
+  "versus",
+  "happens",
+  "admits"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Demai Perek 4, Mishna 5, regarding whether a Haver may rely on an agent who is not Ne'eman to buy produce. It discusses telling the middleman to go generally to someone who tithes Terumot and Ma'asrot versus telling him to go to a specific person or store. It also covers what happens when the middleman admits that he could not find the person at the location and went to someone else.",
+ "subjects": [
+  "Masekhet Demai Perek 4 Mishna 5",
+  "Buying produce through an agent",
+  "Relying on someone who is not Ne'eman",
+  "Haver",
+  "Terumot and Ma'asrot",
+  "Going to a specific store",
+  "Trusting an Am HaAretz"
+ ],
+ "questions": [
+  "Can a Haver rely on an agent who is not Ne'eman to buy produce?",
+  "What happens if someone tells a middleman to go to a specific store?",
+  "Is an agent trusted if he says he could not find the person at the location and went to someone else?"
+ ],
+ "quality": "good",
+ "terms": "somebody neeman person hes reliable specific youre didnt produce trust allowed always back buy cant come else excuse hell middleman mishnah situation store tell thought went agent believe caught generally gets guy location maasrat nervous rely tiramotu trouble wanted adet amal answer big brings came cannot catch couldnt daled deal demai demayi directly dont eating ein end eno enor explain find finomotu first found gimmick halakha hashkacha haver hey himself isnt kashrut liar look looking lying maasalot maasor maasot mafrisht making man masechet matter may met middle miman mot neema neiman penek please proper properly sativ saying sent since somewhere specifically strict sure talk telling tells theyre tithe trusted trusting use wasnt wouldnt",
+ "words": 514,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

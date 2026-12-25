@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3enZvpnE7XiQeKKvhy3auE",
+ "title": "Daily Mishna #112: Peah 7:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Neta Revai and Maaser Sheni",
+   "about": "Neta Revai, Orla, redeeming produce, Jerusalem"
+  },
+  {
+   "at": 51,
+   "title": "Adding a Fifth and Biur",
+   "about": "adding 20 percent, biur, removal of tithes"
+  },
+  {
+   "at": 142,
+   "title": "Bet Shammai and Bet Hillel on Homesh and Biur",
+   "about": "Bet Shammai, Bet Hillel, Gezera Shava, Kodesh"
+  },
+  {
+   "at": 201,
+   "title": "Peret and Olelot in Kerem Revai",
+   "about": "Bet Shammai, Bet Hillel, aniyim, wine press"
+  }
+ ],
+ "unsupported": [
+  "relation",
+  "commanded"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 7:6 regarding the laws of Neta Revai and Kerem Revai in relation to Maaser Sheni. It reviews whether redeeming fourth-year produce includes adding a fifth and whether biur is commanded according to Bet Shammai and Bet Hillel. The lesson also discusses whether peret and olelot go to the poor or to the wine press.",
+ "subjects": [
+  "Mishna Peah 7:6",
+  "Neta Revai",
+  "Orla",
+  "Maaser Sheni",
+  "Biur",
+  "Bet Shammai and Bet Hillel",
+  "Gezera Shava",
+  "Peret and Olelot"
+ ],
+ "questions": [
+  "What are the rules for eating or redeeming produce in the fourth year of a tree?",
+  "Do the laws of adding a fifth and biur belong to Kerem Revai as they do to Maaser Sheni?",
+  "How do Bet Hillel derive the laws of Kerem Revai from the word Kodesh?",
+  "Can an owner take peret and olelot of the fourth year to the wine press?"
+ ],
+ "quality": "good",
+ "terms": "jerusalem take person fourth house maaser money shani thats year pesach shini add addition bet biur bring doesnt eat either end fifth grapes israel number produce properly property question revai similar talking terevai wine becomes beit called cant chomesh coin destroy eretz hashem hillel isnt kodesh law laws learn leave maasir meshna neta olelot orla owner peret planted proper recipients redeem redeeming removal remove removed send seventh shemayi spent spoke talk talks terms tree wasnt word years yesh youre additional allowed aniim arabai aryim balance bcham benefit brings characteristics come confirm course cycle day details devai distributed done dont drops eaten even example farm first four fruits gezirah give grow haaniyim halakha harvai hes hit hold homesh including kenim kerem kerim kulo lagat leatzmam link maafel maaseer maaset maasroth make masechet masot masrot matter mention mishnah needs neh net netah netarevai neteremai netzer next oleilot omrim ones onto opinion owned part pasuk peah peres perik pisrukim podeh podim point poor press ravai redeemed redeems reference rest revit rivai rule sell shammais shavah shekalim shekel shemitah sheni since situation spend spoiled subject sure taken terumot therefore theyre though three time tiramotu torah turn united vav whatsoever work works worth zayin",
+ "words": 843,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

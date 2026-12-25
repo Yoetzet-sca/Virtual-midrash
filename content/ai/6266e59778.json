@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4XqIgA8SVWUcNzZLLnXd4Q",
+ "title": "Daily Mishna #125: Demai 1:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Demai 1:2",
+   "about": "Ma'aser Sheni and leniencies of Demai"
+  },
+  {
+   "at": 102,
+   "title": "Produce in the Fourth and Seventh Year",
+   "about": "Taking produce to Jerusalem and burning"
+  },
+  {
+   "at": 195,
+   "title": "Giving Produce to an Am Ha'adetz",
+   "about": "Tum'ah, purity, and rabbinic leniencies"
+  },
+  {
+   "at": 345,
+   "title": "Transferring Sanctity to Produce",
+   "about": "Transferring sanctity from coins to produce"
+  }
+ ],
+ "unsupported": [
+  "perek",
+  "must",
+  "might"
+ ],
+ "claims": [],
+ "summary": "This class examines Demai Perek 1, Mishna 2, focusing on leniencies that apply to Ma'aser Sheni of Demai. The discussion covers what must be taken to Jerusalem or destroyed during the fourth and seventh years of Shemitah, giving produce to a common person who might eat it in Tum'ah, and transferring sanctity onto coins and produce.",
+ "subjects": [
+  "Mishna Demai 1:2",
+  "Ma'aser Sheni of Demai",
+  "Fourth and seventh year of Shemitah",
+  "Destroying produce versus Jerusalem",
+  "Laws of Tum'ah and purity",
+  "Giving produce to an Am Ha'adetz",
+  "Transferring sanctity onto coins",
+  "Transferring sanctity onto produce"
+ ],
+ "questions": [
+  "What leniencies apply to Ma'aser Sheni of Demai?",
+  "What must be done during the fourth and seventh years of Shemitah if produce cannot be brought to Jerusalem?",
+  "Why did the Hakhamim allow giving Ma'aser Sheni of Demai to an Am Ha'adetz?",
+  "What happens when sanctity is transferred from coins onto produce?"
+ ],
+ "quality": "good",
+ "terms": "איתן תודה רבה שני person שלו comes jerusalem make produce shani אנחנו מעשר קוינים קופר שלא allowed burn cannot given haadetz home law maasel onto state sure take אבל איגד ביעור דמי הוא ובקשה להגיד מנהלית מעשות מעשי מעשרות מעשת משנה נכון עמט שזה שלוויץות שניים תאר תקטרו תקשו according already amhar apply back called cant case certain coins common demay destroy didnt doesnt dollar dont eat eaten enters every fed fourth give giving hes last leniencies leniency lenient likewise maasayr maaseh mandated may mishnah order overuse owes process properly purity rabbi rabbis redeeming regards regular sanctity seventh shemitah shini strict taken terms theres torah transfer transferring transfers tumah usually werent worth year אורון אורתן איתו באמת ביוד בין בירושלים בלעבירים גדולה דמעי הדמי החמים התחל ואין ובחינים ובחירה ובחירים ויאכלו ויוצא ולחום ומעשרות ונכנס ונתאו זהוי חמים יותר יכולה יסגרו יעלה ישראל כמו כשתובר כשתקשת לברות לירושלים מהסה מהסרישון מוני מסכת מעש נעד סמור עבדםי עבנד עסר ערט עשד פורטן פירות פרסט פרק ראיגן רגע תגיד תנפסן תנצת תעת תקת תרומה תרמות",
+ "words": 496,
+ "language": "he",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

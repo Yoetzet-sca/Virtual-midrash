@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0lHetFqdFP5YCDhBOW7U1W",
+ "title": "Daily Mishna #103: Peah 6:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Standing Grain and Shikha",
+   "about": "standing grain saving overlooked sections"
+  },
+  {
+   "at": 46,
+   "title": "Standing Grain Saving a Cut Bundle",
+   "about": "Kama saving an Omer from Shikha"
+  },
+  {
+   "at": 95,
+   "title": "An Omer Cannot Save Another Omer or Kama",
+   "about": "a bundle cannot save a bundle or standing grain"
+  },
+  {
+   "at": 142,
+   "title": "A Single Stalk Saving from Shikha",
+   "about": "even a single stalk of Kama saving an Omer"
+  }
+ ],
+ "unsupported": [
+  "cannot"
+ ],
+ "claims": [],
+ "summary": "This class explores Mishna Peah 6:8, examining how standing grain, or Kama, can save an overlooked section of a field or a cut bundle from becoming Shikha. It explains that a cut bundle, or Omer, cannot save another bundle or standing grain from being considered forgotten. It also examines what standing grain can save a bundle, noting that even a single stalk that was not forgotten can save it.",
+ "subjects": [
+  "Mishna Peah 6:8",
+  "Shikha",
+  "Shikha baKama",
+  "Kama (standing grain)",
+  "Omer (bundle of grain)",
+  "Saving from Shikha",
+  "A single stalk",
+  "Overlooked grain"
+ ],
+ "questions": [
+  "Can standing grain save a cut bundle from becoming Shikha?",
+  "Can an Omer save another Omer or standing grain from becoming Shikha?",
+  "What kind of standing grain can save an Omer from becoming Shikha?",
+  "Can even a single stalk of standing grain prevent a bundle from becoming Shikha?"
+ ],
+ "quality": "good",
+ "terms": "section grain bundle standing forgotten shichah becoming harvested mishnah cut field next omer shicha thats unharvested apply doesnt dont even overlooked saves sheikha supposed another back considered earlier elaborate haomer kama kamah mentioned nearby person prevents previous rest save shecha shikha small theres wasnt afilu already bakama becomes bundled called come coming continues echad eno ezo gets hakamah harvesting hold imatzalt inverse itself kerach kol last law learned makes matzil near never non part pedeck placed plans poor presence prevent produce rescued sheena sheikah should since single somebody stalk take though type uncollected whatsoever",
+ "words": 478,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

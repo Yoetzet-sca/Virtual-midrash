@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:23hREMz15ZFP6USXMEo6My",
+ "title": "Rabbi Ike Hanon – 4 Reasons for Shemittah - Sefer HaHinuch | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Cycle of Six and Seven",
+   "about": "Sefer HaHinukh, Shemitah, Sheshet Yeme Beresheet"
+  },
+  {
+   "at": 46,
+   "title": "Sustenance from Hashem Not the Earth",
+   "about": "Abodah Zarah, farmers, sustenance from Hashem"
+  },
+  {
+   "at": 92,
+   "title": "The Midda of Vatranut",
+   "about": "vatranut, hefker fields, charity"
+  },
+  {
+   "at": 146,
+   "title": "Bitahon and Reliance on Hashem",
+   "about": "bitahon, reliance on Hashem, four reasons summary"
+  }
+ ],
+ "unsupported": [
+  "brought",
+  "show",
+  "yeme",
+  "rather",
+  "inspires",
+  "produces"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon discusses four reasons brought by the Sefer HaHinukh for the misva of Shemitah in Perashat Behar. These explanations show how Shemitah points back to Sheshet Yeme Beresheet, teaches that sustenance comes from Hashem rather than the earth, inspires the midda of vatranut through making fields hefker, and produces bitahon in Hashem.",
+ "subjects": [
+  "Perashat Behar",
+  "Misva of Shemitah",
+  "Sefer HaHinukh",
+  "Sheshet Yeme Beresheet",
+  "Abodah Zarah",
+  "Vatranut",
+  "Hefker",
+  "Bitahon"
+ ],
+ "questions": [
+  "What four reasons does the Sefer HaHinukh give for the misva of Shemitah?",
+  "How does the seven-year cycle of Shemitah connect to Sheshet Yeme Beresheet?",
+  "Why does Shemitah counter the ancient worship of the earth?",
+  "How does declaring fields hefker lead a person to vatranut and charity?",
+  "Why does not working for a whole year foster bitahon in Hashem?"
+ ],
+ "quality": "good",
+ "terms": "hashem earth six number shemitah come person seven thats comes creates cycle every should work year able dont four idea midah possessions remind reminder sustenance whole world years created mitzvah people seventh still take used vatranut whatever without attached become belief bitachon charitable create creator days effort even explanation fact hard ingrain make makes money need reasons reliance rest rested saying sefer single thought three totally working worship worshipping agrarian alone amazing anymore appreciating avudah back bchukotai behind bereshit better bharim blindly boggling book brains brings btachon chinuch coming covered day dependents difficult explains familiar family farmers feed fields figure finally first foods getting gold hakinul harvest hefker hinuch house imagine important impossible jumping keep life meaning means mega might mind nothing ownerless panasah parachute parasha parashiyot part poor pure real realize reliant rely seferach sense shabbat sheshe shimitah short society stop sustained though topics torah trust usually vataranut yimei youre zarah",
+ "words": 813,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:742VI4DHYu1CXJlD2qdgL2",
+ "title": "Daily Mishna #148: Demai 5:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Separating from one pile for another",
+   "about": "piles of grain, metukan, Terumot and Ma'asrot"
+  },
+  {
+   "at": 93,
+   "title": "The uncertainty of Demai",
+   "about": "Ame HaAres, Demai, piles not fixed"
+  },
+  {
+   "at": 139,
+   "title": "Rabbi Meir on bread from a baker",
+   "about": "halokeah min hanachtom, hot and cold loaves, molds"
+  },
+  {
+   "at": 288,
+   "title": "Rabbi Yehuda on bread from different days",
+   "about": "Rabbi Yehuda, flour suppliers, different days"
+  },
+  {
+   "at": 340,
+   "title": "Rabbi Shimon on different molds and Halah",
+   "about": "Rabbi Shimon, molds, Halah obligation, dough"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "masekhet",
+  "purchases"
+ ],
+ "claims": [],
+ "summary": "This class studies Masekhet Demai Perek 5, Mishna 3, regarding a buyer who purchases bread from a baker. It explores whether one may separate Terumot and Ma'asrot from hot loaves for cold loaves, or between loaves baked in different molds. The discussion presents the views of Rabbi Meir, Rabbi Yehuda, and Rabbi Shimon, including how Halah compares to other tithes.",
+ "subjects": [
+  "Masekhet Demai Perek 5 Mishna 3",
+  "Terumot and Ma'asrot",
+  "Bread bought from a baker",
+  "Hot loaves and cold loaves",
+  "Rabbi Meir",
+  "Rabbi Yehuda",
+  "Rabbi Shimon",
+  "Loaves baked in different molds",
+  "Separating Halah"
+ ],
+ "questions": [
+  "Can a person separate Terumot and Ma'asrot from today's hot bread on behalf of yesterday's cold bread?",
+  "Why does Rabbi Yehuda forbid taking tithes from one day's bread for another day's bread bought from a baker?",
+  "How does Rabbi Shimon view bread made in different molds regarding Terumot and Ma'asrot versus Halah?",
+  "Can grain that is already metukan be used to exempt grain that has not yet had tithes removed?"
+ ],
+ "quality": "good",
+ "terms": "different bread pile take taking assume already grain taken baker came loaves maasrat supplier allowed another shapes suppliers therefore theyre tiramotu according even fixed maasot may yesterdays days molds opinion thats doesnt piles regards tirumat todays becomes cant comes mishnah obligation person always buying cannot challah cold demai dont either general hes hot maased made mahasrat matter means metukan problem question rule shimon spot tirumotu youre automatically behalf breads buyer come day difference done effect equal eventually goes hala halah himself kohen level loaf make media meir min mold motor rabbi reb rebih separate situation somebody takes terumoto tirmot tirumah tithed today type types udao work yehuda additionally ameha amount anyway arets asrat assumption baked bakers baking batch besafeq bessafek bhala bishimon buddha buys care certain coming commentaries concerned continuation deal demah didnt distinction doubt dough earlier eat entire etc example existence fact firomotu flour fresh generally getting gimoh give grains hademai halokeah hamma imayah individual individually ishoam itself kalal long maase maasotu maasra maasrot makhlaka masech masses measeen might mishna mishnayot mitukan mix moment money muscles must nachtom never next non number obligated omer originally otu perek possibly practices probably produce prohibits put rabi rather ratio reason rebeek rishon saying second sheani since sonenet sonnet source status statuses storehouse talk tell ten teremotu tevel though throughout tilumotu tilwatu tiramotumah tirmu together tradition turns umatiyat using usually wants whatsoever whether whos word yehudah",
+ "words": 1469,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4scXbf3L27lb65NljButKR",
+ "title": "Daily Mishna #109: Peah 7:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Laws of Peret",
+   "about": "peret leket vineyard aniyim"
+  },
+  {
+   "at": 49,
+   "title": "A Cluster Tangled in Leaves",
+   "about": "harvesting cluster leaves ground owner"
+  },
+  {
+   "at": 102,
+   "title": "Putting a Basket Under the Vine",
+   "about": "kalkala grapevine stealing aniyim"
+  }
+ ],
+ "unsupported": [
+  "positions",
+  "catch",
+  "dropping",
+  "putting"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 7:3 regarding the laws of Peret in a vineyard. It discusses when grapes that drop during harvesting belong to the aniyim and when they belong to the owner. It also addresses someone who positions a basket under a grapevine to catch dropping grapes.",
+ "subjects": [
+  "Mishna Peah 7:3",
+  "Laws of Peret",
+  "Comparison between Peret and Leket",
+  "Grapes dropping during harvest",
+  "Aniyim",
+  "A cluster tangled in leaves",
+  "Putting a kalkala under a vine",
+  "Stealing from the poor"
+ ],
+ "questions": [
+  "What is Peret in a vineyard?",
+  "Who receives grapes that drop while harvesting?",
+  "What happens if a grape cluster gets tangled in leaves before dropping?",
+  "Can a vineyard owner catch dropping grapes in a basket?"
+ ],
+ "quality": "good",
+ "terms": "grapes fell person mishnah poor harvesting leave peret falls people property basket cluster comes fall hes aneyim ani aniyim avoid considered doesnt dont drops floor giving ground harvest leaves leket reason somebody talk tangled thats tries vineyard whats akatset aniim another applies arent automatically back bealim became belongs boundary bshaashub calling cant continue cut didnt different discuss distinct drop elaborate ever fail farmer forgot fruit gefen gimel grapevine great green haaretz habayit haishkol harehu hat hayabu himself hold husbach inappropriate individual kalkala kalkalah keep laws learn long make manecha manipulations may miyadol nafah next owner part pasechat pasuk pea penance pere perek pet puts rather rationalizations rightfully robbing separated shelbal similar somehow someones stealing steals sure talking therefore time true type tzer venifrat vine violate violating ways zayin",
+ "words": 487,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

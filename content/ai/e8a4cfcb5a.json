@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:35gPG08wV5YHHSX1vk2aKi",
+ "title": "Daily Mishna #102: Peah 6:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Two Se'ah Limit for Standing Grain",
+   "about": "limit for forgotten bundles, piles, and shikhah bakamah"
+  },
+  {
+   "at": 45,
+   "title": "Standing Grain That Is Not Shikhah",
+   "about": "sections of standing grain measuring more than two se'ah"
+  },
+  {
+   "at": 100,
+   "title": "Thin Grains and Potential to Reach Two Se'ah",
+   "about": "tofeh grass peas, barley kernels, and potential growth"
+  },
+  {
+   "at": 156,
+   "title": "The Baal HaBayit Harvesting the Field",
+   "about": "retrieving and harvesting grain that could grow to two se'ah"
+  }
+ ],
+ "unsupported": [
+  "known",
+  "peas",
+  "judged",
+  "reach",
+  "clarifies",
+  "return"
+ ],
+ "claims": [],
+ "summary": "This class discusses Mishna Peah 6:7 regarding the two se'ah limit for forgotten standing grain, known as shikhah bakamah. It explains how thin grains such as grass peas are judged as if they were full-size barley kernels that could reach two se'ah. The class clarifies when a Baal HaBayit can return to harvest a forgotten section of his field.",
+ "subjects": [
+  "Mishna Peah 6:7",
+  "Shikhah bakamah",
+  "Measurement of two se'ah (sa'atayim)",
+  "Forgotten bundles versus piles",
+  "Standing grain",
+  "Tofah (grass pea)",
+  "Barley kernels",
+  "Baal HaBayit"
+ ],
+ "questions": [
+  "What is the measurement limit for forgotten standing grain to be considered shikhah?",
+  "How does the law treat thin grains like tofah that do not have two se'ah right now?",
+  "Can a Baal HaBayit go back and harvest standing grain if it has the potential to reach two se'ah?"
+ ],
+ "quality": "good",
+ "terms": "considered grow harvest seah grains land saatayim theres amount even full grew left limit person saat section shichah size therefore another barley become behind bigger bundle certain comes forget forgot grain grass hayim kernels mishnah pea plot possible potential previous scrawny shecha situation standing stocks super theyre though tofah type whatever within actual afilu allow answer anymore apply arent ayim baal back bakamah basaatay bean bundles cannot cant chunk come doesnt dont farm field forgetting front goes ground growing habayit huge look looking may measurement mishnayot moment overlooked people pick pile plant poor possibly potentially provide reality retrieve satayim seeds sheikha shel shikhah situations still talks thats thick thin time tuseah weve whats wont worth youre",
+ "words": 504,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2wpCguAjvTApbUmAe5z1UL",
+ "title": "Daily Mishna #149: Demai 5:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Demai Bread from a Bread Shop",
+   "about": "Rabbi Meir on bread shapes and suppliers"
+  },
+  {
+   "at": 46,
+   "title": "Taking Terumot UMa'asrot and Hazakot",
+   "about": "assumptions and taking Terumot UMa'asrot"
+  },
+  {
+   "at": 92,
+   "title": "The View of Rabbi Yehuda",
+   "about": "Rabbi Yehuda on bread shops and bakers"
+  },
+  {
+   "at": 141,
+   "title": "The Case of a Mantul",
+   "about": "rules for a seller who buys from many shops"
+  }
+ ],
+ "unsupported": [
+  "affect",
+  "umaasrot",
+  "indicate",
+  "rule",
+  "seller",
+  "case"
+ ],
+ "claims": [],
+ "summary": "This class analyzes Mishna Demai 5:4 regarding buying Demai bread from a bread shop and how different shapes of bread affect taking Terumot UMa'asrot. It details the views of Rabbi Meir and Rabbi Yehuda about whether different shapes indicate different bakers or suppliers. The discussion also explains the rule when bread is bought from a seller called a mantul.",
+ "subjects": [
+  "Mishna Demai 5:4",
+  "Rabbi Meir",
+  "Rabbi Yehuda",
+  "Demai bread",
+  "bread shop",
+  "Terumot UMa'asrot",
+  "hazakot",
+  "mantul"
+ ],
+ "questions": [
+  "How does Rabbi Meir view different shapes of bread bought from a bread shop?",
+  "What is Rabbi Yehuda's ruling regarding taking from one bread for different shapes?",
+  "What is a mantul, and what rule applies to bread bought from him?"
+ ],
+ "quality": "good",
+ "terms": "bread different shape mishnah baker coming rabbi shapes shop take assume comes every maasrat theyre buying certain demai meir place sometimes supplier tirumotu yehuda bakery bought cellar didnt doesnt even generally mantul person reb taken thats therefore type according agree allowed already applies assumed assumption assumptions bakers bimeir breads buys came cannot cant dalad disagrees divre dont exact following food general hademai halachic happens hazakot indicator individually initial keep last loaves maaser make makers masech matter mind mix motto nebuchadnezzar needs next omer opinion originally perek pile premise previous probably problem produce public purpose rest sells shops show since single situation source spoke statuses style suppliers taking talk tfus thought uda work works youre",
+ "words": 511,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

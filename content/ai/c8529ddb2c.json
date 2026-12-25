@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0U2fFJkVnvLm7pO3gBLs5o",
+ "title": "Daily Mishna #129: Demai 2:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Leaving the Status of Am Haaretz to Become a Ne'eman",
+   "about": "Declaration before three people, assuming produce is tithed, trust in halakha"
+  },
+  {
+   "at": 55,
+   "title": "Rules for What One Eats, Sells, and Resells",
+   "about": "Separating Demai, Tevel, and Terumot and Ma'asrot without exceptions"
+  },
+  {
+   "at": 152,
+   "title": "Eating at the Home of an Am Haaretz",
+   "about": "Hakhamim versus Rabbi Yehuda, trusting a person to separate food himself"
+  }
+ ],
+ "unsupported": [
+  "change",
+  "individual",
+  "must",
+  "recording",
+  "difference",
+  "rules"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Demai 2:2, which discusses how an Am Haaretz can change his status to become a ne'eman, a trusted person. It covers what an individual must accept in front of three people regarding separating Terumot and Ma'asrot from what he eats, grows, or resells. The recording also details the difference of opinion between the Hakhamim and Rabbi Yehuda regarding whether a ne'eman may eat at the home of an Am Haaretz.",
+ "subjects": [
+  "Mishna Demai 2:2",
+  "Am Haaretz",
+  "Ne'eman",
+  "Demai",
+  "Terumot and Ma'asrot",
+  "Tevel",
+  "Rabbi Yehuda",
+  "Hakhamim"
+ ],
+ "questions": [
+  "How does a person leave the status of an Am Haaretz to become a trusted ne'eman?",
+  "What declaration must someone make in front of three people regarding separating tithes?",
+  "What does a ne'eman have to separate from the produce he eats, sells, or buys to resell?",
+  "Why does Rabbi Yehuda allow a ne'eman to eat at the house of an Am Haaretz?",
+  "What argument do the Hakhamim make against Rabbi Yehuda regarding eating with an Am Haaretz?"
+ ],
+ "quality": "good",
+ "terms": "hes separate person separated demai rabbi trust people produce already assume automatically cant eat haaretz maasrat eats halakha himself home hudah neeman order sells time accept become bibi buys careful chachamim common deal dealing dont even following front host isnt laws life make naiman separates somebody spend strict therefore three tirumotu trusted udaah upon yehuda allegiances amhaadit amhaaret amir amrulo argues assumption atmo benam beudah buying called circle condition conditions consider crack declaration demay differs disagreeing disagrees doesnt eating eman embarrassed eno exception exceptions fall fellow follows food grows haarim haarit hamahs hanging harim hell house hundred including items keep kestad knows leave level list maasrot maasur making manner meeman mishnah moche motu need nobody non nothing others overboard part percent persons practice qualifications question reasoning receives receiving regards resell resells rule scrupulous sell shel shilah situation social someone someones spending status store sure taken talking tanakh tell tevel thats theres theyre tirumoto tithed today told trickery trustworthy umeir using veechium went wholesale wont word yeh youre",
+ "words": 723,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

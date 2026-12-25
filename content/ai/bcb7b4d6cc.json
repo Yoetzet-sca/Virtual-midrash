@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3UTcsNy9XcrziPuW7nyvr9",
+ "title": "Daily Mishna #126: Demai 1:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tevel and side benefits",
+   "about": "tevel, death from heaven, feeding animals, lighting lamps"
+  },
+  {
+   "at": 50,
+   "title": "Demai exemptions for non-food uses",
+   "about": "am ha'ares, flour for leather, oil for utensils"
+  },
+  {
+   "at": 150,
+   "title": "Land north of Keziv",
+   "about": "Keziv, Oleh Mitzrayim, Oleh Bavel, rabbinic status"
+  },
+  {
+   "at": 247,
+   "title": "Halah and mixtures with teruma",
+   "about": "halah, Kohen, purity, mixture of teruma and hulin"
+  },
+  {
+   "at": 343,
+   "title": "Ma'aser Sheni money and minha offerings",
+   "about": "sanctified money, kometz, Mizbeah, Bet HaMikdash"
+  },
+  {
+   "at": 440,
+   "title": "Bet Shammai and Bet Hillel on perfume oil",
+   "about": "oil for smell, Bet Shammai, Bet Hillel"
+  }
+ ],
+ "unsupported": [
+  "uses",
+  "positions"
+ ],
+ "claims": [],
+ "summary": "This class covers Mishna Demai 1:3, examining cases where produce from an am ha'ares is exempt from separating demai. It addresses non-eating uses of produce, land north of Keziv, and sacred items like halah, mixtures with teruma, and minha offerings. The discussion concludes with the positions of Bet Shammai and Bet Hillel regarding oil used only for smell.",
+ "subjects": [
+  "Mishna Demai 1:3",
+  "Tevel and side benefits",
+  "Demai exemptions for non-food uses",
+  "Keziv and Oleh Bavel",
+  "Halah given to a Kohen",
+  "Mixture of teruma and hulin",
+  "Ma'aser Sheni money",
+  "Minha offering in the Bet HaMikdash",
+  "Bet Shammai and Bet Hillel"
+ ],
+ "questions": [
+  "When is produce from an am ha'ares exempt from demai if it is not used for food?",
+  "Why does produce north of Keziv have an exemption from demai?",
+  "Can a Kohen eat halah or a minha offering given by an am ha'ares without separating demai?",
+  "Why is a mixture of teruma and hulin trusted when received from an am ha'ares?",
+  "What do Bet Shammai and Bet Hillel say about perfume oil taken from an am ha'ares?"
+ ],
+ "quality": "good",
+ "terms": "hes person demai kohen produce eating separate give part beit even mishnah money obligated people portion comes doesnt eat haaretz oil order shammai thats therefore yisrael animals benefit bet body hamikdash israel land number tevel amhaaretz away benefits bought buyer buying certain death dimai dumah earlier edith food mid mincha mixed mixture offering put rabbis receives regular side situation take terumah theres though use allowed amha back banan biblical bringing came candle careful cases chulim chulin dera didnt disagree dough eretz exempt feed feeding foods generally gives goes halah hillel himself jewish knows kohanim laws level liable light maaseh maasot makes masechet min mita mitzrayim motha negligent obligate patur piece prohibited purpose reason sanctity sell separated shemen sheni smearing someone taken takes taking teruma terumoto tirumah treat trust used using according additional adith agrees aleph already amhaaditz amhaaret amharic anha animal another applies arith aritz arriving automatically babylonia bavel bayit become beforehand beginning besides beyond biblically bide bnai boet borders bread bring brought burned buys called candles cant captured challah cohen coming concerned creating definition demay demayah demayi demayim dont eaten eats entire eventually excluded exemptions fear first firstly flour flower four fragrance getting gifts gimel giving good grease haadetz haaditz haaret hademai hakerim half hatser hayav hayyat heaven holiness house includes intended isul item jerusalem kedushah kehunah kemah kezim keziv kherim kiddushah komet komets lamp laneed lay leather leftover lenient leoroso lighting list lsuch maasel maasrat maasrot maasur maazor maia making masachet maso matanot may meant mechaivin mentioned mikheziv mind mishna mizbeah never north northwards oleh olem olives original originally owner partur percent perek perfume plant portions primary process properly purity purposes redeem redeemed remaining rest sacred sanctified scooped shabbat shamayim shani shini since skins smell somebody specifically spend state still strict subject sure taharot tav teirumoto telling tells tereh terumot tevill theyll theyre tiramotu together took towards town turn types ulehalan understand unique utensils wanted whenever whole without years yidah youre",
+ "words": 1412,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

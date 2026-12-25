@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3EyLSv62IvXjkqrcnGqqAZ",
+ "title": "Daily Mishna #110: Peah 7:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Olelot and Gifts of Grapes to the Poor",
+   "about": "peret and underdeveloped grapes"
+  },
+  {
+   "at": 49,
+   "title": "Katef and Natif Components",
+   "about": "shoulder and dripping grapes"
+  },
+  {
+   "at": 146,
+   "title": "Olelet on a Branch",
+   "about": "clusters cut together with the branch"
+  },
+  {
+   "at": 247,
+   "title": "Garger Yehidi on the Stem",
+   "about": "opinions of Rabbi Yehuda and Hakhamim"
+  }
+ ],
+ "unsupported": [
+  "rules",
+  "given",
+  "must",
+  "found",
+  "among",
+  "cases"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Peah, Perek 7, Mishna 4, explaining the rules of olelot, underdeveloped grapes given as gifts to the poor. It details what characteristics a cluster must lack, such as a shoulder or dripping grapes, to be considered an olelet. It also discusses an olelet found among other clusters on a branch, as well as cases with individual grapes on a stem.",
+ "subjects": [
+  "Masekhet Peah 7:4",
+  "Olelot",
+  "Peret",
+  "Katef and natif",
+  "Gifts for the poor",
+  "Safek leket",
+  "Rabbi Yehuda",
+  "Hakhamim"
+ ],
+ "questions": [
+  "What features make a cluster of grapes an olelet?",
+  "Who receives an olelet when there is a doubt about its status?",
+  "What happens when an underdeveloped cluster is cut off together with the rest of a branch?",
+  "How do Rabbi Yehuda and the Hakhamim view a stem that only has individual grapes?"
+ ],
+ "quality": "good",
+ "terms": "grapes cluster poor olelet rest shoulder theyre branch considered end individual mishnah stem clusters doesnt fully left owner part together components dont leave theres bunch consider different dripping entire keep lacks therefore top vine aniim another belongs bunches called close component cut developed drippings earlier either enough hachamim likit look mature means natif olele olelot person rabbi singular small still supposed usually actual aim allowed ani arent automatically baalabite big bottom bunched case characteristics child children comes comparison compose composition contain continues cover cuts dalit definition develop doubt drops even extent far farmer full gargedi garger gift gifts grow hachavim harvester hes himself hold huge ishkol items katef katev kubaf last lean learned lelet limit loaded masekhet mini missing near normal number old olel oleot olivet omer omrim perak peret pick potential resting row safik saw separate shebear since situation straight talking thats though throughout towards type types underdeveloped whatsoever wider yechidi yehuda yudha zayin",
+ "words": 881,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

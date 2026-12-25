@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0cvfNaM1QqnPndoV2zashk",
+ "title": "Daily Mishna #120: Peah 8:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ma'aser Ani minimums for all farmers",
+   "about": "Distribution at the threshing floor by Kohanim, Leviyim, and Yisraelim"
+  },
+  {
+   "at": 51,
+   "title": "The law for Leviyim as farmers",
+   "about": "Sefer Debarim, Leviyim as recipients, and giving Ma'aser Ani"
+  },
+  {
+   "at": 102,
+   "title": "Saving for relatives and dividing grain",
+   "about": "Setting aside half for relatives and dividing when grain is insufficient"
+  }
+ ],
+ "unsupported": [
+  "perek",
+  "though",
+  "names",
+  "saving",
+  "dividing"
+ ],
+ "claims": [],
+ "summary": "This class explains Masekhet Peah, Perek 8, Mishna 6, regarding the distribution of Ma'aser Ani at the threshing floor. It addresses whether Kohanim, Leviyim, and Yisraelim give this portion as farmers, and explains that Leviyim give it even though Sefer Debarim names them as recipients. It also details what a farmer does if he wants to save a portion for poor relatives or friends who have not arrived yet, and what happens if there is not enough grain for all the poor people present.",
+ "subjects": [
+  "Mishna Peah 8:6",
+  "Ma'aser Ani",
+  "Distribution at the threshing floor",
+  "Kohanim, Leviyim, and Yisraelim",
+  "Sefer Debarim",
+  "Exemption and Leviyim",
+  "Saving for poor relatives and friends",
+  "Dividing grain among poor people"
+ ],
+ "questions": [
+  "Do Kohanim and Leviyim have to give Ma'aser Ani if they are farmers?",
+  "Why might one think that a Levi is exempt from giving Ma'aser Ani?",
+  "Can a farmer set aside Ma'aser Ani for relatives and friends who are not yet at the threshing floor?",
+  "What should a farmer do if there is not enough grain to give the full amount to each poor person present?"
+ ],
+ "quality": "good",
+ "terms": "ani maasir mishnah amount people certain farmers friends poor relatives farmer floor leviim person threshing allowed apply come didnt distribute enough front give giving matter mehetza notel recipients save teach wants amongst amounts amurah anim applies arrives arriving automatically bakohanim benehen coming continues devarim different discussing distributes distribution doesnt eilevi even evenly every exempt fact given goes grain half happen happens hayam hes hidush individual kohen last later leaves leviyim lifnehem maasad maased maaser masechet matzil may mehalekin midazo minimum minimums money need noten obligated patur pea perekhet point portion proper put puts salam sefer shows side single somebody take talk thats themselves therefore theyre types vav vehem weve years yet yisrael yisraelim",
+ "words": 425,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6gCs54FJem4cKSO8dYNS5s",
+ "title": "Daily Mishna #108: Peah 7:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "An olive tree hidden in three rows",
+   "about": "middle tree in three rows, hidden from view, definition of forgetfulness"
+  },
+  {
+   "at": 92,
+   "title": "Two se'ah of olives and distinct trees",
+   "about": "tree with two se'ah, distinct tree reputation, starting to harvest"
+  },
+  {
+   "at": 144,
+   "title": "Fruit beneath the tree and the searcher",
+   "about": "fruit beneath the tree, finishing harvesting, searcher for hidden fruit"
+  }
+ ],
+ "unsupported": [
+  "exempt",
+  "work"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 7:2 regarding the laws of shikhah as they apply to olive trees. It discusses when an olive tree hidden in the middle of rows, a tree with two se'ah of olives, or a distinct tree is exempt or subject to shikhah. The class also reviews when harvesting ends based on fruit beneath the tree and the work of a searcher.",
+ "subjects": [
+  "Mishna Peah 7:2",
+  "Laws of shikhah for olive trees",
+  "An olive tree hidden in three rows",
+  "A tree containing two se'ah of olives",
+  "A distinct tree with a special reputation",
+  "Harvesting fruit beneath the tree",
+  "A worker searching for hidden fruit"
+ ],
+ "questions": [
+  "Why is an olive tree hidden in the middle of three rows not considered shikhah if forgotten?",
+  "What is the rule when someone forgets an olive tree containing two se'ah of olives?",
+  "Can a distinct tree become subject to shikhah once a person begins harvesting it?",
+  "At what point does fruit left on a tree become subject to shikhah?"
+ ],
+ "quality": "good",
+ "terms": "tree sheikha type middle trees become forgot fruits mishnah never row different even person three considered didnt distinct fell hidden leaves olive olives yesh apply cant collected diagram drips eid forget forgetfulness forgotten fruit gone harvest long nebim nine nothing rows search shicha shichah talking thats weve worker 3x3 amount angle anymore area around begin ben beneath bet birds bottom brosho bundle case center chat collector comment comparison contains continues couldnt dead dimensional doesnt earlier elements enoshicha entire explains extra eye falling farmer federal finishes forgets gathered giving goes harvesting ill imagine interesting kol land last later laws lenient list maasav machabeh make makom massechat meshitirecha meshna meshnaasa needs next oil oman order osho outside part pea perik picture point ready reason remember reputation scenario seah second send separates shecha sheet sheikah shem shiyesh simply situation somebody special standing started strip sure tachav theres time top used ushachon ushchacho view vishnah waiting whatever wheat youre zayet zion zman",
+ "words": 662,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

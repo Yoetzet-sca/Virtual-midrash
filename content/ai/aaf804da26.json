@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3rD8ecYDf8Pi5yKJomNYAd",
+ "title": "Daily Mishna #117: Peah 8:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Wheat, Flour, and Bread",
+   "about": "Mishna Peah 8:3, gifts to the poor, wheat versus flour and bread"
+  },
+  {
+   "at": 65,
+   "title": "Rice and Beans",
+   "about": "rice in the hull, processed rice, whole beans versus crushed beans"
+  },
+  {
+   "at": 158,
+   "title": "Olive Oil and Ma'aser Ani",
+   "about": "olive oil given as Ma'aser Ani versus oil from Shikha"
+  }
+ ],
+ "unsupported": [
+  "someone"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 8:3 regarding when an Ani is believed to claim that produce came from gifts to the poor. The teacher explains why someone is believed for wheat, rice in the hull, whole beans, and olive oil from Ma'aser Ani, but not for processed items like flour, bread, crushed beans, or oil claimed from Shikha.",
+ "subjects": [
+  "Mishna Peah 8:3",
+  "Matanot Aniyim",
+  "Ani",
+  "Leket, Shikha, and Peah",
+  "Ma'aser Ani",
+  "Teruma and Ma'aser",
+  "Wheat, flour, and bread",
+  "Rice in the hull",
+  "Beans and crushed beans",
+  "Olive oil"
+ ],
+ "questions": [
+  "When is a poor person believed if he claims his produce came from gifts to the poor?",
+  "Why is an Ani believed on raw wheat but not on flour or bread?",
+  "Under what circumstances is a person believed about olive oil being Ma'aser Ani?"
+ ],
+ "quality": "good",
+ "terms": "poor believe oil olives person given olive claims ani ala beans believed dont gift mishnah rice sheikha therefore whole already distributed emanin enough give hull neemanin processed produce turn usually wouldnt aniyim ben bread collect common cooked flour hes leket matanot normally pea pile processing raw shecha shel still theyre unprocessed wheat whether ali amhadd amharitz amount anihu aniim aniyah asen asrat baked beam benefit bring came chet chitin claim claiming collecting coming continuing create crushed deal eating either ene examples exception exempt field forgot generally gerisin gifts gimel girisin giving hai hands happened hashemin hayim high hulls items last leked limatanot list lomad maansuot maaser maasev masechet matter means mebushal mebushalin mibushal mwanda necessarily need orez peah peha perek pool post process pul qualified received removed repercussions sack saying scenario seora sheikah shekhan shemin shicha sixth small somebody talking thats theres third tilumotum tiramotu topic tremendous type types veen wasnt whatsoever whos year",
+ "words": 732,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

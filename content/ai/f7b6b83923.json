@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:79bxQOWJ7uyqyENUZndthn",
+ "title": "Daily Mishna #132: Demai 2:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Buyer and seller rules from the previous Mishna",
+   "about": "obligation to be mafresh wholesale versus small amounts"
+  },
+  {
+   "at": 45,
+   "title": "When an item is sold in an unusual amount",
+   "about": "consistency of rules following how an item is usually sold"
+  },
+  {
+   "at": 137,
+   "title": "Measurements for large amounts",
+   "about": "dry food measurements three kabin liquid price fluctuations"
+  },
+  {
+   "at": 182,
+   "title": "Produce sold by estimation",
+   "about": "baskets of figs grapes vegetables buyer obligation"
+  }
+ ],
+ "unsupported": [
+  "terumot",
+  "umaasrot",
+  "depend",
+  "specific",
+  "transaction",
+  "cases",
+  "unusual"
+ ],
+ "claims": [],
+ "summary": "This class examines Demai 2:5 and whether the buyer or seller is obligated to be mafresh terumot umaasrot. It discusses whether rules depend on how an item is usually sold in large or small amounts or on a specific transaction. It also covers what measure is considered a large measure for dry food and liquids, and cases where items are sold by estimation.",
+ "subjects": [
+  "Demai 2:5",
+  "Mishna Demai",
+  "Obligation to be mafresh",
+  "Terumot uMa'asrot",
+  "Wholesale versus small amounts",
+  "Consistency in rabbinic rules",
+  "Three kabin and twenty-four betzim",
+  "Selling produce by estimation"
+ ],
+ "questions": [
+  "Who is obligated to be mafresh when an item usually sold in large amounts is sold in a small amount?",
+  "Does the obligation switch to the buyer if an item usually sold in small amounts is sold wholesale?",
+  "What dry measure is considered a large measure under the Mishna?",
+  "Why is a large measure of liquids determined by money instead of volume?",
+  "Why does selling by estimation place the obligation on the buyer?"
+ ],
+ "quality": "good",
+ "terms": "amount sold obligation large small usually seller buyer scenario hes even mishnah put unique didnt dont since though comes done estimation thats therefore throwing time baskets becomes betzin considered dead goes liquids made mahasroth make margins matrish may measure money motto obligated price rule should situation still volume whats work across already back bagaca big bigger board boxes bring buy byaveh called canal case children consider consistently costs crime discuss doba dry echidar estimated exception exempt exerting ezo figs fluctuate foli food give grapes guys happens hasa holding hosell hostess inconsistent item items kameen khidush lagasa learned leave maafish maasroh mafresh magasad man manaka mass measurement measuring motor next oils open opposed opposite pabin people possibly present previous produce qlomotu question remains rules sell selling shemi shiloshet side silence solved son sure switches tefela theres theyre thin throw together type umadad unda use vegetables vimidag vision weighing weight whatever whenever wholesale wine yerushalayim",
+ "words": 814,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

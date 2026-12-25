@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:75HehOIki8f9d34NHT4RW1",
+ "title": "Daily Mishna #106: Peah 6:11",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shicha at Night and for a Blind Person",
+   "about": "harvesting at night, blind person, threshing floor bundles, comparing to an ani blocking the view"
+  },
+  {
+   "at": 51,
+   "title": "Awareness of the Harvester",
+   "about": "outside factors, harvester awareness, forgetting grain, difference from an ani"
+  },
+  {
+   "at": 109,
+   "title": "Thick Stalks and Harvesting Conditions",
+   "about": "taking thick stalks first, unusual harvest manner, invalid condition against the Torah"
+  }
+ ],
+ "unsupported": [
+  "applies",
+  "someone",
+  "making"
+ ],
+ "claims": [],
+ "summary": "This class explores Masekhet Peah, Perek 6, Mishna 11. It explains whether shicha applies to someone harvesting at night or a blind person, comparing this to when an ani blocks the view of grain. The discussion also covers harvesting thick stalks before thin stalks and a farmer making a condition against the Torah to take back forgotten bundles.",
+ "subjects": [
+  "Masekhet Peah 6:11",
+  "Shicha at night",
+  "Blind person harvesting",
+  "Ani blocking the view",
+  "Threshing floor bundles",
+  "Harvesting thick stalks first",
+  "Normal harvesting",
+  "Conditions against the Torah",
+  "Hakhamim"
+ ],
+ "questions": [
+  "Do the laws of shicha apply to a blind person or to someone harvesting grain at night?",
+  "Why is harvesting at night treated differently from an ani blocking the view of the grain?",
+  "What rule applies if a harvester gathers the thick stalks first and leaves thin stalks behind?",
+  "Can a farmer make a condition that he is permitted to return and take whatever he forgot?"
+ ],
+ "quality": "good",
+ "terms": "harvesting person mishnah hes shicha night situation thats apply blind condition forgot return stalks therefore aware blocked blocking blocks bundle cant come different dont external forgotten grain guess harvest knows last learned overlooked poor seeing shecha shichah somebody take theres time torah yesh against aleph ani answer assumption back bring bringing bundles care case claim concludes continues currently deciding didnt earlier fact factor farm farmer first floor force forget fully goes gone hachamim happened harvested hyah inside intended lahem later laws leaves lila low made manner mans massechet may mitkavelli normal ones opposed outside owner pea perak persons pinnacle properly putting question sheikha since situations somebodys someh spoke still thick thin threshing toll type unusual valid vav view wants wasnt whatever whos wouldnt youd yur",
+ "words": 472,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

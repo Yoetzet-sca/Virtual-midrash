@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5XI37LTk9hyTG3OHWGRCxQ",
+ "title": "Daily Mishna #115: Peah 8:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "When leftovers become ownerless for anybody to take",
+   "about": "leket shikha peah ownerless field poor and wealthy"
+  },
+  {
+   "at": 54,
+   "title": "When the poor finish collecting from fields and vineyards",
+   "about": "elder poor people gifts to the poor from grapes"
+  },
+  {
+   "at": 111,
+   "title": "The second rainfall in Heshvan",
+   "about": "vineyard second rainfall 23rd of Heshvan Bartenura winter"
+  },
+  {
+   "at": 160,
+   "title": "Rabbi Yehuda on harvesting olives",
+   "about": "Rabbi Yehuda olives harvesting second rainfall poor person"
+  },
+  {
+   "at": 208,
+   "title": "Four Isarot and food for a man and his wife",
+   "about": "four Isarot meals food for one day scraps of olives"
+  }
+ ],
+ "unsupported": [
+  "taking",
+  "date"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 8:1 regarding when leket, shikha, and peah become ownerless so that anybody can collect what is left. It reviews when the poor finish taking from the field or vineyard, including the date of the second rainfall in Heshvan. It also presents Rabbi Yehuda's view on olives and the amount of four Isarot needed for a man and his wife for one day.",
+ "subjects": [
+  "Mishna Peah 8:1",
+  "Leket, Shikha, and Peah",
+  "Ownerless leftovers in the field",
+  "Gifts to the poor from the vineyard",
+  "Second rainfall on 23 Heshvan",
+  "Bartenura",
+  "Rabbi Yehuda",
+  "Four Isarot for meals for a man and his wife"
+ ],
+ "questions": [
+  "When do leftover leket, shikha, and peah become ownerless so that anybody can take them?",
+  "What does the Bartenura say about the date of the second rainfall in Heshvan?",
+  "Why does Rabbi Yehuda disagree with using the second rainfall for olives?",
+  "What amount of leftover olives makes it not worth the trip for a poor person?"
+ ],
+ "quality": "good",
+ "terms": "ובחירות לדעות poor נעדים enough people period even left time worth already collect come field leket meals olives rainfall second take taken therefore theres wouldnt בנקצת לברדת מתי רבה תודה anybody considered days feed food four man ownerless peah person point shecha wife איתן ואוללות יהודה כשתוברויות שלו 23rd allowed amount answer answers anythings apply assume available average bar become brings certain continues day die different doesnt dont elder else eventually everybody finish gifts gives gone grapes hanam harvesting heshvan isarot isars last later lechu leftover meal meshiai meshna mosho need obviously ruling scraps shicha start talking teah tells theyre tinura today torah trip turning vineyard wants wasnt wealthy whatever winter year איבוד אלו אנחנו בנצועה בנצועות הלו השנייה ואונרלס ובדעות ובחקים וזה וסקים ופה ורפור כתוביותו להחדבי לכת לצתם מסכת משה משלה משנה עדוייתו עלי עליו עלף עמר עשירייה פאה פוס פפרת פרת קצת ראיםפל רבי שאין שכה תלוייתו תלכת תרז תשתתו תשתתווייתו",
+ "words": 510,
+ "language": "he",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

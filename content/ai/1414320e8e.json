@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:259mtQXAzGmMsco1n7AMf5",
+ "title": "Daily Mishna #140: Demai 4:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Leniency for Demai at a Wedding Party",
+   "about": "Demai, Am Haaretz testimony, Terumot and Ma'asrot leniencies"
+  },
+  {
+   "at": 53,
+   "title": "The Host Makes a Swear",
+   "about": "Friend invited to party, Am Haaretz host, vow banning benefit from possessions"
+  },
+  {
+   "at": 104,
+   "title": "Attending on the First Shabbat",
+   "about": "Rabbis allowing reliance on host's word, avoiding strife, Shalom"
+  },
+  {
+   "at": 155,
+   "title": "Comparison with Previous Mishna",
+   "about": "Testimony on weekday versus Shabbat, party right after wedding"
+  },
+  {
+   "at": 202,
+   "title": "The Second Shabbat and Gemara Ketubot",
+   "about": "Gemara Ketubot, celebrations up to a month, no leniency on second Shabbat"
+  }
+ ],
+ "unsupported": [
+  "guest",
+  "prevent",
+  "contrasts",
+  "gathering",
+  "citing",
+  "comparison"
+ ],
+ "claims": [],
+ "summary": "This class examines a Mishna in Masekhet Demai about an Am Haaretz hosting a party for a newly married couple and making a swear that his friend cannot benefit from his possessions if he does not attend. It explains when the rabbis allow the invited guest to rely on the host's word regarding Terumot and Ma'asrot on the first Shabbat after the wedding to prevent strife. It also contrasts this with a gathering on the second Shabbat after the wedding, citing Gemara Ketubot.",
+ "subjects": [
+  "Masekhet Demai",
+  "Produce of an Am Haaretz",
+  "Terumot and Ma'asrot",
+  "Vow forbidding benefit from possessions",
+  "Preserving Shalom between friends",
+  "First Shabbat after a wedding",
+  "Second Shabbat after a wedding",
+  "Gemara Ketubot"
+ ],
+ "questions": [
+  "Can an invited guest rely on an Am Haaretz host who claims Terumot and Ma'asrot were taken?",
+  "What occurs when a host makes a swear banning his friend from his possessions if he does not attend a wedding party?",
+  "Why do the rabbis allow relying on the host on the first Shabbat after the wedding but not on the second Shabbat?",
+  "How long after a wedding were celebrations held according to Gemara Ketubot?"
+ ],
+ "quality": "good",
+ "terms": "party mishnah person hes wedding friend host rabbis rely shabbat friends testimony allowed attend cause doesnt dont even allow come couple first happening invited invites last maasot maasrat making problems produce strife terms though tiramotu trust usually animosity benefit call careful daled demay food haaretz honor leniencies maamino married newly possessions scenario sebbet show situation somebody swear taken tirumotu tremendous wants youre afa allowing always amhaaret amharitz angry banned behu better bringing cant celebrations certain chameen continue continues custom days definitely didnt difference different eat emphasis eno eventually example fact forbidden forward gemaraa hamaasrot hanaya happened havero hell hosts institute invite ketubot kosher leniency listen long maaswa madiret make makes masechet matter minu mishna mishnahiyot month normally order perek previous probably qualify rabbinan receive regards reliable remote retake searching second sed seem sensitive shalom sheenu shiaa shinadad shows since super tells thats theme therefore therell theres told treat tzirumotu unique vaaf vow wanted week weekday weeks whatsoever word wouldnt yokhal",
+ "words": 746,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

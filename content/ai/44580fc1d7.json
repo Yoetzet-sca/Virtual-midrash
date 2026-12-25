@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6QUN8y1tkmEP3XgqwHLBN8",
+ "title": "Daily Mishna #137: Demai 3:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A Haver Giving Raw Food to an Innkeeper",
+   "about": "haver merchant, innkeeper, raw food, demay, tevel"
+  },
+  {
+   "at": 56,
+   "title": "Tithing Before and After Giving Food",
+   "about": "taking ma'aser twice, suspicion of exchanging food, rationalizing theft"
+  },
+  {
+   "at": 122,
+   "title": "Rabbi Yosei on Tricksters",
+   "about": "Rabbi Yosei, not responsible for tricksters, tithing only what is received back"
+  }
+ ],
+ "unsupported": [
+  "takes",
+  "suspicion",
+  "states",
+  "person"
+ ],
+ "claims": [],
+ "summary": "This class explains a Mishna in Masekhet Demai about a haver merchant who stays at an inn and gives raw food to an innkeeper to cook. It reviews the view that he takes terumot u'ma'asot both when giving the food and when receiving it back due to suspicion of exchange. It also covers the opinion of Rabbi Yosei, who states that a person is not responsible for tricksters and tithes only what is received back.",
+ "subjects": [
+  "Masekhet Demai",
+  "Haver merchant",
+  "Innkeeper cooking food",
+  "Terumot u'ma'asot",
+  "Suspicion of food exchange",
+  "Rabbi Yosei"
+ ],
+ "questions": [
+  "What does the first opinion say a haver must do when giving raw food to an innkeeper to cook?",
+  "Why is an innkeeper suspected of exchanging a guest's food?",
+  "What is the reasoning of Rabbi Yosei regarding responsibility for tricksters?",
+  "According to Rabbi Yosei, at what point does the haver separate terumot u'ma'asot?"
+ ],
+ "quality": "good",
+ "terms": "food hes responsible somebody take back haver mishnah gives giving innkeeper may receives already cook else maasot make possession quality raw shes taken therefore even exchanging inn leaves maaser maasrat mahasot merchant mimena noten problem produce rabbi steal sure suspect suspected tanah telling terumoto terumotu theft though type woman yosei according amhaaret away bilvad bring brings careful comes common consume cooking cooks daleg deceitful demay demayi disagree dont eating eino ela ends exchange extremely feel first games gave gets gimel give god good guest haadetz hadof hands hanoten happened hashuda higher ingredients involvement kamah last lefundakit low masechet mashehu measir mipne mod motor nervous new next notel opinion order perek rationalize rebiyoseh receiving should since situation stay stays suspecting suspects switch switched talk tevel thats thinks tirmotu tithed took traveling trickery tricksters trusted whos without work",
+ "words": 595,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

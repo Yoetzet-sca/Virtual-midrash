@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0Xa4CS9ZP269yjUXXXfhNX",
+ "title": "Daily Mishna #107: Peah 7:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Unique Olive Trees and Shikhah",
+   "about": "Mishna Peah 7:1, defining shikhah, olive trees with a reputation"
+  },
+  {
+   "at": 95,
+   "title": "Name, Productivity, and Location",
+   "about": "Shifkhoni, Baishani, producing olives, winepress, fence gap"
+  },
+  {
+   "at": 155,
+   "title": "Two Trees Compared to Three Trees",
+   "about": "Harvesting forgotten trees, two trees versus three trees"
+  },
+  {
+   "at": 204,
+   "title": "The Opinion Regarding Olive Trees Being Rare",
+   "about": "Bartenura explanation, Hadrianic decrees, rare olive trees in Eres Yisrael"
+  }
+ ],
+ "unsupported": [
+  "definition",
+  "render",
+  "production",
+  "position",
+  "affected",
+  "status",
+  "compared"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 7:1 regarding forgotten olive trees and the definition of shikhah. It reviews the traits that render a tree unique by name, production, or position next to a winepress or fence gap. It also covers the law for forgetting two or three trees and how Roman decrees affected the status of olive trees.",
+ "subjects": [
+  "Mishna Peah 7:1",
+  "Laws of shikhah regarding trees",
+  "Characteristics of unique olive trees",
+  "Shifkhoni and Baishani",
+  "Trees situated by a winepress or fence gap",
+  "Forgetting two trees versus three trees",
+  "Explanation of the Bartenura",
+  "Hadrianic decrees in Eres Yisrael"
+ ],
+ "questions": [
+  "Why is an olive tree with a distinct reputation excluded from shikhah?",
+  "In what three ways can an olive tree be categorized as unique?",
+  "What distinction exists between forgetting two trees and forgetting three trees?",
+  "How does the Bartenura explain the view that olive trees have no shikhah?"
+ ],
+ "quality": "good",
+ "terms": "tree olive trees unique even back different field forgot hell sheikha shicha considered distinct forget means oil olives rare baishani bishmo certain harvest maasav mishnah next orchard owner reputation three time uba behind bsad characteristics comes course doesnt fact farmer fence gap heart knows location mikomo name near never point pours rebi rest shehu shifkhoni stands temporarily thats theres type ways winepress yosei zetim abiyose action agree aleph alev allowed always amount apply arent around bamedavari bartonura became become bemaasav bimkomo boc called cant characteristic come couldnt criteria decrees define defined describing destroyed disagree dont drips edex ein emperor enan especially example find finishes forgets forgetting forgotten gives gold good hadrianic hagat hapilza hozaiit israel laws leave makes mamurim man massechet may mishnayot need needed oman omed order osehadeh part pea perek period person plenty points possibility problem produces productivity puts qualities quality rebiyose remember rich roman season seasonal sham shame shames shecha shehaya shichad shichah shortage situation somethings squeezing talk talking though times tremendous typical ushlosha whole within without words wouldnt yisrael zayin",
+ "words": 754,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
