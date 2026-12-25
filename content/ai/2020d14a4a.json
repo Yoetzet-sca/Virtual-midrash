@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2359122179",
+ "title": "Devarim: Knowing That You Don't Know",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Moshe Recalls Appointing the Judges",
+   "about": "Moshe in Parashat Debarim, instructions to judges, ushma'ativ"
+  },
+  {
+   "at": 96,
+   "title": "Correction and the Daughters of Selofhad",
+   "about": "Gemara Sanhedrin, Moshe not knowing Halakha, Benot Selofhad"
+  },
+  {
+   "at": 204,
+   "title": "Rabbi Lichtenstein on the Rambam's Perplexity",
+   "about": "Moreh Nebuchim, translation, acknowledging human limitations"
+  },
+  {
+   "at": 301,
+   "title": "Rabbi Soloveitchik on the Purpose of Teku",
+   "about": "Rabbi Moshe Soloveitchik, teku, limits of human intellect"
+  },
+  {
+   "at": 421,
+   "title": "Hakham Ovadia Yosef Admitting Ignorance",
+   "about": "Abir HaRo'im, saying I don't know, humility in Torah"
+  }
+ ],
+ "unsupported": [
+  "appointing",
+  "critique",
+  "assertion",
+  "brought",
+  "drawing",
+  "religious",
+  "importance",
+  "highlights",
+  "acknowledging",
+  "limits",
+  "essential",
+  "genuine",
+  "growth",
+  "recalls",
+  "correction",
+  "selofhad",
+  "perplexity",
+  "ignorance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines Moshe Rabbenu's recollection in Parashat Debarim of appointing judges and the rabbinic critique of his assertion that difficult matters should be brought to him. Drawing on teachings from the Rambam, Rabbi Aharon Lichtenstein, Rabbi Joseph B. Soloveitchik (the Rav), and Hakham Ovadia Yosef, he discusses the religious importance of intellectual humility. He highlights how acknowledging the limits of human understanding and being willing to say \"I do not know\" is essential for genuine growth.",
+ "subjects": [
+  "Parashat Debarim",
+  "Appointment of judges",
+  "Masekhet Sanhedrin",
+  "Daughters of Selofhad",
+  "Rabbi Aharon Lichtenstein",
+  "the Rambam (Maimonides)",
+  "Moreh Nebuchim",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Teku in the Gemara",
+  "Hakham Ovadia Yosef",
+  "Intellectual humility"
+ ],
+ "questions": [
+  "Why did the Hakhamim view Moshe Rabbenu's instructions to the judges as presumptuous?",
+  "How does Moshe's uncertainty regarding the daughters of Selofhad connect to his words to the judges?",
+  "What insight did Rabbi Aharon Lichtenstein share regarding the translation of the Rambam's Moreh Nebuchim?",
+  "Why does the Gemara leave unresolved legal questions with the declaration of teku?",
+  "How did Hakham Ovadia Yosef exemplify the rabbinic principle of teaching one's tongue to say \"I do not know\"?"
+ ],
+ "quality": "good",
+ "terms": "dont moshe rabbi certain answer bring guide ill perplexed remembers answers rabbis approach others ourselves thats fact father people speak understanding youll admit among circumstance didnt even judges life realizing salvechik should told book devarim forward halacha himself humble instead lichtenstein matter never person realization saw theres time tradition understand wont yosef abir able admitting always appointment assume assumed assuming baruch circumstances cited corrected corrective danger described different difficult early either ends essays every explanation expression eyes gemara great hachamovad hakadosh harambam haroim hear imagine judgment knew knowledge law legal limitations listen look make marching moreh moshes nebuchim onset parasha parashat place presumptuous published read response sefer shouldnt sometimes teku translation vis vulnerable weeks wrote yet aaron accepting act addresses advice adyai ago another anyone appropriate appropriately assist assumption aware backward based beat beginning better binotzil call called caught chacham chachamim cite come comfort comfortably coming conclude concluded conclusions confidence confident context conversation created daughters davchet dead decision derashot describing description desert detail determine develop discomfort discourse divine doesnt domain drum elay embeds encyclopedic english expand explanations fashion fathers favor fear feels final find first forth fracha framework genach getting god gods grandchildren grandfather greater grow hachamim handle harambams hard hit honor human humility impressed inherent initially intellect intervention israel jerk knowing kol laamisle land last lasts laws lemad lesson lessons lichmitzin lifetime live lives longer lshoncha making march masechet masoret matters means mechanism memory menachem midrash mindset mouth name nation need needs nice odd often oftentimes oli outsider overconfident overly part past path peculiar plot positive proficient profound properly punished purposeful questions rabbeinu rashi rather raz reach reason recently recollection referring reflects regards related reported republished requesting resolve result sanhedrin sat seeing settlement silovchad simple situation smaller soliloquy solutions somehow stand standstill statement still stories strange strangest structure stuck suggested suggests supposed take takribun talmud teach teaches tells terms third title took torah translations trap truth turn turns unbeknownst uncomfortably ushmaativ vision volume walked wasnt week whether word words write yisrael zichron",
+ "words": 1499,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
