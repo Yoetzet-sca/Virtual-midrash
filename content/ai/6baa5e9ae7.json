@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:i48ig4b3w",
+ "title": "שבת מלכתא · פרק ה-2",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Meaning of Dat",
+   "about": "concept of dat and other nations"
+  },
+  {
+   "at": 48,
+   "title": "Elohim Bashamayim U Ba'ares",
+   "about": "heaven and earth and Hashem's control"
+  },
+  {
+   "at": 140,
+   "title": "A Day of Rest",
+   "about": "resting to show dat and foregoing food work"
+  },
+  {
+   "at": 231,
+   "title": "Resting on Shabbat and Parnasah",
+   "about": "the tea drinker and hishtadlut for parnasah"
+  },
+  {
+   "at": 325,
+   "title": "Hashem's True Reality",
+   "about": "the physical world being batel to Hashem"
+  }
+ ],
+ "unsupported": [
+  "viewing",
+  "versus",
+  "knowing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the meaning of dat and the difference between viewing God as only in heaven versus knowing Hashem is in heaven and on earth. He discusses how resting on Shabbat shows that Hashem controls the physical world, food, and parnasah, and that nature is batel before Hashem's reality.",
+ "subjects": [
+  "Concept of dat",
+  "Difference between Yisrael and other nations",
+  "Elohim Bashamayim U Ba'ares",
+  "Resting on Shabbat",
+  "Hashem's control over nature",
+  "Parnasah and hishtadlut",
+  "Physical world being batel to Hashem"
+ ],
+ "questions": [
+  "What does the word dat mean?",
+  "What is the difference between saying God is only in heaven and saying Hashem is both in heaven and on earth?",
+  "Why is a day of rest considered the greatest showing of a dat?",
+  "How does resting on Shabbat relate to a person's parnasah and hishtadlut?",
+  "What does a person resting on Shabbat express about the physical world?"
+ ],
+ "quality": "good",
+ "terms": "world hashem theres hashems means reality shabbat thats doesnt food physical believe day dot exists religion rest therefore controls dat earth even field god hes nothing person presence resting true wants almost announcing concept control difference dont eat entire exist feel give heaven heavens life makes nations natural part perceive rabbi represents show spiritual truth understanding whatever word adat alikha allegiance answer anticipation arent ask assemble baaretz based bashamayim basis batal batele becomes believes believing besides bibles bshamayim build cant causes chair chayav class clear comes concepts course cup debt definition dream drinking dry elohim elokim else encompassing end existent face feels feet figment forego gods good goy greatest health hell help himself hishtadlut horaah hot however imagination important israel kasher keeps kol last laven live lose loud major makar matter meaning mitah mitziut money morning nature need negates order parnasah place places planting plowing power produce puff real realize regard require rests rules separate showing shuvatim sitting smoke speak specific statement talking tea thank today toili tomorrow understand vim water week welcome weve whats whole willing wonderful wont work worlds wrong year yisrael youll",
+ "words": 797,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

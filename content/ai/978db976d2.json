@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:2tw9qsipc",
+ "title": "שבת מלכתא · פרק ד 4",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Emuna and Bitahon on Shabbat",
+   "about": "creation, Emuna, Bitahon, fear, love"
+  },
+  {
+   "at": 47,
+   "title": "Closing Shop and Putting Work Aside",
+   "about": "work, business, plowing, sitting down"
+  },
+  {
+   "at": 94,
+   "title": "Hishtadlut and Parnasa from Hashem",
+   "about": "everything in Hashem's hands, hishtadlut, parnasa"
+  },
+  {
+   "at": 140,
+   "title": "Living in Olam Haba on Shabbat",
+   "about": "Olam Hazeh, Olam Haba, Ain Od Milbado, shutting down difficulties"
+  },
+  {
+   "at": 187,
+   "title": "Tasting the Seudat Mashiah and the Shekhina",
+   "about": "saddikim, Shekhina, Shor Habor, Livyatan, yayin meshumar"
+  },
+  {
+   "at": 236,
+   "title": "Nothing Lacking in the King's House",
+   "about": "Hashem's kindness, will, King's house"
+  }
+ ],
+ "unsupported": [
+  "reflects",
+  "parnasa",
+  "putting",
+  "aside"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses Shabbat as the real-time application of Emuna and Bitahon. He explains how closing one's business on Shabbat reflects the belief that Hashem controls parnasa and all outcomes. He also describes Shabbat as a taste of Olam Haba, where one enjoys Hashem's goodness and lacks nothing in the King's house.",
+ "subjects": [
+  "Emuna and Bitahon",
+  "Rest on Shabbat",
+  "Closing business on Shabbat",
+  "Hishtadlut and parnasa",
+  "Ain Od Milbado",
+  "Olam Hazeh and Olam Haba",
+  "Seudat Mashiah",
+  "Shor Habor and Livyatan",
+  "Yayin meshumar",
+  "The King's house"
+ ],
+ "questions": [
+  "How does Shabbat put Emuna and Bitahon into practice?",
+  "Why does a person stop work and close a business on Shabbat?",
+  "How is Shabbat compared to Olam Haba?",
+  "What is the significance of the food and wine eaten on Shabbat?",
+  "Why is there nothing lacking in the King's house on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "shabbat world hashems theres hashem person work nothing ulam emunah house kings malkitav real class doesnt dont goodness sitting thats time youre besides bitachon business close controls day donated done enjoying entire fills food haba implement kindness lacking lives maale mentioned reality regards rest theyre whether whole abilities able abor act aint always application available barach based beginning beliefs believe benefiting brings chesed clarity clear comes commander creation dayah depth difference difficulties earlier eat effort emet emotions ena enjoy even every exist fear feeling feels field filling good habaah habah hands happen hazay hazer hishtadlut knows lack leads leave left leita less level life literally live living livyatan lose love make makes mashiach means meshumar milbado moment monday morning muridah need never olam ourselves outside partner plow put resting saved seudat shekhinah shop shor shutting side sins sir sit spice taste technically though till transform truth turning tzaddikim veena void wait welcome whatever wine wisdom wonderful yayna ביד ברוך הוא הקדוש שהכל",
+ "words": 623,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

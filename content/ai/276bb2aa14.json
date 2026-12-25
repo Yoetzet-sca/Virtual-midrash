@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:wd96as5gb",
+ "title": "Did Yaakov ever find out that the brothers sold Yosef?",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Ramban: Yaakov Believed Yosef Was Kidnapped",
+   "about": "Ramban on Vayigash, fear of curses, wandering in the field"
+  },
+  {
+   "at": 54,
+   "title": "Proof From the Brothers' Story After Yaakov Dies",
+   "about": "Ramban proof, forgiveness, story made up by brothers"
+  },
+  {
+   "at": 103,
+   "title": "Rashi: Shimon and Levi Unified on Yosef",
+   "about": "Rashi on Vayehi, brothers unified, process of elimination"
+  },
+  {
+   "at": 149,
+   "title": "Yaakov Chastising Shimon and Levi on His Deathbed",
+   "about": "younger brothers, chastising sons, Rashi and Ramban"
+  }
+ ],
+ "unsupported": [
+  "discovered",
+  "believed",
+  "learned",
+  "truth",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi examines whether Yaakov Avinu ever discovered that the brothers sold Yosef. He discusses the view of the Ramban, who explains that Yaakov believed Yosef was kidnapped and never learned the truth. He also presents Rashi, who explains that Yaakov knew and chastised Shimon and Levi on his deathbed for their role.",
+ "subjects": [
+  "Perashat Vayigash",
+  "Perashat Vayehi",
+  "The Ramban",
+  "Rashi",
+  "Sale of Yosef",
+  "Yaakov Avinu",
+  "Shimon and Levi",
+  "Reuven and Yehuda"
+ ],
+ "questions": [
+  "Did Yaakov Avinu ever find out that his sons sold Yosef?",
+  "What did Yaakov believe happened to Yosef according to the Ramban?",
+  "Why did the brothers make up a story to Yosef after Yaakov died?",
+  "How does Rashi prove that Shimon and Levi were the brothers who wanted to kill Yosef?",
+  "Did Yaakov know about the sale of Yosef according to Rashi?"
+ ],
+ "quality": "good",
+ "terms": "yosef brothers yaakov sold avinu levi shimon tell brother didnt ramban rashi story theyre dad good knew never please therefore thought world according away chastising come comes criticized dies dont egypt elimination fabricate father forgive found kidnapped make nemo parasha process pshat save telling unified wants yourself alif amban avi back berachot brings came clear clearly coming commanded criticizing cursed deathbed dreamer end ever famous fascinating favor field find front grabbed hasab kill kiut logical morality must nature need older ones panashat parashat parashiyot pass passes phrase proof question rat reuven sadeh sale saying scared sell siva slave sons speak storyline thats themselves theres toeba tol told vayaheeh vayigash wandering wanted weeks whole wouldnt writes yaaqob yahid yehuda yigash yisachar younger zebulun",
+ "words": 561,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

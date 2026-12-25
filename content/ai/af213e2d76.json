@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:aftjj3xd8",
+ "title": "Daily Halacha Proper pauses in Shema",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pausing after Hayom in the First Paragraph",
+   "about": "Kiryat Shema, Shulhan Arukh, Orah Hayim, pausing after Hayom"
+  },
+  {
+   "at": 52,
+   "title": "Pausing after Hayom in Vehaya Im Shamoa",
+   "about": "Vehaya Im Shamoa, loving Hashem, proper pauses"
+  },
+  {
+   "at": 107,
+   "title": "Connecting Sisit and Hakanaf in Parashat Vayomer",
+   "about": "Parashat Vayomer, kissing the sisit, avoiding improper pauses"
+  },
+  {
+   "at": 175,
+   "title": "Kissing Sisit Quickly to Preserve Meaning",
+   "about": "sisit hakanaf, tekhelet, correct phrasing"
+  }
+ ],
+ "unsupported": [
+  "determine",
+  "paragraphs",
+  "discussed",
+  "orah",
+  "parashat",
+  "paragraph",
+  "connecting",
+  "preserve"
+ ],
+ "claims": [],
+ "summary": "This class discusses three instances in Kiryat Shema where a pause and proper emphasis determine the meaning of the words. It addresses proper pauses in the first two paragraphs as discussed in Shulhan Arukh, Orah Hayim. It also explains how kissing the sisit in Parashat Vayomer can cause an improper pause between words.",
+ "subjects": [
+  "Kiryat Shema",
+  "Shulhan Arukh",
+  "Orah Hayim Siman Samech Aleph",
+  "Pausing in tefillah",
+  "Hayom al lebabekha",
+  "Vehaya Im Shamoa",
+  "Parashat Vayomer",
+  "Kissing the sisit",
+  "Sisit and tekhelet"
+ ],
+ "questions": [
+  "Where should one pause when reciting the first paragraph of Kiryat Shema?",
+  "Why is a pause required after the word 'hayom' in Vehaya Im Shamoa?",
+  "How should one kiss the sisit in Parashat Vayomer without improperly pausing?",
+  "How can pausing in the wrong place change the meaning of the words in Kiryat Shema?"
+ ],
+ "quality": "good",
+ "terms": "sissit pause today corner hayom follows place kiss libabicha put word comma hakanaf read should anuchim dont even given god karma love strand supposed words youre allibabecha always big commanding emphasis examples explain found hearts ill imshamo leahava make meaning mistake mitzvot next perfectly phrase ruch shuhana sisit techele techelel thats torah tzitzit vaya vnatenu adivarim adonai akanfe aleh aleph alihim amarta amen angel apetil aruch asher asulahim automatic based bechol benecha bgdehim bina blue changes clear coming command commas concept corners dabera days different edvav elohim emphasizing evavchem evavshechem example follow forever fringes garments good haim hakanah halakhat haruch hashem hasher heart important instances isabecha kahadashim kiryat lastly leahaba lord making means menhag mesaveetchem mesevecha misrepresentation misvotai morning new number orach oshen parashah petio point problem pronounce ptil quickly reading real samech saying segue shema shohan shuhad siman sishik sisi soul spoke stop tefillah tehele tekhilet telling teshmeu three time together tomorrow totally ubechol ulovdo vayomer vhayu vital vkhol vnatinu without writes wrong yisrael yiyu yom",
+ "words": 643,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

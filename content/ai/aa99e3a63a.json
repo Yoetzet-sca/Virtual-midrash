@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:k6wfqjsfg",
+ "title": "Ner Hanukkah. Can husband cover his wife or vice vesa when not at home?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Zera and Ner Hanukkah",
+   "about": "Gemara Masekhet Shabbat, Rashi, lighting away from home"
+  },
+  {
+   "at": 46,
+   "title": "Wife Lighting at Her Parents' House",
+   "about": "husband away on business, wife staying with parents, being yoseh"
+  },
+  {
+   "at": 92,
+   "title": "Wife in Hospital and Husband at Parents",
+   "about": "hospital stay, Rabbi Eliashiv, Rabbi Steinman, ishto ke gufo"
+  }
+ ],
+ "unsupported": [
+  "another",
+  "masekhet",
+  "zera",
+  "cases",
+  "person",
+  "positions",
+  "place"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi discusses whether a husband or wife can cover one another when lighting ner Hanukkah while away from home. He examines a Gemara in Masekhet Shabbat about Rabbi Zera and discusses cases where one person stays by parents or is in the hospital. He reviews positions on whether one is yoseh when the lighting does not take place in their own house.",
+ "subjects": [
+  "Ner Hanukkah",
+  "Masekhet Shabbat",
+  "Rashi",
+  "Rabbi Eliashiv",
+  "Rabbi Steinman",
+  "Ishto ke gufo",
+  "Lighting away from home",
+  "Being yoseh through a husband or wife"
+ ],
+ "questions": [
+  "Does a man away on business in a hotel room have to light ner Hanukkah if his wife lights at home?",
+  "Can a husband be yoseh ner Hanukkah if his wife lights while staying by her parents?",
+  "Is a woman in the hospital yoseh if her husband lights at his parents' house?",
+  "What does the Gemara in Masekhet Shabbat say about Rabbi Zera lighting ner Hanukkah?"
+ ],
+ "quality": "good",
+ "terms": "home husband wife parents lighting house away rabbi children shes yoseh dont hanukkah light mahlukit care doesnt hes hospital rather yotzeh alone birth bound business case cover covered goes hotel kimara married nights orbach question rabizera rav room seems shlomo since sisters stay take versa vice wasnt woman worry absolutely action ago alaybe amina asked batar beracha bitai bottom called couple course covering denesibi eliashiv example explains famous follows gave gemara give given good great gufo halakha halakhon hashtag hayyaf help himself however husbands ill interesting ishto itita kamaliki kid knows learn leave line live man masaykh matter meaning morning motsi near newly part passed periodically probably rashi rule scared shabbat single small someones stays steinman taking thank therefore theres theyre torah try vadailosarikhna whos without years yosea yosei youd yourself zahmin zaira zaman zara",
+ "words": 676,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

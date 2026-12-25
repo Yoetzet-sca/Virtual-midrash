@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:21UtF9rSrpXDu7DQo7d7Yl",
+ "title": "Rabbi Moshe Tobal – Perasha Chayei Sara | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Negotiations in Perasha Hayei Sara",
+   "about": "Avraham, Eliezer, kedusha"
+  },
+  {
+   "at": 94,
+   "title": "Why Eliezer Prayed First",
+   "about": "Eliezer, Avraham, bitahon, hishtadlut"
+  },
+  {
+   "at": 239,
+   "title": "Thanking Hashem After Success",
+   "about": "hatzlaha, Vilna Gaon, Tehillim"
+  },
+  {
+   "at": 330,
+   "title": "Applying Lessons to One's Capabilities",
+   "about": "students, rabbis, nisiyonot"
+  },
+  {
+   "at": 377,
+   "title": "Praying Before Effort: Shelomo HaMelech and Kalev",
+   "about": "Shelomo HaMelech, Adoniyahu, Kalev, Hebron, Arizal"
+  }
+ ],
+ "unsupported": [
+  "importance",
+  "effort",
+  "immediately",
+  "hatzlaha",
+  "mentioning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses the negotiations of Avraham Avinu for the grave of Sara and Eliezer for Rivka in Perasha Hayei Sara. He explains why Eliezer prayed before his hishtadlut while Avraham Avinu praised Hashem after his negotiations. He also describes the importance of praying before any effort and thanking Hashem immediately for hatzlaha, mentioning Shelomo HaMelech, Kalev, the Vilna Gaon, and the Arizal.",
+ "subjects": [
+  "Perasha Hayei Sara",
+  "Avraham Avinu and Sarah's grave",
+  "Eliezer and Rivka",
+  "Hishtadlut and Bitahon",
+  "Vilna Gaon on Parashat Haazinu",
+  "Shelomo HaMelech and Adoniyahu",
+  "Kalev praying in Hebron",
+  "Saying Tehillim before hishtadlut"
+ ],
+ "questions": [
+  "Why did Eliezer pray before negotiating for Rivka while Avraham Avinu praised Hashem after negotiating for Sarah's grave?",
+  "What does the Vilna Gaon say about thinking success comes from oneself?",
+  "Why should a student not simply be a copycat of a rabbi?",
+  "Why did Kalev run to Hebron to pray during the mission of the Meraglim?"
+ ],
+ "quality": "good",
+ "terms": "hashem thats whole thank rabbi abraham first should able eliezer negotiating person pray used avinu away happened hes prayed made mashiach people students success take therefore yahu yitzchak came dont every everyone give hour ishtadlut level negotiate negotiations parashat sheva sign stake three yau adonai afterwards always another apply avraham benar bitachon bnai comes complete copycats emunah felt find gadol gave giving grave hamelech hashanah however idea israel kalev king klai kogiba kohen legal lessons make negotiation order point praise protect question ran rivka rosh save shouldnt situation start story talking tells theres trick wanted went whats work yisrael yourself abiezar accepting adam against almost announced appoint aram arizal ask atlacha atzlacha avil azinu back bat beginning benio biggest bithachon bring brother business caleb call capabilities cases challenges cheserah cleverness clown come companys conducted conducts course daughter david day didnt difference done door dream else end even eventually explains extract family feel flachan flakha focused focusing forth future gaon girl god goes gold grab grabbing greatest grueh hakor happening hasherli hatashmaya heads healing hebron hilton himself hishtadlut hospital huh hutatim ill information ishtadut isnt jump kala kedusha keep kiddushah kol law lead learned learning lining look machshava masha mehamaach meluchach merabah meragel mind mishtadlut miss mission moshe nabi narayim natan navi need negotiated nejtar new newark nisiyonot number obviously operate parasha pasuk peace pedek pedic pointing poison power praises prayer praying put quiet rabbeinu ram rambam rashid raymond required ride rotten ruin run sarah saw saying shall shalom shavad shilomo ship shonara shtah signs sitting siyat small son started status steak stories student supposed surgery teach teaches teaching telling thanks themselves thinking thinks time times together trih trouble tumat tzlachah tzli understand upon vilna visitors wake wasnt water weeks weve whatever wit without word worked works world yet yodah",
+ "words": 1411,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

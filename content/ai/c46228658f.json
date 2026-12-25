@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:5vdqmgrsq",
+ "title": "שבת מלכתא · פרק ג-2",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mora on Shabbat and Rabbi Pincus",
+   "about": "Mora on Shabbat, limits of reality, Rabbi Pincus"
+  },
+  {
+   "at": 46,
+   "title": "Creating Something from Nothing",
+   "about": "Koah hahidush, Kol Yakhol, endless power"
+  },
+  {
+   "at": 94,
+   "title": "The Example of the World in a Box",
+   "about": "Rules of nature, physics, creating a new reality"
+  },
+  {
+   "at": 186,
+   "title": "Shabbat and the Hidush of the World",
+   "about": "Shabbat, creation from zero, limitless power"
+  },
+  {
+   "at": 278,
+   "title": "Receiving the Shekhinah and Awesomeness",
+   "about": "Shekhinah, Kol Yakhol, mora and pahad"
+  }
+ ],
+ "unsupported": [
+  "demonstrates",
+  "recognizing",
+  "example"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the concept of fear and awe on Shabbat based on the teachings of Rabbi Pincus. He explains how Shabbat demonstrates that Hashem created the world from nothing and is not bound by the natural rules of physics. He describes how recognizing Hashem's endless ability when receiving the Shekhinah brings awe before the Creator.",
+ "subjects": [
+  "Mora on Shabbat",
+  "Rabbi Pincus",
+  "Koah hahidush",
+  "Creation from nothing",
+  "Rules of nature and physics",
+  "Hashem as Kol Yakhol",
+  "Receiving the Shekhinah",
+  "The seven days of creation"
+ ],
+ "questions": [
+  "What does fear mean in the context of Shabbat?",
+  "How does the power to create something from nothing show that Hashem has no limits?",
+  "Why cannot the world fit into a box under the rules of nature?",
+  "How does Shabbat show that Hashem is not bound by physical reality?",
+  "What feeling arises when welcoming the Shekhinah on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "world hashem fear nothing reality rules create power shabbat theres box created hashems make means new endless limit understand ability able beyond cant put speak thats abilities big change end exactly mechadesh person presence therefore against automatically awesomeness beginning bend bigger boundaries brings carry come comes concept creation day difficult doesnt fit koach kol limits lord man mora nature pieces possible powerful sets somebody trepidation type wants wishes work youre according along always anytime ask awed based bimekadesh bound bshem building built cannot chemistry chidush class completely continue continuing creator days dictates dream enough entire especially exist existing explain fact finite fold following gamut good great greatest hachidush hard himself however impossible itself kadash kahshedhano kamahu katav kawh limited made mal matter mekablim mentioned might moment morah morning must natural nimsa pachad penesh pentecost physical physically physics pincas pleases point possesses prayer rabbi rather realms receive sabbath serve seven sfer shabad shaking sheen shekhinah shem shkhina shows simple situation small smaller special steps stop stopped stops studying sum take task tell testament time today together topic tremendous true try twist understanding welcome weve whats whos wonderful wouldnt yachol yakol zero",
+ "words": 899,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

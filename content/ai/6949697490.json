@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:uxegjvf35",
+ "title": "שבת מלכתא · פרק ד",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Malkhut Referred to as Emunah",
+   "about": "Perek Dalet, Sifre Kadmonim, Malkhut, eyes of Emunah"
+  },
+  {
+   "at": 106,
+   "title": "Emunah as a Lens Without Emotion",
+   "about": "Ahava, Yira, seeing reality, mashal of seeing a car"
+  },
+  {
+   "at": 158,
+   "title": "The Engine of Middot",
+   "about": "makor of feelings, loving Hashem, fearing Hashem, Shabbat"
+  }
+ ],
+ "unsupported": [
+  "shimshon",
+  "sees",
+  "acts",
+  "idea"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi begins Perek Dalet of the sefer by Rabbi Shimshon Pincus, discussing why the Sifre Kadmonim refer to Malkhut as Emunah. He explains that Emunah is not an emotion like Ahava or Yira, but a lens through which one sees Hashem and His creations in the world. He describes how Emunah acts as the engine and source for loving and fearing Hashem, connecting this idea to Shabbat.",
+ "subjects": [
+  "Perek Dalet",
+  "Rabbi Shimshon Pincus",
+  "Sifre Kadmonim",
+  "Malkhut and Emunah",
+  "Ahava and Yira",
+  "Mashal of seeing a car",
+  "Emunah as the engine of all middot",
+  "Shabbat as the source of Emunah"
+ ],
+ "questions": [
+  "Why do the Sifre Kadmonim refer to Malkhut as Emunah?",
+  "How does Emunah differ from emotions such as Ahava and Yira?",
+  "What mashal explains how seeing reality does not add anything to the object itself?",
+  "In what way is Emunah the engine for loving and fearing Hashem?"
+ ],
+ "quality": "good",
+ "terms": "emunah world able hashem malchut shabbat car hes rabbi concept itself nothing seeing brings dont explains eyes feeling malkithah middot person reality revelation youre actual class course creator emotion feelings find lens referred rest source thats theres today view weve adding ahava allows amen associated automatically back base begin begins berachot blind build cause chapter chokhmah close connects continues created creations dalet darkness day discussing doesnt donated earlier engine essentially explain fear fears feel felt good hashems heard however imunah kadmonim kavod learning lenses life lights living look looks love loved loves lunes maala makes makor mashal mentioned midah morning natural noticing observe open perek pinkas pshim reached refer seen serve shamayim shem sifarim sifrea someone speak special starting study thank therefore time unable understand understanding welcome wisdom without wonderful yet yira",
+ "words": 603,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

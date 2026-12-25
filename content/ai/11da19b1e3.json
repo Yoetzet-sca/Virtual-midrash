@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:vnewyqnbg",
+ "title": "פרשת ויחי",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yaakov Abinu Blesses Zebulun",
+   "about": "Perashat Vayehi, Zebulun, Yisakhar, support for Torah"
+  },
+  {
+   "at": 95,
+   "title": "Rabbi Akiba and Turnus Rufus",
+   "about": "Gemara, poor people, opportunity, zekhut"
+  },
+  {
+   "at": 141,
+   "title": "The Outlook of Zebulun",
+   "about": "Yisakhar, Zebulun, supporting a brother, zekhut"
+  },
+  {
+   "at": 187,
+   "title": "Rabbi Moshe Wolfson and Time",
+   "about": "Rav Schachter, Rabbi Moshe Wolfson, Shalom Bayit case"
+  },
+  {
+   "at": 280,
+   "title": "Rav Pam and the Clock of the Sibbur",
+   "about": "Rav Pam, five days to live, Shuvu, five years"
+  },
+  {
+   "at": 419,
+   "title": "Viewing Hesed as an Opportunity",
+   "about": "sedaka, hesed, Berakha, poor people supporting the wealthy"
+  }
+ ],
+ "unsupported": [
+  "relates",
+  "turnus",
+  "accounts",
+  "rather",
+  "exhaustion"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the berakha Yaakov Abinu gives to Zebulun in Perashat Vayehi and the concept of who supports whom between Yisakhar and Zebulun. He relates Rabbi Akiba's answer to Turnus Rufus regarding giving money to the poor, along with accounts about Rabbi Moshe Wolfson and Rav Pam about living on the clock of the sibbur. He explains that looking at Sedaka and Hesed as opportunities brings Berakha to a person rather than exhaustion.",
+ "subjects": [
+  "Perashat Vayehi",
+  "Yaakov Abinu",
+  "Yisakhar and Zebulun",
+  "Rabbi Akiba and Turnus Rufus",
+  "Sedaka and Hesed",
+  "Rabbi Moshe Wolfson",
+  "Rav Pam",
+  "Shuvu"
+ ],
+ "questions": [
+  "Why did Yaakov Abinu give Zebulun a berakha for success at sea?",
+  "How did Rabbi Akiba answer Turnus Rufus about giving money to a poor person?",
+  "How was Zebulun able to support Yisakhar for decades without feeling done with it?",
+  "What lesson did Rabbi Moshe Wolfson learn from Rav Pam about living on the clock of the sibbur?",
+  "Why does the Gemara say the poor person gives more to the wealthy person than the wealthy person gives to the poor person?"
+ ],
+ "quality": "good",
+ "terms": "hashem time told person rabbi opportunity people give five money course days dont poor support youre another end life live man next years doors gives help need never theres went wolfson zebulun able answer balloon burnt case clock come feel gemara giving involved lord night open shalom supported supporting supposed thats wealthy anyone away back bayit bring brother calculation called came chesed children comes coming day didnt doctor doesnt door even guard hard home learned leave left lived living look mezakeh opportunities order organization phone point question rebbe started takes thank torah view wants whatever whos wife yisachat zichut aback abino agreement akiva amount aneem anymore arashal around ask asked avinu based become believe beracha berakhah better blases blesses blessings bolun boys braga bringing brooklyn business busy calculations call calls calmed change chut concept continued customer deal denise deserve detriment different difficult done dragging enough evening everybody everyone expenses family famous felt focus forth front gave gemarao gift goes good guess hashiva head heard hell helping hes holding hospital house however huck hurting ill issachal ive jacob judges known knows lachof learn long longer looked machzik made means mitzrayim mitzvot morning moshe myself named nearing nice nights official ones opened opposed original ourselves outlook palm palms parashakles parashat passes philosopher prepare pretty problem public put puts rabbis raffle raph rav ravpam ready recuse rolex rosh rufus rupam saddiqa sale saw schools sea second sedaka sent shabbat shachter shoulders shubu sick sickly sickness side sight situation someone sometimes speak story successful sure take talbam tam taught tell tells ten therefore theyre thinking thorn thought thoughts thursday true turmus type tzedakah tzibur upam used vadas views vino walk wanted weeks weight welcome whats wolf wonderful worst worth worthy yaakov yalcoba yamim year yeshivas yet yisachar yisakhar yishkon yisrael youve zeggit zekhut zevulun zevurun zikhot zipuun zochet zochir zohar",
+ "words": 1457,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

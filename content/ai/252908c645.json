@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:zm8grexav",
+ "title": "Getting an Aliya for someone who is not fasting",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Torah Reading and Aliyot on Fast Days",
+   "about": "Vayhal Moshe, the six fast days, and Aliyah when not fasting"
+  },
+  {
+   "at": 51,
+   "title": "A Kohen Not Fasting and the Magen Abraham",
+   "about": "Kohen leaving, Monday and Thursday readings, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 98,
+   "title": "Shaharit and Minha Differences",
+   "about": "Minha reading, Kohen or Levi turning down an Aliyah"
+  }
+ ],
+ "unsupported": [
+  "bringing",
+  "situation",
+  "changes",
+  "aliyot",
+  "differences"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains whether someone who is not fasting can read the Torah or get an Aliyah on a fast day. He discusses what a Kohen or a Levi does if offered an Aliyah during Shaharit or Minha, bringing views from the Shulhan Arukh and Magen Abraham. He also considers how the situation changes when a fast day is on a Monday or Thursday.",
+ "subjects": [
+  "Kiryat HaTorah on fast days",
+  "Reading Vayhal Moshe",
+  "Aliyah when not fasting",
+  "Shulhan Arukh",
+  "A Kohen who is not fasting",
+  "Magen Abraham",
+  "Hakham Ovadia Yosef",
+  "Reading on Monday or Thursday",
+  "Minha on a fast day"
+ ],
+ "questions": [
+  "Can someone who is not fasting get an Aliyah on a fast day?",
+  "What should a Kohen do if he is not fasting and is the only Kohen present?",
+  "How does the Magen Abraham view a fast day on Monday or Thursday?",
+  "Does the view of the Magen Abraham apply to Minha?"
+ ],
+ "quality": "good",
+ "terms": "kohen first thursday torah day fasting halakha monday opinion aliyah comes course days hatorah hes kiryat minha morning read should someone anyway asa cannot kiriya kiryata levi shuhana sunday taanit therefore walk year yisrael abraham according afternoon amitaneen applies argue bat bav betaknesed big btamuz btebet chidusha come dissenting eno ester follows gdayah good hamobadiah happening however huray instead khidush kippur kohenu liklo luh magin maginah maran mitaneh moshe offer others person portion present quote rabbe rahim reading relevant ruchi ruh rule sala shaharit shavah shohana since six solely som special taani tatora teve thats theres tisha turn usually vaychal veumed vim whats without writes yetzea yom yosef",
+ "words": 422,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

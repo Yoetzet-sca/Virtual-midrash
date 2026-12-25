@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:4cfhn99hr",
+ "title": "שבת מלכתא · פרק ג-1",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Yirat Shamayim on Shabbat and Halakhic Applications",
+   "about": "Yerushalmi on Am HaAres, Sefer Yereim, and Retseh in Birkat HaMazon"
+  },
+  {
+   "at": 95,
+   "title": "Understanding Shabbat and Hashem as Kol Yahol",
+   "about": "Creation from nothing, foundation of Emuna, and physical boundaries"
+  },
+  {
+   "at": 337,
+   "title": "Miracles Breaking the Boundaries of Nature",
+   "about": "Examples from Yehoshua, the Bet HaMikdash, and the Aron Kodesh"
+  }
+ ],
+ "unsupported": [
+  "heaven",
+  "referencing",
+  "sefer",
+  "someone",
+  "halakhic",
+  "applications"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains the concept of fear of Heaven on Shabbat, referencing a Gemara in the Yerushalmi and the Sefer Yereim. He discusses why someone who cannot remember whether he said Retseh in Birkat HaMazon does not repeat it according to Hakham Ovadia Yosef. Rabbi Mizrachi also explores the meaning of Hashem being Kol Yahol and how miracles break the physical boundaries of nature.",
+ "subjects": [
+  "Shabbat",
+  "Yirat Shamayim",
+  "Talmud Yerushalmi",
+  "Sefer Yereim",
+  "Hakham Ovadia Yosef",
+  "Birkat HaMazon",
+  "Retseh",
+  "Emuna",
+  "Kol Yahol",
+  "Yehoshua",
+  "Aron Kodesh",
+  "Bet HaMikdash"
+ ],
+ "questions": [
+  "Why is an Am HaAres trusted on Shabbat regarding ma'aser?",
+  "What should a person do if he cannot remember whether he said Retseh in Birkat HaMazon on Shabbat?",
+  "Why is there a unique concept of Yirat Shamayim on Shabbat?",
+  "How do the physical boundaries of the world affect our understanding of Hashem being Kol Yahol?",
+  "What miracles in Yehoshua and the Bet HaMikdash show that physical space can change?"
+ ],
+ "quality": "good",
+ "terms": "shabbat world concept hashem boundaries cannot table today tomorrow kol nature stretch theres fear feet speak understand aaron ability box change example item physical tent whats yachol yirat able away bordered boundaried cant concepts emunah every fit four make means pushes shemaim thats three absolute back based become beyad break called chidush clear configuration even foot hes however inyan itself kodesh live miracles mitzvah nothing people remember rules seem show since space special take though together torah trusted understanding wants whole word wouldnt yereim actual allow allowed already amhaaditz ani associate assume assumed automatically barakat baruch beamet berkat bet beyond bigger blinds bnai bordering borders bound bow brought bshabbat built case cease certain chashud class clay comes commanded complete continue contradiction correctly couple course create created creation day definitions discuss doesnt dont elu emma essence everybody exist explains film find forgot former foundation gemara give goes good greatness hakadosh hakodesh halakha hamavadjah hamazon hamikdash hand hayotser hope imyan isnt kad kechomber knows last lie limitations lines living lord lshaker maased mahout math mazon mikdash minds miracle mitzvot morning necessarily new numbers olam oneness opinion order others outside passage person place pleases poles possible probably properly pull put question rabbi rather refueling repeat retzeh room separate setup shamaim sheet shekot shem shows simcha simple situation sky smaller specific stand step stood stuck sure takes teach tells therefore thought time tirau tomorrows truths unique used vahachalicenu vvin welcome went weve whatever within wonderful wrong yachov year yechol yehoshua yerushalmi yet yireim yisrael zevr",
+ "words": 1183,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

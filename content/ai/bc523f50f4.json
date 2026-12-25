@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2filgdhtsIZYQ3AItXaG0D",
+ "title": "Rabbi Ike Hanon | Vayetze: Ramban on the Well | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yaakov Avinu at the Well",
+   "about": "stone on the well, three flocks of sheep, shepherds of Haran"
+  },
+  {
+   "at": 139,
+   "title": "Ramban on Yaakov's Supernatural Strength",
+   "about": "Rashi, bottle stopper, Ramban, kovei Hashem yahalifu koah"
+  },
+  {
+   "at": 326,
+   "title": "Ish Tam Yosheb Ohalim",
+   "about": "Beer Sheba to Haran, strength from Yirat Shamayim, Torah study"
+  },
+  {
+   "at": 373,
+   "title": "The Bet HaMikdash and Shalosh Regalim",
+   "about": "metaphor of the well, three flocks, Ruah HaKodesh, Ma'aseh Abot Siman LaBanim"
+  }
+ ],
+ "unsupported": [
+  "citing",
+  "despite",
+  "long",
+  "journey",
+  "foreshadow",
+  "ohalim"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the pesukim where Yaakov Avinu removes the heavy stone from the well to water the sheep of Lavan. Citing Rashi and the Ramban, he explains how Yaakov was granted supernatural strength despite his long journey from Beer Sheba. He also presents the Ramban's explanation that the well and the three flocks foreshadow the Bet HaMikdash and the Shalosh Regalim.",
+ "subjects": [
+  "Yaakov Avinu at the well",
+  "The stone on the well",
+  "the Ramban",
+  "Rashi",
+  "Supernatural strength of sadiqim",
+  "Ish Tam Yosheb Ohalim",
+  "Bet HaMikdash",
+  "Shalosh Regalim",
+  "Ma'aseh Abot Siman LaBanim"
+ ],
+ "questions": [
+  "Why does the Torah describe the procedure at the well in such detail?",
+  "How was Yaakov Avinu able to remove the heavy stone by himself?",
+  "What does Rashi mean by comparing the removal of the stone to opening a bottle?",
+  "How does the Ramban explain the three flocks as a symbol of the Bet HaMikdash?",
+  "What do the well and water represent in the Ramban's explanation?"
+ ],
+ "quality": "good",
+ "terms": "yaakov three torah flocks thats hashem people stone explains ramban remove sheep strength tell yerushalayim able beer bet dont easily great hamikdash metaphor nothing water arrives avot beautiful big children cover everybody flock gather goes inspiration jewish lavan regalim roll shalosh shepherds sitting specifically story supernatural talking thank times waiting always ask avinu back basadeh bed bottle contract corresponds couldnt didnt else enough fell field five future gives guys hakodesh handedly hes holiday introduction meaning midrash place probably procedure removed ruach saying scene sent should show single somebody still strong theres time vayagil went whats whole working year youre adarim add adds afterwards alea alim amban ambon amen amount archa aregel around arrived avina avino baby baruch believe beside blessed btamikdash calls cap careful come comment commentaries continues daughters day destined difficult divine double drink earth even experienced explained explanation fact famously fast food foretelling foretold forth gale gave gets giborim give good granted group guards guess hamim haolam happened happening haran hason heaven help hey himself hint holidays horah hundreds ideally inspired investment ishtam isnt jacob jar kassin korach koveh kovei language laying learn learning leave length lengthily lesson lessons levanim machola maseh massive math men miguel miracle mitzion morning motivated muscle nation necessarily need next nobody oalim opposed orchestrate otherwise pasluk pedagogic per person pesukim picked pickle pishat point prashtut psukim push put rabbi rashi rashid remez removes removing renewed reward rock rolled rovesim russia sadiqim secret security several shammai sheva siman simply slacking soah specify spoke spring stopper stopping store struggle sure symbol symbolize symbolizes symbolizing tacharan taking talks telling ten terashi therefore thought thus tired told top traveled tremendous try trying tset tzaddik tzukim udvarashem unbelievable uncle uncover unscrew use vishku visit vnesfusha watered watering weightlifter werent words work yachalifokoch yachalifu yagel yal yerat yosef yoshevo",
+ "words": 1403,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

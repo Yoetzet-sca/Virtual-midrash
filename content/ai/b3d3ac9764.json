@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0AxlKQs5eezJJdduwoOOJH",
+ "title": "Daily Mishna #92: Peah 5:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Exemption of Gifts for the Poor and Exchanges",
+   "about": "Leket, Shikha, Peah, exemption from terumot and ma'asrot, and exchanging with a farmer"
+  },
+  {
+   "at": 103,
+   "title": "Sharecroppers Exchanging Ma'aser Ani",
+   "about": "two sharecroppers partnering in a field and giving Ma'aser Ani to one another"
+  },
+  {
+   "at": 150,
+   "title": "Worker Hired for a Share of the Crop",
+   "about": "prohibition against taking Leket, Shikha, Peah, and Ma'aser Ani as a part owner"
+  },
+  {
+   "at": 196,
+   "title": "Rabbi Yehuda on Ownership at Harvest",
+   "about": "receiving a percentage of standing grain versus crops after harvest"
+  },
+  {
+   "at": 297,
+   "title": "The Timing of Obligation for Ma'aser Ani",
+   "about": "why Ma'aser Ani differs from Leket and Shikha based on the time obligation begins"
+  }
+ ],
+ "unsupported": [
+  "worker",
+  "timing"
+ ],
+ "claims": [],
+ "summary": "This class explains Mishna Peah 5:5, which addresses the exemption of Leket, Shikha, and Peah from terumot and ma'asrot, including what happens when a farmer exchanges produce with a poor person. It discusses sharecroppers who partner in a field and whether they may give gifts for the poor to each other. The class also examines the opinion of Rabbi Yehuda regarding a worker hired for a share of the crop and when he may collect gifts for the poor.",
+ "subjects": [
+  "Mishna Peah 5:5",
+  "Leket, Shikha, and Peah",
+  "Terumot and Ma'asrot",
+  "Exchanging produce with an ani",
+  "Sharecroppers and gifts for the poor",
+  "Ma'aser Ani",
+  "Rabbi Yehuda"
+ ],
+ "questions": [
+  "Does produce collected as Leket require terumot and ma'asrot if a farmer exchanges another bundle for it?",
+  "Can two sharecroppers partner in a field and exchange Ma'aser Ani with each other?",
+  "Under what terms of payment is a worker allowed to take Leket, Shikha, and Peah according to Rabbi Yehuda?",
+  "Why does Ma'aser Ani have a different timing of obligation than Leket, Shikha, and Peah?"
+ ],
+ "quality": "good",
+ "terms": "ani harvest hes field leket person take owner poor time give allowed farmer peah theyre situation therefore ill mishnah shecha third collected exchange maasir possession share already case crops cut doesnt farm giving happens hired keep ownership people portion sharecropper standing taking technically yehuda abi cant charge chelko chiyuv considered continues crop deal different exempt fair goes hands himself kicks maased maasr made money noten obligated obligation owe paid part pea percentage point problem property shicha stocks telling themselves told umaaser upea whats whole work actual afterwards ali amad aniim anim answer area asur based become becomes beleket beshelo bundle car chiyub collects comes context control custom dont earlier eleket emata even exchanges fact finished forbidden front gifts given gmad good grain grains grew ground half hamasrat handing held hem hey idea kibbel kuhanim labor land later lech lemachetza levim lishlish local maasen maaser maasid maasrot make making man masifat matanot mehetza melacha mimeu ones order original owns panzant partner partners patul patur per perg plant post proceeds processed produce proper qualified rabia receive receiving rented rest shabbat shalom sheeim sheikha shekhan shekhar shlish since somebody split stalks still takes talk tells terumot thats though tiramot tirumata together umasrot urabiyah wants wasnt whatever whenever whos worked youre",
+ "words": 1098,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

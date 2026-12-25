@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:h7223icx2",
+ "title": "VID-20261129-WA0003",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Hanukkah",
+   "about": "Hanukkah and the ner"
+  },
+  {
+   "at": 48,
+   "title": "Eight Days of Hanukkah",
+   "about": "Hakhamim instituting eight days"
+  },
+  {
+   "at": 95,
+   "title": "Berit Mila and Abraham Abinu",
+   "about": "Berit Mila on the eighth day"
+  },
+  {
+   "at": 141,
+   "title": "Halakhot of Hanukkah and the Mikdash",
+   "about": "Halakhot of Hanukkah and Bet HaMikdash"
+  }
+ ],
+ "unsupported": [
+  "holiday",
+  "hanukkah",
+  "established",
+  "eight",
+  "days",
+  "celebration",
+  "touches",
+  "upon",
+  "berit",
+  "mila",
+  "eighth",
+  "abinu",
+  "halakhot",
+  "mikdash"
+ ],
+ "claims": [],
+ "summary": "This class discusses the holiday of Hanukkah and the reasons the Hakhamim established eight days of celebration. It also touches upon the ner, Berit Mila on the eighth day, and Abraham Abinu.",
+ "subjects": [
+  "Hanukkah",
+  "Halakhot of Hanukkah",
+  "Hakhamim",
+  "Eight days of Hanukkah",
+  "Ner",
+  "Berit Mila",
+  "Abraham Abinu",
+  "Bet HaMikdash"
+ ],
+ "questions": [
+  "Why did the Hakhamim establish eight days for Hanukkah?",
+  "How is Berit Mila connected to the discussion of eight days?",
+  "What role does Abraham Abinu play in the discussion?",
+  "What is discussed regarding the Halakhot of Hanukkah?"
+ ],
+ "quality": "poor",
+ "terms": "",
+ "words": 302,
+ "language": "ar",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:byzgykd4y",
+ "title": "Birkat Kohanim on a fast day",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why Birkat Kohanim is Not Said at Minha",
+   "about": "Aboda in the Bet HaMikdash, drinking wine, Shaharit, and Minha on a regular day"
+  },
+  {
+   "at": 57,
+   "title": "Fast Days and Yom Kippur",
+   "about": "Gemara Ta'anit, Yom Kippur, Ne'ila, and avoiding confusion with weekday Minha"
+  },
+  {
+   "at": 108,
+   "title": "Praying at the End of the Day",
+   "about": "Shulhan Arukh Siman 129, prayer at the end of the day, and siman nikar"
+  },
+  {
+   "at": 156,
+   "title": "The Ben Ish Hai on Sunset and Minha Gedola",
+   "about": "Ben Ish Hai, 30 minutes before sunset, Asara BeTebet, and Minha Gedola"
+  }
+ ],
+ "unsupported": [
+  "contrasts",
+  "close"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi discusses the halakha of Birkat Kohanim during Minha on a fast day such as Asara BeTebet. He explains why Birkat Kohanim is not said at Minha on a regular day and contrasts that with Yom Kippur and fast days based on the Gemara and Shulhan Arukh. He also explains the ruling of the Ben Ish Hai about saying Birkat Kohanim close to sunset and whether a Kohen who is not fasting may say it.",
+ "subjects": [
+  "Birkat Kohanim",
+  "Minha on a fast day",
+  "Asara BeTebet",
+  "Gemara Ta'anit",
+  "Shulhan Arukh",
+  "The Ben Ish Hai",
+  "Ne'ila on Yom Kippur",
+  "Aboda in the Bet HaMikdash",
+  "Wine before prayer"
+ ],
+ "questions": [
+  "Why is Birkat Kohanim not said during Minha on a regular weekday?",
+  "Why is Birkat Kohanim said during Ne'ila on Yom Kippur but not during Minha?",
+  "When during Minha on a fast day can Birkat Kohanim be said according to the Ben Ish Hai?",
+  "May a Kohen who is not fasting say Birkat Kohanim on a fast day?"
+ ],
+ "quality": "good",
+ "terms": "day birkat minha quranim drink end first pray therefore shaharit barakat cannot halakha confused fasting kippur qaanim quanim regular youre allowed dont fast gimara halakhah kohen kua middle nim people qawani question sunset thats weekday within yom abu asara beit days dha different drunk even follows gidola hamikdash may minhas minutes nailah praying quranin seems should sunday theres alcoholic arises assume barakatko begins benish berkat betebet beverages birqat btevet chav clearly coffee come comes cut definitely didnt differently earlier eat finish fit following gatko gemara getting habitual half heart helps hes high home hope hour however illustrated iman important intoxicated kof kohanim look lunch make masekha might min minhah minhan mistake naila nervous nikah norm normally olden original practical prayed prayer probably qanim rabiit reasons risk rites ruch rules schedule shohanaruchs shuhana siman since sometimes status substance surely taanit tet theyre though usually wait week wine writes youll",
+ "words": 890,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

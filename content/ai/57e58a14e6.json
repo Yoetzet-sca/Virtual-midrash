@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6wafq3Pi0612NYATIfrIwB",
+ "title": "Rabbi Ike Hanon | Pesahim 63b (continued) | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hametz during slaughtering",
+   "about": "Rabbi Yohanan Reb Shimon ben Lakish Azara Beit HaMikdash"
+  },
+  {
+   "at": 52,
+   "title": "Interpreting the word al",
+   "about": "al besamukh Korban Pesach warning"
+  },
+  {
+   "at": 156,
+   "title": "Kiddushah of Korban Todah loaves",
+   "about": "forty loaves Yerushalayim Beit HaMikdash walls"
+  },
+  {
+   "at": 524,
+   "title": "The question of hatra'at safek",
+   "about": "warning malkut doubt Beit HaMikdash"
+  },
+  {
+   "at": 669,
+   "title": "An oath to eat a loaf",
+   "about": "shabu'ah lav she'en bo ma'aseh malkut"
+  },
+  {
+   "at": 812,
+   "title": "Why both teachings are needed",
+   "about": "al-samukh Todah hametz Gemara conclusion"
+  }
+ ],
+ "unsupported": [
+  "seen",
+  "shows",
+  "indeed",
+  "places",
+  "oath",
+  "teachings"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the machloket between Rabbi Yohanan and Reb Shimon ben Lakish about slaughtering the Korban Pesach while having hametz. He examines whether their argument is about whether al means besamukh as seen with the Korban Todah breads or about hatra'at safek. He then shows why the Gemara explains that their argument is indeed about al besamukh and needs to be taught in both places.",
+ "subjects": [
+  "Korban Pesach and hametz",
+  "Rabbi Yohanan and Reb Shimon ben Lakish",
+  "Meaning of the word al",
+  "Al besamukh",
+  "Korban Todah and forty loaves",
+  "Kiddushah of Todah loaves",
+  "Hatra'at safek",
+  "Warning and malkut",
+  "Swearing to eat bread",
+  "Lav she'en bo ma'aseh"
+ ],
+ "questions": [
+  "Does the word al mean right next to or besamukh?",
+  "When do the forty loaves of a Korban Todah receive kiddushah?",
+  "Can someone receive malkut if the warning was a hatra'at safek?",
+  "Why does someone who breaks an oath to eat a loaf of bread avoid malkut?",
+  "Why does the Gemara need the argument between Rabbi Yohanan and Reb Shimon ben Lakish in both places?"
+ ],
+ "quality": "good",
+ "terms": "thats korban eat dont hametz bring loaves yohanan doesnt kiddushah give lakish next time todah anywhere didnt meaning need rabbi yerushalayim bread case machloket pesach still word beit hamikdash malkut youre outside thought wall arguing bet cant city guy needed prohibition saying take theres yochanan different even explain gemara hatraah hes means question safek samuch sanctity should theyre toada walls whole able argue ben besamukh bsamuch come correctable every gives hatrat located mentioned might people person reason reb reish toadah warning whether world already breads day first gmanah good hamittash hat hatara hatraat interprets korvan lachmet maaseh order outer pasuk possession problem requires sanctified second slaughtered sure takes tell wherever action affect argued ase azara bainan based beal besamuch bom byohanan cannot comparison con considered designated doubt effective ela everybody exactly example explanation goes hakish halacha hatraa hey home house labbaina lash lav lavsheh limit line long look mahluk makhluket makut mention mikdash nesh nothing offering old party pidyon point pro rat rather rebbe round safeq safet savar shimon slaughters supposed swear taken though toda today torah tzatek vow warned within year accompanied according acquire agree albisamu always amar amre answer answered anyway applies araitah arent argument ask atratzafeq atsafik aval avoid back becomes beka beohanan besamuk beth better bin bisamuah bisamuch bisamuha bisamukh biyohana biyohanah bother bothered breaking bribishmom brings broke buddy buy care chutzah comes company core couldnt courtyard crazy dad days deatya define definition deish deoraitah describes disagree eating either else end ends enish enolokya entire eshla eslakis everywhere explaining fact family feed fine flag following forward found friend friends game gets giving gmarah great gzera habits haki hakishah halechen hamefalige hamesh hamez hamiktas hamitash hanes happen hataraat haterats hatir hatrah hayav hidden hodah holy homa honest idea ilema initial inside issue itll kaddash kamifalige karzo khametz khidush kick kiddusha kish knew kolhecha kurban lachma lahmet lakishamad lashed last lehmet lifnil loaf logic logically lokeh lokinah loolam love luggage machlok mahatra mahloket make makhluk makhlukah making malkuth mamein mar matzot meat mefalge michael minute miracle model moment monetary must nabi name nash nebuchadnezzar negative neshachish neshakish never nishrakish offer official opposed oraita owner pagai page part passed passport please possibilities pretty pristum procedurally prohibited pseudo publicize pulled punish punishable questions quote raah ramification ramifications rav read real reasons rebishimun receive red redeem redeemed regarding remember remotely remove removed repeat reverse revolt ribi rish rishnakis sammuch samukh send shakish shalom shavah shavuah shech sheen sheochal shlamim shmahatra shocheh shokhet short since size sleekha somebody somewhere sorry spread statement status stop strict super surah surdo swears talking taught thank theory therefore three times trying tsa twice type types tzafek tzafeq understand unsanctified upon uses utsricha value variable vcholav velahma vessel vessels veta violating vsamuch wada warn whatever whats whenever work yesterday yibbana yiddushalayim yochanans yom youd yourself yubishu zainan",
+ "words": 2964,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

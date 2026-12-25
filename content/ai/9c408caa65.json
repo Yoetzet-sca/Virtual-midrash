@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:cy24aiapx",
+ "title": "שבת מלכתא · פרק ג-4",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shabbat and Yira'at Shamayim",
+   "about": "Yira'at Shamayim, awesomeness of Hashem, misvot, averot, calculation"
+  },
+  {
+   "at": 50,
+   "title": "The Promise to Avraham Avinu",
+   "about": "Avraham Avinu, 400 years in Mitzrayim, judging the oppressors"
+  },
+  {
+   "at": 142,
+   "title": "Mashal of the Enslaved Son",
+   "about": "Father demanding payment for labor, erasing the blemish, honor"
+  },
+  {
+   "at": 283,
+   "title": "Uprooting the Slavery of Mitzrayim",
+   "about": "Egyptian law about kings, payment to Bnei Yisrael, justice"
+  },
+  {
+   "at": 329,
+   "title": "Why Revenge Feels Sweet",
+   "about": "Reuven and Shimon, saving honor, erasing the pegam"
+  },
+  {
+   "at": 433,
+   "title": "The Command Not to Take Revenge",
+   "about": "Torah command, gizra from Hashem, protecting oneself"
+  }
+ ],
+ "unsupported": [
+  "period",
+  "command"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses why Hashem promised Avraham Avinu that He would judge Egypt after the period of slavery. He explains a mashal of payment erasing the blemish of being a slave, showing how judgment uproots past embarrassment. He also explores why people feel that revenge is sweet and explains the command not to take revenge.",
+ "subjects": [
+  "Yira'at Shamayim",
+  "Avraham Avinu",
+  "Slavery in Mitzrayim",
+  "Mashal of the enslaved son",
+  "Pegam and honor",
+  "Judgment of Egypt",
+  "Sweetness of revenge",
+  "Not taking revenge",
+  "Gezera from Hashem"
+ ],
+ "questions": [
+  "Why did Hashem promise Avraham Avinu that He would judge the Egyptians instead of only freeing the Jewish people?",
+  "How does payment for labor remove the blemish of having been a slave?",
+  "Why do people feel that revenge is sweet?",
+  "Why does the Torah command someone not to take revenge for past wrongs?"
+ ],
+ "quality": "good",
+ "terms": "hashem revenge person people son thats whats back enslaved happened honor rabbi slave blemish dont take whatever day inyan never pay yesterday abraham afflict calculation explains good guy man shabbat slaves theyre today youre avinu brings called came children concept erases even father floors happen hes judgment promising therefore theres always another avenging class clean cleaning comes course everybody free getting great hayah house however intact king land line longer makes mitzrayim money need nothing pasuk protect reality remain shimon show somebody sounds speak supposed sweet takes tells terrible thank told took torah understand understands wasnt whether years yisrael yourself able advantage afflicting allowed already although amo arba avraham away awesomeness based bathrooms beat beautiful begins belong bnai bnei certain charges charging child cholay claim clarification clear come consequences constitution continue control corrected created dana deep deserve didnt difficulty discuss discussed divash doesnt donated egypt egyptians else embarrassing embarrassment emet end enslave every exactly fear feeling financially find forever forgotten forward fully gains gerim gezela girl gives giving gizera gizra god gozetted greatness happening himself honest honey hurt ilaa imagine incorrect israel itll jews job joke judge judging justice keep kiddin kitaf laws level life look love mabshim made making mal mashal mashi matok means meot minute mitzlim mitzrim mop morning nighzad nuhchi obviously owned pagam paid part past paying payment pigam pinkas plays problem punish punishing question recorded restore retroactively reuven reward saper saves separates shalot shamayim shana share shem shes shinn should shows single situations slavery someone started stealing stop story strength studying sultana sweeter sweetness system taanah telling telmo test though todays toilets true truly understanding unless uproot uproots upstairs vaabadum vengeful visitors wanted welcome weve whoever wonderful word work worked works wrong yiraa yiraat מצוות עבירות",
+ "words": 1372,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

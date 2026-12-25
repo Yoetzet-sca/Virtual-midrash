@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:jzzj8e9hu",
+ "title": "שבת מלכתא · פרק ה",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Rambam on Non-Jews and Shabbat",
+   "about": "Seven misvot of Bene Noah and the prohibition against non-Jews creating a day of rest."
+  },
+  {
+   "at": 93,
+   "title": "Yom Valayla Lo Yishbotu and Voluntary Misvot",
+   "about": "The Gemara's source and accepting korbanot or sedaka from non-Jews."
+  },
+  {
+   "at": 138,
+   "title": "Resting as the Definition of Religion",
+   "about": "How resting on a specific day constitutes establishing a religion."
+  },
+  {
+   "at": 186,
+   "title": "Shabbat Desecration and the Nature of Religion",
+   "about": "Why desecrating Shabbat is compared to Abodah Zarah and seeking the definition of religion."
+  },
+  {
+   "at": 231,
+   "title": "Defining Religion as Hashem's Absolute Rule",
+   "about": "Recognizing Hashem's infinite power and total mastery over existence."
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "jews",
+  "observing",
+  "creating",
+  "instituting",
+  "considered",
+  "establishment",
+  "contrast",
+  "performing",
+  "individual",
+  "total",
+  "absolute",
+  "sovereignty",
+  "voluntary",
+  "desecration",
+  "nature",
+  "defining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi examines the Rambam's teaching concerning non-Jews observing Shabbat or creating their own day of rest. He discusses why instituting a day of rest is considered the establishment of a religion, in contrast to a non-Jew performing individual misvot such as giving sedaka. He also presents the definition of religion as the total recognition of Hashem's absolute power and sovereignty over the world.",
+ "subjects": [
+  "The Rambam on non-Jews observing Shabbat",
+  "Seven misvot of Bene Noah",
+  "Yom Valayla Lo Yishbotu",
+  "Prohibition against innovating a religion",
+  "Non-Jews offering korbanot and giving sedaka",
+  "Mechalel Shabbat compared to Abodah Zarah",
+  "Definition of a religion",
+  "Hashem's absolute sovereignty"
+ ],
+ "questions": [
+  "Why is a non-Jew forbidden from establishing a designated day of rest?",
+  "Can a non-Jew choose to perform individual misvot such as giving sedaka?",
+  "Why does establishing a day of rest constitute the creation of a religion?",
+  "Why is someone who desecrates Shabbat compared to an idol worshipper?",
+  "What is the definition of religion presented in this teaching?"
+ ],
+ "quality": "good",
+ "terms": "shabbat religion goy makes rambam thats day dont make point dat existence gemara keep power proper rest sabbath shem whats world accept begin believe ben continue continues doesnt dot else greater holiday knowledge lord means mitzvot rabbi reality resting rule seven should stop take theres torah wearing yom adat add agoi allowed another asahu avodah away batel becomes besides better bible bshabat called cannot cant care chayav come commandments concept controls convert course cousin datlat definition depth donnivelle door doth either elohim encompassing end even explain explained explains explanation filled giv giving god goes goi good goye greatness halakha hashem hashems hayamita hazat hema hes holy identifies ikar interesting involved inyan juice keeping kenagdo kol korban laatsmok lailah length literally located malkitav mechadesh mechalel medzvot memor mentioned meshama metziyot mezuzah midsward mitah mitzvots morning nawach new night nothing null opposite order osekbat oved pasuk pengece people person present putting rather reason recognition recognize regoi rests rewarded rufuah rules sadaka seeing shalom sheah shekol shibita shloma shneymar sibbath smoke soon specific specifically spirit stick strength studying supposed sure teaches tefillin tells today translates truth tzedakah tzitzit understand understanding valayla void wants weekday welcome whole whose wipes wonderful word writes yishbatu yishbotu yitzhak zarah zayudu",
+ "words": 703,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:97rspzj6w",
+ "title": "VID-20261130-WA0002",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Thanking Hashem and lighting nerot Hanukkah",
+   "about": "miracle, zekhut, good children"
+  },
+  {
+   "at": 47,
+   "title": "Buying olive oil or candles with sedaka",
+   "about": "money, sedaka, olive oil, candles"
+  },
+  {
+   "at": 93,
+   "title": "The right time for lighting",
+   "about": "right time, Shekiat Hahama, Kahal"
+  },
+  {
+   "at": 139,
+   "title": "Lighting in the house after Set Hakokhabim",
+   "about": "house, Set Hakokhabim, sunset, emergency"
+  }
+ ],
+ "unsupported": [
+  "speaks",
+  "mentions",
+  "zekhut",
+  "spending",
+  "receiving",
+  "hakokhabim",
+  "buying"
+ ],
+ "claims": [],
+ "summary": "Rabbi Jack Bassoul speaks about lighting nerot Hanukkah and thanking Hashem for the miracle. He mentions the zekhut of having good children, and spending money on olive oil or candles even when receiving sedaka. He also discusses when to light in the house after Set Hakokhabim.",
+ "subjects": [
+  "Halakhot of Hanukkah",
+  "Thanking Hashem for the miracle",
+  "Zekhut of having good children",
+  "Olive oil or candles for Hanukkah",
+  "Sedaka and buying candles",
+  "Lighting nerot Hanukkah in the house",
+  "Set Hakokhabim and Shekiat Hahama"
+ ],
+ "questions": [
+  "What is the zekhut of lighting nerot Hanukkah?",
+  "Does a person who receives sedaka still buy candles or olive oil for Hanukkah?",
+  "When should a person light nerot Hanukkah in the house?",
+  "When can a person light at Shekiat Hahama?"
+ ],
+ "quality": "good",
+ "terms": "children hanukkah even make good house light people person sure time berakhah chanukah important kids lighting minutes nerod neroot new abid able adlacat ahoseke asked aware baabod baha berachot bersubin beth bid bidami bishun bukkhetob candles collide corda darar darrib day dhemi different doesnt done dont earlier easy eat emergency eve followed forgiveness gets goal group halakhod hamas hand happened hashem hau hotham kahal kedeh kenece kephan khamim khe kuhabi kukhabim least leave liadlik lied lihasig love men menheg midiha miracle mokhar money needs nirod nutno odd oil olive oud par paster peace publicizing question rabbutai rely rest rid road saar sayyidu scheme shakyamadish sheava shemene shqayat shubis shumen shun siddaka siddhaq since siyot somebody sport stay sunset suto take temple thanking though tick tzah unless weal wedding whole zikhod",
+ "words": 402,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:3c734yeq4",
+ "title": "VID-20261126-WA0000",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Obligation to Respect In-Laws",
+   "about": "standing up, father-in-law, mother-in-law"
+  },
+  {
+   "at": 48,
+   "title": "Moshe Rabbenu Greeting Yitro",
+   "about": "Moshe Rabbenu, Yitro, greeting father-in-law"
+  },
+  {
+   "at": 97,
+   "title": "David HaMelech and Shaul",
+   "about": "David HaMelech, Shaul, calling father-in-law father"
+  },
+  {
+   "at": 145,
+   "title": "The Daughter-in-Law of Eli HaKohen",
+   "about": "Eli HaKohen, Pinehas, respect from a wife"
+  }
+ ],
+ "unsupported": [
+  "bringing",
+  "proof"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul discusses whether the obligation to show respect applies to in-laws as well as parents. He examines examples from Moshe Rabbenu greeting Yitro and David HaMelech addressing Shaul. He also explains why a wife must respect her in-laws, bringing proof from the daughter-in-law of Eli HaKohen.",
+ "subjects": [
+  "Respect for in-laws",
+  "Standing up for in-laws",
+  "Moshe Rabbenu and Yitro",
+  "David HaMelech and Shaul",
+  "Eli HaKohen",
+  "Pinehas"
+ ],
+ "questions": [
+  "Does a person have to stand up for a father-in-law or mother-in-law?",
+  "What example does Moshe Rabbenu set regarding greeting a father-in-law?",
+  "How did David HaMelech address Shaul as his father-in-law?",
+  "Why is a wife obligated to show respect to her in-laws?"
+ ],
+ "quality": "good",
+ "terms": "father law mother moshe came husband laws respect back david first good hamim lord obligation parents rabbeinu abib aliya allah called daughter hashem hayab imo kids kohen peace pinihad respecting shaol show since therefore theyre yitro able adam adonai adonihi aliha always applies apply away bad bala baruch beezat bil bkhvot bkimaa bosvod bye call children choteno clean comes crying day died dur ekerat english eno even every example examples find fourth friend give greet hacham hameh hamelech hamid hamihah hayam hayyuk holding hug illa important ishi itroha kal kbuddha khabbat khayt kiss kokeh kuhin lady latoshal lun man master means mekabbedim mekhvot melech mentioned mezbah mosheel must name nohacham number old passed pasuk person pesukim place question rebotai respects room saying second sephora shik should shul son stand started still tenno thank told tov ubad vayaseh velo vem vhamoto week welcome wife zakem",
+ "words": 491,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

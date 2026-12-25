@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:kdmpqixeu",
+ "title": "Yehoshua: The Battle of Ai and the Covenant at Har Eval",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Ambush Plan at Ai",
+   "about": "Perek Het, spoils of Ai versus Yericho, 30,000 soldiers"
+  },
+  {
+   "at": 236,
+   "title": "The Malbim and Yehoshua at Night",
+   "about": "command to burn Ai, second camp of 5,000, learning Torah"
+  },
+  {
+   "at": 468,
+   "title": "The Battle and Yehoshua's Spear",
+   "about": "drawing Ai out of the city, stretching the spear, signals"
+  },
+  {
+   "at": 674,
+   "title": "Setting Ai on Fire and the Alshich",
+   "about": "burning the city, Alshich on natural war, chizzuk for the nation"
+  },
+  {
+   "at": 921,
+   "title": "Hanging the King of Ai",
+   "about": "taking down the body at sunset, Radak, Ralbag, Haman"
+  },
+  {
+   "at": 1118,
+   "title": "Har Gerizim and Har Eval",
+   "about": "writing the Torah on stones, blessings and curses, arebut"
+  }
+ ],
+ "unsupported": [
+  "manner",
+  "outlines",
+  "assembly",
+  "writing",
+  "setting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi reviews Perek Het of Sefer Yehoshua, focusing on the second war with the city of Ai and the ambush plan commanded by Hashem. He addresses Yehoshua holding out the spear, the reasons for fighting in a natural manner, and the halakha not to leave the hanged king on a tree overnight. Finally, he outlines the assembly at Har Eval and Har Gerizim, including writing the Torah on stones and accepting the blessings and curses.",
+ "subjects": [
+  "Sefer Yehoshua Perek Het",
+  "Second war with Ai",
+  "Ambush of 30,000 soldiers",
+  "The Malbim on burning Ai",
+  "The spear of Yehoshua",
+  "The Alshich on natural warfare",
+  "Hanging the king of Ai",
+  "Har Gerizim and Har Eval",
+  "Arebut"
+ ],
+ "questions": [
+  "How did the war with Ai differ from the war with Yericho regarding spoils?",
+  "Why did Yehoshua stretch out his spear during the battle?",
+  "Why did Hashem choose an ambush strategy for Ai?",
+  "Why was the king of Ai taken down from the tree before sunset?",
+  "What took place when Bnei Yisrael came to Har Gerizim and Har Eval?"
+ ],
+ "quality": "good",
+ "terms": "city people hashem war yeshua torah yisrael rabbis time ambush interesting bnai come israel saw called speak went bnei explain front keep night put side spear theyre behind came killed king person second started stones thats took wanted accepted allowed away back chase concept didnt dont entire hand hands har left mentioned set take animals another around asher attack burn burnt conquer different famous fight flag give hanging however hung knew leave made man next running sent themselves wrote able appointed biyadecha booty call camp child day done draw fighting fire fought group haai haay kidon kill last message moshe natural place prepared reason run should spent split suit together turned valley whats yahshua yericho youre aaron army ayah bakidon baruch began begin ben betin bible boost brought built buried cant church coming conquered country course defu ebal eliyoshua ended etc even explained explains explanation explanations felt finished first gave gemara gerizim haish haman hes inyan land learning lost make makes malbim middle mind mizbeach mountain obviously opinions pasuk perek picked placed question quickly rabbeinu radak raised read ready shem sign sinyan soldiers sons stick team tell tells ten therefore theres theyve told towards walked west whatever whole won yahushua yehoshua yet youll מזה abed ability absolutely according additional against ago ahare air akhar akharaya alive amalek ambushing amongst amount answer answers anyways applies arabah area arms arvut ask atem attacked avodah awakening azeh barishona based beedet begins belair believe benjamin bet betel big bim bitur black bless blessing body bring build bury camped captured carried certain chased chat chaval chazek check ched children chizik command commanded conquering control counted curse cut dan days dead death decide desert desolate destroyed died difference disaster disgusting doesnt double dwellers dwelling earlier easy edith elaf elder emek empty end ends eret eretz etenena eval evening every everybody exactly except eye fact failed fallen far feel fet finish following froze full gad gain gather gathered giborei girizim girl given gives great guard guess haadonai haayi hachair haggai hakadosh halacha hamenchama hang haoreb haraival haruge hearts held helps himself hold hoshua huge ish ivor jewish join joshua jump kam kayashed kept kilala killing kohanim kola laalot lair lam large layla learn learned lefnehem lekratenu length lengthy less levi light living look lord lose loss maarab machaneh magic malach meaning mehira melech memorial men mentions mepharshim meshnei metal meteh mimeqavu moed monday morning mountains naphtali nation nav navikas nekra nitlin north omkash ones open opening order original outstretched pasukah perekret perekzayim pesukim plan planned power preempted pretended process pulled raising ralbag ran reasons rebuke received refugee remember remembrance remind rest reuben revim rocks round sandwich sandwiched save scream seeing seferi sel shabbat shalom sheloshim shich shimon shot sides similar simply single sleeping smart smarter smell smoke snowstorm somehow somewhat soon sorcerers specific specifically sphere spirit spirits spoils spot statement stern stomach strategy stretch studying sun supposed sure sword tactical tafsuchai talks tame thank therell though threw tonight totally tree trick try tuesday turim veaya vecholam venasnu veyibchar veyishlachim waiting warning wars week welcome whatsapp whenever whereas wide woman women word yaakam yardim year yehuda yerichah yerikim yeshivu yisachar yisud yitzauu yitzhak yom yosef yoshua zat zayel zayelah zebrunun zeknei zel אותם אלה ביתי השאיר ואלה ויקו ופליד להם סריד",
+ "words": 3196,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

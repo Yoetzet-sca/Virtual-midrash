@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7iDaEZJAx3pG8CvFsD3xNF",
+ "title": "Daily Mishna #86: Peah 4:10",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Identifying Leket in Mishna Peah 4:10",
+   "about": "Leket during kesira"
+  },
+  {
+   "at": 49,
+   "title": "Produce dropped because of a thorn",
+   "about": "kos, falling mehamat ones"
+  },
+  {
+   "at": 151,
+   "title": "Inside and back of the sickle or hand",
+   "about": "ahar hayad ve-ahar ha-magal"
+  },
+  {
+   "at": 198,
+   "title": "Produce on the tip of the hand or sickle",
+   "about": "rosh hayad ve-rosh ha-magal"
+  },
+  {
+   "at": 243,
+   "title": "Rabbi Yishmael and Rabbi Akiba on the tip",
+   "about": "Rabbi Yishmael, Rabbi Akiba, Halakha"
+  }
+ ],
+ "unsupported": [
+  "strikes",
+  "worker",
+  "ruling",
+  "presented",
+  "identifying"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 4:10, explaining what is considered Leket during harvesting. It analyzes situations where grain falls because a thorn strikes a worker's hand, or where stalks hit the back or tip of a sickle. The ruling of Rabbi Akiba regarding the tip of the sickle and fingertips is also presented.",
+ "subjects": [
+  "Mishna Peah 4:10",
+  "Laws of Leket",
+  "Kesira",
+  "Falling mehamat ones",
+  "Stalks dropped due to a thorn",
+  "Back of the hand and sickle",
+  "Tip of the sickle and fingertips",
+  "Rabbi Yishmael",
+  "Rabbi Akiba",
+  "Aniyim and ba'al ha-bayit"
+ ],
+ "questions": [
+  "What qualifies fallen stalks as Leket during harvesting?",
+  "Who keeps grain that drops because a thorn hit the harvester's hand?",
+  "What happens when grain hits the back of a hand or sickle and falls?",
+  "How do Rabbi Yishmael and Rabbi Akiba rule regarding grain hitting the tip of a sickle or fingertips?"
+ ],
+ "quality": "good",
+ "terms": "sickle cutting situation back fell hit inside ground hand keep leket stalks within akiva bayit happen leave mishnah produce rosh didnt person plucking rabbi time wasnt grain harvest hayad ketzirah lebal owner poor talking thats yibi ahar baal becomes bring considered continues drop dropping fall falling farm fingertips gets goes grains habayit hamagal head hes keeps laaniyim omer ones outside peah people pick pieces ribi shmael stalk struck therefore thorn trying uprooted according aniyim aniyin ask automatically bala barn behind bshat cases cause causing clear consider cut dahlit different dropped drops even exterior ezehu falls field finished forced grabbing halacha handful hands happens harvesting instead ishmael items katsar ketzira ketzirecha kotz laala lager laker leariv lick magal mahaloket massechet mehamat melo mentioned mishnahian motion part pasuk perik pile question rather reaping reminder somebody somehow started stays talk teleket tip torah types tzirichalo uproot walking weve whatever wheat yado yishmael yud",
+ "words": 830,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

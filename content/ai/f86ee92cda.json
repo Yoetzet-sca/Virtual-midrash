@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4CGEpOdCbXlbyZwVOoXdAr",
+ "title": "Hobot HaLebabot Episode 76",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Perishut",
+   "about": "abstinence willpower and Torah"
+  },
+  {
+   "at": 51,
+   "title": "Forbidden Matters",
+   "about": "abstaining from asur items and desires"
+  },
+  {
+   "at": 146,
+   "title": "Permitted Matters and the Golden Mean",
+   "about": "excess Rambam and sanctified living"
+  },
+  {
+   "at": 297,
+   "title": "The Nazir and Korban Hatat",
+   "about": "wine hair and stringencies"
+  },
+  {
+   "at": 343,
+   "title": "Controlling Thoughts",
+   "about": "wandering mind and inappropriate thoughts"
+  },
+  {
+   "at": 438,
+   "title": "Controlling the Tongue",
+   "about": "fastest moving limb and Sefer Mishle"
+  },
+  {
+   "at": 590,
+   "title": "The Daily Speech Challenge",
+   "about": "writing down words and Lashon Hara"
+  }
+ ],
+ "unsupported": [
+  "items",
+  "matters",
+  "berakhot",
+  "avoiding",
+  "introduces",
+  "emphasizing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses three categories of perishut in Hobot HaLebabot, which cover forbidden items, permitted matters, and thoughts. He explains the golden mean of enjoying the world in a sanctified way with berakhot, while avoiding excess like a naval birshut haTorah. He introduces a practical challenge to write down and examine one's daily speech, emphasizing control over the tongue.",
+ "subjects": [
+  "Hobot HaLebabot on perishut",
+  "Three categories of abstinence",
+  "Naval Bereshut HaTorah",
+  "The golden mean and the Rambam",
+  "Nazir and the korban hatat",
+  "Controlling thoughts",
+  "Controlling the tongue",
+  "Sefer Mishle and Shelomo HaMelech",
+  "Lashon Hara",
+  "Daily speech challenge"
+ ],
+ "questions": [
+  "What are the three categories of perishut in Hobot HaLebabot?",
+  "What is the golden mean regarding things permitted by the Torah?",
+  "Why does a Nazir bring a korban hatat at the end of his nezirut?",
+  "How should a person handle improper thoughts when they arise?",
+  "Why does Hobot HaLebabot identify the tongue as the starting point for abstinence?",
+  "What daily writing exercise does Rabbi Tobias suggest for evaluating speech?"
+ ],
+ "quality": "good",
+ "terms": "torah control day abstinence tongue use world enjoy mouth need writes dont mind someone wine challenge engage learn level powerful should speak theres thoughts become desire difficult even fashion forbids lashon needs point take three wants write allows basic beginning category course eat else end excess first food forbid good hara harness inner life make mentioned remember rules starts thats therefore thought time today abstain allowed back barah begin bring cant categories consider destroy dignified disgusting drink easy engaged give haavet hair hakavet head heads hope inappropriate inside interested korban live meaning mimenu min mitzvot mouths nazir necessary perishut permits pop proper regulations relations review run runs sanctified self shee side somebody speaking takes upon using whatever whether wife words workings able abstains abstention access achi achieve adam ahead alala alan alibakha allow although another anyway approach appropriately asks asmecha asur attack baalea baavarecha baavarem bainecha bam baruch bat beautifully beings benachat beracha bereshut berur bine biyad biyomcha black bminah bottoms brings called came certain chapter chatat chatter chavot cheteha class clear come comes communicate complete completely continue controlling conversation conversations converse cut cutting daily dangerous death defame differently directions discourage discusses divided drinking drinks easiest eats elevate elevated embolden emet encourage engaging enlighten enslaved entertain essentially every everyone evil extent extra fact fastest fechaim feel focus forbidden fourth free freedom general getting given god goes golden great haale haasur hacham haelohim hakadosh halashon hamarech hameira hamelech haminuim hanaat hands hard harder hataanugim hatat hatius hatorah hav hes himself holds honor human humrot idea idle ill ima incumbent indulgence indulges ingredient interest interesting iti journal kabel kala kasher kfizeh khavirao kmosh laashon lachato lamod last laws lecha levavot leveled levels levy liberating lifrosh limb limbs lips literature lives lizkur lkotvo longer lost luxury maanaat maavet machshabatcha may meaningful mehanskim memeich mephashim merry michelle mikoma mirov mishle mitoav mlashoncha months move moves moving naval nazirut never nfshaka nishamot nonsense obstacles offer opposite ourselves overindulge overindulgence overwhelmed panimu part past people permitted pitchabercha pity places pleasure pops principle properly proud purpose purposes push quickly race rambam read recording reel refers reign religions representatives request ritzay sanctifying sefer shatah shayish shem shilamu shnekhshafim shoot shouldnt shtagia shtiasel shtivecha shvil shye sin single sins society sometimes speaks special spectrum spend spoken sponsored stab stop stringent taaklid talk tammuz thank thanks times tiray tizkele todays tongues torech truth tuchal tye type ultimate understand understands unlike vepirishut vhamius vhatahvot vhu vitabercha volumes vraoi vshonecha vtivachah wander weve whats white willpower within without wonderful wrote yata yourself yuter zachar",
+ "words": 1837,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

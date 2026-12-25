@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:s3vdtvkbg",
+ "title": "VID-20261201-WA0000",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ner Ish UBeto and Mehadrin",
+   "about": "Hanukkah lighting, ner ish ubeto, and mehadrin"
+  },
+  {
+   "at": 47,
+   "title": "Candle Lighting Practices",
+   "about": "Increasing candles each night and rulings of Maran"
+  },
+  {
+   "at": 93,
+   "title": "Timing for Lighting",
+   "about": "Lighting at sunset versus tset hakokhabim"
+  }
+ ],
+ "unsupported": [
+  "laws",
+  "lighting",
+  "hanukkah",
+  "candles",
+  "concepts",
+  "ubeto",
+  "mehadrin",
+  "customs",
+  "lights",
+  "household",
+  "across",
+  "days",
+  "holiday",
+  "timing",
+  "sunset",
+  "tset",
+  "hakokhabim",
+  "candle",
+  "practices"
+ ],
+ "claims": [
+  "Rabbi Bassoul discusses the laws of lighting the Hanukkah candles, examining the concepts of ner ish ubeto and mehadrin. (Rabbi Bassoul is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Bassoul discusses the laws of lighting the Hanukkah candles, examining the concepts of ner ish ubeto and mehadrin. He reviews different customs regarding who lights in the household across the days of the holiday. He also addresses the timing for lighting, comparing sunset and tset hakokhabim.",
+ "subjects": [
+  "Hanukkah",
+  "Ner Ish UBeto",
+  "Mehadrin",
+  "Maran",
+  "Sheki'ah",
+  "Tset HaKokhabim"
+ ],
+ "questions": [
+  "What is the principle of ner ish ubeto regarding Hanukkah lights?",
+  "How does the concept of mehadrin apply to lighting on Hanukkah?",
+  "What is the appropriate time to light Hanukkah candles relative to sunset and tset hakokhabim?"
+ ],
+ "quality": "poor",
+ "terms": "minutes אומר",
+ "words": 198,
+ "language": "ar",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

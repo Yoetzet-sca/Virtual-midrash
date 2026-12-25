@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:26s2m8qa8",
+ "title": "שבת מלכתא · פרק ג-6",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shabbat and Yir'at Shamayim",
+   "about": "fear of heaven, judgment, Hashem in control"
+  },
+  {
+   "at": 96,
+   "title": "Creation from Zero and Hashem's Will",
+   "about": "creation from zero, seventh day, only reality"
+  },
+  {
+   "at": 194,
+   "title": "Vayikhulu, the Two Malachim, and Teshuba",
+   "about": "Gemara, Vayikhulu, two Malachim, forgiveness"
+  },
+  {
+   "at": 289,
+   "title": "The Unreality of Sin",
+   "about": "sins as fake, Kavod Shamayim, mercy of heaven"
+  }
+ ],
+ "unsupported": [
+  "connects",
+  "declare"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains how the concept of Shabbat brings a person to Yir'at Shamayim and shows that Hashem created the world from zero. He discusses how saying Vayikhulu connects to Teshuba and judgment, establishing that Hashem's will is the only reality and sin has no true existence. He also discusses the Gemara where two Malachim declare forgiveness for a person's sins.",
+ "subjects": [
+  "Yir'at Shamayim on Shabbat",
+  "Creation of the world from zero",
+  "Midat HaDin and exact judgment",
+  "Will of Hashem as the only reality",
+  "Saying Vayikhulu",
+  "Two Malachim placing hands on one's head",
+  "Teshuba and regret over past actions",
+  "Sin having no reality"
+ ],
+ "questions": [
+  "How does Shabbat bring a person to Yir'at Shamayim?",
+  "Why is Hashem's will considered the only true reality?",
+  "What does the Gemara say about two Malachim when a person says Vayikhulu?",
+  "In what sense does the class describe sin as fake or an imagination?"
+ ],
+ "quality": "good",
+ "terms": "hashem world shabbat person sins against concept created reality weve brings exist exists god mentioned nothing order past theres zero based essence fake family heaven retroactively sin teshubah theyre actions announcement besides bringing came class come creation day done dont existence fear forgiven gemara imagination judgment means new ourselves place rabbi recognition regret shamayim stands thank therefore wills yirat accept adin anyone awesomeness barach ben betachlita blemishes bring chodesh clear concepts control days dikduk din doesnt donated elav else ended establish every exact exactly exactment explain explained explaining feel figment fix fixes foolish forgive forgives gdikduk gives giving goes good greater haimazabah hands hanukkah happened hashems head hes himself immediately indian itzach kamot kata kavod kemo ken killing klau kodesh last lora makes mal malachim mamash manifestation maqam matter mazim mentioning mercy metziut mevi midah midat might miretzonoit morning moshem newness nisham noraa null number outside perfect persons pinchas pray proper punishment put rabshem reaffirm realm reattest recreating refuaa regrets removes represents required respect revelation revenge runs sabbath samech saves saying seventh shalom shamaim shechutz sheh shekevan shekol shem shilama should shows shum six speak started starting stating steps strict subject talking tells teshuva testimony thats today todays tov true truly understand understanding uproot vayichulu venemcaa vivian void welcome within wonderful yan yiraa yomu",
+ "words": 868,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

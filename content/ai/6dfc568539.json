@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:saxz25zg7",
+ "title": "Net Hanukkah. Lighting from candle to candle",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Lighting from candle to candle",
+   "about": "Ner Hanukkah, Shulhan Arukh, ner shel hol"
+  },
+  {
+   "at": 45,
+   "title": "Lighting the Shamash from Ner Hanukkah",
+   "about": "ner shel hol, Shamash, Stam veyesh"
+  },
+  {
+   "at": 100,
+   "title": "Relighting an extinguished candle",
+   "about": "kavtah en zakuk lah, ner shel misva"
+  }
+ ],
+ "unsupported": [
+  "relit",
+  "principle",
+  "kavtah",
+  "zakuk"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi discusses the halakhot of lighting one Ner Hanukkah from another according to the Shulhan Arukh. He explains whether an intermediary candle or a Shamash may be lit from a Ner Hanukkah. He also addresses whether a candle that went out may be relit from another candle based on the principle of kavtah en zakuk lah.",
+ "subjects": [
+  "Ner Hanukkah",
+  "Shulhan Arukh",
+  "Lighting candle to candle",
+  "Ner shel hol",
+  "Shamash",
+  "Stam veyesh",
+  "Kavtah en zakuk lah",
+  "Ner shel misva"
+ ],
+ "questions": [
+  "Can one Ner Hanukkah candle be lit directly from another?",
+  "May an intermediary candle be lit from a Ner Hanukkah to light other candles?",
+  "Can a person light the Shamash from a Ner Hanukkah candle?",
+  "Is someone permitted to relight an extinguished Hanukkah candle from another Hanukkah candle?"
+ ],
+ "quality": "good",
+ "terms": "light ner candle mitzvah shamosh take candles first hanukkah allowed another lit youre called even lighter lighting match relight shalhol went able abraham asur definitely enough extinguished five goes halakha half hanaruch hour last lights long mandatory middle mined neir oil shal shu since stam thats whats zheh according allow amen anuch anymore bedav bero cannot cup difficult directly dukhoiites eventually external extra fascinating follows four gemara gets good hadiqah halacha halakhut hanukah hol however imsaid intermediary kal kaptar khodz lastly learn lened line madhikin maqayen means min morning ned neresh nice night outside part permit purpose relevant relighting second shalhodesh shil shilho shuan shuhadadu shuhana sound sure three time using vyesh without yasur zakukla",
+ "words": 528,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

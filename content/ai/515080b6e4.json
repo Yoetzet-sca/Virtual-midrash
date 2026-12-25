@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:sjkjr427k",
+ "title": "Chanukat Habayit: Setting Holiness in a New Home",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Zohar on a New House",
+   "about": "words when moving into a house to serve Hashem"
+  },
+  {
+   "at": 47,
+   "title": "Tefilot and Sedaka for Hanukkat Habayit",
+   "about": "reading tefilot and distributing sedaka to aniyim"
+  },
+  {
+   "at": 94,
+   "title": "Setting a Corner to Learn Torah",
+   "about": "room or corner for Torah learning"
+  }
+ ],
+ "unsupported": [
+  "cites",
+  "makes",
+  "boreh",
+  "olam",
+  "blessing",
+  "aniyim"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul discusses moving into a new house and doing Hanukkat Habayit. He cites the Zohar that a person says he makes the house to serve Boreh Olam, which brings blessing, peace, and kedusha. He also mentions reading from a special book of tefilot and bakashot, sedaka to aniyim, and setting a corner to learn Torah.",
+ "subjects": [
+  "Hanukkat Habayit",
+  "Zohar",
+  "Serving Boreh Olam",
+  "Peace in the home",
+  "Kedusha in a new house",
+  "Tefilot and bakashot",
+  "Sedaka to aniyim",
+  "Setting a corner to learn Torah"
+ ],
+ "questions": [
+  "What should a person say when moving into a new house?",
+  "What does the Zohar teach about serving Boreh Olam in a new home?",
+  "What is read from a special book during Hanukkat Habayit?",
+  "Why should a homeowner set a room or corner to learn Torah?"
+ ],
+ "quality": "poor",
+ "terms": "house born building case lord book corner god help peace person serve shalom zohar able according ahorecha always amen another anyan arsino aviyonin ayyad bakashot begin behold bniya braqah brings brotherhood bshar chnook coming divane forces hanukkah harmed hello home kiddusha laanim lady learn make man means mention mentioned met moving natan need new noten obviously owner people pray qatar read room scheme set shall should sidaka special state tabay tafilot tent thats therefore time torah torvotah tsev ulam vashem vaslahah veyadavta world youre",
+ "words": 286,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,88 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:x5dveu5ys",
+ "title": "פרשת מקץ",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Two Additional Years in Prison",
+   "about": "Perashat Mikess, Paro's dreams, Yosef, Midrash"
+  },
+  {
+   "at": 49,
+   "title": "Hishtadlut Versus Bittahon",
+   "about": "Sar HaMashkim, two requests, definition of hishtadlut"
+  },
+  {
+   "at": 95,
+   "title": "Explanations of the Bet HaLevi and Hazon Ish",
+   "about": "Bet HaLevi, Hazon Ish, status of Yosef in Misrayim"
+  },
+  {
+   "at": 243,
+   "title": "Desperation as a Flaw in Bittahon",
+   "about": "actions of desperation, lottery example, divine control"
+  },
+  {
+   "at": 345,
+   "title": "Yosef Praying to Be Forgotten",
+   "about": "realizing an error, prayer that the butler forget"
+  },
+  {
+   "at": 392,
+   "title": "Reiterating Requests and Over-Relying on Effort",
+   "about": "asking twice, laundry ticket analogy, proper effort"
+  },
+  {
+   "at": 490,
+   "title": "Everyday Lessons in Bittahon",
+   "about": "Rabbi Miller, perfect designer, calm living, family and livelihood"
+  }
+ ],
+ "unsupported": [
+  "balance",
+  "perspectives",
+  "guidance",
+  "offered",
+  "maintaining",
+  "calm",
+  "reliance",
+  "avoiding",
+  "challenges",
+  "additional",
+  "flaw",
+  "requests",
+  "relying",
+  "effort",
+  "lessons"
+ ],
+ "claims": [
+  "\"Rabbi Mizrachi examines the balance between hishtadlut and bittahon in Perashat Mikess.\" - Rabbi Mizrachi is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Mizrachi examines the balance between hishtadlut and bittahon in Perashat Mikess. The class analyzes perspectives from the Bet HaLevi and the Hazon Ish regarding Yosef speaking with the royal butler. Practical guidance is offered on maintaining calm reliance on Hashem and avoiding desperation in everyday challenges.",
+ "subjects": [
+  "Perashat Mikess",
+  "Yosef HaSaddik",
+  "Sar HaMashkim",
+  "Bittahon",
+  "Hishtadlut",
+  "Bet HaLevi",
+  "Hazon Ish",
+  "Rabbi Miller"
+ ],
+ "questions": [
+  "What is the proper balance between hishtadlut and bittahon?",
+  "Why does the Hazon Ish view acting out of desperation as a flaw in bittahon?",
+  "How does repeating a request to a human being reflect an overreliance on effort?",
+  "How can maintaining bittahon reduce anxiety and stress in everyday life?"
+ ],
+ "quality": "poor",
+ "terms": "hashem yosef youre remember bitachon person thats desperate feel jail life act answer lack rabbis saddam theres years youll always asked believe dont forget guy hes punished second start therefore ticket time answers chaz considered course desperation didnt even exactly knows onish rabbi times case explain forgot good hand hatzadik hishadlut interesting money need never number perfect question should twice whats win world acting aspect beta bithachon bring butler buy buying charge chazon clear come comes control dollars easy end every everyday explaining famous first hashems hashim hashkim hatzidik high hishtadut holding ill ishtavut isnt knew levi lut made meant mention message midrash miketz order package parasha paro people please prayed problem put realized required shalom show showing shows situation speak story tabut take tells type whatever wrong actions allay another anytime area areas artadik ashkeem ashkim ashkin ask asking asks attempted automatically away backfires ball barakah bayit becomes begins believed better billion bitaron bittachon bkachon bottom bringing brought btechan call calmer came cannot carried chazonish chilled choice class colleague common completely concept conscious contradict counted counterproductive crossing cup daily day decides design designer display doesnt dollar dream dreams drop effect egyptian email eventually explains extra fall fine flight following gazonish give goes guys handling happier hashuv health heard help himself hishad hishadu hishadvut hishtabitim hishtadlut hiszalut home hopefully huh inside interpret isaiah ish isht ishtabuot ishtad ishtavit jewish kids king lacked laundry left level levels line long lose lottery loves make man mashkim meaning means mentioned miller mistake mitzrayim mitzvah motions navis needs night nights nishtadlut normally nothing obvious obviously offense options panic paraq parashah parashat perfectly picture plan play point pole powerballs prison purebred raising rape real reason record refer reiterated relaxed relied remembered remembers running safe salah save saving secret separate shabbat shot showed shtadlut sight similar slave society stress stuff successful supposed tabi tell though three thursday tight totem track tradut try tzaddik tzadik used vahim versus vita waiting wasnt weeks welcome weve whole whos wonderful work working yamim yeshua yosefs youd yourself yuhur zadam שנתיim",
+ "words": 1693,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
