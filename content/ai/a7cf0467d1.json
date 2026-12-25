@@ -1,64 +1,60 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:s3vdtvkbg",
  "title": "VID-20261201-WA0000",
- "topic": "Holidays",
+ "topic": "Halakha",
  "chapters": [
   {
    "at": 0,
-   "title": "Ner Ish UBeto and Mehadrin",
-   "about": "Hanukkah lighting, ner ish ubeto, and mehadrin"
+   "title": "Masekhet Shabbat and Ner Ish",
+   "about": "Masekhet Shabbat and ner ish"
   },
   {
    "at": 47,
-   "title": "Candle Lighting Practices",
-   "about": "Increasing candles each night and rulings of Maran"
+   "title": "Yom Rishon and Mosif",
+   "about": "Yom rishon and ikar hadin"
   },
   {
    "at": 93,
-   "title": "Timing for Lighting",
-   "about": "Lighting at sunset versus tset hakokhabim"
+   "title": "Shekia and Twenty-Five Minutes",
+   "about": "Shekia and twenty-five minutes"
   }
  ],
  "unsupported": [
-  "laws",
-  "lighting",
-  "hanukkah",
-  "candles",
-  "concepts",
-  "ubeto",
-  "mehadrin",
-  "customs",
-  "lights",
-  "household",
-  "across",
-  "days",
-  "holiday",
-  "timing",
-  "sunset",
-  "tset",
-  "hakokhabim",
-  "candle",
-  "practices"
+  "speaks",
+  "passages",
+  "masekhet",
+  "shabbat",
+  "concerning",
+  "adding",
+  "increments",
+  "starting",
+  "rishon",
+  "schedule",
+  "following",
+  "shekia",
+  "twenty",
+  "five",
+  "mosif"
  ],
- "claims": [
-  "Rabbi Bassoul discusses the laws of lighting the Hanukkah candles, examining the concepts of ner ish ubeto and mehadrin. (Rabbi Bassoul is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Bassoul discusses the laws of lighting the Hanukkah candles, examining the concepts of ner ish ubeto and mehadrin. He reviews different customs regarding who lights in the household across the days of the holiday. He also addresses the timing for lighting, comparing sunset and tset hakokhabim.",
+ "claims": [],
+ "summary": "Rabbi Bassoul speaks about passages in Masekhet Shabbat concerning ner ish. He addresses adding increments each day starting from yom rishon. He also explains the schedule following shekia and twenty-five minutes.",
  "subjects": [
-  "Hanukkah",
-  "Ner Ish UBeto",
-  "Mehadrin",
-  "Maran",
-  "Sheki'ah",
-  "Tset HaKokhabim"
+  "Masekhet Shabbat",
+  "Ner Ish",
+  "Yom Rishon",
+  "Mosif",
+  "Ikar HaDin",
+  "Shekia",
+  "Twenty-Five Minutes"
  ],
  "questions": [
-  "What is the principle of ner ish ubeto regarding Hanukkah lights?",
-  "How does the concept of mehadrin apply to lighting on Hanukkah?",
-  "What is the appropriate time to light Hanukkah candles relative to sunset and tset hakokhabim?"
+  "What does Masekhet Shabbat state regarding ner ish?",
+  "How does one proceed on yom rishon and subsequent days?",
+  "What schedule is followed after shekia?",
+  "Why are twenty-five minutes mentioned after shekia?"
  ],
  "quality": "poor",
  "terms": "minutes אומר",

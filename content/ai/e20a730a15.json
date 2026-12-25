@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:22JJzspF6rSS38Kigx1S5a",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 27 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Avinu Malkenu in the High Holiday Prayers",
+   "about": "Avinu Malkenu prayer, father and king"
+  },
+  {
+   "at": 45,
+   "title": "Honi and Rabbi Shimon ben Shetah",
+   "about": "praying for rain, circle, son begging a father"
+  },
+  {
+   "at": 160,
+   "title": "Hannah and Eli in the Mikdash",
+   "about": "household versus palace, Hayom Harat Olam, children versus servants"
+  },
+  {
+   "at": 275,
+   "title": "Hashem as Father and King",
+   "about": "Hannah setting Tefillah, Amidah wording, mercy and absolute authority"
+  }
+ ],
+ "unsupported": [
+  "repentance",
+  "text",
+  "reflects",
+  "shows",
+  "whose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the meaning of calling Hashem both Avinu and Malkenu during the High Holidays and the Ten Days of Repentance. He examines the story of Honi praying for rain in a circle, the prayer of Hannah before Eli, and the text of Hayom Harat Olam. He explains that prayer reflects relating to Hashem simultaneously as a father who shows mercy to a child and as a king whose authority is absolute.",
+ "subjects": [
+  "Avinu Malkenu",
+  "Tefillah",
+  "Honi HaMe'aggel",
+  "Rabbi Shimon ben Shetah",
+  "Hannah and Eli",
+  "Hayom Harat Olam",
+  "Amidah",
+  "Rosh Hashanah",
+  "Yom Kippur"
+ ],
+ "questions": [
+  "Why do we address Hashem as both our father and our king in Avinu Malkenu?",
+  "What does the story of Honi praying for rain show about how a person can pray?",
+  "How does the story of Hannah and Eli show two ways of approaching Hashem?",
+  "Why does the Amidah open with Elohenu ve'Elohe Abotenu rather than Melech HaOlam?"
+ ],
+ "quality": "good",
+ "terms": "hashem father king god rain youre hannah pray praying story avinu malkinu beg child children comes day different dont eli honi idea mikdash saying acknowledging ask emotional good mercy relationship simultaneously son thats theres vino ability absolute amidah amount audacity authority ben beracha bring cant certain circle eloheinu finally gemara hashanah however instead malkin models order prayer prayers proper punish punishment read recognizing rosh subject tantrum telling times ultimately upon wins yisrael accordingly another aserim asks avotenu away back base based became begging begs behave called clear clearly comments concept crops crying days deal deeper definitely demand demanding didnt drew drunk dui dynamics end enough essentially established every exactly excommunication explain famously fathers features fine first forefathers formal getting goes graves haftarah hand haolam happy haratu hashems hayum high holiday hope hoping household huni ideas ill immediately implying interesting intimate ive jewish keavadim kebanim kenu kippur laws leaving levels light listens looking mal malkenu master means melech mention messenger model morning multiple nasi need needed nerve never normally olam opposed palace paragraph people perhaps phrase please point prayed pretty probably prominently put question quick rabbi rabbis ramifications rather rbishimon referenced relate relates relating remember represents results seems sends servant severe shes shetah shetak shimon should special stop stops strong subjects sure talk tefillah temper ten tension teshuvah therefore thinking throughout throw throwing tifidah time today towards treat trying universe velohe visitor wash werent worship yom",
+ "words": 1069,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

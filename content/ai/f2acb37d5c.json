@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:sdgizkd9k",
  "title": "Tevilat Kelim",
@@ -8,69 +8,60 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Biblical Source in Perashat Matot",
-   "about": "Spoils of Midyan, expunging flavor through fire, and immersion in a mikveh"
+   "title": "Parashat Matot and the Spoils of Midyan",
+   "about": "Pesukim in Matot, kashering through fire, Rashi on tum'at met versus tebilat kelim"
   },
   {
    "at": 344,
-   "title": "Masekhet Abodah Zarah and New Vessels",
-   "about": "The Mishna, requirement of immersion for new kelim, and food utensils"
+   "title": "Gemara Abodah Zarah and New Vessels",
+   "about": "Mishna in Abodah Zarah, requiring tebila for new kelim, food vessels versus scissors"
   },
   {
-   "at": 760,
-   "title": "Reason for Tevila and the Ritva",
-   "about": "Talmud Yerushalmi comparing kelim to a ger, elevated sanctity"
+   "at": 770,
+   "title": "The Reason for Tebila and the Ritva",
+   "about": "Yerushalmi comparing kelim to a ger, tobel vesherets beyado argument against dipping before hag'ala"
   },
   {
-   "at": 876,
-   "title": "Order of Hagala and Tevila",
-   "about": "Kashering before dipping, tobel vesheress beyado, and Shulhan Arukh"
+   "at": 1007,
+   "title": "Hag'ala Before Tebila in Shulhan Arukh",
+   "about": "Stam and Yesh Omrim in Shulhan Arukh, Taz on two separate tracks, Ben Ish Hai ruling"
   },
   {
-   "at": 1210,
-   "title": "Utensils Intended Only for Cold Food",
-   "about": "Debate between the Shakh and the Pit-hei Teshuva on immersion without Hagala"
+   "at": 1224,
+   "title": "Vessels Used Only for Cold Food",
+   "about": "Shakh and Pit-he Teshiba on dipping a vessel with non-kosher flavor intended only for cold"
   },
   {
    "at": 1574,
-   "title": "Utensils Belonging to a Ger",
-   "about": "Whether a convert must immerse vessels owned prior to conversion"
+   "title": "Whether a Ger Must Dip His Dishes",
+   "about": "Opinions of Hakham Ovadia Yosef, Shem MiShemuel, and poskim on dishes owned by a ger"
   }
  ],
  "unsupported": [
-  "originating",
-  "precede",
-  "immersion",
-  "legal",
-  "dispute",
-  "reversed",
-  "prior",
-  "conversion",
-  "biblical"
+  "debate",
+  "performed",
+  "positions"
  ],
- "claims": [
-  "Rabbi Mizrahi explores the foundations of Tevilat Kelim originating from the spoils of Midyan in Perashat Matot and Masekhet Abodah Zarah. (Rabbi Mizrahi is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Mizrahi explores the foundations of Tevilat Kelim originating from the spoils of Midyan in Perashat Matot and Masekhet Abodah Zarah. He discusses whether Hagala must precede immersion when kashering utensils and examines the legal dispute over what happens bedi'abad if the order is reversed. He also considers whether a ger is obligated to immerse the utensils he owned prior to conversion.",
+ "claims": [],
+ "summary": "Rabbi Mizrahi examines the sources for Tevilat Kelim from Parashat Matot and Masekhet Abodah Zarah, explaining why vessels acquired from a non-Jew require tebila in a mikveh. He analyzes the debate over whether hag'ala must be performed before tebila, reviewing the positions of the Ritva, Shulhan Arukh, Taz, Shakh, Pit-he Teshiba, and the Ben Ish Hai. Finally, he discusses whether a ger must dip dishes that were already in his possession before he became Jewish.",
  "subjects": [
-  "Tevilat Kelim",
-  "Perashat Matot",
+  "Parashat Matot and Kele Midyan",
   "Masekhet Abodah Zarah",
-  "Hagala and Libun",
-  "Shulhan Arukh",
-  "The Ben Ish Hai",
-  "Hakham Ovadia Yosef",
-  "Rabbi Chaim Kanievsky",
-  "The Ritva",
-  "Immersion of a ger's utensils"
+  "Tevilat Kelim for new and old vessels",
+  "Rashi on Mei Nidda and Tum'at Met",
+  "Order of Hag'ala and Tebila",
+  "Tobel vesherets beyado",
+  "Shulhan Arukh on dipping before Hag'ala",
+  "The Ben Ish Hai on dipping again without a berakha",
+  "Hakham Ovadia Yosef on dishes of a ger"
  ],
  "questions": [
-  "What is the biblical source for Tevilat Kelim in Perashat Matot?",
-  "If a utensil requires both Hagala and Tevila, which process must be done first?",
-  "What is the status of an unkoshered vessel immersed for Tevilat Kelim if it will only be used for cold food?",
-  "Does a convert need to immerse the utensils that he owned before his conversion?"
+  "Why do new metal food vessels require tebila if they never had non-kosher food in them?",
+  "What is the halakha if someone did tebila on a vessel before doing hag'ala?",
+  "Can a vessel with non-kosher flavor be dipped without hag'ala if the owner only plans to use it for cold food?",
+  "Does a ger need to dip the dishes he already owned before becoming Jewish?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "kosher non flavor kelim dip use need keli tabila theres youre even jew cold gemara good hagalah number opinion should shuhana used dont fire question buy come new tobel boil thats food halakha law metal mikveh ruch someone spoon status according allowed change dishes eat first goes hot house kerim latkelim lobster means order plate purify rashi second time using water antique comes didnt hes interesting pasuk problem put since source wine without bowl converts dead everyone line make midyan must ownership pesach planning rav store tabilat tebila therefore torah vessel vtahir whats aruch back barakah become big body boiling called came cannot case cup doesnt end explanation expunge hagala halakhot kohen korban later leave live mahluk next nida night nothing old platter purification relevant ritva salad shohan stam still tabilah talk theyre today tumah tumat walk wood yesh able another around away baesh basis ben bet cant ceramic cereal changed city contact cut dipped dipping exactly example explain follows gerut halacha happens heat hold jewish kaleem kelly kill koshering learned living made matechet matter meaning might nachman nidaa normally omrim opinions owned plastic probably quanim quotes quranim required rid shabbat silver simple sorry soup step subjects sure taaviru tbilat tebilat tevilat though tracks transfer utensils wants whole word add afilu against agrees amara anju apply atmet avad bedi begin bme bottom bowls call car care cares cemetery changes coach common eating either famous found friend fuse gala give glass haggadah hamavadiyah hamikdash haqala hashmish hem holding holds however hundred idvah ill imagine interpretation interpretations isur kelet lat learn learns left libun long look love mahlukit makes matmet meakib middle mind mine mishnah mother move mutar nami needs never nezid ocean overlap page parkway part people permanent plan preferable preferred qanim quayn questions rab rabbi rabbis ready rest ritwa rodent room saw scissors sense served shach shakh shel sheratim sidewalk skewer spoils spoons story taara tabirah tahara tahor take talking talmud tameh tamer taz tbilah tebilah tevilah thank told tree trees understand usually vhim vsheretz vyesh wage war wasnt went wheel work working writes yerushalmi yisrael yosef youve 40th abbanan abhis abnei abner abodaz acheret achh achit acquire acquired address admit adopts agala agars agree ahar airplane akatuf akeli along already always amen amongst ananju anbaur anew answer anwai anyway applies argues aritva army ash ashed ashes ashrawai asked askela askelah asur avenue aye azor badiah baet bahem baish bang bani barabuha barber baruch barzal based basuh bbaraita bediavad bediavar bedil begins belonged beraitah berakha biadur bin biyadu biyadur blowtorch bnai bnaitah boiled born borrow borrowed bottle bought branches breakfast brought bucks buffet build building burn burnt calls century certain certified chaim chaminah chop chosif class classes close colds compares connected convert copper corn course crux damu darjum darko dasi davar day deal deen denereh desarbe desviato detroit difference different discuss discussing discussion drive eben echa eight ela elyashiv encroach ending ends enough etchadakolatbiyatbiyatbiyatbiyat eventually ever every explained explanations extra fact fafidu fahat family fascinating father feel fight find five flakes followers forget friday fulfilling fun galah gardener gashem gave ger gila gimara gir goblet gold gotten grab ground guess guy haala habaim hacham hacheh hadashim haggala haggallah haggar haji hakam halakhon half halokea ham hamin hamishak hands happened haqayl harashi hasakin hatuma havahah hayab hazarah heartbreak hekshirok held hell herself hiddush hidush hilchot himself hitui home hotel hour hum ida ideal immerse immersed impart imparted imparts important intended intro invokes involved ishaya ishayah ive jerusalem kahadashim kalee kali kalim kan kaniyevsky kareem karim kasev kashrut kavush keep kele kelih keline kept ketobel khidatanya khod kidding kilim killing kimata kinih kitubim known kohan kol kuan kulan lah laid lane last latkelin lead learning learnt least lefipishutov lehatvil lekaman lemoshe leolam letbool leteshuvah level life limud list literal literally litvah lokeah looking luck luh maala mad magailan magilan mahlok mahloth mahmir maim makhlokit mamin mara marriage marry mars masekh mashal mashma matbilan matkif matot matpilan med meeting mei mekel mentions met metals metaphysically meth midian midianites midir mila mileh milhama milk minagoyim minahani mitumal mitumatmet mitzvah moment morning muthar name necessary neoshet nevilat nice obadi obligated obligation obvious omni omnim ones open optimum options ora oraitah overview parashah parashat passed pasukah pasuks permanently person pesukim peswakim petka possession possessive possible possibly pot pour practice pre pretty process ptche ptehet pun purpose putting qayl quest quhain raba rabanachman rabba rabotainu rama ramah rambam rashid ravua reason recap red referring reino relatives remember reouim request result ridgva rishonim ritba rocha ruh rukh rule rules run runs saying seah separate septekoyim series serious service serving seven shachesh shachot shafa shah shal shall sharetz shawai shehem shelet shem shemona sheokali shereb sherez sheshat shheretz shkhai shock shohaniru shop side similar single situation siudah sketch sketched soldiers song soon special spooked sprinkle spurt states steps sticking striking stuja subject suffix sugyah sugyal sum supposed sushran synopsis tabi tabiwa taharah taharoa tahrami tahuar takes tamei tamet tape tara taraadumaan taveiru tavilat tehayyeshenim telling temporary terminally terumah teshubah teshuvah tevilas thee themselves third throw tibila tibilat tiferet till tobeel top topic topics toss transfers try trying tsorech tum tumaah tuman tumatmet type types tzeh uchmas ufara ukhli ula ulam umei unbelievable understanding understands usable vamrina vaznar vbarabua veacharkach veamen velibnan vesheretz veta vetaher view vihi vihita vnachman vsheh vtebila vyadur wait walking wall wash watch waters week whatever white woman wooden words worried wouldnt wow yagii yathata yatvil yavoh year yet yin yishai yishchai yishimoyal yisraeli yourself zahab zeh zuza",
  "words": 5353,
  "language": "en",

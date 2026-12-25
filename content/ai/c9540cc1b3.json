@@ -1,71 +1,71 @@
 {
  "v": 6,
- "tries": 1,
- "model": "gemini-3.6-flash",
+ "tries": 2,
+ "model": "gemini-3.8-flash",
  "id": "by:qpc98b3vk",
  "title": "VID-20261202-WA0002",
  "topic": "Holidays",
  "chapters": [
   {
    "at": 0,
-   "title": "Women's Obligation and Af Hen Hayu BeOto Nes",
-   "about": "Af Hen Hayu BeOto Nes and Hadlakat Nerot Hanukkah"
+   "title": "Obligation to Light Hanukkah Candles",
+   "about": "Hanukkah candles, obligations in the household"
   },
   {
    "at": 45,
-   "title": "Timing and Practices for Lighting Candles",
-   "about": "Lighting Hanukkah candles in proper time"
+   "title": "Timing and Place of Lighting",
+   "about": "Time for lighting nerot Hanukkah, arriving home"
   },
   {
    "at": 91,
-   "title": "Fulfilling the Mitzvah at Home",
-   "about": "Hanukkiyah lighting and household fulfillment"
+   "title": "Lighting in the Household",
+   "about": "Husband, wife, and lighting the Hanukkiya at home"
   }
  ],
  "unsupported": [
-  "obligation",
-  "women",
-  "hadlakat",
-  "nerot",
-  "hanukkah",
-  "talmudic",
-  "principle",
-  "hayu",
-  "beoto",
-  "relates",
+  "laws",
   "lighting",
+  "hanukkah",
   "candles",
-  "touches",
-  "upon",
-  "considerations",
+  "obligations",
+  "women",
   "fulfilling",
-  "mitzvah",
-  "candle",
+  "misva",
+  "situations",
+  "involving",
+  "husband",
+  "requirement",
   "home",
+  "mentions",
+  "aspects",
   "timing",
-  "practices"
+  "setting",
+  "obligation",
+  "light",
+  "place",
+  "household"
  ],
  "claims": [
-  "Rabbi Bassoul discusses the obligation of women regarding Hadlakat Nerot Hanukkah. (Rabbi Bassoul is not mentioned in the transcript)"
+  "\"Rabbi Bassoul discusses the laws of lighting Hanukkah candles and the obligations of women and men in fulfilling the misva.\" (Rabbi Bassoul is not mentioned in the transcript)"
  ],
- "summary": "Rabbi Bassoul discusses the obligation of women regarding Hadlakat Nerot Hanukkah. He examines the Talmudic principle of Af Hen Hayu BeOto Nes as it relates to lighting the Hanukkah candles. He also touches upon practical considerations for fulfilling the mitzvah of candle lighting at home.",
+ "summary": "Rabbi Bassoul discusses the laws of lighting Hanukkah candles and the obligations of women and men in fulfilling the misva. He addresses situations involving a husband and wife fulfilling the requirement in the home. He also mentions aspects regarding the timing and setting for lighting the candles.",
  "subjects": [
-  "Hadlakat Nerot Hanukkah",
-  "Af Hen Hayu BeOto Nes",
-  "Women's obligation in Hanukkah lighting",
-  "Hanukkah candles",
-  "Hanukkiyah",
-  "Lighting Hanukkah candles at home"
+  "Hanukkah",
+  "Nerot Hanukkah",
+  "Lighting the Hanukkiya",
+  "Obligation of women in Hanukkah candles",
+  "Husband and wife fulfilling the Misva",
+  "Lighting candles at home"
  ],
  "questions": [
-  "Are women obligated in Hadlakat Nerot Hanukkah?",
-  "How does the principle of Af Hen Hayu BeOto Nes relate to Hanukkah?",
-  "What are the requirements for lighting Hanukkah candles at home?"
+  "What is the obligation of women regarding lighting Hanukkah candles?",
+  "How do a husband and wife fulfill the misva of lighting at home?",
+  "What considerations are discussed regarding the timing of lighting the Hanukkiya?"
  ],
  "quality": "poor",
  "terms": "wife אומר באותו נוכ",
  "words": 246,
  "language": "ar",
  "made": "2026-12-25",
- "by": "deepinfra whisper + gemini-3.6-flash"
+ "by": "deepinfra whisper + gemini-3.8-flash"
 }

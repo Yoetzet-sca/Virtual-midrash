@@ -1,67 +1,69 @@
 {
  "v": 6,
- "tries": 1,
- "model": "gemini-3.8-flash",
+ "tries": 2,
+ "model": "gemini-3.7-flash",
  "id": "by:9vj4ujg7q",
  "title": "שבת מלכתא · פרק ב -3",
  "topic": null,
  "chapters": [
   {
    "at": 0,
-   "title": "Themes of Holidays and Shabbat",
-   "about": "Sefer Shabbat Malketa, holiday themes vs Shabbat"
+   "title": "Theme of Shabbat Versus the Holidays",
+   "about": "Sefer Shabbat Malketa, holiday themes, Pesah and Shabuot"
   },
   {
-   "at": 99,
-   "title": "Shabbat as Revelation of Creation",
-   "about": "creation from nothing, Hashem's kavod, En Od Milebado"
+   "at": 48,
+   "title": "Revelation of Creation From Nothing",
+   "about": "creation from nothing, Hashem's honor, En Od Milbado"
   },
   {
    "at": 147,
-   "title": "Why Tefillin Are Not Worn",
-   "about": "lav zeman tefillin, Hashem's oneness permeating the world"
+   "title": "Why Tefillin Are Not Worn on Shabbat",
+   "about": "lav zeman tefillin, Hashem's oneness, Shabbat morning praise"
   },
   {
    "at": 240,
-   "title": "Aliyat HaOlamot and Sanctification",
-   "about": "elevation of the physical world, Shekhina, kedusha"
+   "title": "Aliyat Ha'olamot and Sanctification",
+   "about": "elevation of the physical world, kedusha, will of Hashem"
   }
  ],
  "unsupported": [
   "spiritual",
-  "nature",
+  "character",
+  "compared",
   "serves",
+  "ultimate",
   "creation",
-  "worn",
+  "without",
   "concept",
-  "elevation",
-  "instrument",
+  "worn",
+  "versus",
   "sanctification"
  ],
  "claims": [
-  "Rabbi Mizrachi discusses teachings from Sefer Shabbat Malketa regarding the spiritual nature of Shabbat."
+  "Rabbi Mizrachi presents a lesson from Sefer Shabbat Malketa examining the unique spiritual character of Shabbat compared to other holidays: Rabbi Mizrachi is not mentioned in the transcript."
  ],
- "summary": "Rabbi Mizrachi discusses teachings from Sefer Shabbat Malketa regarding the spiritual nature of Shabbat. The class explores how Shabbat serves as a revelation of Hashem's creation and oneness, addressing why tefillin are not worn on this day. It also examines the concept of the elevation of the physical world into an instrument of kedusha.",
+ "summary": "Rabbi Mizrachi presents a lesson from Sefer Shabbat Malketa examining the unique spiritual character of Shabbat compared to other holidays. The class discusses how Shabbat serves as the ultimate clarification of creation from nothing, showing Hashem's oneness without requiring a specific physical misva. It also addresses the concept of aliyat ha'olamot and the reason tefillin are not worn on Shabbat.",
  "subjects": [
   "Sefer Shabbat Malketa",
-  "Themes of the holidays",
+  "Uniqueness of Shabbat",
   "Creation from nothing",
-  "En Od Milebado",
+  "En Od Milbado",
   "Tefillin on Shabbat",
-  "Aliyat HaOlamot",
+  "Aliyat ha'olamot",
   "Kedusha of Shabbat",
-  "Shekhina"
+  "Pesah and Shabuot compared to Shabbat"
  ],
  "questions": [
-  "How does Shabbat differ conceptually from other holidays?",
-  "Why is Shabbat not considered a time to wear tefillin?",
-  "How does Shabbat serve as testimony that the world was created from nothing?",
-  "What does the concept of Aliyat HaOlamot signify on Shabbat?"
+  "How does the spiritual theme of Shabbat differ from holidays like Pesah and Shabuot?",
+  "Why does Shabbat not have a unique physical misva associated with it?",
+  "Why are tefillin not worn on Shabbat?",
+  "What is the concept of aliyat ha'olamot on Shabbat?"
  ],
  "quality": "poor",
  "terms": "shabbat world hashem hashems itself special thats tefillin theres created doesnt nothing reason speak different dont every level mitzvah mitzvot reality revelation screams unique beginning besides bring day earth elevated emunah explained good greatness holiday holidays holiness honor however matzah means morning need object oneness peace pesach physical rabbi rabbis read require shamaim show sing specific tell theme tying uniqueness wear weve act aint aliyat almost already amar another arms baruch based becomes breathe bridge brings called changes chariot chidush chris clarification class close come comes connection controls david donated driving end exactly existence explanation fellowship first gets greatest haav head heads hearts heavens high highest home item kadosh kavod kedoshah kept kiddushah levado living love made makes malkishim malkita mentioned mentioning message mitzvahim mizmodim moment olamot onto oxygen permeating pink power praise praises put realize repetitious rest rosh roshanah sanctified seder seeing sefer servant shamii shavuot sheh shekhina shem shikina shofar shofaz similar sings specialty spoken starting stating strong talking themselves therefore theyre throughout time torah trying turns understanding upkeep vehicle welcome whether wills wonderful work worlds yan yitzhah zman מצווה",
  "words": 764,
  "language": "en",
  "made": "2026-12-25",
- "by": "deepinfra whisper + gemini-3.8-flash"
+ "by": "deepinfra whisper + gemini-3.7-flash"
 }

@@ -1,65 +1,64 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:h7223icx2",
  "title": "VID-20261129-WA0003",
- "topic": "Holidays",
+ "topic": null,
  "chapters": [
   {
    "at": 0,
-   "title": "Introduction to Hanukkah",
-   "about": "Hanukkah and the ner"
+   "title": "Introductory Remarks and Nishmat Adam",
+   "about": "Ner and Nishmat Adam"
   },
   {
    "at": 48,
-   "title": "Eight Days of Hanukkah",
-   "about": "Hakhamim instituting eight days"
+   "title": "Teachings of the Hakhamim",
+   "about": "Hakhamim and their takanot"
   },
   {
    "at": 95,
-   "title": "Berit Mila and Abraham Abinu",
-   "about": "Berit Mila on the eighth day"
+   "title": "Mention of Abraham and Mizbeah",
+   "about": "Abraham and Mizbeah"
   },
   {
    "at": 141,
-   "title": "Halakhot of Hanukkah and the Mikdash",
-   "about": "Halakhot of Hanukkah and Bet HaMikdash"
+   "title": "Concluding Thoughts",
+   "about": "Hakhamim and traditions"
   }
  ],
  "unsupported": [
-  "holiday",
-  "hanukkah",
-  "established",
-  "eight",
-  "days",
-  "celebration",
-  "touches",
-  "upon",
-  "berit",
-  "mila",
-  "eighth",
-  "abinu",
-  "halakhot",
-  "mikdash"
+  "remarks",
+  "teachings",
+  "traditions",
+  "concept",
+  "nishmat",
+  "adam",
+  "statements",
+  "briefly",
+  "mentions",
+  "mizbeah",
+  "introductory",
+  "mention",
+  "thoughts"
  ],
- "claims": [],
- "summary": "This class discusses the holiday of Hanukkah and the reasons the Hakhamim established eight days of celebration. It also touches upon the ner, Berit Mila on the eighth day, and Abraham Abinu.",
+ "claims": [
+  "Rabbi Bassoul presents remarks regarding rabbinic teachings and traditions. (The transcript does not identify the speaker or mention Rabbi Bassoul.)"
+ ],
+ "summary": "Rabbi Bassoul presents remarks regarding rabbinic teachings and traditions. He discusses the concept of Nishmat Adam as well as statements from the Hakhamim. The class also briefly mentions Abraham and the Mizbeah.",
  "subjects": [
-  "Hanukkah",
-  "Halakhot of Hanukkah",
   "Hakhamim",
-  "Eight days of Hanukkah",
   "Ner",
-  "Berit Mila",
-  "Abraham Abinu",
-  "Bet HaMikdash"
+  "Neshama",
+  "Nishmat Adam",
+  "Abraham",
+  "Mizbeah",
+  "Shalom"
  ],
  "questions": [
-  "Why did the Hakhamim establish eight days for Hanukkah?",
-  "How is Berit Mila connected to the discussion of eight days?",
-  "What role does Abraham Abinu play in the discussion?",
-  "What is discussed regarding the Halakhot of Hanukkah?"
+  "What does Rabbi Bassoul explain about Nishmat Adam?",
+  "How are the statements of the Hakhamim addressed?",
+  "In what context is Abraham mentioned?"
  ],
  "quality": "poor",
  "terms": "",

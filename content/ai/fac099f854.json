@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2lu4OzrJNF7PUgXqdNyNCs",
+ "title": "Rabbi Moshe Tobal – Yom Kippur | Weekly Parasha",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yom Kippur as a Day of Matan Torah",
+   "about": "Yom Kippur, kapara, Matan Torah, fighting the Yeser Hara"
+  },
+  {
+   "at": 101,
+   "title": "Spiritual Influence of the Holidays",
+   "about": "Hashpa'ah on Pesah, Shabuot, Rosh Hashana, and Yom Kippur"
+  },
+  {
+   "at": 200,
+   "title": "The Sin of the Egel and Luchot Sheniyot",
+   "about": "Accepting Luchot Sheniyot, Teshuva, mechila"
+  },
+  {
+   "at": 245,
+   "title": "Kohelet and the Power of Teshuva",
+   "about": "Pasuk in Kohelet, abera, status of Misvot"
+  },
+  {
+   "at": 337,
+   "title": "Kabbalot in Torah for the New Year",
+   "about": "Strengthening Torah, clean from aberot, sweet new year"
+  }
+ ],
+ "unsupported": [
+  "given",
+  "allow",
+  "hara",
+  "regain",
+  "urges",
+  "power"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal explains that Yom Kippur is not only a day of kapara and mechila, but also a day of Matan Torah when the Luchot Sheniyot were given after the sin of the Egel. He discusses how Teshuva and Torah allow a person to fight the Yeser Hara, change middot, and regain the status of past Misvot. He urges everyone to accept the Luchot Sheniyot and strengthen Torah in their lives for the new year.",
+ "subjects": [
+  "Yom Kippur and Matan Torah",
+  "Luchot Sheniyot",
+  "Fighting the Yeser Hara",
+  "Sin of the Egel",
+  "Spiritual influence (hashpa'ah) on holidays",
+  "Pesah and Herut",
+  "Pasuk in Kohelet on Teshuva",
+  "Making kabbalot in Torah"
+ ],
+ "questions": [
+  "Why is Yom Kippur considered a day of Matan Torah?",
+  "How does Torah help a person change their middot and do Teshuva?",
+  "What spiritual influence descends on Yom Kippur compared to other holidays?",
+  "What does the pasuk in Kohelet teach about doing Misvot after committing an abera?",
+  "What happens to a person's Misvot after completing Teshuva?"
+ ],
+ "quality": "good",
+ "terms": "torah yom kippur hashem accept influence should year day mitzvot person seven shavuot spiritual thank theres change happened luchot new sins teshuva whats averot away back chas comes even kohelet pasuk reason take vshalom big class come days egel every gemara great happen himself holiday kaminyam made matan meaning mechila phone selicha shaniyot spirit teshuvah thats times able accepted accepting against ago aliyah avera bahem become bell better bible biggest bshat called capara clean clear coincided commemorating completely connected correctly delech desirable desired different din discussed divine doesnt explains fights figure first follow freedom gashmiyut geolash ghost giving good habaalehmehutovah hashanah haspaah healing hes holidays holy ill inspiration kapara kavalot kherut kirut lachot lakhot leema lives lord make matat mayatzidit mchal means mechidran mechiwak mekomecha messiah middot minan nabo name need netanah never numbers old order original ourselves past people pesach physical poor previous rabbis read real realize remember rosh serve shaniot shiniyot shinnat shriyot sinned son sounds spoke status stop strengthen sukkot sweet taamot tale talk talking talks teach thanks therefore theyre though together tov tovim trying use utilize wants weeks whatever world worst writes years yetzirah",
+ "words": 859,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:sjkjr427k",
  "title": "Chanukat Habayit: Setting Holiness in a New Home",
@@ -8,45 +8,39 @@
  "chapters": [
   {
    "at": 1,
-   "title": "The Zohar on a New House",
-   "about": "words when moving into a house to serve Hashem"
+   "title": "Words to Say for a New House",
+   "about": "Zohar, moving into a house, serving Hashem"
   },
   {
    "at": 47,
-   "title": "Tefilot and Sedaka for Hanukkat Habayit",
-   "about": "reading tefilot and distributing sedaka to aniyim"
+   "title": "Hanukat Habayit Readings and Sedaka",
+   "about": "peace in the home, reading from a book, sedaka"
   },
   {
    "at": 94,
-   "title": "Setting a Corner to Learn Torah",
-   "about": "room or corner for Torah learning"
+   "title": "Setting a Room or Corner for Torah",
+   "about": "room or corner, learning Torah, praying at home"
   }
  ],
  "unsupported": [
-  "cites",
-  "makes",
-  "boreh",
-  "olam",
-  "blessing",
-  "aniyim"
+  "teachings",
+  "words",
+  "readings"
  ],
  "claims": [],
- "summary": "Rabbi Bassoul discusses moving into a new house and doing Hanukkat Habayit. He cites the Zohar that a person says he makes the house to serve Boreh Olam, which brings blessing, peace, and kedusha. He also mentions reading from a special book of tefilot and bakashot, sedaka to aniyim, and setting a corner to learn Torah.",
+ "summary": "Rabbi Bassoul discusses teachings from the Zohar about Hanukat Habayit when moving into a new house. He mentions saying that the house is to serve Hashem, reading from a special book, and setting a room or corner to learn Torah or pray at home.",
  "subjects": [
-  "Hanukkat Habayit",
+  "Hanukat Habayit",
   "Zohar",
-  "Serving Boreh Olam",
-  "Peace in the home",
-  "Kedusha in a new house",
-  "Tefilot and bakashot",
-  "Sedaka to aniyim",
-  "Setting a corner to learn Torah"
+  "Shalom in the home",
+  "Learning Torah at home",
+  "Praying at home",
+  "Sedaka"
  ],
  "questions": [
-  "What should a person say when moving into a new house?",
-  "What does the Zohar teach about serving Boreh Olam in a new home?",
-  "What is read from a special book during Hanukkat Habayit?",
-  "Why should a homeowner set a room or corner to learn Torah?"
+  "What should a person say when building or moving into a new house?",
+  "What does the Zohar say about setting a room or corner to learn Torah at home?",
+  "What is done during a Hanukat Habayit?"
  ],
  "quality": "poor",
  "terms": "house born building case lord book corner god help peace person serve shalom zohar able according ahorecha always amen another anyan arsino aviyonin ayyad bakashot begin behold bniya braqah brings brotherhood bshar chnook coming divane forces hanukkah harmed hello home kiddusha laanim lady learn make man means mention mentioned met moving natan need new noten obviously owner people pray qatar read room scheme set shall should sidaka special state tabay tafilot tent thats therefore time torah torvotah tsev ulam vashem vaslahah veyadavta world youre",
