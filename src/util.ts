@@ -20,7 +20,11 @@ export const clock = (sec: number) => {
 };
 const dayStart = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
 export const daysAgo = (iso: string, now = new Date()) => Math.round((dayStart(now) - dayStart(new Date(iso))) / 86400000);
+// A recording with no known date (a teacher's Drive folder lists none) is given a placeholder year before 1990 that only
+// keeps the series in order; no date is shown for it.
+export const undated = (iso: string) => !iso || iso < '1990';
 export function when(iso: string, now = new Date()) {
+  if (undated(iso)) return '';
   const d = daysAgo(iso, now);
   if (d <= 0) return 'Today';
   if (d === 1) return 'Yesterday';

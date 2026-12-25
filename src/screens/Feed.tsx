@@ -9,7 +9,7 @@ import { NONE, TODAY, activeCount, applyFilters, continuing, setFilters, todays,
 import { IX } from '../icons';
 import { ViewToggle } from './Home';
 import { IWave } from '../icons';
-import { classShare, clock, initials, matchesTopic, minutes, newFromFollowed, rank, shareLink, daysAgo, sized, findClasses, classesNaming, perashaNow, embedSrc } from '../util';
+import { classShare, clock, initials, matchesTopic, minutes, newFromFollowed, rank, shareLink, daysAgo, sized, findClasses, classesNaming, perashaNow, embedSrc, undated } from '../util';
 import { matches, sameAsSearch } from '../search';
 import { IHeart, IPause, IPlay, ISave, ISaved, ISearch, IShare, IInfo } from '../icons';
 import { Embed, KolActs, Trouble, retryOlder, tubeLink, tubeSrc, useTube } from '../states';
@@ -452,7 +452,7 @@ export function Feed({ data, startId: linkId, topic, setTopic }: { data: AppData
           <div className="sheet-back" onClick={() => setAbout('')}>
             <div className="sheet about" role="dialog" aria-label="About this class" onClick={(e) => e.stopPropagation()}>
               <h2>{c.title}</h2>
-              <p className="muted flush">{[teacher(c.teacherId)?.name, c.show && c.show !== c.teacherId ? 'From ' + teacher(c.show)?.name : '', 'Uploaded ' + new Date(c.date).toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' }), minutes(c.durationSec), c.film ? 'Sound only' : c.kind === 'video' ? 'Video' : ''].filter(Boolean).join(' · ')}</p>
+              <p className="muted flush">{[teacher(c.teacherId)?.name, c.show && c.show !== c.teacherId ? 'From ' + teacher(c.show)?.name : '', undated(c.date) ? '' : 'Uploaded ' + new Date(c.date).toLocaleDateString(undefined, { month: 'long', day: 'numeric', year: 'numeric' }), minutes(c.durationSec), c.film ? 'Sound only' : c.kind === 'video' ? 'Video' : ''].filter(Boolean).join(' · ')}</p>
               {c.summary && <p className="answer-sum flush"><span className="ai-tag">AI summary</span> {c.summary}</p>}
               {c.kind === 'audio' && (c.chapters || []).length > 0 && <>
                 <div className="label">JUMP TO A PART</div>

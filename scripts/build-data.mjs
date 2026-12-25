@@ -285,6 +285,26 @@ for (const src of settings.halakhaSites || []) {
   } catch (e) { console.log(`  ! ${src.name}: could not be read (${String(e.message).split('\n')[0]}); its recordings are missing from this update`); }
 }
 
+// ---- A teacher's own Google Drive folder of recordings (content/settings.json → drive) ----------------------------------
+// The folder is listed by hand (the "List a teacher's Drive folder" workflow) into content/drive/<teacher>.json. The
+// recordings stay in the teacher's Drive and play from there. Drive's shared page gives no dates, so each recording
+// gets a placeholder date before 1990 that only keeps the series in its own order (first recording first on the
+// teacher's page); the app shows no date for these.
+for (const src of settings.drive || []) {
+  try {
+    if (!teachers.some((t) => t.id === src.teacherId)) throw new Error(`no teacher "${src.teacherId}"`);
+    const listed = await json(`content/drive/${src.teacherId}.json`);
+    const files = [...listed.files].sort((a, b) => (a.path + a.name).localeCompare(b.path + b.name, 'en', { numeric: true }));
+    const base = Date.UTC(1980, 0, 1);
+    files.forEach((f, i) => {
+      const name = f.name.replace(/\.[A-Za-z0-9]{2,4}$/, '').trim();
+      classes.push({ id: `gd:${f.id}`, teacherId: src.teacherId, title: `${src.prefix ? src.prefix + ' ' : ''}${name}`, date: f.created || new Date(base + (files.length - i) * 60000).toISOString(), durationSec: 0,
+        audioUrl: `https://drive.usercontent.google.com/download?id=${f.id}&export=download&confirm=t`, image: '', link: `https://drive.google.com/file/d/${f.id}/view`, topic: src.topic || null, kind: 'audio' });
+    });
+    console.log(`✓ ${teachers.find((t) => t.id === src.teacherId).name}: ${files.length} recordings from Google Drive`);
+  } catch (e) { console.log(`  ! Drive folder for ${src.teacherId}: ${String(e.message).split('\n')[0]}`); }
+}
+
 // ---- The old site's own archive ---------------------------------------------------------------------
 const docs = [];
 {
