@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:d61e59e5-9379-44e2-b013-095df5a99f43",
+ "title": "Unpacking Midrash Perashat Mishpatim Episode 5 - What’s In It For Me?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Justice in Parashat Mishpatim",
+   "about": "laws of a functioning society and justice system"
+  },
+  {
+   "at": 46,
+   "title": "The verse against taking bribes",
+   "about": "Shohad blinding the wise and corrupting justice"
+  },
+  {
+   "at": 94,
+   "title": "Rabbi Abahu's parable of the eye doctor",
+   "about": "paying an eye doctor versus taking a bribe"
+  },
+  {
+   "at": 193,
+   "title": "The word Saddikim with two yuds",
+   "about": "Midrash on the complete Saddik and bribery"
+  },
+  {
+   "at": 288,
+   "title": "Recusing when there is potential benefit",
+   "about": "promotions, money, and recusing from decisions"
+  }
+ ],
+ "unsupported": [
+  "impact",
+  "shares",
+  "illustrate",
+  "concerning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a verse in Parashat Mishpatim regarding taking bribes and its impact on a justice system. He shares a Midrash from Rabbi Abahu with a parable of an eye doctor to illustrate how bribery blinds people from truth. He also discusses a Midrash concerning the word Saddikim in this verse and explains why a person must recuse in situations involving potential benefit.",
+ "subjects": [
+  "Parashat Mishpatim",
+  "Shohad (bribery)",
+  "Justice system and truth",
+  "Rabbi Abahu",
+  "Parable of the eye doctor",
+  "The word Saddikim written with two yuds",
+  "The complete Saddik",
+  "Recusing from decisions with personal benefit"
+ ],
+ "questions": [
+  "Why does the Torah warn against taking bribes in a justice system?",
+  "What parable does Rabbi Abahu share regarding an eye doctor and bribery?",
+  "Why does the Midrash note that the word Saddikim appears with two yuds in this verse?",
+  "What should a person do when faced with a decision that offers potential personal benefit?"
+ ],
+ "quality": "good",
+ "terms": "justice take truth cannot people torah willing bribe bribery decision midrash pay written bribes even eye hes money person problem system taking away blind day doctor eyesight functioning involved pasuk place potential righteous society acting back beautiful benefit certain clearly continue dollars every find fix himself hope laws make mashal may pervert perverts promotion recuse show telling thank theres time yuds 22nd abhi abhu ability able affect ahead amar amazing anonymously another antiskele avgim become benav bet cant chet clarity class come complete completely continues conversation corrupt corruption corrupts couple creating creation dekim discussing doesnt donated everyone family fashion focus following fully gives great handle hash highlight highlights honor however human integral intrinsically kinds kiyashohad less lose made maintain making meaning member meted mishpatim mitzvot must nature needs next nonetheless often open ourselves panasha panashat parable parasha part perek pervasive pervasiveness perverting pikhim pocket power promise promised psyche rabbis reason refer render rest root seeing severe severity shabbat sheadam should siddiquim situations somebody speak speaking stands status still sure table taken today true trust turn tzadik unbiased unpacking viseleft vresa weeks whatever wise within word words yaaver yod yud yudas",
+ "words": 819,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

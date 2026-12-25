@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:133b5b76-701c-482a-b184-9f329ec3230f",
+ "title": "Unpacking Midrash Perashat Mishpatim episode 3 - Open Doors, Close Doors",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Ebed Ivri Refusing Freedom",
+   "about": "six years of service, seventh year freedom, servant refusing to leave"
+  },
+  {
+   "at": 56,
+   "title": "Why the Doorway?",
+   "about": "piercing the ear at the doorpost, yobel, question of the Midrash"
+  },
+  {
+   "at": 103,
+   "title": "First Midrash: Witness to the Miracle in Egypt",
+   "about": "mezuzah, passing over homes in Egypt, choosing a human master over Hashem"
+  },
+  {
+   "at": 150,
+   "title": "Second Midrash: Hashem Opens the Door",
+   "about": "Hashem opening the door to freedom, servant closing it willingly"
+  },
+  {
+   "at": 196,
+   "title": "Life Lessons on Fear of Change and Opportunity",
+   "about": "taking risks, walking through open doors, not shutting out growth"
+  }
+ ],
+ "unsupported": [
+  "servant",
+  "chooses",
+  "service",
+  "shares",
+  "must",
+  "drawing",
+  "interpretation",
+  "recognizing",
+  "rather",
+  "shutting",
+  "fear",
+  "refusing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the law of the Ebed Ivri in Parashat Mishpatim, focusing on the servant who chooses not to go free after six years of service. He shares two explanations from the Midrash as to why the servant's ear must be pierced specifically at the doorway and doorpost. Drawing from the second interpretation, Rabbi Tobias explains the life lesson of recognizing when Hashem opens doors of opportunity rather than shutting them out of fear or comfort.",
+ "subjects": [
+  "Parashat Mishpatim",
+  "Ebed Ivri",
+  "Piercing the ear at the doorway",
+  "Yobel",
+  "Mezuzah and the Exodus from Egypt",
+  "Bore Olam",
+  "Midrash on Parashat Mishpatim",
+  "Embracing opportunities and overcoming fear"
+ ],
+ "questions": [
+  "Why must a Jewish servant who refuses to go free have his ear pierced at a doorway?",
+  "How does the Midrash connect the doorpost in Parashat Mishpatim to the Exodus from Egypt?",
+  "What symbolic meaning does the Midrash find in an open door versus a closed door?",
+  "Why might a person be tempted to close doors of opportunity in their own life?"
+ ],
+ "quality": "good",
+ "terms": "slave dont door afraid free midrash whats bring doorway jewish opportunity people saying youre change comfortable inside life move new olam opportunities shut thats answer close day given hes look make master passed slamming theyre torah able ahead another baruch continue decision doorpost doors ear egypt famous first follows forward giving happens homes hope mezuzah open opened opening parasha person risks six stand take thank took unpacking walk weeks window year years 20th 50th act adon alav amara amount anonymous answers asks bare beautiful becomes beth big bode bodeo boray bore borei bottom brings children class closing commit conscious consciously conversation cycle days deciding difference discusses doesnt ebed essentially even everyone explanation fantastic forever freedom gave goes great hakadosh happening hashem higiyas honor house however human icons important istakhriz ivri jump kadosh laid lam last least leave lesson line longer love made man manol married meaning miracle mishpatim mitzvah mitzvot moment night offer opposed parashat particularly pasuk pierce pierces place problem question rabbis reads reason seventh sez shabbat shanim shavru side slam slavery specifically spent sponsored spot start sure symbols takes taste teaches tells therefore thoughtful time times tisket today understand valid volition wants wing witnesses wonderful works world yovel",
+ "words": 898,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

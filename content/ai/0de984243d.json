@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:52a7e88f-ed30-40e7-9117-716e90a941bd",
+ "title": "Unpacking Midrash Perashat Mishpatim Episode 4 - The Good Samaritan",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Damages in Parashat Mishpatim",
+   "about": "laws necessary for a functioning society and tort liability"
+  },
+  {
+   "at": 103,
+   "title": "Midrash on Obstacles in Public",
+   "about": "extending responsibility to any obstacle in the public area"
+  },
+  {
+   "at": 165,
+   "title": "Mutual Responsibility in Society",
+   "about": "taking care of public spaces and looking out for each other"
+  }
+ ],
+ "unsupported": [
+  "extends",
+  "liability",
+  "impart",
+  "broader",
+  "taking",
+  "mutual",
+  "spaces"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the laws of damages in Parashat Mishpatim and presents a Midrash that extends liability to any obstacle placed in a public area. He explains how these laws impart a broader lesson about taking mutual responsibility for public spaces and looking out for one another in society.",
+ "subjects": [
+  "Parashat Mishpatim",
+  "Midrash",
+  "damages and torts",
+  "obstacles in public areas",
+  "mutual responsibility",
+  "civic duty"
+ ],
+ "questions": [
+  "What does the Midrash teach regarding obstacles placed in public areas?",
+  "Who is responsible when an object causes harm in the public domain?",
+  "What broader lesson about civic responsibility does Parashat Mishpatim convey?"
+ ],
+ "quality": "good",
+ "terms": "take public happens person damage hole responsibility responsible somebody torah area day laws theres around care causes drive else make pasuk arena baal coming cover damages elses everybody functioning garbage help home hope lamed lesson made midrash mishpatim negligent obstacle pay pick pitch property seconds seems shalem society street telling thank thats world 21st accident age ahead aleph already animal anonymously baadam baala back began belongs bet better blocking body bor bori brooklyn brought build cant category cause caused causing chamor chayab children citizen classes continue continues conversation creates dalet damaged discusses donated dont earth eds end even everyone fails falls fantastic first follows gets gimel give governing great ground habori hands happening heart hes hiye honking honor house huzath implied important inherit ish join keep keseth knock lays live look makes means mentioned middash moving must necessary needs obligated obvious outside parasha parashah parashat part particularly patur people perekat pesukim piece place places potentially protect put puts rabbis repeating safe safer second shabbat shamashor sidewalk simple small specific streets sure talking therefore theyre today todays together took torts traffic unpacking upstanding valakalim vehameti velo venafal walk weeks whole without words writes yashiv yichasenu yikhre",
+ "words": 702,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
