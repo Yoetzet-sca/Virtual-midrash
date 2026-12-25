@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7gc9xJPawbDHE5ldmXai7l",
+ "title": "Rabbi Joseph Dana – Berachot 23a | Weekday Gemara #367",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tefillin in a Permanent Bathroom",
+   "about": "Ravina, Rav Ada bar Matana, wearing tefillin to urinate"
+  },
+  {
+   "at": 142,
+   "title": "Fears of Passing Gas or Bowel Movements",
+   "about": "bet ha-kisei kavua, bet ha-kisei arai, reasons for prohibition"
+  },
+  {
+   "at": 595,
+   "title": "Bet Shammai on Placing Tefillin",
+   "about": "removing tefillin four amot away, window sill"
+  },
+  {
+   "at": 843,
+   "title": "Bet Hillel and Rebi Akiva",
+   "about": "holding in hand, wrapping in a garment"
+  },
+  {
+   "at": 1151,
+   "title": "The Story of the Scholar and the Prostitute",
+   "about": "false accusations, jumping from a roof, takana"
+  },
+  {
+   "at": 1393,
+   "title": "Rats and Passersby Taking Tefillin",
+   "about": "windows facing inside or outside, bringing tefillin inside"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "bowel",
+  "movement",
+  "movements",
+  "passersby"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana studies the Gemara in Berachot 23a about entering a bathroom while wearing or carrying tefillin. He examines the differences between a permanent and a temporary bathroom, focusing on fears of passing gas or having a bowel movement. He also explains the opinions of Bet Shammai, Bet Hillel, and Rebi Akiva, along with the story of a scholar that led to a rabbinic takana.",
+ "subjects": [
+  "Berachot 23a",
+  "tefillin in a bet ha-kisei",
+  "bet ha-kisei kavua and bet ha-kisei arai",
+  "opinions of Bet Shammai and Bet Hillel",
+  "view of Rebi Akiva",
+  "passing gas while wearing tefillin",
+  "placing tefillin on a window sill",
+  "story of the scholar and the zona",
+  "rats taking tefillin",
+  "takana of the Hakhamim"
+ ],
+ "questions": [
+  "Is one allowed to enter a permanent bathroom while wearing tefillin to urinate?",
+  "What is the difference between a permanent bathroom and a temporary bathroom regarding tefillin?",
+  "Where does Bet Shammai say a person should place his tefillin before using the bathroom?",
+  "How does Bet Hillel rule about holding tefillin inside the bathroom?",
+  "What happened to the scholar that caused the rabbis to make a takana about tefillin?"
+ ],
+ "quality": "good",
+ "terms": "bathroom youre put thats tefillin good theres dont gemara number walk guy used question doesnt take theyre people rabbis allowed rabbi rats window another different happened hes open problem alright away even fear goes hand outside pass answer kavua later made opinion second shirt side windowsill bet bring came cant difference exactly floor gave hands holding leave permanent saying talking took urinate wall gas head hear hold may reason shammai thank walking wear wearing allow already amot bed cannot case day facing first ill inside look make matter part point public rosh sill spot street structure time told use whats yet always arm bahen bedroom beit betakiseh beth better big bottom braytah come comfortable correct didnt disgusting fearful feel grab guests guys haki hasnt hazan hell himself killed line listen man moment name order previously prohibited rat seems shema story though throws town walks ways went wore yipane akiva arai area argue ask back betaki betta bidigdo brings care carry clean cloth coming common cover covering covers decree dirty done door embarrassing ever everythings exist fall fiat field four gone grabbing happen huh ida imagine item jackie job kabuah keep kept kiseh kisei kuracha limiting lord machloka market means morning near need nervous night nothing place probably pull putting rambam rashi rather rebi revealed rip rolling satchel scared scholar sees sense services shes sides situation steal step students sudden suspect takana takes tash tell temporary tesh test therefore tomorrow tosafo towards ubain understand wait wherever words wrap wrapping zona zonat abib according across adab against airport akhbarim aleph alone alternative amarle amen amrida amut analyze anan anymore anyone arabim aray arguing around asa ashi asking available azur badly bagalui baguette bahem bait bank baqiva baqivas baran barishona barmatana bathrooms bathym bbigdo beach behind berosho beta betah betelel bethach bethe bethlehel beti beyado bim bizayon bizayona bmidrash braithah braytota bright brought bshamat business called car carrying cashed cashew catch certain changes chashinan check chilem chinese choice chum comfort comment commented commenting conclude conclusion confession connected continues contradict contradictory crazy damn days degrading deposit derachim deshut developing devil die died direct directable disagrees displaying disrespectful distraction divides dock dog domain dragged dragging earlier either ela emma end enter erwin eventually everyone exaggerated falls fanny feet fields find flip forget front full funny gemaras gezera gimel girsah gospel gotta government great ground guard guarded hachamim hakeseh hakisei halcha halon hamidrash handed handle hanging hanunah hanya happening harabim harm hashinan hayshinan hazit heard heres heroin hidden highway hillel hillels horrible hush hushot iba implications important indication instances ive jumped kaamad kaboah kav key kill kish kisya konacha korah korean laid leaf leal lean leaned learning leaving lehashitin lehu lele lemaaset letting level light limpah living loose lose love maaseh machloque mad making maple massage matanah meaning mention metipilin metro microfiber midrash mishale morris mort mouth moves must mutar naaz nastiness nazlinotan nearly necessarily nervousness never next nicely nikhna nobody nodding normal omanichim omer omrim ones onto openly opens opinions opposite original otan others otherwise overdoing overeh oxford pacquiao pay pepherin permitted person peveline pibilin picturing piece plausible points possibly power pragmatic presenting pretty primitive prohibition prostitute pulling rav ravada ravina read real regular reserved reshut ring roof rumors run running samukh scenario scenarios section secure seeking set shari shigai shot should shrutan shutana sifilin simply since sir solve somebodys sometimes son sorry sound stay still streets sugya sure swanak taken talk talks tanurabanan tanya taught technique teferin teffy tefillim telling tells tephi terms tesha teshazi three tifelinos tiffany tight torah tosafot toss tourists traveling true try type typically ubyado ukishu unravel urinal urinating urine veasur vela vena venotlin version view vinafle virus vnikna walked wasnt water week weigh weve whatever whos windows witness wont work wow wrapped yalehu yehuk yoteh youd zimin",
+ "words": 4299,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

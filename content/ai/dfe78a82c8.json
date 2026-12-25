@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ifd03zhwr",
+ "title": "Aharon as a ‘Nabi’ of Moshe",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Aharon as Moshe's Nabi",
+   "about": "Akedat Yitzchak on Perashat Va'era, Moshe's speech impediment, and Hashem's response"
+  },
+  {
+   "at": 62,
+   "title": "Moshe as Elohim to Par'o",
+   "about": "The dynamic between Moshe, Hashem, and Aharon as spokesman"
+  },
+  {
+   "at": 120,
+   "title": "The Pitfall of Familiarity for Nebiim",
+   "about": "How constant preaching led to loss of kavod for Nebiim"
+  },
+  {
+   "at": 187,
+   "title": "Elevating Moshe's Reverence",
+   "about": "Moshe remaining exalted while Aharon addresses the people and Par'o"
+  },
+  {
+   "at": 252,
+   "title": "Preserving Moshe's Kavod",
+   "about": "Moshe's honor remaining intact behind Aharon's public role"
+  }
+ ],
+ "unsupported": [
+  "commentary",
+  "serving",
+  "protected",
+  "public",
+  "preserved",
+  "reverence",
+  "pitfall",
+  "familiarity",
+  "preserving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani explores the commentary of the Akedat Yitzchak (Rabbi Yitzchak Arama) on Perashat Va'era regarding the dynamic between Moshe and Aharon. He explains how Aharon serving as Moshe's spokesman or Nabi was a strategic solution that protected and elevated Moshe's kavod before Par'o and the people. The class highlights why distance from constant public preaching preserved the awe and reverence due to Moshe.",
+ "subjects": [
+  "Perashat Va'era",
+  "Akedat Yitzchak",
+  "Rabbi Yitzchak Arama",
+  "Moshe",
+  "Aharon",
+  "Par'o",
+  "Role of a Nabi",
+  "Kavod of Moshe"
+ ],
+ "questions": [
+  "What does the Torah mean when it calls Aharon the Nabi of Moshe?",
+  "Why was Moshe concerned about his speech impediment before Par'o?",
+  "How did having Aharon speak on Moshe's behalf elevate Moshe's honor?",
+  "What negative phenomenon often affected Nebiim who preached constantly to the people?",
+  "How did Hashem turn Moshe's perceived weakness into a strategic advantage?"
+ ],
+ "quality": "good",
+ "terms": "moshe people aharon amongst hashem kavod navi eyes onai par speaking constantly longer nabi saying arama dynamics front moshes paro person rabbi regular respected used vay yitzchak aaron able accomplished commanding dab ead effect elohim even great hes honor ill meshugayim nabiim parashat perush preaching respect side solution speak spokesman theres words yomer achicha added addition akedat akkadad arent ashea awe bchak beautiful behind bnai bonus boost brought cant cause chi command considered constant declaring distanced egypt elad elecha elevated eventual exactly exalted examples excuse fine first frequent friends gave getting gives graded gradening greater haelohim happen happens hashems hen highlights iad iar impediment instead intact interpretation jewish klo knei lack learn learning lefaro lemor listen lost make makes meaning means might mit mitzrayim name nathan needed next notes omelach opportunity order originally parasha parot pasuk pesukim phenomenon position properly provides rehenei remained remove resolve revered safatayim sallam scenario sending sent shabbat shalom shmai showing since situation situations someone speech status strategic take tatecha tell telling teshuvah testifies thats though thought tich understand unique upon uyad vaera week welcome yenevyecha zabulani zchak",
+ "words": 774,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

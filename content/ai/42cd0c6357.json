@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6UhlGDbqDiBisqtzCxWOO4",
+ "title": "Rabbi Moshe Tobal – Perasha Devarim Shabbat Hazon | Weekday Gemara",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Spies and Going Up the Mountain",
+   "about": "Perasha Debarim, the spies, going up the mountain"
+  },
+  {
+   "at": 98,
+   "title": "Rejection of the Fight",
+   "about": "warning from Moshe, fighting the enemy, teshuva"
+  },
+  {
+   "at": 256,
+   "title": "Subjugating Will to Hashem",
+   "about": "following Ratzon Hashem, Rachmana liba ba'ei"
+  },
+  {
+   "at": 364,
+   "title": "Asking a Gadol HaDor",
+   "about": "Torah sources, asking a Gadol HaDor"
+  },
+  {
+   "at": 456,
+   "title": "Hands of Moshe and the Copper Snake",
+   "about": "hands of Moshe, Nehash Nehosh, actions with heart"
+  },
+  {
+   "at": 555,
+   "title": "Bitahon and Seeking the Will of Hashem",
+   "about": "trust in Hashem, community leaders"
+  }
+ ],
+ "unsupported": [
+  "follow",
+  "balance",
+  "physical",
+  "giving",
+  "rejection",
+  "hador",
+  "bitahon"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal speaks about the sin of the spies and the people who went up the mountain to fight in Perasha Debarim. He explains that Hashem wants a person to subjugate their will to the will of Hashem, not just follow personal feelings. He also speaks about the balance between physical actions and giving one's heart to Hashem.",
+ "subjects": [
+  "Perasha Debarim",
+  "Sin of the spies",
+  "Teshuva",
+  "Ratzon Hashem",
+  "Rachmana liba ba'ei",
+  "The Ramban",
+  "Gadol HaDor",
+  "Hands of Moshe",
+  "Nehash Nehosh",
+  "Bitahon"
+ ],
+ "questions": [
+  "Why did Hashem reject the fight at the mountain after the sin of the spies?",
+  "What does it mean that Hashem wants the heart?",
+  "Can a person just be a Jew at heart without doing actions?",
+  "Why did looking at the hands of Moshe bring victory in war?"
+ ],
+ "quality": "good",
+ "terms": "hashem dont wants heart ratzon youre moshe try didnt people person thats theyre teshuvah actions ask care killed look rabbi real subjugate best doesnt fight gadol listen praying ador coming crying eat greatest happened hashems israel jew lord means point pray questions ready second seriously serving teshuva truth tzara able against arashat ashera avera back bad brings chas come communities connection die died ela fine front give hearts make mevem mitzvah nechash nechosh pesukhi place reason shabbat shemaim sin supposed take tell today torah tzadah understand used vshala wanted wasp went whatever whats whole win word ygad abwe advarim aleph allowed anyways archumaz around arshad aside asks atashivu aton averat avidah balev baloney battle bavai bayi beam bee better big biggest bitajon boy brains business case catch chazal chem children chills classes close comes community competent complement contradictory copper created crumb cure day dayatei devarim devorim dies different doctors either elaborate enemy ethchem ever every everyone exactly explanations express eyes far feel feelings feels felt fix gave good goy hand hands happen hara harm hashan hes huh husqar ill imagined intense intentioned intentions interested kashet khazal knowing knows krat last later liba life line long love maasim made map mayra medaglin mevesheh midrash misleading moriya mountain must myself necessary next nothing obviously oriz parashah parashim pasuk persons pesukim poor prasham prayed pre problem protect provoke put puts question rachmanalim rachmanat rambad rambam ramban rats realized rebelled rebelling religious remember report resheh rumba safe saw saying scare seeing seek self sent servant shalat shemaite should show side snake someone sometimes source speak spies spoke staham start started starts stings strong subjugated subjugating sudden suks summons sure talking teach teaches teaching tells thank theres thought thoughts torahs touches trust turned unfortunately uzzurs versus visit vkadesheh war week weeks whos wont words work works yad yedepu yerudhi yourself yucra",
+ "words": 1707,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

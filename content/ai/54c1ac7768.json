@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6bYKEVVQsC5wcw1o0NIBCX",
+ "title": "Rabbi David Semah – Nuggets on Perasha Behar | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 47,
+   "title": "Rashi and the Donkey Parable",
+   "about": "Rashi, donkey burden, preventing a fall"
+  },
+  {
+   "at": 156,
+   "title": "Seforno on Giving Within One's Means",
+   "about": "Seforno, charity, household, not overextending"
+  },
+  {
+   "at": 208,
+   "title": "Kindness and Decency in the Midrash",
+   "about": "Midrash, travelers, bread and water, decency"
+  }
+ ],
+ "unsupported": [
+  "teachings",
+  "quoting",
+  "brings",
+  "caution",
+  "individual",
+  "must",
+  "offering",
+  "travelers",
+  "within",
+  "means"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah explains teachings on helping a person before a heavy burden causes a fall, quoting Rashi's parable of a donkey. He brings Seforno's caution that an individual must live and not overextend their own household when giving charity. He also shares a Midrash about kindness as an act of decency, like offering bread and water to travelers.",
+ "subjects": [
+  "Rashi on preventing a fall",
+  "Parable of the loaded donkey",
+  "Seforno on charity boundaries",
+  "Household limits in giving",
+  "Midrash on kindness and decency",
+  "Bread and water for travelers in the desert"
+ ],
+ "questions": [
+  "Why is it easier to help a person before a fall than after?",
+  "What does Seforno teach about how much to give to the poor?",
+  "Why should nations have offered bread and water to the Jews if they had manna and the well?",
+  "What does the Midrash teach about kindness as an act of decency?"
+ ],
+ "quality": "good",
+ "terms": "die ist und wir der sie nicht wenn das dass ich uns bruder dann den fur give haben help jews mit sure aber guy kann need needs dank dont gut kindness live machen make mehr menschen person traveled tun verlust vielen account als auf aus decency dem didnt doch doesnt donkey ein fall geben gemeinschaft hatten hes house ihr jemand kommen mir mussen nehmen sagt sehr shit stay strength thats viele von wasser water wird abba act alkampen alles anderen anderes beer beherren beurteilen bevor bin bisschen bohls brauchen brenner brian bunch burden cant cares cause charity clouds comes coming common computer concept council dachshitzel decenzierende des different dunky dysfunktion eine einem einer einfacher even extend fallst familie famous finden forna found functionnallt geboten gedacht gehst geht gemara getren gewisse giving goes good griehen hand hart hast hear hechezaktab hell helping hilfe ignorieren ihm ihn important interesting jetzt kommt konnen leute long love man manchmal mich midrash mischra mizash moglich moglichkeit nationen neid neue nie oder parable passiert people poetig poor probleme pushen rashi read refinung rien righte road run sail scenarios sehen selbst shabbat shalom sheyaraz sich sind sollten stand still sustain take tanichehu tenden time torah traveling treating tweek tweet unsere veipo verstehe war weg wer whole wichtig wissen wow yourself zwei",
+ "words": 672,
+ "language": "de",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

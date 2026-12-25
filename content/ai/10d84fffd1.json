@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:01E1teabJPc4Me1JWcIJXr",
+ "title": "Rabbi Moshe Tobal – Perasha Matot-Masai | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Connecting Matot and Masay",
+   "about": "Hatam Sofer, Shulhan Arukh, Din and Midat Hasidut"
+  },
+  {
+   "at": 151,
+   "title": "Unique Personalities of the Shebatim",
+   "about": "Rashi, Shebet colors, individual nature"
+  },
+  {
+   "at": 243,
+   "title": "Nadarim and Eating Meat",
+   "about": "Mishkan, seudat misva, Korban"
+  },
+  {
+   "at": 404,
+   "title": "Knowing Personal Capabilities",
+   "about": "Consulting a rabbi, knowing limits"
+  },
+  {
+   "at": 450,
+   "title": "The Steipler and the Student's Kabalot",
+   "about": "Story of the Steipler reducing kabalot"
+  },
+  {
+   "at": 554,
+   "title": "True Misvot and the Forty-Two Stops",
+   "about": "Torah guidance, Al pi Hashem yahanu"
+  }
+ ],
+ "unsupported": [
+  "built",
+  "guidance",
+  "beyond",
+  "capabilities",
+  "recounts",
+  "story",
+  "reduced",
+  "student",
+  "shebatim",
+  "true",
+  "misvot",
+  "forty"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses the connection between Perashat Matot and Perashat Masay through the teachings of the Hatam Sofer on the Shulhan Arukh and Midat Hasidut. He explains that personal avodah must be built on the Torah, with guidance from a rabbi so a person does not push beyond his capabilities. He also recounts a story of the Steipler who reduced a student's list of kabalot.",
+ "subjects": [
+  "Perashat Matot",
+  "Perashat Masay",
+  "Hatam Sofer",
+  "Shulhan Arukh",
+  "Mishna Berura",
+  "Midat Hasidut",
+  "Nadarim",
+  "Seudat Misva",
+  "Rabbi Chaim Kanievsky",
+  "The Steipler",
+  "42 Masaot"
+ ],
+ "questions": [
+  "How does the Hatam Sofer connect Shulhan Arukh with Midat Hasidut?",
+  "Why should a person consult a rabbi before accepting extra kabalot?",
+  "What did the Steipler do when a student showed him a long list of kabalot?",
+  "How do the 42 stops of Kelal Yisrael in Perashat Masay relate to personal avodah?"
+ ],
+ "quality": "good",
+ "terms": "person hashem every himself hes mitzvah thats eat meat rabbi bring make torah keep parashat personality shabbat didnt everyone talking wants aruch color exactly good higher israel must people rebbe screamed shulchan single stapler stipler upon whole within accept allowed came chameen different dont even father group matot move number point remembers saw sofer supposed sure themselves try unless whatever whats work able adin asur based beginning best brought called care come connection doesnt explains fact feel find forgot foundation guy hakodesh halacha halachah happened heard high holy however ideal khatam knows list meaning mechalal mekar meshkan michalel nature pamedvay performing piece ruach serve shelzeh shevets someone stop stops suda take talks thank therefore theres time times towards uncles understanding unique use week works youre abrita abudat actors ahead alike alive among anymore anytime anyways arachayims asked attempt avatah avodah bachor bachur back backyard bar barbecue barura bear became beit bet beth better breakdown breaks build bunny call cannot capable careful case chachan chaim chassidut chatam chathams chazal closer comes coming commentaries community connect consider couldnt course cow cut darim day design develop difference din discuss enhance eskava ever everyones exceed excuse excuses extra falls far feelings fehem first grew guided happen hasidut holding human idea ideas ill important impose impossible improve intentioned kabalot kalal kaviachol keeping keshem ketzivo kidurim kiriatsky klai knew korban kufca lach lalaur level levels life lifnu live lmaseh longest look looked lord maasei maatot majidah making maran masaot masay maset masseh mazel mid midad midari midat middash mind mine mishkan mishnah mishra mitesh mitsuyan months motar movement musag mutar nadarim neck need nervous nether nidarin normal ofer open oppose outstanding overstep overstepping parashah parashiyot partsu pediyon perceives personal persons poskim poteros push pushes rabbis ramah rashi read reason regular relevant religious remember rip run scary schedule school scream sees sera seymour shachanaruch shadet shavot sheen shemani shevet shlavim shochet should siyum slaughter slav sohan sorry spoke starts steaks still strengths suudat tadiq tamit teaches tell telling terefa teshuvah teshuvot thanks though three today together travels truth twice tzimu tzivo usually wanted weeks werent whenever without working world wow yachanu yet yisaf yisrael yomza yourself zerudah",
+ "words": 1707,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

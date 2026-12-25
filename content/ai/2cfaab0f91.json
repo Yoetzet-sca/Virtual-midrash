@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2FBkgEJAJtEqgghG4JpKAN",
+ "title": "Hobot HaLebabot Episode 50",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Recap: Doubt and vulnerabilities",
+   "about": "evil inclination attacks through doubt"
+  },
+  {
+   "at": 119,
+   "title": "Hobot HaLebabot on desires and thoughts",
+   "about": "categories where the evil inclination attacks"
+  },
+  {
+   "at": 166,
+   "title": "Moral courage and Hanifa",
+   "about": "peer pressure and flattery of others"
+  },
+  {
+   "at": 220,
+   "title": "Thinking you deserve more",
+   "about": "complaints about money, success, and health"
+  },
+  {
+   "at": 321,
+   "title": "Perfection and giving up",
+   "about": "feeling an effort is worthless if not perfect"
+  },
+  {
+   "at": 372,
+   "title": "Taking a break and wasting time",
+   "about": "putting off Torah study to watch TV"
+  },
+  {
+   "at": 481,
+   "title": "Regretting good deeds",
+   "about": "wondering if charity or attending class was worth it"
+  },
+  {
+   "at": 527,
+   "title": "Authentic worship and room for growth",
+   "about": "Bore Olam and moving closer to greatness"
+  }
+ ],
+ "unsupported": [
+  "tempts",
+  "demand",
+  "reward",
+  "quit",
+  "reminding",
+  "listeners"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines teachings from Hobot HaLebabot about how the evil inclination works to lead a person astray. He describes how the Yetzer Hara tempts people to give up moral courage, demand more reward from Bore Olam, quit when they cannot achieve perfection, waste time, and regret good deeds. He concludes by reminding listeners that life is a slow process of growth toward greatness.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Yetzer Hara",
+  "Hanifa",
+  "Peer pressure",
+  "Moral courage",
+  "Bore Olam",
+  "Shaar Yihud HaMaaseh"
+ ],
+ "questions": [
+  "How does the Yetzer Hara tempt a person through peer pressure and Hanifa?",
+  "Why does the evil inclination tell someone that they deserve more money and success from Bore Olam?",
+  "How does the Yetzer Hara discourage someone who cannot achieve perfection?",
+  "How does the evil inclination encourage a person to waste time?",
+  "Why does the evil inclination make someone regret giving charity or attending class?"
+ ],
+ "quality": "good",
+ "terms": "youre perfect worth areas good take already break deserve time try should thoughts dont doubt hara hes move towards yitzhara believe day else even evil game trying care certain doesnt everybody give giving inclination learn make may missed moral never shouldnt taking thank thats vulnerability wouldnt yetzir yetzirah youll advantage cant capitalize categories class closer courage didnt enough fact first god great head keep leading life need number olam rather stresses vulnerabilities weaknesses work yitzhak yourself accepted achieve alone arent astray attack authentic away busting causes chavot confusion crowd ended enjoy extent getting ground guy halevavot happy hope ideas inappropriate island isnt leave money next nick night nobody others ourselves particularly path people person pleasures procrastinate put question rana religion saying sit standing still struggle talked theres together wants whether yetzer yitzher 22nd able according adah ahead always antithetical applause appreciation ask attacks attractive bait baruch based becoming began begin best better bode bore borei build call capitalizing cared cares category caused certainly cetera charity children circle classes come concept cool course creating creeps dealing decides deed desires different discuss discussed discussing disheartening done doubts drink driven earlier eat either elusive enjoying every everyone eyes facilitate fall fantastic fashion feel feet finally fine fit five flatter flattery floating four franco friend gave gets gives goal goals gods goes greatness growth hadah hakadosh hanifa happen happens happier haraa haraf harah hard health hedadah help high holidays home honor hours house identified inclined infuse infuses instead introducing involved issues itll joey kids kinds larger lastly lead learning lights list listed living look maaseh making matter meaningful merry method minutes minyan months morning moves moving name narrowed needle nicer nothing ones onto part particular partying peer perfection pick play plays politic pray pressure prey prime principle principles process pull questions quickly rabbi range raquel reason recap regret remember responsibilities reveals room second selling serving shaar shabbat shirking shot shul side slack slow sometimes sponsored spot start starts stop stress struggling success successful supposed talking themselves third thought three today token told tomorrow torah truth understanding unhappy unless unpunished value values vulnerable warmer waste wasting watch ways weakness went whatever willing wonderful works worry worship wrong yad yankee yehuda yesterday yetzel yitzh yitzhah",
+ "words": 1794,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:04W5EPVuaPvXYB34dwUSiO",
+ "title": "Daily Mishna #78: Peah 4:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Taking down peah from dangerous trees",
+   "about": "trellis grapevines and dangerous trees"
+  },
+  {
+   "at": 61,
+   "title": "Regular fields versus dangerous cases",
+   "about": "listening to one person over others"
+  },
+  {
+   "at": 112,
+   "title": "Trellis grapevines and dekel in Mishna 4:2",
+   "about": "rules when poor people want to compete"
+  },
+  {
+   "at": 159,
+   "title": "Listening to one person who follows halakha",
+   "about": "following the correct halakha"
+  }
+ ],
+ "unsupported": [
+  "dekel",
+  "occurs",
+  "versus",
+  "single",
+  "rest",
+  "group",
+  "taking",
+  "cases",
+  "follows"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 4:2 regarding peah from a trellis grapevine or a dekel. It explains what occurs when poor people ask to compete for produce versus having the owner take it down and hand it out equally. It reviews why the owner listens to a single person rather than the rest of the group.",
+ "subjects": [
+  "Mishna Peah 4:2",
+  "Trellis grapevine (dalit)",
+  "Dekel",
+  "Peah from trees",
+  "Handing out peah equally",
+  "Anayim",
+  "Dangerous trees"
+ ],
+ "questions": [
+  "When does an owner take peah down from a tree to hand it out equally to the anayim?",
+  "Why is climbing a trellis grapevine or a dekel considered dangerous for poor people?",
+  "What happens if most people want to compete for peah but one person asks the owner to hand it out?",
+  "What rule applies if all 100 poor people ask to compete for peah on a dangerous tree?"
+ ],
+ "quality": "good",
+ "terms": "owner hand people person produce compete gets rather situation dangerous dont listen take trellis case grapevine mishnah saying allowed anayim equally even pick tree wed whoever aph bdalit certain climb come either halakha hes hurt left peah poor regular situations somebody theyd top trees waiting whos aniim aniyim asking aumunim bihalacha bottom choice climbs comes connected continuation correctly dipam discussed done end enochin established fall falls field first fruits getting hachavim handed high himself isnt keep kittin knows last lavoz lavvoz mashma mentioned onto opposed order point previous responsible seems shaky slide smooth someone standing telling thats therefore told trunk ubedekel vineyard whatever youd",
+ "words": 647,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:222WkS4CoLt4dkSfAHsyqt",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 19 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Nevi'im Pesukim in Zichronot",
+   "about": "Pesukim of Nevi'im, Yirmiyahu, chesed in the desert"
+  },
+  {
+   "at": 120,
+   "title": "The Berit in the Pesukim",
+   "about": "exile of ten tribes, Berit in Torah, Ketuvim, and Nevi'im"
+  },
+  {
+   "at": 225,
+   "title": "Akeda and Promises to Abraham Avinu",
+   "about": "introductory paragraph, Akeda of Yitzhak, attribute of mercy"
+  },
+  {
+   "at": 333,
+   "title": "The 10th Pasuk and Moshe",
+   "about": "exile, remembering Egypt, Kiddush Hashem"
+  },
+  {
+   "at": 443,
+   "title": "Request for Am Yisrael",
+   "about": "closing of Berakha, remembering the Berit, redemption"
+  }
+ ],
+ "unsupported": [
+  "mentioning",
+  "asks"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the Pesukim of the Nevi'im in the Berakha of Zichronot and the theme of Hashem remembering the Berit with Am Yisrael. He examines prayers mentioning the love of the forefathers, the Akeda of Yitzhak, and the promises made to Abraham Avinu. He explains that the Berakha asks Hashem to remember this history and redeem Am Yisrael as a whole.",
+ "subjects": [
+  "Berakha of Zichronot",
+  "Pesukim of the Nevi'im",
+  "Berit",
+  "Yirmiyahu",
+  "Ten tribes of Israel",
+  "Ya'aleh Veyabo",
+  "Akeda of Yitzhak",
+  "Abraham Avinu",
+  "Kiddush Hashem",
+  "Redemption of Am Yisrael"
+ ],
+ "questions": [
+  "What do the three Pesukim of the Nevi'im in the Berakha of Zichronot speak about?",
+  "How many of the Pesukim in Zichronot mention Hashem remembering the Berit?",
+  "What introductory paragraph is said before mentioning the Akeda of Yitzhak?",
+  "What promises to Abraham Avinu are recalled in the Berakha of Zichronot?",
+  "Why does the prayer ask for Am Yisrael as a whole instead of individual requests?"
+ ],
+ "quality": "good",
+ "terms": "hashem remember therefore berit idea people love pesukim remembering abraham brit jewish pasuk asking chesed day dont made mercy notice torah amisel beracha early good neviim paragraph promise promised request requesting sacrifice saying should three times upon willing abandon action akhidah anger bless bring call ears egypt every exile fact first follows form fulfill generations great holiday invoking israel ketuvim leave make morning moshe often ones ourselves overcome permanent point positive promises redemption remembers sake save shibuah show theyre took treaty year yerushalayim yisrael yitzhak young youre zichronot 10th achyedah add adol adonai akedah amor announce attribute attributes avinu away baruch beginning berakha besides bmina brashem brechah byavu care children city clear clearly closes closing comes conquer continuing covenant days deciding dedicate dedicated dedication desert effectively elohim end enemies enough entered ephraim establish eternal even evils evoke face fate find forefathers forgotten fully future galut god goodness granted hajim hatah help helping high history impact individually innards introductory judging kadesh kiddush kindness known land loyal makes married might miss mitaayad moments mosheel multiple nation navy need nothing number order part pesuk pesukims portion positively powerful prayers precious read real recently redeem return sacrifices sense sidur similar single sinning son stand starts stay step strong take taking talk telling ten thats theres third though throughout time towards tremendous tribes troubles turechag turn twice upcoming uraich whats whole yaalei yearn yenriyahu yitzchak youll",
+ "words": 1096,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

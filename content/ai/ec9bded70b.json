@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5VQT24w9VgRzQg4tjeUiD9",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 18 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Judgment of Countries in Zikhronot",
+   "about": "Al HaMedinot sword warfare peace famine abundance"
+  },
+  {
+   "at": 55,
+   "title": "Universal Judgment of Individuals",
+   "about": "actions plans internal thoughts desires"
+  },
+  {
+   "at": 153,
+   "title": "Noah as an Example of Loyalty",
+   "about": "loyalty positive judgment children"
+  },
+  {
+   "at": 199,
+   "title": "Pesukim from the Torah",
+   "about": "positive remembrance Noah in the teba"
+  },
+  {
+   "at": 251,
+   "title": "Pesukim from Ketubim and the Berit",
+   "about": "Moshe Ten Plagues David HaMelech Yetsiat Misrayim"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the berakha of Zikhronot from the Musaf prayer of Rosh Hashanah, focusing on the paragraph Al HaMedinot. He explains how Hashem judges countries for peace or warfare and examines each person's actions, thoughts, and plans. He also reviews pesukim from the Torah and Ketubim that describe Hashem remembering Noah, the Berit, and the Jewish people in Egypt.",
+ "subjects": [
+  "Berakha of Zikhronot",
+  "Musaf of Rosh Hashanah",
+  "Judgment of countries on Rosh Hashanah",
+  "Al HaMedinot",
+  "Noah and the Teba",
+  "Moshe and the Ten Plagues",
+  "Pesukim from the Torah and Ketubim",
+  "Remembering the Berit",
+  "David HaMelech"
+ ],
+ "questions": [
+  "What does Hashem decide for countries on Rosh Hashanah according to Al HaMedinot?",
+  "How does Hashem judge individual people and their internal thoughts on Rosh Hashanah?",
+  "Why is Noah mentioned as an example of loyalty to Hashem?",
+  "What positive remembrances are mentioned in the pesukim of the Torah and Ketubim?"
+ ],
+ "quality": "good",
+ "terms": "hashem day noah remember remembering remembers take teva actions comes egypt good hashanah judgment people positive rosh therefore thoughts three youre act came countries death embarrassed enable first god internal jewish judged ketuvim loyal medinot mitzlame never neviim number order paragraph second yitzhiat zichronot abundance actual afanechaba alam allah amalek bad barachah beginning begins berakha berit boyu brechah bringing brings brit children classic come conclusion constantly continue continuing couple david dean decide decided desires didnt different done elaborates else end ended eternally everybody everyone example face fact fail faith famine fear fill filled food forget formation front give hameen hamelech heed help hes high holidays idea individuals itself keep kulayisuraz land later life makes man mention merciful mercy mind morning moshe musaf naviim next note notice opposite pasukah peace perekin person pesachim pesuk pesukim pisukim plagues plans prayers process put rather reduce remembrance reproduce running saw sechidah secret send settle similar since someone specific starts stayed stick stock successful sure surrounding sword takes talk tavid ten time torah treaty type universal warfare waters world yet youll zed",
+ "words": 605,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

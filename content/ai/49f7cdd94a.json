@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0uDFoCZH7iUVF0MuNUnlzc",
+ "title": "Rabbi David Semah – Nuggets on Perasha Bamidbar | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "All Beginnings Are Hard",
+   "about": "Matan Torah, Rashi, accepting mitzvot, hard beginnings"
+  },
+  {
+   "at": 111,
+   "title": "Moshe Counting Bene Yisrael",
+   "about": "census, tents, heavenly voice, starting the mission"
+  },
+  {
+   "at": 212,
+   "title": "Tribes Camping Next to Moshe",
+   "about": "Yehuda, Yissakhar, Zebulun, learning Torah, good neighbors"
+  },
+  {
+   "at": 347,
+   "title": "Bad Neighbors and Datan and Abiram",
+   "about": "Kehat, Reuben, bad neighbors, beatings in Egypt"
+  },
+  {
+   "at": 397,
+   "title": "Daniel Itzig and Moses Mendelssohn",
+   "about": "Berlin, Pri Megadim, Moses Mendelssohn, choosing good friends"
+  }
+ ],
+ "unsupported": [
+  "teachings",
+  "taking",
+  "action",
+  "bene",
+  "power",
+  "shares",
+  "itzig",
+  "chooses",
+  "instead",
+  "datan"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah discusses teachings from Rashi on Perashat Bemidbar about taking action even when beginnings are hard. He explains how Moshe Rabbenu counted Bene Yisrael and how the placement of the tribes shows the power of neighbors. He also shares a story about Daniel Itzig to show what happens when one chooses bad friends instead of good friends.",
+ "subjects": [
+  "Perashat Bemidbar",
+  "Rashi on all beginnings being hard",
+  "Moshe Rabbenu counting Bene Yisrael",
+  "Tob latzaddik tob lisheno",
+  "Tribes of Yehuda, Yissakhar, and Zebulun",
+  "Oy lerasha oy lisheno",
+  "Datan and Abiram",
+  "Daniel Itzig and Moses Mendelssohn",
+  "The Pri Megadim"
+ ],
+ "questions": [
+  "Why does Rashi teach that all beginnings are hard?",
+  "How was Moshe Rabbenu able to count Bene Yisrael in their tents?",
+  "Why were the tribes of Yehuda, Yissakhar, and Zebulun situated next to Moshe Rabbenu?",
+  "How did living next to the family of Kehat change Datan and Abiram?",
+  "What happened to the descendants of Daniel Itzig because of his friend Moses Mendelssohn?"
+ ],
+ "quality": "good",
+ "terms": "moshe good torah thats people around front god tells back bad daniel ill rabbi youre berlin father hard house inzik jews start biggest find friend goes great guy important library rabbeinu wealthy accepting daughter dont girl hair lesson make man men moses prestigious problem rasha rebbe take tell theyre tribe tribes tzaddik went yehuda yisachar able always amount area aviram beginning big bnei bremen cant charitable come comes covering day descendant else fathers first gotta greatest hashem hell invit jewish job kahat lapelu listen made mans mendelsohn middle mission name neighbors next nice oseg parashat part religion rid stay tatan tents three tob today vienna walks wealthiest yahad years youll young zivu 1700s acceptance adler adverb affect affected alav amsterdam another answer anytime anyways apartment asha avenue baaron badness banker bankers beatings became beginnings besides boy break brings brought call called camp care children christianity christmas city class close couldnt count couple crucial dad desert didnt difficult doesnt done easy egypt eight end etha europe even exactly expect family famous favor fed fighter figure flag follow founder gatti gave germany getting giving happen happened hatzalot hazitah hazitahs heavenly hes history hit holiday including influence inspired introduced israel kedolim keep khatam king kingdom kol korachs lakumahem law laws learned learns lefiz levi live lkach look lozato mahane matan meaning mendelssohn message michelle midvar might mishpachat mitzvot momentum move naasu named neighbor nothing offended paid particle patorah paul peso pesukim picture place posse possible prima prince purchase push put rabbein rabinu rashi rashis ready reform responsibility rest rub ruvan saved searched sees sends sense setup shahaya shahayu shalimar shall shechem shecherav shecherov shem shop showed shut since sofet somehow sound speak steamy steve store student studied sufe sukkah supporters sweet talented tegel temana tent theres time told tradition travel tree turn tzaddika used vchonim versa vice voice voyage walk wanted weeks werent whatever whole whos wish women world wouldnt written yisrael yourself yudah zephan zero zibul",
+ "words": 1518,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

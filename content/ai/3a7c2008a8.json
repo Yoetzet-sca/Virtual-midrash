@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6NzH2Zor1IrcEt9kVCZfVw",
+ "title": "Daily Mishna #76: Peah 3:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Karkah Kol Shehu and Eved Kena'ani",
+   "about": "minimal land, Eved Kena'ani bill of freedom, writing all property"
+  },
+  {
+   "at": 99,
+   "title": "Keeping a Piece of Land",
+   "about": "slave not going free, flattering the slave, Bartenura"
+  },
+  {
+   "at": 223,
+   "title": "The View of Rabbi Shimon",
+   "about": "Rabbi Shimon, one ten-thousandth, subjective value, halakha"
+  }
+ ],
+ "unsupported": [
+  "happens"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 3:8 regarding an Eved Kena'ani and the concept of karkah kol shehu. It explores what happens when an owner writes over all of his property to his slave while keeping a minimal amount of land or one ten-thousandth for himself. The discussion includes the view of Rabbi Shimon and explanations from the Bartenura.",
+ "subjects": [
+  "Mishna Peah 3:8",
+  "Karkah kol shehu",
+  "Eved Kena'ani",
+  "Bill of freedom",
+  "Writing all property to a slave",
+  "Rabbi Shimon",
+  "Bartenura",
+  "One ten-thousandth of property"
+ ],
+ "questions": [
+  "How does an Eved Kena'ani acquire freedom through a document from his master?",
+  "What happens if a master writes all of his property to his slave but keeps a piece of land for himself?",
+  "Why does Rabbi Shimon distinguish between keeping a piece of land and keeping one ten-thousandth of his property?",
+  "Why does the Bartenura explain that writing the document might just be to flatter the slave?"
+ ],
+ "quality": "good",
+ "terms": "slave free land property himself thousandth freedom master goes piece shimon ten amount assume besides eved giving hes minimal mishnah therefore ben included left slaves talking assumption bar bill cant concept document doesnt give gives halacha horin karkah kol leaves make owner rabbi reb thats worth writes aside cannot certain different else even good includes kenaani last mishnayot nechasav order ownership portion reality shehu somebody subjective take tenth throws tinura value writing yourself according account achieves acquire actual away baal big cases connected considered disagrees discussion etc face feel finishing flatter freed fully gave given hakotem hakotev halachot hamah handing hanufei honin include jew jewish keeping ketubah koshehu leado leavdo leaving lekate man market mentioned mentioning mentions mind myself next non object opinion owned person perusable point possession possible proper question rather read relation relationship samlain series servant set show small sold specific specifically specify tanakh tanakhama tells tenura terms text type unidentified unless used valuation values weve whole woman wording work worker write yatsa yatsah yatsav",
+ "words": 936,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

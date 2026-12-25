@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:5dat3sg2m",
+ "title": "VID-20261029-WA0001",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Scents Used to Remove Bad Odors",
+   "about": "berakhot on smells, coffins, bathroom air fresheners"
+  },
+  {
+   "at": 51,
+   "title": "Hand Wash and Florist Shops",
+   "about": "scented soap, florist shops, flower store workers"
+  },
+  {
+   "at": 104,
+   "title": "Types of Besamim and Perfume Stores",
+   "about": "roses, trees, herbs, perfume stores, Bore Mine Besamim"
+  }
+ ],
+ "unsupported": [
+  "halakhot",
+  "reciting",
+  "pleasant",
+  "scents",
+  "used",
+  "eliminate",
+  "odors",
+  "found",
+  "shops",
+  "types"
+ ],
+ "claims": [],
+ "summary": "The class covers the halakhot of reciting a berakha on pleasant scents. It explores scents used to eliminate bad odors, such as air fresheners and hand washes, as well as those found in florist shops and perfume stores.",
+ "subjects": [
+  "Halakhot of berakhot on smells",
+  "Smells intended to eliminate bad odors",
+  "Spices placed on a coffin",
+  "Air freshener in a bathroom",
+  "Scented hand wash to remove dirt",
+  "Reciting a berakha in a florist shop",
+  "Halakhot for a flower shop worker",
+  "Birkat Bore Asay Besamim",
+  "Birkat Bore Eseb Besamim",
+  "Perfume stores and artificial scents",
+  "Birkat Bore Mine Besamim"
+ ],
+ "questions": [
+  "When is a berakha recited on a pleasant smell?",
+  "Does one make a berakha on bathroom air freshener or scented hand soap?",
+  "How often does an employee in a flower shop recite a berakha on flowers?",
+  "What berakha is recited when entering a perfume store?",
+  "Which berakha is recited on scents from trees and herbs?"
+ ],
+ "quality": "good",
+ "terms": "smell make dont perfume bad berakhah doesnt made put remove store take wash asay bathroom birkat bissameem case depends every getting hand hands meant need rice rid time today youre abad abba air alenum another artificial back besamim birachan birakha birakhah body bore boremi coffin coming darayah day dead dirt discussing enter florist freshener goes halasad herbs hey ill lakhlukh last leave mabarakim maha makes mana manetunin meti mita neb person purpose question roses samim sepacote shal since smelling smells strong thank thats therefore toab tree unless week works yourself",
+ "words": 376,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

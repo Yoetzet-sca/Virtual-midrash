@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4ZIzoYfr0Trc8rszzL5raa",
+ "title": "Rabbi Ike Hanon – Pesahim 61a, Shinui Baalim | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Shinui Kodesh and Shinui Ba'alim",
+   "about": "Korban Pesah year-round, Rav Pappa, analogy"
+  },
+  {
+   "at": 145,
+   "title": "Rava's four points on Shinui Ba'alim",
+   "about": "body invalidation, four services, death, community"
+  },
+  {
+   "at": 340,
+   "title": "Communal korbanot and ownership",
+   "about": "Tamid shel Shaharit, partnership, representation, Goyim"
+  },
+  {
+   "at": 539,
+   "title": "Examining Rava's points",
+   "about": "lav davka, psul b'mahshava, ownership after death"
+  },
+  {
+   "at": 835,
+   "title": "Rava's ruling on Shinui Ba'alim",
+   "about": "pasul, Shlamim, intent for Pesah"
+  },
+  {
+   "at": 1118,
+   "title": "Mishna: Registered people, Hasot, and the Tamid",
+   "about": "unregistered eaters, tameim, timing, stirring blood"
+  }
+ ],
+ "unsupported": [
+  "known",
+  "raised",
+  "evaluation",
+  "ruling"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses whether changing ownership, known as Shinui Ba'alim, can validate a Korban Pesah brought during the rest of the year as Shinui Kodesh does. He reviews the points raised by Rava against Rav Pappa and explains the Gemara's evaluation of those points. Rabbi Hanon then begins the next Mishna regarding slaughtering the Korban Pesah for registered and unregistered individuals, as well as slaughtering before Hasot or before the Tamid.",
+ "subjects": [
+  "Pesahim 61a",
+  "Korban Pesah",
+  "Shinui Ba'alim",
+  "Shinui Kodesh",
+  "Rava and Rav Pappa",
+  "Four services of a korban",
+  "Zerika and Kapara",
+  "Tamid shel Shaharit",
+  "Psul b'mahshava",
+  "Mishna on registered eaters",
+  "Slaughtering before Hasot",
+  "Stirring the blood"
+ ],
+ "questions": [
+  "Does a mistake in ownership validate a Korban Pesah slaughtered outside of Pesah?",
+  "Why did Rava reject the analogy between Shinui Kodesh and Shinui Ba'alim?",
+  "Which of Rava's points does the Gemara consider not exact?",
+  "What is the halakha if a Korban Pesah is slaughtered for both registered and unregistered people?",
+  "What should be done if a Korban Pesah is slaughtered before the afternoon Tamid?"
+ ],
+ "quality": "good",
+ "terms": "pesach korban ownership thats blood four question type change bring changing people owners theres kosher doesnt mistake even shlamim body death dont kodesh tamid theyre communal invalid mess apply case comes eat pasul wrong year applies meaning rava round sake services sprinkling invalidates mishnah proof saying thought time whats analogy attacks first individual make mental part person rashi shinoy six slaughter sprinkle talking yesterday able anyway back call different eating exact example hes invalidation last machloket made messed messing owner point second service slaughtered slaughtering still thank trying women according amar animal another asked baalim bdiavad bealim bgufo big brings cant catch combined communally community congeal corban difference end enough entity fact fault garbage hear interesting invalidate kasher machshava means next opinion psul rav ravah registered saw shinui shinuri stir strict therefore though true youre actual afternoon allowed anymore apapa atoned ava balim based believe ben blemish bringing brit carrying cases changes combination come conclude concludes congregation corbanot correct corvan court default ela eligible else estate exactly explains external figure gemara give gmana gmanah god good goof guess halakha individually instead kapara league least leniency line lines literally look lshem main makes mars milah nature nava new number opposed outside page papa physical possible previous pull questions rappapar reason reasons replace represented rescue rule shalami shel shinoi show shrenui side somebody sprinkled stringently supposed sure uncircumcised wanted werent weve whole wont word work yesh zirika accommodate accurate achieved affects against agents aleim alim allah already always ameh answer anyone arabahim arent arguing articulate ask assumption atonement attack attributed attributing away beamar become becomes blemishes blew bodys bonds book bothering bree brothers brought bshad bsmano called cannot cashiered catching category charles chatzot chunk circumcised claims clotting conclusion connected continues correctly cost count counter crazy create daalim dali dameh danny davka davkaninhu deal debating defend derivatives didnt died dirava discuss discussion diyavad done eaten eaters eight either erase essential every exaggerate exceptional explain finally flew follow forbid fourth front funny generation gets gives giving glot goy goyim great guena hadzat hakiro halacha hamita handle hard hashem hatzot hava healthy heirs hesach hoil holiness holy honor hugiah ideally imam impure inconclusive inherent inheritors initially intent intrinsic inui investigation katamid kavanah kibir kishinui knock knockout kodem korbanot koronbezakh kortoman korvan korvanot kosheres laarelim latamiim lav lavdafka law lcharmitah leaves lecha lenient leuchlav levels life limnuyav lishma listening lists long lord machatzita machlokit mahi mahu mainly makhluk making marta material matter meant mentioned miat might miksat minority mishumshenemar mistakes moom moon mumim name necessarily nizrak ochlev order override paid pair partner partnering partners partnership parts pasook pasool pasoul passed pasuah pay pesah phase pinchas pinhas piss poslo potentially precise presentation presented previewed problem proofs psalm psulim psulo pulling pure quick quran rabbis rafa rapa ravapah ravazs rebuttal recap receiving regular remember replacement representation rest review rishonim risk robert sanctity saves sense separate shachar shachat shachatou shachatu shafiara shahatou shalom shana shas shechita shekel shiloh should sibur sick significant similar since smaller son soon sorry sound spoken stamm stayed staying stricter strong stuff suga sugiah sujah tahod take talk talked tame tameim tamin tamir tamisha tarte team techilah thinking thoughts times today together told totally tried tuma turn types ufo ulera ups using valid validate validates versus vlatihorim vshinoi vshinui ways weaning white wide words worse wrap yahid yashbi yimot",
+ "words": 3655,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
