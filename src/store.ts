@@ -28,9 +28,9 @@ const empty: Prefs = { onboarded: false, topics: [], following: [], hidden: [], 
 function read(): Prefs {
   try {
     const p: Prefs = { ...empty, ...JSON.parse(localStorage.getItem(KEY) || '{}') };
-    // The topic once called "Perasha" is now "Parasha": carry over what this phone picked and learned under the old name.
-    p.topics = [...new Set(p.topics.map((x) => (x === 'Perasha' ? 'Parasha' : x)))];
-    if (p.learned['k:Perasha'] != null) { const { 'k:Perasha': old, ...rest } = p.learned; p.learned = { ...rest, 'k:Parasha': (rest['k:Parasha'] || 0) + old }; }
+    // The topic is "Perasha" (for a while the app spelled it "Parasha"): carry over what this phone picked and learned under that spelling.
+    p.topics = [...new Set(p.topics.map((x) => (x === 'Parasha' ? 'Perasha' : x)))];
+    if (p.learned['k:Parasha'] != null) { const { 'k:Parasha': old, ...rest } = p.learned; p.learned = { ...rest, 'k:Perasha': (rest['k:Perasha'] || 0) + old }; }
     return p;
   } catch { return empty; }
 }

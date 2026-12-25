@@ -118,7 +118,7 @@ export function titleNamesParasha(words: string[], p: Parasha): boolean {
 // "Parasha: Vayehi", or a fast day searched by name), the timely chip is left out so the row does not say it twice.
 export function sameAsSearch(label: string, topic: string): boolean {
   if (!topic.startsWith('q:')) return false;
-  const q = topic.slice(2).trim().toLowerCase(), l = label.replace(/^Parasha:\s*/i, '').trim().toLowerCase();
+  const q = topic.slice(2).trim().toLowerCase(), l = label.replace(/^P[ae]rasha:\s*/i, '').trim().toLowerCase();
   if (!q) return false;
   if (q === l) return true;
   const a = parashaQuery(q), b = parashaQuery(l);

@@ -137,7 +137,7 @@ async function transcribe(c) {
   const kbps = Math.max(12, Math.min(24, Math.floor((23 * 8 * 1024) / Math.max(60, c.durationSec))));
   await run('ffmpeg', ['-v', 'error', '-y', '-i', src.pathname, '-ac', '1', '-ar', '16000', '-b:a', `${kbps}k`, small.pathname]);
   const bytes = (await stat(small)).size;
-  const hint = 'A Torah class from the Sephardic community of Brooklyn. Words that may come up: Parasha, Halakha, Gemara, Mishna, Rashi, Rambam, Shulhan Arukh, Berakhot, Shabbat, Bava Batra, Arakhin, Tosafot, pasuk, Hashem, misvah, tefillah, Hakhamim.';
+  const hint = 'A Torah class from the Sephardic community of Brooklyn. Words that may come up: Perasha, Halakha, Gemara, Mishna, Rashi, Rambam, Shulhan Arukh, Berakhot, Shabbat, Bava Batra, Arakhin, Tosafot, pasuk, Hashem, misvah, tefillah, Hakhamim.';
   const shape = (j) => ({ text: j.text || '', language: j.language || '', sentMb: +(bytes / 1048576).toFixed(1), by: FAST ? 'deepinfra' : 'groq', v: 2, segments: (j.segments || []).map((s) => ({ start: +Number(s.start).toFixed(1), end: +Number(s.end).toFixed(1), text: String(s.text || '').trim() })) });
   if (FAST) {
     const f = new FormData();
@@ -160,7 +160,7 @@ async function transcribe(c) {
   form.append('model', process.env.GROQ_MODEL || 'whisper-large-v3-turbo');
   form.append('response_format', 'verbose_json');
   form.append('temperature', '0');
-  form.append('prompt', 'A Torah class from the Sephardic community of Brooklyn. Words that may come up: Parasha, Halakha, Gemara, Mishna, Rashi, Rambam, Shulhan Arukh, Berakhot, Shabbat, Bava Batra, Arakhin, Tosafot, pasuk, Hashem, misvah, tefillah, Hakhamim.');
+  form.append('prompt', 'A Torah class from the Sephardic community of Brooklyn. Words that may come up: Perasha, Halakha, Gemara, Mishna, Rashi, Rambam, Shulhan Arukh, Berakhot, Shabbat, Bava Batra, Arakhin, Tosafot, pasuk, Hashem, misvah, tefillah, Hakhamim.');
   const r = await fetch('https://api.groq.com/openai/v1/audio/transcriptions', { method: 'POST', headers: { authorization: `Bearer ${GROQ}` }, body: form, signal: AbortSignal.timeout(300000) });
   await rm(src, { force: true }); await rm(small, { force: true });
   if (r.status === 429) throw new SlowDown(`Groq rate limit: ${(await r.text()).slice(0, 200)}`);

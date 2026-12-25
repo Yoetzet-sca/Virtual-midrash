@@ -276,7 +276,7 @@ const docs = [];
   for (const o of old) {
     if (pairs.has(o)) continue;
     if (!playable(o)) { skipped++; continue; }
-    const flag = o.minhag ? 'Minhag of the Week' : o.israel ? 'Land of Israel' : o.when === 'daf_yomi' ? 'Daf Yomi' : o.when === 'perashat_hashabua' ? 'Parasha' : null;
+    const flag = o.minhag ? 'Minhag of the Week' : o.israel ? 'Land of Israel' : o.when === 'daf_yomi' ? 'Daf Yomi' : o.when === 'perashat_hashabua' ? 'Perasha' : null;
     classes.push({ id: `old:${o.id}`, teacherId: whoNamed(o.by) || sca(), title: o.title, date: `${o.date || '1990-01-01'}T12:00:00.000Z`, durationSec: o.sec || 0,
       audioUrl: STORAGE + o.file, image: '', link: '', topic: topicFor(o.title, null) || flag, kind: 'audio', ...(o.type === 'video' ? { film: true } : {}) });
     added++;

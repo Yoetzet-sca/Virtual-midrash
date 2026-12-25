@@ -14,7 +14,7 @@ export function useTimely(data: AppData) {
     const ids = (list: ClassItem[]) => new Set(list.map((c) => c.id));
     const week = perashaNow(data, now);
     return ([
-      week && { id: 'wk:perasha', label: `Parasha: ${week.name}`, ids: ids(week.search.flatMap((x) => classesNaming(data, x))) },
+      week && { id: 'wk:perasha', label: `Perasha: ${week.name}`, ids: ids(week.search.flatMap((x) => classesNaming(data, x))) },
       sc?.holiday && days <= 42 && { id: 'wk:holiday', label: sc.holiday.name, ids: ids((sc.holiday.search || [sc.holiday.name]).flatMap((x) => classesNaming(data, x))) },
       daf && { id: 'wk:daf', label: `Today’s daf: ${daf.tractate} ${daf.page}`, ids: ids(findClasses(data, `${daf.tractate} ${daf.page}`).filter((c) => matches(`${daf.tractate} ${daf.page}`, c.title))) },
     ].filter(Boolean) as { id: string; label: string; ids: Set<string> }[]).filter((x) => x.ids.size > 0);
