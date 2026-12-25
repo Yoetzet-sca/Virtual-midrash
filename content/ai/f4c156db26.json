@@ -1,0 +1,90 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:p5s8ezfj6",
+ "title": "Yehoshua: Crossing the Yarden River and the Miracle",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Arriving at the Yarden River",
+   "about": "Shittim, Yarden River, public miracle"
+  },
+  {
+   "at": 119,
+   "title": "Keeping 2,000 Amot from the Aron",
+   "about": "Aron, 2000 amot, Kohanim carrying the Aron"
+  },
+  {
+   "at": 172,
+   "title": "Rambam and Ramban on Who Carries the Aron",
+   "about": "dispute between Rambam and Ramban, Kohanim, Leviyim"
+  },
+  {
+   "at": 228,
+   "title": "Traveling in the Desert versus with Yehoshua",
+   "about": "Anan, degalim, Aron leading in front"
+  },
+  {
+   "at": 391,
+   "title": "Fitting Between the Poles of the Aron",
+   "about": "miracle between the poles, Kohanim at the river's edge"
+  },
+  {
+   "at": 492,
+   "title": "Witnesses from Each Shebet",
+   "about": "12 representatives, water stopping when Kohanim step in"
+  },
+  {
+   "at": 584,
+   "title": "One Wall of Water versus Two Walls",
+   "about": "difference between Yam Suf and the Yarden"
+  },
+  {
+   "at": 692,
+   "title": "The Malbim on Nature and Miracles",
+   "about": "Kohelet, machine analogy, miracle within nature"
+  },
+  {
+   "at": 855,
+   "title": "Crossing on Dry Land During Nisan",
+   "about": "Pesah time, flooded river, crossing opposite Yericho"
+  }
+ ],
+ "unsupported": [
+  "leadership",
+  "dispute",
+  "compared",
+  "desert",
+  "occurred",
+  "arriving",
+  "versus",
+  "fitting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the crossing of the Yarden River by Bnei Yisrael under the leadership of Yehoshua. He explains the dispute between the Rambam and the Ramban about whether Kohanim or Leviyim carry the Aron, as well as how the camp traveled compared to the desert. He also examines the miracles that occurred at the river, the difference between the Yarden and Yam Suf, and the Malbim's explanation of miracles.",
+ "subjects": [
+  "Yehoshua",
+  "Crossing the Yarden River",
+  "The Aron",
+  "Kohanim carrying the Aron",
+  "Rambam",
+  "Ramban",
+  "Malbim",
+  "Yam Suf versus Yarden",
+  "2,000 amot"
+ ],
+ "questions": [
+  "Why did the Kohanim carry the Aron instead of the Leviyim at the Yarden?",
+  "Why did the people have to stay 2,000 amot behind the Aron?",
+  "What was the difference between the splitting of the Yam Suf and the splitting of the Yarden?",
+  "How does the Malbim explain the relationship between nature and miracles?"
+ ],
+ "quality": "good",
+ "terms": "aaron river hashem miracle people water kohanim rabbis thats wall jordan split traveled able come interesting machine speak time yisrael youre aron bnai came carried concept flowing hes however new part should stop torah yarden yeshua back cloud cross different explain feet happened keep make nature therefore theres traveling area away carrying dont entire exactly explained front number path put shabbatim stopped supposed tells whats whole working world yamsuf yom yourself aharon anan asks big bnei called carry city coming create days degel didnt doesnt even everybody far find first foot great hold israel kept leviim malbim meaning means moshe pasuk question reason reasons rest side six specific splitting three told walk wanted went according ahead always amongst amot around bag camp connected difference direction earth edge else eretz every explains finished four hamelach heshua korach land made malvin mepharshim middle nations natural need night nights opened opinions pass patek place point poles prepare properly rabbi rain ral rambam ramban rule sea send shabbat space specifically start stops suf swallowed taking tell theyre times towards travel vreuven wait walls whatever whereas witness work yam yardin yehoshua yehuda yericho ach adi adon affect afraid aim already amab ambulances amida among another answers apart arden argues averu aware beata beauty become behind bekibbechem bekirbekhem berit bet bezot blowing bnav bnechemu bonus brought bshalach byarden call cant car center chai changing charge choma commanded commandment considered continues couldnt couple crashing created creation crossed crossing currently dan debate deep degas done drowned dry ehia email emunah encampment ephraim ericho etc eva everyone exam experience eyes famous fear file fit flags flat flows following full gimab give god goes haam haaretz haashem haberit hamshoterim hand happen hayiti head held high hine holding hot ill imach imagine inhabit inherit kaashir kadosh kealpaim kids kivun kohelet kol kwaanim lead learn lefneichem lever leviyim listen living lmor local longer look lubed maala machar machines machloket main malibim malla map mapped master melts meraglim messed miminam miracles mishim mit moment monday mouth moved nabi name nasi navi near neged nesiim niflaot nisan normally nosae nothing ober ocean olam opposite original paddock parashat parsem passing past perfectly pesach pesukim pick pointed polls protected rachok rather realize reference regular relate representative rush scout seat second sent shallow shebet shittim shivateen shortest show shua shuhana sides since single situation sleil slept small snap snow soon special spies splits spoke spoken spot stand stick stood stormy strengthen strong strongly sync taamodu tahor takohanim talk team technically tedeon tetzaveh theyll thought today top tremendous trust tuesday turmoil used walked wasnt watch weekless welcome weve wind winter within wonderful words yaasheh yahushua yamsu year yehye yerushua yitzel",
+ "words": 2544,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

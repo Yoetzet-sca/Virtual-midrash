@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5yaV2yJbMa9ZCDnx26B7hg",
+ "title": "Daily Mishna #77: Peah 4:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Leaving Peah Attached to the Ground",
+   "about": "Peah collection and produce attached to the ground"
+  },
+  {
+   "at": 49,
+   "title": "Date Palms and Trellised Grapevines",
+   "about": "danger to aniim and owner harvesting"
+  },
+  {
+   "at": 111,
+   "title": "Even Distribution by the Owner",
+   "about": "Hakhamim concern about favoring certain aniim"
+  },
+  {
+   "at": 210,
+   "title": "Rabbi Shimon on Walnut Trunks",
+   "about": "smooth trunk danger and Rabbi Shimon"
+  },
+  {
+   "at": 258,
+   "title": "Ninety-Nine Poor People Requesting Distribution",
+   "about": "dispute over distribution versus grabbing produce"
+  }
+ ],
+ "unsupported": [
+  "receive",
+  "leads",
+  "ninety",
+  "nine",
+  "requesting"
+ ],
+ "claims": [],
+ "summary": "This class reviews Mishna Peah 4:1 regarding how aniim receive Peah attached to the ground. It explains situations involving a date palm, a grapevine on a high trellis, or walnuts, where danger leads the owner to bring down the fruit and distribute it evenly. The class also considers what happens when ninety-nine poor people ask the owner to distribute produce while one poor person wants to take it according to the law.",
+ "subjects": [
+  "Mishna Peah 4:1",
+  "Aniim collecting Peah",
+  "Leaving produce attached to the ground",
+  "Trellised grapevine and date palm",
+  "Danger of climbing",
+  "Bartenura on ta'azov otam",
+  "Rabbi Shimon on walnut produce",
+  "Even distribution by the field owner",
+  "Ninety-nine poor people versus one person"
+ ],
+ "questions": [
+  "Why does the owner distribute fruit from a date palm instead of having the aniim climb it?",
+  "What reason did the Hakhamim give for having the owner distribute the produce evenly rather than throwing it down?",
+  "Which plant does Rabbi Shimon add because of its smooth trunk?",
+  "What occurs when ninety-nine poor people want the owner to distribute the Peah but one person does not?"
+ ],
+ "quality": "good",
+ "terms": "owner poor distribute leave thats people person take tree dangerous evenly everybody fruits palm whoever aniim mishnah allowed come comes rule supposed tells theres attached climb cut date field fruit grabs ground hes left otam peah reason saying themselves walnut whatever youre around basic bottom bring cant deep distributing distribution even first grab grabbed grapevine hachamim high leaving needs nervous obligation pasuk pea perek pile rabbi referring shimon situation taazov therefore throw wants able additional agrees aleph asking bar bchalikei bdalit begging big bimchubar bishnah branches care collected concept continues cutting dalit danger deen discuss distributed dont egozim empire everyone exceptions fast favor finish finishes following fully gather generally gets given giving granddad guy hapea happen harvesting haworks himself hold hurt implications involved kaazov karkah knock laaniv laget law listen make maseket mechalek mehalek mentioned mentioning mepharshim merited nitenet omer owns pia process produce properly put rather regular removing serve should slide smooth specifically start still stranger stronger swifter tangled teah telling tenura theyre took top trellis trellised trunk unfair waiting walnuts ways whatsoever word works wouldnt youd",
+ "words": 968,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

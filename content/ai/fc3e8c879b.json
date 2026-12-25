@@ -1,0 +1,94 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2LPALGrRkBZfkfZvbY3QF6",
+ "title": "Hobot HaLebabot Episode 54",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction and Yom Yerushalayim",
+   "about": "Yom Yerushalayim observance, dedication, and continuing the discussion on humility."
+  },
+  {
+   "at": 46,
+   "title": "Pirkei Avot on Humility",
+   "about": "Citing Pirkei Avot on knowing one's origin, destination, and ultimate accounting."
+  },
+  {
+   "at": 141,
+   "title": "Reflecting on One's Humble Origins",
+   "about": "Contemplating the fragility and biological beginnings of human life to counter pride."
+  },
+  {
+   "at": 241,
+   "title": "Mortality and the Fate of the Body",
+   "about": "Returning to the dust, decay of the body, and the enduring value of the neshama."
+  },
+  {
+   "at": 290,
+   "title": "Accounting Before Hashem",
+   "about": "Standing before Bore Olam, who knows every hidden thought and action."
+  },
+  {
+   "at": 400,
+   "title": "Historical Comparison: Moshe Rabbenu and Paro",
+   "about": "Contrasting the lasting greatness of Moshe Rabbenu with the downfall of Paro."
+  },
+  {
+   "at": 501,
+   "title": "Introspective Questions for Daily Living",
+   "about": "Humbling prompts about time left, readiness to face Hashem, and personal legacy."
+  }
+ ],
+ "unsupported": [
+  "mindset",
+  "reflections",
+  "necessary",
+  "cultivate",
+  "genuine",
+  "upon",
+  "significance",
+  "origins",
+  "physical",
+  "mortality",
+  "hashem",
+  "contrasts",
+  "historical",
+  "legacies",
+  "offering",
+  "self",
+  "internalize",
+  "reflecting",
+  "fate",
+  "comparison",
+  "introspective",
+  "daily"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the mindset and reflections necessary to cultivate genuine humility, drawing upon teachings from Hobot HaLebabot and Pirkei Avot. He details the significance of remembering one's origins, physical mortality, and ultimate accounting before Hashem. The lesson also contrasts the historical legacies of Moshe Rabbenu and Paro, offering practical self-reflections to internalize humility.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Pirkei Avot 3:1",
+  "Acquiring humility",
+  "Human origins and conception",
+  "Physical mortality and the neshama",
+  "Ultimate accounting before Hashem",
+  "Moshe Rabbenu and Paro",
+  "Yom Yerushalayim"
+ ],
+ "questions": [
+  "What three reflections from Pirkei Avot can help a person develop humility?",
+  "How does considering human physical origins counteract pride and ego?",
+  "Why does the reality of bodily mortality redirect focus toward spiritual achievement?",
+  "How do the legacies of Moshe Rabbenu and Paro illustrate the consequences of humility versus haughtiness?",
+  "What self-evaluative questions can a person ask to prepare for standing before Hashem?"
+ ],
+ "quality": "good",
+ "terms": "day should end came humility people baruch mishnah body hakadosh life look person remember stand thought back fact humble nothing put world accounting borei chavot dont every give ground olam ready time work accomplished adopt become behind come comes consider earth egotistical fashion gave gift halevavot history make moshe number situations three today trait ultimate weve writes years youre able accounted cant closed combination conversation doors drop egg engage fleeting great greatness happened haughty heard hide hope humbling lastly left lived man moment money morbid need nonsense nothingness outside paro passes please power proper proud rabbeinu recognize remembered sense sperm success sure talk talked thank thats thinking thoughts upside vastness versus wise worth yerushalayim yesterday yourself 28th action actions adds against ahead alan aleph alive always amount animals approach arrived avot backwards bar became becomes bet better biadenu bigger birthing blood bode bodies bottom bsheloshad bugs case catalyst celebrate change character cherish chose classes combine complex conquered contextualize continue continues created creature critical cut decay decays defeatist differently disappear disappears discussing disgusting dissipate dissipates dissolve done draw eaten eating encapsulates ended essentially evarim ever everyone exactly excuses face famous feeble fill fit following food front given giving greatest hakotel hat haughtiness health helene hes high honor hopefully human humbled idea identify imagine imperative ingredients inside invested ive iyad iztakeu kadosh knew knows leading levavot lines live looking made may means men minan mission mitzvot moments months myself needed neshama old order part passageways path peregimah perhaps pirkei place planet play points process public quotes rabbis real reason recall recognized recreamed regard relation reminded required reserved resources role saying sea section sham show sin single someone speak special speck spectacular sponsored state status successful take theres theyre third tizkul tomorrow torah turn turned ulam understood universe unpack urine use walk weak wealthy whether without worldview worms wraps yom",
+ "words": 1628,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

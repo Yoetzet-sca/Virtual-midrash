@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6cEDwKGFY9acadJtYb3ycL",
+ "title": "Rabbi David Semah – Shabuot and Acquiring the Low Hanging Fruits | Shabuot Class",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hashem's Message to Moshe",
+   "about": "treasured nation, holy nation, Moshe and the elders"
+  },
+  {
+   "at": 120,
+   "title": "Rashi and Derech Eretz",
+   "about": "Moshe returning to Hashem, treating people with respect"
+  },
+  {
+   "at": 175,
+   "title": "Rabbi Moshe Feinstein and Sensitivity",
+   "about": "yeshiva partner, dignity, feeling for others"
+  },
+  {
+   "at": 270,
+   "title": "Rabbi Steinman and the Watermelon Seller",
+   "about": "reviewing Gemara, repetition, making profit"
+  },
+  {
+   "at": 331,
+   "title": "Rabbi Shach and Simple Torah",
+   "about": "potato berakha, low-hanging fruit, Yom HaDin"
+  }
+ ],
+ "unsupported": [
+  "speaking",
+  "drawing",
+  "lessons",
+  "toward",
+  "speaks"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah explains why Moshe returned to Hashem after speaking to the elders before Matan Torah, drawing out lessons in Derech Eretz and sensitivity toward others. He speaks about Rabbi Moshe Feinstein, Rabbi Steinman, and Rabbi Shach regarding respect, reviewing Gemara, and acquiring simple Torah as low-hanging fruit. He also discusses Shabuot as the Yom HaDin for Torah.",
+ "subjects": [
+  "Ereb Shabuot",
+  "Matan Torah",
+  "Moshe Rabbenu",
+  "Derech Eretz",
+  "Rashi on Moshe returning to Hashem",
+  "Rabbi Moshe Feinstein",
+  "Rabbi Steinman and the watermelon seller",
+  "Reviewing Gemara",
+  "Rabbi Shach",
+  "Yom HaDin for Torah"
+ ],
+ "questions": [
+  "Why did Moshe return to Hashem after speaking to the elders?",
+  "What does Rashi explain about Moshe returning to Hashem before Matan Torah?",
+  "How did Rabbi Moshe Feinstein explain his heart pains to his student?",
+  "What did Rabbi Steinman teach his grandson from watching the watermelon seller?",
+  "Why is Shabuot called the Yom HaDin for Torah?"
+ ],
+ "quality": "good",
+ "terms": "torah god moshe watermelon dont goes tell tells back fresh people cut doesnt grandson hes jews mission need rabbi should told youre day deir didnt eretz feel important make money nation never seller steinman treat bad catch derech dignity echerez elders ever fulfilled gemara guy heard learn life listen matan passed rashi rav respect saying shavuot sin ten thank thats thursday times today tomorrow treasured understand unique wants year youll abaha accomplished aggressive amar amen ask asks atzal avon bar beginning believe berakha big blessed boreh boy calls cant care cellar comes coming couldnt covenant dennis earning echir enjoy enjoyment equal erev evama even excitement ezat fast feinstein focus four friday friend fruit golden good goy grab greater haam hadin hakad hanging hard hashem heart heir high himself holy honor hundred inexpensive interesting israel judged judgment kadosh katu knows kolmavet learning learnt leziknei low man means message mimosheth mind morning nations needs nose observe pains parashat pasuk petzuki pillars plenty points posts potato priests priya procedure property quick rabbeinu rabbis ramoshah read real relays repeated return returns review sends sensitivity sent shachs shalom show sick simple since sinless sivan small someone special stand stands stop strong student succeed suffer suffering sukkot supposed sure teach theres thrive time true trying uniqueness vlamdecha walking wasnt watermelons whole wife words world wrong yavu yeshiva yesterday yikreah yitzchak yom young",
+ "words": 1000,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6zSZmp97EbsitEN2l8Rv9m",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 21 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Ketubim and Introduction to Nebiim",
+   "about": "Pesukim of Ketubim, human instruments coronating God, introduction to Nebiim"
+  },
+  {
+   "at": 57,
+   "title": "The Great Shofar of Redemption",
+   "about": "Pasuk describing the Shofar blown by Hashem, gathering the exiles to Yerushalayim"
+  },
+  {
+   "at": 122,
+   "title": "The Signal on the Mountains and Divine Protection",
+   "about": "Second and third pesukim, Hashem appearing against enemies, protection from Hevle Mashiach"
+  },
+  {
+   "at": 223,
+   "title": "Petition for the Ingathering of Exiles",
+   "about": "Elohenu Velohe Abotenu, Teka Beshofar Gadol, requesting redemption and return"
+  },
+  {
+   "at": 274,
+   "title": "The Tenth Pasuk and Closing Blessing",
+   "about": "Blowing trumpets on holidays and sacrifices, closing blessing of Shomea Kol Teruah"
+  }
+ ],
+ "unsupported": [
+  "verses",
+  "recited",
+  "highlighting",
+  "depict",
+  "contrasts",
+  "transition",
+  "petition",
+  "tenth",
+  "signal"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton examines the verses from Nebiim recited in the blessing of Shofarot on Rosh Hashanah, highlighting how they depict Hashem Himself sounding the Shofar at the time of future redemption. He contrasts these verses with those from Ketubim, where human beings sound instruments to coronate God, and explains the transition to the petition for the ingathering of exiles. The class concludes by looking at the tenth verse recited in the Berakha and the closing blessing of Shofarot.",
+ "subjects": [
+  "Rosh Hashanah prayers",
+  "Berakha of Shofarot",
+  "Pesukim of Nebiim in Shofarot",
+  "Shofar of redemption",
+  "Gathering of the exiles",
+  "Hevle Mashiach",
+  "Human coronation vs divine coronation",
+  "Teka Beshofar Gadol",
+  "Hasosrot on festive days",
+  "Shomea Kol Teruat Amo Yisrael Berahamim"
+ ],
+ "questions": [
+  "How do the verses of Shofarot from Nebiim differ from those from Ketubim?",
+  "What redemption events are associated with Hashem blowing the great Shofar?",
+  "What is the connection between the daily prayer of Teka Beshofar Gadol and the Musaf of Rosh Hashanah?",
+  "Why is a verse about blowing trumpets on joyous occasions included as the tenth verse of Shofarot?",
+  "What is the focus of the concluding Berakha of Shofarot?"
+ ],
+ "quality": "good",
+ "terms": "shofar hashem god king blow people blown pasuk thats back jewish land shofarot torah blowing day himself ketuvim nation therefore able adonai announcing close come enemies every hear israel pesukim referring sebaot should similar yegina already announce appear bring brought celebrate comes everybody flag gather good great hallelujah humans instruments mashiach morning moshe mountain mountains musical nes neviim noise notice ones order protect redemption shufad sins tefillah three time truat voice youre 10th actual akin alinu appears arrows assyria ata barachamim baruch basis become beez begins believe berakha bishofar blast blessed blessing blows bow completely conclude continuing coronate coronating correlated declare declaring dekabosh different doesnt dwell egypt eloheinu else endomelech even exactly exiled explanation fulfill future gadol game gathering glelu gods hadesinai haeroteno hakol hamoy happiness har harim hashanah hatah hatashim havoc hayom hears heres hes hevlei high holiday holidays holy hoping idea ideas interesting kinsu kol lachiruteinu learn lechem lehem lifted lightning listen lkabesol lost making mankind masin mercy nations number obviously otenu paragraph pentech pesach pesachim piece pieces placed positive praising pray prayer prayers previous promise promised quoting rather recognition redeem reference remembered reminiscent request rosh sacrifices saw send shafad shemei shohodesh shumea sibachachim sinai smites sound specifically talking talks teka tekia thanes thank themselves theres though tiduah tikiaz times tiru tishmau tomorrow towards trumpets tuah universal upon various vekhidfowa velohev vengeance vgadol whereas whos word world wreaks yerushalayim yesterday yisrael yom yoteno yourself",
+ "words": 885,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
