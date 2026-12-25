@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:88a5bd7d-68eb-437b-9a21-05115fe74aed",
+ "title": "Ḥullin 21 - The Talmudic Schrodinger's Cow - Alive but Legally Dead",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Broken Neck and Status as Nevela",
+   "about": "neck broken, torn flesh, Nevela, Shehita"
+  },
+  {
+   "at": 60,
+   "title": "Broken Neck in Humans and Eli",
+   "about": "human broken neck, Tumah in a tent, Eli falling from chair"
+  },
+  {
+   "at": 203,
+   "title": "Cut Lengthwise and Missing Thigh",
+   "about": "cut like a fish, animal like a shard, gaping hole"
+  },
+  {
+   "at": 306,
+   "title": "Severing the Head and the Lizard's Tail",
+   "about": "convulsing muscles, Resh Lakish, cutting off head"
+  },
+  {
+   "at": 587,
+   "title": "Korban Ole VeYored",
+   "about": "two birds, hatat, olah, verses in Vayikra"
+  },
+  {
+   "at": 829,
+   "title": "Comparing Bird Offerings to Animal Offerings",
+   "about": "majority of pipes, right hand, day time, melika"
+  },
+  {
+   "at": 1121,
+   "title": "Sprinkling Blood and Detaching the Head",
+   "about": "sprinkling on the Mizbeah, attached head, melika"
+  }
+ ],
+ "unsupported": [
+  "requires",
+  "gemara",
+  "verses",
+  "determine",
+  "perform",
+  "status",
+  "missing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines cases where an animal or a human with a broken neck or cut lengthwise is considered legally dead regarding Tumah and Shehita even while still convulsing. He discusses whether severing the head requires cutting through the simanim entirely or only cutting a majority of them. The class reviews how the Gemara interprets verses in Vayikra to determine the proper way to perform melika on a bird offering.",
+ "subjects": [
+  "Status of a broken neck and torn flesh",
+  "Why Eli died when his neck broke",
+  "Human cut lengthwise like a fish",
+  "Convulsions compared to a lizard's tail",
+  "Resh Lakish on severing the head completely",
+  "Korban ole veyored",
+  "Melika of a bird offering",
+  "Cutting both simanim or the majority of simanim"
+ ],
+ "questions": [
+  "Why was Eli's death attributed to his old age and weight rather than only a broken neck?",
+  "When is an injured animal considered a Nevela even if it is still moving?",
+  "How much of the simanim must be cut during melika of a korban olah bird?",
+  "How does the Gemara derive the rules of bird offerings from verses in Vayikra?"
+ ],
+ "quality": "good",
+ "terms": "cut bird thats ola animal head neck chatat completely rabbi taof different law pipes even means olah still according body majority somewhat taaf already attached considered back korban mishpat youre behemah dead second should flesh might pipe separate shimon tameh broke broken chapter chata compare comparing hatataof kolban melika rebbe regarding since therefore theres torn case distinction entirely learn moving person severed talking tanakh tanakhama tumah vhikriboh alive brings cant chathat comparison convulsing died else eshakish hatat ishmael kam kamishpat leave literally maneh opinion pasuk separately sever shechita simanim take allah answer around banan bimane birds blood bring called certain cholin conversation didnt die doesnt done enough entirety hes injury instead kama lakish lying making mentioned money mostly nevelah olataof omer opposed original put removed reshakish sacrifice separation sprinkle tent thought treat tusimanim vayikra version whole without word aaron able achatataof agrees altar amar ask aspect baa bayom bedov big biologically bringing burn burning buy cause chatataof chulin clarified comparable conclusion cutting day eina ela eli explains fell first fish follow hand help hikriboh hold hole human imaneit isnt itself jumped kamah kodesh lazada learned legally lengthwise maaseh machloket made make meant mezbech mimol min name nebelah need nikad olat olay old olevi oref paragraph pesukim point poor rabbanan rather reason reported resh rich saying sense shemuel shenayim sheni sin slaughter source sprinkling summary taken teaches tell tells theyre thigh top transmitted true vikribah vikriboh wait whether yet youd adonai afkan afolat age agree ali although amarava ambiguous amen amount amre animals another answered anticipated aseh asks azar azhabi backwards bad badi baruch beginning ben beohel berob better bishimon bishmael bmiya burns cannot caused causes chair chalar clarification clarifies clarify collapsed combination come covered death derive detached differently disagreeing disagreement disagrees distinguishing dont earlier elazad elazah elderly elizabeth enafkalan end essential every exactly explain explore extend fact flour following form format forth front full gaping hasera havamina healthy heard heavyset hechid heres high himself hind holy humans hurry hutzumamash ilah ima interpretation interprets interrupt juxtaposition katuban keabdalat kemishpat keshul khileka kill kim koban kohen kol korvan kosher lacking lamali laws learns left leg legitimate lehalan leolam leolataof level likely limiting line lizards logic longer looks maani machlok makes mamash mane mayka meaning mekayem mention mentions messenger middle minute miumalak mizbeach moves muscles must nabi nebella nebidah necessarily nevela nevertheless news nothing obvious offer offering ole ones open opinions option ored otherwise outright part pesuk physically prepare presented previous purpose puts qoban reading rebimaneh red rest sacrificed seat serious severing shake shanaim shaneh shard shed shedetz shela sherebusa shereh shift shimonim show similarities similarity simple skipped smaller someone son sons sounds special split tail tame tanya tearing terefa terms thinks though type types tzu umalak unlike use vamen vechimachad veiktir vekriboh verbs vhiktir vizmachloket vniret war weight whatever whereas wonder wont words wouldnt wound yaseh yelzebidah yisraq yored yoreh young zeridi zikna",
+ "words": 3339,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

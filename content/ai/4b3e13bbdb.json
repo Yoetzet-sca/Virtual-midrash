@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:ad536084-452d-42f7-b9d8-1b3b0765fd39",
+ "title": "Unpacking Midrash - Bo, Episode 3",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Declaring Rosh Hodesh",
+   "about": "Rosh Hodesh calculation and sighting the new moon"
+  },
+  {
+   "at": 48,
+   "title": "Witnesses at the Bet HaMikdash",
+   "about": "two edim coming before the Sanhedrin"
+  },
+  {
+   "at": 95,
+   "title": "Hodesh Versus Yerah",
+   "about": "Midrash on the words Hodesh and Yerah in Sefer Melachim"
+  },
+  {
+   "at": 143,
+   "title": "Renewal and Redemption",
+   "about": "Hadash meaning new in redemption and Olam HaBa"
+  },
+  {
+   "at": 198,
+   "title": "Counting by Months",
+   "about": "Rabbi Abba and Shemuel on counting months not days"
+  },
+  {
+   "at": 245,
+   "title": "Checkpoints in Judaism",
+   "about": "opportunities to start fresh on Shabbat and Shana"
+  },
+  {
+   "at": 301,
+   "title": "Rambam on Changing Habits",
+   "about": "time needed to change bad habits"
+  },
+  {
+   "at": 369,
+   "title": "Hitting the Reset Button",
+   "about": "using Rosh Hodesh as a checkpoint to grow"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "instead",
+  "relates",
+  "taking",
+  "versus",
+  "hitting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Parashat Bo concerning the misva of Rosh Hodesh and the reason the Torah uses the word Hodesh instead of Yerah. He explains how the idea of Hodesh relates to renewal and redemption, comparing it to Shabbat and the meaning of Shana. He also shares a teaching from Shemuel about counting the year by months rather than days, and discusses Rambam on taking time to change a bad habit.",
+ "subjects": [
+  "Parashat Bo",
+  "Misva of Rosh Hodesh",
+  "Sanhedrin and witnesses in the Bet HaMikdash",
+  "The words Hodesh and Yerah",
+  "Sefer Melachim",
+  "Renewal and redemption in Olam HaBa",
+  "Rabbi Abba quoting Shemuel",
+  "Counting the year by months",
+  "Rambam on changing bad habits",
+  "Shabbat and Shana as opportunities to change"
+ ],
+ "questions": [
+  "Why does the Torah use the word Hodesh instead of Yerah for month?",
+  "How was Rosh Hodesh established with witnesses in the Bet HaMikdash?",
+  "Why does the Jewish calendar count the year by months instead of days?",
+  "How does Rambam explain changing a bad habit?",
+  "How do Shabbat and Rosh Hodesh offer opportunities for personal renewal?"
+ ],
+ "quality": "good",
+ "terms": "new month change word chodesh count days year midrash start opportunity pasuk cant day yerach different dont fresh moon use rosh every give means months renewal concept fact habah jewish next nshana question real today whatever yesterday amar asks behind button calendar challenge checkpoint chodashim come comes completely declare declared didnt ela equation find great hadash happen hashanah hit hope hours khadash khidush living mot myself needs olam people person play read reads refer reset sefer shana sheneemar shlosh speaks thats time wants yom 28th abba ability ahead ambaam another answers asar asked atamonim awesome baamishah baarbaa back bad based beam become begin beginning beit bet better beyerech bring build chadash chamishim chance chasuk check checked checkpoints chod chodsheh commandment commitment continue conversation counting declaring dedicated deot differently doesnt dooim edim era everyone existence figure flip forget gama geula geulah grow haam habit hakulot hamikdash happened hashana hayatanim head hebrew honeymoon idea important interesting investigated ishayah istav ivrim judaism kan kelomar kemo ketiv khachih khadosh khodesh khudesh kma kots lachem lachin lam last lchodsheh leaf leolam lord lshanot man mathematical matter meaning measure melechim mentioned minayin minimum mitzvah monim monin need never nisav notion opposed overnight parashat pasukah perek pick prkhu put questioned rabbi rather redemption reference refresh return rishon sanctify sanhedrin saw secular shabbat shalahem share sheen shehaya shehiyu shehyeh shemuel shishim shivat shneim should sighting significant signifies started successes take tell tells test tevet theres thinking thursday truth tvash twice type unpack unpacking uses vchol velo vhiyu ways week whether wide witnesses wonderful work working works world writes years yisraeli yourself yudbet yul",
+ "words": 1146,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:e61ee847-6d4a-4a0b-892c-e099fd4e0c70",
+ "title": "Unpacking Midrash - Vaera, Episode 4",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Makat Barad in Perashat Vaera",
+   "about": "plagues, Barad, Bo"
+  },
+  {
+   "at": 46,
+   "title": "Paro Confessing His Sin",
+   "about": "Paro, Moshe, Hashem HaSaddik"
+  },
+  {
+   "at": 97,
+   "title": "The Midrash on Warfare and Warnings",
+   "about": "Midrash, Bore Olam, enemy, warning"
+  },
+  {
+   "at": 189,
+   "title": "The IDF Emulating Bore Olam",
+   "about": "IDF, leaflets, evacuation, compassion"
+  }
+ ],
+ "unsupported": [
+  "gave",
+  "draws",
+  "parallel",
+  "confessing",
+  "warnings"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a teaching from the Midrash on Perashat Vaera regarding Makat Barad and the words of Paro. He explains why Paro called Hashem righteous after hail, noting that Bore Olam gave warning for people and animals to go inside. Rabbi Tobias also draws a parallel to the IDF emulating HaKadosh Baruch Hu by telling civilians to evacuate.",
+ "subjects": [
+  "Perashat Vaera",
+  "Makat Barad",
+  "Paro",
+  "Moshe and Aharon",
+  "Bore Olam",
+  "Midrash",
+  "IDF"
+ ],
+ "questions": [
+  "Why did Paro say Hashem HaSaddik after Makat Barad?",
+  "In what ways does Bore Olam differ from an enemy in war?",
+  "How does the IDF emulate HaKadosh Baruch Hu during war?"
+ ],
+ "quality": "good",
+ "terms": "paro hashem barad coming olam enemy idf parashat world borei day hes midrash take tzaddik bore evil last people plague ten time wants wrong acknowledges acts advance ahead amad ambush army baruch calculated civilians come compassion conquer context conversation correct course divine ela emulating everybody fascinating fashion gives hakadosh hell hope inside makat makkah measured moshe outdoors person plagues precise righteous should sinned tactical warns wherever 22nd aaron ability achin acknowledge acknowledged acting adonai against akher ala amazing amru animals answers anybody arbeh asks aspersions attack bad bechol beezrat befeta bema best bilvad cant casting catalyst certainly changed clear concept conquering continue dabar dahaynu defense despite destroyed dictator discussed doesnt done drops egyptians else end esim evacuate even everyone expunge fact features fighting focus forces goals great haezik hail hama hamaka happen happened happens har haran hasaddik hatred hatzadik however incredible indeed intelligence israeli jealousy jewish kat killed kol kotlo leaflets likrat location looking maa makes makot mentioned middecha might mistakes mitnappel moment months move nation needed nonetheless ones otam padaa parad pitoom precision prepare probably put rabbis raboteinu rather ready reason recognize respond rest rishraim saddik sadik sadiq saying sends seven seventh shaim shelach sheyesh shot somebody someone started still takes targets task taught tells terrorists tevet thank three throughout today towards twice tzadik understand unpacking vaara vaera veami veani veata vegomer vehorgo victor vilama vnaotel vulnerable warfare warn warned warring watched weeks wicked wonderful word worked writes yourself",
+ "words": 869,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

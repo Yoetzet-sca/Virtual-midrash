@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2349299006",
+ "title": "Pinehas: Making it New",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Korban HaTamid at Har Sinai",
+   "about": "Korban HaTamid, Masekhet Hagiga, ha'asuya behar Sinai"
+  },
+  {
+   "at": 134,
+   "title": "Rabbi Dr. David Eliach and Willingness to Change",
+   "about": "Rabbi Dr. David Eliach, drinking Coke, switching to Sprite"
+  },
+  {
+   "at": 232,
+   "title": "Qeriat Shema and Daily Renewal",
+   "about": "hayom, Qeriat Shema, overcoming rote, daily renewal"
+  }
+ ],
+ "unsupported": [
+  "relates",
+  "switching",
+  "nineties",
+  "readiness",
+  "willingness"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the description of the Korban HaTamid in Perashat Pinehas as \"ha'asuya behar Sinai.\" He relates an encounter with Rabbi Dr. David Eliach switching from Coke to Sprite in his nineties to show readiness to change. He explains how this lesson and the phrase \"hayom\" in Qeriat Shema teach people to find renewal in daily practice.",
+ "subjects": [
+  "Perashat Pinehas",
+  "Korban HaTamid",
+  "Masekhet Hagiga",
+  "Har Sinai",
+  "Rabbi Dr. David Eliach",
+  "Qeriat Shema",
+  "Renewal in daily practice"
+ ],
+ "questions": [
+  "Why does the Torah describe the Korban HaTamid as \"ha'asuya behar Sinai\"?",
+  "What did Rabbi Harari learn from Rabbi Dr. David Eliach changing his drink at lunch?",
+  "How do the Hakhamim interpret the word \"hayom\" in Qeriat Shema?",
+  "How can a person approach daily misvot without them becoming stale?"
+ ],
+ "quality": "good",
+ "terms": "every single sinai coke torah commanded day consistent constant har envision seems words basis done hayom new parashat practice rabbi read specifically tamid terms today best context daily differently drinking finding haasuya korban learned lesson lunch mitzvah olat performed perhaps rabbis rosh sacrifice theres time understand 90s approach become behar chodesh constantly description even hatamid involved kiryat mentioned mid mitzvot nonetheless pasuk pause perspective pinehas reading referring reflect rote shema suggest together walked absolutely actual adonai age allude alluding allusion alternatively among anecdote anuchim anyway asher ate attention back baderech beforehand beginning behalf beharsinai better bevetech bhar brief brought cafeteria calls certain chachamim chagigan challenge changing coming concepts course david davvav describes doctors doesnt domain dont drink eating either eliach eliak encounter entire evening everyday exactly extra eyes fact familiar find first fresh gemara gemarat goes haarsinay haasuyad haasuyah haharsinai haisei hard harsinay hebrew hes hodesh hold ill illusion initially inspiration instructed instruction interpret interpretation ironically irony ive jew kamid knowledge least lechvachah lending level library life listen lreach made masseichat matters may meet mestavecha midst minded mindedness mindset mission morning mother musach musaf musar nchoach need nervous never night noteworthy observe ola open otherwise overcoming passage pedagogy people perform performance pinechas place point points practiced produced profound prove purposes question refer relationship religious remind reminds renewal repeated sacrificed saw scale second shabbat shifting should shouldnt showed simple sit situations smile someone sorry spark spiritual sprite stale stopped study studying talking tell tells tendency thats took trite twice unhealthy urging video vshivticha week weekly weeks whether wife wouldnt years yet yisrael youre yshel",
+ "words": 1103,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

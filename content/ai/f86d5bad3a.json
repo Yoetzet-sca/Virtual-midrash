@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:289157f9-c378-4285-9f93-09925fd78fb9",
+ "title": "Unpacking Midrash - Bo, Episode 1",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Perashat Bo",
+   "about": "Perashat Bo topics, final plagues, and Makat Bekhorot"
+  },
+  {
+   "at": 46,
+   "title": "The Death of All Egyptian Firstborn",
+   "about": "Pesukim describing the death of all firstborn from Paro to the maidservants"
+  },
+  {
+   "at": 95,
+   "title": "The Midrash on the Maidservants",
+   "about": "Question on the maidservants' guilt and the answer of the Midrash"
+  },
+  {
+   "at": 143,
+   "title": "The Danger of Being a Bystander",
+   "about": "Moral responsibility, complacency, and standing up against evil"
+  },
+  {
+   "at": 190,
+   "title": "Speaking Out Against Injustice",
+   "about": "Moshe Rabbenu standing against injustice and the duty to speak up"
+  }
+ ],
+ "unsupported": [
+  "introduces",
+  "concerning",
+  "struck",
+  "actively",
+  "drawing",
+  "emphasizes",
+  "moral",
+  "responsibility",
+  "speak",
+  "rather",
+  "remaining",
+  "silent",
+  "danger",
+  "speaking"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias introduces Perashat Bo and examines a Midrash concerning the final plague, Makat Bekhorot. He explores why the firstborn of the Egyptian maidservants were struck down even though they were not actively enslaving the Jewish people. Drawing on the Midrash's explanation, he emphasizes the moral responsibility to speak out against injustice rather than remaining a silent bystander.",
+ "subjects": [
+  "Perashat Bo",
+  "Makat Bekhorot",
+  "Plagues in Misrayim",
+  "Egyptian maidservants (Shifahot)",
+  "Moshe Rabbenu",
+  "Midrash on Makat Bekhorot",
+  "Bystanders versus upstanders",
+  "Speaking out against injustice"
+ ],
+ "questions": [
+  "Why did the firstborn children of the Egyptian maidservants die in Makat Bekhorot?",
+  "What does the Midrash teach about the attitude of the Egyptian maidservants toward the enslaved Jewish people?",
+  "What lesson about being an upstander does the Midrash derive from the plague of the firstborn?",
+  "How does Moshe Rabbenu serve as an example of standing up against injustice?"
+ ],
+ "quality": "good",
+ "terms": "people jewish children plague didnt werent bechorot died eldest firstborn injustice wrong child last maidservants midrash must parashah pasuk subject week begin egypt enslaving even featuring fields happen happening made makat milling mitzrayim new nothing ones panashat paragraphs paro question raise rebbe shemot shifachot simple slavery standing suffering thats voice watching across advantage afilu against aggressors aleph alive amre animals answered answers arbe asks back bno bottom brechayim bshem bystander bystanders cannot causing cheered chodesh choshech complacent continue conversation course day death die different ela elder eliezer end enough enslaved every everyone evil famous firstborns follows gelili gentlemen goes good great grinding happy hashifachot hes hope immoral implement jam king korban ladies laws left lesson life look makad makaz men mitzvah morning moshe needed oppressing packed pado parashat pedikir perhaps pesach pesukim physically physician plagues plea prevail pushed put rabbeinu rabbis raising raphuna ravachah read rooted rooting rosh sat saying sefer servants shavuatob shem shepachot simply slaves sometimes spectrum stop taking tefillin tell themselves therefore theyre third though three throne tochanot together top unable unpacking upstander vaera vaydaber vhaya voices watched whipping yeviyacha yosei",
+ "words": 650,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

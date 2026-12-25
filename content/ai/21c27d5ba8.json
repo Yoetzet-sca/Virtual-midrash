@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:bd64a7c5-6c9f-438a-9fa3-38c755fc1048",
+ "title": "Unpacking Midrash - Vaera, Episode 5",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Makat Barad and Moshe Leaving the City",
+   "about": "Makat Barad, Paro, Moshe Rabbeinu, Pasuk Haftet"
+  },
+  {
+   "at": 101,
+   "title": "The Midrash on Moshe Spreading His Hands",
+   "about": "Midrash, plagues, Moshe Rabbeinu spreading hands"
+  },
+  {
+   "at": 202,
+   "title": "Hashem Stopping the Plague Immediately",
+   "about": "Praise from Paro, Borei Olam, hail stopping"
+  },
+  {
+   "at": 257,
+   "title": "Who Is Applauding Us?",
+   "about": "Applause, fans, praise, company of people"
+  }
+ ],
+ "unsupported": [
+  "must"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Makat Barad in Perashat Vaera where Moshe Rabbeinu spreads out his hands to stop the plague. The Midrash explains that Hashem stopped the hail immediately because Borei Olam did not want praise or applause from Paro. Rabbi Tobias notes that a person must ask who is applauding them and whether they are being praised by the right people.",
+ "subjects": [
+  "Perashat Vaera",
+  "Makat Barad",
+  "Moshe Rabbeinu",
+  "Paro",
+  "Midrash",
+  "Borei Olam",
+  "Praise from the wicked"
+ ],
+ "questions": [
+  "Why does Moshe Rabbeinu spread out his hands without praying by Makat Barad?",
+  "Why did Hashem stop the hail immediately when Moshe Rabbeinu left the city?",
+  "Why did Borei Olam not want Paro to praise Him?",
+  "What does the Midrash teach about whose applause and praise a person receives?"
+ ],
+ "quality": "good",
+ "terms": "moshe hashem rabbeinu people plague midrash stop paro applauded applause great praise hands time ask barad continue fans pray stopped wrong day give olam praises put singing acknowledged adonai borei city given hail hope loved made moment ones opened particularly pasuk pedestal plagues praising prayed question today whose wicked words writes youre 23rd ahead almost another answers applauding approached arta asked asks associate awesome back beramhacha better bkulhu bore called camp come comes company conversation didnt difference disappeared doesnt dont elav even everyone evil fact fire following god haftet happens hasadik himself however ice idea immediately inside interested interesting ktivayayayitar laisharim land later learn leave less look looked lrisharim makat makkah man mayishenah navatehila necessarily nittach omer open others ourself ourselves parashat parol perek person pesukim picks point praying prays proud read reason responds saddiq saw screamed sinned spread started stretched tells tet tevet thank thats therefore turn understand unpacking vaera vayitzhak vayomer vkenu went whereby yesterday yourself",
+ "words": 804,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

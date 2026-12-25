@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:807822a3-b93f-4f1e-a659-0bda757af3c5",
+ "title": "Ḥullin 23 - The Fine Line Between Hames and Matza",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A palges between an ayil and a kebes",
+   "about": "palges ayil kebes promise"
+  },
+  {
+   "at": 159,
+   "title": "Rabbi Yohanan on libations",
+   "about": "Rabbi Yohanan libations nesachim"
+  },
+  {
+   "at": 274,
+   "title": "Bar Pada and the stipulation",
+   "about": "Bar Pada libations nesachim gift"
+  },
+  {
+   "at": 423,
+   "title": "Rabbi Zera and loaves of toda",
+   "about": "korban toda loaves hametz masa siur"
+  },
+  {
+   "at": 599,
+   "title": "Status of siur",
+   "about": "siur safek own entity Rabbi Yehuda"
+  },
+  {
+   "at": 770,
+   "title": "Language of the promise",
+   "about": "loaves toda friend obligation"
+  }
+ ],
+ "unsupported": [
+  "raised",
+  "zera",
+  "masekhet",
+  "satisfies"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary analyzes questions raised by Rabbi Zera in Masekhet Hullin. He explains whether bringing a palges fulfills a promise to bring either an ayil or a kebes, examining views of Rabbi Yohanan and Bar Pada. He also explores whether bringing siur satisfies a promise to bring either hametz or masa for a korban toda.",
+ "subjects": [
+  "Palges",
+  "Ayil and kebes",
+  "Rabbi Zera",
+  "Rabbi Yohanan",
+  "Bar Pada",
+  "Korban toda",
+  "Hametz and Masa",
+  "Siur"
+ ],
+ "questions": [
+  "Does someone fulfill an obligation if he brings a palges after promising an ayil or a kebes?",
+  "What is the view of Rabbi Yohanan regarding libations for a palges?",
+  "How does Bar Pada explain the stipulation made when offering a palges?",
+  "Does bringing siur count when a person promised to bring either hametz or masa?"
+ ],
+ "quality": "good",
+ "terms": "bring vow fulfill loaves question according hametz palges siur thats ayil animal brings either means doesnt entity youre pale punishment ram still amount beudah getting obligation bringing cracks dont therefore called category definition even hes korban lamb makes masah matzah stage starts stipulation surface theres todah torah already case help higher ill kebes lashes safik someone asking bar bimeir bread extra gets gift libations make masa matter months pada sefek word yet add answer anyway ask bizarre brought cant certainly different eir fact flour keves kolban leave machloket made offering oil person rabbi rather rebbe rebim rest sefik siud sure terms thinks udah whatever within yochanan 13th address another antenna apply barpada become beudahs bidah biyochanan chamed chamez comes count didnt easy exempt fine forty friend fulfilled fulfills fully heres identity include kibis laayil lete matne meaning mets mishnah month old older options promise promised requires safek sefeq sof status talking third though three toda whole wouldnt yohanan youd zaras ablation adds adonai altogether amdina amen associated avya awe ayavecheves back baruch bdiahu bebediyah becomes beezaras bidhiyah bidiyah bidiyahu bidya bigger bilya bimeid biyo biyohanan bizarats bizaraz bizarres bought brad bzrs caret chamesh chameshu chance clarify clear clearly come comment confused consider considered consume consumes creature credit definitely deoray depends derasha describes disagrees dough dried efah ela end exactly explain eyes face first following four full gabra gives gods good guy hai halot hames hanan haomer hapalges happens hell however includes independent interpret interpretation intertwining itself kebis language layada leavening less locust log look lower lrabot masot matzot may mimah must nafshach need neither nesachim nevertheless new next obligated odimah olah olam opinion option order padges palkes part past pasuk persons pesukim point possibilities possibly poter preparing previous quite ravuna rebiyuda rebizera refers relevant require required saying sefeqah seor set setup sides significantly similar simple since sior sourdough staff started stringent take taroah teach ten tenths thanksgiving theyre type unanswered uncertain unresolved uses vamen veamad view vizalas vlanafeq vnafeq wine without wonder words work year",
+ "words": 2797,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

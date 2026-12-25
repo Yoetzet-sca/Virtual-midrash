@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2349903143",
+ "title": "The \"Sandak\" (1)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction and Early Midrashic Sources",
+   "about": "personal experience, Midrash Tehillim, Avraham Avinu"
+  },
+  {
+   "at": 64,
+   "title": "Sources from Beresheet and Yalkut Shimoni",
+   "about": "Targum Yonatan ben Uziel, Yosef, David HaMelech"
+  },
+  {
+   "at": 184,
+   "title": "Maharil and Ketoret",
+   "about": "Maharil, ketoret, mizbeah, Rama, precedence for an aliyah"
+  },
+  {
+   "at": 244,
+   "title": "The Ben Ish Hai on Mohel Versus Sandak",
+   "about": "Ben Ish Hai, Rav Pe'alim, father as mohel or sandak"
+  },
+  {
+   "at": 355,
+   "title": "Meaning and Origins of the Word Sandak",
+   "about": "the Aruch, Greek origin, patron, Dr. Hillel Newman"
+  },
+  {
+   "at": 506,
+   "title": "Significance of the Sandak",
+   "about": "Bet Kenesset, merit of the sandak, status relative to mohel"
+  }
+ ],
+ "unsupported": [
+  "poskim",
+  "proposed",
+  "origins",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the role, history, and significance of the sandak at a berit mila. He reviews mentions of the sandak in Midrash Tehillim, Targum Yonatan ben Uziel, and discussions by poskim such as the Maharil, Rama, the Ben Ish Hai, and the Hatam Sofer. He also examines proposed Greek origins and meanings for the word sandak.",
+ "subjects": [
+  "Role of the sandak",
+  "Midrash Tehillim on Avraham Avinu",
+  "Targum Yonatan ben Uziel on Yosef",
+  "David HaMelech and sandikus",
+  "Maharil and Rama on ketoret and the mizbeah",
+  "Precedence for an aliyah between mohel and sandak",
+  "Ben Ish Hai on a father who is a mohel",
+  "Hatam Sofer on assisting the milah",
+  "The Aruch on the Greek origin of sandak",
+  "Sandak as an advocate and protector"
+ ],
+ "questions": [
+  "Where is the concept of a sandak found in early rabbinic literature?",
+  "Why did the Maharil relate the sandak to offering ketoret?",
+  "Who receives precedence for an aliyah between the sandak and the mohel?",
+  "Should a father who is a mohel act as sandak or perform the milah for his son?",
+  "What are the possible language origins and meanings of the word sandak?"
+ ],
+ "quality": "good",
+ "terms": "sandak baby mitzvah word hes individual ben hand milah time yosef significance thats certain describes give involved mila mohel perform baruch doesnt dont even first incense maharil midrash others pasuk person sandikus several speak terms theres theyre whos words abraham advocate another assisting berit box circumstance concept envision fact gemara greek hakadosh hebrew historically history holding importance ketoret making midrashim protecting regards siman thighs times upon writes yishai appoint appointing around aruch asked boy call certainly children cite cites conversations description different done emotional explanation extent eyes find following forth gave gimal good hang head hold joey lengthy likewise limbs mbishlochol mention mentioned mentions merit mishnah mizbeach moment month morning move name performing placed playing post question rabbis role scheme sense shalich should similar targum tasked tight traditionally use uziel ways wrote yonatan yotei youre 11th aben abstaining according actual aditya adonai ago agreed aleph aliyah aliyot almost altar alternatively although always amen appropriately aramaic ashkenazic assist assistance atsmotai authority avi avinu aviyah babies back backdrop baghdad basic beginning beit benem benish bereshit bet better beyond binathan birkayim birke birthed biyosef body book born bringing brought called cant care caught century chalik chet circumcised cited comes commentary context course cry cut cutting david deasiman define defining dem describing early edict either encourage english envisioning example examples experience explaining expressing fall familiar father foremost fulfilled furthermore gam gazrinan gets given gives god grandchildren grandfather guess hair haktarata halachah half hamelech hatam haym hayr hilkhot hillel holds honor hope idea imagine imagined imagines inspiration interesting interestingly interpretation interrelated ityalidu jewish jqr justice kad kal karot kav ketorite kivyachol knesset kofnun lahalaka laid lamed lamidhe lap late later least legs lent life literally look looked lotakifu love mahariya mahavil make makhir maktir means measure medieval menashe metaphysical micha might milak mimane mind minute misayya mitzvot mocha mohev morris nervous newman neymar often oftentimes orachayim part pasukah patron pealim peot periknun pesak physical physically pitron place places pleasant points position pot power praise preceded precedence precedes predicament principle probably properly protect protector put quarterly rab rabbi rama ramah ramifications rather reason recently regardless relevant resh respect result review roman safely saif sameche sandikes sandiks seen share sheelotu shimoni shoher sides significant simankov skip smelling sofer son sons sound sourcing spiritual state suggests support supposed syndicate taking talk tefillin tehillim tehrim teshubai thank thankfully thigh three tob today together tomarna torah translated translating truth tshubot turn turning turns unexpectedly unless used violate whose winter wont work yahiel yalquot yehishem yet yod yore youll yulidu zikhot zirchut",
+ "words": 1740,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:63897987-4a00-4dcf-a56c-dde7a2271ff6",
+ "title": "Unpacking Midrash - Vaera, Episode 2",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Plague of Frogs",
+   "about": "Review of Makat Sefardea and Parashat Vaera"
+  },
+  {
+   "at": 51,
+   "title": "The Anomaly of Al Devar",
+   "about": "Moshe Rabbeinu praying to Hashem and superfluous wording"
+  },
+  {
+   "at": 97,
+   "title": "Noise Worse Than the Physical Plague",
+   "about": "Frogs making sounds inside the bodies of the Egyptians"
+  },
+  {
+   "at": 195,
+   "title": "Physical Pain and Mental Anguish",
+   "about": "Two types of pain and the healing role of the mind"
+  },
+  {
+   "at": 348,
+   "title": "Decreased Spirit and Psychological Strain",
+   "about": "Paro withholding brick materials and kotzer ruah"
+  }
+ ],
+ "unsupported": [
+  "extra",
+  "bear",
+  "used",
+  "strain"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the plague of frogs in Parashat Vaera, focusing on the extra words in the verse describing Moshe Rabbeinu praying about the frogs. He explains the rabbinic teaching that the noises of the frogs inside people were harder to bear than the physical plague. He compares this to the two types of pain in life, physical pain and mental anguish, noting how Paro used worry and mental strain against the Jewish people.",
+ "subjects": [
+  "Parashat Vaera",
+  "Midrash on Makat Sefardea",
+  "The noise of the frogs",
+  "Physical pain and mental anguish",
+  "The healing process of the body and mind",
+  "Paro withholding materials for bricks",
+  "Kotzer Ruah and hard work"
+ ],
+ "questions": [
+  "Why does the Torah use the words \"al devar hasefardim\" when Moshe Rabbeinu prays to Hashem?",
+  "How does the Midrash explain why the noise of the frogs was harder on the Egyptians than the plague itself?",
+  "What distinction does the teacher make between physical pain and mental anguish?",
+  "Why did decreased spirit prevent the Jewish people from hearing Moshe Rabbeinu?"
+ ],
+ "quality": "good",
+ "terms": "physical pain frogs moshe rabbeinu midrash difficult egyptians mind healing making mental plague anguish away fact life overcome pasuk take went ailment day jewish noise noises olam people word words anxiety borei comes debilitating divar hearing hope meet nervousness often paro process rabbis refer theyre worse actual anomaly anticipation bodies body cannot decreased devar discussed dont ela end excruciating frog frustrated frustrating haron heads however lesson lives materials may need obstacle oppression paroh placed plagues pray quota recover seems should slavery sometimes speak spirit stress thats theres today types whole without work worry 20th ability able acts ahead allows amazing amnu around asher asks awesome back beautiful bed beginning blockade borel breaking bricks broken capitalizes changed changes clothing come coming component continue contradiction conversation covered cries darim dealing debilitated demands depression despite destroyed didasha differently discussing edaim elementary embedded emotionally enough enslaved episode eretz everyone experienced famous first forever getting gives great happened harder haredaim hashem hashirisam hasifar hasifaradim haunt haunting head heal healed hear help hes highlighting hit hundreds idea illustrated incredibly indeed inside itself jumping kasha katan key knowing kodah kolan ladunai lahen last layer learn learned look loss loved maar made makat make makes makkah material midanash might miim mikot mimah moshea multiplied nothing obvious oppressed oppressive ourselves ovens overwhelmingly padaol pana parah parasha parashat paron parot passukchet passuken pedechet permanent physically picks place play prayed psychological put rabateno rabbein rather read salmi saying school second sefaradeya seruach sezda shehaya shehelsif sherey sifar sifaradim since song sorry sounds spiritually strange stressed superfluous takes talk taught tells terms tevet thank tikre time times tool top transformed trauma true tsefaradeah unnecessary unpacking vaera vaitzak vayate warfare wasnt watch weeks whatever wraps writes years yesterday yisraim yoteh",
+ "words": 1283,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

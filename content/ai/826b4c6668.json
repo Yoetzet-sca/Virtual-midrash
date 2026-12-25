@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:466cdcf0-9239-4fe4-9375-c096ededdfdd",
+ "title": "Ḥullin 22 - Yellow Feathers",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sources for olat ha'of and melika",
+   "about": "olat ha'of, chatat behemah, right hand, melika"
+  },
+  {
+   "at": 301,
+   "title": "Torim and bene yonah in the Mishna",
+   "about": "Vayikra, torim, bene yonah, yellowing feathers"
+  },
+  {
+   "at": 494,
+   "title": "Derivations for older torim and young bene yonah",
+   "about": "kal vahomer, torim, bene yonah, pesukim"
+  },
+  {
+   "at": 730,
+   "title": "Yellowing feathers and earliest time for bene yonah",
+   "about": "color changes, feathers, Ya'akob Korha, bleeding feather"
+  },
+  {
+   "at": 850,
+   "title": "A vow brought during feather yellowing",
+   "about": "vow, olah, yellowing, sefeq, single entity"
+  },
+  {
+   "at": 1071,
+   "title": "Birds involved in abodah zarah and erva",
+   "about": "hashchata, abodah zarah, erva, physical blemish, birds"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "concerning",
+  "rules",
+  "qualify",
+  "vows",
+  "mizbeah"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains discussions on daf 22 of Masekhet Hullin concerning bird offerings. He examines derivations regarding melika and olat ha'of, as well as the rules that qualify older torim and young bene yonah based on the yellowing of their feathers. He also reviews a question regarding vows and whether a bird involved in abodah zarah or erva can be offered on the mizbeah.",
+ "subjects": [
+  "Masekhet Hullin daf 22",
+  "Melika and olat ha'of",
+  "Chatat behemah",
+  "Torim and bene yonah",
+  "Yellowing of bird feathers",
+  "Vows for bird olah offerings",
+  "School of Rabbi Ishmael",
+  "Abodah zarah and erva regarding sacrifices",
+  "Blemishes on birds versus animals"
+ ],
+ "questions": [
+  "From what source does the Gemara learn how to do melika on an olat ha'of?",
+  "Why must torim be older while bene yonah must be young?",
+  "At what point in feather growth does a bird become kosher or pasul?",
+  "What happens if someone vows to bring an olah of a tor or a ben yonah and brings both when feathers start to yellow?",
+  "Can a bird that was involved in abodah zarah or erva be brought as an offering?"
+ ],
+ "quality": "good",
+ "terms": "yonah young pasuk good bring old thats bnei dont torim older age middle theres tor word yona bird even learn make means need bene either point stage blemish ketanim kohen might birds done gedolim olat therefore theyre time behemah ben bnai certain chatat day hand haof regarding entity erva exclude fact kol korban min pasul since small use apply brought finger five involved mishnah question sense teaches torah yellow zara animal answer anymore back baraita cant coming dabar different doesnt excluding feathers invalid ishmael kosher makes male melika months next pigeon rabbi refers source tell vow words yellowing youre applies avoda azara brings called cannot case dove else exact example following giving hashchata heres itself kamishpat law learning money month offerings ola opinion part physical sin sins tenor thought turtle vayikra vtorin whenever without wouldnt younger according analyzing animals anytime ask asks avodazara bae based bayom baze bazeh become becomes begedolim betorin birth blood bna breita bvnei bzeh category chapter chathat corruption couldnt days decide derive difference differently directly discussion earliest examples exclusive explains feather fulfill generic gezera haaf happen idol ill kasher kesherim kishirim korbanot laite long mentions meshe mum necessarily neck offering olah olatah opinions pen pluck posel poselin proof sacrifice second seems shichshu should sihuv still stuff talking tamodomar tamut tashkitun teach three tod tot true turns used valid vavoda vavu velo vzachrut whats whereas yaakob zerah abanan abraita adonai afka aftorim alaaretz alay already although amarava amen among amount another around assuming assumption avod avoid balfot banan barayta baruch bbhemah becoming begin beginning behu beketanim belongs bestiality bigger births blaita bleed blemishes bnayta body braita certainly choices cholin cited cites clearly color come comes commanded common compare comparing comparison consider consistent corrupted couple davka debe decided dekata dekhtib derivation development deviates didnt difficult dikhtib dinhu discuss discussed discussions division dumya dvarim earth easier edva eight ejah ela ema emerge eno enodin essential every exactly excluded expands explained female figure fine first fledgings flesh follow follows four front fulfilled funds gadol gamara gave gedol general gets gmedal gold golden hadonei haimanit hamum haomer hare hashchotah hashed hatat hes holy huchshiru huge immediate immediately infer interpret involves itll kama kamdeh kashev kavachomer kobasar korbanol korha lachem lasts later learns lehu leolam letechilat limiting list logic maaseh machloket makom meaning mematai memelika mentioned mentioning milika million mimina mimola missing mor moral moschatam moshchotam must myself nail navrita neither nemar never nimsa non notice offer offered olatav olev omin opposite original paraita perat period pesachim pesel pesurim physically picture pigeons pissulin possible precisely present previous process prohibited psurim public put questions rabbanan rabi rachamana rather rava reading remembered repeating require sacred sacrifices safek savoton saw school sefeq sefeqot sefik series sexual shade shani share shavah shavav shchit sheen shehamum sheyachol side sihov sihuf similar similarity situation someone sometimes sons sources specifically stages starts subset suck sufficient summary sure surely taamor taan taashema tamim tanakh tane taof tarim tarko taught techilat tehillat telling tells terasha terms though throughout thumb till torin turning types uma umar understand using vamen various vasitem vavodazara veen vehebi velogedolim verb versus vetana vhalo vikrib vim vkol wait whether whole within work worship yachol yado yatshibu yealau yehu yet youngest zakhrut",
+ "words": 3419,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

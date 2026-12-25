@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:6ff459ea-bcf6-43bb-9108-7f7ad34aca8f",
+ "title": "Unpacking Midrash - Vaera, Episode 3",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Genealogy in Perashat Vaera",
+   "about": "Shemot Aliyat Levi Moshe and Aharon"
+  },
+  {
+   "at": 45,
+   "title": "Questioning the Names of Aharon's Sons",
+   "about": "Aharon sons Nadav Avihu Midrash names"
+  },
+  {
+   "at": 143,
+   "title": "The Meaning of Nadav and Avihu",
+   "about": "foreign korban Moshe Rabbenu Aharon counsel"
+  },
+  {
+   "at": 243,
+   "title": "Rabbi Meir and the Clerk Kidor",
+   "about": "Gemara clerk valuables name meaning"
+  },
+  {
+   "at": 341,
+   "title": "Names and Personal Legacy",
+   "about": "names Tanakh grandparents character"
+  }
+ ],
+ "unsupported": [
+  "relation",
+  "show",
+  "importance",
+  "questioning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash in Perashat Vaera discussing why Aharon gave his sons the names Nadav and Avihu. He discusses how the Midrash views these names in relation to the foreign korban they brought in Sefer Vayikra without taking counsel from Moshe Rabbenu or Aharon. Finally, he discusses a story about Rabbi Meir and the clerk named Kidor to show the importance of names in Judaism.",
+ "subjects": [
+  "Perashat Vaera",
+  "Genealogy of Moshe and Aharon",
+  "Names of Nadav and Avihu",
+  "Midrash on the sons of Aharon",
+  "Foreign korban in Sefer Vayikra",
+  "Rabbi Meir and the clerk Kidor",
+  "The importance of names in Judaism"
+ ],
+ "questions": [
+  "Why does the Midrash question the reasons for the names of Nadav and Avihu?",
+  "How does the Midrash explain the name Nadav regarding the foreign korban?",
+  "What did the name Avihu indicate about his relationship to Aharon's authority?",
+  "Why did Rabbi Meir refuse to leave his valuables with the clerk named Kidor?",
+  "How do names define a person's character in Judaism?"
+ ],
+ "quality": "good",
+ "terms": "name names avihu father aharon fact nadav person hes take tells torah valuables day midrash moshe sefer vayikra wife boys called counsel foreign gave given giving guy incident korban named pasuk aaron aminadav asks back bad based biologically bore came carry carrying children clerk conversation decision difficult dont elazar even ever first four happen hope hotel however itamar judaism kidor kidur legacy meir nachshon nidvat olam parasha people point random reason rucho seen sons story supervision takes took velo went weve 21st abiyodah abiyoseh achad achot adav advice ahead alav aliyat answers ash assign authority aviv babies bat becomes begin behind believe birth born break bring brought cain carried characters clerks colleagues commercial connotation consult continue correct counter daughter decided define defined definitive denied die digression discussing ear elishevan elishever else end entire everyone extremely factor famous famously fantastic focuses focusing frustrated fun future gemara genealogy getting gimel give gives grandparent great haaronet hand happens haron hayoma hema hevel hold human identifying important indicative inn kibel killed ktoret lahakrib large last learned letters levi liisha line livoh ltolada made make makot makpid man married maruto masech matter may meaning means men mentioned moatsa move nadev naming negative next nidwat offer offered offering often opens outside parashat parent particularly pasha pedek permission phrase portray proponent quality rabbeinu rabbi rabbis rabbo rebim reflective reminds result safe saying second set sheamad shehalach shemot shoes sister sitting slept somebody specific starting stay tanakh tapuchot tell telling tevet thank therefore theres thought today traveling trust trying unpacking vaera vav vayikach vlonimlach vmosh volition weeks whenever whether whole without work yadim yoseh young zara",
+ "words": 1056,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
