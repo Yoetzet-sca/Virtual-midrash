@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:s2vybtr82",
+ "title": "VID-20261102-WA0000",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Avraham Avinu and Publicizing Hashem",
+   "about": "Avraham Avinu, loving Hashem, Torah Adonai temimah"
+  },
+  {
+   "at": 50,
+   "title": "Torah Greeting a Person in the Morning",
+   "about": "greeting in morning, remembering Torah, fulfilling and spreading Torah"
+  },
+  {
+   "at": 96,
+   "title": "Humbleness, Calm, and Joy",
+   "about": "humbleness, Hashem calming down, relaxation, simha"
+  },
+  {
+   "at": 145,
+   "title": "Being Sameah from Learning Torah",
+   "about": "excitement of Avraham Abinu, sameah, making people love learning Torah"
+  }
+ ],
+ "unsupported": [
+  "taught",
+  "provides",
+  "notes",
+  "leads"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul discusses how Avraham Avinu publicized Hashem's name and taught people to love Hashem. He explains that learning Torah in the morning provides humbleness, calm, and simha. He notes that seeing a person sameah from learning Torah leads other people to love learning Torah.",
+ "subjects": [
+  "Avraham Avinu",
+  "Publicizing Hashem's name",
+  "Loving Hashem",
+  "Torah Adonai Temimah",
+  "Learning Torah",
+  "Fulfilling the Torah",
+  "Humbleness",
+  "Simha"
+ ],
+ "questions": [
+  "What did Avraham Avinu teach the people about Hashem?",
+  "How does the Torah greet a person who learns in the morning?",
+  "What does learning Torah provide to a person's life?",
+  "Why does being sameah from learning Torah affect other people?"
+ ],
+ "quality": "good",
+ "terms": "torah hashem always learning person came fortunate people should abraham adam life make name sameya start understand youre abinu adonai advice ahmedet ask avinu away azken becomes big bright bye calms day different dont etnei excitement find first found fulfill god good great greet happiness harbi hashems head heart humbleness joy leshachet long lord love loving lucky maggaretad meir morning musar nato obama omeret panecha prayer publicizing put rare relaxation remember sekmis shape sheah sheikha sheikhaim shem sheol simha sober spanini spread stalking stands stay sub teach teaching temimah thank therefore thorough tiskereni tohu unfortunate vayemsaekaret wearing yergiecha yesterday",
+ "words": 320,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

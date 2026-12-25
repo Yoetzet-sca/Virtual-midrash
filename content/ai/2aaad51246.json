@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6evUxOeZjhq2ICWeUnAItH",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 20 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Opening of the Berakha of Shofarot",
+   "about": "Ma'amad Har Sinai, cloud of glory, revelation"
+  },
+  {
+   "at": 112,
+   "title": "The Shofar and the Revelation of Hashem",
+   "about": "Torah pesukim, thunder, voice of the shofar, trembling"
+  },
+  {
+   "at": 231,
+   "title": "Pesukim from Tehillim and Haleluya",
+   "about": "Tehillim, blowing the shofar, coronating Hashem as king"
+  }
+ ],
+ "unsupported": [
+  "chapter"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the Berakha of Shofarot and its opening paragraph, which focuses on the revelation of Hashem at Har Sinai with the sound of the Shofar. He explains how Pesukim from the Torah and Tehillim show the Shofar causing the world to tremble and coronating Hashem as king on Rosh Hashanah. He also explains the concluding chapter of Haleluya in Ketubim, where musical instruments declare Hashem as king.",
+ "subjects": [
+  "Berakha of Shofarot",
+  "Ma'amad Har Sinai",
+  "Revelation of Hashem",
+  "Sound of the Shofar",
+  "Berakha of Zichronot",
+  "Malchuyot",
+  "Coronating Hashem as King",
+  "Rosh Hashanah",
+  "Tehillim",
+  "Ketubim and Haleluya"
+ ],
+ "questions": [
+  "Why does the opening paragraph of Shofarot focus on Ma'amad Har Sinai?",
+  "How does the noise of the Shofar relate to the revelation of Hashem?",
+  "What role does blowing the Shofar play in coronating Hashem as king on Rosh Hashanah?",
+  "What is the significance of the musical instruments mentioned in Haleluya at the end of Tehillim?"
+ ],
+ "quality": "good",
+ "terms": "shofar hashem god king revelation day harsinai paragraph three whole yourself first noise revealed therefore voice hashanah loud maamad morning people rosh shofad started tehillim thats time trembling asking becoming berkha cloud declaring everybody future good haleluya hand har harshafad heavens history holiday idea kevodecha leads look make mitzvah mountain noises opening pasuk pesuk pesukim quote shofarot sinai sound speak starts stronger talking theres third thunder trembled word world afar ala already another answers appeared associated atan auditory baanan baandan become becomes ben blowing book burning central chosen concludes continuing coronating days elevated eman experience experiencing finished fourth front getting glory happened hashems heard heavy hidden high hofata holy hukim igleta including instruments introduce itself jewish kaa ketuvim kol last lead leading malchuyot manifest mentioned mentioning month moon moshe musical nations neglata negleta neviim notice number obviously order pasukim piece played powerful praising prayers praying presence purity read reveal role scared second short show shufaad sorry soul speaking starting stayed symphony take teh tell teruah times top torah torches trumpets trying using various verb witness yesterday zichronot",
+ "words": 667,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
