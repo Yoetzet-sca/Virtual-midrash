@@ -2,7 +2,7 @@
  "033CLcW3ktyPB75U12yOfv": {
   "name": "Massekhet Makkot with Rabbi Nathan Dweck ",
   "image": "https://i.scdn.co/image/ab6765630000ba8a991fa563f490ca9e41abec50",
-  "checkedAt": 1798143201563,
+  "checkedAt": 1798168008794,
   "episodes": [
    {
     "id": "38T97wb0dOs2mCbKtDqLel",
@@ -247,7 +247,7 @@
  "4K5FOrrlOXRepm29ENnj1S": {
   "name": "The Parasha with Rabbi Dweck",
   "image": "https://i.scdn.co/image/ab6765630000ba8ae683e5d1e3580ee75ff3ac11",
-  "checkedAt": 1798143202122,
+  "checkedAt": 1798168009210,
   "episodes": [
    {
     "id": "2ImbCYFTeONzXWrJwDwcbY",
@@ -1612,8 +1612,15 @@
  "4qDA3mq2tXRiYreJtqp12E": {
   "name": "Weekly Parasha with Rabbi David Tawil",
   "image": "https://i.scdn.co/image/ab6765630000ba8af822e950a70addad8b2b8710",
-  "checkedAt": 1798143202686,
+  "checkedAt": 1798168009676,
   "episodes": [
+   {
+    "id": "54TEJjFqyePDsFjbq4Rxpf",
+    "title": "Vayechi - Yaakov Lives in Us (23 min)",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 1366,
+    "link": "https://open.spotify.com/episode/54TEJjFqyePDsFjbq4Rxpf"
+   },
    {
     "id": "7yORE2BZwPESWgKa1rv6JD",
     "title": "Vayechi - True Kindness (49 min)",
@@ -1801,7 +1808,7 @@
  "0RjG5OulsqGM8Ont6UUV9D": {
   "name": "Perashah Gems with Rabbi Nathan Dweck",
   "image": "https://i.scdn.co/image/ab6765630000ba8af659c9b926b062aade62e4f4",
-  "checkedAt": 1798143203048,
+  "checkedAt": 1798168010078,
   "episodes": [
    {
     "id": "6ae1RkGfRc5Yf3v5ZtbwQS",
@@ -2242,7 +2249,7 @@
  "0tHLFs3Noxv4OhKs9ciLLY": {
   "name": "Mekor Hayyim with Rabbi Nathan Dweck",
   "image": "https://i.scdn.co/image/ab6765630000ba8a02b5f5abe33bd3818d87def2",
-  "checkedAt": 1798143203397,
+  "checkedAt": 1798168010459,
   "episodes": [
    {
     "id": "07ATH4HsJCEpCJqORVVxF2",
@@ -2361,7 +2368,7 @@
  "40hEGPu9co50JOsW3mHIcC": {
   "name": "Insights on the Selihot with Rabbi Nathan Dweck",
   "image": "https://i.scdn.co/image/ab6765630000ba8ade6eb7f620651680c559d83c",
-  "checkedAt": 1798143203732,
+  "checkedAt": 1798168010805,
   "episodes": [
    {
     "id": "47kNEHqEvhgC9DiV8e3CHj",
@@ -2452,7 +2459,7 @@
  "1u6Cfdx0QqohRyqQoRBBKg": {
   "name": "Derekh HaQadmonim with Rabbi Nathan Dweck ",
   "image": "https://i.scdn.co/image/ab6765630000ba8a552e34ab802028c1d080b8e1",
-  "checkedAt": 1798143204024,
+  "checkedAt": 1798168011261,
   "episodes": [
    {
     "id": "5LgPyN1CSs19yN2i4rOeyo",
@@ -2473,7 +2480,7 @@
  "10st5R8iS5hnenl1jETNMZ": {
   "name": "Thought For the Day – Rabbi Joseph Dweck",
   "image": "https://i.scdn.co/image/ab6765630000ba8a1410c5401e71460615d93047",
-  "checkedAt": 1798143204534,
+  "checkedAt": 1798168011693,
   "episodes": [
    {
     "id": "5zSDKLLVtCr9S8428fO3kF",
@@ -3124,7 +3131,7 @@
  "2XdhZX6RKa9fLBaes8xRFs": {
   "name": "Daily Halacha",
   "image": "https://i.scdn.co/image/ab6765630000ba8a6209293f387da05071b3242c",
-  "checkedAt": 1798143204875,
+  "checkedAt": 1798168012167,
   "episodes": [
    {
     "id": "4VhNuJieQs3WtgucLavZxR",
@@ -3789,7 +3796,7 @@
  "1cxpuCc3ycqDTt0u1fJEQz": {
   "name": "Shaar HaBitahon with Rabbi David Tawil",
   "image": "https://i.scdn.co/image/ab6765630000ba8a043634da6dd8667fb1a81ace",
-  "checkedAt": 1798143205305,
+  "checkedAt": 1798168012473,
   "episodes": [
    {
     "id": "5jR18rO6CUV4lQqPoW8jn4",
@@ -3950,7 +3957,7 @@
  "4a8lnrtHuKi8TzYclFD6d5": {
   "name": "Bein Adam LaHavero with Rabbi David Tawil",
   "image": "https://i.scdn.co/image/ab6765630000ba8a1ed3924c66810d51c60c88eb",
-  "checkedAt": 1798143205786,
+  "checkedAt": 1798168012945,
   "episodes": [
    {
     "id": "77qPyCixA0V9aEbWDVnmsn",
@@ -4020,8 +4027,148 @@
  "6JLjcMnWN2Kkpbf8jISheq": {
   "name": "Tanach with Rabbi David Tawil - Yirmiyahu",
   "image": "https://i.scdn.co/image/ab6765630000ba8ab124a0cd5795786df76ac9f2",
-  "checkedAt": 1798143206065,
+  "checkedAt": 1798168013506,
   "episodes": [
+   {
+    "id": "6COuxoYKU4DzIi7MSgucKN",
+    "title": "Class #30 - Yirmiyahu 31 (Part 2): The Return in the Messianic Days",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 2900,
+    "link": "https://open.spotify.com/episode/6COuxoYKU4DzIi7MSgucKN"
+   },
+   {
+    "id": "6KqNuOUa3OM3d1JzQq2BE5",
+    "title": "Class #29 - Yirmiyahu 31 (Part 1): Why Hashem Will Redeem Israel",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3811,
+    "link": "https://open.spotify.com/episode/6KqNuOUa3OM3d1JzQq2BE5"
+   },
+   {
+    "id": "5cTL4laINx7JOsIRmbqLb3",
+    "title": "Class #28 - Yirmiyahu 30: Comfort for Israel in the End of Days",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3561,
+    "link": "https://open.spotify.com/episode/5cTL4laINx7JOsIRmbqLb3"
+   },
+   {
+    "id": "3yZUzNFqXrU2aYihtWqQRt",
+    "title": "Class #27 - Yirmiyahu 29–30: Yirmiyahu Attacks His Critics",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3246,
+    "link": "https://open.spotify.com/episode/3yZUzNFqXrU2aYihtWqQRt"
+   },
+   {
+    "id": "0iKVGwSUdFJYDtYM4KVWW9",
+    "title": "Class #26 - Yirmiyahu 28–29: Hananiah ben Azzur's Death & Yirmiyahu's Letter to the Diaspora",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3427,
+    "link": "https://open.spotify.com/episode/0iKVGwSUdFJYDtYM4KVWW9"
+   },
+   {
+    "id": "5zyKGBl2aYFhW6RNzXkDiV",
+    "title": "Class #25 - Yirmiyahu 27–28: The Yoke of Babylon",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3327,
+    "link": "https://open.spotify.com/episode/5zyKGBl2aYFhW6RNzXkDiV"
+   },
+   {
+    "id": "1looQFjL3zLckKowWrM8gd",
+    "title": "Class #24 - Yirmiyahu 26: Yirmiyahu Is Put on Trial",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3129,
+    "link": "https://open.spotify.com/episode/1looQFjL3zLckKowWrM8gd"
+   },
+   {
+    "id": "5hlV0GUQkxzGqUjchdlcri",
+    "title": "Class #23 - Yirmiyahu 25: Retribution for Babel",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3139,
+    "link": "https://open.spotify.com/episode/5hlV0GUQkxzGqUjchdlcri"
+   },
+   {
+    "id": "1lowpgqIRDJKpbmyVVQvZR",
+    "title": "Class #22 - Yirmiyahu 24–25: The Vision of the Fig Baskets",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 2909,
+    "link": "https://open.spotify.com/episode/1lowpgqIRDJKpbmyVVQvZR"
+   },
+   {
+    "id": "17OasosyasrgBoOteORTqn",
+    "title": "Class #21 - Yirmiyahu 23: Yirmiyahu Attacks the False Prophets",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3911,
+    "link": "https://open.spotify.com/episode/17OasosyasrgBoOteORTqn"
+   },
+   {
+    "id": "72OVOFin5ZQPjwdopzxkhx",
+    "title": "Class #20 - Yirmiyahu 21–22: Yirmiyahu Speaks to the Final Kings",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 4202,
+    "link": "https://open.spotify.com/episode/72OVOFin5ZQPjwdopzxkhx"
+   },
+   {
+    "id": "4WvWKGGGlZP1R7lew6uPZt",
+    "title": "Class #19 - Yirmiyahu 19–20: Yirmiyahu Is Attacked for His Prophecy",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3605,
+    "link": "https://open.spotify.com/episode/4WvWKGGGlZP1R7lew6uPZt"
+   },
+   {
+    "id": "5CG9Z4Y6lXQYNPIOo491oJ",
+    "title": "Class #18 - Yirmiyahu 18: The Potter & Reversing Prophecy",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3537,
+    "link": "https://open.spotify.com/episode/5CG9Z4Y6lXQYNPIOo491oJ"
+   },
+   {
+    "id": "3laT29VTdQKUtkw271L607",
+    "title": "Class #17 - Yirmiyahu 17: Trust in Hashem, Shemittah & Shabbat",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3744,
+    "link": "https://open.spotify.com/episode/3laT29VTdQKUtkw271L607"
+   },
+   {
+    "id": "0eLrRBIycc7PoYwhaiH4Bm",
+    "title": "Class #16 - Yirmiyahu 16: Yirmiyahu Withdraws from Society",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3806,
+    "link": "https://open.spotify.com/episode/0eLrRBIycc7PoYwhaiH4Bm"
+   },
+   {
+    "id": "33GbijAHk01skoFLdoyN4T",
+    "title": "Class #15 - Yirmiyahu 15: The Pain of Yirmiyahu & Lashing Out at God",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3756,
+    "link": "https://open.spotify.com/episode/33GbijAHk01skoFLdoyN4T"
+   },
+   {
+    "id": "6Dfssa4kRVGlPkU8BSIJCQ",
+    "title": "Class #14 - Yirmiyahu 14: Yirmiyahu Pleads to God",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3324,
+    "link": "https://open.spotify.com/episode/6Dfssa4kRVGlPkU8BSIJCQ"
+   },
+   {
+    "id": "1Iw5Fdq2CMcPLFKxQ09xE3",
+    "title": "Class #13 - Yirmiyahu 13: Yirmiyahu's Linen Belt",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3210,
+    "link": "https://open.spotify.com/episode/1Iw5Fdq2CMcPLFKxQ09xE3"
+   },
+   {
+    "id": "3GBvrAcEvt2Ahsxmx2X24m",
+    "title": "Class #12 - Yirmiyahu 12: Why the Wicked Prosper",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3372,
+    "link": "https://open.spotify.com/episode/3GBvrAcEvt2Ahsxmx2X24m"
+   },
+   {
+    "id": "61E3BWrLjQTNZg6C8QooeK",
+    "title": "Class #11 - Yirmiyahu 11: Abandoning the Covenant",
+    "date": "2026-12-25T12:00:00.000Z",
+    "durationSec": 3061,
+    "link": "https://open.spotify.com/episode/61E3BWrLjQTNZg6C8QooeK"
+   },
    {
     "id": "7HlBy9f7JHUvDNEfy7CPv9",
     "title": "Class #10 - Yirmiyahu 10: Hashem vs. Avodah Zarah",
