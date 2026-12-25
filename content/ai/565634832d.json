@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:97ad21e5-4e2d-4005-8a80-fdc108622313",
+ "title": "Unpacking Midrash - Beshalah, Episode 3 - The Tefillah Companion",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Trapped at the Yam Suf",
+   "about": "the Jewish people trapped, Hashem speaks to Moshe Rabbenu"
+  },
+  {
+   "at": 46,
+   "title": "Rabbi Meir and Rabbi Yehuda on the Tribes",
+   "about": "tribes arguing, Binyamin and Nahshon ben Aminadab jumping into the sea"
+  },
+  {
+   "at": 92,
+   "title": "Moshe Rabbenu's Tefillah",
+   "about": "elongating tefilot, Hashem says the people are drowning"
+  },
+  {
+   "at": 147,
+   "title": "Tefillah Coupled with Action",
+   "about": "moving forward, splitting the sea, prayer and taking action"
+  },
+  {
+   "at": 205,
+   "title": "Hishtadlut and Yaakov Avinu",
+   "about": "medicine, job interviews, hishtadlut, Yaakov preparing for Esav"
+  },
+  {
+   "at": 250,
+   "title": "Meeting Hashem Halfway",
+   "about": "Kol Yaakov, action following tefillah, Bore Olam helping"
+  }
+ ],
+ "unsupported": [
+  "asks",
+  "shares",
+  "dispute",
+  "meir",
+  "nahshon"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a Midrash on Perashat Beshalah where Hashem asks Moshe Rabbenu why he is elongating his tefillah at the sea. He shares the dispute between Rabbi Meir and Rabbi Yehuda over who jumped into the sea first, including the tribe of Binyamin and Nahshon ben Aminadab. He explains that tefillah needs to be coupled with action and hishtadlut, pointing to how Yaakov Avinu prepared for Esav.",
+ "subjects": [
+  "Perashat Beshalah",
+  "Yam Suf",
+  "Ma Tits'ak Elai",
+  "Rabbi Meir",
+  "Rabbi Yehuda",
+  "Nahshon ben Aminadab",
+  "Moshe Rabbenu",
+  "Tefillah coupled with action",
+  "Hishtadlut",
+  "Yaakov Avinu preparing for Esav"
+ ],
+ "questions": [
+  "Why did Hashem tell Moshe Rabbenu to move instead of praying at the sea?",
+  "What is the disagreement between Rabbi Meir and Rabbi Yehuda about entering the sea?",
+  "Why does tefillah need to be coupled with action?",
+  "What examples illustrate doing hishtadlut alongside prayer?",
+  "How did Yaakov Avinu demonstrate hishtadlut when preparing to meet Esav?"
+ ],
+ "quality": "good",
+ "terms": "moshe first praying hashem move pray sea tefillah youre people rabbeinu should time action course jewish midrash olam take act arguing borei day happened help need pasuk prayed tefilot tell yaakov already antibi army back bank ben business cant coupled drowning fighting greatest hes hishtadlut hope jump jumped lesson moment parashat split stand thank thats theyre tiffy travel tribe abimeid achher adi ahead amal amar amarul aminadab amosheh another answer appreciate aradurai ask avinu baruch bayam bechachash beemmerah behind betefilat binyamin bmeir bore brings bshalach byisraa change class commentary commitment continue continues conversation couple doesnt efranem egyptian elai elay elongating else empire enter esav everyone exactly exist expect family famous famously fan fantastic finish follows formula forth forward genuine gifts god great hakadosh hako halfway happen happens heal himself hosea huan imel important incredibly interview investment inyan jacks job kol lamitzvot learn lefanai line lost loving maarich maatitzaach measures medicine meet meeting memory militarily miriam mountains mouths neemas opposite passed pasuch perek perfect person pesuk pesukim pick point power powerful prayer prays prepares preparing promise proves rad responds river screaming sends shabbat shirt sitting sixth somebody somebodys someone sponsored standing stick tavar teaching telling tells tetzvav themselves tisku titzak today together tool tovim towards trapped tribes try understand unpacking vacuum vavuni vayom veata voices vyiuda wants war weeks whatever world worlds writes yansouf yedal yedidei yehudah youve yudad",
+ "words": 844,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

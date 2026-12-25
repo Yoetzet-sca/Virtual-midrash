@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:7cdc2427-889b-43d9-bd15-87a275daa870",
+ "title": "Unpacking Midrash - Behslah, Episode 2 - Quitting is not an option",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Taking the Bones of Yosef",
+   "about": "Moshe Rabbenu bones of Yosef Mitzrayim"
+  },
+  {
+   "at": 49,
+   "title": "Two Contradicting Pesukim",
+   "about": "Moshe Rabbenu Sefer Yehoshua Shechem"
+  },
+  {
+   "at": 155,
+   "title": "Credit Given to Who Finishes",
+   "about": "Midrash completing an action Eretz Yisrael"
+  },
+  {
+   "at": 212,
+   "title": "The Problem with Quitting",
+   "about": "commitments obstacles seeing things through"
+  },
+  {
+   "at": 316,
+   "title": "Obligation to Finish What You Start",
+   "about": "builders perseverance completing initiatives"
+  }
+ ],
+ "unsupported": [
+  "burial",
+  "enter",
+  "emphasizes",
+  "life",
+  "must",
+  "remain",
+  "arise",
+  "problem"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash that explores whether Moshe Rabbenu or the Jewish people took the bones of Yosef out of Mitzrayim. He explains that credit is given to the Jewish people because they completed the burial in Shechem when Moshe Rabbenu could not enter Eretz Yisrael. He emphasizes the life lesson that one must remain committed and finish what was started when challenges arise.",
+ "subjects": [
+  "Bones of Yosef",
+  "Moshe Rabbenu",
+  "Sefer Yehoshua",
+  "Burial in Shechem",
+  "Credit for completing an action",
+  "Midrash on finishing tasks",
+  "Perseverance through difficulty",
+  "Eretz Yisrael"
+ ],
+ "questions": [
+  "Why does Sefer Yehoshua credit the Jewish people with taking the bones of Yosef?",
+  "Who receives credit according to the Midrash when someone else completes a task?",
+  "Why was Moshe Rabbenu unable to complete the burial of Yosef himself?",
+  "What lesson does the Midrash provide regarding the choice to quit a commitment?"
+ ],
+ "quality": "good",
+ "terms": "people bones yosef jewish midrash moshe finish pasuk rabbeinu started take took always beginning credit finished involved move today along away begin day egypt else excitement initiative option quitting rabbi start starts yisrael allowed antebi ben buried challenges come comes continue couldnt easy eretz exciting fall give hamad hanina hard hope intriguing keep keeping later learned leave lesson made mitzrayim new ones parashat person resolutions shechem significant sure thank theres theyre torah weeks years yehoshua aalitem action advances ahead almost amar another answers ante anyone asks atzmot atzmotam based bchama become bnei brothers bshalach build builders case circumstances city class commitment committed completed contradicting contradictory conversation dalet days didnt difficult dissipate ela elhim etchem eventually everyone excited extenuating fade fades family fantastic fifth finishes forget fun general gets given gives great grow hashem haspaya hispaya hoshua imo implies important information interesting intrigue item jack knowing lemor less live loses loving meaningful means memory miriam mitzvot month mosheet moved namely obligation obstacles opportunity pakod part passion passionate pasukim perek perekaf point primarily primary promise question quit rebih relationship remember seem sefer seferi shabbat should skula somebody someone somewhere son sorry sponsored stop taken taking tells text therefore time told truth unpacking vayikach vogue work world worthwhile writes yaakov yifkod yirgimah yitet yizeitichem",
+ "words": 904,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

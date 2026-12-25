@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2355617900",
+ "title": "Saying Kiddush When Returning Home on Friday Night",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Kiddush at the entrance of Shabbat",
+   "about": "Masechet Pesahim, Rashi, wine, Lekadesho"
+  },
+  {
+   "at": 53,
+   "title": "Eating immediately upon returning home",
+   "about": "Tur, Shulhan Arukh, taking walks, meal"
+  },
+  {
+   "at": 112,
+   "title": "Accepting Shabbat early",
+   "about": "Be'ur Halakha, Taz, nightfall, family meals"
+  },
+  {
+   "at": 213,
+   "title": "Derashot in Bet Knesset on Friday night",
+   "about": "Talmud Yerushalmi, Rabbi Meir, Shalom Bayit"
+  },
+  {
+   "at": 387,
+   "title": "Stories of Rav Sheshet and Rabbi Zehra",
+   "about": "Masechet Shabbat, sun and shade, pausing study"
+  },
+  {
+   "at": 455,
+   "title": "Practical advice for the Friday night meal",
+   "about": "returning home, personal classes, havrutot"
+  }
+ ],
+ "unsupported": [
+  "rule",
+  "observed",
+  "deliver",
+  "head",
+  "passages",
+  "involving",
+  "advice"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the rule from the Gemara and Shulhan Arukh to say Kiddush and eat immediately upon arriving home on Friday night. He discusses whether this rule is observed when someone accepts Shabbat early, as well as whether rabbis may deliver a derasha in Bet Knesset before people head home. He also reviews passages from the Talmud Yerushalmi and Gemara Shabbat involving Rabbi Meir, Rav Sheshet, and Rabbi Zehra.",
+ "subjects": [
+  "Kiddush on Friday night",
+  "Masechet Pesahim 106a",
+  "Shulhan Arukh Siman 271",
+  "Rashi on Lekadesho",
+  "Accepting Shabbat early",
+  "Taz and Be'ur Halakha",
+  "Derasha in Bet Knesset on Friday night",
+  "Rabbi Meir in the Talmud Yerushalmi",
+  "Rav Sheshet in Masechet Shabbat",
+  "Rabbi Zehra stopping scholars from studying"
+ ],
+ "questions": [
+  "When should a person say Kiddush on Friday night?",
+  "Does the instruction to eat immediately upon returning home affect someone who accepted Shabbat early?",
+  "May a rabbi give a derasha in Bet Knesset on Friday night before people go home to eat?",
+  "How did Rav Sheshet encourage people to return home for their meal on Shabbat?",
+  "Should people hold study classes and havrutot immediately after Bet Knesset on Friday night?"
+ ],
+ "quality": "good",
+ "terms": "shabbat home kiddush should thats friday meal night time certain regards youre gemara moment rabbi means mentioned mentioning part point supposed torah begins dont even immediately knesset knis late lekadesho meir shouldnt show start structure words afterwards appropriate arrive bet candle come coming day derasha didnt eat families first husband indeed morning nature personal place rabbis rashi refer run story told yesterday accepted ago already appears back balash become becomes begin beit best bring circumstances classes context conversation course doesnt early entrance example explains extinguished find following forth generally haki hayom hot ideal interesting kadesh knew later make making mention mitzvah nice order outside people pesachim post put rav realize refers resha sacred scheme seated second sheshat social spouses study summer sun take talking tefillah tom try understood used wait walk week went wife wine wives word yet zehra address affect against alacrity aleph allowed almost amongst amud amudal angry anti anyway apparently arrived assume assumption attend autumn ayom baby bayit became beito beraita beraitah beth beto beur big biknisato bizera blind brief bringing call caness canesset certainly charles children cold concept conclude conditioning conversations couldnt criticizes dark debate define demanded derashah derashat derashot different dispute done doresh duhab earlier eating egg ein either embraced emphasizes enter every everybody existence explained face fact fall family feel fights fills fkofava foremost front fulfill fulfilling furthermore gap gave gets grandchildren halachah halakai halakha happening hashabbat havarutot hayayin holy hopefully hour husbands idea ill immemorial issue jersey kadeshet kadesho kashiya kiddos kishyavol knees kopiopet lands least leave lekad lekhol lit long look machloka made maher mandate masakhet masech masechet mashmaa maudal may men mentions mind mishaa miyad months necessarily need never new next nightfall nights olu onik others ourselves partial pasuk pause peknisato person poskim poskims practically pray praying precedence preference prepare pretty proper purpose quickly quiet quote rather ready real reality realizing reason reasoning red reference referring regardless resolve respect returning ruch ruined running saita sanctified saw saying scholars segue separate sets setting settle shady shall shallom shalom shav shemit shohana shohanaruch short shortly shot showed significant siman simon simple situate someone speak speaking specifically speeches spit spread statement stay staying stop stories stringent structured studying suggesting suggestion swiftness synagogue table talmud taz tell tells theres theyd theyre thoughts tour understanding unquote upon vola vshaashimit wasnt weather weve whether winter woman women wrong yelling yerushalmi yesho yisrael yom youve zachor zachot zokhreu zone",
+ "words": 1765,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:cad1667c-df3f-49bf-a476-b7e008775aa1",
+ "title": "Ḥullin 47 - No Berit Milah for Discolored Babies",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Cysts and Adhesions on the Lung",
+   "about": "cysts, perforations, adhesions between lobes"
+  },
+  {
+   "at": 289,
+   "title": "Lobes of the Lung and Extra Lobes",
+   "about": "five lobes, Maremar, Rav Acha, rose lobe"
+  },
+  {
+   "at": 518,
+   "title": "Lung Colors and Rabbi Natan",
+   "about": "red, black, green, Rabbi Natan, Berit Mila"
+  },
+  {
+   "at": 896,
+   "title": "Inspecting Airflow and Perforations",
+   "about": "knife, pus, feather, saliva, lukewarm water"
+  },
+  {
+   "at": 1196,
+   "title": "Liquefied Lungs and Bronchi",
+   "about": "Rabbi Yohanan, liquefied flesh, glazed vessel, worms in liver"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "kashrut",
+  "recounts"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary discusses laws from Masekhet Hullin about cysts, adhesions, and lobes of the lung. He reviews how sages inspect lungs for perforations and what colors mean for kashrut. He also recounts stories of Rabbi Natan telling women to wait before doing Berit Mila on very red or pale babies.",
+ "subjects": [
+  "Cysts and adhesions on the lung",
+  "The five lobes of an animal lung",
+  "Extra lobe and the rose lobe",
+  "Discoloration of lungs",
+  "Rabbi Natan and Berit Mila for red and pale babies",
+  "Inspecting perforations with saliva, feathers, and water",
+  "Liquefied lung and bronchi",
+  "Questions brought to Yavne"
+ ],
+ "questions": [
+  "What is the law if an animal lung has an extra lobe?",
+  "Why did Rabbi Natan instruct a mother to wait before circumcising her baby?",
+  "How does an inspector test whether a lung has a perforation that lets air escape?",
+  "What is the law if the inside of a lung liquefies?"
+ ],
+ "quality": "good",
+ "terms": "lung thats terefa kosher theres inside hole lobe perforated cyst good looks means outside red son sound still baby blood dont even flesh natan came doesnt extra green however membrane missing rav air coming deficiency make rabbi time water ask bronchi cysts feather lobes pale perforation put therefore theyre wait went amar animal animals another black color connected daughter first guy intact keshera lungs must pour rather side sign story sure tell whats answer area asked back better brought bubbles case come died goes heal mor normal others pus rest ribi saliva standing stuff three woman wood youll absorbed acha airflow anida became bring brit decayed didnt die different ela empties exists happened hear left light liquefied liquefies look meaning next nothing pierce problem prove rava ravuna regarding saw second sees shes small spot streaks tamay third though white abba according agree airtight amad amre asher atrophied ava avina avya baraita basar becomes bigger blow branchi call called cause caused causes check checking chip circumcised circumcision comes considered darker day door example facing find five fluid graze great halakha hard healthy heres hes inekav isnt jug kisidran lava law laws lehu libinatan lined lived liver lukewarm maitinan makes membranes middle midrbi mila milah moremur move moves mugla obviously opposite order oto owned part piece properly question rafram regular remember removed rose saffron shechita shimon should sick smooth someone stopping straw switched taught teaches terepha test thought times told towards uch upside whole wondering yavne yet yiruka yohanan abad abnormal abreyita accept adamhu addition adhered adhesion adhesions adonai aduma afil afilu afterwards agaba alive ama amen anabif appeared asarav asia asks assume atrophy atum aval avar avnachman away bar baruch basade basedeh basin baveil bchasron bdea becha begava begishta behazuta bekarila berederava berit bideh bidit big bihanina bladder blocking blowing bohanan bottom cannot cant certain challenge chamesh chasir checked cheser cheseron chesron chi circulating city cold colored colors compare comparison completely confirms connecting continuing contract covered crack daamar daasa daav dam damya dangerous dark dea dead dealing deatai debenebenehu decay defective dekavsi demaremar demaya depends develops didamya difference difficult disease diseased dit earthenware egg eighth either elevet emerges empty escaping except explained eye fact fall feels figured floor follow fresh generation gets getting give glazed gon grateful grow growth habavli habli hai hainu halacha halakhi halif hanania hanging hanina happy harden hasra hava hay heart hechidam himtina hot house ideally ila ilaa immersed indeed indentation indicate infection infested inflate inflating ink inner inspect kahana kapodkia kapotkia karu kasher kayaam kebisra kech kechabeda kecharteh kechukla kediyota ketalfa kid kin kishera kishidav kiton knife kol korin kurum laa laashmeh ladea last leaf learned leek lekameh leolam less leufta leula line liquefaction list listen log long looked made makas making maremar master may mechazeket megabai mehamat mehehi meshichuta mevaspesa mibifnim mime minor mishnah mistake moray myrtle name named natanababli near necessarily necessary nechi nekeb nida nimoka nishpecha nita non ones open opening opinion opinions organ otherwise outer overseas paleness perforate person phai picture pierced pin pishure place pressed pushes quality quarter questions raa rbiyatan rea read realize reason rebitaihu remove residents reviit rika round safeq sages sakina sama samad saved saying scab scholars sealed sectioning seems shachor shadow shah shech shelaka shelo shimi shochet shureh shuta sickly sitting space state stay strands substantial swollen tabache talking tanyan tarashi taref tataa teaching tear temporary teshhera teula thin thinks thorn tibet tissue totally true ttanya twinpipe ubasar ula umala umazvinanla underneath uneit unusually urshera use vaday vamadava vamen varda vayu vechaya vekadinan vesimanech vessel vhanemile vibrating vik vila visit visiting vlamaran waiting wasnt whoevers whos womb worms wound yadinanla yatir yellow yellowish yeruka yiterta yolk young youre zavad zika",
+ "words": 3654,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
