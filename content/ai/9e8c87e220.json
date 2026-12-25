@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2353452305",
+ "title": "Matot: Succeeding Through Hard Work",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Greeting Those Returning from War",
+   "about": "war against Midian, Moshe, Nesi'im, camp"
+  },
+  {
+   "at": 70,
+   "title": "Rashi and the Midrash on the Spoils",
+   "about": "Rashi, Midrash, young men, grabbing spoils"
+  },
+  {
+   "at": 123,
+   "title": "The Mindset of Immediate Success",
+   "about": "quick buck, career, young men mindset"
+  },
+  {
+   "at": 183,
+   "title": "Hard Work and Diligence in Eretz Yisrael",
+   "about": "hard work, diligence, commitment, sweating"
+  },
+  {
+   "at": 247,
+   "title": "Enduring Growth Versus Instant Gratification",
+   "about": "procedure, true gratification, danger of quick success"
+  }
+ ],
+ "unsupported": [
+  "battle",
+  "drawing",
+  "making",
+  "require",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the war against Midian in Parashat Matot and why Moshe and the Nesi'im went out to greet those returning from battle. Drawing on Rashi and the Midrash regarding young men running to grab the spoils of war, he analyzes the danger of immediate success and making a quick buck. He explains that enduring growth and building a nation require hard work, diligence, and commitment.",
+ "subjects": [
+  "Parashat Matot",
+  "War against Midian",
+  "Moshe and the Nesi'im",
+  "Rashi on spoils of war",
+  "Midrash on young men of Bene Yisrael",
+  "Hard work and diligence",
+  "Danger of immediate success",
+  "Entering Eretz Yisrael"
+ ],
+ "questions": [
+  "Why did Moshe and the Nesi'im go out of the camp to greet the returning troops in Parashat Matot?",
+  "What explanation does Rashi bring from the Midrash about the young men and the spoils of war?",
+  "Why is immediate success dangerous according to Rabbi Harari?",
+  "What does the Midrash teach about hard work and building a nation before entering Eretz Yisrael?"
+ ],
+ "quality": "good",
+ "terms": "war spoils success greet immediately midrash moshe young bnai make men successful understand yisrael coming grab immediate life mindset nation oftentimes people realize reason theyre went assume azar back bring brings build certain dangerous description fashion ill order thats azhar camp circumstances come comes everyone eyes forth good gratification hard implying instantaneous instruct israel matot nassim nisim often parashat pasuk perhaps prevent preventing procedure quick quickly rabbis read return returning sin specifically suggest teaching together troopsmen true work wrong achieve actions afterwards against aggressive ago alternatively ambition approach arising assumption avenge aza baal ball become bowing brought buck career caution children circumstance command commitment continues country danger deal describes develop different difficult diligence done dont elif enduring entrance envisioned eretz ethics even everybody fail families fast faulty feels fight first follows foremost fulfilling getting goal god grabbing grandchildren grow growing growth guess guide habizaah hand handle handled heads hinting human huzlam ida ilmi immaturity immoral immorality include inherent instant interestingly itll knowing kolnis lachtoff lamate learn learned lenses lifestyle likratam lines looks loss mahane male maturing meaning means met midian midianim million min mind misperception mitzvot moment naare nesim never nisiim normal observe onset open ourselves parashot parcel part peor pretty probably properly purification rashi ready relevant respect returned ruining running saw simple sometimes suggests sweat terms theft thereafter thousand torah tribes turn understanding unfortunate unharmed violation waged wasnt watching week welcome whats whether widely women yeha youre youthful",
+ "words": 971,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

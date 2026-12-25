@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:ef6f1d80-cb70-474a-a21c-429d6adf8680",
+ "title": "Unpacking Midrash - Bo, Episode 6",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Eating the Korban Pesah in Haste",
+   "about": "Korban Pesah, readiness to leave, eating in haste"
+  },
+  {
+   "at": 96,
+   "title": "Leaving Misrayim by Day",
+   "about": "Redemption at night and leaving physically during the day"
+  },
+  {
+   "at": 146,
+   "title": "Views of Rabbi Elazar ben Azariah and Rabbi Akiva",
+   "about": "Haste of the Egyptians versus haste of the Jewish people"
+  },
+  {
+   "at": 268,
+   "title": "Two Types of Haste in Life",
+   "about": "Moving away from difficulty versus moving with purpose"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "reflects",
+  "personal",
+  "versus",
+  "goal"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Perashat Bo regarding eating the Korban Pesah in haste. He shares the views of Rabbi Elazar ben Azariah and Rabbi Akiva on whether this haste was that of the Egyptians or that of the Jewish people. He then reflects on the personal lesson of moving away from something versus moving with purpose towards a goal.",
+ "subjects": [
+  "Perashat Bo",
+  "Korban Pesah",
+  "Pesah Misrayim",
+  "Midrash",
+  "Rabbi Elazar ben Azariah",
+  "Rabbi Akiva",
+  "Redemption from Misrayim",
+  "Meaning of hipazon"
+ ],
+ "questions": [
+  "When were the Jewish people redeemed compared to when they physically left Misrayim?",
+  "How do Rabbi Elazar ben Azariah and Rabbi Akiva explain the haste mentioned with the Korban Pesah?",
+  "What distinction does Rabbi Tobias make between moving away from something and moving toward something with purpose?"
+ ],
+ "quality": "good",
+ "terms": "haste quickly move moving work next trying chippazon doesnt pasuk jewish leave night people purpose ready redeemed day different left life mitzrayim pesach should time towards wait away didnt dont egypt egyptians live midrash patience already argument cant eat everyone korban means rabbi rush shabbat today type types adonai agrees always azariah ben chipazon clear daytime discusses done elazar everybody excited find first free hashem holds hope however idea keeping last meaning men mitzanaim moment nigaloo parashat phase physically process push second takes thats try wanted wonderful works world writes yisrael youre ahead akiva aleph amar amin amru aritz ask baerev becomes believe belts bet biaba buy caught chepzon click come commanded conditioning consciously continue conversation couldnt court culminate darkness difference difficult dressed drop eating ela elabayom elohecha escape evening everyones exactly expense fix fully gave getting geula give giving hacheh hakol hands hard hat hatsiyahcha hul instead interested invest invested investing investment kelomar kshe kulana layla learn lemaher lives living look lshalacha mai manner methodically metim middle mimitsunayim mina mitzvah modim moments moves neemar never new nosach notice ourselves pederkyot permission peshat philosophically phone plague point project question quick referred rushing savar seeing settle shalom shoes slaves sneak society soon spend spending spiritually steps stuff take takvi taz technically tenth thank third thought thoughtfully throw throwaway together tried turn ukashi unpacking var vision vtayim weekend weve wish wrap yadzu yatsu אותו וככה חגורים מותנכם תחלו",
+ "words": 1272,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
