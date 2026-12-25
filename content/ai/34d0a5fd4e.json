@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2334907112",
+ "title": "Shelah: Thinking Broadly",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Parting Gifts and the Full Experience",
+   "about": "events, parting gifts, weddings, perspective"
+  },
+  {
+   "at": 59,
+   "title": "The Mission to Eres Canaan",
+   "about": "Moshe, Meragelim, Eres Canaan, directions"
+  },
+  {
+   "at": 161,
+   "title": "Focusing on the Final Product",
+   "about": "fruits of the land, Meragelim, Rashi, funerals"
+  },
+  {
+   "at": 283,
+   "title": "Process Versus the Bottom Line",
+   "about": "classes, Halakha, wedding experience, broader mindset"
+  },
+  {
+   "at": 416,
+   "title": "Nahal Eshkol and Life Perspective",
+   "about": "Nahal Eshkol, grapes, Kalev, Yehoshua, HaKadosh Baruch Hu"
+  }
+ ],
+ "unsupported": [
+  "eres",
+  "narrow",
+  "learning",
+  "emphasizes",
+  "mission",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explains how the Meragelim in Parashat Shelah focused on the fruits of Eres Canaan like a parting gift from a wedding, instead of looking at the full experience. He compares this narrow, bottom-line perspective to missing the broader process of growth, learning, and life. Through the words of Kalev and Yehoshua, he emphasizes appreciating the journey and the involvement of HaKadosh Baruch Hu.",
+ "subjects": [
+  "Perashat Shelah",
+  "Meragelim",
+  "Eres Canaan",
+  "Moshe Rabbenu",
+  "Aharon",
+  "Kalev and Yehoshua",
+  "Rashi on funerals in Canaan",
+  "Nahal Eshkol",
+  "HaKadosh Baruch Hu"
+ ],
+ "questions": [
+  "Why did the Meragelim show the fruits when they came back to Bene Yisrael?",
+  "What was wrong with the report given by the Meragelim about Eres Canaan?",
+  "How does viewing an event through its parting gift relate to the mindset of the Meragelim?",
+  "What lesson does Nahal Eshkol teach about process versus final product?"
+ ],
+ "quality": "good",
+ "terms": "experience back thats land supposed people theyre wedding baruch eishkol final instead theres yisrael broader cant come hakadosh life look nachal take tell able bnai class end focus focused lesson parashat popcorn second top torah understanding wasnt went always apple bar begin bring came cherry cider define describes development dont door event fruits full happy might milah mitzvah nation part saying show significant tells werent whats wrong youre analysis appreciating artificial based beautiful berit bnei bottom called canaan connection dead description destination detailed developing every feel find first food funerals gift grander great half heres hot hour kiss lies line looks mindset miragilim moment moshe often onset ourselves parting per product punchline reason report scary seeing shelah step strength taaretz taking topical truly truth turn walking words yet according adonai aharon ahead air amen among another aside away bag beginning best brit business businessman camaraderie care cares centered children cities classes cluster combining corn couldnt courses crazy cut dangerous delicious determine direction doesnt eah eirats elaborate engage engaged entirely eretz erez essence events exactly exciting expanding experienced experiencing explain exposes extension fact failing family fear fears feeling felt flaw flowers fullest gelim gives giving goes good goods grapes growth halacha hamat happens happiness hatan hayoshif hearts hechazak home horizon huharafei huimrav hus ignore ill imagine immediate incapable ins instructs involved involvement israel item itself ive journey kalah kalev killing known koret larger last later least leave leaving leolam level lines listen lived living looked love mahi means members merag midrash midrashs mind minds miragelim miragilims miss morning music mutar mutat myself nahal named neighborhood nuts occasions ochelet ominous others outs packaged perfect perspective pesukim piriah place point presents probably process protect quality quick raising ramat rashi read realities realize realized realizing regards relationship relationships respect response reveals river road sat sderot seconds seen selling sense sent sheila shelach shouldnt shows significance size sometimes stop story strange street suggest sure surface taken tarim taste tasted test thankfully themselves therein theyd thinking together took totality touch train true understood uri veamen vetaam vision vzet walk wife winter wont writes wrongful years yehoshua yosheveh yourself youve zin",
+ "words": 1600,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:tidk9wsh3",
+ "title": "Shalom Aleichem: Why Malachim Leave Before Shabbat Meal",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 2,
+   "title": "The Question on Tsetekhem LeShalom",
+   "about": "Shalom Alekhem, Tsetekhem LeShalom, Sefer Shabbat Malketa"
+  },
+  {
+   "at": 48,
+   "title": "Answers of the Hafetz Hayim and Rabbi Pincus",
+   "about": "the Hafetz Hayim, Rabbi Pincus, Malakhim leaving before the meal"
+  },
+  {
+   "at": 95,
+   "title": "The Shabbat Meal and the Bet HaMikdash",
+   "about": "Kohen, Bet HaMikdash, Shekhina, high level of the meal"
+  },
+  {
+   "at": 141,
+   "title": "The Ari HaKadosh and the Or HaHayim",
+   "about": "Ari HaKadosh, Shekhina, Or HaHayim HaKadosh, Am Yisrael"
+  },
+  {
+   "at": 240,
+   "title": "Maintaining Holiness at the Table",
+   "about": "avoiding anger and lashon hara, Hashem at the meal"
+  }
+ ],
+ "unsupported": [
+  "recited",
+  "away",
+  "alongside",
+  "approach",
+  "presence",
+  "creates",
+  "intimate",
+  "bond",
+  "enter",
+  "maintaining",
+  "holiness"
+ ],
+ "claims": [],
+ "summary": "This class explores why the stanza Tsetekhem LeShalom is recited to escort the Malakhim away before the Friday night meal begins. It presents the explanation of the Hafetz Hayim alongside the approach of Rabbi Pincus from Sefer Shabbat Malketa regarding the lofty level of the Shabbat table. The lesson explains that the presence of the Shekhina at the meal creates an intimate bond with Am Yisrael where even Malakhim cannot enter.",
+ "subjects": [
+  "Shalom Alekhem",
+  "Tsetekhem LeShalom",
+  "the Hafetz Hayim",
+  "Rabbi Pincus",
+  "Sefer Shabbat Malketa",
+  "Malakhim at the Shabbat table",
+  "Shekhina at the meal",
+  "Bet HaMikdash and the Kohen",
+  "the Ari HaKadosh",
+  "the Or HaHayim HaKadosh"
+ ],
+ "questions": [
+  "Why do we recite Tsetekhem LeShalom to escort the Malakhim away before the Shabbat meal starts?",
+  "How does the Hafetz Hayim explain the departure of the Malakhim on Friday night?",
+  "Why do Malakhim have no place at the Shabbat table according to Rabbi Pincus?",
+  "What parallel does the Midrash draw between the Kohen in the Bet HaMikdash and the Shabbat meal?",
+  "How should the awareness that the Shekhina is present affect our behavior at the Shabbat table?"
+ ],
+ "quality": "good",
+ "terms": "meal malachim bible shabbat even hashem person course shechina aleichem answer family hes holy home people place shalom world another around baohel beautiful bni cant closest comes couldnt every gives however invited jewish kohen last leave nation ourselves point rabbi remind shekhinah should sitting stanza tells thank thats welcome yisrael achim adam ago ain ala alachim allowed already amo angry ariya asud bakodesh baolam beauty begin beit beloved bork brings calls came cannot chafetz chaim come coming concept couple customs day different donated dont drive end enjoying entrance escort escorting escorts everyone friday good guests hakadosh hakal halaz hamikdash happy hara hashalom hashems hashraat hasnt high hometown invite israel itano kabbalah kadishin kadosh kapuchim kerobo king kodesh lashonov lechaper leshalom level life lofty lshalom maak mabshim madgishness malachi malchut malkita marachim masevam meeting mgamitach midah midrash mimora misham mishim moedah morning moshem nice night obvious orachain orachayim passage past perush pincus pinkas piyut question read refers refueling regards relatives remember seconds sefer sending seoudah serve setchem shamayim shouldnt shul similar sing sit song space speak started starting stranger table telling theres time todays tremendous trip tzitchem understand uninvited vashon vchol walked week wish wishing wonderful year yehye yerui yet zar",
+ "words": 732,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

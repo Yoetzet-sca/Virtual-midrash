@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1Bl7cS99Gx1rROXfLUzZ9Z",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 10 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Torah Readings on Rosh Hashanah",
+   "about": "Keriat HaTorah, kingship, birth of Yitzhak, Akeda"
+  },
+  {
+   "at": 47,
+   "title": "The Birth of Yitzhak",
+   "about": "Sarah, Avraham, kingship, berakhot"
+  },
+  {
+   "at": 103,
+   "title": "Akedat Yitzhak and Obedience",
+   "about": "Akeda, obedience, fear of God, Avraham"
+  },
+  {
+   "at": 174,
+   "title": "Preparation for Shofar",
+   "about": "Shofar, ram's horn, remembering obedience"
+  },
+  {
+   "at": 220,
+   "title": "The Poem and Avraham's Test",
+   "about": "poem before Shofar, details of Akeda, Avraham and Yitzhak"
+  }
+ ],
+ "unsupported": [
+  "highlight",
+  "demonstrated",
+  "perspectives",
+  "preparation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the Torah readings for Rosh Hashanah, including the birth of Yitzhak and Akedat Yitzhak. He explains how these readings highlight Hashem's kingship and the obedience demonstrated by Avraham and Yitzhak. He also mentions the poem read before blowing the Shofar and the perspectives it brings to the Akeda.",
+ "subjects": [
+  "Keriat HaTorah on Rosh Hashanah",
+  "Kingship of Hashem",
+  "Birth of Yitzhak",
+  "Sarah and Avraham",
+  "Akedat Yitzhak",
+  "Yirei Elohim and obedience to Hashem",
+  "Teki'at Shofar and the ram's horn",
+  "Poem before Teki'at Shofar",
+  "Avraham's test"
+ ],
+ "questions": [
+  "What Torah portions are read on Rosh Hashanah?",
+  "How does the birth of Yitzhak reflect Hashem's role as king?",
+  "What does Akedat Yitzhak teach about obedience to Hashem?",
+  "Why is a ram's horn blown on Rosh Hashanah?",
+  "Why is the Akeda named after Yitzhak if it was a test for Avraham?"
+ ],
+ "quality": "good",
+ "terms": "yitzhak hashem obedience read day king abraham god gods kingship poem world akedat hashanah hes notice ourselves plays remind rosh sacrifice thats therefore ability akhidah akhidat akidah ask dont elohim end focus fully give good happens idea need next people reflect remembering sacrificed shofar should spoke story taking tefillah tell torah understand yirei able accepted action adherence akedah allegiance amidah angel asking asun ata authority avraham barren beracha berakhot birth blow blowing born brief brings call children clearly closes coming conversation dear decides demand different doesnt establish fact fascinating finished first fixing giving haks ham happen harm helping hesitate high holiday holidays horn however ideas ill individual introductions keep kiryat known last leads left level lieu life live malchuyot mandate mention mind morning nicely obviously operating order outcome part precious presenting pronounced put ram rather reading recap regardless relate return rights sacrificing sarah sarahs second shaarir shofarot shufar since situation son source special suggests take talking tayadati tells test thank throughout tikiat tremendous trying understands utmost verse walking wamichaa wanted wants ways whatever whats wife within yesterday yet yomchaedunayiluhinwaisa yukadash zichlunot zohar",
+ "words": 675,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

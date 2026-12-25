@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:30LmrY6iDF3OLozbCr6aXD",
+ "title": "Rabbi Ike Hanon – Vayera: Rambam & Ramban On Nisyonot | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Avraham Avinu and the Ten Tests",
+   "about": "Avraham Avinu Akeda tests Rambam Ramban"
+  },
+  {
+   "at": 45,
+   "title": "The Rambam on Nisyonot and the Akeda",
+   "about": "Rambam test Akedat Yitzhak three days"
+  },
+  {
+   "at": 187,
+   "title": "The Jewish People in the Desert",
+   "about": "desert journey Derech Eretz Pilishtim war"
+  },
+  {
+   "at": 278,
+   "title": "The Ramban: Potential to Actual",
+   "about": "Ramban Sadikim potential to reality"
+  },
+  {
+   "at": 370,
+   "title": "Midrash Mashal of the Pottery",
+   "about": "pottery jars Midrash Hashem testing the strong"
+  }
+ ],
+ "unsupported": [
+  "purpose",
+  "given",
+  "making",
+  "enable",
+  "accomplishments"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the purpose of a Nisayon, examining explanations given by the Rambam and the Ramban regarding the Akeda. He explains the Rambam's two reasons for tests: demonstrating how far one must go to serve Hashem and making people strong, like the Jewish people in the desert. He then presents the explanation of the Ramban, who explains that tests enable Sadikim to bring their accomplishments from potential into reality.",
+ "subjects": [
+  "Akedat Yitzhak",
+  "the Rambam",
+  "the Ramban",
+  "Avraham Avinu and his ten tests",
+  "Three day journey to Har HaMoriya",
+  "The Jewish people in the desert",
+  "Sadikim and tests",
+  "Potential to actual",
+  "Midrash mashal of pottery"
+ ],
+ "questions": [
+  "Why does Hashem test Avraham Avinu and other Sadikim?",
+  "What two explanations does the Rambam give for a Nisayon?",
+  "Why did the Jewish people travel through the desert before entering the land?",
+  "How does the Ramban explain the difference between potential and reality in a test?",
+  "What does the Midrash mashal of the pottery jars teach about tests?"
+ ],
+ "quality": "good",
+ "terms": "hashem person abraham demonstrate make nisayon thats torah explains gives rambam desert people son test accomplished even give hes idea isayon journey knows opportunity potential ramban serve start stronger tested tests akedah amban amen back bring explanation far help length might order reality show strong theres three youre already always anbam bang battle better cant certain days didnt differently doesnt dont either end example explanations gets hard himself imagine immediately israel jewish level life may meaning midrash nisyonot points pottery process read reader ready reward sacrifice sadikim sadiq somebody succeed take tzaddik waited wants war weve without world yet yitzchak abrahams achieved actual allow alternatively ambaam ambaim amenu anybody anyway asks attachment atzon avinu avraham beautiful beautifully become beginning behind bhirabay bomb brings call cases challenge challenges chronological close comes conquer crack cut day decades definitely demonstrates deprivation derech echaret egypt emotional emotions endurance eretz everybody extent fail fancy feelings finally gassed gaza getting goes good grit haramoriya hashanah head hell hesitation high impress impulse incorrect injustice instead instructions interesting ishaq jars karovu kitsur known lack land learned look mashal meant milchama missionot morning must myth nevertheless nisa nisayonot nishonot nisiyonah nisiyonot nisiyot ones others owner panic parashiyot pasuk pilishtim pining potentially prayers question quotes rambans rambat rates reaches reading real reason reasons receives restored result rightful rishayim rosh rush sadika salesman sarah saying selling service share shatter short side spot stamina story strip succeeded suffer summary sure tells terminology tess thank theyd theyll thoughts time told uses vamen wanted went werent western whole willing wished wont word work worked wrote yearning years yitzhak yon",
+ "words": 1298,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

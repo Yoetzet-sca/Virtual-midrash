@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:46BH7e4FKtKQ3ifrhGBCfd",
+ "title": "Hobot HaLebabot Episode 42",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Trust in HaKadosh Baruch Hu and Hishtadlut",
+   "about": "partnership, trust, responsibilities, livelihood"
+  },
+  {
+   "at": 95,
+   "title": "Different Professions for Different Talents",
+   "about": "Hovot HaLevavot, inclinations, career paths, sustenance"
+  },
+  {
+   "at": 151,
+   "title": "Yaakov Avinu Identifying Roles for His Sons",
+   "about": "Yaakov Avinu, deathbed blessings, Am Yisrael, roles"
+  },
+  {
+   "at": 203,
+   "title": "Rabbi Meurski on Doing What Fulfills You",
+   "about": "Sephardic Rabbinical College, career advice, fulfillment"
+  },
+  {
+   "at": 250,
+   "title": "Recognizing HaKadosh Baruch Hu as the Source of Success",
+   "about": "intellect, talents, sustenance, partnership"
+  }
+ ],
+ "unsupported": [
+  "possess",
+  "pointing",
+  "specific",
+  "true",
+  "acknowledging",
+  "identifying",
+  "sons"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a teaching from Hovot HaLevavot on hishtadlut and pursuing a livelihood. He explains that people possess different talents and inclinations, pointing to how Yaakov Avinu identified specific roles for his children. He notes that true success comes from doing work that fulfills a person while acknowledging HaKadosh Baruch Hu as the true source of sustenance.",
+ "subjects": [
+  "Hovot HaLevavot",
+  "Hishtadlut and trust in HaKadosh Baruch Hu",
+  "Choosing a profession and livelihood",
+  "Talents and inclinations",
+  "Yaakov Avinu blessing his sons",
+  "Roles within Am Yisrael",
+  "Advice of Rabbi Meurski"
+ ],
+ "questions": [
+  "How does Hovot HaLevavot define a person's responsibility in seeking a livelihood?",
+  "Why is every person suited for a different type of job or profession?",
+  "What did Yaakov Avinu emphasize when blessing his children before his death?",
+  "How should young people decide what career path to pursue?",
+  "Who provides a person with intellect, insight, and success?"
+ ],
+ "quality": "good",
+ "terms": "find day everybody gave gift house olam role borei different feel fulfilled people baruch built every everyone hakadosh play comes excited good greatest happy make makes person recognize success successful take talents types work absolutely allowed avenues bad chavot children course differently end fact give giving happen hope hopefully important insight livelihood living look made making meet meurski money multiple particularly partnership providing question responsible should siba single talent today towards trust ultimately understand works writes אדם 12th ability advice ahead aheret along although anticipate approach arena avinu back baker baruchu beginning believe beracha berachot best birahah bode business businessman care cause class college come concerned confidence conversation correct created deathbed discussed discussing doctor dont educator ends entered ever fashion financially finding food franco fulfill fulfillment gathered generations gets great growth hahi halevavot half healthy hes highlight hishnayalut hishtadlut honor ideas identified identifies imperatives inclinations insights intellect iyad jobs joey kadosh knows kochiv kohi lawyer learn level lord lost maamad man mans menu message minyan mitzvot miyadi months must necessarily need nitiot note often opposed order paradigm part particular peace personal pieces preclude privilege professions pursue pursuing put rabbi rabbinical raquel rasha reasons regarding remains responsibilities roles sadiq saying second semyadi sense sephardic settled shift shippers society spectacular sponsored sustain sustaining sustenance table tarfo teachers thank themselves thought timana tizkul tlevavot together told truly tzach understanding understood val veor veralo vsheim vsiba vtovlo wonderful wont word yaakov yachshov yavo yidua yisrael yotza young youre אין הבני הגלגול הטרף הסיבות וכיוון חיוב חייב מחזר מסיבות נבאר סיבה עתה שהתברר",
+ "words": 1183,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

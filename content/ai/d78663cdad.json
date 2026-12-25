@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:139molopz",
+ "title": "The Metaphor Of The Ladder",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Rabbi Yitzhak Arama on Philosophy and Nebuah",
+   "about": "philosophy, nebuah, sulam, Yaakov"
+  },
+  {
+   "at": 121,
+   "title": "The Pesukim of Yaakov's Dream",
+   "about": "Yaakov, Esav, Haran, makom, dream"
+  },
+  {
+   "at": 219,
+   "title": "Human Logic and the Avne HaMakom",
+   "about": "Yaakov, logic, avne hamakom, top of sulam"
+  },
+  {
+   "at": 388,
+   "title": "The Meaning of Going Down the Sulam",
+   "about": "nebuah, reevaluating philosophy, gematria, Sinai"
+  },
+  {
+   "at": 449,
+   "title": "Limits of Philosophy and Bore Olam",
+   "about": "Rabbi Yitzhak Arama, anava, serving Bore Olam"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "showing",
+  "achieve",
+  "shows",
+  "serving",
+  "bore",
+  "avne"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani explains the approach of Rabbi Yitzhak Arama on Perashat Vayesse concerning philosophy, wisdom, and nebuah. He examines Yaakov's dream of the sulam, showing how human logic and iyun can achieve valuable truths yet have limits without communication from Hashem. He shows how divine knowledge leads a person to reevaluate pre-existing philosophy in serving Bore Olam.",
+ "subjects": [
+  "Rabbi Yitzhak Arama",
+  "Perashat Vayesse",
+  "Yaakov's dream of the sulam",
+  "Nebuah and philosophy",
+  "Moshe Rabbenu",
+  "Avne haMakom",
+  "Ma'aseh Beresheet",
+  "Beresheet Rabba",
+  "Gematria of sulam and Sinai"
+ ],
+ "questions": [
+  "What was Rabbi Yitzhak Arama's view on the balance between philosophy and nebuah?",
+  "How does Rabbi Yitzhak Arama interpret the sulam and the rocks in Yaakov's dream?",
+  "Why did Yaakov require a revelation from Hashem after using his logic?",
+  "What lesson does Beresheet Rabba draw from the gematria of sulam and Sinai?"
+ ],
+ "quality": "good",
+ "terms": "able rabbi understanding god knowledge nebuah philosophy point yaakov ladder arama around important sulam world certain come find godly new pesukim top tzacharama approach aside cant details divine elohim end limited makom nevua nuanced parashat person proper revelation theyre alav amitiot arrive avnei away back bereshit borei cast developed dont experience extremely finds follows halom hashem head iyun lacking laikach learned location malachae nitzav olam onto rely running seen service sinai studying truth truths tzachar tzchak understand unique value week went without words wow yitzhak according ach adam address adonai advanced alone amarama amount analysis anava arana ashehu ashotav assess awe baruch based benuim blocked bnea bshaqa built casting coming communication communications completely components concept conclusions convey correct darkness day declared dedication deep deot describing doesnt dreams encounters enjoy esav eventually exactly examine existing explains expresses extent false falsities familiar far friends gematria gets giam great ground gzirot gzor hachamim hael haktamot har haran hashemesh hashkafa haskil hayu hazak heights hem hes hine home hope human ibn ideas ikar imaginations incorporate incorrect information insert insights interesting intervention introduction itbarach iyunim known ksat ktamot latalpiot latter leads learn learning leaving led level life light limitations logic looking maaseh malache may men metaphorically metiot minds minichbadim moshe must name necessary needs next nightfall numerical observe olim order path perfect perush peshat philosofiot philosophical pieces pointing pre proceed process properly pushing puts quickly rabba rabbeinu rabinim rama ramah read real reality reapply received reevaluate refers regular rejected relationship relied replacement resides responsible rest ritzoni rizchak rocks rosha sages saying seem seems shekvar shema shetarich should shudu sikhliot similar skalato skip sleep spiritual spot start starts story successful summary take talachat teach telling theyve thrive till topic towards true tub ultimate understands unnecessary upon valuable vayetze vayishlach vemziyot vshlemuto wakes ways welcome wife wisdom yasim yaspiku yet yichseru yisrael yitparach yityatzev yitzchak yordim youre yubit",
+ "words": 1243,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

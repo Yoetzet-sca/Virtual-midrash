@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:19Lyi7voZgoTLsXHXu1Q46",
+ "title": "Rabbi Joseph Dana – Berachot 22a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Dipping in Mikveh for a Baal Keri",
+   "about": "baal keri tebila forty seah"
+  },
+  {
+   "at": 100,
+   "title": "Ravuna on Bathhouses and Warm Water",
+   "about": "Ravuna hot water mikveh bathhouse"
+  },
+  {
+   "at": 492,
+   "title": "Rab Zera and Nine Kabin in the Bath",
+   "about": "Rab Zera tisha kabin vessel pouring"
+  },
+  {
+   "at": 680,
+   "title": "Showers in Halakha",
+   "about": "Rabbi Wozner Rabbi Elyashiv shower vessel"
+  },
+  {
+   "at": 774,
+   "title": "Rab Nahman and Rules for a Choleh",
+   "about": "Rab Nahman choleh margil onso"
+  },
+  {
+   "at": 1054,
+   "title": "Analyzing the Takana of Ezra",
+   "about": "Abaye Raba takanat Ezra development"
+  },
+  {
+   "at": 1488,
+   "title": "Raba's Halakhic Rule",
+   "about": "hilketa bari choleh forty seah"
+  }
+ ],
+ "unsupported": [
+  "enactment",
+  "forty",
+  "rules",
+  "disagreement",
+  "elyashiv",
+  "raba"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explores the discussion on Berachot 22a regarding Ezra's enactment for a baal keri. He reviews the differences between dipping in forty se'ah and pouring nine kabin of water over the head, along with rules for someone healthy or sick. He also looks at a halakhic disagreement between Rabbi Wozner and Rabbi Elyashiv about whether a shower can work.",
+ "subjects": [
+  "Berachot 22a",
+  "Takana of Ezra",
+  "Tebila in a mikveh",
+  "Tisha kabin",
+  "Rabbi Yehuda ben Betera",
+  "Bari and choleh",
+  "Margil and onso",
+  "Rabbi Elyashiv and Rabbi Wozner on showers",
+  "Rab Nahman's vessel",
+  "Raba's halakhic conclusion"
+ ],
+ "questions": [
+  "What did Ezra enact for someone who has a seminal emission?",
+  "When can pouring nine kabin take the place of dipping in forty se'ah?",
+  "How do the halakhot differ for someone who is healthy compared to someone who is sick?",
+  "Can standing under a shower fulfill the rule of pouring nine kabin?",
+  "Why did Ravuna criticize people who relied on lenient views regarding tebila?"
+ ],
+ "quality": "good",
+ "terms": "guy water dip thats hes regular relations rabbi sick against rabbis dont healthy pour mikveh utensil head youre back holding hot enough came following nine shower take whole chole didnt even make pouring amar another bucket cant ezra ground happened later line need tell therefore wife according bath bathtub ben bottom different hold house kabin layer problem told use wasnt went abin bed days decree exempt first gave gemara guys happens israel level next saying seah shvitz sitting talking three tishaq tomorrow warm attached bari big call case comes coming compromise dipping done emission feeling gallons good halakha half hamargil holds idea ill ive kabbim learn lenient lines made margil mcveigh mikvah nothing omission order patur people picking praying purpose rabbinic rashi rav room showers takes tevila torah tradition wanted whos willing willingly words yourself air allowed alright analyze appearance ava baal balcony bathhouse bet bin boil boiled broke budah cabine called care choleh cold come connected created cup depends doesnt early ela exactly gives happen hard heated hilqita himself hole humor instituted kabim kale kelly ken khalay law leniency long loop mcveer midrash mikvahot mine minutes mission moment myself nahman needs netina nocturnal opinion oshayah part point poured prohibited question ravine russian second should size someone still students sugyah tells thank theres theyre tisha tishaqa totally travel tub type unwillingly usable waters ways whats whatsoever works wrong yashif 40s abayeh abba abunad active actively actual add added afraid agna agreed albaim allow already amarava amaravah ammar amorayim apply argued arguing arguments around asked asking asks assistant ata avaa away baam bad badawara baler ball bam banan barrel basics batir beans became bechobar beforehand beit betara betaras betera beudah beusha bhole biblical bihya binu bitanae bitezra bmasutah body bottle bowel broken buddy built cafe cannot carry causing cedar change chilling chulay clarity class clause cleanse clear common confusing continue continued correct correctly count decided demaya denigrating deoraita describes develops difference dips directly discussion dodging dots dubbs dump eats ebari edith either else emorae emorahim emorai ever everyone exert eyes ezraati ezras ezrati factor fast favor fever finish finished fisha five flow follow food forward freezing fulfill fully furniture gallon gemaraq getting give goes grab guillemarra hachamim halakhic halavi hallway hava hear heat heavy helper heres himalaya honest ilaveh imurae inside intricate islam isras jacuzzi kaka karkah kedi keli kemiflege keri khalayh khalif khomer kiata kulhu laila lakarkah last lava leading lean learning least lechole lehole lehu lehur lehut leonso leonsoh letting levels look looking lord lost mahloket mahlouqah mahlouqet main maitras majority makes makhluk mandate mandated marei margill mayim mbethera mcmah measurement mechanism megaret mekel mekvet mekvit mem memseah mention mentioned mezalzel mezazel michti mihubad mikloon miklum mikzit mishnah mitiken muddy muddying nab nachman name nashi nashis nation needed nehiditikhenizra new night non normal nowadays obehead obligation onso opinions original permissible person piece pipes pity place plug plunge possible pot practical practice practicing pre progression properly put putting qualifying quoted rabaran rabbuna rabotai radimi rain rainwater ram rather rava ravuna read reading ready reason rebihudah responded rest restrictions roman round ruch rule seach seal sense separate seste seven shaka shakabim shamash shamee shano shebet shubhan siah sial sickly side sikkay similar simple simply sink slide slowly somebody source specific spritz start steam stop strict summing tabim taddy takana takanat talba talked tamurales tanaim tanayim telling temperature ten teras teraus terms though till time tishaa tishak tishakabin today transfer turning understood usha vaayti valkeri veatu vishadi warmed wasner weeds weve whisper wood work world wouldnt wozner write yehuda yosef yudab yudha zao zera zil",
+ "words": 3552,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

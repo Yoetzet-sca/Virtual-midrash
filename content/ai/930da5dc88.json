@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:9x3xe4wja",
+ "title": "Metzora: Marital Relations During Tumah",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Review of the Previous Opinion of Rebbi",
+   "about": "status with friends and wife"
+  },
+  {
+   "at": 48,
+   "title": "Permissibility of Relations for a Muhlat",
+   "about": "Gemara text and beraita on muhlat"
+  },
+  {
+   "at": 142,
+   "title": "Dispute Between Rabbi Yehuda and Rabbi Yose",
+   "about": "days of counting versus confirmed tumah"
+  },
+  {
+   "at": 246,
+   "title": "Proof from Uzziyahu and Yotam",
+   "about": "Rabbi Hiyya calculation of Uzziyahu reign"
+  },
+  {
+   "at": 502,
+   "title": "Tosafot on Applying a Kal Vahomer",
+   "about": "rabbinic logic gezerah shava and counting seven days"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "permitted",
+  "dispute",
+  "yose",
+  "evidence",
+  "presented",
+  "biblical",
+  "application",
+  "vahomer",
+  "versus",
+  "previous",
+  "permissibility",
+  "applying"
+ ],
+ "claims": [],
+ "summary": "The class examines a Gemara discussion concerning whether a confirmed mesora is permitted to have marital relations during his days of tumah. It explores the dispute between Rabbi Yehuda and Rabbi Yose bar Rabbi Yehuda, as well as evidence presented to Rebbi from the biblical account of King Uzziyahu and Yotam. The discussion also considers arguments in Tosafot regarding the application of a kal vahomer to the days of counting versus confirmed tumah.",
+ "subjects": [
+  "Mesora",
+  "Muhlat",
+  "Tashmish Hamita",
+  "Rabbi Yehuda",
+  "Rabbi Yose bar Rabbi Yehuda",
+  "Rebbi",
+  "Rabbi Hiyya",
+  "Uzziyahu and Yotam",
+  "Tosafot",
+  "Kal Vahomer"
+ ],
+ "questions": [
+  "Is a confirmed mesora permitted to have marital relations during his days of tumah?",
+  "What is the dispute between Rabbi Yehuda and Rabbi Yose bar Rabbi Yehuda regarding a mesora?",
+  "What proof did Rabbi Hiyya bring from King Uzziyahu and his son Yotam?",
+  "Why does Tosafot question applying a kal vahomer between the days of counting and the days of confirmed tumah?"
+ ],
+ "quality": "good",
+ "terms": "seven days hes allowed rebbe thats opinion rabbi relations wife make theres torah count doesnt gemara sure therefore yemei look process years aholo dont shabbat should cant counting different mitzorah revealed tahara told chaluto check confirmed didnt even held however king means pasuk person second status whatever whos yamim yeme yotam affect answer believe brought case club context exactly extra find great guess kabachomer kosher learn makes meaning nitzorah passover question saying sefirot sense someone sorry telling tells though tumah whole word yahoo yehudah yoseb youre abu alone amara amita ashab based begins beraitah bichiyah call center chaloto chalutot cheshbon chomed coming company compare concept connect danti difference eat ela ever exclude fact felt first front gezerah goes good himself holds house imyan interesting judged kalva ken kids kingdom laholo law learned learning lememra long lord mitzvah navi never perhaps persons pesach questions refers revy shuvat side since sitting skin somehow son still sukkot tent three toss tradition usually uzziyahu vimei whats white words work yamin yehuda yisrael zayn able adam affecting ahmad ahmed akharit allah allow almost amar amif ani another appointment argues argument around ask asks asma assumed asud asul away back bandwagon bar bazooka begin bei beit berullo betashmi betashmish beth better bidichtiv big bimechaluto biyosei bnai born bread breb bring bullseye bye called camp cannot chalutor chameh change chavuzot chazal chidush child choment clearly conceived counts course cured dabbenu dan daniel day disproved doomed earlier either elsewhere english exact example excluding fault figure fine flaw flawed fledged four friends friendship full gemata generally gets giving guys hair hakhomet hakumat halakot halibida hamikdash happen har haya hed home homeb homed hot hummus important inami inyan inyanogia itll ive jewish jumped kaal kabbalah kalvach kalwa kama kav kava kavach key khomei khomer khus khutsa khutsu khuz kiddish kings kiva knew kohen laafukei lachem landed learns least leave lefne left lemei lepnei leuziyahu life lim limadtanu line lines logic logical loh longer looks loss love lutar maamiut maash machloke macho machvoket mahoket main majmam malchai malchey malolket mar math matzah may meant mechaluto melachim mentioned might mike mim mitzora miu movie muchlat muhlat must muta mutar mutat namaste necessarily new night niut nothing nowadays ohel ohil oil omed ones option order originally outside pastors pasuf pasukonah patch pazuk people peru pircha place places plus point prevent proof rabbana rabihudah rather rebi regular relying return rule ruled run running runs sabah sam saraah saraat sarad sarah sat savar saw seems sefirah sent separate shafiro shamita shav shema shemad shibat shivat shmami showed shows shubu shun sifiro siman simanim sinai sit sounds speak specifically spoke spread start starts strict stuck stuff supposed tahirah tahorato take tameh tamer tavach teach technically tell testers thank theyre third time times took top tosfa tosfat tosvalo tough tzaraat understand use utej uziahoo vaholachem veen velo versions veshemah vtashmish wali wants wasnt wives world write yameen yasserat yassir yehe yemes yemesh yevudah yim yishav yishto yisperu yosef yudah zain zara zayim zemitzorah ziyahu",
+ "words": 2456,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

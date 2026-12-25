@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1mgsAHfH4DHFSk4J0KAPm7",
+ "title": "Hobot HaLebabot Episode 41",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Mystery of Good and Bad People",
+   "about": "Hobot HaLebabot, Olam Haba, and divine judgment"
+  },
+  {
+   "at": 114,
+   "title": "Free Will and Divine Reward",
+   "about": "conditioning, mathematical formula, choices"
+  },
+  {
+   "at": 284,
+   "title": "The Hardening of Paro's Heart",
+   "about": "Paro, plagues, choices without threat"
+  },
+  {
+   "at": 339,
+   "title": "Compassion and Human Nature",
+   "about": "hesed, Moshe Rabbenu, suffering"
+  },
+  {
+   "at": 547,
+   "title": "Covering the Eyes during Shema",
+   "about": "Zohar, Hesed and judgment, bitahon"
+  }
+ ],
+ "unsupported": [
+  "protects",
+  "prevents",
+  "idea",
+  "nature"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias addresses the classic question of why bad things happen to good people and good things happen to bad people from Sha'ar HaBitahon in Hobot HaLebabot. He discusses how maintaining this mystery protects human free will and prevents conditioning. Rabbi Tobias also explains how not knowing Borei Olam's calculations protects human compassion, connecting this idea to Moshe Rabbenu and covering one's eyes during Shema.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Saddik VeRa Lo and Rasha VeTob Lo",
+  "Free will",
+  "Paro and the plagues",
+  "Human compassion and hesed",
+  "Moshe Rabbenu",
+  "The Zohar on Shema Yisrael"
+ ],
+ "questions": [
+  "Why does Hashem not reward every misva and punish every sin on the spot?",
+  "How is the mystery of divine justice connected to free will?",
+  "Why would knowing God's calculations destroy human compassion?",
+  "What does the Zohar teach about covering our eyes during Shema?"
+ ],
+ "quality": "good",
+ "terms": "people good understand bad happen happening hashem borei free olam reward punishment formula humanity mathematical question wrong choices concept conditioned evil god make person saying answer cant chesed cheshbon compassion destroy may should sometimes suffering time true world ability choice day look lose made moshe need reason righteous truly adonai away cover dont everyone eyes fact fashion help instead judgment justice knows maintaining mystery never perhaps punished reach temporary thank thats answers behind clear closed connotes decisions deeds doors echad elohenu end every gives gods gun haba hand hardened heart hes hope human important inasmuch ive jewish judge last live longer looking makes making number order paradigm paro perfect plague real rewarded sadiq send sense shem shift steer thinking took torah tov ulam understood virtue week whatever wont works wouldnt 11th able added ahead almost anonymous another anticipation ashaa based become began begin beginning belief better bitachon box brought calculations cannot case chavot cheshbonot chovot class come completely conclusion connected continue conundrum course cut daled dam dealing deed demons deserve destroys didnt discussed discussing dissolved divine done dry easy elohim elokeinu emet ensure ensuring expect explain extrinsic face famous feel feeling figure first following franco gift give given giving great habba habitahon habits halavavot haluvavot happens hashabot head honest honor hovloh identify institution iyad joey keep knew knowing learned led lightning lives logical logically long man meaning mentioned mete meted minyan mistakes mitzvah months motivation necessarily offer offered offering olams paros perech philosophical place pocket possible problem put rabbeinu raquel reasons scratched shaar shavuah shavuot shema shemai show side simple since single speak sponsored started staying still struck success supposed surface system take talked terms therefore theyre though threat today told topic trained trust trusting truth trying ultimate ultimately understands vchai vein veralo vetov volition vralo wants warranted within wonderful work write yirani yisrael youre zohar",
+ "words": 1848,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

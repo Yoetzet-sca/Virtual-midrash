@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3oe1qFfaOLbrBHDvmDJ69p",
+ "title": "Rabbi Moshe Tobal – Berachot 21a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Candle Lighting and Syrian Minhag",
+   "about": "Nerot Shabbat, Syrian custom, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 342,
+   "title": "Accepting Shabbat and Saying Shabbat Shalom",
+   "about": "Rabbi Chaim Kanievsky, Rabbi Moshe Feinstein, Shabbat Shalom"
+  },
+  {
+   "at": 458,
+   "title": "Birkat HaMazon: Doraita or Derabbanan",
+   "about": "Gemara Berachot 21a, Rashi, land of Israel"
+  },
+  {
+   "at": 627,
+   "title": "The Mekoshesh Etsim and Inheritance",
+   "about": "Gathering wood on Shabbat, Shebet Menashe, portion in the land"
+  },
+  {
+   "at": 1051,
+   "title": "Eino Mehuyab and Being Motzi",
+   "about": "Levels of obligation in Birkat HaMazon, motzi"
+  },
+  {
+   "at": 1252,
+   "title": "Eating Before Sefirat HaOmer",
+   "about": "Sefirat HaOmer, designated shomer, setting an alarm, minyan"
+  }
+ ],
+ "unsupported": [
+  "division",
+  "minhag",
+  "etsim",
+  "mehuyab"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal analyzes the Gemara in Berachot regarding whether Birkat HaMazon is a Torah obligation or from the Rabbis, examining Rashi on the division of Eretz Yisrael. He explores candle lighting customs, accepting Shabbat through words like Shabbat Shalom, and being motzi others in Berakhot. The discussion also addresses the rules of eating before counting Sefirat HaOmer and relying on a shomer.",
+ "subjects": [
+  "Birkat HaMazon Midoraita or Miderabbanan",
+  "Lighting Nerot Shabbat in the Syrian Minhag",
+  "Hakham Ovadia Yosef on Berakhot",
+  "Accepting Shabbat with Shabbat Shalom",
+  "Rabbi Moshe Feinstein",
+  "Rabbi Chaim Kanievsky",
+  "Eino Mehuyab BaDabar and Being Motzi",
+  "The Mekoshesh Etsim on Shabbat",
+  "Eating Before Sefirat HaOmer",
+  "Using a Shomer or an Alarm Before Sefira"
+ ],
+ "questions": [
+  "How does the Syrian custom differ regarding candle lighting and making a Berakha?",
+  "What advice did Rabbi Moshe Feinstein give for accepting Shabbat at home?",
+  "Why does the Gemara question whether Birkat HaMazon is required by the Torah or from the Rabbis?",
+  "Can someone who is not obligated in a Misva be motzi someone who is obligated?",
+  "Under what conditions may a person eat a meal before counting Sefirat HaOmer?"
+ ],
+ "quality": "good",
+ "terms": "thats shabbat theyre question eat youre didnt make first gemara back come dont pasuk theres custom hashem mitzvah rashi therefore everyone land moshe obligated wasnt answer anyways beat boys home light omer pray saying sure syrian ashkenazim father girls halacha korach lights mechuya point reason shes should wife big came comes goes men mind part remind sin supposed wood allowed another ask bedavar beracha cant care coming cream different doesnt hes ice israel kiddush ladies lose mid moment nashi never next nun parasha rabbeinu rabbis shalom since tell tzlovchad wouldnt abbanan alarm allah always american anyway badavar barakha best dinner end even exactly good grandmother hamavadi hand happened havi kids lay lerava lighting makes making mazon mekoshesh mention midr mitzvot mozi nethilat nothing remember sefirat time tosafot wow yadayim yotze able accept acceptance according african apple asked ate azman banchefer behalf ben berachah brought carried chamovadia change chaya collecting consider considered count cow daughters day died discussion done else feinstein forever fulfill gathering gave geraman girl given hakham hot house however intentions issue kill killed kofer laalik lady law line love lshem machloka married may meamer medaglim menasheh mentioned meraglim might mishpatan mother moti motsi nagar ner noach noble odirabanan old ones opinions ovadia people phone portion problem rabaran rabarayta rafa read real regular rely requirement sanhedrin set severity shavuot sheeino sheen shel shemayin show sigrata single someone sorry story supper syrians take taseh telling terrible today turned wanted wash week weeks whatever whats word work zochet 10th 11th abin accepts adacha adich afraid agree agrees alman amazonas anjibazan answers anyone api apikores arabim aram argue asher avera avina away baba bake baked barachah barakah batra bechol bekat bekatamazon believed benefit benot berakh berakha betuna binah birkat bkat bkata blessed blessing boom bread bring bringing bundled bundles called candles cannot careful cases caught certain chacham chachamin chachan chaim changed chazal chilin chilul chovatan clear complain complaining continues correctly covered daughter definition designated devarim dips divide dora doraita doresh early eating eger eight eino eitah element enough eretz eshu essence etzin every example fair family fathers feel finish fogla follow food forbidden forget four friday gamara gateways german give gone grade great group guest guests guy haaretz halach half hamazon hamo haomer hatorah hatova hatovah hayat heart hetarim heter higuv hotzaah inheritance involved ita itself joke keeno keep keinu kemina knievsky kodim koris lachem lafuk laws leave levines lhalacha listen lmayna long lost lovatam maaseh machla madelines main mama man mashaun mashma meal meaning mechuyah megvah mekiva menashe mentioning mevatel midbar mideor midoraita midoravana mikabel mikveh min minhaq minutes minyan minyans mishnah multiple name nashim natalah natan nerot netila nida night obligation order parashah parashat parents penny perek person pesach picture piece poskines prayer private probably rabbi rambam realize reasons rebbe rebekah rechayavot reminder required responsible rule rush sabata satiate satiated school second sefira sell sephardim seriousness shalach shavuotim shavuots sheeno shemim shevet shigarata shikidata shikiyah shomer shout sifirat sion son sons stay stone stoned sufficient sultzah summertime syria talks taste tasted tavua teshuvah teth thousand three times together tomorrow torah tried true trying turn turns tzitzah tzolokhad unless use usually vadia vatil vayikrav vkhtiv washing watchman went werent win wrong yadeh yedet yelled yerusha yerushah yesterday yiddush yikebetza yoresh yoteh youve zachary zaman zion",
+ "words": 3436,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

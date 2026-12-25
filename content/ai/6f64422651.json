@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0g9DcAFj58Bpfl87mzKoAh",
+ "title": "Daily Mishna #68: Peah 2:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Robbers cutting the first half of a field",
+   "about": "robbers, owner cutting second half, Peah obligation"
+  },
+  {
+   "at": 118,
+   "title": "Buying the second half of a field",
+   "about": "buyer, planted wheat, obligation for the entire field"
+  },
+  {
+   "at": 179,
+   "title": "Redeeming from the Bet HaMikdash",
+   "about": "Hakdesh, ha-podeh miyad ha-gizbar, Bet HaMikdash"
+  }
+ ],
+ "unsupported": [
+  "halves",
+  "occurs",
+  "must",
+  "another",
+  "buys"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 2:8 regarding the obligation to give Peah when a field is cut down in two halves. It explains what occurs when robbers cut down the first half and the owner cuts down the second half. It also addresses what must be given when the owner cuts down the first half and another person buys the second half or redeems it from the Bet HaMikdash.",
+ "subjects": [
+  "Mishna Peah 2:8",
+  "Obligation of Peah",
+  "Baal Hasadeh",
+  "Robbers cutting wheat",
+  "Completing the field",
+  "Buying planted wheat",
+  "Bet HaMikdash",
+  "Hakdesh and ha-podeh miyad ha-gizbar"
+ ],
+ "questions": [
+  "What must the owner give if robbers cut down the first half of a field and the owner cuts the second half?",
+  "What is required when an owner cuts the first half and a person buys the second half while it is planted?",
+  "Who gives Peah if the owner designates the second half of the field to the Bet HaMikdash?"
+ ],
+ "quality": "good",
+ "terms": "field half cut first second owner give peah mishnah cutting hamikdash beit since buying cuts entire hes time baal come completing didnt last man pea robbers still youre assumption becomes case completed given ground person redeem sadeh whatever wheat whos afterwards beth chetziai comes complete completion consecrated continues designated discussed dont earlier ekdish elisteim else exempt finish fully gave giving gizbad goods goyim hakadesh happens harvest harvested hasadeh hasnt himself inverse job kasar knocked knowing miyad need obligated obligation opposite patur pay piah planted podeh possession previous redeeming rightful sale section situation sold somebody spoke taking talk theres understanding wants whenever wind yesterday yet",
+ "words": 665,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

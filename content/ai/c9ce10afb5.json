@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0zIMqXRl0TMWRaVmUBhao4",
+ "title": "Rabbi Ike Hanon – Pesahim 60a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "One Avodah or Two Avodot",
+   "about": "Mishna recap, Korban Pesah, one avodah versus two avodot"
+  },
+  {
+   "at": 140,
+   "title": "First Words versus the End of Words",
+   "about": "Rabbi Meir, taking the first words, Rav Pappa's question"
+  },
+  {
+   "at": 437,
+   "title": "First Attempt to Resolve the Mishna",
+   "about": "Four avodot, changing and to or in the Mishna text"
+  },
+  {
+   "at": 874,
+   "title": "Thinking from One Avodah to Another",
+   "about": "Mehashevin me'avodah le'avodah, Rav Pappa in Masekhet Zebahim"
+  },
+  {
+   "at": 1263,
+   "title": "Trust, Scribes, and Checking Tefillin",
+   "about": "Sofer checking scrolls, story of the Lubavitcher Rebbe"
+  },
+  {
+   "at": 1356,
+   "title": "Second Attempt: Kal Va-Homer",
+   "about": "Shelo lishmo switching to lishmo, stylistic patterns in the Mishna"
+  }
+ ],
+ "unsupported": [
+  "resolve",
+  "transfer",
+  "aligns",
+  "versus",
+  "scribes"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explores the Gemara on Pesahim 60a examining whether the Mishna discusses one avodah or two avodot. He details attempts to resolve the question through the four stages of Korban Pesah—shehita, kabbalah, holakhah, and zerika—and whether thought can transfer from one avodah to another. He also examines how the wording of the Mishna aligns with different opinions about what a person says.",
+ "subjects": [
+  "Korban Pesah",
+  "Shehita, Kabbalah, Holakhah, and Zerika",
+  "Lishmo and Shelo Lishmo",
+  "One Avodah or Two Avodot",
+  "Rabbi Meir",
+  "Rav Pappa",
+  "Masekhet Zebahim",
+  "Mehashevin Me'avodah Le'avodah"
+ ],
+ "questions": [
+  "Does the Mishna speak of one avodah or two avodot?",
+  "What happens if someone changes thoughts during the slaughtering of the Korban Pesah?",
+  "Can thought during one avodah affect another avodah according to Rav Pappa?",
+  "Why does the Gemara read the conjunctive vav in the Mishna as meaning or rather than and?"
+ ],
+ "quality": "good",
+ "terms": "mishnah service sake thats blood first talking case wrong good part pesach four question started avodot read within even hes bad second services take theres breakdown end saying youre author lishmo meaning thinking dont gemara lshem person reading start thought whats according another answer cases different hashem slaughtered sprinkling teach avodah cant change doesnt guy lenient performing phases possibility shechita theyll three whole invalid meir need next obvious shilohi shlamim slaughtering sure thank time yesterday avoda back chidush coming correctly didnt flip gmanah halacha half invalidate lishma make means middle might page papa problem proof receiving seems shemoh starting switch theyre words action adam always bimeir come correct day either erase figure goes great homer kabbalah korban later machshava mentioned mind money must opinion partially plug received sefa shechitah sometimes sprinkle stage stretch switched tanah tashima try trying went work written abodot account across agree allow allowed almost already anyway attempt beautiful beginning believe ben best better big biyoseh bottom bshechita certainty changed changing clearly danny difference differently difficult direction done else enough exact explain far fast feeling footnote garbage getting gives gmara guys hechidami holding impossible incorrect incorrectly kalva knife last left lerbi lines look looking makes mistake move moved moving nabi nebi obviously ones orbus oseh pasul possibilities process put rashi rebiyoseh receive reject rejection resha rest sees sense sephah shas shlamin since sir slaughter sofer sorry speak sprinkled still story struggling stylistically subsequent takes teaching tefillin throw today tried trust trusting understand wants whatever whether wrote year yet youll yourself zedekah zvachim abadot able aboda abodaahat abodah abuda abudah acceptable accord actual admit affect ahatanan ala aleph alishmo alright alternative alternatively amar amart angry animal answers arguing argument ashi asking attempts attribute authorship avoid away baavuda bab baera bar bazirikah became bed bezerikah bima bimei bmi box break bring bshechitaa bshehita bshte build burden buy calling carry carrying cepha certain chachamin charles check checked chunk clear close collect commandant conclusion conclusions confused conjunctive consistent continue corroboration court cover crack cryptic cut damah deamar dekaay dekaie depressed detana dibim dikae discovered discussed discussing dvarav easiest eat eight eir ela emasefah emma ended entirety every everybody exactly example examples experience fact familiar fine flawed found fourth fuel gave give giving gmal gmarajah gmaras gone gvara hainu hamoud hamudbet hapapa happy hashevin hashtag hat havent hear heavy help hiddush higher hmm holacah holy honest hoping idea ifsile ignore inconclusive independent inema introduction itika itself kachashiv kaeb kalvachomer kalvah kamaita kamash ketekataneh ketzads ketzal khashmim kibbeel kibble kibel kmana knows koanim kohen kosher lama latter least leave lee leolam less lever line lini lishmoah list listen lizrok lkulehu locked lubavitch maabudala mach machine machlok made mainly majority mars masechet mashup masseche matter matters mehashev mess messing mihashivim mir misha mishna mishra mitzvah mix mixed momentum monitor multiple mutbet myself names never nifas nippas nishma nobody nudhetam nuteta obst oda odd offer older open opposite order otherwise pages papas passover pattern pay paz people permutations phase pigmar point port potentially preparation presumably processes psool purposely puts qaanim questioning quick quote rabbi rapa rapapa rappapah rashis rav reach readings rebbe rebimeir recap referring roll round salam samech save separate sepha sete shachatou shahatush shakhatou shaloh shalol shalolishma shavut sheh shelo shiloh shilolishmah shma shonishon situation six small sofen soffir sounds speaks spend spent spirit spoiler spread stages standalone stayed steh succeed suga supposed switching system talk talks tashimah tehav tell theoretical theoretically thielina though threw tiny together totally trace translated true turning ubet ubidinu ultimate used validation vanad vav veavudahat veaydeh veresha versa versions vholich vice virebiosehi vkaa vkamechashar vkibel vshalo vshelol vzarak wanted waste wife wish without wont wore works write writes writing yallah yichshav yishmo yisrael yosef yoseh yossein youve zayat zidikah zirikah",
+ "words": 4561,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

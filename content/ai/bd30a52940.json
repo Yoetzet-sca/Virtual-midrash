@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7cT3HVHhVRpGLevAGwy3OO",
+ "title": "Daily Mishna #67: Peah 2:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Pasuk and Cutting by Someone Else",
+   "about": "pasuk on harvesting, cutting done by non-Jews or robbers"
+  },
+  {
+   "at": 65,
+   "title": "Robbers, Ants, Wind, and Animals",
+   "about": "wheat bought from a goy, ants chewing wheat, wind, trampled produce"
+  },
+  {
+   "at": 132,
+   "title": "Cutting Half of the Field",
+   "about": "katsar hetziyah, second half cut by robbers, hobat peah bakama"
+  },
+  {
+   "at": 183,
+   "title": "Standing Wheat and Prior Obligations",
+   "about": "standing wheat, leaving peah in bundles, finishing the field"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "worker",
+  "prior"
+ ],
+ "claims": [],
+ "summary": "This class explores Mishna Peah 2:7 regarding a field harvested by someone or something other than the worker. It discusses exemptions from leaving peah when non-Jews, robbers, ants, wind, or animals cut down or uproot the wheat. It also explains what happens when a person cuts half of the field and robbers cut down the second half.",
+ "subjects": [
+  "Mishna Peah 2:7",
+  "Wheat cut down by non-Jews",
+  "Crops cut down by robbers",
+  "Wheat uprooted by ants or wind",
+  "Produce trampled by an animal",
+  "Katsar hetziyah",
+  "Exemption from peah",
+  "Hobat peah bakama"
+ ],
+ "questions": [
+  "Is a person exempt from peah if robbers cut down the entire field?",
+  "What happens if ants chew up and uproot the wheat in a field?",
+  "Does someone leave peah if they cut half of the field and robbers cut down the second half?",
+  "Why is peah not left when wheat is blown down by the wind or trampled by an animal?"
+ ],
+ "quality": "good",
+ "terms": "cut field peah leave wheat came half leaving robbers uprooted cutting mishnah thats already crops exempt first pea second since therefore animal ants apply chetzia cuts didnt doesnt dont else entire even example examples goim harvest jews ketzaru listim may non obligated obligation pasuk patur people poor situation somebody standing theres using wasnt wind word youre yourself aniyim answer ask bakama bdeavad beginning brought bundles buy buying chamim chewed chidush come commentaries continues corner difference easier expound fact finishing fit goy ground hanne happen happened happening haruah hayab katsar katsaru keep ketzar kiltsimu land learn left malim masechet mentioned moment need never nothing olistim owned person petura place possession produce regular rest sadeh saying shebarata shehovata should situations still take talk thank though trampled uproot within",
+ "words": 688,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

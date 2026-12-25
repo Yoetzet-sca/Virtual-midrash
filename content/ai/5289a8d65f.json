@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:64nvvw5c3",
+ "title": "Inspecting Negaim on Chol HaMoed",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Checking Negaim on Hol HaMoed",
+   "about": "Kohen inspecting sara'at, Rabbi Meir, Rabbi Yose"
+  },
+  {
+   "at": 95,
+   "title": "Mesora Musgar and Mesora Muhlat",
+   "about": "Rebbe, doubt of nega, hesger sheni"
+  },
+  {
+   "at": 392,
+   "title": "Community Company or Being With One's Wife",
+   "about": "savta de'alma, savta de'ishto, simha"
+  },
+  {
+   "at": 689,
+   "title": "Rashi on Musgar and Muhlat",
+   "about": "Rashi explanation, camp boundaries, sefira"
+  },
+  {
+   "at": 1126,
+   "title": "Proof from King Uzziyahu and Yotam",
+   "about": "relations of a mesora, Melachim, Yotam birth"
+  }
+ ],
+ "unsupported": [
+  "yose",
+  "priority"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses whether a Kohen may inspect negaim on Hol HaMoed according to Rabbi Meir, Rabbi Yose, and Rebbe. He explores the differences between a mesora musgar and a mesora muhlat, and whether company of the community or being with one's wife takes priority. He also examines a proof from King Uzziyahu and his son Yotam regarding being with one's wife while having sara'at.",
+ "subjects": [
+  "Inspecting negaim on Hol HaMoed",
+  "Rabbi Meir and Rabbi Yose",
+  "Mesora musgar and mesora muhlat",
+  "Hesger rishon and hesger sheni",
+  "Vesamahta behagekha",
+  "Savta de'alma and savta de'ishto",
+  "Seven days of sefira",
+  "King Uzziyahu and Yotam"
+ ],
+ "questions": [
+  "Can a Kohen inspect sara'at on Hol HaMoed if the person might become tame?",
+  "What is the difference between a mesora musgar and a mesora muhlat?",
+  "Why does the Gemara discuss whether the company of friends or being with one's wife is preferred?",
+  "What rule applies to a mesora during the seven days of sefira?",
+  "How does the Gemara prove from King Uzziyahu whether a mesora muhlat may be with his wife?"
+ ],
+ "quality": "good",
+ "terms": "hes look dont rebbe wife youre thats rabbi mitzorah opinion make tahor therefore tell even back guy held real still days case meir tahod club come saying second tameh already end hold kiddush someone tame week goes kohen mitzvah nothing seven answer community first guys king means point rashi though allowed another around cant didnt doesnt good ill lenient muchlat sure theres whats whos yotam according bible comes coming counting difference great happy hed holds ishto kids life making musgar pending person rather reason relations round should whole yoseh adif agrees allow always asur becomes called cases changed count fledged friends full gemara happens house however longer looking looks man mitzora mughlat musgat named obviously people place question rabi rebio revy seems set strict tamer thank understand upset wasnt adifle alma amar announce anymore argued away based became better big biosair bmusgar bona born brought bye call camps check choose city company concept dibre discussing effect either everyone exactly explains fide hey home hope interesting jewish job keep kick lai late later leave mars masachet may meid might muscat musgad musgah must name negaim non ohel opinions opposite order originally pazukah process rashes refers religious remember robber rounds ruling safek sailboat saraat sarat savta sea sefeq sending simple since sit situation son specific state suffix table tahara tahoe take telling tells tent theyre totally tzatzik umar uziyahu whereas whether wont yahweh yemei yichud youll able absolutely afani afilu agree ahead ahmadullah air aliba along amitabh angry anybody anyway applicable arad armament army ask asks assued asus attention avar awesome bchagecha bechargecha become begins behezger behezgeru bemoed beraita best besta betashmish bimecha bimechaloto bimeshefirot biosel bmukla bonafide bride brings buddy camaraderie came cannot capable carrier chachamim chalotot chance chazele cheshbon chooses clean closed cohen coined comfortable conceived continue correct counts cuck cured daniel david day deasurhu definitely deishto derevi detailed deuziyahu developments develops die different difficult done drop eat ela enter entire esefiro esquimara every exact expert explained fech following fresh friendship front future gausss gechit getting give gosh grammar group hach hadnt haitana halakha hamakotas hamishna happen hard harsimah hear hell helps herle hesger hisger hoard holiday holidays homer ima iman important improved involved kamrati kebam ketib kholam khosrow kicking kid kiddish kiddos kidnoscopy kohan kohens lashon learns legal leh lehityached less letaharo letameo line live lock locked logic long lord lutho machloket mahlouq major mar march meaning meant mechaluto megayim memne messing mesverat met metahir metiah metzorah mibaayel mirin mishmak misura mitameh mitzurah moed moneys mother mower mrej mughalat mughra muhlaq muhulat mukhla mukhlath mutab mutaru mutas muzgar nadiq nazi needles never news next nida nomaru obligation omer omitah opportunity options ordinary otherwise outside pain pasuk pay pins prefers pregnant problem proof prove quan quiet quran rabinah rasha rav ravim realize reb rebi recording regardless reh relation reliant remain required requirement restore results return revi ring room rubio ruin ruining ruins sacrifice sadaah safiq sal samachta samasta sarahat savar scenario school seemingly sees sefek sefirot segment send sense separate shalom shatik shebayem sheet shemim sheni shon side simcha sitting size skinny sound sovta space specifically started statement stay suffering suffolk supposed survey taad taharo tahol tahorah tahos tahoz tait takes talent talk talking taller tama tamei tamey tamir tanya teach teamwork tehud tenaehi three time times told tonight top torah try tulsa tumah tzaar tzaara tzafik tzaftah tzaraat tzavta tzavtadi ulahakhi using utah uzziyahu verdict vesamachta video visits voc vyashab wait wal wants watch watching went whatever wifes wives wondering worse years yelled yet yishon yodam yosef yosei yosev yosse youd youve yutas zavad zavar zayn",
+ "words": 3799,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
