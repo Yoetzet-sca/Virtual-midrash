@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2375312084",
+ "title": "Inheritance 34",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Undelivered Funds and the Deceased Sender",
+   "about": "shaliah, returning money, inheritors, Misva Lekayem Dibre HaMet"
+  },
+  {
+   "at": 243,
+   "title": "Agency and Transfer of Ownership",
+   "about": "kinyan, zechi, whether sending equals acquisition, doubt"
+  },
+  {
+   "at": 605,
+   "title": "Verbal Wills of a Shikhev Mera",
+   "about": "deathbed bequests, Rabbi Eliezer, requirement of kinyan"
+  },
+  {
+   "at": 762,
+   "title": "The Mother's Jewelry and Preempting Inheritance",
+   "about": "daughters vs sons, verbal gifts, rabbinic enactment"
+  },
+  {
+   "at": 927,
+   "title": "Honoring the Request Concerning a Maidservant",
+   "about": "comforting the maidservant, freeing a servant, heirs' obligation"
+  }
+ ],
+ "unsupported": [
+  "talmudic",
+  "debate",
+  "funds",
+  "complete",
+  "dispatching",
+  "agent",
+  "constitutes",
+  "acquisition",
+  "principle",
+  "lekayem",
+  "hamet",
+  "shikhev",
+  "deceased",
+  "agency",
+  "honoring",
+  "request"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer explores the Talmudic debate regarding undelivered funds when a sender passes away before a messenger can complete the delivery. The discussion addresses whether dispatching an agent constitutes acquisition, as well as the principle of Misva Lekayem Dibre HaMet. Rabbi Soffer also examines verbal bequests made by a dying person (shikhev mera) and how rabbinic law enforces the final wishes of the deceased.",
+ "subjects": [
+  "Misva Lekayem Dibre HaMet",
+  "Shikhev mera verbal instructions",
+  "Agency and kinyan in gift delivery",
+  "Dispute between Rabbi Eliezer and Hakhamim",
+  "Bequests preempting standard inheritance",
+  "Case of a mother gifting jewelry to her daughter",
+  "Instructions regarding freeing a maidservant"
+ ],
+ "questions": [
+  "What should a messenger do with money if the intended recipient cannot be found and the sender has died?",
+  "Does handing an item to a messenger immediately transfer ownership to the intended recipient?",
+  "Can a dying person transfer property verbally without a formal kinyan?",
+  "Why do the rabbis enforce the instructions of a dying person even when it overrides Torah inheritance rules?",
+  "How did the rabbis interpret a deceased master's request to do good for his maidservant?"
+ ],
+ "quality": "good",
+ "terms": "give guy back dont money thats guys hes take concept daughter ownership gave half opinion person shaliach kenyan theyre care come deliver doesnt mitzvah question shes sick whatever youre find make talking tell cant dead good sent split still sure took already belongs called case inheritance mine possession saying shaliyah somebody theres time transfer verbally whats without away boys deathbed didnt die difference different exactly ezer first fulfill gets giving inheritors israel jewelry law means obligation paid passed point rabbis sefeq therefore whos alive alright amet anymore assets august call coming death distributing dying free gift happen hold laws lost makes merah minute need nervous owns part pick rabbi story taking trip went yesterday 5th according allowed amar amiru another appointed arguing automatic beneficial breh bring clear cut days end everyone far finished four general getting gifted great hand happened hundred item kids kiribili knows korat listen living love mind movable never next objects obligations opinions option options order page preempt reason return ruach second send shikiv slave someone started telling throw told wants wasnt whoever wishes worth wrong accepted accepting actual added address advance against akharayut amen amruh answer apply appointing argue argument around ask assume astali authority automatically aziz bari based became become begin begins benefit bishamon bishwana bkesef bok boy brooch brooklyn bshtar buildings car chachamimah chamim changed charity children choose comes commandment concerned consider conversation course daughters deal decha decide demit depending deserve devre died directive disagree discussed discussing divreha dollars done earrings easier eli eliezer even everywhere excited expect expensive family faster fighting follow force forgot fourth fulfilled furniture girls gmanah gmanahs goes gone grand guns hacha halacha haloku happening hayim hear heart hell helping heres himself holach holding holds horse houses huge idea imagine ineroders instructions intended intention interesting interpreting isnt issue kehid kehim kenyanim khan kid kinan knowing knowledge korah land last least left lekein lend life lifetime live loalenu look looking lying maaseh made maid maidservant mashiach master mera messenger met meter middle might mishalech misukkan mit mitzalak morning mother nebel needs neknin nobody normal normally nothing nowadays odishim old owes owner owners pay people piece plonit position possibilities problem properties property push put rabbinical ready real rebiel release require responsibility safe sender sends servant shadakaj shah shalech shaliyach shaliyachs shaliyahs sheena sheliach shifchati sholech should shri shriv side singh slavery slowly sound sounds sticking stop street stuff supposed tanakamaa telephone thank thief thought tight today top torah touched transaction transferred transferring transit true trying ubchazaka upon uprooting vcha verbal whole whose words wouldnt yaasela yadiyah yatov yellow yerubiah yesterdays yidn yonashim yoshev younger zechi zekhi zekhu zokher",
+ "words": 3170,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

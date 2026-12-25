@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2361939335",
+ "title": "Can Frozen Bread Be \"Lehem Mishneh\"?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Source for Lehem Mishneh",
+   "about": "Masekhet Shabbat, double portion of man, Torah versus rabbinic"
+  },
+  {
+   "at": 56,
+   "title": "Frozen Bread at the Shabbat Meal",
+   "about": "lunch delay, using a frozen pita or hallah as the second loaf"
+  },
+  {
+   "at": 118,
+   "title": "Stringent Views on Inedible Bread",
+   "about": "Shevet HaLevi, Shemirat Shabbat Kehilkhata, Rabbi Shlomo Zalman Auerbach"
+  },
+  {
+   "at": 176,
+   "title": "Eating From One Loaf or Both",
+   "about": "Rav Kahana, Rabbi Zera, Rashi, Rashba, Shulhan Arukh"
+  },
+  {
+   "at": 338,
+   "title": "Precedent of Burnt Bread in Makom Shemuel",
+   "about": "Makom Shemuel, Rosh, fish brine, usability after preparation"
+  },
+  {
+   "at": 437,
+   "title": "Authorities on Usability of Bread",
+   "about": "Minhat Yitshak, Hakham Ovadia Yosef, edible bread alongside frozen bread"
+  }
+ ],
+ "unsupported": [
+  "person",
+  "alongside",
+  "passages",
+  "precedent",
+  "authorities"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores whether a person can fulfill the misva of lehem mishneh on Shabbat using a frozen loaf of bread alongside an edible one. He examines Talmudic passages from Masekhet Shabbat and Shulhan Arukh regarding whether both loaves need to be eaten. He also discusses views from Shevet HaLevi, Rabbi Shlomo Zalman Auerbach, Makom Shemuel, Minhat Yitshak, and Hakham Ovadia Yosef.",
+ "subjects": [
+  "Lehem mishneh on Shabbat",
+  "Frozen bread for lehem mishneh",
+  "Masekhet Shabbat",
+  "Shulhan Arukh",
+  "Rabbi Shemuel HaLevi Vosner",
+  "Rabbi Shlomo Zalman Auerbach",
+  "Makom Shemuel",
+  "Minhat Yitshak",
+  "Hakham Ovadia Yosef"
+ ],
+ "questions": [
+  "Can a frozen loaf of bread be used as the second loaf for lehem mishneh on Shabbat?",
+  "Does a person need to break and eat from both loaves of lehem mishneh or only one?",
+  "What did Rav Kahana and Rabbi Zera do when breaking bread on Shabbat?",
+  "Can burnt bread or food that requires defrosting qualify for lehem mishneh?"
+ ],
+ "quality": "good",
+ "terms": "bread shabbat need eat eating edible second thats youre gemara frozen loaf burnt fact loaves masah mishneh even first lechem meal approach break inedible moment rabbi theres used aruch bet fish mentioned portion rav regards shohan take though time use according cant chilak complementing defrosts double eli great halakha halevi leave matter means might mitzvah morning opinion others page periyah permitted pita poskim rashi records shemuel siman stuff supposed usable using wait yosef aleph alternatively amount angle argument basing book brine called certain children circumstance dalit defrost derasha disagreeing done dont either enough explains extent fell fulfill full halot home kahana kof large lech legally logic maintain maintaining maintains makom man masechet mix mixed murias name nature next oftentimes opinions order ovadia pesachim point question rabbinic rabbinically refers sadeh save settle sheelot situation start still stringent strong table talk talking tells theory theyll together torah whats whether whole whos words writes youll zera able ago aharonim akula allowed although another anyone apply approaches appropriate arbach argue argued arusato asheh asur ayin back bank baruch bashaul bebet begin beit ben berachav boel bossyah bottom bozea breaking bshalach call caught certainly chelek chesed chilik circumstantially cites clear clearly come commemorate common conflicting count counted crumble current cut day dayan days debate define desert different disagrees discussed dispute doesnt doresh eaten echad else ere erev eteshbot eve explicit explicitly family fkof fledged food forbidden foremost forget freezer fundamentally gathering gilchitan gluttonous goes hacham haigaon halacha halachically ham hamid happens hashem hazon help hes hilchot himself hold hope ideal ilah independent invariably itll kidding kids kil known kofsad kosher lamed language late leham lenient less life likewise line long love lunch machlok mainstream majority masech meals mehusar membet men mentions mid minchat minyan mishnah moms mother mothers motsi mubbet necessary night occurrence onto opportunities oral ourselves parashat peanut pei permit pesach plethora posseq posseqim potential practice pretty probably produced provided put quote rabbana rashva rather realize rebizera recording reflecting remembers removed resh resolve return rishayin rock roll rolls room rosh sadehi saudah saved seeing seemingly seen shaaretu shailot shavet sheelotot sheelotu shell shemirat sherute shevet shishit shlomo shouldnt similarly sion siona social solid someone sometimes sources speaking specifically standard started state step stronger suggestion suggests talmud tashibot tet thatll themselves took translates trouble tshivot tshubotu turn tushbot understand understands unfortunately usability useful vav victor view vosner waiting wasnt wed weiss werent whatever wife without wont wouldnt write wrote yerushalmi yitzhak yivav yodzayin younger yourself zadi zalman zehra",
+ "words": 1876,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
