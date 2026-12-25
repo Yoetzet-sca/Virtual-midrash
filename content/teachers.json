@@ -196,5 +196,54 @@
         "Joey Mizrahi"
       ]
     }
+  },
+  {
+    "id": "moreshet-yerushalayim",
+    "name": "Yeshivat Moreshet Yerushalayim",
+    "title": "Classes from the staff and students of Yeshivat Moreshet Yerushalayim",
+    "bio": "",
+    "photo": "",
+    "affiliations": [
+      "Yeshivat Moreshet Yerushalayim"
+    ],
+    "feed": "https://open.spotify.com/show/3qxWYUnkE2yQlAdpIBqewX",
+    "defaultTopic": "",
+    "show": {
+      "about": "A show with many speakers. An episode is also filed under a teacher when its title names that teacher, alone. 'aliases' are other spellings the show uses for someone on our list; 'skip' are names in titles that must not be matched to anyone (SCA's decision).",
+      "aliases": {},
+      "skip": []
+    }
+  },
+  {
+    "id": "west-deal-torah-center",
+    "name": "West Deal Torah Center",
+    "title": "Daily Torah classes from Magen David of West Deal",
+    "bio": "",
+    "photo": "",
+    "affiliations": [
+      "Magen David of West Deal"
+    ],
+    "feed": "https://open.spotify.com/show/5ln5wH8JA8YKaqp98DaKGR",
+    "defaultTopic": "",
+    "show": {
+      "about": "A show with many speakers. An episode is also filed under a teacher when its title names that teacher, alone. 'aliases' are other spellings the show uses for someone on our list; 'skip' are names in titles that must not be matched to anyone (SCA's decision).",
+      "aliases": {},
+      "skip": []
+    }
+  },
+  {
+    "id": "the-midrash",
+    "name": "The Midrash Virtual Database",
+    "title": "Recorded classes from The Midrash",
+    "bio": "",
+    "photo": "",
+    "affiliations": [],
+    "feed": "https://open.spotify.com/show/1P2TjsaRZcAFRF4J5T2efL",
+    "defaultTopic": "",
+    "show": {
+      "about": "A show with many speakers. An episode is also filed under a teacher when its title names that teacher, alone. 'aliases' are other spellings the show uses for someone on our list; 'skip' are names in titles that must not be matched to anyone (SCA's decision).",
+      "aliases": {},
+      "skip": []
+    }
   }
 ]
