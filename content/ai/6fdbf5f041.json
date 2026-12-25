@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:44rQ36vqYCbgQVRZ1KYYG3",
+ "title": "Hobot HaLebabot Episode 69",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Musar from Hobot HaLebabot on Teshubah",
+   "about": "Ending the chapter on Teshubah and reading inside the text"
+  },
+  {
+   "at": 50,
+   "title": "No Excuses in Shamayim",
+   "about": "Questions Hashem asks a person after 120 years"
+  },
+  {
+   "at": 100,
+   "title": "Proving Yourself Through Action",
+   "about": "Ending delay, acting now, and true introspection"
+  },
+  {
+   "at": 151,
+   "title": "The Holy Neshama and the Fruit of Negligence",
+   "about": "Waking from ignorance, recognizing the soul, and avoiding regret"
+  },
+  {
+   "at": 204,
+   "title": "Serving Borei Olam Instead of Desires",
+   "about": "Rabbinic teaching that the day is short and work is great"
+  },
+  {
+   "at": 250,
+   "title": "Seeking Hashem and Earning Olam Haba",
+   "about": "Open gates of repentance and the verse in Sefer Yeshayahu"
+  },
+  {
+   "at": 299,
+   "title": "Avoiding Regret and Answering the Call to Action",
+   "about": "Thinking about excuses and changing actions before it is too late"
+  }
+ ],
+ "unsupported": [
+  "asks",
+  "person",
+  "hundred",
+  "twenty",
+  "leaving",
+  "room",
+  "speaks",
+  "waking",
+  "serve",
+  "earning",
+  "serving",
+  "instead",
+  "avoiding"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias reads from the final section of the chapter on Teshubah in Hobot HaLebabot, presenting its message of Musar. He reviews the questions Hashem asks a person in Shamayim after one hundred and twenty years, leaving no room for excuses about not knowing the right path. He speaks about waking from the slumber of ignorance, acting to serve Borei Olam, and earning Olam Haba while the gates of repentance are open.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Chapter on Teshubah",
+  "Questions asked in Shamayim after 120 years",
+  "The gift of the Neshama",
+  "Regret as the fruit of negligence",
+  "Desires of this world versus Olam Haba",
+  "HaYom katsar vehamelakha meruba",
+  "Sefer Yeshayahu on seeking Hashem"
+ ],
+ "questions": [
+  "What questions will Hashem ask a person in Shamayim after one hundred and twenty years?",
+  "Why does Hobot HaLebabot state that a person has no excuses for failing to do Teshubah?",
+  "What does Hobot HaLebabot describe as the fruit of negligence?",
+  "How does Sefer Yeshayahu describe seeking Hashem while He is close?"
+ ],
+ "quality": "good",
+ "terms": "day youre done knew end stop world didnt god involved neshama read regret saying short still teshubah time youve action already beautiful call change come desires dont engage excuses gave gift hope inside last make need olam path responsibility should task tomorrow true unaware words 24th ability able accomplished act adonai ahead allow answer ask asked awesome baruch become behind bihim bihiyotokarov borei brother changed chapter chasing chavot clarified clear close continue continues days dirishu doubt else enables engagement eternal everyone far fashion find follow forgiveness found fruit gates gives goes great greatest haba hakadosh halevavot hashem havent holy ignorance ill introspection ive justice kamosh katsar kerauhu kma left life livarakha live lives long made matzeo message mirubah musar needs negligence nehman nothing old open poem portion powerful prove question questions rabbatenu rabbis recognize reflecting regrets reiterates remember repentance rest revealed run seek sefer sense shammayim shavua sheamru sikhranam single sivan slumber soiled soul spend spent talking tell terms thank themselves theres thinking today together told tov understood unfortunately vhamelacha vhayom wait waiting wake wants ways week werent whats without writes wrote years yet yishayahu yourself",
+ "words": 738,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

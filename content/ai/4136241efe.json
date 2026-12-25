@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2I5WPtKy69Qqxs5Bf7cjqh",
+ "title": "Daily Mishna #95: Peah 5:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Stages of Harvesting and the Question of Shikha",
+   "about": "stages of cutting, bundling, and transporting produce"
+  },
+  {
+   "at": 54,
+   "title": "Types of Smaller Piles",
+   "about": "hat-shaped piles, ditches in the ground, and circular heaps"
+  },
+  {
+   "at": 105,
+   "title": "Moving Bundles to Larger Piles",
+   "about": "why shikha does not apply before the final gathering"
+  },
+  {
+   "at": 151,
+   "title": "Direct Transport to the Threshing Floor",
+   "about": "cases where shikha applies directly from smaller piles"
+  },
+  {
+   "at": 217,
+   "title": "Changing Plans for Threshing in the Field",
+   "about": "status of bundles when the plan changes to moving them"
+  },
+  {
+   "at": 289,
+   "title": "The Rule of Gmar Melakha",
+   "about": "ruling on final processing locations and applying shikha one time"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "depends",
+  "moving"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Peah 5:8, explaining when the laws of shikha apply to forgotten bundles during harvesting and gathering. It details how shikha depends on whether bundles are moving to smaller piles or to the final place of processing. It also explains what happens when someone changes his mind about whether to thresh in the field or at the threshing floor.",
+ "subjects": [
+  "Masekhet Peah 5:8",
+  "Laws of shikha",
+  "Gathering bundles",
+  "Threshing floor",
+  "Hat-shaped pile",
+  "Laharara (pancake-shaped heap)",
+  "Amer lagadish",
+  "Gmar melakha",
+  "Bartenura"
+ ],
+ "questions": [
+  "At what point in the gathering process does a forgotten bundle count as shikha?",
+  "Does shikha apply when someone moves bundles between smaller piles?",
+  "What occurs if bundles are taken straight from small piles to the threshing floor?",
+  "How does changing one's mind about where to thresh affect the status of forgotten bundles?"
+ ],
+ "quality": "good",
+ "terms": "pile bundles threshing smaller floor hes piles sheikha final ground laws large mishnah place situation considered bringing garden gathering huge produce shichah apply case changes continues directly field larger mind planning point processing shicha shikha taking thats time applies behind bundle forgot made process shaped small spot stage subject together yesh afterwards already anyone becomes beforehand brings circle cut ditch dont earlier end even happen hat hole kusamot law making mentioned move never number planned putting resting section sections since supposed take theres theyre though wants wasnt adding amer another applied bar barn bigger bring cant carry collecting combine comes concept consider day destination different doesnt easier fact first forget forgets forgetting forgotten gathered give gmar goreng grains happened harvest heap heaps ill instead kelar kick kol lagadish laharara lamakom later lemakom look make makes masseket meamed melacha melachat mishnahet pancake perk piled plans protruding puts question rather reason regular rule ruling scenario several sheenu shehugmar sheikah shigha situations someone someones stages stop storing sum talk talking tanula terms three thresh thrush top transporting trash types unique whatever whether whos youre zeha",
+ "words": 1168,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

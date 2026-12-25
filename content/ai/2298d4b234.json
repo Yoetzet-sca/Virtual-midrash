@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2342498075",
+ "title": "Women's Obligation in Birkat Ha-Mazon",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Obligation of Women in Birkat Ha-Mazon",
+   "about": "Mishna in Berakhot, Parashat Ekeb, Parashat Beshalah"
+  },
+  {
+   "at": 99,
+   "title": "Torah Level or Rabbinic Obligation",
+   "about": "Ravina and Rava, fulfilling for others, level of obligation"
+  },
+  {
+   "at": 153,
+   "title": "Explanations of Rashi and Tosafot",
+   "about": "settlement of the land, Berit Milah, Talmud Torah"
+  },
+  {
+   "at": 279,
+   "title": "The Beraita and the Gemara's Discussion",
+   "about": "saying for a husband, children, kazayit and kedeh seviyah"
+  },
+  {
+   "at": 385,
+   "title": "Opinions of the Rishonim and Shulhan Arukh",
+   "about": "Rashba, Ritva, uncertainty in the Gemara, Shulhan Arukh siman 186"
+  },
+  {
+   "at": 484,
+   "title": "The Rosh and the Principle of Arvut",
+   "about": "eating a rabbinic portion, Kol Yisrael arebim, excluding women from arvut"
+  },
+  {
+   "at": 606,
+   "title": "Application to Kiddush on Shabbat",
+   "about": "Dagul Mirbaba, Rabbi Yehezkel Landau, Rabbi Akiva Eger"
+  },
+  {
+   "at": 760,
+   "title": "Summary of Halakha",
+   "about": "safeq in Birkat Ha-Mazon, certainty in Kiddush, Arvut"
+  }
+ ],
+ "unsupported": [
+  "might",
+  "connects",
+  "application"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether the obligation of women in Birkat Ha-Mazon is from the Torah or rabbinic, based on Masekhet Berakhot. He discusses why women might be exempt from the Torah level, including explanations from Rashi and Tosafot, and reviews whether a woman can say Birkat Ha-Mazon for a man. He also explores how the principle of Arvut connects to this topic and how it applies to Kiddush on Shabbat.",
+ "subjects": [
+  "Birkat Ha-Mazon",
+  "Masekhet Berakhot",
+  "Parashat Ekeb",
+  "Rashi and Tosafot",
+  "Rashba and Ritva",
+  "Shulhan Arukh",
+  "The Rosh on Arvut",
+  "Kiddush on Shabbat",
+  "Dagul Mirbaba and Rabbi Akiva Eger"
+ ],
+ "questions": [
+  "Is the obligation of women in Birkat Ha-Mazon from the Torah or rabbinic?",
+  "Why did Rashi and Tosafot suggest women might be exempt from the Torah obligation of Birkat Ha-Mazon?",
+  "Can a woman say Birkat Ha-Mazon for a man to fulfill his obligation?",
+  "Does the principle of Arvut apply to women according to the Rosh?",
+  "Can a woman say Kiddush for a man on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "women obligated gemara man hamazon torah thats bekat kiddush regards woman theyre fulfill men mitzvah berkat rabbi result min rosh level mishnah arvut dont obligation words another exempt land mitzvot statement writes alternatively amazon aruch bread cant conclusion following hatorah others part portion question tells therefore wife amount answer baruch bichlal child didnt explicit fact fulfilled fulfilling guarantorship israel mention morning place rabbinic rashi ravina rishonim saying shes siman whos youll although answers bound certain chidush clear cursed dagul end gave gerama hakadosh halakha help hes husband initial leave mazon means meat order pasuk peshita provided ravah safek safeq satiation second seems shulchan since situations theres time adonai adult ago akiva already applies apply arent attempted back berachot berit bkatamazon bless bshalach certainly children claim class comes commentary concept dealing doesnt eating eger entirely evening example excuse father full fundamentally gimal hagahot happens home hurting importantly initially instead isnt kazayit kohanim less lesser levim list mahu maintains make masech masechet matter meet mentioned mentions midrabanan mirvava must nonetheless number ourselves parashat parent perek positive potentially principle proof ramifications satiated settled settlement shohan should shouldnt significant similar simple suffix suggest tefillah told tosfot truth turn uncertainty vav wait whats yisrael youre aaseh able absolutely abugam according afkaf aikeven aina akiveger aleph alph alvut amir amruh anadav arabim aretz arguments arifah arrives aseman asked assume assuming assumption ate attempt attempts avut ayin baarav baboker barachot baranam basar bchalal bchlal beemet beit bekatamazon believe ben berachah beraitah berakha biklal birkat btet cannot chief chiyuvo circumstance claims clearly coming commentators contested contests contexts continuing contrast conversation course curse dachmem day days debate deflection deflects derbanan devarim difference different disagrees discussed dust eat eaten effectively envision even expand explaining explains extrapolating far fascinatingly filling first follows food forth friday furthermore getting given giving goes good great guarantors haaretz habanon hachamim halachah halachot hamazoni haposkim happen hatovah hayab hayav hazeman hezkelanda high highly hotly imagine imagined iman inappropriate inbekah inception indispensable inoela issue issues kabetah kama kavteh kedah kedet keep khmara knesset knows kof kofmen koft kol lach lachem landa later lazeh lechol leolam likewise lines lmaaseh longer loud lsboah maam machlok mahadura maintain major makes maseche masganah medieval memhet merbaba mid midirah midr midrabbanan midrbanan mila milah mishmeto mishra mitrat model modeled moti motzi nachalaba nature needs nice night obligating obligations occasions onset onward orachayim oraita otzel parasha parashot pasukim people perekhet perhaps pevav play point points portions pose posed poskim practical prague prayer problem problematic questioning questions quoted rabbana rabbanah rabbanan rainy rashba rashis rashva rava ravanan read reading reason recall resh resha rights ritva sake seem sense settles seviyah shabbat shailot sheh shelo simanzayin sivan siviah slach someone sorts sounds speaking square stated status still subya suggests sugiyah summarize taaseh talk talmud tamazom tell telling teshubot tet teteh thereafter theyd throat throughout top tora tosvot uktib ultimately uncertain understanding velechem virtue voice wants weve whereas whether wonders wouldnt yatsa years yehazquez yod zeh zugiah",
+ "words": 2581,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:758GJ0cVEvxy2t7pmybGgN",
+ "title": "Hobot HaLebabot Episode 71",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Defining Heshbon HaNefesh",
+   "about": "definition of taking an accounting"
+  },
+  {
+   "at": 93,
+   "title": "Taking Daily Quiet Time",
+   "about": "questions to ask oneself and tefillah"
+  },
+  {
+   "at": 187,
+   "title": "Expressing Daily Gratitude",
+   "about": "thanking Bore Olam out loud"
+  },
+  {
+   "at": 245,
+   "title": "Torah as an Instruction Manual",
+   "about": "understanding Torah and finding time to learn"
+  },
+  {
+   "at": 336,
+   "title": "Checkpoints in Life",
+   "about": "nighttime Shabbat Rosh Hodesh and Rosh HaShana"
+  },
+  {
+   "at": 466,
+   "title": "Bore Olam Knows All and Toho Kebaro",
+   "about": "thoughts actions and matching inside with outside"
+  },
+  {
+   "at": 518,
+   "title": "Knowledge and Action",
+   "about": "applying Torah learning to daily life"
+  }
+ ],
+ "unsupported": [
+  "matches",
+  "asks",
+  "listeners",
+  "positive"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias begins the discussion of Heshbon HaNefesh in Hobot HaLebabot, defining it as taking an accounting of one's Torah, accomplishments, and obligations. He reviews several areas for daily reflection, including gratitude, Torah study, personal actions, and whether a person's outside matches the inside. He asks listeners to set aside ten minutes each day to quietly reflect and make positive changes.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Heshbon HaNefesh",
+  "Gratitude to Bore Olam",
+  "Torah as an instruction manual",
+  "Shabbat",
+  "Rosh Hodesh",
+  "Rosh HaShana",
+  "Toho Kebaro"
+ ],
+ "questions": [
+  "What is Heshbon HaNefesh according to Hobot HaLebabot?",
+  "Why is it important to spend time expressing gratitude every day?",
+  "How can a person look at Torah as an instruction manual for life?",
+  "What checkpoints exist in daily life and holidays for personal reflection?",
+  "What does it mean for a person's outside and inside to match?"
+ ],
+ "quality": "good",
+ "terms": "day every today reflect single change time person torah basis life minutes olam introspect introspection need borei learn month new should year chavot daily didnt dont needs next opportunity people thinking accomplish accomplished accounting baruch behind closed consistent course discuss done give gratitude hakadosh important instruction learning make manual matter mentioned questions quiet reflection rosh sit sounds spend take taking thankful truth understand use week weekly whatever writes youd actions ask better bore challenge chapter checkpoints cheshbon chodesh cover different doors effect engaged everyone excuse fact first hashanah hope incompetence inside intellectual judaism knows lack last leaving live loud myself nefesh night piece pursuit read rebavot remains significant sure thought tomorrow understanding used went word write wrong 26th 8th adam adds affect age ahead alan alevavod already amount anybody approach apps areas art aside asking attempt awesome back begin beginning beginnings beit ben bena beyane blank bought brain bring built business businesses catalyst categories certain chadash challenging checkpoint chobot chovot class combining comes coming consider days dedicate defines differently discrepancy discussion document dying earlier english even exactly expensive expresses facade fill foremost fully gives gods goes grasp grateful great halevavot half han happen happiness hashim head heels hell hidden highlighting himself hish hiskeh honor host hours idea iedabhazeh imperative imploring importance inculcate intellectually iphone ive kedash kevaro khobot knew knowledge lacked language later learned least levy light look machinery made mans meditating michelle midrash mif min mind mitzvot months move narrowed needed needle note nothing number obligations obvious olama ones operate outside pages paper passed pavot peace perhaps point pops portray pray preston promised pull putting quietly reflecting relationships requires research responsibilities run science second sees sense set several shabbat shahr shana shanot shinui shown similar sivan slight solitude somebody sorry spectrum sponsored start stood study subject table tadlut talk tefillah tended thank thanking thats themselves theres third thoughtful times todays together toho told took tremendous trite tsikhlo tura vavot videos websites whats whole wife world",
+ "words": 1709,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

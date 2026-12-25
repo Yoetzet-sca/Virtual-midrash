@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6CZncsJjY8MeFO6BWCaqZ4",
+ "title": "Daily Mishna #94: Peah 5:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Forgotten Bundles and Shikhah BaKama",
+   "about": "shikhah bundles and uncut sections left for aniim"
+  },
+  {
+   "at": 53,
+   "title": "Owner Remembers While Workers Forget",
+   "about": "ba'al habayit working in the field and po'alim forgetting"
+  },
+  {
+   "at": 100,
+   "title": "Poor People Blocking or Covering a Bundle",
+   "about": "aniim standing in front of produce or covering with straw"
+  },
+  {
+   "at": 151,
+   "title": "Conditions for Shikhah",
+   "about": "requirement of forgetfulness by both owner and workers"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "halakhic",
+  "status",
+  "happens",
+  "conditions"
+ ],
+ "claims": [],
+ "summary": "This class discusses the laws of Shikhah in Masekhet Peah, including forgotten bundles and uncut sections of a field left for the poor. It explains the halakhic status of a bundle when workers forget it but the owner remembers, or when the owner forgets while workers remember. It also examines what happens if poor people block the view of a bundle or cover it with straw.",
+ "subjects": [
+  "Mishna Peah 5:7",
+  "Laws of Shikhah",
+  "Shikhah BaKama",
+  "Forgotten bundles",
+  "Ba'al Habayit and po'alim",
+  "Aniim in the field",
+  "Covering produce with straw"
+ ],
+ "questions": [
+  "What is the difference between regular Shikhah and Shikhah BaKama?",
+  "What is the rule if the workers forget a bundle but the owner remembers it?",
+  "Is a bundle considered Shikhah if the owner forgets it while the workers remember?",
+  "Does a bundle count as Shikhah if poor people stand in front of it to block the owner's view?",
+  "What happens if poor people cover a bundle with straw so that it gets left behind?"
+ ],
+ "quality": "good",
+ "terms": "bundle field workers farmer forgotten owner sheikha talking situation bundles section baal left block habayit leave people poor uncut wasnt becomes behind blocked bring case certain considered covered foalim forget forgets forgot himself knew may mishnayot produce shichah take together type view working ability ahuhu already amduan aniim anim another applies bakama bakamah barn bayit befanav bekash called cant cases cash cause cleared come cut elaborate entire even everybody forgetfulness front grab half haomen harvest hidden hohu hoping interchangeable inverse laws make marketplace means mishnah next order overlooked perek poalim problem puhu remembering second shecha shehi sheik sheikh shicha shikha situations sometimes still stood straw talk theres though thought tied usually velo vilo wanted whats whoever yim",
+ "words": 574,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2343498794",
+ "title": "Hukat: Infecting Others With Torah",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tumat Ohel and Resh Lakish's Derasha",
+   "about": "Perashat Hukat, para aduma, tameh met, and Resh Lakish's interpretation"
+  },
+  {
+   "at": 104,
+   "title": "Dying in the Tent of Study",
+   "about": "tent of study, Yaakov Abinu, making Torah the ikar and main focus"
+  },
+  {
+   "at": 166,
+   "title": "Expanding the Derasha: Positively Infecting Others",
+   "about": "tumat ohel under one roof, influencing and infecting others with Torah"
+  },
+  {
+   "at": 274,
+   "title": "The Hafetz Hayim and the Mikveh Appeal",
+   "about": "Radin yeshiva, broken mikveh in an adjacent village before Kippur"
+  },
+  {
+   "at": 336,
+   "title": "The Student and the Tosfot",
+   "about": "a student's reluctance to leave yeshiva for Kippur and the Hafetz Hayim's rebuke"
+  },
+  {
+   "at": 456,
+   "title": "Making Torah Endure by Inspiring Others",
+   "about": "avoiding selfish study, spreading Torah, and inspiring the community"
+  }
+ ],
+ "unsupported": [
+  "devotion",
+  "requires",
+  "solely",
+  "illustrates",
+  "idea",
+  "account",
+  "refused",
+  "assist",
+  "town"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the derasha of Resh Lakish on the pasuk describing an individual who dies in a tent in Perashat Hukat. He explains that devotion to Torah requires a person not only to dedicate himself entirely, but also to infect and inspire others rather than holding Torah solely for himself. He illustrates this idea with an account of the Hafetz Hayim and a student in Radin who studied Tosfot but refused to assist a neighboring town with its mikveh before Kippur.",
+ "subjects": [
+  "Perashat Hukat",
+  "Tumat Ohel",
+  "Para Aduma",
+  "Resh Lakish on dying in the tent of Torah",
+  "Memit et asmo",
+  "Positively infecting others with Torah",
+  "The Hafetz Hayim in Radin",
+  "A neighboring village mikveh before Kippur",
+  "Studying Tosfot without inspiring others"
+ ],
+ "questions": [
+  "How does Resh Lakish interpret the pasuk about a person dying in a tent?",
+  "Why is the halakha of tumat ohel compared to the study and influence of Torah?",
+  "What story did Rabbi Berel Wein share about his father-in-law and the Hafetz Hayim in Radin?",
+  "What did the Hafetz Hayim tell the student who refused to visit a neighboring village on Kippur?",
+  "What does it mean to kill oneself over Torah in the vision of Resh Lakish?"
+ ],
+ "quality": "good",
+ "terms": "torah others yourself thats pasuk person rabbi tosfot understand kippur lakish resh study tent corpse hafez law village words away cant chaim explanation father mikveh need people radin regards speak studying truly yeshiva youre becomes beryl days dead derasha envision expansive eyes found hes infect inspire instead instructions kill laws means message neighboring parashat rabbis reality reference roof second sense simple specifically studied take tents upheld adam adjacent aduma anyone baruch based beit cause chokat close creative death dedicated defiled derives description direction dont else encouragement even fixing focus great grow halakha halakhot hatorah individual infects influence instruction killing lachish lesson man midrash mindset ohel order para passed per peshat place positively responsibility shepherd should tells themselves told tumat unfortunately vision whats within worthless yet yom young able actual adinu adonai alayah alehim alive allegedly altogether amen among amut ancillary anyway appeal appear arent asmo assume assuming automatically awaken baalei batim beamen bechananya become beginning beohil beolam better beyond book boy came capable certainly chachamim chidush come coming contact context continues conversation deals dedicate defile defilement definition delving derive derived deriving describing details determines didnt die dies different directly discuss discussed disrepair divrei divret doesnt done dwelled either elsewhere embedded encourage encouraging enduring enters entirely everlasting expand experience explained familiar fashion finds finished flock forever gabby gave good growing growth hadnt haim hammatay happened happens hashem held himself hold however hows iconic ikar impart imparted implicit implying importance interpret interpretation itll keeps kills lakishs language later leading least literally main maintained maintaining make makes making meant memit menakasha mesh met method midst mind mistaken mitkayemet mitzvot must never nobody notified novelty obligation ohalin opportunity ourselves overlooked physically point posthumously primary proximity published rather read reads realizes realizing received recently reception remembered remind return sefer selfish seven sfaradi shivaat short significant sites sitting someone someones spot spreading standing stay stays stood story students studier studiers suggest taatsmoh tafeil tahara takers talked tameh tameme tamemet tamid teach theres time tried true truest try tuma tumah underneath understanding understood uses vayikralat vesh vresh wait walked walking wasnt weeks wein weins white whos wine wines wish word worth yaakov yamim yoshev youd zot אשר באוהל האוהל הבא וכל יתמה",
+ "words": 1600,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

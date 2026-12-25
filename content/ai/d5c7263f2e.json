@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3KuVqfbqadGYaGywDDWP1x",
+ "title": "Hobot HaLebabot Episode 70",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 20,
+   "title": "Standing in Front of Bore Olam",
+   "about": "creator judgment hidden thoughts"
+  },
+  {
+   "at": 66,
+   "title": "Preparing for the Next World",
+   "about": "death kingship submission to Hashem"
+  },
+  {
+   "at": 118,
+   "title": "Teshubah One Day Before Death",
+   "about": "Rabbis teaching Rosh Hodesh"
+  },
+  {
+   "at": 186,
+   "title": "Overcoming Rationalizations",
+   "about": "Sefer Yehezkel returning to Hashem"
+  },
+  {
+   "at": 303,
+   "title": "Advising an Earlier Version of Life",
+   "about": "Yeser HaRa making changes"
+  }
+ ],
+ "unsupported": [
+  "principle",
+  "return",
+  "suggests",
+  "advice",
+  "individual",
+  "standing",
+  "bore",
+  "advising"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias concludes the chapter on Teshubah in Hobot HaLebabot. He discusses preparing for the world to come, overcoming rationalizations from the Yeser Hara, and the principle from Sefer Yehezkel that one can always return. He also suggests considering what advice a person would give an earlier version of an individual to change course later in life.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Periq on Teshubah",
+  "Bore Olam and judgment",
+  "Preparation for the world to come",
+  "Rosh Hodesh",
+  "Teshubah one day before death",
+  "Sefer Yehezkel",
+  "Excuses of the Yeser HaRa"
+ ],
+ "questions": [
+  "Why does Bore Olam know all thoughts and actions?",
+  "Why did the Rabbis say to do Teshubah one day before death?",
+  "What should an individual answer when rationalizing that it is too late to change?",
+  "How does the Yeser HaRa try to trap people who feel weak?"
+ ],
+ "quality": "good",
+ "terms": "day never teshubah yourself always chapter come doesnt dont late make month should version words away back end every last thought bad better cannot change concept conclude course ends escape everyone give hope involved knows life meaning people rabbis rationalization sefer someone still thank thoughts time warn whether world wraps younger 25th accepted accounting actions afraid ahead alan albeit amru announce answer ashamed ask avoid awesome bechol begin bgadecha borei brings bvracha cant careful changes chavot chodesh choice chovat class coming conclusion create creator current death decision decisions defeatist device distracted done door earlier echad embarrassed engaged eti excuses eyes fact far finishing forget front full gets goes gotten great halevavot hara hard hashem hidden hide hiu honor inside inspiration ive judgment jump justice kingship kmosh later levanim levy lives long matter mentioned michelle mitatecha mitzvot moment months moral morbid move musa musar narrow navi new next nipnei nothing olam open opened opportunity order pass pause pedeq perhaps person preparations prepare prepared prolong ramifications read ready reason remembering revealed rosh saying sense shabbat shuv sivan sponsored story straight submission sunday take taken talk teshuvah theres tishubah tishuvah tizkul today tomorrow town trap truly truth try upcoming uses vavot vneimat wanted weak weve wife writes yetzir yichazkel yom yonah youre yourselves youve zichranam",
+ "words": 783,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

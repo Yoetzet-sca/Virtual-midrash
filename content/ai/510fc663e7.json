@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4KGqYQvhes1vocskDbGeXv",
+ "title": "Daily Mishna #91: Peah 5:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A wealthy man traveling with no money left",
+   "about": "Baal HaBayit traveling who spent all his money"
+  },
+  {
+   "at": 46,
+   "title": "Taking gifts and the idea of repayment",
+   "about": "leket shicha peah maaser ani and paying back charity"
+  },
+  {
+   "at": 104,
+   "title": "The view of the Hakhamim",
+   "about": "matanot ani'im and why he does not pay back"
+  }
+ ],
+ "unsupported": [
+  "spends",
+  "must",
+  "idea"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Peah 5:4 regarding a wealthy man traveling who spends all his money and has nothing left to eat. It reviews whether he may take leket, shicha, peah, and ma'aser ani while away from his hometown. It also explains the opinion of the Hakhamim on whether he must repay the poor after returning home.",
+ "subjects": [
+  "Masekhet Peah 5:4",
+  "Baal HaBayit",
+  "Gifts to the poor",
+  "Leket",
+  "Shicha and Peah",
+  "Ma'aser ani",
+  "Matanot ani'im",
+  "The opinion of the Hakhamim"
+ ],
+ "questions": [
+  "May a wealthy person who is traveling and spent all his money take gifts meant for the poor?",
+  "Does a person who takes leket, shicha, or peah while away from home have to pay back the local charity?",
+  "Why do the Hakhamim compare this traveler to a poor person who became rich later on?"
+ ],
+ "quality": "good",
+ "terms": "poor man rich traveling home money back pay person take ate charity eat gifts later leket order people point returns shicha should thats time town wants youre baal gives guy habayit hachamim himself makom mishnah moment nothing opinion peah possessions random repay supposed takes technically allowed ani aniim away bank bartinuda brings case compare consider course dalar day divvy doesnt ezer food four give given goes hakhamim halacha hes hometown journey left lemakom local maaser massechat matanot means mimakom obligate organization paa pea perik place plate rebili repays saying shehaya since situation specifically spent story support sustain tall tell three towns usually wealthy week went whos worth",
+ "words": 531,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3JsEdNo2CUTYjQpTIiEf6t",
+ "title": "Daily Mishna #93: Peah 5:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Selling a field before harvest",
+   "about": "Mishna Peah, seller, buyer, harvest time"
+  },
+  {
+   "at": 93,
+   "title": "Condition with a worker's son",
+   "about": "Worker salary, collecting leket, lower rate, poor people"
+  },
+  {
+   "at": 160,
+   "title": "Mistreating or picking poor collectors",
+   "about": "Aniyim, set times, rushing collectors, robbing the poor"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "shikheha",
+  "rules",
+  "whose",
+  "mistreating",
+  "robbery",
+  "picking"
+ ],
+ "claims": [],
+ "summary": "This class explains a Mishna in Masekhet Peah regarding who may collect leket, shikheha, and peah when a field is sold before harvest. It also addresses the rules of paying a field worker whose son collects behind him. Finally, the teacher discusses why mistreating the poor or helping only one collector is considered robbery.",
+ "subjects": [
+  "Mishna Peah 5:6",
+  "Selling a field before harvest",
+  "Buyer harvesting the field",
+  "Original owner collecting leket, shikheha, and peah",
+  "Worker whose son collects behind him",
+  "Paying lower pay with leket",
+  "Rushing poor people from the farm",
+  "Helping one poor person",
+  "Al tasseg gebul olim",
+  "Teshuva for robbing the poor"
+ ],
+ "questions": [
+  "Can an original owner collect leket, shikheha, and peah if he sells his field before harvest?",
+  "Why can an employer not condition work on a worker's son collecting leket?",
+  "How can paying a lower rate to a worker be considered stealing from the poor?",
+  "What is the status of a farmer who rushes aniyim or helps only one of them?"
+ ],
+ "quality": "good",
+ "terms": "collect hes leket poor allow allowed doesnt owner person farm harvest part take come farmer field original peah people sells shecha therefore worker agree agreeing cant didnt difficult harvested helps lower makes mishnah mutar owns rather salary set sold somebody stealing time wage whos youre allows aniyim another applies asur become becomes behind boundary buys case cheaper collecting commentaries condition considered continues cut earlier ends essence etzadehu family fields follow ground gvul halokeah hamloche hamokheel happens harvesting helping hire items knows land leke make man mehalokeah mishnahs mohayr need next obligation olim opposed order others owned pay pea planted prohibited rate rightfully robbing rushes saying second selective sense shes shicha shinnah situation son stalks still stocks sun talking tasseh teshuva thats theyre times using violate weve withhold work",
+ "words": 540,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
