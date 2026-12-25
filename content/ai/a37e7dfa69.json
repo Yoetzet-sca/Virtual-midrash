@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1DX2CQOlsVFDI2CTeqayMt",
+ "title": "4:20- Don't Judge by the Cover",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Pirkei Avot 4:20: The Container and the Wine",
+   "about": "Pirkei Avot, wine container, Rabbi Meir, old and young teachers"
+  },
+  {
+   "at": 142,
+   "title": "First Impressions and Superficial Labels",
+   "about": "Labels, branding, marriage decisions, Shaul HaMelech"
+  },
+  {
+   "at": 333,
+   "title": "Why Yosef's Brothers Did Not Recognize Him",
+   "about": "Yosef, the brothers, royal clothing, voice recognition in Halakha"
+  },
+  {
+   "at": 564,
+   "title": "Dating Biases and the Reality of Teshuva",
+   "about": "Dating biases, assuming one knows someone, change and teshuva"
+  },
+  {
+   "at": 748,
+   "title": "Rabbi Meir Learning from Elisha ben Abuya",
+   "about": "Rabbi Meir, Aher, fruit and peel, Yabloner Rebbe"
+  }
+ ],
+ "unsupported": [
+  "rather",
+  "lead",
+  "dating",
+  "everyday",
+  "dressed",
+  "garments",
+  "taking",
+  "discarding",
+  "reality"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi explains the teaching from Pirkei Avot 4:20 not to look at the container, but rather at what is inside it. He discusses how first impressions and bias lead people to view others superficially in dating, teshuva, and everyday life, noting how Yosef's brothers failed to recognize him when he was dressed in royal garments. He also examines how Rabbi Meir learned from Elisha ben Abuya by taking the fruit and discarding the peel.",
+ "subjects": [
+  "Pirkei Avot 4:20",
+  "Rabbi Meir",
+  "Elisha ben Abuya",
+  "Yosef and his brothers",
+  "Shaul HaMelech",
+  "Voice recognition in Halakha",
+  "Teshuva",
+  "The Yabloner Rebbe"
+ ],
+ "questions": [
+  "Why does Pirkei Avot warn against looking at the container instead of what is inside?",
+  "Why did the brothers fail to recognize Yosef when they stood before him?",
+  "How does Jewish law treat voice recognition when determining if a woman may remarry?",
+  "How was Rabbi Meir able to continue learning from his teacher Elisha ben Abuya?",
+  "Why do people often struggle to accept that someone has changed or done teshuva?"
+ ],
+ "quality": "good",
+ "terms": "guy rabbi theyre youre dont thats hes judge change even looks old bottle learn look people person brother container meir saw someone times wine yosef guys high life mishnah rebbe school sometimes standing thank voice went ago allow always book cant cover decision first heard important podcast recognize saying should still teaching theres together years young based beard brothers come content didnt different doesnt either front good hear human husband inside interesting kid looking nature new nobody obviously recognition remarry talk talking tell version youve able already apart asks back become buying cannot changed city coming couldnt derich eyes falling found gemara general girl give halakha image impression impressions king knew knows lawyer line listen lost mind mistake perverted picking playing radio ready real religious rule sandbox sent shouldnt sit staring story tall ten teshuva teshuvah whats wisdom abuya adonai ahead aher along alright amazing amen anyone ask assuming author automatically avot away bad bakankan baruch becoming began beginning believe ben bias biggest blur bottles branding brought caesars called came capable cares chapter circle close clothing color community conclusions confirms continuation convince convos country crooked date day days decisions deep defending derech diablo diapers die died disgusting dishonest done drew drink easy eat eating eir elah elisha emphasis emphasizes end enough entire entrances eshet event ever exceptions experience face fail faith feel filled find following follows friend friends fruit full gets gives god grapes hadash half hamelech hang happens hard hashem hasidish hell hey hold holiness holy hoping hour hung idea ill immature inappropriate ish israel jail jewish jug jump khazas kidding label labeling lacking last later law liable listening live long love made make man marry meaning means mens miir minds mine minutes mistakes money morning moved name nativ navi need never nonetheless norevi nothing number often olam omer ones opinions outside party past peel pesukim picture pirasha pirkei poland poured power powerful pranks price probably prophet put puts qualify rabbim rabbis rabi rabotai read recently recognizes redeemable region remarriage remember rest return reveal roh royal ruthless save seconds section sees seriously shaul sheafilu shes shul sibar significant silly simple sister slump somebody sound sounds spark speak speaker stays strength student studying stuff success successful superficial take teachings testakel thoughts three throw ties todays torah trust umir unbelievable uncle undeveloped unfortunately unorganized unripe unsuccessful used using validity vision wasnt weekend weekends weeks weight whatever whole wicked without woman words worthless wow yablunar yakel yashan year yesterday yesterdays youll yourself yudha zero",
+ "words": 2060,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

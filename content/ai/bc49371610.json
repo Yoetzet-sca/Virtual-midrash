@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:bc9d69d3-d582-4ba3-b87f-d3c01550d75b",
+ "title": "Ḥullin 117 - The Teacher Became the Student",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Stringencies of Heleb and Blood",
+   "about": "karet, pigul, notar, tum'ah"
+  },
+  {
+   "at": 180,
+   "title": "Learning Me'ila from Shelamim",
+   "about": "teacher became student, Kohen Gadol, Kodashim Kalim"
+  },
+  {
+   "at": 412,
+   "title": "Innards and the Fat Tail of a Sheep",
+   "about": "yoteret, kelayot, alya, Rav Zevid"
+  },
+  {
+   "at": 699,
+   "title": "Sources that Me'ila Does Not Apply to Blood",
+   "about": "Ulla, Rabbi Yohanan, Terumat HaDeshen"
+  },
+  {
+   "at": 1268,
+   "title": "Three Derivations and the Law of Matir",
+   "about": "notar, tum'ah, pigul, Masekhet Zebahim"
+  }
+ ],
+ "unsupported": [
+  "laws",
+  "chapter"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the laws of heleb and blood at the end of the eighth chapter of Masekhet Hullin. He discusses why me'ila, pigul, notar, and tum'ah apply to heleb but do not apply to blood. He also analyzes the status of the fat tail of a sheep and the rule that performing a misva removes me'ila.",
+ "subjects": [
+  "Prohibitions of heleb and dam",
+  "Me'ila in Kodashim Kalim",
+  "Fat tail of a sheep",
+  "Derivations from Vayikra",
+  "Terumat HaDeshen",
+  "Clothes of the Kohen Gadol",
+  "Heifer whose neck is broken",
+  "Concept of a matir in Masekhet Zebahim"
+ ],
+ "questions": [
+  "Why does the prohibition of me'ila apply to heleb but not to blood?",
+  "Why is the fat tail of a sheep permitted to eat in hulin if it is placed on the mizbeah?",
+  "Does me'ila still apply to an item after a person performs a misva with it?",
+  "Why does the prohibition of pigul not apply to blood?"
+ ],
+ "quality": "good",
+ "terms": "blood meila even tail liable meilah thats fat pasuk eat theres use chileb mitzvah mizbeach therefore violate applies chaleb pigul eating permitted sheep teach however law means prohibited apply chilev rule example kohen learn animal cannot parts rav should since still word allowed animals called cholim dam else exceptions hashem shalimim tameh though three time youre answer gadol kol kosher need nevertheless opinion paradigm put sacrificial shalamim shor source sprinkle used against another ashes ask atonement bull chaylev different dont gave goes good hayleb kalim kapara kodashim learning matir merila mishnah person prohibition rebi sacrifice separated theyre according action although amar becomes behemot belongs cant chad comes commit consume consumes derasha done eats examples gives heileb identical item itself kippur lachem learned make mashiach notar pad part place process regarding sacrificed sin sprinkles teaches torah true usable ute vayikra yom zevach zevid altar anasi anywhere around atone bod bomerila break burnt challenge chayot comparison context derashah derivation derive domesticated entire equate exclude general habaye hadashin halakha hanina hatat heifer help holin include included includes karet kodeshim kodshe kodshim kohanim korban laashem leaves left limiting longer makes marii meaning meat might mind neck new next past people perform pesukim pisukim placed point principle question rather removing second shalim shus species sprinkling stringency take taught teacher teaching tirmat ula vaez vcheseb velo vsamo whereas whether whole whose words yehuda yesh yishmar yohanan youd absent absorbed accept achieve act adam add adeshen ahead alive already ama amad amalei amarkera amount anay answered anymore anytime anyway arufa asheh asks baakhila back banai basar bbit become benefit besides bigdeh bigder birds body bowl brings brochanas broken brought bshol bulls byohanans byudha calls chalev chatat chathat cheleb cite clothing come committing common compares complete completely consumed continued covers cow cows dadashot damad davar definitely denaasa derivations described describes details diaphragm didnt direction disagrees distinction earlier easy eglad eighth elsewhere emoreh ends eri esel everywhere exact exemplars explicitly fact fall finish finished first fits flesh following force generally geniza give goat goats god ground haam haamad haarufa hadeshem hakapara hamizbeach hasheveh hayab hayidiah hell high hulin ialya identified igla ikhti ikrae including innards ishtarich job kaasher kadashim kaddashim kali kelachal keona kerahu ketubim keura khalim kidneys kira kiruna kish klint kodseh kotchei lealecha leave lechapara lechapel lechaper lechapet lemeila lerabi less level liability life lifnei long looks lrabot lrav made mahdis malachat masechet matadashin matadosh menaneh mentioned methodology metumah mezbech mileh mine minotat mishum misvatom mizbech mizpah naamera nafshoteichem naoli nasi nefesh netati nobody non notaro oalin ochanan ochanans ofot ohanan ones opinions order osad others padkon par paradigms paragraph parchatat perik period pesuk pictures pieces piguolo pistachim placing prefer previously probation prohibitions punishable purpose putting rabasheh rabbi rabbis rashot reason regular reject remain remains remember removal remove removed repeats rest ritual royal saw saying school sense separate shechita sheeps shekelayot shekeleot shelachem sheshanaa shol shorter side sounds special stack status stringencies stringent supposed surely taking talking tana tebe titsasar together told tremat tumat typical ufa understand using varet various verses violates violation vyanais wants wears went wonder wont yab yanai year yechapel yeheh yichelib yishnah yotelet yotez yourselves yuram zeileb zevachim zonbeila",
+ "words": 3622,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

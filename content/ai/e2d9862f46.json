@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:5f867e83-5387-484f-80db-2913a501b95a",
+ "title": "Unpacking Midrash Tazria Messorah Episode 2 - One Problem At a Time",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Identifying Saraat in the Parasha",
+   "about": "Rosh Hodesh Iyar, Tazria, Mesora, saraat, Kohen inspecting skin blemish"
+  },
+  {
+   "at": 57,
+   "title": "The Midrash on the Singular Blemish",
+   "about": "et hanega bileshon yahid, singular phrasing in the pasuk"
+  },
+  {
+   "at": 117,
+   "title": "Inspecting One Blemish at a Time",
+   "about": "Kohen examining blemishes individually, not multiple at once"
+  },
+  {
+   "at": 164,
+   "title": "Life Lesson on Tackling Problems",
+   "about": "solving problems one at a time, avoiding bulk solutions"
+  },
+  {
+   "at": 214,
+   "title": "Deliberate Consideration of Each Issue",
+   "about": "thinking through steps, pros and cons, unique solutions"
+  }
+ ],
+ "unsupported": [
+  "inspects",
+  "requirement",
+  "individually",
+  "drawn",
+  "approaching",
+  "instead",
+  "seeking",
+  "inspecting",
+  "tackling",
+  "deliberate"
+ ],
+ "claims": [],
+ "summary": "This class examines a Midrash on Parashat Tazria and Mesora regarding how a Kohen inspects blemishes on the skin. It explains the requirement for the Kohen to examine each blemish individually rather than looking at multiple blemishes at the same time. A practical life lesson is drawn about approaching personal challenges one problem at a time instead of seeking a bulk solution.",
+ "subjects": [
+  "Parashat Tazria",
+  "Parashat Mesora",
+  "Rosh Hodesh Iyar",
+  "Saraat",
+  "Inspection of blemishes by the Kohen",
+  "Et hanega bileshon yahid",
+  "Examining blemishes individually",
+  "Approaching personal problems one at a time"
+ ],
+ "questions": [
+  "How did a Kohen determine whether a blemish on the skin was saraat?",
+  "Why does the Torah describe the blemish in the singular form rather than the plural?",
+  "Can a Kohen inspect multiple blemishes on a person at the same time?",
+  "What personal life lesson can be derived from how a Kohen examines blemishes?",
+  "How should a person approach solving multiple challenges or obstacles in life?"
+ ],
+ "quality": "good",
+ "terms": "blemish problem look every kohen pasuk person time learn leprosy problems solution blemishes day exactly itself looks midrash next should theres trying chodesh come comfortable consideration considered disease fact first hope idea interesting iyar multiple prescribed process rosh situation skin solutions thats together try weeks writes aah ahead amazing area areas arm arms asks basahar bleshon body brenda bucket bulk bullet cant challenge challenges children class concept cons consider continue conversation deal decided decides deemed deep deeper deeply different discuss discussing donated dont double ethanega even everyone form gets goes grandchildren great hair hanega hanegah hashem hazen honor identified identify inside issue kohenet leg legs lesson life looked looking marinate masse meaning misora month months needs obstacle opposed orah parasha people perhaps prescription presents pronounces proper pros putting question rather reason regards saraat saul seems silver singular six sleep solve solved solving start steps stomach supposed take talks tameh tazriya teach thank themselves though today torah turned unpacking verbiage walk whether white whole wonderful yachid year youre",
+ "words": 663,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

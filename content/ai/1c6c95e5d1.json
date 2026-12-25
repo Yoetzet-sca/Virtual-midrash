@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:8de5a10b-c457-4701-bf31-d91aa02b611c",
+ "title": "Unpacking Midrash Tazria Messorah Episode 3 - To Be a Leper",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "What Happens to the Mesora",
+   "about": "Ripped clothing, bare head, calling out Tameh, and sitting alone"
+  },
+  {
+   "at": 103,
+   "title": "Midrash on Three Causes for Leprosy",
+   "about": "Questions of the Midrash and the three reasons for the blemish"
+  },
+  {
+   "at": 154,
+   "title": "Miriam, Gehazi, and King Uziyah",
+   "about": "Lashon Hara, pursuit of money, and arrogance in the Bet HaMikdash"
+  },
+  {
+   "at": 256,
+   "title": "Punishment Midah Keneged Midah",
+   "about": "How poverty, shame, and isolation match the three wrong deeds"
+  },
+  {
+   "at": 352,
+   "title": "Reflection and Teshuba",
+   "about": "Reflecting on the wrong, fixing the problem, and returning to the camp"
+  }
+ ],
+ "unsupported": [
+  "commands",
+  "shown",
+  "metes",
+  "return",
+  "causes"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on the punishment of the mesora, examining why the Torah commands him to sit alone, rip his clothing, bare his head, and call out 'Tameh, Tameh.' He explains three reasons for leprosy shown through Miriam, Gehazi, and King Uziyah: Lashon Hara, chasing wealth, and arrogance. He highlights how Bore Olam metes out punishment midah keneged midah so a person can reflect, do teshuba, and return to the camp.",
+ "subjects": [
+  "Parashat Tazria",
+  "Parashat Mesora",
+  "Miriam and Lashon Hara",
+  "Gehazi and chasing wealth",
+  "King Uziyah and arrogance",
+  "Ketoret in the Bet HaMikdash",
+  "Midah keneged midah",
+  "Calling out Tameh Tameh",
+  "Teshuba"
+ ],
+ "questions": [
+  "Why does a mesora have to sit alone outside the camp?",
+  "What three reasons for getting leprosy are presented in the Midrash?",
+  "How is the punishment of ripped clothing connected to Gehazi chasing wealth?",
+  "Why did King Uziyah get leprosy in the Bet HaMikdash?",
+  "How does midah keneged midah help a person do teshuba?"
+ ],
+ "quality": "good",
+ "terms": "leprosy sit person reason tameh head call chasing hes midrash youre alone clothing fact leper reasons ripped arrogance midah olam spoke wealth arrogant back bare camp chodesh day declare hara himself mitzorah money parallel parashat punishment tamay teshuvah three uncovered word ahead another asa borei come crime disease exactly fire fix gaavah gazar gehazi gets gives great hope kohen material measure middah might mitzvah motsi number outside parua pasuk pay poverty problem reflect seeking shame shemra should somebody someone spread stricken tame theres third today tov uziyah vrashot wanted weeks whatever yikra acronym almost answer answers asks atzmok badad beautiful beauty became beginning beit bgehazi blemish bmiryam bodei bore brenda bring buuziyah calls cant capture case children class cloth clothes considered continue conversation covering cure declared deshene discusses divrei donated done double dragged embarrassing ended even everyone explains famous famously fashion felashon found friend gach gadah gadav gift gossip grandchildren hair ham hamakoma hamikdash hapiramim happens hayamim hazriah hefe highlighted honor horat identify identifying important impurity incredible insight interesting itself iyar kameit kare kemo kemoshana keneg kenege ketorit kimoshina king kneged kohanim laid lama lashon lasonara latzmo lay lies life live living look looking lshon luffy mar may meet mekinat melachim mesora mikdash miriam mitzvora moci moment month mouth multiple naaman nantehi need next nothing people piramim prescribing process profit proof proper punished punishes puts read recognize rest rip rosh saw second sefer shehebe shem shenaasa sheneamar shi shil shonana shonara shouldnt shows sign sin sinned sits sitting slander solheisen spoken supposed symbolic taken takes taking tamem tamer telling thank therefore though torah torata true tsefen tzora ube ukneget unbelievably unpacking unpacks vhu wants warned wasnt waves went whats wonderful yiet yishiv zot",
+ "words": 1126,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

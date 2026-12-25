@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2378497232",
+ "title": "Shofetim: The Many Parts of Life",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Matzeva and Mizbeah in Parashat Shofetim",
+   "about": "differences in stone construction and Rashi"
+  },
+  {
+   "at": 68,
+   "title": "The Maharal on the Concept of the Altar",
+   "about": "Maharal on many stones and midot"
+  },
+  {
+   "at": 165,
+   "title": "Walking in the Ways of HaKadosh Baruch Hu",
+   "about": "Masekhet Sota and rahamim"
+  },
+  {
+   "at": 216,
+   "title": "Embracing Complexity in Jewish Life",
+   "about": "Torah study, hesed, and the mindset of mizbeah"
+  }
+ ],
+ "unsupported": [
+  "made",
+  "built",
+  "discussed",
+  "shares",
+  "jewish",
+  "cannot",
+  "narrowed",
+  "alone",
+  "shows",
+  "across",
+  "ways"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the difference between a matzeva, made of one rock, and a mizbeah, built from many stones, as discussed in Parashat Shofetim. He shares an explanation from the Maharal regarding how one views HaKadosh Baruch Hu and explains why Jewish life cannot be narrowed down to a single focus like learning Torah or doing hesed alone. He shows how this law teaches people to embrace complexity across different midot and relationships.",
+ "subjects": [
+  "Parashat Shofetim",
+  "Matzeva and Mizbeah",
+  "Rashi",
+  "Maharal",
+  "Masekhet Sota",
+  "Midot of HaKadosh Baruch Hu",
+  "Hesed",
+  "Walking in the Ways of HaKadosh Baruch Hu"
+ ],
+ "questions": [
+  "What is the physical difference between a matzeva and a mizbeah?",
+  "How does the Maharal explain the concept behind building an altar with many stones?",
+  "Why can Jewish life not be limited to a single action such as learning Torah or doing hesed?",
+  "What does Masekhet Sota teach about walking in the ways of HaKadosh Baruch Hu?"
+ ],
+ "quality": "good",
+ "terms": "god matzeva mizbeach difference essence baruch use complexity hakadosh thats altar idolaters jew judaism need parashat rock shofetim stones together torah whats actions bnai characteristics different embrace envision gods lesson life moshe put realize refer suggests used yisrael come concept dont human israel large maharal means midah middot midot monument never onset others people rashi regards sacrifice several single singular stone theres whereas able action adonai afyodalid although amazing amen among anger answer appreciate approach assume avodah basing bidrachav chesed chok coming complex complexities conceptually construct contrast cults dedicate define defines definition deolam depth difficulties disparate distill doesnt drives envisioning eretz erez exactly explain explains fact fall false fill focused hachamin hakenaaniyim hakrava halakhtah hanina hated himself hitzotan instead instructs intricacies ironically kenaan kenaanite land laws learn lehavdil lives lowercase make makpid masech matzevat mindset mistake misvot mitzvah mizbech multitudes must nation opposed ourselves pagan partook patently place prosperity rahamim rain realities realization reason reasons relationships religion responsibility result rights rocks sacrificial sense separate shomret simple singularity sometimes sorts takeaway terms times translated truly type understand walking week write youre yourself zarah",
+ "words": 862,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

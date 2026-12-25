@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:21c506c9-7ec4-44f1-a05f-5eb92b85cb85",
+ "title": "Behar/ Bechukotai w/ Linda Cohen",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Shemitah, Yovel, and the Omer",
+   "about": "Parashat Behar, counting cycles, Shemitah and the Omer"
+  },
+  {
+   "at": 104,
+   "title": "The Seven-Year Cycle and Yovel",
+   "about": "Resting the land, Hashem providing, social equality, 50th year"
+  },
+  {
+   "at": 204,
+   "title": "National Count Versus Individual Growth",
+   "about": "Vesafarta lekha, singular versus plural, Omer, Pirkei Abot, Shabuot"
+  },
+  {
+   "at": 362,
+   "title": "Rabbi Joseph B. Soloveitchik (the Rav) on Counting Time",
+   "about": "Article Counting Time, past and future, connecting time through counting"
+  },
+  {
+   "at": 461,
+   "title": "Mindset in Ritual and Prayer",
+   "about": "Robotic performance, prayer mindset, concluding Sefer Vayikra"
+  }
+ ],
+ "unsupported": [
+  "preparation",
+  "group",
+  "performing",
+  "versus",
+  "prayer"
+ ],
+ "claims": [],
+ "summary": "Linda Cohen discusses Parashat Behar by exploring the cycles of Shemitah and Yovel and their connection to counting the Omer. She contrasts the national focus of counting the Shemitah years toward Yovel with the personal growth and preparation for Matan Torah during the Omer. The group also examines an article by Rabbi Joseph B. Soloveitchik (the Rav) on counting time, along with the balance between performing rituals and understanding their meaning.",
+ "subjects": [
+  "Parashat Behar",
+  "Shemitah and Yovel",
+  "Counting the Omer",
+  "Pesah and Shabuot",
+  "Pirkei Abot",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Meaning behind rituals",
+  "Sefer Vayikra"
+ ],
+ "questions": [
+  "What parallel is drawn between Shemitah, Yovel, and counting the Omer?",
+  "Why is the phrasing for counting toward Yovel singular while counting the Omer is directed to individuals?",
+  "What insight does Rabbi Joseph B. Soloveitchik (the Rav) offer about the present, past, and future in counting time?",
+  "How does the group address the balance between routine performance of a ritual and having the proper mindset?"
+ ],
+ "quality": "good",
+ "terms": "year hashem important omer years every theres shemitah counting dont leading seven thats time work beautiful bihar day growth israel nation present weeks back count future guys hmm next past people pray saying shavuot society still thank always aspect becomes best commandment cycle focus individuals land last linda make meaning mindset national personal ronnie shabbat torah week words working youre yovel 50th baikra behind business commanding connect different draw easy ever everyone feel hand interesting jewish lecha love matan parallel parashah parashat part pesach plural podcast pretty rav regular ritual robin scale second sefer seventh shalom shimita shimmy single singular start taa thought try welcome whats whole without yovah 49th abat abelhaar able achieve add allmer amazing amor another antiby apply arla around article ask averah awkward balance basis beda behad better big bigger bnai bring bukhukotai called challenging charge chunk clear cohen come commands commends comments connecting connects continues contrast course created cycles debts didnt discussed doesnt early effect either equal equality especially even everybody fall farmers fatal fault final find finished first focusing foreign free friend fruits function gift give given good ground grow guess hard head hear heavy hello help hes hey holds hosts human individual insight instead interested isnt jews joined joville judah karnasah keep lachem lcha learn led lesson listeners live living look looking mature medo menhag mixed moment never night nobodys obviously old oriented originate oval parallels parasha parish participating peoples perfect perkeh person philosophical phone places point practice practices preparing profound provides providing purpose put question rana reached read ready receiving religion religious remember reminding rest robotic ron ronan routine seems sets share shared showed six slaves social soloveitchik someone sometimes speak speaking specifically staff stands starting state stop strong sure takes talacha talking tanakh tara task taste tear terms thanks theology theyll theyre thinking thoughts ties today together towards trees true tune umar understand understands unfortunately unless using utopian vchuchoteh vesafar vesifarata vesifarta vhad wanted wants weird within wow writes yawvel yopel youll yovell yovelle yover",
+ "words": 1638,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

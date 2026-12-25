@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2375355734",
+ "title": "Re'eh: Patience",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "One Chosen Place in Parashat Re'eh",
+   "about": "entering Eretz Yisrael, altars of Avodah Zarah, one chosen place"
+  },
+  {
+   "at": 119,
+   "title": "The Lesson of Patience and Process",
+   "about": "worshipping in one place, patience, journey, process"
+  },
+  {
+   "at": 189,
+   "title": "Enduring Relationships and the Journey",
+   "about": "traveling with family, perseverance, connection to God"
+  },
+  {
+   "at": 243,
+   "title": "Unheeded Prayer as Continued Dialogue",
+   "about": "prayer without immediate response, dialogue, patience"
+  }
+ ],
+ "unsupported": [
+  "reflects",
+  "seems",
+  "understood",
+  "opening"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the instructions in Parashat Re'eh to break down places of Avodah Zarah and sacrifice only in one chosen place. He explains how traveling to that one place teaches B'nai Yisrael the value of patience and process in relationships with HaKadosh Baruch Hu and with one another. He also reflects on how prayer that seems unheeded can be understood as an opening for ongoing dialogue.",
+ "subjects": [
+  "Parashat Re'eh",
+  "Avodah Zarah",
+  "Eretz Yisrael",
+  "B'nai Yisrael",
+  "Moshe",
+  "One chosen place for sacrifice",
+  "Patience in relationships",
+  "The journey and process",
+  "HaKadosh Baruch Hu",
+  "Unheeded prayer as dialogue"
+ ],
+ "questions": [
+  "Why did Moshe tell B'nai Yisrael to bring sacrifices to only one chosen place instead of anywhere?",
+  "What does the journey to one place teach about patience and relationships?",
+  "How does serving HaKadosh Baruch Hu contrast with the ways of Avodah Zarah?",
+  "How should a person view a prayer that appears to go unanswered?"
+ ],
+ "quality": "good",
+ "terms": "place should lesson yisrael baruch anywhere bnai parashat youll connection contrast depth description hakadosh idolaters journey patience places reeh relationships theres worship youre amen arrive god instructions matters moshe onset process quick realize sacrifice therell thought alternatively always another avodah built certain chosen comes connect development different eretz everywhere give immediate lessons location looked looking make opportunity ourselves perseverance relationship thats travel type ways worshipping zarah adonai altars amongst answers anti appeared appears arent asherehim assume assuming avodazara away baesh beauty beginning begins ben betoch bothered bottom break breakfast burnt business button cant chole class come coming connectedness continued continues counter dedicated deh descriptions destruction determination dialogue didnt diligence done downs due easy echidam enduring engagement entrance envision even every experienced fact failure family felt find finding fixes forth furthermore getting gives goal gods hammakom handled happenstance heart imageries immediately inherent initial instead introduction invested isnt israel ive jews ken kiim land life line listening lost lowercase maduna making makom makum may misbehotam mordechai moreover mornings movement non nutshell parasha past perhaps points prayer prescription press pride rachel reached realizing refuah reheh respond responses results searching seeking several shear short shouldnt sides simply sometimes soul specifically speedy suggest sweat taasun tatsdem teaching tears throughout time tisrifun together traveling trees true tzdem understanding unheeded upon uproot ups used vinit vni wasnt whats wondered wont worshipped worthy yeluechen",
+ "words": 869,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

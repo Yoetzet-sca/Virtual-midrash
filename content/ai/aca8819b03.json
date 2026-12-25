@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4qbAaWdLWQrdaVbh9Ik8HQ",
+ "title": "4:20- Young and Old",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Review of Elisha ben Abuya",
+   "about": "student mindset and humility"
+  },
+  {
+   "at": 94,
+   "title": "Learning from the Young and Old",
+   "about": "grapes wine and teachers"
+  },
+  {
+   "at": 187,
+   "title": "The Coin of Abraham Avinu",
+   "about": "Midrash about historic coins"
+  },
+  {
+   "at": 282,
+   "title": "Traits of the Old and Young",
+   "about": "patient calculation versus risk"
+  },
+  {
+   "at": 509,
+   "title": "Rehav'am and the Advice of the Elders",
+   "about": "Navi story of civil war"
+  },
+  {
+   "at": 744,
+   "title": "Respect and Signs of Mashiah",
+   "about": "Gemara Sotah and old wine"
+  }
+ ],
+ "unsupported": [
+  "featured",
+  "relates",
+  "highlighting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi examines the teaching in Pirkei Avot comparing learning from the young to eating unripe grapes and learning from the elderly to drinking old wine. He discusses a Midrash about the coin of Abraham Avinu that featured both an elderly couple and a young couple. He also relates the story in Navi of Rehav'am listening to his young friends rather than the elders, highlighting the value of experience.",
+ "subjects": [
+  "Pirkei Avot 4:20",
+  "Rabbi Yose bar Yehuda",
+  "Coin of Abraham Avinu",
+  "Midrash on world coins",
+  "King Rehav'am and Yarob'am",
+  "Advice of the elders",
+  "Gemara Sotah and signs of Mashiah",
+  "Hakham Ovadia Yosef"
+ ],
+ "questions": [
+  "What does the Mishna mean by comparing learning from the young to unripe grapes?",
+  "What images appeared on the coin of Abraham Avinu according to the Midrash?",
+  "What advice did the elders give King Rehav'am regarding taxes?",
+  "Why did the kingdom split during the reign of Rehav'am?",
+  "What sign does the Gemara in Sotah describe regarding the generation before Mashiah comes?"
+ ],
+ "quality": "good",
+ "terms": "young old people theyre hes dont guy time elderly learn today change coin new should idea taxes thats went wine couple experience mishnah open side theres doesnt good kid life lower midrash abraham ask calculated excited guys ideas king least make respect saying still talking teach teaching yesterday youre age always asked asking avinu civil come comes day didnt father first give grapes hearing history listen older person perspective problem sit sometimes started thank todays told unfortunately usually war world able advice amen became ben biggest black boys call conservative culture david decisions drinking eating elders elisha end follows four friends goes jewish jump mashiach melech mentality necessarily passionate problems rabbi remember risk rope safe sediments shepherd sides signs ski slow son song story take theyll thought tomorrow try understand unripe upon vocabulary word youthful youve abuyaa adventurous adyai ahir alright amalek amazing another anyways around asian avin avot avraham barihuda baruch bases bend better bills bin bishnah bless blue bye canim carry certain changed chapter chivalry chokmah chumash circulated city cliff coming continuing crown cup curious dad dan date dating days dead decision details died drink eat ein ended enough even every explanation explorative far fascinating fast figure figuring filled film fixed follow forget fully gemara gender generation getting giving glance gotta grandfather grandpa green hababli hacham hadash haketanim half halomed ham hands happened happens hashanah hashanash hashem havent hear heard hell hello high honeybees hours huh humility idols impressionable influence initiative innovation invest investments ishq itself keep kehot key kidding kids kingdom kingship knew known lady last lazy learned learning learns lechobam lesson liberal lift living longer look majras making marry mashiachs may means meet megeto memory men midah min mind mindset modern money months mordechai morning moving nabi nachalan name navi nevat never nice north nothing number obsolete omir opinion osi outdated part patient physical pick pirkei place playoffs pocket points portion potential pregnant put question questions quickly rabi rabotai raise raising rams rather reform rehovam rehudan relationship rem reminds repeats ripe ripped risks sackcloth sad school second seem settled shame shell shirt shlomo sholmah shore shots show shower shows shul slowly small smartest sotah sounds speaker split staff stand stems stocks strength student students stuff stupidity sun tachat tails taught teacher teachers technology tell test themselves therell thinks three top tower trait tree trend uhm uncle unsettled used utilize vashi vat version versus veshotei vets walk walks wanted welcome weve whatever whats wisdom wish without words worlds worldwide wow yain year yerobah yeruvam yeshiva yeshua yet yishai yosef yumala zakin zekana zekenecha",
+ "words": 2021,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

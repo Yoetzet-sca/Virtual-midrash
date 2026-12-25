@@ -1,88 +1,79 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "joey-soffer:tag:soundcloud,2010:tracks/2392470792",
  "title": "Hulin daf 124",
- "topic": "Gemara",
+ "topic": "Daf Yomi",
  "chapters": [
   {
    "at": 48,
-   "title": "Tearing Cloth Versus Leather",
-   "about": "ma'aporet fabric leather tahor"
+   "title": "Tearing leather versus fabric to lose tumah",
+   "about": "ma'aporet, skin versus cloth, Resh Lakish, Rabbi Yohanan"
   },
   {
    "at": 569,
-   "title": "Breaking an Oven to Purify It",
-   "about": "tanur plaster breaking three pieces"
+   "title": "Breaking an oven into pieces",
+   "about": "tanur, plaster inside, breaking into three pieces"
   },
   {
-   "at": 830,
-   "title": "Minimum Size and Remnants of an Oven",
-   "about": "four tefahim rov remnants"
+   "at": 877,
+   "title": "Sizes of ovens and broken pieces",
+   "about": "four tefahim, rov, horizontal and vertical cuts"
   },
   {
    "at": 1492,
-   "title": "Value and Significance of Leather",
-   "about": "chashuv chalim leather status"
+   "title": "Whether leather is considered chashuv",
+   "about": "second version of Rav Huna, chashuv versus chalim"
   },
   {
-   "at": 1608,
-   "title": "Mishna: Nevela Hide with Meat Attached",
-   "about": "kazayit nevela hide masa maga"
+   "at": 1605,
+   "title": "Mishna: hide with meat and carrying versus touching",
+   "about": "kezayit, two half-kezayit pieces, masa, maga, yad"
   },
   {
    "at": 1735,
-   "title": "Flesh Detached by Animal Bite Versus Knife",
-   "about": "pleitato chaya pleitato sakin batel"
+   "title": "Meat removed by a knife or an animal bite",
+   "about": "pletato hayah, sakin, Rav Nahman, Ulla, merudad"
   },
   {
-   "at": 2110,
-   "title": "Touching Two Half-Kazayits Successively",
-   "about": "skin side flesh side combining touches"
+   "at": 2099,
+   "title": "Touching two half pieces one after the other",
+   "about": "nogea vehozer venogea, skin side versus meat side"
   },
   {
-   "at": 2226,
-   "title": "Opinions of Rabbi Yishmael, Rabbi Dosa, and Rabbi Akiva",
-   "about": "joining pieces tumat ohel and nevela"
+   "at": 2444,
+   "title": "Dividing pieces in an ohel",
+   "about": "tumat ohel, two halves joining, Rabbi Yishmael, Hakhamim"
   }
  ],
  "unsupported": [
-  "conveys",
-  "additionally",
-  "debates",
-  "among",
-  "nullified",
-  "purify",
-  "remnants",
-  "significance",
-  "attached",
-  "successively",
-  "dosa"
+  "ritual",
+  "impurity",
+  "separated",
+  "sizes"
  ],
- "claims": [
-  "Rabbi Soffer goes through Gemara Hullin daf 124: Rabbi Soffer is not mentioned in the transcript."
- ],
- "summary": "Rabbi Soffer goes through Gemara Hullin daf 124, discussing when torn leather or fabric loses its tumah and how an earthen oven must be broken to become tahor. The class also examines the Mishna regarding animal hide bearing pieces of nevela meat and whether carrying or touching them conveys tumah. Additionally, the Gemara considers debates among the Hakhamim on whether two half-kazayits of meat combine or are nullified.",
+ "claims": [],
+ "summary": "Rabbi Soffer discusses the laws of ritual impurity regarding torn leather, garments, and ovens that are broken to become tahor. He examines a Mishna about animal hide that has a kezayit of meat or two half-kezayit pieces on it, explaining how carrying and touching transmit tumah. He also covers whether two separated half-pieces join together, including opinions of Rabbi Yishmael, Rabbi Yohanan, and Rabbi Akiba.",
  "subjects": [
-  "Masekhet Hullin daf 124",
-  "Tumah of torn fabric and leather",
-  "Shiur of a ma'aporet",
-  "Breaking an earthen oven (tanur)",
-  "Tumah of nevela hide with a kazayit of meat",
-  "Tumat masa and tumat maga",
-  "Combining two half-kazayits of nevela",
-  "Pleitat haya and pleitat sakin",
-  "Rabbi Dosa ben Harkinas and tumat ohel"
+  "Tearing leather garments and fabric",
+  "Breaking an earthenware oven to make it tahor",
+  "Shiur of four tefahim for a tanur",
+  "Hide with a kezayit of nebelah meat",
+  "Tumah through masa versus maga",
+  "Flesh removed by a knife versus an animal bite",
+  "Thin meat spread on hide (merudad)",
+  "Touching two half-kezayit pieces one after the other",
+  "Rules of yad and shomer for tumah"
  ],
  "questions": [
-  "How much must a torn piece of leather or cloth be damaged before it ceases to be tameh?",
-  "In what manner must an earthenware oven be broken and scraped of plaster to become tahor?",
-  "What are the minimum dimensions for an oven to receive tumah?",
-  "Does carrying or touching a hide that has two half-kazayit portions of nevela meat transmit tumah?",
-  "How does the Gemara distinguish between flesh detached by an animal bite versus by a knife?"
+  "How many pieces must an earthenware oven be broken into to become tahor?",
+  "What size must an oven be to receive tumah?",
+  "How does animal hide transmit tumah when carrying it versus touching it?",
+  "Does meat left on hide after flaying become batel?",
+  "Do two half-kezayit pieces of nebelah meat join together when touched one after the other?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "thats oven even less four piece skin still three youre cut dont flesh strong saying tahor cant leather make challenge hes inside already animal theres time good rov big connected rashi tamer enough opinion pieces talking touching amar break exactly half look plaster rabbi therefore theyre anymore back carrying doesnt fachim five fourth side tameh become cutting fruit kid maapodit meaning need peel question small together touched around fabric fine house knife size smaller tell third though whole bigger broken call came case chachamim chalim comes either ela first lakish least might nothing seven sheep stand status stop sure tear torn totally touch wants yohanan according batil chassizite chaya conversation easily else end eyes form hair holding important join limit making man means never outside pletato rav shomer started statement stuck take talk tearing tefach took version yad akiva alav amal amen area arguing bin called care chashuv chatzai cloth combine correct day didnt effort every everyone ezatim finish finished fix fixed flayed give goes hanan hayu horizontal impossible ive ketarta kezayit laces lashon left long lose maaporet makes matter middle minute mishnah nachman nice nogeah page place pot problem put rebidot reh shachish shalosh shanu shes shloshah shnei should show sides sit skinning sounds spot tachim thank told tumah usable venogeah vertical whatever whats witness wont zorbanokinus afilu agree akheer amai amaravuna amet another apparently argument ashkeche ashri assumption avin bake balak barayta batel batle beaten became begin beginning ben bitten bug bugs byosh carpet chachami challenging chatsa chatzizayit chozer clearly come coming cooked course cracked cracks creation depends different eat edges eno everybody example examples fill flying food front full garment gav gets guess guys halves hand hashanah hashim heated hesitant hipogazite hukinus huna kedah keep kizay leftover leftovers lein lesson lines listen loses loshan made majority mat men metame must nabi neck nihote obviously olive opposite order original places playing point previous probably reach read ready reason reisha resh shakish shalit shano shim shirav shiur simultaneously skewer split stay taha taking tamah tamim tashima tenth tepach terefa tfachim thin today tomorrow top touches tshalim ula unusable vechoseh verse vertically whether work worthless wouldnt yimiyad yishmael yod zav אבל 19th 1st 4th 60th abayev abedim able acher achorav across adonai adult afal agrees ahl ahurav akifa alba aleph alma alright alvad always aman amarava amat amaz ametazim ami amin amr amran amrelah answer answered anu anyway apletato applies argue asah ashina ashkechela asking asmon assuming ateanu atzamot ava away baakideh background bad bakadeh bakiva banul bar baray baruch basah basara battelle bazaite bbifnim bchayah beautiful beberudad becomes becoming beforehand behind beshmachet beside betty beudah bimagaah bimasah binyu biohanan bishm bishmael bishmaels bite bitumat biyo biyohanan blessed bnabi bone bones broke brown btameh btziv bua build butchers bye byosef carry caught cefach cemented chachamin chachanim change changed chashiv chashove chatsai chatzizayat chazak chibur chif children chizah chokal chulin chunk chutema combined compare complete connecting consider considered continue contradiction cost crocker current cuts daamal daav dalad daled dealing definition dekezai delohave depending deshuv detach detached devene deverai difference difficult dilmah disagree disagreeing disregard distinction divided divreha diyati done drop earth easy edar edge eight eikarubah eilishnayim elad elul emah emma eshlakishs eti etzbaol events explain face fachin factor fall falling falls feel filleted fit fixing flour flush following forget gadol gave gbarachah gilmah gistera gives gmara god gods grades guy haapodit hachalim hagadot hai hakhanami halfway hanam hanans handkerchief happened happening harbi hard hashem hashoub hashov hata hatne hatza hayah hayotze hear heat hefakizayet hefkezites hell hide himself hoculus hold hor horn hot hozeh hps ibn ihu illogical inches information insides intent interrupt inyan issue itll itself izmiel joseph kashiach kashyar kati kav kazai kazaibasar kazaiit kazayi kebab kenafia keo kesh kezai kezaits kezayat kezayin khamenei khashiv khatsa khibur kiatar kibbol kids kishnei kivan kizai kol kolko kosher kulman lachar land large law laws lbishmael leader lean leasepa lefanav lehish lemay lemme leorko les lesser leulam line lkoli lobatel loshu lost lots lotta love lula maam maan maapodits maapotant maatenu machamisha machoket maga mahlogev mambri marapapa masa masah masayid masechet massa match may meantime meat mechemishat mechuteuat meets meh mekiel melachto melakhto melotu merudad meshitigman met metahe metamiin metamu mezaza mialba miatahor miderabbanan midras mimeonu mimir min minimum minutes mishim mishum mistama mitamev mitzlakh modem morning mount mouse mouth nahman narrow nasi nebela nebuchadnezzar neish nevelah new nicer nichutayama nine nogah odosa ohel ohil oil okinus omed omer omishumderav omrim opposed originally osh overnight ozav pachot papa part peace peeled person plastered pletatou power prevent properly protect protective protector puma quite quote quoting rag rahman rava ravuna raw reattach rebbe rebib rebidosa receive receives rehbimah rekev rela relevant remember removes requires reshaq ribid ritzuot rob roughly rova rovah rubo sabin safe sailors sakin samot saved saw screen sealed second seems seen seifa sent sepah september sew shabhi shafqa shalatim shankali shard shatambo sheet sheir shem sheon shi shil shilayim shinigmar shish shiyer shmael shoelace shots showed shreds siahu sifa sifter sitting situation six snap soft sometimes somewhere son sorry spell standing stars start stopped stove strand straps strength strips stronger sudar supporting supports supposed swear switch tahon talit talked tamay tamem tamif tamih tamir tamuyeh tank tanor tanur taur tawar teaches teaching teachings team tefeme tehillatot tekilatot telav television telling tells tent teppach tether tfakhi thanks themselves theyll thick thinking thomas throw throwing thrown tifla times tiny tis torah transferred transmits travelers tried true trying tuma tumat turn type tzachim tzalkeh tziv uli umihu understand unigmera unimportant use used valuable vchol veafil veafilu vehesikoh vekaama velo verova versus virupo vitamin vsandalim wealth wed weve wheres whos width wisdom wise wonderful worth wounds wrong yachana yacht yafheh yalla yan yehovah yehuda yesh yeshalav yohokil yossi youll youve zatim zayet אור אמורים בגדול בציר דברים דשירה ודלד חשיב מארבע מצטרף",
  "words": 6567,
  "language": "en",

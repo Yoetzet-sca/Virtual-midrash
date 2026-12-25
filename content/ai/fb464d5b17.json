@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:4cfc66e8-c9c6-43b3-b9eb-334e09e912be",
+ "title": "Perkei Avot Special w Ms. Talia Harcsztark",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction and Learning Pirkei Avot",
+   "about": "minhag of learning Pirkei Avot between Pesah and Shabuot"
+  },
+  {
+   "at": 60,
+   "title": "Sheli Sheli and Midat Sedom",
+   "about": "boundaries, individualism, and the trait of Sedom"
+  },
+  {
+   "at": 219,
+   "title": "Sheli Shelkha and the Am Ha'ares",
+   "about": "utopian ideals, lack of practical strategy, and Bartenura on tikkun olam"
+  },
+  {
+   "at": 347,
+   "title": "The Hasid and the Rasha",
+   "about": "giving without expectations, respecting boundaries, and selflessness"
+  },
+  {
+   "at": 579,
+   "title": "Lifnim Mishurat Hadin and Megilat Rut",
+   "about": "spirit of the law, Matan Torah, and reading Rut on Shabuot"
+  },
+  {
+   "at": 757,
+   "title": "Individuality within the Collective",
+   "about": "self-advocacy, social circles, self-reflection, and meditation"
+  }
+ ],
+ "unsupported": [
+  "outlining",
+  "traits",
+  "tension",
+  "communal",
+  "attitudes",
+  "participants",
+  "definition",
+  "connecting",
+  "lifnim"
+ ],
+ "claims": [],
+ "summary": "Ms. Talia Harcsztark analyzes a Mishna from Pirkei Avot outlining four character traits regarding personal boundaries and property. The discussion explores the tension between extreme individualism and communal utopian ideals, comparing attitudes such as Midat Sedom and the am ha'ares. The participants also reflect on the definition of a hasid, connecting the ideal of acting beyond the letter of the law to Megilat Rut.",
+ "subjects": [
+  "Pirkei Avot",
+  "Midat Sedom",
+  "Benoni",
+  "Am Ha'ares",
+  "Hasid and Rasha",
+  "Commentary of the Bartenura",
+  "Lifnim mishurat hadin",
+  "Megilat Rut",
+  "Matan Torah",
+  "Individualism and community"
+ ],
+ "questions": [
+  "What are the four character traits concerning personal property described in Pirkei Avot?",
+  "Why does the Mishna suggest that saying 'what is mine is mine and what is yours is yours' could be the trait of Sedom?",
+  "Why is someone who says 'what is mine is yours and what is yours is mine' considered an am ha'ares?",
+  "How does the Bartenura interpret the behavior and mindset of a hasid?",
+  "In what way does Megilat Rut illustrate the concept of acting lifnim mishurat hadin?"
+ ],
+ "quality": "good",
+ "terms": "mine whats dont part thats life feel sheli yourself give interesting law person theyre youre boundaries collective individual individuality listening live living people someone time back beyond bigger character chassid doesnt everybody guess hashem jewish meditation shavuot torah vshelcha whole within amharad another deen group guys harkstark helpful isnt last learn linda line look mishrat ourselves property read saying sdom sense shabbat shalom take thank theres agree applicable applying average avot balance bar basic benoni best book chasid class curious day definitely easy economic effective else especially even everyone everyones extreme find first fit focus four giving good great haaretz hadin hand harmony healthy house level looking makes matan mishnah moral never next nice obviously olam pesach pirkei podcast practice relevant represented return shelcha sidon social sounds spirit stand step system taking tanura tea trying types understand utopian value week work yisrael able acting activity adding advancements advocate already always america americans among anisraele anti anyones apply articulating aspects background bad bartonura become behalf big bnai called cant care carrying case catch ceiling celebrating characteristic characteristics chokhmah chose circles cog cohen comes coming communicate communism contemplation context contributing conversation cool corrupt created daily described didnt difference different dimitris dive end engage engaging ethos evident expect expected extent family feels fitting floor forgotten found friend fulfill fun glance goodness halakha haomer harder hasid heard heart hello high hmm hope host ideal ideals ignorance ignorant important inclined individualism interact interest interested inward ive jump kippur labels language laws leads learned learning least legally letter libertarian lines lived lose love machine machloket mainstream maintaining make masses means meditating megilat mentions messages midat minhag misconception mishnahs mishra mitaken model morally mrim myself nats need needs new nikolai nothing obligation orawiyam others otherwise outward padasah particular pay peace period personal phone pious pirouj political practically pretty previous quality question raising rasha rav reading reality reflect reflection reintroduce relation relationships religion remember respecting responsible sake scale school section seems seen self selfish set shalach share sharing shelach shemayim shes should simplifying slippery slope socially society somebody somewhere space special specific stance start strategically strong style talia talked talks taxes teacher technology tell terrible thanks themselves thinking tikkun today todays told totally towards travel true understanding understands uneducated values version veyesho wanting ways welcome whos wicked without wonder wondering words wow years yom zomida zomidat",
+ "words": 1924,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

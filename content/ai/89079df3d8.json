@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:73d6885c-8708-4cc3-9a61-f7df84b45b29",
+ "title": "Ḥullin 100 - Can a Second Prohibition Apply On Top of a Prior Prohibition?",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Nullification of Nevela and Gid HaNashe",
+   "about": "rules of bitul, items sold by piece, biryah, and meat to honor a guest"
+  },
+  {
+   "at": 372,
+   "title": "Rav's Ruling on Meat Becoming Nevela",
+   "about": "giving taste in a stew, hatikha na'asit nevela, min b'mino, and Abaye's analysis"
+  },
+  {
+   "at": 915,
+   "title": "Gid HaNashe in Non-Kosher Animals",
+   "about": "Mishna on kosher versus non-kosher species, Yaakov Abinu, and Sinai"
+  },
+  {
+   "at": 1104,
+   "title": "Applying a Prohibition Upon a Prohibition",
+   "about": "en isur hal al isur, nevela of a non-kosher bird, and taste in sinews"
+  },
+  {
+   "at": 1414,
+   "title": "Simultaneous Prohibitions in a Fetus",
+   "about": "exceptions to en isur hal al isur, development of sinews, and Nazir"
+  },
+  {
+   "at": 1760,
+   "title": "A Broader Prohibition Applying to a Prior Prohibition",
+   "about": "laws applying to non-Jews and the scope of Gid HaNashe"
+  }
+ ],
+ "unsupported": [
+  "transfers",
+  "disagreement",
+  "concerning",
+  "investigates",
+  "broader"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines Hullin daf 100, beginning with why a piece of nevela or the sciatic nerve is not nullified in a mixture and how forbidden flavor transfers through a stew. He discusses the disagreement between the Hakhamim and Rabbi Yehuda concerning whether the prohibition of Gid HaNashe applies to non-kosher animals. The class then investigates whether a second prohibition can take effect upon an existing prohibition, analyzing simultaneous prohibitions and prohibitions that apply to more people.",
+ "subjects": [
+  "Masekhet Hullin",
+  "Nullification of an honorable piece of meat",
+  "Biryah and Gid HaNashe",
+  "Rav on hatikha na'asit nevela",
+  "Min b'mino and min b'she'eno mino",
+  "Gid HaNashe in non-kosher animals",
+  "En isur hal al isur",
+  "Sinai versus the narrative of Yaakov Abinu"
+ ],
+ "questions": [
+  "Why is a piece of meat suitable to honor a guest not nullified when mixed with kosher meat?",
+  "According to Rav, what happens when a piece of kosher meat receives taste from nevela in a pot?",
+  "Why does Rabbi Yehuda maintain that Gid HaNashe applies to non-kosher animals?",
+  "How can a second prohibition take effect if an object is already forbidden under another prohibition?"
+ ],
+ "quality": "good",
+ "terms": "kosher non prohibition meat taste piece apply thats animal prohibited therefore fetus nevela second nasheh nevelah theres batel gid applies becomes animals species even first permitted sinews case eat eating time answer pieces gida itself rest sometimes body come isur item rav doesnt gidah hanasheh mishnah violate according already bird broth falls min minah need original prohibitions since stew tameh whole beudah count guest however law opinion people point should side significant sinai thinks weight add dont food har pre sold theyre yet else existing following gets give gives hanashe honor jews kezait mixed rule simultaneously steak together yaakov another become cannot considered counted dead effect enough flavor gideh goes inside later learn makes meaning mother remove shechita spices status story talking touches true tumah vegetables whatever youll angel anyway asher buy chaticha contribute developing eats edible either entity exceptions general generally gidhan hes hundred make means milk nazir nebelah nullified nullify problem rabbi reason rebim rebishimon rebiyuda regarding sense someone taam though throat top touched wider words work youre although amora anyone ashe ask asked asks back bal bchaticha biudah bmino bnai bnayta bought budah certainly chal clothing compared consider cover development develops eir eventually fine follow gideon giving good haisur halacha hameh happens hot huda identify imparts includes intrinsic items jew kezayit lashes lebi level line liquid loudspeaker machloket majority might mino minu must nashe nerve nesheh nevertheless nice noach nullification part pasuk peace place pot public rather reasons rebihut secondary serve shave shel significance six small start started stuff take teach temeah throughout torah towards tukhal uda understand upon volume whether without yaaqob yudah abaya abbas abinu achatichah ached acher additional adds adonai afilu alav ale allow alma always amareh amen announce anymore anytime appear applied arash asheh atzmanaasit aval avinu backing baltochal baltokhar barov baruch bases batele batiel batil became beef behemad behemah bekhol bereshit betemea beuda bgidim bidiyah big bigger bihuda bin biriyah bneh born braita breshit buddha byohanan called cant cases category cause causes children chooses chopped chronologically chunk chunks comes commanded complete continue contrast cooked course covers created cut daf daik davad dekataneh depend deposits develop dies difference different disagreed discussing disperses distinct distinguished divides dog dogs dry emala entire euda ever exclude exempt existed existence explain explained explains explanation fact fat fell fighting fights fish flesh forbidden form formed forms fought gave gemadah gemara gide gidim given gone ground group growing hachatichot haisinai hal hamet hanemi haokhil haticha heleb heres high himself holin honorable hoof human imo impart important include injured inspired interesting jachitah joined kadim kevan kill kimi kof kol kud kulan kvan lahem last learned leaves lecture legabet leolam less letomaba liable limb limbs limited lkol long look looking loud mairi masechet massechet matan matter mechayev megalech mention mentioned mentions mina minoten mipene mishun mixture naameh nameh natan naudav nebela nesar next noted number offer official oki omer ones onto onward opposed order parts patel physical physically pinyat poter pound pregnant price principle prior prohibit prove puts question quote rabbeha ratio rebiy rebiyudah received regular remain remains removed removes requires retrospective ruling sabah safra sages salicha sciatic seems seleket sell serving sets shared shechitah sheenah sheenomino shehen sheisuro sheken shenatan shenatantam shenobin shetayim shimon show shum similar smaller sons soon spread spreads stages statement still suitable sure swallows tameam tanakama tastes taught teaching tehorah temea temeamu temeh teret thigh told totally touching twice type ubad umebatelah uminah underdeveloped unless utrepha vadayin vamen vchen ved vedavar veosedet vesabha veshen veshenah vhalomeh vhatanya vidiyahi vkash voice wants weighed went whats whenever whereas whose wont wouldnt written yakinatantam yalan yehuda yerech yesh yohanan youd young zero",
+ "words": 4776,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:c6281b0a-ab5c-4496-ac11-d030eddc0b64",
+ "title": "Ḥullin 99 - Sinews Have No Taste",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ratio of One in a Hundred",
+   "about": "Rav Dimi, Abaye, Masekhet Orlah, min bemino"
+  },
+  {
+   "at": 407,
+   "title": "Starter Dough and Fish Brine",
+   "about": "seor, strong taste, brine of non-kosher fish, ratio of two hundred"
+  },
+  {
+   "at": 832,
+   "title": "Gid HaNasheh Cooked in a Thigh",
+   "about": "measuring with turnips, Avuna, whether sinews have taste"
+  },
+  {
+   "at": 952,
+   "title": "Rabbi Hanina at the Gate",
+   "about": "Rabbi Hanina, Rabbi Yehuda, Rabbi Ami, Rabbi Yitzhak ben Halov"
+  },
+  {
+   "at": 1132,
+   "title": "Gid HaNasheh Mixed with Sinews",
+   "about": "batel berob, whole entity, beriah"
+  }
+ ],
+ "unsupported": [
+  "gemara",
+  "tannaim",
+  "amoraim"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary analyzes a discussion in Gemara Hullin about ratios for mixtures such as one in sixty, one in a hundred, and one in two hundred. He examines whether a gid hanasheh cooked inside a thigh imparts taste to the meat according to different Tannaim and Amoraim. He also explains why a gid hanasheh mixed with other sinews is not batel berob.",
+ "subjects": [
+  "Masekhet Hullin",
+  "Min bemino and min bisheno mino",
+  "Masekhet Orlah",
+  "Brine of non-kosher fish",
+  "Gid HaNasheh cooked in a thigh",
+  "Rabbi Yishmael ben Rabbi Yohanan ben Beroka",
+  "Rabbi Hanina",
+  "Rabbi Ami and Rabbi Yitzhak ben Halov",
+  "Beriah and batel berob"
+ ],
+ "questions": [
+  "Does gid hanasheh impart taste when cooked inside the thigh of an animal?",
+  "Why does starter dough or fish brine demand a larger ratio to become batel than other foods?",
+  "What did Rabbi Hanina tell the man who brought him a thigh cooked with the gid hanasheh?",
+  "Why is an unidentified gid hanasheh mixed with kosher sinews not batel berob?"
+ ],
+ "quality": "good",
+ "terms": "taste theres prohibited thats permitted rabbi ratio doesnt mishnah even case matter min resha thigh kosher meat whether therefore ask make nasheh nullified sufficient tirumah answer cant enough food give non sefa ben different dont fish hanasheh tell batel gidah hametz lentils mixture question big brine didnt dough gid hanina measure rav significant still talking turnip whole beans cases chitin compared cooked difference dimi eat entity gives kohen meaning need nullify opinion part read rest seor sitting specifically stringent taam type abayya achad bimino bmeave come example flavor follow gideen however hundred lahalot leavening machmir makes means mino number outside put rebi should sinews starter strong stuff take terumah theyre three times tiruma understand whos yehuda yitzhak abaye agent amar ame amount answers asked assuming asur avuna back bahem behem bemino berov bitul bmeaa certain challenge comes dogs either fine first follows gate gida guy halov heads hot house inside isnt itself lachmir lakelu lenient listen lots made majority masechet mea mekel noten order person prohibitions reason rule saying shel since son tanah though time told ummino vsheno wouldnt yesh youll youre abayehs able actual add adds adonai against ahmed alam alright although always amai amarleh amaru amen amounts animal another anybody anyway apply author barav barokah baruch bateh bayez becomes begidin believe bemea bemeah beno benoten benotentam beraita berashe berok berokah bigger bilya bisheno biyohanon bmea bmeavechad bmina bminah bothering bottom bring bsheenomino bshenomino budah building bunch came cause chametz chidush comment consider continue continues controversy cut daf dag dameya deal dechimusokasheh decide depends describing dimia dirmashani dry effect enomino entire esha explaining fact falls flour following foods forever gave general giddah giving goes good grisin hamechames hamet haomer happened hard hardship havesefa heard heres hes high himself idea identity impart ingredients insignificant insufficient interesting intrinsically ishtik isurin item kdeh kebasar kedeh kehai kesad kol labatil law lchametz lchamez leabaye least lefatot leha lehachmir leisat lema levi line lines log look major material matitim matters meals meant measurements mentioned might minority minute misheard mixed mixes must nesepah nevelah never next nitpashel notes often opening orla peoples piece pieces point posek poskim possibility potent precedent previous problem proof prove reading rebih referring reminded repeated revisit ruin saw seah second section seems sefah sense seod seven sheba sheen shemaata shemuel shenafa shmael shnitpashiluim shyesh simple sirot sixty skeptical skip small smaller someone standard story substance suhur support sure sweat tabel talks tame tanyar teaches teaching ten thinks titnan today together torah totally trouble true turnips uda umino unless useful vamin vchad vchi vchol vekaamar verdict vesefah veyesh vhamid vkatani vsefa vsheenomino vshishim wait walked wanted went whatever whats wheat whoevers willing wont words wrong yet yetiv yishmael yitzchak yocham yohanan מחmir",
+ "words": 3119,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

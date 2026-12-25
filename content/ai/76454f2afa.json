@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:ea5139f4-1dda-4639-853c-55be4f3a5d94",
+ "title": "Eikev: Rabbi Ricky Hidary on Shema",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Why Recite These Two Paragraphs",
+   "about": "Mezuzah, tefillin, and the phrase these words"
+  },
+  {
+   "at": 202,
+   "title": "The Ten Commandments and the Takana",
+   "about": "Aseret HaDibrot, Dead Sea Scrolls, Christians, and the rabbinic takana"
+  },
+  {
+   "at": 402,
+   "title": "Bookends in Sefer Debarim",
+   "about": "Elaborating on the first two commandments from chapter 6 to chapter 11"
+  },
+  {
+   "at": 510,
+   "title": "Differences in Language",
+   "about": "Singular to plural, ule'obdo, and conditional reward and punishment"
+  },
+  {
+   "at": 666,
+   "title": "Active Words and Tefillin Placement",
+   "about": "Hayu versus vesamtem and the location of the tefillin pasuk"
+  },
+  {
+   "at": 807,
+   "title": "Leshannen and Limmadtem",
+   "about": "Training children so they speak the words, carbon copy analogy"
+  },
+  {
+   "at": 1090,
+   "title": "Personal and National Responsibility",
+   "about": "Individual action, national reward and punishment, and community in the land"
+  }
+ ],
+ "unsupported": [
+  "mezuzot",
+  "recitation",
+  "linguistic",
+  "commitment",
+  "language",
+  "limmadtem"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ricky Hidary examines the first and second paragraphs of Shema found in Sefer Debarim. He discusses why these sections are placed in tefillin and mezuzot, their connection to the Ten Commandments, and the rabbinic takana regarding their recitation. He also analyzes linguistic differences between the two paragraphs, highlighting individual commitment, national responsibility, and the proper way to teach children.",
+ "subjects": [
+  "Parashat Ekeb",
+  "Shema and Vehaya Im Shamoa",
+  "Aseret HaDibrot",
+  "Tefillin and Mezuzah",
+  "Takana regarding the Ten Commandments",
+  "613 Misvot",
+  "Sefer Debarim",
+  "Personal and national responsibility",
+  "Leshannen and Limmadtem"
+ ],
+ "questions": [
+  "Why are the specific paragraphs of Shema chosen for tefillin and the mezuzah?",
+  "Why did the rabbis establish a takana to stop reciting the Ten Commandments daily?",
+  "How do the first and second paragraphs of Shema serve as bookends for chapters 6 through 11 in Sefer Debarim?",
+  "What is the difference between the commands of Leshannen and Limmadtem when teaching children?",
+  "How does the second paragraph of Shema emphasize national responsibility alongside personal responsibility?"
+ ],
+ "quality": "good",
+ "terms": "paragraph first commandments thats ten youre words second dont hashem paragraphs every should theres children important mezuzah time word good pasuk shema back chapter day fact heart repeat responsibility teach write sure look means nation personal rest torah come community copy emphasize fulfill linda make national people put rabbi saying shabbat speak thank theyre vavta adds carbon else emphasis everybody goes lighter mind moshe place rabbis reciting ronnie speech thinking verb week writing add alone along amazing arabic arm beautiful berit call came country devarim different doorpost elaborating end entire exactly generation hit home hope however idea instead instill last learn listening lives making master mitzvot next number paper parasha places plural punishment question read recite reward road sefer sometimes specifically strong take tefillin tifilin today together vayim whole able addressing almost animal authoritative away beginning begins bind cant changed chapters coming commandment comparing copies devar elaborates elokeinu enough eved everyone expands four give grow happen hard hearts honored interesting itself keep keeping kids lamed land law lessons light line listeners long love loyal message mistakenly moshes moved nations near need nobody notice others parashat pass passive personally physically podcast point reading ready reason recited remember repetition responsible sense shalom shamoah share singular sleep speaking spoke statements supposed teaching tem therefore third thought throughout times took train unto upon used visam wake weeks welcome whats whip wont yisrael youll yourself acerete achmajin actions active adding agaon ago alright although america among ancient anechem angry animals another appear applicable applications appreciate arms asayat aser aset ask asking atmosphere avowal ayyuvah bad bav bchol behalf behayah ben bereshit beruchim besides bet binding bnai bookend bookends born brains bring bringing building built bum called cannot care categories centime central certainly chazakim child choose chosen christianity christians clause clearly closing cohen comes commanding committed common concentrate conditional connecting connection consequences continue continues correlate course creating dad daily days dead decided deliberately descent despite devarimaeleh dibar differences diligent divirah doesnt done doorposts dvarim echad effective effort egypt ekev emotional emphasized emphasizing encouragement energetically ensure equivalent especially even ever everywhere example explains explanation extra eyes family fantastic faraway faster father fiber find focus focused foreign form found foundation foundational foundations front fulfilling fundamental gets gods grandchildren grandparents great group hadibrat hadibrot hamikdash hatzibarach head hear hearing hello hittery hone host hotel hours house immediately impact include individual inspiring instilling instruction intensified intentionality israel job kebel key kick knows layer learned learning leot letter levavecha level life live living llamed lmed looks lshanen lshanin lshenen machine machines made makes masaj members mentioned meodecha middle might minds misvat motivation moves multiple myself narrative necessary needed neighbors nevertheless new nice nothing old olden opening opinions order otam ourselves parallel parents part particular parts pasukah pasutah perek pesukim phrase phrases picking pisukim placed plaque plus points prayer praying principle privilege properly prosperous pursuit puts putting quotes rain ramifications rather realize reference referencing referential referring relationship religion remain remembrance repeated repeating repeats replaced ricky rise robin samaritans samtem scrolls sea section seeps self servant serve shammah shape shift short shown shows simpler simplest since single sitting son soul speaker specific state stay still stop strengthen subservient successful sufficient sufficiently taba tables takana takes taking talking tell tendency text theme theoretically thoughts three thy tie tiflil top torahs tough trained trip true truly truth turns tzotafot ukshatam ukshateem ultimately understand understanding varim vayem vayyudah ves virot vision vizamtem votes vtifilin wasnt watered ways weird whos wonderful worship writes xander year years yitchem youd yourselves youve",
+ "words": 3465,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

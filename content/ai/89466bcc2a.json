@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:b0727f4c-c477-4de2-a92e-da7b4975a51f",
+ "title": "Unpacking Midrash Aharei Mot Kedoshim Episode 1 - Is Life Prepared?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Returning to the Deaths of Nadav and Abihu",
+   "about": "Parashat Aharei Mot Shemini Mishkan inauguration Nadav Abihu"
+  },
+  {
+   "at": 98,
+   "title": "The Question of the Midrash",
+   "about": "Midrash opening pasuk Hashem Moshe Aharon"
+  },
+  {
+   "at": 206,
+   "title": "Hashem's Warning to Aharon",
+   "about": "Aharon Mishkan holy vestments shemen hamishha right time"
+  },
+  {
+   "at": 255,
+   "title": "Being Prepared vs Life Being Ready",
+   "about": "preparation right time entering the Mishkan life lessons"
+  }
+ ],
+ "unsupported": [
+  "requires",
+  "feels",
+  "draws",
+  "person"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a question in the Midrash on the opening of Parashat Aharei Mot regarding the deaths of Nadav and Abihu. He explains that Hashem warned Aharon that entering the Mishkan requires the right time and fashion, even if he feels fully prepared. From this warning, he draws a lesson that being prepared does not mean life is ready for a person to jump in.",
+ "subjects": [
+  "Parashat Aharei Mot",
+  "Deaths of Nadav and Abihu",
+  "Midrash on Parashat Aharei Mot",
+  "Aharon in the Mishkan",
+  "Inauguration of the Mishkan",
+  "Shemen HaMishha",
+  "Yom HaKippurim"
+ ],
+ "questions": [
+  "Why does the Torah mention the deaths of Nadav and Abihu at the start of Parashat Aharei Mot?",
+  "What problem does the Midrash find with the opening lines of Parashat Aharei Mot?",
+  "What warning was Moshe told to give Aharon about entering the Mishkan?",
+  "What lesson does the Midrash offer about being prepared versus waiting for the right time?"
+ ],
+ "quality": "good",
+ "terms": "pasuk ready moshe youre hashem midrash aharon doesnt time deaths next begin day holy life mishkan nadav opening prepared saying sons acharemot conversation first need parashat reference tell theres wearing aaron abihu appropriate asks avihu brought come fashion foreign happen haron hes hope inauguration killed laws lesson new open otherwise parashiyot perspective place sometimes spoke telling warning week wonderful adonai ago ahead albeit already anointed anointing another arayot asking biat blifnea bore break brother came close clothing concept continuation death details died difficult dipped discuss discussed double ela else entered entering episode essentially etzora even everyone fact fall finished fire general gives hacharemot hakippurim hamikdash hamishcha happened happens heres highlighting ill imply important initiative interesting introduce isolated isolation iyad jump jumping kedoshim keeping korban last learned lehasir may mentally mention message mikdash mind moment moshes moving must nonetheless objectively oil olam opened opens panashat parasha parashiot pasuch pasukh pieces point potential process question reads referencing result return returning reveal saw second seem seems sensitive seventh shavua shem shemini should start sure tazriyam tells thats therefore though throughout today took torah tov understand unpacking venture vestments veyamutu vkorvatam warned weeks yom yourself",
+ "words": 806,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

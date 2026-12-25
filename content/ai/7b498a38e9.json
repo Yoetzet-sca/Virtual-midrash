@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:ee53a110-3a8c-476b-b6b3-769852aeb1bc",
+ "title": "Beshalach: Ronnie Hidary on Brit Ben Habetarim and the Splitting of the Sea",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Meaning of the Splitting of the Sea",
+   "about": "group discussion on the main event of the parasha"
+  },
+  {
+   "at": 95,
+   "title": "Berit Ben Habetarim and the Ancient Treaty",
+   "about": "Abraham cutting animals and passing between them"
+  },
+  {
+   "at": 241,
+   "title": "Connections in Psalm 136",
+   "about": "examining the words gozer yam suf ligezarim"
+  },
+  {
+   "at": 342,
+   "title": "Fulfillment and Renewal of the Covenant",
+   "about": "becoming a nation and stepping toward the future"
+  },
+  {
+   "at": 389,
+   "title": "Remembering the Covenant Today",
+   "about": "mentioning Yam Suf in daily Tefillah and Shabbat Kiddush"
+  }
+ ],
+ "unsupported": [
+  "shared",
+  "vocabulary",
+  "found",
+  "serves",
+  "remembering"
+ ],
+ "claims": [],
+ "summary": "Ronnie Hidary and his co-hosts discuss the splitting of the sea in Parashat B'Shalach and how it connects to Berit Ben Habetarim. The group explores how passing between the waters fulfills the promise made to Abraham, noting the shared vocabulary found in Psalm 136. They also examine how this event serves as a covenant renewal that continues to be recalled in Tefillah and Shabbat Kiddush.",
+ "subjects": [
+  "Parashat B'Shalach",
+  "Splitting of Yam Suf",
+  "Berit Ben Habetarim",
+  "Abraham and the covenant",
+  "Psalm 136",
+  "Exodus from Egypt",
+  "Covenant renewal",
+  "Kiddush and Tefillah"
+ ],
+ "questions": [
+  "What connection exists between Berit Ben Habetarim and the splitting of Yam Suf?",
+  "How does the phrasing in Psalm 136 connect the sea to Abraham's covenant?",
+  "In what way was passing through Yam Suf a renewal of the covenant for the nation?",
+  "How do the exodus and Yam Suf connect to our prayers and Shabbat Kiddush today?"
+ ],
+ "quality": "good",
+ "terms": "thats god nation ben sea splitting abraham egypt first past cut entering israel linda parashat psalm saying shabbat time week yamsuf back contract everyone fulfillment hashem identity language parasha point ronnie shalom talking theyre thoughts throughout times today whole youre abetarim beautiful berit brit clearly comes coming connection controls covenant culmination deal east even event exactly experience feel guys halves judaism kriyat listened look made main meant national new part people podcast powerful pretty promise relate renewing robin side slavery split suf takes thank trying water welcome yom ago agree amazing ancient animals anywhere apart applies arent become beda benam benay beret beyond big birits bittorium bnai bnei bringing british brought bshalach building came carrie catch center chastoha circle class classroom cohen commitment complete connected constantly context continuous contracts contrast cool cross cuts deeper definitely discussion dont draw dweck eats elements else engagement entire episode esh eternal events every everybody evident flows forefather form foundation freedom fruit fulfilling full future gezarim gozer grandpa group habetharim habit habitarim half happening harim havetarim havitrim hello history hmm hold hosts huge illustrate initial initially instead interesting jews jobs joey journey kariya kept key kiddush kiriat kiwala lam lapid last leaving ligzarim liked liqzarim local love make manifestation meanings means middle miracle mystical nationhood naturally nature near never next ngozer nothing original oven panabitanium parashah pass passing perasha pesach portrayed present promised proof prophetic psalmist rabbi ram reaffirming recalling reeds reetabitarium renewal resonate resonates run seems seen shows sided sides similar skin slaves smoking starow start starts state stay steadfast stealing still sue switching table talk talked talks tefillah terms thanks theres thinking though thought three tied together told torah towards tradition treaty tuned tuning turning using veevir vered vidites vshalach walk weeks went whats wondering world yamasoo year years yisrael yitro",
+ "words": 1258,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

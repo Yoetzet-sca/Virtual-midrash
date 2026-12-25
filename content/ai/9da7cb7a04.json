@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:61768519-de4f-4980-b1c9-579647d52944",
+ "title": "Ḥullin 97 - Udderly Delicious",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Roasting Fat Versus Gid HaNasheh",
+   "about": "helev roasting spreading gid hanasheh Bet Maon"
+  },
+  {
+   "at": 177,
+   "title": "Tasting by a Non-Jewish Cook",
+   "about": "kilchit fish non-Jewish cook kefela"
+  },
+  {
+   "at": 306,
+   "title": "Meat, Milk, and Teruma in a Pot",
+   "about": "pot meat milk teruma Kohen"
+  },
+  {
+   "at": 496,
+   "title": "Guidelines for Tasting and 1 in 60",
+   "about": "min b'mino 1 in 60 non-Jewish chef"
+  },
+  {
+   "at": 632,
+   "title": "Salting Meat in the Home of the Exilarch",
+   "about": "salting Shemuel pickling gid hanasheh"
+  },
+  {
+   "at": 793,
+   "title": "Measuring Permitted Food and the Pot",
+   "about": "broth pot volume absorption measurement"
+  },
+  {
+   "at": 913,
+   "title": "Estimating Taste Like Onion and Leek",
+   "about": "onion leek spices pungency"
+  },
+  {
+   "at": 1047,
+   "title": "Udder Falling into a Pot",
+   "about": "kechal udder milk nevelah 1 in 60"
+  }
+ ],
+ "unsupported": [
+  "mixture",
+  "required",
+  "instead",
+  "using"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains discussions in Hullin 97 regarding whether the taste of forbidden food spreads when roasted, boiled, or salted. He examines when a Kohen or a non-Jewish cook may taste a mixture, and when a measurement of 1 in 60 is required instead. He also looks at how to estimate taste using onions and leeks, and how an udder is treated when cooked with meat.",
+ "subjects": [
+  "Gid Hanasheh and Helev",
+  "Bet Ma'on",
+  "Tasting by a Non-Jewish Cook",
+  "Meat and Milk in a Pot",
+  "Teruma and Hullin",
+  "Estimating 1 in 60",
+  "Salting and Pickling",
+  "Taste of Onions and Leeks",
+  "Kechal (Udder)"
+ ],
+ "questions": [
+  "When can a non-Jewish cook be trusted to taste a mixture?",
+  "Why does roasted helev spread while gid hanasheh does not?",
+  "When do we measure 1 in 60 instead of tasting food?",
+  "How is an udder measured when it falls into a pot of meat?"
+ ],
+ "quality": "good",
+ "terms": "taste pot meat permitted prohibited milk thats non case theres udder food cook volume jew therefore even itself different gid give kosher rest thigh measure spread eat entire fat jewish kohen should times amount another cooked dont take whatever whole assume boiling cant count gets inside onion rav utter absorb answer around falls forbidden goat however include make min roasting salting second son throughout tiduma tirumah towards animal asked cholin comes egg estimate fish item kidney means need nevelah ravina roasted since still strong tidumah barbecued becomes boiled came cause chileb chulin fell following gave gives goes good haylev heres layer leek mixed nasheh peel pickling pieces put ravasheh reason regarding saw sometimes sounds stuff tell thin though trust yohanan youre abhu abi absorbed amad amar animals asher ask baravada basal bshenomino buds called cases chan cooking counts cover didnt figure find first full gidana gideh giving hanashe hes hey hot innkeeper kefela kilchit kohanim law less lots maon measurement membrane mishnah nachman ochanan part piece principle problem question rabbi rabbis ratio ravuna roast roteach salted sheh spice surely taam talked talking tastes test time use used walls young abaya absorption acha add adonai against allowed ameh amen anasheh answered asheh assuming assumption avad avah avisaak away barav barbecuing baruch basar based bat batel bchanina become begida begin benotent benotentam beresh bet bibi bidiabad bigger bird bish bisurin bite bitzlach bmina bmino bnayta braita broth bshishim cannot caused certain challenge chamim check chef chelib chulim cleaned come compared contains cooks counted daf davina deen dehetera deim deisura deolam deposits difficult dish doesnt draw ear earthenware either else end est estimated example except exilarch fall far fine flavor foods gedi gida gidah gidhan gravy guests guidelines haam half hametz haminyan hanasheh hanhu happens hata havalchanan hayleb heat hilkach himself home house ilohen included ingredient initially interest interpreting kaflut kahana kaluta kechal known kol leak lean leave lecha leeks left leh lichu made masechet max melt meshaharinan metal mevushal might mishashiach mizpidotech mor move must nashay needs neshaya nevertheless nishashiach nobody north noten obvious onions originally particular peddler pepper percent pesach pickled piti point possibly prepare prevent previous principles processes prohibits pungent rather ravacha ravaz ravim rebbe rely rules sadi sages salt seems separates shabbat shemuels shiaru shumel side skinny small smaller somewhat sons species spices stam stew strength stringent strongest substance synagogue taim tama tasting teaches techilav ten terms theyll theyre thickness thousand together torah town transfer treat turnip type understand understanding understands unkosher veamen veen vekaflut versus vkepela vtaama water ways went whenever wondered word yehuda yet yisudin yochanan yotemi youd youll yourself zayin",
+ "words": 3388,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

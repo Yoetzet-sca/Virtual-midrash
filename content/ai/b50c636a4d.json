@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:d99bdd00-f8c0-4dff-ab21-f547afbca354",
+ "title": "Unpacking Midrash Perashat Shemini Episode 5 - That’s Disgusting",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 35,
+   "title": "Laws of Kashrut and Sheratzim",
+   "about": "laws of Kashrut, kosher signs, insects, bugs, defiling the soul"
+  },
+  {
+   "at": 95,
+   "title": "Rav and Rav Kahana",
+   "about": "Rav, Rav Kahana, eating a live kosher grasshopper"
+  },
+  {
+   "at": 196,
+   "title": "Allowed but Disgusting",
+   "about": "kosher grasshopper, permissible things, societal standards, soul"
+  },
+  {
+   "at": 270,
+   "title": "Ramban and Lessons for Society",
+   "about": "Ramban, Parashat Kedoshim, extreme eating, glutton, appropriate limits"
+  }
+ ],
+ "unsupported": [
+  "permitted",
+  "cites",
+  "show",
+  "taken",
+  "sheratzim"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Shemini where Rav tells Rav Kahana not to eat a live kosher grasshopper. He explains that even when food is kosher or permitted, eating it can still defile the soul if it is disgusting. He cites Ramban in Parashat Kedoshim to show that what is allowed can become inappropriate when taken to an extreme.",
+ "subjects": [
+  "Parashat Shemini",
+  "Kashrut",
+  "sheratzim",
+  "Rav and Rav Kahana",
+  "kosher grasshopper",
+  "Ramban",
+  "Parashat Kedoshim",
+  "gluttony"
+ ],
+ "questions": [
+  "Why did Rav tell Rav Kahana not to eat the live grasshopper?",
+  "Can something be kosher and permitted yet still be disgusting?",
+  "How does the Midrash explain the pasuk warning not to defile your soul?",
+  "What does Ramban in Parashat Kedoshim say about taking permitted food to an extreme?"
+ ],
+ "quality": "good",
+ "terms": "disgusting kosher eat rav allowed doesnt society kahana become dont grasshopper live midrash nonetheless still thats torah bugs kashrut lesson put wrong accepted animals around church david day defile eating end even extreme food grasshoppers gross healthy hope inappropriate insects laws learn level matter mentioned mouth parasha parashat pasuk people permissible shabbat shama taboo telling thank time today towards upon world writes 27th acceptable accustomed adopts agreed ahead allowing amazing another anybody anymore appropriate bamim bautishaketsu became becomes behevenim beloved ben birds bodei body brishu case category class clearly comes concept conclude conversation crawlers creepy cross culminate defiled detem direction discipline discusses discussion donated doubt eats eichem eight enemy everybody everyone exist explanation fact fall fish follows glutton goes gone grace great greater habit hes idea important jack jumps kahama kahanah kaim kamederav kana kedoshim lav leilui line look loving make memory middash midst mind mitzvot mutad navao nefesot neshama nisan nishmato otherwise page parashah pasukah perhaps person philosophical practice precept problem proper pshat ramban read reads rendered resonant rest saying shalom shemini shikatzim shiratim signs simcha someone souls species staying supper tahod takes tameu tatora terms though tizkei trait ulam unacceptable unpacking violates violating ways weekend weeks",
+ "words": 791,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

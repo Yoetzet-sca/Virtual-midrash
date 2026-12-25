@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:4a47bc16-79c0-464f-810f-796b91c8dea6",
+ "title": "Unpacking Midrash Perashat Shemini Episode 1 - I’m So Happy For You",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 48,
+   "title": "Inauguration Day of the Mishkan",
+   "about": "Mishkan, eighth day, Moshe Rabbeinu"
+  },
+  {
+   "at": 94,
+   "title": "Appointing Aharon as Kohen Gadol",
+   "about": "Moshe Rabbeinu, Aharon, Kohen Gadol"
+  },
+  {
+   "at": 140,
+   "title": "Being Happy for Another's Greatness",
+   "about": "burning bush, happiness, Mitzrayim"
+  },
+  {
+   "at": 282,
+   "title": "Love Your Fellow as You Love Yourself",
+   "about": "Sefer Vayikra, Parashat Kedoshim, genuine happiness"
+  }
+ ],
+ "unsupported": [
+  "highlights",
+  "despite",
+  "expectations",
+  "relates",
+  "attitude"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Parashat Shemini about Moshe Rabbeinu calling Aharon to be the Kohen Gadol on the eighth day. He highlights how Moshe Rabbeinu and Aharon were genuinely happy for each other's greatness despite personal effort or expectations. He relates this attitude to the explanation of loving your fellow as you love yourself in Sefer Vayikra.",
+ "subjects": [
+  "Parashat Shemini",
+  "Inauguration of the Mishkan",
+  "Moshe Rabbeinu",
+  "Aharon",
+  "Kohen Gadol",
+  "Yeme HaMilu'im",
+  "Sefer Vayikra",
+  "Parashat Kedoshim"
+ ],
+ "questions": [
+  "Why did Moshe Rabbeinu call Aharon to be the Kohen Gadol instead of taking the position?",
+  "How did Aharon react when Moshe Rabbeinu was chosen as the leader at the burning bush?",
+  "What does it mean according to the commentaries to love your fellow as you love yourself?",
+  "How can someone be genuinely happy when another person gets what they wanted?"
+ ],
+ "quality": "good",
+ "terms": "happy moshe day genuinely aharon gadol kohen rabbeinu love mishkan brother put though youre greatness should truly wanted back even person position authentically calling hashem house lord man myself parashat time yourself appointed called children days dont eighth fact friend god great inauguration midrash older pasuk sefer seven somebody son struggling thank work amar ammar baruch bidding buy david didnt ended exactly getting happened hope job kara made make married means people pick remember shammah shavuot shemini tell thats told torah weeks aaron aasekuhan abinu absolutely accomplishments achieved achievement achievements always amal amamishkan anybody appoint asks atayagat behind ben bnavuz borei bought build building bumps burning bush call calls celebratory child class clear commanding commentaries considering conversation course deserves different difficult discussed ecstatic effort elders else enjoyed especially everyone feel fellow figure find first following forward gadoh gadot gets given haaronu hakadosh happen happens happier haroni hashemini hibayom holiday ignei incredibly israel israelu jack jewish kach kaddosh karam kedoshim kozayat kuhem lachicha later leader lesson limanot lmoshe loha lottery loving making meaning meaningful meeting meets memory mephashim miluim ministry mitzrayim moses moshea moshevaharonu move neemar neighbor nisan nonetheless nothing number offered often olam opens otcha otherwise panasha parashah perfect pesach point practicing preparation preparations preparing putting read ready saw shemot shenei sheyemesh shine simcha speaks sponsored spotlight straight sure swing take taking telling therefore third thought three times together tov towards traveling try unpacking vayikrah vayikram veanin vliboh vraachav vsamach wait week won worked working worry yemeha youll",
+ "words": 1240,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

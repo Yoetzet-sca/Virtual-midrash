@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:fdde8a47-d93a-4bab-812f-bdff2f8ae435",
+ "title": "Unpacking Midrash Aharei Mot Kedoshim Episode 3 - To Be Holy Part 1",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mirroring Bore Olam",
+   "about": "acting as ambassadors who reflect Bore Olam"
+  },
+  {
+   "at": 47,
+   "title": "A Holy Nation",
+   "about": "Har Sinai mission and laws in Parashat Kedoshim"
+  },
+  {
+   "at": 93,
+   "title": "Stumbling Block Before the Blind",
+   "about": "Midrash expanding the definition of lifne iver"
+  },
+  {
+   "at": 152,
+   "title": "Examples of Giving Bad Advice",
+   "about": "marriage status danger and selling a field"
+  },
+  {
+   "at": 261,
+   "title": "A Matter in the Heart",
+   "about": "Hashem knowing what is in the heart and being straight"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "command",
+  "connects",
+  "examples"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Kedoshim concerning the command not to put an obstacle before a blind person. He explains how the Midrash expands this pasuk to include giving bad advice to someone who does not possess the information you have. He connects integrity and doing the right thing in one's heart to the mission of being a kadosh nation that mirrors Bore Olam.",
+ "subjects": [
+  "Parashat Kedoshim",
+  "Midrash on Kedoshim",
+  "Lifne Iver",
+  "Giving bad advice",
+  "Har Sinai",
+  "Bore Olam",
+  "Dabar Masur LaLeb",
+  "Being Kadosh"
+ ],
+ "questions": [
+  "How does the Midrash interpret the verse about not putting an obstacle before a blind person?",
+  "What examples does the Midrash give of offering bad advice to another person?",
+  "Why does the Torah conclude this verse with the declaration that Hashem knows what is in the heart?",
+  "What does it mean for the Jewish people to mirror Bore Olam as a kadosh nation?"
+ ],
+ "quality": "good",
+ "terms": "means dont person cant front should doesnt holy olam midrash put somebody tell advice blind create day heart parashat shes bad block bore borei brick certain field give kadosh kedoshim obstacle pasuk stumbling time animal away benefit eno even giving god goes guy hashem hope information knowing literally live matter mirror mission nation parameters people property referring representatives sell set setting someone statement take torah world wrong yesterday youre able absolute act actual ahead ambassadors answers attacked barivet bat better bode broader buy case challenge challenges circumstance come comes completely concept concludes continue conversation correct course curse dangerous davukah deaf detail difference discuss discussed discusses ella enayim ends essentially everyone evil exists expanding fail failure famous famously fantastic fear find focusing follows framework girl good great guarding har hear hearts hell hes horrible hot idea immoral impossibly included integrity jewish kal kedusha keresh khlel kiddushah kingdom knows kohen kosher larger laws lead lelev life lives masur mentioned mind mirrors moral muggers ninth nisan nobodys nonetheless objective omare ones opening outside parameter parasha party perception perspective physically point poor possession priests proceeds purposely puts putting reads reality represents respond response rest rohe sanctification sanctified saying scope sense shem sheneyemar sinai status straight stumble suffer takes talk temo test theres third today told trustworthy ulam unpacking vareadavar views ways whos word writes yashad zatovani",
+ "words": 952,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

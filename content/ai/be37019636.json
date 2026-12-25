@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:18d0d1a7-368d-46f2-91ea-45c66a544d6b",
+ "title": "Pekudei: Conversation on the Mishkan",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Comparing the Mishkan and the Golden Calf",
+   "about": "community gathering, fear, individuality, Moshe"
+  },
+  {
+   "at": 198,
+   "title": "Crowd Behavior and Purpose",
+   "about": "losing individuality in crowds, finding purpose"
+  },
+  {
+   "at": 386,
+   "title": "Creation Versus Destruction",
+   "about": "Rabbi Jonathan Sacks, building versus destroying"
+  },
+  {
+   "at": 527,
+   "title": "The Mishkan and the Bet HaMikdash",
+   "about": "traveling sanctuary, Bet HaMikdash, communal building"
+  },
+  {
+   "at": 668,
+   "title": "Finishing Sefer Shemot",
+   "about": "individual involvement, Anan Hashem, conclusion of Sefer Shemot"
+  }
+ ],
+ "unsupported": [
+  "golden",
+  "calf",
+  "behavior",
+  "idea",
+  "contributions",
+  "finishing"
+ ],
+ "claims": [],
+ "summary": "This class explores Parashat Pekudei through a discussion comparing the gathering for the golden calf to the gathering to build the Mishkan. The discussion examines crowd behavior, Rabbi Jonathan Sacks's idea of creation versus destruction, and how individual contributions united the people. It also considers how the traveling Mishkan compares with the Bet HaMikdash as Sefer Shemot concludes.",
+ "subjects": [
+  "Parashat Pekudei",
+  "Building the Mishkan",
+  "The golden calf",
+  "Rabbi Jonathan Sacks",
+  "Creation versus destruction",
+  "Bet HaMikdash",
+  "Individual involvement in community",
+  "Conclusion of Sefer Shemot"
+ ],
+ "questions": [
+  "What is the difference between the gathering at the golden calf and the gathering to build the Mishkan?",
+  "How does Rabbi Jonathan Sacks explain creation versus destruction in the Torah?",
+  "How did individual contributions shape the building of the Mishkan?",
+  "In what ways does the Mishkan differ from the Bet HaMikdash?"
+ ],
+ "quality": "good",
+ "terms": "theyre mishkan hashem protests crowd even people sense dont thank theres together hmm saying weeks calling everyone holy israel place rights thats versus aspect built cause come comes coming community every guys lost moshe new parasha part totally youre able amen back came cocktail college destroy didnt fact individual individuality last losing make parashat peace person protest purpose shabbat shalom single thought time uses vayakhel wasnt act ananeh around bahamutash best bet bnai build building cases chetah communal crazy created creation destruction egeel emphasizes end fear feel first fun gathering getting give goal god goes gold good great guess hear heart human justice laws legislative less level look makes mindlessness mini nation parshat point rabbi reason robin sacks scenarios sefer shared should situation spot sure take talk talking terms themselves tools torah values vietnam week welcome words worship add alamishkan alone along amigdash amongst analysis analyze anan anger annihilation another anti approached ask attest away bad bahamacdash bahamic banding beautiful beauty beda beginning behemiddash belonging belongs ben benayistrael better big black blending bonding bottom bright bring brings builds calm campus campuses cant care case caught caused causes ceremony certain chai chants chatea chetha chill clear clearly cohen collecting comparing concludes contact core craft create creating cross cut dancing danger dash day dealing demolish destroying destroys destructive dhamashna difference different differentiates differently direction discussions doesnt double drastically drinking driven edged efforts egeo eger egg egil element else ends enjoyed events everybody exhort fata fix following form foundation freak free friends funds funny ganei gathered gathers genocide giant girl gives gnei greater hakavad half hamikdash happened haran hard hashekel hazahav hello help helped hes highlights holiest home hope hosts huh important instructions intifada involve involvement islamic israelist itself jihad jump juxtapose juxtaposing kataegil keeps kel kicker kids knowing lack laugh leader lebanon leg liberation life linda listened lived location longer lose lucha machatiz majority making mashiach matter merit mikdash mishkans mission mixed mizbeah model mountain mushed nations nazis need neistar never next nice nishkan nisrael nobody nothing obsessed obviously often opinion order otherwise ourselves palestine pana panasha panic participate parties pasha pasouk patrified pekudeh pelts pikotei podcast points pray prayer present production productive project protesters psychology punished put quartel question reacting reasons relationship religious repackaged request resting retaining rewarded river sad sea seat second serve severely sharing shematz shemot show showing similar similarity site social soon sorry specific spiritual stands started stems step still stool students supporting sword takes teach tefillah tell terminology terrorism theyll thoughts today took touch traveling travels trying tune type undisciplined unification unifying unite uniting unrelated venue verse via vibe wall war whatever whats wheels whereas wheres wherever whole without womans womens wood world wouldnt yelling yet yisrael yourself zerat",
+ "words": 2069,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

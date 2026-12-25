@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:596868e3-ec53-4324-8c28-907fedb21e6f",
+ "title": "Unpacking Midrash Haggadah 5785 Episode 4 - The Existential Questions",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Four Personalities in the Haggadah",
+   "about": "four sons, Torah contexts, Hakhamim"
+  },
+  {
+   "at": 102,
+   "title": "The Wicked Son in Parashat Bo",
+   "about": "Sefer Shemot, Korban Pesach, wicked son"
+  },
+  {
+   "at": 199,
+   "title": "Timing of the Question of the Rasha",
+   "about": "no specific time, machar, cynical child"
+  },
+  {
+   "at": 292,
+   "title": "Relevance of the Past for Educators and Parents",
+   "about": "existential question, connecting to the past, making Torah relevant"
+  }
+ ],
+ "unsupported": [
+  "link",
+  "passages",
+  "lacks",
+  "designated",
+  "unlike",
+  "struggles",
+  "giving",
+  "making",
+  "relevance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the four sons of the Haggadah, focusing on how the Hakhamim link different personalities to passages in the Torah. He notes that the question asked by the rasha lacks a designated day or time, unlike the questions of the other children. Rabbi Tobias explains that the rasha struggles with cynical, existential questions about connecting to the past, giving educators and parents the challenge of making the Torah relevant.",
+ "subjects": [
+  "Four sons in the Haggadah",
+  "Hakham, Rasha, Tam, and She'eno Yodea Lish'ol",
+  "Parashat Bo",
+  "Korban Pesach",
+  "Sefer Shemot",
+  "Questions of the Rasha",
+  "Connecting children to their past",
+  "Educating a cynical child"
+ ],
+ "questions": [
+  "Why does the Torah not specify a particular time or day for the question of the rasha?",
+  "How did the Hakhamim connect the four sons of the Haggadah to texts in the Torah?",
+  "What existential question bothers the cynical child at the Seder table?",
+  "What is the educator's goal when answering the rasha at the Seder?"
+ ],
+ "quality": "good",
+ "terms": "question time child four day son children past asking different torah rasha relevant specific thats chacham make pesach pesukim table ask based contexts eating every korban labeled life new parent personality pervades sons today tomorrow topic away ben bothering bothers chachamim challenge connect connected context conversation cynical determined doesnt educator ester existential haggadah hes idea identified mind mitzvot move particular perhaps questions sitting story talking task theyre times yitzhak 11th age ago always ancestors answer arcane archaic asks associated bat beginning bincha care cares class coming concepts constructed continue created cynicism date deeply details discuss discussed discusses discussion drawn eats egypt engaging eodei era evening everyone example exciting family filled finds focusing fun great haavudah hand happened hard hazot highlight highlighted holding holiday hope however integral interesting irrelevant israel izzy labeling lachem laws left lemur level lishol living locations loving machar maror matzah memory midrash mitzrayim mutzah next night nisan note nuanced old opportunity outdated parashah parashat part pedic perik personalities pesuchim place plugs point presented rabbi rabbis rachel reads relinquish reliving rooted rosa sadness seder seem seems sees sefer shabbat shama sheen shemot should single sometimes speaking specifically sponsored still teach tell telling thank tizkul together towards trait traits transformative understand unpacking wants week weeks wicked work world year years yishalcha yizchak youre yurbet",
+ "words": 997,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:3f8674db-f783-4816-98e5-6fb3b7db334b",
+ "title": "Unpacking Midrash Perashat Shemini Episode 4 - Why Kosher?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why the Laws of Kashrut?",
+   "about": "Parashat Shemini, Midrash question, Kashrut as a hok versus mishpatim"
+  },
+  {
+   "at": 96,
+   "title": "The Rambam on Understanding Misvot",
+   "about": "Exploring reasons for laws, accepting the word of Hashem"
+  },
+  {
+   "at": 144,
+   "title": "Kosher Parallels to Forbidden Items",
+   "about": "Yetser HaRa, forbidden foods having parallel permitted tastes"
+  },
+  {
+   "at": 200,
+   "title": "Masekhet Hullin and Shibuta",
+   "about": "Fish tongue parallel to pork, reward for keeping misvot"
+  },
+  {
+   "at": 246,
+   "title": "First Lesson: Health and Diet",
+   "about": "Avoiding sickness, eating right, staying healthy as a misva"
+  },
+  {
+   "at": 351,
+   "title": "Second Lesson: Self-Discipline",
+   "about": "Curbing desires, impulse control, restraint with food"
+  },
+  {
+   "at": 453,
+   "title": "Third Lesson: A Higher Intellect",
+   "about": "Admitting lack of understanding, accepting hukim, Bore Olam"
+  }
+ ],
+ "unsupported": [
+  "distinction",
+  "accepting",
+  "bore",
+  "possesses",
+  "human"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a Midrash on Parashat Shemini that explores why the Jewish people were given the laws of Kashrut. He examines the distinction between mishpatim and hukim, noting the Rambam's view on discovering reasons behind commandments. He also explains three lessons from Kashrut: maintaining health, learning self-discipline, and accepting that Bore Olam possesses a higher intellect than human beings.",
+ "subjects": [
+  "Parashat Shemini",
+  "Laws of Kashrut",
+  "Hukim and mishpatim",
+  "The Rambam",
+  "Masekhet Hullin",
+  "Yetser HaRa",
+  "Shibuta fish and pork",
+  "Maintaining health",
+  "Self-discipline and self-control",
+  "Bore Olam"
+ ],
+ "questions": [
+  "Why did Hashem give the Jewish people the laws of Kashrut?",
+  "What is the difference between mishpatim and hukim?",
+  "What does the Rambam say about trying to understand the reasons for misvot?",
+  "What kosher food does Masekhet Hullin describe as tasting like pig meat?",
+  "How does Kashrut help a person practice self-control and self-discipline?"
+ ],
+ "quality": "good",
+ "terms": "kashrut dont understand doesnt laws hashem eat healthy midrash self cant chukim discipline fact reason taste control explore make people pork sense tastes torah another care day exactly fish health jewish made number pasuk stay terms try eating every gave give higher mitzvot sometimes taking tell weeks word world yisrael admit animals asks away borei called chulin david desires different discover embrace even exercise forbade forbidden gives good greatest hope items kosher logic look major moshe mutar olam ourselves parashat pleasantries prohibitions reasons regarding restrictions rule shama shemini still stress stronger teaches theres third three today tongue trying whim youre yourself 26th abiding able achai achila acknowledge acting add ahead alisur allow allowed apparently approaches asar associated asur back bad bade balaam beginning behind ben besar best careful cause certainly chok chokh class comes commanded commandment concept continue conversation curbs damage delicacies desire didnt diet dietarily dietary discussed diseases dvarim earlier effects end essentially ever everyone example examples explained fashion figure focus follow food foods gemara gifts given god goes grab great hara haram hazheret hazir head hear heres hold hook idea importance important impulse indulge intellect intelligence item jack kakhlama keep keeping kol kolka land law learn lesson levels life liten looking loving maintain manage managing masechet may meaning meat memory mentioned midash might mipneema mishpatim naim need nisan nitsetavu nonetheless omar panasha parallel parallels parashah person perspective pig point pops power preclude question rabbeinu rationale reads resignation rest reward saw search shelo shemeshamrenin shibuta shiloh should showed shown sicknesses side simcha single sins specific speculation sponsored started submitting take talked thank tidecha together took tov trust types understood unpack unpacking wants warn whatever whenever wonderful writes yesterday yetzir yichlu yitzrechal zakhar",
+ "words": 1509,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

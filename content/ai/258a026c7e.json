@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:e15bf205-bae2-4717-840b-6b6476ed105a",
+ "title": "Unpacking Midrash Perashat Shemini Episode 2 - Face the Fear",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Moshe's Command to Aharon",
+   "about": "Perek 9 Pasuk 7, approach the Mizbeah, offering korbanot"
+  },
+  {
+   "at": 52,
+   "title": "The Midrash on Aharon's Hesitation",
+   "about": "Midrash, seeing an ox in the fire, Aharon's fear"
+  },
+  {
+   "at": 143,
+   "title": "Guilt and the Sin of the Golden Calf",
+   "about": "Het Ha'egel, feelings of guilt, manifestation of fears"
+  },
+  {
+   "at": 190,
+   "title": "Moshe's Encouragement to Aharon",
+   "about": "Facing fears, Kohen Gadol, moving forward"
+  },
+  {
+   "at": 238,
+   "title": "Overcoming Past Mistakes and Moving Forward",
+   "about": "Guilt, confidence, teshubah, second chances"
+  }
+ ],
+ "unsupported": [
+  "told",
+  "urged",
+  "recognize",
+  "already",
+  "applied",
+  "individuals",
+  "perform",
+  "without",
+  "hesitation",
+  "encouragement"
+ ],
+ "claims": [],
+ "summary": "The teacher explores a Midrash on Parashat Shemini regarding why Moshe told Aharon to approach the Mizbeah on the inauguration day of the Mishkan. Moshe urged Aharon to face his fears, recognize that the past was already behind him, and carry out his service with confidence. The lesson is applied to how individuals can perform teshubah and kapara for past mistakes and move forward without being paralyzed by guilt.",
+ "subjects": [
+  "Parashat Shemini",
+  "Moshe",
+  "Aharon",
+  "Inauguration of the Mishkan",
+  "Mizbeah",
+  "Het Ha'egel",
+  "Kohen Gadol",
+  "Teshubah and Kapara"
+ ],
+ "questions": [
+  "Why did Moshe have to tell Aharon to approach the Mizbeah?",
+  "Why was Aharon afraid when looking at the fire on the Mizbeah?",
+  "How did Moshe encourage Aharon to overcome his hesitation and fear?",
+  "How can people overcome feelings of guilt from past mistakes and move forward?"
+ ],
+ "quality": "good",
+ "terms": "mizbeach moshe forward move approach feelings aharon fears day happened may midrash whatever aaron afraid face guilt need axe behind cant demons eye feels look mishkan mistakes mizbech past people asks atonement chet confidence david essentially fire gather haegel hope image inferiority inside involvement made manifestation offer offering pasuk put rabbeinu saw service shama sin tell telling whats youre yourself 24th acts ahead anxiety appointed approached aside ask behalf ben bore burnt calf cannot chance chose chosen claire coming commanded continue conversation define despite direction donate done dont eet elav erase every everybody everyone exactly famous famously fascinating fear find fires flames following forgiveness gabi gadol golden great greatness guilty guy haazcha haeshe hagest hamizbeah happen happening haron hashem haya hes hiya ill illusion iluy inauguration itself jack kapara kera kerav keravala keravela ketav kohen korban laaron looking loving maamal make manifesting memory menu mibnei midash minute mishbeach mistake mitzvot mizbah moved moving nisan nishmato nit olam opportunity otherwise overcome paralyze paralyzed parashah parashat perek problem question quite read representative running second seeing sees shame shemini shor should simcha simply sometimes steps stirring take talking teach tells tere terrorized teshubah teth thank time tiskeh today together torah ukrav understanding unpacking urge vision vla wants week wonderful work worthy writes yeshomrim zaharone zayin",
+ "words": 863,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:77e1d47c-179c-45eb-981c-ea1fea0069de",
+ "title": "Unpacking Midrash Yom HaZikaron 5785 In Memoriam",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Commemorating Yom Hazikaron",
+   "about": "Yom Hazikaron, Medinat Yisrael, fallen soldiers"
+  },
+  {
+   "at": 47,
+   "title": "Ahav in Sefer Melachim",
+   "about": "battle against Aram, fatal wound, chariot"
+  },
+  {
+   "at": 98,
+   "title": "Rashi on Ahav Standing Tall",
+   "about": "Rashi, chariot, leadership, avoiding demoralizing soldiers"
+  },
+  {
+   "at": 152,
+   "title": "Gemara Moed Katan and Targum",
+   "about": "Gemara Moed Katan, Targum, mourning in Yerushalayim"
+  },
+  {
+   "at": 203,
+   "title": "Honor for Fighting for Eretz Yisrael",
+   "about": "Ahav, evil king, honorable death, Eretz Yisrael"
+  },
+  {
+   "at": 249,
+   "title": "Sacrifices of Israeli Soldiers",
+   "about": "soldiers, youth, defending Medinat Yisrael, home"
+  },
+  {
+   "at": 352,
+   "title": "Safety for Jews and Prayer for Peace",
+   "about": "safety, Am Yisrael, memorial, prayer for peace"
+  }
+ ],
+ "unsupported": [
+  "account",
+  "expresses",
+  "hopes",
+  "honor",
+  "safety",
+  "prayer"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias speaks on Yom Hazikaron about commemorating soldiers who have fallen defending Medinat Yisrael. He examines an account from Sefer Melachim and Gemara Moed Katan regarding King Ahav standing tall in battle while fatally wounded so his army would not be demoralized. He speaks about the sacrifices made by soldiers defending Israel and expresses hopes for peace for Am Yisrael.",
+ "subjects": [
+  "Yom Hazikaron",
+  "Sefer Melachim Aleph",
+  "King Ahav",
+  "Gemara Moed Katan",
+  "Rashi",
+  "Targum",
+  "Battle against Aram",
+  "Soldiers of Medinat Yisrael",
+  "Am Yisrael"
+ ],
+ "questions": [
+  "Why was King Ahav given an honorable death despite being an evil king?",
+  "How does Rashi explain Ahav propping himself up in his chariot during battle?",
+  "What does Gemara Moed Katan teach regarding the mourning in Yerushalayim for Ahav?",
+  "Why does Rabbi Tobias emphasize gratitude toward the soldiers defending Medinat Yisrael?"
+ ],
+ "quality": "good",
+ "terms": "yisrael day soldiers medinat even gemara pasuk ahav battle chariot death fighting jewish last standing today world able commemorate evil himself israel leadership life memorialize people rashi safe tall wounded across call defend else encouragement fought given giving good history home honorable hope jews kings made may melachim merit mispeda moed moments mourning nonetheless peace pedeq place position prime protect proud recognize sacrifice sefer son sure targum thank top towards ultimate wanted worst writes year years against ahab ahead aleph alls almost alone amen anguish anywhere aram aramaic army attacks away baidana based battalions beauty behalf blood byirushrem carrying case clear coming complete conversation course cover damam days deachav debt defending demoralize demoralized despair detaching didnt died dignified discussed discusses dripped dying encouraged entire eretz evening eventually every everyone exist explains explanation fallen fatally fight five give globe glory goes gratitude great hadadrimon hafbet half hashem hazikaron held hero important iyar jew katan katana killed king learned leaving level literally lives living look looking make making man maseche masechem meaningful means memory men middle mortally must mutbet navi next note old omri owe particular past proclamation prompt propped prove quickly read regard rest rites run sacrifices save school second share shoulders showing single sit soaked sometimes speaks stand state strengthened tavkavchena tavrimon terror theres thousands three tone torah translation uniforms used went weve within women wounds yerushalayim yikom yiske yom young",
+ "words": 868,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

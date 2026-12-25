@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:0802267e-3ecc-40b2-8b24-90832a5047ce",
+ "title": "Unpacking Midrash Tazria-Messorah Episode 1 - Choose Wisely",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Laws of Childbirth and Impurity",
+   "about": "Parashat Tazria, childbirth, Tumah and Tahara, Brit Milah, blemishes"
+  },
+  {
+   "at": 107,
+   "title": "Midrash on the Placement of the Parasha",
+   "about": "Midrash, Kashrut, childbirth, skin damages"
+  },
+  {
+   "at": 153,
+   "title": "Warning Given to the Child Being Born",
+   "about": "Borei Olam, conditions of creation, good choices, Kashrut"
+  },
+  {
+   "at": 198,
+   "title": "Free Will and Creating Your Own Destiny",
+   "about": "free will, bad choices, blemishes, choosing Torah"
+  }
+ ],
+ "unsupported": [
+  "places",
+  "cites",
+  "shows",
+  "given"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines why the Torah places the laws of childbirth in Parashat Tazria between the laws of Kashrut and the laws of skin blemishes. He cites a Midrash explaining that this placement shows that a child has free will. Rabbi Tobias explains that a person creates their own destiny through choosing to follow the Torah or doing the wrong thing.",
+ "subjects": [
+  "Parashat Tazria",
+  "Parashat Mesora",
+  "Laws of a woman giving birth",
+  "Tumah and Tahara",
+  "Kashrut",
+  "Skin blemishes and damages",
+  "Midrash on the placement of Parashat Tazria",
+  "Free will",
+  "Borei Olam",
+  "Creating one's own destiny"
+ ],
+ "questions": [
+  "Why are the laws of childbirth placed between Kashrut and skin blemishes?",
+  "What warning does the Midrash say Borei Olam gives to a child being born?",
+  "How does the placement of Parashat Tazria teach the concept of free will?",
+  "What does Kashrut symbolize according to the Midrash discussed in the class?"
+ ],
+ "quality": "good",
+ "terms": "laws make birth blemishes torah child choices day kashrut follow giving woman world create impurity midrash parasha skin wrong ability choice choose damages destiny dont good great tell tuma animals borei chodesh concept conditions created days discussing dominate embedded end free gives jewish last life look man month note olam opens oyster people person powerful stuck tahara tameh tehara tov weeks 29th adam answers anybody asher asks bad beezrat beings beor bible bonen born boy breath brenda brit cannot children classes comes connection context course creator depending dominant donated double eat elakah ended essentially everyone exactly explain fact find followed follows food front gets girl global grandchildren hachaya hanolad hashem hazen heid hemenu hes heve honor hope impure iyad kiye learned lenegat leprosy live looks makom mans master meaning milah mit mitzorah move moves negaim negativity new nisan option otherwise painting panasha panasya parashah parashat parashiyot pasuk picture placement planet positivity progression purity question reads reason render rosh sarat saying school second seems shavua shes side sin soul speaking sticking strange symbolic symbolized tahor tazriyam tells thank today toklu tonight trying tumah turn turned ulemala understand usher vegomer vsaro warning week wisely wonderful write yourself zot",
+ "words": 852,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

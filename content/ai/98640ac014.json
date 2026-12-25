@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:e5400dd6-28e8-4665-8554-d4dc729e3369",
+ "title": "Ḥullin 96 - He Has Some Nerve",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna: Taking Out the Gid HaNasheh",
+   "about": "Gid HaNasheh lashes kezayit birya"
+  },
+  {
+   "at": 106,
+   "title": "Bar Pioli Before Shemuel",
+   "about": "Bar Pioli Shemuel scraping meat knife"
+  },
+  {
+   "at": 272,
+   "title": "Rav Sheshet on Deoraita and Derabbanan",
+   "about": "Rav Sheshet Rabbi Yehuda Rabbi Meir"
+  },
+  {
+   "at": 375,
+   "title": "The Portion of the Gid Prohibited",
+   "about": "kaf hayarech Shemuel length of the sinew"
+  },
+  {
+   "at": 851,
+   "title": "Mishna: Gid HaNasheh Cooked in a Thigh",
+   "about": "benoten ta'am flavor turnip broth nevela"
+  },
+  {
+   "at": 1151,
+   "title": "Boiling Compared to Roasting",
+   "about": "Shemuel pot roasting forbidden fat mefapeya"
+  }
+ ],
+ "unsupported": [
+  "taking",
+  "taken",
+  "penalty",
+  "cases",
+  "differs"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the Mishna in Masekhet Hullin on taking out the Gid HaNasheh, including how much needs to be taken and the penalty of lashes for eating a kezayit or a whole birya. He discusses Shemuel and Bar Pioli regarding scraping the surrounding meat, as well as how much of the nerve the Torah prohibits. Finally, he analyzes cases where a Gid HaNasheh, nevela, or non-kosher fish is cooked with other food, and whether roasting differs from boiling.",
+ "subjects": [
+  "Masekhet Hullin Daf 96",
+  "Taking out the Gid HaNasheh",
+  "Lashes for eating a kezayit or birya",
+  "Bar Pioli and Shemuel",
+  "Prohibitions deoraita and derabbanan",
+  "Spoon of the thigh (Kaf HaYarech)",
+  "Taste imparted to meat or turnip",
+  "Gid HaNasheh cooked with other sinews",
+  "Roasting compared to boiling in a pot",
+  "Fat that permeates"
+ ],
+ "questions": [
+  "What penalty is given for eating a kezayit or an entire Gid HaNasheh?",
+  "Why was Bar Pioli anxious when Shemuel watched him cut out a Gid HaNasheh?",
+  "Which section of the sinew on the thigh does the Torah prohibit according to Shemuel?",
+  "What happens when a Gid HaNasheh is cooked together with meat or permitted sinews?",
+  "How does roasting on a fire differ from boiling when forbidden fat or a sinew is present?"
+ ],
+ "quality": "good",
+ "terms": "thats gid prohibited taste thigh eat liable shemuel whole dont even meat take give nasheh entire hanasheh kezait enough uda youre around broth flesh yehuda bar small permitted rabbanan rest theres according cooked deoraita gidah kosher left mishnah opinion section tanakh teach gideon part recognize spoon word doesnt hes kaf kama kezayit piece therefore torah yarech asheh cut eats fat following less parts rabbi rebi remove ribi sinews taught throughout together achila amount asher case comes different eating follow gida however kezaih lashes leg lenient ones pasuk rav rebiyudah scrape sheshat spread surrounding though took top turnip already animal another ate benoten beudah big chaticha fish flavor gideh good inside item itself kafayarech kazait learn length machloket means mid nache nerve non piuleh portion pot prohibition removing roasted sections still sufficient taam talking theyre ule volume whoever answer avshashat away back banan barbecued batel berov bird black bnai bottom bug cutting dependent depends didnt discuss dotted dropped ela else fact five forbidden four fulfill gets gidim gives giving guy hanashe hayleb hot huda inner kezai knife later layer leh mai meaning might minimum mixed nervous nevela order otherwise papa peel person pieces piyuleh rabbis rather regarding rely saying separate shel shemuels similar someone source statement stringent subject tell telling vchen veerbi whats whereas wrong abi absolutely acha achalo across add adinota afil afraid agid agree aim albaim alkaf alken allowed ama amad amal amar analyze anasheh anxious apparently appears ask asra assume asura bagid based bashel bdeodayta bdiyav become begin beginning behalf belefet belvad beriah bidiya bidya bigger biggie bimeirs biriya biudah bnei boiled bone butcher called calms cant certainly challenge chaya chaydev cholin clarify closer coming compared concluded considered consume cook couldnt created creation daf dagtamesh definition deir deodayta deoreh derabbanan derebanan derive desheel difference dikul dim discussed discussion dog dogs doraita ear ebrayta either elashal embedded entity example extend extends fapeya fatty feeding feik fetus fire food front gamalat geed gitan goat goes grown hachatichot hakaf hand hanotel haochel haokheu hapapa harezo hayarech hayyarech heated heating identify ifnaas imparting included kal kamah kamas kebasad kede keman kesad ketiba ketibe kezetot kid kiro knows kulan kulo lav law ldebi leaving legs level line lokit long lqayem machlokot machmid machmir made mahii majority make man massechet may mayadish measher measure mechaye mederabbanan meir melts mgid middle midi midirah migid mikelah mishah mishvat mitzvah mixture mizeh nafka named naturally near necessary need nefal nerves nesheh netila nevertheless next nitpashela obviously omer oreh original others outer perfectly permeates pioli previous principle prohibitions prohibits protrusion ratio rebimeir remember removes sadi sakinamideh sarich saw sciatic scraping second shane shareh sheenit shem shemonim sheneemad shenitbashel sheyitol should show since sinew size skill smach smaller solid sounds sources soveg spreads standing story surin taamad tanae tanaim teaching tere term thank themselves thin thinks throw tishkal tishkall told totally true trying twice uleh umizeh upper use used uses vav veen veer verb vharote vim vizman wait watching ways whether whos wont words worried worry wouldnt yeditat yesh yet yetib yisrael yochilu youd youll yudah zetim",
+ "words": 3371,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

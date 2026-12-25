@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2gHce8uZer4iDuF39PFpWC",
+ "title": "4:20- Old vs Young Mindset",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Who Was Elisha ben Abuya?",
+   "about": "Elisha ben Abuya, Pirkei Abot, apostasy, Akher"
+  },
+  {
+   "at": 96,
+   "title": "The Tragedy of Shiluah HaKen and Loss of Faith",
+   "about": "Shiluah HaKen, Kibbud Ab, suffering of the righteous, doubt"
+  },
+  {
+   "at": 237,
+   "title": "Akher and Rabbi Meir on Shabbat",
+   "about": "Riding on Shabbat, Shabbat boundaries, Rabbi Meir asking for Teshubah"
+  },
+  {
+   "at": 378,
+   "title": "The Heavenly Voice as a Test",
+   "about": "Bat Kol, Baba Metzia, Rabbi Eliezer, Lo BaShamayim Hi"
+  },
+  {
+   "at": 660,
+   "title": "Ink on New Paper: Learning as a Child",
+   "about": "Mishnah 4:20, Girsa DeYankuta, absorbing Torah when young"
+  },
+  {
+   "at": 800,
+   "title": "Old vs. Young as a Mindset",
+   "about": "Youthful openness, humility, cynicism, Rabbi Akiba"
+  }
+ ],
+ "unsupported": [
+  "abandon",
+  "ignored",
+  "dispute",
+  "involving",
+  "metzia",
+  "elder",
+  "openness",
+  "tragedy",
+  "loss"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi examines the teachings and life of Elisha ben Abuya in Pirkei Abot, exploring what caused him to abandon his faith and why he ignored the opportunity to do Teshubah. He reviews the story of Akher walking with Rabbi Meir on Shabbat, the concept of heavenly voices, and the dispute involving Rabbi Eliezer in Baba Metzia. Finally, he explains the Mishnah comparing learning as a child to learning as an elder, showing that youthfulness and age are mindsets of humility and openness.",
+ "subjects": [
+  "Pirkei Abot 4:20",
+  "Elisha ben Abuya (Akher)",
+  "Kibbud Ab VaEm and Shiluah HaKen",
+  "Rabbi Meir",
+  "Teshubah",
+  "Bat Kol and Lo BaShamayim Hi",
+  "Rabbi Eliezer and Baba Metzia",
+  "Sheelot UTeshubot Min HaShamayim",
+  "Girsa DeYankuta",
+  "Rabbi Akiba"
+ ],
+ "questions": [
+  "Why is Elisha ben Abuya included in Pirkei Abot if he became an apostate?",
+  "What tragedy caused Elisha ben Abuya to question divine justice and leave the religion?",
+  "Why did a heavenly voice proclaim that everyone could repent except Akher?",
+  "Why does Jewish law reject heavenly voices when determining Halakha?",
+  "How does the Mishnah define learning as a child versus learning as an older person?"
+ ],
+ "quality": "good",
+ "terms": "youre young guy learn hes call life rabbi old dont theres person thats egg long people approach away back come elisha famous good heavens listen mitzvah proof question torah ben kid mother new opinion rabbis story time walking ahir akhir arguing around bad change didnt everyone give god longer meir need older prove saying shabbat should teshuvah test turn whole writes abu abuya amen author bring cant certain climbing dream every finally gave given halakha hashem knows open paper promise rav river saw seven simple sit sits sticks student tree walls age already always answers anyone apostate approached argue ask baath baba backwards banai bat beautiful became brought called couldnt derech details doesnt dreams either except faith guys hands happen hear ink interesting ladder last laughter learning listening mentality mind minded mindset name never nitzchuni number obviously pirkei point reason rebbe response second section shiluach shooing shouldnt sitting six sometimes started stick stories stuck students sudden supposed sure take talking teaching teshuva theyre threw throw told went whats writing years yeshua youthfulness aad abbas abimeir able abot absorb absorbed accept accompany achher achir adonai advice ago ahayr akher akhirs akiva aliyah allowed alluding amin amitabh amot ancuta another anybody anymore anyways asked attached attention attest avi avot awareness baalemusar baat backyards baht based batkol bats become beginning behind believe better big bin bird bless book bowl bracha brady brain brand calls came care career caused caving chance chapter charles chemistry child city class classical coach comes comfortable command concept continue conversation curtain cynical daka day decades decide decided derive died dies dieu difference domay doubt doubting eating edisha eggs eliezer elishah elishas eliyahu emet end ending ends enough especially essay even ever everyones example excitement fact falls familiar family famously farikidu farukh father fathers fetch fetching find fine first flowing following food forever friday gemara gets gimbalah girsa giving graders grow hadash hadusharim hakin halachah halomed happened happening happy hard havaem heard hello hold horse hour humble humility hurting ideas ill imagine intend interested invited iyar jaded jesus justice ken ketuvah keys khutmah kibur kids knew known kofir kol late later law learned learns length les level lidyo limits line listened literal look made mahoudaume mahu make marketplace mayor meahir means meeting mid mina minute minutes mishnah mithiyah mitvaah mitzvot morning must named negative next night niyarmahuk none nothing obvious olam omer opportunity outside oven page parasha part pay perashah picking precisely prepare principles promised promises put que questions quickly quoting rabotai random read reads reasons religion rely remain repent respond riding rishab roof room rubbed sabbath save sees send sensitive sent shamaim shamaini shamayini shavu sheelot sheet sheilah shemaim shiur shoot shows shut smiling son speaks spends stand standing stands start status stay stays super system tahor taking talmud tameh tashvenosh teach team tell ten teshubah teshuvot thank though thought thud times todays together tom tomorrow towel truth try trying tshubah tzadik understand understanding uperashah uprooted utshuvot valid vas vedalo viewpoint voice wants wasnt watching week weight welcome whatever whenever wheres wife win windowsill wins wolves wow written wrote yahweh yahya yaomer year yeled yelid yelled yosef youll zaken",
+ "words": 2404,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

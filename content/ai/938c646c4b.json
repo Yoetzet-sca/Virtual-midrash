@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2374837853",
+ "title": "Nicknames & Shortened Names",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Meriting Long Life in Gemara Megillah",
+   "about": "Rabbi Zakkai, Rabbi Zera, and refraining from nicknames"
+  },
+  {
+   "at": 51,
+   "title": "Tosfot on Negative Nicknames and Baba Metzia",
+   "about": "loss of Olam HaBa, Tosfot, and Maharsha"
+  },
+  {
+   "at": 209,
+   "title": "Ben Ish Hai on Nicknames and Family Names",
+   "about": "Benayahu, Hugi, Elias, Aryeh, and family names"
+  },
+  {
+   "at": 307,
+   "title": "Rabbi Ben Sion Musafi on Shortened Names",
+   "about": "Mebaseret Sion, the Arizal, and spiritual power of names"
+  },
+  {
+   "at": 432,
+   "title": "Rabbi Meir Mazuz on Shortened Names in Talmud",
+   "about": "Masekhet Yebamot, Avidan, Rav Dimi, and Rabbi Ze'ra"
+  },
+  {
+   "at": 560,
+   "title": "The Abuhasira Family and Conclusion",
+   "about": "Baba Sali, Baba Du, Baba Lu, and calling Rabbi Avi"
+  }
+ ],
+ "unsupported": [
+  "using",
+  "permitted",
+  "clarify",
+  "status"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines Talmudic teachings in Megillah and Baba Metzia regarding nicknames and meriting long life. He reviews explanations from Tosfot, the Ben Ish Hai, Rabbi Ben Sion Musafi, and Rabbi Meir Mazuz on whether using shortened names or family names is permitted. The class explores examples from the Talmud and rabbis like the Baba Sali to clarify the status of shortened names.",
+ "subjects": [
+  "Gemara Megillah 28a",
+  "Gemara Baba Metzia 58b",
+  "Rabbi Zakkai and Rabbi Zera",
+  "Negative nicknames and long life",
+  "Tosfot and Maharsha on nicknames",
+  "Ben Ish Hai in Benayahu",
+  "Rabbi Ben Sion Musafi",
+  "Rabbi Meir Mazuz",
+  "Shortened names in the Talmud",
+  "The Abuhasira family",
+  "Rabbi Chaim Kanievsky"
+ ],
+ "questions": [
+  "Why did Rabbi Zakkai and Rabbi Zera merit long life for not using nicknames?",
+  "What did Tosfot explain about the difference between negative nicknames and accepted nicknames?",
+  "What does the Ben Ish Hai write about referring to people by their family names?",
+  "Why did Rabbi Ben Sion Musafi rule against using shortened names?",
+  "What examples did Rabbi Meir Mazuz bring from the Talmud to show shortened names were used?"
+ ],
+ "quality": "good",
+ "terms": "rabbi name gemara nicknames nickname even thats ben life names negative people refer theres long abraham beyond avi baba family dont others regards shortened abu called didnt fact give mazuz someone talmud tosfot yosef abayudan calls everybody example eyes gave last likewise masechet means meir named never person problem referred referring sali shouldnt already although bava bavli book certain different everyone examples explains first gives however ishay jewish made mentioned merit merited per rav refers shimon sion sorts students talking use words world yishai zakkai aba according alternatively approach asking avidan based birth came case circumstances clear comes day dimin doesnt ever familiar famous find franco friends gabay gemarant giving great haifa hasira hazira hes history ibrahim individual luria makes men mention mequbalim mystics neither nobody nothing parents rabbis rather reference second should types whos women writes youll aave abenachal abiyan accepts adjusted adjusting admei age ago alan alans aleph ali allowed always among amrela amud amudalev amut another anyone approaching appropriate argues arizal aruch aryeh associated association attention avdimi avdimid avraham ayan ayn azir babassad bar baruch beautiful berit bet binayahu brother call calling camp caught certificate chachamim chaim change changed changing cheta chief child cited class come commentary continue dafnun dafqafet dav david depth deserve differently dignity dimi divine egyptian egyptians either elef elias eliyahu elot emanating encyclopedic esrim every evidence exactly existing exists explain explaining fan feeling final fingers forbidden forth friend gemaras genai generation gets gidolei ginai goes greater haba hai hakadosh halagim ham hamekubalim hands hanikato hasiras haya heard hold honor hugi ideal ideally ily importance initial inspiration interesting interpretation interpretations irony ish isnt israel isur itd jojo kabbalah kafhet kanievsky kavcheit kavzayim knowledge kofhe language law lazar learned learning lechavero letter lezar list listen live look losing maharsha makhluf man masech maseche mechaneh members memory merits mets metziah mevaser migele might migilah mikubalim milah minhaifa minutes mitzia mitzian muni musafi musafine mutbet myself nahravi need needs nefesh negatively nervous next non nonetheless notion often olam oswald ourselves par passport points portion pose power precedence proficient pronounced properly punishments put question questioned quotes rashi real realize reasoning recently redeem references regular repeat repeated rishonim room salis school seen sefer semana sense separate several shape shem shemin shemo side significance similar sitting small solomon sometimes special spoke statement still stories style sure swallowed talk tapkov taught telling terrible thatll time today todays told tosot traditional tushbot understanding used vision wasnt went whats whether without wonder wouldnt write wrong yehuda yelled yevamot yishais yitzhak youre zain zayra zehra zeira zera zerah",
+ "words": 1921,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

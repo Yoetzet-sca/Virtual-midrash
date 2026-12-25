@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:7e26240b-9016-47a0-a853-00f6712d1955",
+ "title": "The Hol Hamoed Special",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Debating the Reaction to Kiryat Yam Suf",
+   "about": "Kiryat Yam Suf and human nature"
+  },
+  {
+   "at": 137,
+   "title": "Inspiration and the Ten Makot",
+   "about": "inspiration, the ten Makot, and nature"
+  },
+  {
+   "at": 282,
+   "title": "Perspective on Miracles",
+   "about": "perspective and naturalistic explanations"
+  },
+  {
+   "at": 520,
+   "title": "The East Wind and the Rambam",
+   "about": "the strong wind and the Rambam on physics"
+  },
+  {
+   "at": 707,
+   "title": "Complaints Before and After the Sea",
+   "about": "fear of the Egyptian army and complaining in the Midbar"
+  },
+  {
+   "at": 947,
+   "title": "The Cost of a Negative Mindset",
+   "about": "Het HaEgel and choosing how to see Hashem"
+  }
+ ],
+ "unsupported": [
+  "differing",
+  "mentioned",
+  "outlook",
+  "cost"
+ ],
+ "claims": [],
+ "summary": "This class explores the splitting of Yam Suf and why the people complained after leaving Egypt. It discusses differing perspectives on miracles, comparing a literal reading with natural explanations mentioned by the Rambam. The discussion addresses how mindset and choice shape a person's outlook toward Hashem.",
+ "subjects": [
+  "Kiryat Yam Suf",
+  "Miracles and nature",
+  "The Rambam on natural laws",
+  "The ten Makot",
+  "Complaints in the Midbar",
+  "Het HaEgel",
+  "Perspective and mindset"
+ ],
+ "questions": [
+  "Why did the people complain so soon after the splitting of the sea?",
+  "Does the Rambam explain miracles according to the laws of nature?",
+  "How did the ten Makot influence how the people viewed subsequent miracles?",
+  "Why is mindset important when evaluating what happens in life?"
+ ],
+ "quality": "good",
+ "terms": "saying miracle people hashem dont happened youre complaining didnt doesnt even perspective thats already believe complain theres fact nature still theyre trying happen look mindset saw another crazy everyone happens nothing sea take thank view wasnt choose die egypt good kiryat learn miracles point split suf text though thought time week agree bring come day demons every guys hear israel laws life make moshe reason sense started valid water yam back call cant class different exist faith getting hes inspiration last lesson manipulating message normal physics probably read reading ronnie show someone sure taking talking told torah used able affect against argue argument biggest bnai break bringing carry chased choice complained craziness debate end explanation exposed finish fundamental god gosh grand guess happy ill important isnt judaism kariyayam land later left love might naturalistic negative next obviously parashah pesach podcast possible prepping rabbi reality second should situation special splits splitting strong suph telling thinking today took totally turned ultimately unconscious upset use wait waking walls whether wind yom absolutely according aftermath agreeing alright always answer anybody anyway anywhere applies apply arent arguing army arnie asking asleep atheists attack away backs backtrack bad bat became behind behold believes believing benay benetra better bias bishalah blew blood bmitzrayim bob body breaks bricks bro brought building came case caught change chasing cheta classes coming complainants confirmation continue continuously conversation cracked dad definitely depends described died differently disagree diversity dora downplayed dreams drove dry east easy ego egyptian either enlightening enough entails enter entire eretz eventually everybody everyones exaggerating example examples existed exodus expect expound extraordinary face fall fault feel feet fell felt fight flagues food foreshadowing form free freed front generic ghalim giant give goes golems goodness great grumbling halloween hamibili happening hell hello help hindsight hociano holiday house huh human hundred hundreds hurt idea immune impossible inspired inspiring instead issues joe john judgmental karyat karyatiamsouf kidding killed kiryati kivarim kriyat kyriyayam laughs layla leads led level linda listened literally looking lord madras maimonidean makes making makot matter mazota midbar midrash midvar misinterpret mitrash mock moment money month moved moves msoof nada nani nervous never new night opinions others paral parashat person physically pile place play position prays purpose put pyramids rambam reaction ready real realistic rebuttal recently regular reh responded rob robin robins roll room safaria schmoe scroll seat seconds seed seeing seem seems serves shalash shape shapes shemini shit shoes side similar situations sky slavery sleeve somehow soon souf speech spirit standing standpoint start stop stories stuck stuff suddenly sufa supernatural suv takes talked tells ten terms theyve throughout toda tov towards true tune understand understandable unless unpack using vanno vayimru vedasitraba venting viewed views walk wanna waters ways welcome whats wheat whole willing witness won wonderful wouldnt wow yams yamsouf yamsuf years yet youve",
+ "words": 2950,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

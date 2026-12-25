@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:19b5ad8e-acc7-41a6-a070-989216fe4776",
+ "title": "Yitro: Linda Cohen on Amalek",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Contrasting Amalek and Matan Torah",
+   "about": "Amalek's attack, Parashat Yitro, Matan Torah, opposing ideologies"
+  },
+  {
+   "at": 95,
+   "title": "Amalek and the Belief in Chance",
+   "about": "Debarim, asher karcha baderech, Sifre, lack of purpose and responsibility"
+  },
+  {
+   "at": 191,
+   "title": "Haman and the Root in Beresheet",
+   "about": "Haman, King Agag, pur, Adam and the tree, hamin haeet"
+  },
+  {
+   "at": 397,
+   "title": "The Meaning of Hashem's Name at Matan Torah",
+   "about": "Tetragrammaton, Rambam's thirteen principles, connection to Hashem"
+  },
+  {
+   "at": 536,
+   "title": "Free Will, Responsibility, and Combating Doubt",
+   "about": "coincidence versus emunah, free will, responsibility, defeating Amalek's ideology"
+  }
+ ],
+ "unsupported": [
+  "opposing",
+  "mere",
+  "jewish",
+  "emphasizes",
+  "remains",
+  "drawing",
+  "root"
+ ],
+ "claims": [],
+ "summary": "Linda Cohen contrasts the attack of Amalek with Matan Torah in Parashat Yitro to explore two opposing worldviews. She explains how Amalek views events as mere chance without Hashem, while Jewish belief emphasizes that Hashem exists in all things and remains connected to human life. Drawing on sources from Beresheet, the Purim story, and the Rambam, she highlights the importance of responsibility and emunah.",
+ "subjects": [
+  "Amalek",
+  "Parashat Yitro",
+  "Matan Torah",
+  "Haman",
+  "Adam and Hava in Beresheet",
+  "the Rambam",
+  "Emunah and free will"
+ ],
+ "questions": [
+  "What is the difference between Jewish belief and the ideology of Amalek?",
+  "How does the phrase 'asher karcha baderech' in Debarim describe Amalek's view of the world?",
+  "Where is an allusion to Haman found in Beresheet?",
+  "Why did Hashem introduce Himself with the Tetragrammaton at Matan Torah?",
+  "How does Jewish belief maintain human responsibility alongside the belief that Hashem controls everything?"
+ ],
+ "quality": "good",
+ "terms": "hashem theres amalek happen believe ideology god thats dont happens youre hes torah haman involved back coincidence linda saying thank trying whats exists guys happened theyre world away course difference different doesnt doubt even himself name nothing obviously parashat shalom sure tree whatever able agag aware chance chose clear come connect eat end find life looking making matan parashah place responsibility sense shabbat show takes tell telling tetragrammaton thoughts uses week weeks within alexs asher beautiful belief bereshit bnai circle comes connection contrast control created day deeper discuss divine element ever everybody existence faith feel full gap good great hashems head hunch idea interesting introduce last leave leaving lifes man meaning meen naked next outside people podcast principles purim purpose question rambams reading representing shot significance stem still story throughout told wait words yitra yitro abederech adam always ancestor another arim article arun asked aspect asro ata atheist attack attacking attacks baratheed become bederech beliefs bells benesheet best birth bring brings call called came cant capitalistic care charge clarify cohen coincidences combating compared comprised connecting cool correct create culmination dangerous dangers darts date definitely describe devah devarim didnt direct discussing dweck elaborate else empathizing emunah ends episode epitome etsin events everyone everythings exist existing explain externally ezekiel fault feedback fine fire first following forced free gave gosh greatest guess hae hagi half hamin hand happening harsha hasam hashabah hashgah hear heart hello help hey hide hiding highlight history hiya home hour importance internally introduces israel joseph judaism juice justification karach karcha kinds king known knows learn lecha letting level levels line listened live lives look looked lottery love make malik means megillah melech mentioned midrash mind mission mitzrayim mlf moments moon myself need needs new normal noted nutshell obesity obvious opening order origin ourselves overarching padasha parasha parashiyah part patin physically picked picks playing pleasure point possible posting pound pretty pur rabbi read reality rereading research resistant robert robin sean sefario series seriously severs share shift sifted signaling since somewhere specifically spelling started stay stories straight supposed take talking talks taman tamina tara tarah taught tells tetra though time true truth tuned usually vav veda veer venetian wanted wants warning wasnt welcome werent whole wipe without wondering word works written wrote yet yihye yisrael younger yud zahra",
+ "words": 2122,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

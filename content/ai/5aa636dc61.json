@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:572d09da-1fb5-4120-9689-3f1b8ec338ea",
+ "title": "Unpacking Midrash Haggadah 2025 Episode 5 - Converging Stories",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Starting from the Very Beginning",
+   "about": "Haggadah, Abodah Zarah, forefathers, Avraham Avinu"
+  },
+  {
+   "at": 58,
+   "title": "Beginning in Disgrace and Ending in Praise",
+   "about": "Mishna, Hallel, Bore Olam, servitude to HaKadosh Baruch Hu"
+  },
+  {
+   "at": 107,
+   "title": "Rab and Shemuel on Starting the Story",
+   "about": "Gemara argument, Abadim Hayinu, slavery in Egypt, monotheism"
+  },
+  {
+   "at": 155,
+   "title": "Local and Global Stories",
+   "about": "two overlapping stories, Paro, Jewish history"
+  },
+  {
+   "at": 252,
+   "title": "Everything Is Connected",
+   "about": "incorporating both opinions, connecting dots, Jewish people"
+  }
+ ],
+ "unsupported": [
+  "stating",
+  "recounting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the paragraph in the Haggadah stating that our forefathers were idol worshippers in the beginning. He reviews an argument in the Gemara between Rab and Shemuel about where to start recounting our disgraceful past. He explains how reading both Abadim Hayinu and the story of Avraham Avinu connects a localized story in Egypt to the global history of the Jewish people.",
+ "subjects": [
+  "Haggadah",
+  "Mishna on Beginning in Disgrace and Ending in Praise",
+  "Rab and Shemuel",
+  "Abadim Hayinu",
+  "Forefathers and Abodah Zarah",
+  "Avraham Avinu",
+  "Slavery in Egypt",
+  "Global Story of the Jewish People"
+ ],
+ "questions": [
+  "What does the Mishna say about how we start and end the story on Pesah?",
+  "What is the argument between Rab and Shemuel in the Gemara?",
+  "Why does the Haggadah include both Abadim Hayinu and the passage about idol worship?",
+  "How does the localized story of slavery in Egypt connect to the larger story of Avraham Avinu?"
+ ],
+ "quality": "good",
+ "terms": "story jewish start larger beginning egypt end part point abadim day happens people time avinu avraham fact global should worshippers argument begin connected different dont freedom happen hayinu idol opinion paragraph past slavery world abraham back baruch became ben camera context discussing effect esther father forefathers forward haggadah hainu hakadosh history identified incidents isolated localized look may monotheism night ourselves pan paro recognize smaller started starts stories talking theyre today towards 12th abam able abotenu alls already appreciation argue arguing avadim avodah bad bat began beginnings begins boast bore came cant changed child class connect continue converge conversation course cynical dea decided discussed disgrace disgraceful doesnt donated dots ever everyone family focusing follow four function gemara gives globally gnut goes good gratitude great hainonl hallel happened hasedet hasedid hayu heres high highlighting himself holiday hope hundreds identifying incorporate integral itself izzy jews journey later leil lel line local locally loving low machlok make means memory midrash mishnah mitichilah mitzvot moment move mozaesh mtekilau nachod name namely national nisan note olam opinions others overlapping pesach picture place pockets praise problem rab rachel rasha rav read reading rosa saw saying school seem servitude shabbat shammah shemuel shmuel side sing slaves son sons specifically supposed talk tell tells thank thereof theres together tonights true unpacking vacuum vdeabodah versions week weeks went wicked without wodazara worship writes wrote years yesterday yitzhak yitzrayim youll zara zarah",
+ "words": 950,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

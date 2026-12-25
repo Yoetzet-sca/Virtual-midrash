@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2378879294",
+ "title": "Brit Milah On Shabbat When There Will Be Hilul Shabbat",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hilul Shabbat at a Berit Milah",
+   "about": "baby born on Shabbat and potential desecration"
+  },
+  {
+   "at": 112,
+   "title": "Shevet HaLevi and Igrot Moshe",
+   "about": "Rabbi Wosner and Rabbi Moshe Feinstein"
+  },
+  {
+   "at": 268,
+   "title": "Gezerat Derabba and Tosfot",
+   "about": "Megillah on Shabbat and Tzitz Eliezer"
+  },
+  {
+   "at": 562,
+   "title": "Freeing a Slave to Prevent Sin",
+   "about": "Rabbi Eliezer, minyan, and closing a pirtza"
+  },
+  {
+   "at": 791,
+   "title": "Hakham Ovadia Yosef and Community Practice",
+   "about": "Sao Paulo case and rabbinic leadership"
+  }
+ ],
+ "unsupported": [
+  "relatives",
+  "driving",
+  "positions",
+  "alongside",
+  "ruling",
+  "practice"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether a Berit Milah on Shabbat should be pushed off to Sunday if guests or relatives will be mehalel Shabbat by driving, taking pictures, or putting on makeup. He reviews the contrasting positions of the Shevet HaLevi and Rabbi Moshe Feinstein, alongside the reasoning of the Tzitz Eliezer. He also examines related Gemara passages and a ruling from Hakham Ovadia Yosef on communal rabbinic leadership.",
+ "subjects": [
+  "Berit Milah on Shabbat",
+  "Hilul Shabbat",
+  "Shevet HaLevi on pushing off a Milah",
+  "Rabbi Moshe Feinstein on attending a Milah",
+  "Gezerat Derabba in Masekhet Megilla",
+  "Tzitz Eliezer on preventing sin",
+  "Rabbi Eliezer freeing a slave for a Minyan",
+  "Hakham Ovadia Yosef on communal decisions"
+ ],
+ "questions": [
+  "Should a Berit Milah on Shabbat be pushed off to Sunday if family will be mehalel Shabbat?",
+  "What did Rabbi Moshe Feinstein rule for a mohel when people desecrate Shabbat in the knis?",
+  "How does Gezerat Derabba relate to whether a Berit Milah should be pushed off?",
+  "Why did Rabbi Eliezer free his slave to complete a minyan?",
+  "What did Hakham Ovadia Yosef write to rabbis in Sao Paulo who pushed off a Berit Milah?"
+ ],
+ "quality": "good",
+ "terms": "shabbat milah gemara berit circumstance should dont theres megillah mitzvah order push even tosfot clear thats cant day place shevet wont hilul instead masechet moshe rabbis read regards slave sunday time enough family first halevi issue might mila needs next potential present prevent sin certain evidence lulav minyan need public reason situation torah words circumstances community forth gezerah happen leadership listen married miilah mohel needed person pushed question rabah rav set severe shouldnt siman sounds strong suggested versus youll youre answer argues certainly desecration done eliezer end found free gezera good great heilak igrot isnt knis levi living make matter means open part people perform point proof raba rabbi seems several statement take tell though thought true turn walked weighing abba abili absolutely accidentally allowed already another anyway appears based came carry chilul consistently context contrast dealing demand der didnt eberit emoraim ever everyone exact extension ezer fact fear feinstein forbidden foremost freed fully gemarot gezerad heres hold home imagine immediately jewish learn makeup making mandate mechalil megila mehalel mention mentions miiri non nonetheless per pirtzah precedence problem pushing put rabba rabbinic realize resh result rishonim second shea shofar shut sinning sitting slaves solution suggesting sukkot supposed taking three tishbot today told took traveling upon vav wait wanted ways werent whether writes written yivamot abde abetting able abstaining afdalet afterwards age ain alan alef aleph allowance alternatively always amot amounted answered answers anyone apply approached argument assume avoid aware baby back bahim beautiful bed beit benit beritot better bimakom bimechalil birit bisho bitu bmakom bnei born boy brak brazenly brazil breakfast bring brit btshva built buying called capable car care case caterer certainty change changing choser cited citzel class clearly closing communal communities congregation consideration couldnt course crossing daf daled dalit dated davdalid dea debated decades deciding decision dedicated definition derabah derabbim determine determined determining different direction directly discussed distinction doesnt domain dust eighth either embarrassed embarrassment encourage entirely envision eshkol etrog everyones evid existent explain explanation explicitly extended famous father feet felt fervor find fixed follow following forgetting forgot four freeing fulfillment future gate gedr gegel gemarat generally gezir gimel githin give gods goodness guests hacham hachilek halak hallel hamudbet hamura happens harabim hashanah hava havent hes himself hit idea ill incentive initially interesting introspect involved israel isura itll itself kama kenani knesset kof koflamid lament lamidbet lanyado last lead leading leah least lemigdal leolam less levy line lived made maintains man masses may mechalel mehala mehalil men mentioned milav milta mishnah missing morning mornings must myself names necessary neighbor nidarim nila none number nun obligated observe opined opposite ostracizing others outside para paran parenthetically passages passion past paulo pause performance performed performing perhaps photography pictures places planner plethora points porch posed potentially precedents presence principle proofs property protect protection protested purim purpose purposed putting quickly quote rained ramat rare rashut realization realizing reasoning reasons reflect reflection rehov relevant religious remember repeat responding responsibility restful restriction rosh run sacerdotes saddles safeq sao saying serious sey sfaradim shabbos shake shalot shamoil shavu sheelot shell shenechrituah shop shoved shreem side significant simon since sins sits six sman solutions solve someone somewhat sources speaking specifically spectacle started stay still story street strongest structuring suggestions support sure syrian taaseh taaseyad taavodu talevi talk talmud taz terms tete therell theyll thinking times tisha tishmot tomorrow top trace travel try turned tushbot tzitzeliezer unbeknownst underneath understand understanding understood unequivocally unfortunately unison unquote uphold vadai vadya violate violation waldenberg walking wasner wasnt weighed win woman word wrong wrote year yehuda yezer yod yoma yoreh yosef young yourself",
+ "words": 2887,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

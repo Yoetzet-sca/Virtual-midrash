@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2381030226",
+ "title": "\"Peri\" or \"Pheri\"?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction: \"Peri\" or \"Feri\"?",
+   "about": "pronunciation of the berakha on grape juice and wine"
+  },
+  {
+   "at": 54,
+   "title": "Dikduk Rules of Begadkefat and Ehevi",
+   "about": "rules for dagesh and refuya letters"
+  },
+  {
+   "at": 154,
+   "title": "Or LeSion vs. Rabbi Meir Mazuz",
+   "about": "Hakham Ben Sion Abba Shaul, Siddur Ish Masliah, and Yabia Omer"
+  },
+  {
+   "at": 257,
+   "title": "Pausing on the Verb Boreh",
+   "about": "precedents in the Torah for peri retaining a dagesh"
+  },
+  {
+   "at": 371,
+   "title": "Grammar in En Kelohenu",
+   "about": "pronunciation of the kaf following an Ehevi letter in Mi Kelohenu"
+  },
+  {
+   "at": 420,
+   "title": "The Second Mi Kamokha in Az Yashir",
+   "about": "Bet Yosef, Orhot Hayim, and the concern of Pesel Mikha"
+  },
+  {
+   "at": 638,
+   "title": "Following Tradition in Tefilla",
+   "about": "maintaining ancestral custom despite grammatical queries"
+  }
+ ],
+ "unsupported": [
+  "debate",
+  "governing",
+  "begadkefat",
+  "contrasting",
+  "sion",
+  "abba",
+  "meir",
+  "idea",
+  "irregularities",
+  "kamokha",
+  "explained",
+  "tradition"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the grammatical debate over whether to pronounce the berakha as \"Boreh peri\" or \"Boreh feri.\" He explains the dikduk rules governing Begadkefat after Ehevi letters, contrasting the view of Hakham Ben Sion Abba Shaul with Rabbi Meir Mazuz and the idea of pausing after the verb. He also analyzes other pronunciation irregularities in prayer, such as En Kelohenu and the second \"Mi kamokha\" in Az Yashir as explained by the Bet Yosef and Orhot Hayim.",
+ "subjects": [
+  "Pronunciation of Boreh Peri vs. Boreh Feri",
+  "Dikduk rules of Begadkefat and Ehevi",
+  "Hakham Ben Sion Abba Shaul in Or LeSion",
+  "Rabbi Meir Mazuz and Siddur Ish Masliah",
+  "Grammatical pause after the verb Boreh",
+  "Pronunciation of En Kelohenu",
+  "Az Yashir and the pronunciation of Mi Kamokha",
+  "Bet Yosef and Orhot Hayim on Pesel Mikha"
+ ],
+ "questions": [
+  "Why do some authorities recommend saying \"Boreh feri\" instead of \"Boreh peri\"?",
+  "What grammatical justification exists for keeping the dagesh in the word \"peri\" after \"boreh\"?",
+  "Why is there a dagesh in the second \"Mi kamokha\" in Az Yashir according to the Bet Yosef and Orhot Hayim?",
+  "Why do sidurim vary in how they print the kaf in \"Mi khelohenu\"?",
+  "Should someone change their traditional pronunciation of Boreh Peri HaGafen based on dikduk?"
+ ],
+ "quality": "good",
+ "terms": "thats word pity first youre boreh saying cha dagesh should peri time torah mocha aleph rules sidur baruch bet didnt ehevi focus kefet laws letters listen people rabbi second words beget comes david day dikduk example feri grammar hagafin hayim instead kaf morning next pasuk pause person read reason situation suggests taught together address always answer asked based different dont fine following follows gefen goes great hashem hebrew issue kiryat letter mazuz micha opposed orhot pesel place pronounce que rabbis refuya result sense seton shalom sometimes still terrible understand walking writes abraham according adjusted adonai afterwards almost alternatively amsu another atnach berachah cant change circumstance circumstances clear come consistent doesnt dot dust ends eno even everybody father firi fitty foremost friday furthermore gimal grade hagefin half hearing hes idol imagine imagining inconsistent ish ive jewish kiryati koneh left look made maintain maran matter mentioned mich michah might mikha name noun ones ose others pausing pesukim piri question rationale reading remember sefer sentence settles several shabbat shamaim sidurim siman since sound sounds speak suggestion taamim teacher tefilot therefore theres told vaaretz vav verb whats world wrong yamsuf yod youd abashaul able accord adama addresses adonenu aharon alav although altogether amonai amount anew anyone anytime approached appropriate ashkenazic atzmotai aware baelim basis beforehand beg beginning believe ben best bnai bnei books boy briefly called came carey carrying case certain certainly chacham chalik chalikdet changed checked class clearly concept conclude concludes connected context contexts continue conversation correct crafting creation crept dach dalet dealing degushah description details develop developed differences digesh dihduk dik direction disagreeing discuss distinguish driven drowning duk earlier egypt either elohenu end enke envision etz ever every exception excuse exist existent fact feeling feh fill fin final find finish finny fix followed forth four france front gafen gaffen gapen geffen gods good goodness grades grammatically grandfather grape ground hagefen hagefim hagif hagifin hakadosh hands happens hatorah havent hevi himself hold ill imagined inconsistencies initial interaction interesting isnt israel josh juice kafbet kal keep kelohenu kiddush knew knowledge kof kol kshaot lamedaled languages last later learned least legend less likewise listening livracha lokenu lomar looking ltion mahsurim make makes masechet matzliach matzliah means meant meduktak meil memvav mention mentioning mentions messages mickey midakdik middle midrash midrashic midrashim mikado mikelo mila milunil minutiae mistake mizmor mizmorim morah moro mother nouns number nun old omer onto ora order overlook perek pizze places points position prayer pretty previous preyagethe principle problem pronunciation proper put putting questions realities realizing reasons recall recounted referenced resh respect rest rishonim rotten rule sanhedrin section seemingly seems seen sent set setten shahrit sheelot shel shofetim short shouldnt show sidor simple single siona sites six southern specific specifically starting starts stealing suf supposed sure taf talk talked teaching tefillah tefillot tehillim tell thinking third though thought throughout tikkun times tishabot tomarna took torahs true truth tsefilot turn twice uboreh unique unless using varuch vchen veget vet vividly wait week whether wine wondered worship written wrote yaakov yabia yahavedat yashir yerushalayim yisrael yom yosef yoter zikrono",
+ "words": 2225,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

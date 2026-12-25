@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:b49e778e-dda5-4847-8824-c5d37d8247a3",
+ "title": "Tetzaveh: Rabbi Ricky Hidary on the Kohen Gadol's garments",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 51,
+   "title": "Uniform of the Kohen Gadol",
+   "about": "clothing, responsibility, uniform"
+  },
+  {
+   "at": 153,
+   "title": "The Sis, Ephod, and Hoshen",
+   "about": "Sis, Ephod, Hoshen, Tefillin, Sisit"
+  },
+  {
+   "at": 360,
+   "title": "The Urim VeTumim",
+   "about": "Hoshen, Urim VeTumim, Sefer Bemidbar"
+  },
+  {
+   "at": 462,
+   "title": "Rashi and the Story of Shaul",
+   "about": "Rashi, Sefer Shemuel, Yonatan, lottery"
+  },
+  {
+   "at": 613,
+   "title": "Targum HaShivim and Divine Lottery",
+   "about": "Targum HaShivim, Urim, Tumim"
+  },
+  {
+   "at": 735,
+   "title": "Consulting Torah Leadership",
+   "about": "political leaders, Kohanim, Hakham Ovadia Yosef"
+  }
+ ],
+ "unsupported": [
+  "relates",
+  "described",
+  "practice",
+  "authorities"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ricky Hidary discusses the Bigde Kehuna in Parashat Tessave and how clothing like the Sis, Ephod, and Hoshen relates to Tefillin and Sisit. He examines different explanations of the Urim VeTumim, including Rashi's interpretation, a lottery described in Sefer Shemuel, and the practice of political leaders consulting Torah authorities.",
+ "subjects": [
+  "Parashat Tessave",
+  "Bigde Kohen Gadol",
+  "Sis, Ephod, and Hoshen",
+  "Tefillin and Sisit",
+  "Urim VeTumim",
+  "Rashi",
+  "Sefer Shemuel and King Shaul",
+  "Targum HaShivim",
+  "Hakham Ovadia Yosef"
+ ],
+ "questions": [
+  "How does the clothing of the Kohen Gadol relate to Tefillin and Sisit?",
+  "What are the different explanations for how the Urim VeTumim worked?",
+  "How did King Shaul consult the Urim VeTumim in Sefer Shemuel?",
+  "Why did leaders consult the Kohen Gadol before going to war?"
+ ],
+ "quality": "good",
+ "terms": "thats urim kohen hes gadol hashem put people uniform dont nation parashat sitzit son another everybody good shaul should theres time wear exactly hashems heart light make rabbi stones thank tribes wearing yonatan always answer ask bigdeh consult different leader lottery means point seats shoulders tamim thinking university vtumim wears approach ate back based betumim certain clothing didnt forehead four head honey important insignia interesting job kohanim learned letters look meaning might mishpat names needs next person political role side similar six someone spiritual still stories story sure talk theyre tifilin today torah udim used war week actual asked asking breastplate call came carefully choshen come comes commandments community concentrate curse cursed doesnt due elazar else ephod ever every everyone exchange feel fight first hakohen hear hostage huge ill interpretation israel item kill king koen learn linda made makes military mind name neviim nice often ourselves parasha parchment pasuk piv pocket podcast professional purim qohan question rabbis rashi religious responsibilities responsibility rishonim robe robin sefer shabbat shoulder sissit sounds special spoils stand tefillin tepulin tsaveh turns using various vittumim wasnt weeks weight welcome whats whole word work worked write yale abet accordance across adds against ago altogether amazing ami among ancient anyone approaches apron areas aror around articles associated atone atonement avadji away basics bechol beda bemishpat ben beneficial best bet bigde black blank blessed bring bturim carrying chapter chief chosh classes clear cohen colors coming commander concentrated concentration consultation consulted consulting cool course dad day death decades decide deciding decisions deeper description detailed devoted devoting die divinely doctor doctors effect effective eight either elevating enemy ester ethics even everybodys except excited expands fact fantastic fascinating feeling felt finds firefighter focus focused follows form forward general gets gift give giving government greek growth guided guilty guys halachot hamikdash hashivim hat havatamin hazan headband heard hebrew hello help helping hints hittery hold holidays holy honored hosts however immediately indicate iniquity inject inquired interacting interest interpreted interviews items ive joining kehuna key kistisa knew kodesh kwen last later leadership levavchem level lhashem likely likes listened literally long looking main mamlechet meeting megillah megillat metal midbar mini miraculously mitzumi mitzvot moshe multiple must national nations night notes nurse ochosh odi officer ones open opinion orem orerecha parashah parts past pelestim pelishtim perfect physical pieces place plate play plus police portuguese pray prayer pretty probably pun putting rabbinate random reference referring regular relevance remember reminiscent repentance represent respect response rich ricky ronnie sacrifice safety sages saying seems seriousness shabbatim shaliyat shalom shalosh shelya shemuel shield shirt shorts shourim show shul sibur significant sinned sitz skipped slice slip small society somebody somehow sorry spanish spirit step strategy strive structure successful symbolism synagogue take takes tam targum teach techeret tells tesaveh teshuva teshuvot tetzaveh thinks third times together tomim took torahs translation tribe true tumim tzavar udi unity upon urimit urimitumim urimvit vapashat vavke view wants whatever whos within wonder wonderful words wore wouldnt writes written wrong yahshua year yeshiva yosef youre youve yudke zachor zagor",
+ "words": 2501,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
