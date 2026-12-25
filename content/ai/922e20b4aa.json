@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2345289242",
+ "title": "Raising Your Voice in Tefilah & Keriat Shema",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Audibility in Keriat Shema and Berachot",
+   "about": "Mishnaic opinions in Berachot on whether one must hear their own recitation."
+  },
+  {
+   "at": 101,
+   "title": "Reciting Prayers in a Loud Environment",
+   "about": "The question of praying in loud settings such as ballgames or crowded synagogues."
+  },
+  {
+   "at": 151,
+   "title": "Tur and Gemara on Hana's Silent Prayer",
+   "about": "Sources in Shemuel, the Gemara, and the Tur regarding raising one's voice in prayer."
+  },
+  {
+   "at": 344,
+   "title": "Sifte Hakhamim and Later Authorities",
+   "about": "Hesed La'alafim, Sifte Hakhamim on Moshe in Shemot, and Rabbi Chaim Kanievsky."
+  },
+  {
+   "at": 449,
+   "title": "The Netziv on Keriat Shema vs. Tefilah",
+   "about": "Netziv's distinction between hearing Keriat Shema and silent Tefilah in She'iltot."
+  },
+  {
+   "at": 630,
+   "title": "Practical Halakha and Summary",
+   "about": "Conclusions on moving the lips and handling loud environments during prayer."
+  }
+ ],
+ "unsupported": [
+  "halakhic",
+  "requirement",
+  "reciting",
+  "applies",
+  "settings",
+  "crowded",
+  "talmudic",
+  "principles",
+  "overcome",
+  "external",
+  "environment",
+  "later",
+  "authorities"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores the halakhic requirement to hear one's own voice when reciting Keriat Shema, Tefilah, and Berakhot. He examines how this obligation applies in noisy settings, such as a loud Bet Knesset or other crowded venues. The lesson analyzes talmudic principles, Hana's prayer, and commentaries addressing whether one needs to overcome external noise.",
+ "subjects": [
+  "Reciting Keriat Shema audibly",
+  "Masekhet Berachot",
+  "Tefilah in a noisy environment",
+  "Hana's prayer in Shemuel",
+  "Tur Siman 101",
+  "The Netziv on She'iltot",
+  "Rabbi Chaim Kanievsky",
+  "Sifte Hakhamim on Moshe's prayer in Shemot"
+ ],
+ "questions": [
+  "Does a person need to hear their own voice when reciting Keriat Shema or Tefilah?",
+  "What should a person do if praying in a very noisy environment?",
+  "What lessons do the Gemara and Tur derive from Hana's prayer?",
+  "How does the Netziv distinguish between Keriat Shema and Tefilah regarding audibility?"
+ ],
+ "quality": "good",
+ "terms": "youre shema hear situation need loud voice saying thats kiryat praying words approach gemara context didnt dont heard mishnah prayer rabbi raise tosefta comes ears even fulfill halacha halakha make matter person regards should theres able berachot chaim equal hana lecha per silently tefillah time tur aleph alternatively amida analysis asked based beginning bet book certain else hachamim hopefully ideally issue kiriach kof logic medium mentions middle normal probably reason recorded remember shout sifteh silent statement suggests tehillah three yosei although arbach aruch audible ballgame bioseh circumstance class commentary contrast core dealing end everyone extent false famous gadol hanna hearing however importantly interesting interestingly kanievsky kavana kiriath knesset kolo learning lenient level lips loaleinu look masechet means megillah might mitzvah moshe moving nitziv noises noisy normally order pasuk people place prophets raised reads rish seem sheiltot shes shlomo shohan shouted shouting siman situations spectrum supposed take though tosef true writes yasah yisrael yosef yoseh abad absolute absolutely accept according addressed adonai ago agree alan albeit alevavecha alma always amen answers anyway appear apply approaches articulating ask assists assume assumes asvar audibility audibly avad away back bank baruch become beit bekol believe berakhot best beyond bidiavad big bitfilah bitfilato bowl brief came cant certainly chachamim chatechila chet chilakal cites clear comfortable conclude continues contradiction conversation course daat days dea definition depends depth derasha describes description developed dibur different disagrees dissenting distinguishes doesnt drunk earliest easy either elaborate eliyahu emerge emuna ends enmesh enough enters equation example exciting excuse extension extreme extremes eyes fact fashion father first focus following footnotes frogs fulfillment furthermore game gemaras gemarashi general gima gimal given god goes good ground grounds haggadah hakarmel halakhot halichot hamakbia hamashmia haqamim har harezem hashas hatorah havent heara heart help heres hesed hilchot himself hove idea ideal imagine individual initially instead intention intentionality irrespective kafa kanievski kapdalit katanzayin keriat knowledge kotel laalafim lap large learn learned least leniency leolam leoznav letochuznav life likened likewise line listen lkulei looked louder maalif maaseh made maintain maintains makat makes making mashiyosev mashmiah massechit melachi mem memories merge method mikitnei min mipiv mishkan moment morning mouth must needs negative netzev netziv new next nota obligation omer opening opinions opportunities opposed others otherwise page parashat past perek perkaf persons pesach pesukim play point pointed positive poskine possibilities practically pragmatically pray presented promised proof properly provided qualification question quoted quotes raavad rabbinic raising read reasons recall reference romans rome safeq safik saif scorned seems sefe semi sense senses separate sheiltah shemaan shemot shemuel shilo shilomo shouldnt sifte silence sim sitting sivte small smile someone sounds speak specifically spilled spite stands start started step still story sughya sugiah sugiyah summarize surrounded talking tehillan terms terse text theoretical theyre third torah trouble trust truth try ture type understand understands unfortunately unideal upon uttering vayetchanan vayikrau veamen vein voices wasnt whats whether whisper wide without word wouldnt wrote yamashmia yedeh youd youll yourself zahman zalman zone",
+ "words": 2100,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
