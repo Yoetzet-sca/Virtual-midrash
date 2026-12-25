@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:4cb30ecd-6e20-4aa9-8abd-ff2c2089c3ce",
+ "title": "Beresheet: Cain and Hevel",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Chapter 4 of Beresheet",
+   "about": "Parashat Beresheet, transition from creation to interpersonal sin"
+  },
+  {
+   "at": 101,
+   "title": "Birth of Kayin and Hevel",
+   "about": "Havah naming Kayin, older sibling psychology, birth of Hevel"
+  },
+  {
+   "at": 206,
+   "title": "The Offerings and the First Murder",
+   "about": "Sacrifices of fruit and firstborn animals, jealousy, murder"
+  },
+  {
+   "at": 324,
+   "title": "Human Nature and the Need for Torah",
+   "about": "State of nature, Abraham Abinu, Sedaka and Mishpat, potential for trade"
+  },
+  {
+   "at": 369,
+   "title": "Understanding Betselem Elohim",
+   "about": "Rambam on human intellect, reason, speech, free will"
+  },
+  {
+   "at": 487,
+   "title": "Animal Instincts Versus Divine Potential",
+   "about": "Hobbes and Rousseau, animal instincts versus angelic qualities"
+  },
+  {
+   "at": 553,
+   "title": "Kayin and Hevel as Prototypes",
+   "about": "Models of cooperation versus destruction for all human relationships"
+  }
+ ],
+ "unsupported": [
+  "concept",
+  "distinguishing",
+  "conversation",
+  "ethical",
+  "ideals",
+  "necessary",
+  "channel",
+  "cooperation",
+  "birth",
+  "offerings",
+  "versus",
+  "potential"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ricky Hittery discusses the story of Kayin and Hevel in Parashat Beresheet, exploring why the Torah begins interpersonal human history with sibling rivalry and murder. He explains the concept of Betselem Elohim through the Rambam, distinguishing human intellect and free will from natural animal instincts. The conversation emphasizes how the Torah, ethical laws, and the ideals of Abraham Abinu are necessary to channel human nature toward cooperation rather than destruction.",
+ "subjects": [
+  "Parashat Beresheet",
+  "Story of Kayin and Hevel",
+  "Sibling rivalry and the first murder",
+  "Offerings of Kayin and Hevel",
+  "Human nature and jealousy",
+  "Betselem Elohim",
+  "The Rambam on intellect and free will",
+  "Abraham Abinu and Sedaka u-Mishpat"
+ ],
+ "questions": [
+  "Why does the Torah record a violent story between brothers so early in Beresheet?",
+  "What was the difference between the offerings brought by Kayin and Hevel?",
+  "What does it mean that humans are created Betselem Elohim according to the Rambam?",
+  "Are human beings naturally good or naturally prone to destructive rivalry?",
+  "How does the story of Kayin and Hevel demonstrate the need for Torah and ethics?"
+ ],
+ "quality": "good",
+ "terms": "human first hashem good beings story people brother great together torah world another child need thank thats three animals beginning bereshit brothers cain creating elokim even hevel hopefully naturally sharing should start state ability against bad best better chapters coming competition create created dont feel fruit god greater hand instead jealousy kain kids make nature necessarily new ourselves podcast rabbi rather relationship robin sin teach theyre without youre acquired adam amazing animal attention automatically baby book born brings bselem certainly come consequences control degree everybody everybodys everyone excess family fundamental havel healthy hes home humans imagine isnt kayin kid lukim means might mother murder must natural next parashah place question sacrifice selem shabbat shalom society special steal system thought true use work younger abilities abraham absolutely accepted act actions adonai advanced already always angels area avinu away balance bear beautiful become beda belief beyond bid brought btselem build bullied bully business careful chain chapter chava cheat childrens closest colleagues comes commandment communities community connect continuing contradict cooperate corrupt cousins creates creation creative dad david defying desires destruction didnt disobey divine doesnt eating education either elohim emotions emphasize emphasizes environment episode ethics fact fantastic farmer father favorite feels fight finds firstborn focus food four fourth free friends generous getting give gives giving goals godly gods goes goodbye grain grandmother greatest growing guiding happen happiest happiness head hello help hittery hmm hobbes hope host house idea ideas ignoring image inclinated inclined influence ingredients instant instinct intellect ish jam jealous jealousies kaniti kayins kill last law laws lead leadership learned leave lie listening lonely look love lowest made material meat milk minds mishpat name names nation negative nicer often old older others packed partners pasuk pedek perhaps person philosophers plan possibility prospered prosperity prototypes psychology put quality quite rage raise rambam reason releasing religion rely remind resources ricky righteous rise rivalry robo ronnie rousseau saw saying sees selim serve share shepherd shoes sibling siblings siddhaqah simchat sisters someone sounds space species speech starts stay stories strong surprisingly takes taking taled talk talked talks teasing telling tend therell throat time today total towards traded training tuned tzalem ultimately understanding unfolding unless unlike upon used violent wait warning week whats whether wool workplace year years yourself",
+ "words": 1591,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

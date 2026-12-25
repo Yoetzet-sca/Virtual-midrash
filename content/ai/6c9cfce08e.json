@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:084c41ab-8a0e-430d-bf8a-8b49546f02fe",
+ "title": "Unpacking Midrash Perashat Pequdei Episode 2 - Hashem’s House",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 46,
+   "title": "The Mishkan as Testimony",
+   "about": "Mishkan of Edut and Rabbi Shimon ben Rabbi Yisrael"
+  },
+  {
+   "at": 95,
+   "title": "Parable of the King",
+   "about": "a king parting from a woman and rekindling the relationship"
+  },
+  {
+   "at": 195,
+   "title": "Idol Worship and Forgiveness",
+   "about": "Har Sinai, the nations' reaction, and Moshe Rabbenu praying"
+  },
+  {
+   "at": 249,
+   "title": "Hashem's Permanent Home",
+   "about": "building the Mishkan as proof of Hashem living among them"
+  },
+  {
+   "at": 349,
+   "title": "Returning to Hashem and Forgiving Others",
+   "about": "Yonah, unsevered ties, and foregoing kavod to forgive"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on the first pasuk of Parashat Pekudei regarding why the Mishkan is called a testimony. He discusses a parable of a king returning to a woman after a fight to explain how the Mishkan showed the world that Hashem forgave the Jewish people for worshiping an idol. He also discusses how this teaches people to pursue forgiveness, forego personal kavod, and rekindle relationships.",
+ "subjects": [
+  "Parashat Pekudei",
+  "Mishkan of Edut",
+  "Rabbi Shimon ben Rabbi Yisrael",
+  "Parable of the king and the woman",
+  "Har Sinai and idol worship",
+  "Moshe Rabbenu asking forgiveness",
+  "Building a home for Hashem",
+  "Yonah in the whale",
+  "The trait of forgiveness and kavod"
+ ],
+ "questions": [
+  "What does the Midrash say the Mishkan is a testimony of?",
+  "How does the parable of the king explain the testimony of the Mishkan?",
+  "What did Moshe Rabbenu ask Hashem after the Jewish people were forgiven?",
+  "Can a person ever completely sever their tie with Hashem?",
+  "What does Hashem's house teach about forgiving other people?"
+ ],
+ "quality": "good",
+ "terms": "people back hashem relationship jewish mishkan day testimony forgave baruch hakadosh nonetheless coming cut midrash never rabbi torah world bad deep fight forgive forgiveness king lord moshe number olam rekindle together willing able accounting amad answer behalf ben borei called came come comes comparable completely discussed easy fact far find first gives great har hes hope house idols inside live loves message midst neighbors palace parashat pasuk rabbeinu ready severed shimon should show sinai sometimes son tells testament thank thats theres today tremendous wanted worship yisrael 24th adar ahead always amazing amount anonymously ask asks attempt azava beds beginning believe belly bnikhava bode bottom brings brought build building byizchak case challenges character chibbeh class clear community comparison constitution continue conversation couldnt course crime days despite different difficult difficulties donated donations drink eat edut even everyone explicit fascinating fighting finally foot forego forever forgiving forward give given goes haem hanimshal happened heart home human idol impossible kaasa kach kavod keria knew last latifa lava lea leave liiluy lives love loved loving lthnei marry matter meir melech memory mending miki misora mitzvot moment money mountain move nation nations nearly needs nimshal nishmato nothing obstacles obvious ocean ones ourselves parable parashah part past perhaps permanent person pikudah pikudeh priests read reading reads rekindled rekindling relation relationships repaired repairing rest return saying sefer sever shalom shavua shemachal shemot situation standing stands still students takes talked tell testify therefore though ties time tiskeh told tov trait uliyameem unpacking veviyam vtisrael ways weeks went whale woman worshiped yesterday yonah youre",
+ "words": 1050,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

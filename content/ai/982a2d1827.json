@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2381031483",
+ "title": "Shoftim Rashi 4",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Moving Boundary Markers",
+   "about": "gvul, stealing land, competition"
+  },
+  {
+   "at": 160,
+   "title": "Testimony of One Witness",
+   "about": "ed, shebu'ah, monetary penalties"
+  },
+  {
+   "at": 356,
+   "title": "Spoken Testimony and Languages",
+   "about": "verbal testimony, Sanhedrin, Bigtan and Teresh"
+  },
+  {
+   "at": 510,
+   "title": "Standing in Court",
+   "about": "ed hamas, witnesses standing, judges"
+  },
+  {
+   "at": 814,
+   "title": "Courts of Twenty-Three Judges",
+   "about": "capital cases, murder, unanimous verdict"
+  },
+  {
+   "at": 905,
+   "title": "Questioning Witnesses with Hakirot",
+   "about": "hakirot, main details, date and time"
+  },
+  {
+   "at": 1061,
+   "title": "Edim Zomemim and Ka'asher Zamam",
+   "about": "false witnesses, mezid, penalties"
+  },
+  {
+   "at": 1272,
+   "title": "False Testimony in Bat Kohen Cases",
+   "about": "serefa, henek, ahiv, Masekhet Sanhedrin"
+  }
+ ],
+ "unsupported": [
+  "pesukim",
+  "power",
+  "exposed",
+  "execution",
+  "spoken",
+  "twenty",
+  "cases"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer teaches pesukim and Rashi in Parashat Shoftim about moving boundary markers and the testimony of witnesses in Bet Din. He explains the power of a single witness to cause an oath, the rule against using an interpreter, and the questioning of witnesses. He also discusses edim zomemim, including what happens when their testimony is exposed before or after an execution.",
+ "subjects": [
+  "Parashat Shoftim",
+  "Hasagat Gbul",
+  "Testimony of a single witness",
+  "Shebu'ah",
+  "Sanhedrin knowing seventy languages",
+  "Bigtan and Teresh",
+  "Questioning witnesses with hakirot",
+  "Edim zomemim",
+  "Ka'asher zamam velo ka'asher asah",
+  "Bat Kohen and court penalties"
+ ],
+ "questions": [
+  "What can a single witness accomplish in a Jewish court?",
+  "Why did the judges of the Sanhedrin have to know seventy languages?",
+  "What happens if the court discovers witnesses lied only after the defendant was executed?",
+  "What death penalty do edim zomemim receive if they testified falsely about a bat Kohen?"
+ ],
+ "quality": "good",
+ "terms": "guy thats testimony cant witnesses pasuk witness dont doesnt theyre need penalty swear hes rashi therefore find judges kill means saw torah saying tell theres able edim lying yep youre every gets guys somebody talking thank theyll true allowed back didnt friend give happened killed nothing people question take yud adultery against come convict death echad even hashem kohen language make person stand standing statement testifying whatever word aleph already around ask based bat contradict couldnt court defendant enemy exactly falsely fellow finish free friends front good hear hold home intended interpreter investigate judge knows kol languages litigants man moving murder never next oclock patur put questions sanhedrin steal try trying valid werent whats women accept ador affidavit afternoon amen amrissa asheh asher ashi bad baesh believe bet betim boundary brother brothers came care case caused chene chenik citizen date details difference dina directly discount dish disqualified either ends enemies enough exception exist face false feel fine foreign gadol hamas happens hook idea irrelevant israel jail khinik killer late law learn lend lent level lied loan machloket main minute monetary mordechai mouth negate nikes order outside overpower penalize place plaintiff point problem reason remember remove reuven rule sekilah selefah serefa shes sigmium sin society sorry stealing stringent strong sure technicality tells time tisaref today top tribes used verbal walks wasnt wearing whole wrong zamam zero 30th aamadu absolutely achah adon adonai afraid ahead aister ait akum amal amdhu america among anashim anavi anybody apishne applies archi arrow asam august automatically aval aviyah avon avsne awe baad backwards bana baru baruch basuk behind best better bible biktan binyan bittin boel bokir boundaries bow boy break brings business called calling capital carefully carry ceremony chakira chakirot chenek chet chineh chodesh choose city colluding collusion color commits competing competition contradicting course courts dalet daughter david day dead decha decide deeds defendants different din dino disagree discounted dished dollars done door dorv double earlier eenashim ehem elim else elul emar embedding encroach encroached end everyone everywhere evil exact examine example except exclusion executed existed expanding eyes fact familiar far fasuk feed field finally finds fire first form forth found fourth fun game gbarah gemara general george getschinnik ghenek gila given gone gray great guf guilty gvul haanashim haid hakadosh hakirot hakohen halacha hand harib hariv haron hatat haveroh haverot headache heard hedri herek hina hitev house hundred ill inquiry intend intending intentionally invalid invention investigation invoke ish ishkohen jew jewish joe kaasheh kamhu kamu ken kereg ketubah kilah kitachel knew ktubah laannot lachiv lahim lashes last later lawyer lawyers least leman les letoch lie limaneh listen look looking lthne lznot maalatasi machlok makes male mammon marker markers masechit matamud may mechalelet men mentioned mercy mezid midst might minimum mitah money mordecai morning moshe move muda multiple murderer murderers murdering nahala name needed needs new nobody nuisance oath obligation officiating onesh onish opening opposed original page parashat parat part pasukah pasukurhet payments peak perek physical plaintiffs points posseh preliminary prices properties protect punishment puzzle qualified questioned rabbi realize reasons rehna responsibility rest reuvens roam rosh rousk run sadat sadeh salafah sanit sarah scenario senefa serifah shabbat shahedim shaker shavuah shebatora shemuel shenayim shenei shevet shevets shil shirvit shivet shlo shnaiim shoes shoftim shopeetim should show shvuah side simple single singular sitting situation slept someones somethings sometimes sounds source speaking started starve stopped story strangulation strength subpoena subscribe suffer sword sworn tadzaim tedesh ten tenth testified testify teth texolv themselves thereby though thought three throw times together told tomorrow totally tov transfer transgressed tried tuesday turn types ubat unanimous undercutting understand understood unless validity van vat vdarashua vealok vechelo velo vish vital viticha walk wants watching wedding weeks weight whether white whoever whos wife without woman wont work worse worthless wrap writer writing written yankee yesterday youll zaman zaq zeb zerishot zhamam zomimim לפני",
+ "words": 3289,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

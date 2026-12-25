@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:aafac307-7553-4f43-a4bf-24c9c33daffb",
+ "title": "Unpacking Midrash Perashat Vayiqra Episode 5 - God and Man",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Stealing in Parashat Vayikra",
+   "about": "the thief giving back what was stolen"
+  },
+  {
+   "at": 98,
+   "title": "Ganav and Gazlan Penalties",
+   "about": "paying double, four, or five times"
+  },
+  {
+   "at": 146,
+   "title": "Rabbi Yohanan ben Zakkai's Answer",
+   "about": "fear of people versus fear of God"
+  },
+  {
+   "at": 244,
+   "title": "Rabbi Yohanan ben Zakkai in Masekhet Berachot",
+   "about": "deathbed blessing to his students"
+  },
+  {
+   "at": 293,
+   "title": "Private Actions Before Borei Olam",
+   "about": "being tocho kebaro and God watching"
+  }
+ ],
+ "unsupported": [
+  "severely",
+  "brings",
+  "acting",
+  "penalties",
+  "actions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Vayikra discussing why the Torah punishes a ganav more severely than a gazlan. He presents the explanation of Rabbi Yohanan ben Zakkai regarding a thief who fears people more than Hashem. He also brings a teaching from Masekhet Berachot about having fear of heaven and acting in private as one does in public.",
+ "subjects": [
+  "Parashat Vayikra",
+  "Laws of a ganav and a gazlan",
+  "Rabbi Yohanan ben Zakkai",
+  "Double, four, and five times payments",
+  "Masekhet Berachot",
+  "Fear of heaven",
+  "Fear of people",
+  "Borei Olam watching in private",
+  "Tocho kebaro"
+ ],
+ "questions": [
+  "Why does the Torah punish a ganav more than a gazlan?",
+  "What did Rabbi Yohanan ben Zakkai answer regarding one who steals in secret?",
+  "What was Rabbi Yohanan ben Zakkai's final message to his students in Masekhet Berachot?",
+  "How does Borei Olam view a person's conduct in private compared to in public?"
+ ],
+ "quality": "good",
+ "terms": "god people hes doesnt ganav gazlan day dont make sure night stole thief afraid cant care caught message should students thats times type whatever youre amar back ben bin borei commit end eyes front give middle midrash olam private public rabbi someone therefore torah violating watching zakkai accident alehem amount apparently ask behind crime darkness different dying fact famous fear gods hope item knows least life live meaning nobody parasha pay put question reacts sold steal talk today understand upstanding view went wrong yohanan zakai aan account ahead always amazing amru amrulo answered asked asks bad barachenu behave believes berachot bets bless bochanan bothers broad called came certain citizens clarify class clear closed closers constantly continue conversation daylight deathbed degrading determine discussed discusses doors double either enough equal equally everyone evidikavadkana father fifth five four gemara ghazlan goes gonav great halavai happened hashem hear heaven hishwa however humbling ill important ish items kavchera keeping kifaro kono kvod lavad laws leo leon lesson liilui lkhvod loishwakavod look lord loving man masechet matter may meant memory minaboreh minhaanashim mipachet mitireh money mutbet nishmatov nissan object ochanan page parashat penyeleeno person picture preserve punished punishment puts rabbenu ramifications realize recognize regard regine reputation respect responds saying second sees servant seter sheinu sin situation somebody sorry sponsored stand stealing steals strict stringent synagogue take talmida tawel tell temple thinks thought thoughts time tohog truly turn types understands understood unheard unpacking unsaid vayikra vlo vzeh weeks weve willing word writes years yochanan zeh",
+ "words": 1097,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

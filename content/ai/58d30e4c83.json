@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "richard-tobias:dfc920f3-5862-42c9-96e1-876f48c507f0",
  "title": "Unpacking Midrash Perashat Shemini Episode 3 - Show Then Tell",
@@ -8,66 +8,52 @@
  "chapters": [
   {
    "at": 1,
-   "title": "Introduction and the Laws of Kashrut",
-   "about": "Parashat Shemini kashrut signs"
+   "title": "Kashrut in Parashat Shemini",
+   "about": "Sefer Vayikra, laws of kashrut, kosher signs"
   },
   {
    "at": 53,
-   "title": "The Midrash on the Word Zot",
-   "about": "Midrash question on pasuk phrasing"
+   "title": "The question on the word zot",
+   "about": "Midrash, pasuk, zot ha-chaya asher tokhlu"
   },
   {
    "at": 101,
-   "title": "Moshe Demonstrating the Kosher Species",
-   "about": "Moshe holding animals birds fish insects"
+   "title": "Moshe Rabbenu shows the animals",
+   "about": "holding animals, birds, fish, insects, kosher signs"
   },
   {
    "at": 197,
-   "title": "Visual Learning in Education",
-   "about": "auditory versus visual learning styles"
+   "title": "Visual learning in education",
+   "about": "audio learners, visual learners, classroom teaching"
   },
   {
    "at": 247,
-   "title": "Parenting by Showing Rather Than Telling",
-   "about": "demonstrating behavior and breaking down steps"
+   "title": "Parenting by showing and telling",
+   "about": "parenting, showing children, clear understanding"
   }
  ],
  "unsupported": [
-  "taught",
-  "physically",
-  "creature",
-  "draws",
+  "verses",
+  "connects",
   "power",
-  "demonstration",
-  "verbal",
-  "instruction",
-  "alone",
-  "highlights",
-  "concepts",
-  "oriented",
-  "rather"
+  "instead"
  ],
- "claims": [
-  "\"Rabbi Tobias examines a Midrash on Parashat Shemini describing how Moshe taught the laws of kashrut by physically showing each creature to the Jewish people\": Rabbi Tobias is not mentioned in the transcript."
- ],
- "summary": "Rabbi Tobias examines a Midrash on Parashat Shemini describing how Moshe taught the laws of kashrut by physically showing each creature to the Jewish people. The class draws practical lessons for parenting and education on the power of visual demonstration over verbal instruction alone. It highlights the need to break down concepts visually for children in a sight-oriented world.",
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a Midrash on Parashat Shemini regarding the word zot in the verses about kashrut. He explains how Moshe Rabbenu held each animal, bird, fish, and insect to show the Jewish people what they can and cannot eat. He connects this teaching to education and parenting, explaining the power of visual learning and showing children what to do instead of only telling them.",
  "subjects": [
   "Parashat Shemini",
-  "Sefer Vayikra",
   "Laws of kashrut",
+  "Moshe Rabbenu",
   "Signs of kosher animals",
-  "The word Zot in the Midrash",
-  "Moshe Rabbenu holding each animal",
-  "Visual learning versus auditory learning",
-  "Parenting by demonstration"
+  "Visual learning",
+  "Education and parenting"
  ],
  "questions": [
-  "What question does the Midrash raise regarding the word 'zot' in the laws of kashrut?",
-  "How did Moshe demonstrate which animals, fish, birds, and insects were permitted to eat?",
-  "What lesson does Moshe's teaching method provide for parents and educators?",
-  "Why is visual demonstration often more effective than repeated verbal instruction?"
+  "What does the Midrash explain about the word zot in Parashat Shemini?",
+  "How did Moshe Rabbenu teach the Jewish people the signs of kosher animals, birds, fish, and insects?",
+  "What can parents and teachers learn from how Moshe Rabbenu taught the laws of kashrut?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "eat people show animals animal important tell dont midrash understand visual break education exactly jewish learn showed signs zot cant children comes day different ele grabbed kashrut laws learners may message moshe need ones parasha parenting pasuk repeat sometimes talking teshaketsu trying youre yourself asher bird birds chew child creepy cud david demonstrate fish hand hope insects kosher look needs next picture play shama sight split teach thats ways words 25th ahead amazing anymore applies ashera audio bad beafot beautiful behema ben bug chaya clarity class classroom clearly coming consistent continue conversation course crawler crawlers create diagrams difference discusses discussing effect ela enough esk even eventually every everyone excluding exist explained forth generation goes good great hachaya half hands haof haron hashem hear hearing held hooks hooves hundred identifying importance insect israel jack laaretz land learning lesson liiluy literally live loo losing loving maho manipulate melamed memory million min minds mitzvot moses necessarily nisan nishmato paint parashat question rabbeinu read regarding repeated requiring respond second sefer sense shemini shon should simcha simplify sound species sponsored steps students symbols tame thank theres theyre third though times tizkeh toch today tokhlu took torah understood unfortunately unpacking vayikra vechen veikola verbiage vezetoklu visualize wants watch weeks whatever whats whether won word world writes zetoklu zototoklu",
  "words": 1101,
  "language": "en",

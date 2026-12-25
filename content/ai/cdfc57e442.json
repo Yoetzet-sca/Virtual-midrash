@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2372624792",
+ "title": "Ekev: The Courage to be Different",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Moshe and the Wooden Aron",
+   "about": "Parashat Ekev, second Luhot, wooden aron"
+  },
+  {
+   "at": 99,
+   "title": "Rashi on the Two Arons",
+   "about": "Mishkan aron, gold plating, broken Luhot"
+  },
+  {
+   "at": 145,
+   "title": "The Purpose of the Aron in War",
+   "about": "traveling in the desert, battles, Parashat Behaalotekha"
+  },
+  {
+   "at": 201,
+   "title": "Moshe Breaking the Luhot",
+   "about": "Masekhet Shabbat, action without instruction, divine approval"
+  },
+  {
+   "at": 315,
+   "title": "The Courage to Stand Up for Truth",
+   "about": "Masekhet Erubin, eternal memory of Torah, Moshe's decision"
+  },
+  {
+   "at": 433,
+   "title": "Facing Everyday Battles",
+   "about": "standing up for truth, unpopular decisions, lesson of shattered Luhot"
+  }
+ ],
+ "unsupported": [
+  "held",
+  "bene",
+  "bold",
+  "choice",
+  "draws",
+  "finding",
+  "facing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines Moshe's mention of the wooden aron in Parashat Ekev and Rashi's explanation that it held the broken Luhot. He explores why this aron led Bene Yisrael during travel and battle, citing teachings from Masekhet Shabbat and Masekhet Erubin. From Moshe's bold choice to shatter the tablets, he draws lessons about finding courage in difficult moments.",
+ "subjects": [
+  "Parashat Ekev",
+  "Aron of wood",
+  "Broken Luhot",
+  "Rashi",
+  "Masekhet Shabbat 87a",
+  "Masekhet Erubin 54a",
+  "Sin of the golden calf",
+  "Courage of Moshe"
+ ],
+ "questions": [
+  "Why does Moshe repeatedly mention making an aron of wood in Parashat Ekev?",
+  "According to Rashi, what was the difference between the two arons?",
+  "Why was the aron with the broken Luhot chosen to lead the people during war?",
+  "What does the Gemara say about Moshe's decision to break the first Luhot?",
+  "What lesson can people draw from Moshe's actions when facing difficult choices in daily life?"
+ ],
+ "quality": "good",
+ "terms": "luchot moshe aaron aron mishkan broken people courage shattered time moment rashi youre god tablets torah action inside lesson theres war back battles decision description every eyes first instruction made parashat understand wood words always baruch battle break breaking bring days doesnt even fighting hes instructed look make moreover part partially second speak takes thats three according adonai ago ahead answers attention aware battlefront bravery broke chachamim comes detail didnt eternal five forward front gold happened imagery important initially intuition leolam less lifes mention mentioned nation need never none physical placed plated popular precede preceded purpose rabbis realize reflect settle shatter should side sin situations specifically stand strength take telling times took travel true whats without writes yourself act actions afpezayim against agreed akasha alright alternatively although amen another approach arc arcs arent ark associates beyond bimidbar black bnai bnei bringing calf called calls came chisel circumstances clearly commanded connectedness connection continues conversation course crazy critical dachnun dalit danger decide deciding deep depict desert determination difficulty disagree disagreement discussed dispatch done dont echad effect ekev else embodiment end ends enemies eruvin essence everyones exact exactly fact factly family fight fill focus following forgotten forth four friends full fuller furniture gemara gemaran getting giptisa goes golden good haalot hachamim hakadosh hananiyam handiwork highlights history hold holding housed implicit individual initial insight inspiration inspire inspired instructions instructive intact internal israel job lamidale later laugh lay lead lean life lines lives luhot mainstream masechet masichat matter means members memory mentions midst might mistaken misunderstood moments muster needs nestled new nobody nobodys nosea notice omey ones order outside parasha parcel past perak perseverance persistence pesukim physically pray preceding prescribes probably proceed promises put question quoting rabbi rabbinic rasa rashid read realization realizing rebuking receive recounting regards remembered repeats replaced risk route safer saw seem sefer sel set shabbat shattering shemot shoes significant simple sinning span specific stance standing state statement suggest suggesting suggests tablet taking talks tell tells teruma theyre thinks though throughout today told travels truth tshabav tzuchim uncertainty understanding understood unfortunately usage use vamen vihiskima vision wasnt went whatever white whole within wont wooden yet",
+ "words": 1698,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

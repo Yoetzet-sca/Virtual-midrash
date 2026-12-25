@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2381147682",
+ "title": "Prashat Shoftim - Elul Preparation",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 57,
+   "title": "A Judge and Officer for Yourself",
+   "about": "shofet and shoter, lecha, personal self-control, anger, phones"
+  },
+  {
+   "at": 270,
+   "title": "The Seven Gates of the Neshama",
+   "about": "Shelah HaKadosh, Sefer Yesira, Abraham Avinu, guarding eyes and ears"
+  },
+  {
+   "at": 476,
+   "title": "Bribery and Remote Control Living",
+   "about": "excuses for oneself, pausing before reacting, decision-making"
+  },
+  {
+   "at": 972,
+   "title": "Action Precedes Inspiration",
+   "about": "Sefer HaHinukh, training habits, Torah study, overcoming anger"
+  },
+  {
+   "at": 1163,
+   "title": "Choosing Life in Hodesh Elul",
+   "about": "Moshe Rabbenu at crossroads, Rosh Hashanah, conscious living"
+  },
+  {
+   "at": 1376,
+   "title": "Four Weeks for the Four Gates",
+   "about": "guarding eyes, nose and anger, ears, and mouth before Rosh Hashanah"
+  }
+ ],
+ "unsupported": [
+  "directs",
+  "establish",
+  "encourages",
+  "impulsive",
+  "precedes"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer explains the opening pasuk of Parashat Shofetim about appointing judges and officers, showing how it directs every individual to establish internal self-control. Drawing from the Shelah HaKadosh and Sefer HaHinukh, he discusses placing a guard at the gates of the neshama—the eyes, ears, nose, and mouth—during Hodesh Elul. He encourages listeners to break away from impulsive living and make conscious choices before Rosh Hashanah.",
+ "subjects": [
+  "Parashat Shofetim",
+  "Shofet and shoter",
+  "Shelah HaKadosh",
+  "Sefer Yesira",
+  "Abraham Avinu",
+  "Seven gates of the neshama",
+  "Sefer HaHinukh",
+  "Hodesh Elul",
+  "Controlling anger",
+  "Moshe Rabbenu"
+ ],
+ "questions": [
+  "What does the Torah teach by commanding each person to appoint a judge and officer \"for you\"?",
+  "What are the seven gates of the neshama explained by the Shelah HaKadosh?",
+  "Why does the Gemara explain that fingers are pointy and the earlobe is soft?",
+  "How does performing repeated actions create internal change according to Sefer HaHinukh?",
+  "What practice for the four gates does Rabbi Soffer suggest across the weeks of Hodesh Elul?"
+ ],
+ "quality": "good",
+ "terms": "youre thats life whats dont control myself good decide make officer judge need gates should decided inside living look talking time anger eyes ive mouth shofet stop yourself decision ears put shoter choose come guard ill pasuk thank wrong change family hes next side supposed theres able coming conscious didnt easy even head laws live nose person shofetim start table take therefore times week allow angry another appoint bad cant chodesh comes eat else guy important leave lecha letting means open phone please rosh scale shouldnt sometimes system themselves whatever work absolute around ask attention beautiful better bribery carry chance delicious face find first front hashanah hayetzirah lives outside path place questions remote road second sefei shaarecha someone tell theyre titen torah try whole whos without youve allowed allowing anyone away back block brain bribe bring call clap consciously course death decisions elul every example excuse fantastic feel force four gate god goes hashem health hear idea inspiration inspired looking morning neshama opening parashat part pause paying people reactionary seven show sign society somebody standing stopping strong sure tells thought today train value vshotirim walk weeks year ability abraham across action actions afford along already answer arlene asking avinu balance bchol bechol blind body book checkmark choosing class continue conversation crossroads darkness deep destructive different doesnt done door enforce enjoy ever exactly examples fall forward goal hakadosh himself house kabbalistic knows layer learn level list listen looks made making matter message might month move needle nice night nobodys number officers ourselves proactive problem protect purpose putting question rabbi react reaction recognize rough run seconds self set setting shabbat shalom share size small soul sounds stage stand step talk tashla telling though three towards turning unfortunately values veshotirim wait wake walking wants wife wont word words wrote accept accountant accounting address adds advance ahead ali alphabet american amhal anybody anytime apart app argument art attached attorney attributed bail barasha baruch basic become begin beginning behave behaving behind bekhoh believe belly belong benefits berakhah besides big billboard blessings blocking bones border borders bracha brings build built burning burst busak cabasso calendar calling calm calories came care carrying cartilage changing charge chinuch choice choices chose chosen classes clear close closed closure comfortable comment completely connect controlling converse convict count court craps create created creation curses dark date day defendant defense definitely deleting den deserve details develop difficult dinner direction disciplined discussing distractions driving earliest earlobe easily either end enemy enforcement enticing esoteric eternal event eventually everybody everyone everywhere evil exciting excuses existence expect explanation explode explosion extra eyelids falling feasible fill final finally fine fingers five flooded follows forces foundation free fullest gambling gateway genoog gets getting give gmana gone gorgeous gosh great group guest guide guys habibi habit hachinuch hadith hall hand haphazard happen happening happens happiness happy haron hates hatzlacha havent headaches heard hebrew heres hey hole hopefully horrible hosting huge human ike ilul immediately impulse including individual individually influencing inspire instead interject internally introduce jen jerry job judges juicy keep kid kodesh kul last laushera law left letters licha licks lose lost love luck magazine manner may maybes meal meaning meant meeting mentioned mephashim mess mevorechet middle millisecond minds minute minutes mitzvot money moshe mouths museum nackin needs new nishamah nobody nostrils obligation obviously online opened opens opinions order organizing otherwise palace parasha pasukah paused pay personally persons pick pictures playing pointy police position positive power present problems psukim public push pushing raise ramchal rashi raveh reach reacted reacting reactions read ready reason receiving red relationship rely repeat responsibility ride room rule sambusa sambusak saw saying sca scenario screaming secret seeing seen sefer sell sense sepah sephra shalaha shana sharecha shearecha shell shla shoftim shot shoteh showing single sink sit site sky sleep softest space started starting starts stay story stuff successful sudden swallow tangent tastes technically temper temptation temptations terrible therapy theyll theyve thoughts tired together top tossing total totally tough tova trustworthy tten turn unbelievable understand upset use used using veer visual waiting walks wanted weak wealth weight went whenever whose wild willing wish works world wow yesterday yisrael youll",
+ "words": 4736,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:972ccabe-548d-492e-aed6-5ad397c5be77",
+ "title": "Unpacking Midrash Perashat Vayakhel Episode 6 - The Homes We Build",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Betzalel and the Aron",
+   "about": "Betzalel, Aron, Mishkan, Midrash question"
+  },
+  {
+   "at": 97,
+   "title": "Making the Aron First",
+   "about": "Moshe, Betzalel, dignity of Torah, building the house"
+  },
+  {
+   "at": 211,
+   "title": "Yehudah Sent Ahead to Egypt",
+   "about": "Yaakov, Yehudah, Egypt, Targum Yonatan, yeshiva"
+  },
+  {
+   "at": 260,
+   "title": "The Blessing of Efraim and Menasheh",
+   "about": "Friday night blessing, Efraim, Menasheh, Torah foundation"
+  },
+  {
+   "at": 408,
+   "title": "Building the House Around Values",
+   "about": "values, inside and outside, home, Aron, Mishkan"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "making",
+  "connects",
+  "dialogue",
+  "given",
+  "examples"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Vayakhel concerning why the Torah associates Betzalel specifically with making the Aron. He connects this dialogue between Betzalel and Moshe Rabbenu to Yaakov sending Yehudah to Egypt and to the blessing given to children on Friday night. Through these examples, he discusses the idea of building a home and life around Torah and values first.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "Betzalel and the Aron",
+  "Building the Mishkan",
+  "Moshe Rabbenu and Betzalel",
+  "Yaakov sending Yehudah to Egypt",
+  "Targum Yonatan",
+  "Blessing children on Friday night",
+  "Efraim and Menasheh"
+ ],
+ "questions": [
+  "Why does the Torah associate Betzalel specifically with making the Aron?",
+  "What was the conversation between Moshe and Betzalel regarding what to build first?",
+  "Why did Yaakov send Yehudah to Egypt before the rest of his family?",
+  "Why do parents bless their sons to be like Efraim and Menasheh?",
+  "What lesson does Betzalel offer about homes and values?"
+ ],
+ "quality": "good",
+ "terms": "torah build first house moshe values around aaron mishkan bitzalel ephraim aron btzalel jewish make menashe midrash world architect bless children egypt home lead life should vessels amot building center conversation emanate family foundation hashem idea inside learning made menasheh pasuk people point represents saying son thats yaakov yehudah abraham associated beautiful brother btselel btzaleel built cant case chose clear creator culminate day different efraim every fact founded friday hope important involved length message nasheh night nimishkan outside parashat part professional put reason represent rest secular shalom stand understand works yosef 21st acacia accepted ached adad agav ahead akel alava aleph always amadu amatai another asks aspects associate avraham baasiyat back becomes betelel betzalel bhashif borei bothered bsalel btzalels businessman came chayim citizen class come comes commanded concept continue creation davar david decides derech didnt dignity doctor done dont eddie elohim end engage erwin essentially everyone explain explains ezra fantastic fashion finances finds finish focal focus following found god gotta height hes history housing identity incredible instill interpreter joining kid lamezaim lawyer leaves lesson likely live lose maker mechim memory men mentioned mepharshim mephashim mipnei miyusad money name nizkar note often olam older oseim perak physical pick pieces place plan points presented propagating rabbeinu religious represented reside resides resigned seferd sends sent shabbat shlomo side sight society sound speak specifically sponsored stone stood strange structure successful susan symbolize taharon talked targum team thank therefore theyll theyre time today true understanding understood unify unpacking vachetz vayakil vayas vchem wanted weekend weeks weve whats width wonderful wood writes written wrong yeshiva yisim yisimcha yizchat yonatan yorko younger",
+ "words": 1435,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

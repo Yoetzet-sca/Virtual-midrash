@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2371685357",
+ "title": "Rice Cooked by a Non-Jew",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Prohibition of Bishul Goyim",
+   "about": "Masekhet Abodah Zarah, Rashi, intermarriage"
+  },
+  {
+   "at": 64,
+   "title": "Two Gemara Exceptions and Rice",
+   "about": "ne'ekhal kemo shehu hai, table of kings, rice"
+  },
+  {
+   "at": 159,
+   "title": "Accompanying Bread and the Rashba",
+   "about": "l'lafet bo et hapat, Rashba, Rivash, Meiri"
+  },
+  {
+   "at": 284,
+   "title": "The Position of the Rambam",
+   "about": "Rambam, meat, fish, eggs, bread"
+  },
+  {
+   "at": 439,
+   "title": "Ohel Moed and Supporting Sources",
+   "about": "Ohel Moed, Maharitatz, porridge, Talmud Yerushalmi"
+  },
+  {
+   "at": 530,
+   "title": "Shulhan Arukh and Parperet",
+   "about": "Hakham Ovadia Yosef, Shulhan Arukh, Peri Hadash, parperet"
+  },
+  {
+   "at": 698,
+   "title": "The Ben Ish Hai and Final Conclusion",
+   "about": "Ben Ish Hai, table of kings, rice cooked by a non-Jew"
+  }
+ ],
+ "unsupported": [
+  "rule",
+  "concerning",
+  "onto",
+  "exceptions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the rabbinic prohibition of bishul goyim as it applies to rice cooked by a non-Jew. He analyzes the Talmudic rule concerning food that goes onto the table of kings to accompany bread, presenting views from the Rambam, the Rashba, and other commentators. He then reviews how the Shulhan Arukh, the Ben Ish Hai, and Hakham Ovadia Yosef understand the prohibition regarding rice.",
+ "subjects": [
+  "Bishul Goyim and Bishul Akum",
+  "Masekhet Abodah Zarah",
+  "Food eaten raw (ne'ekhal kemo shehu hai)",
+  "Food on the table of kings (oleh al shulhan melakhim)",
+  "Accompaniment to bread (l'lafet bo et hapat)",
+  "The Rambam on foods eaten with bread",
+  "The Rashba and Rishonim on important foods",
+  "Shulhan Arukh and the term parperet",
+  "Hakham Ovadia Yosef in Yehaveh Da'at",
+  "The Ben Ish Hai on rice cooked by a non-Jew"
+ ],
+ "questions": [
+  "Why did the rabbis prohibit food cooked by a non-Jew?",
+  "What are the two situations where bishul goyim does not apply?",
+  "Does food have to accompany bread to be included in bishul goyim?",
+  "How does the Rambam view rice and porridge cooked by a non-Jew?",
+  "How does the Shulhan Arukh's mention of parperet affect the law for rice?"
+ ],
+ "quality": "good",
+ "terms": "bread words important eaten food rice significant bishul together jew thats even goyim non gemara conversation table produced prohibited regards aruch permitted served theres foods harambam kings leniency otherwise problem prohibition siman talmud word dessert hes shohan specifically writes akum class dont eat fact fancy goes jews meal meals mentioned mishnah never nobody raw suggest sunday telling though angle another appropriate baked ben called circumstances close debate define enough example gematriyot grounds hard inclusive kosher less maintain matter means mentions moed others parperet parperit point second stringency theyre translate wouldnt accompanies accompaniment accompany additional apple bamer based began best book bring certain clear comes daflamideh daflamit dealing dealt entirely examples explicitly fish following gave gemaraan gives hadash halakha haram het importantly initially interpretation isur kemoshu kofi leave lechokmah likewise llafet made makes meaning meat might morning ohil parparot people porridge pose rabbis rashba read reason repeat room seem seems several shulchan significantly simple situations subsumed talked therefore told turn white years yerushalmi abraham accompanied account adam adaya addition adonai afal afterwards ago agree alav aleph although always amen aminet amodal anju answer appear applies apply arambams ashkenaz ashohan asked associated association avodah aww azra baruch basar basing basis becomes begin beginning besim black boet bond breakfast briefly brought build call cant case certainly chachmets challenged channel chilekdal circumstance coffee commentators community conclude concluding consequence consideration considerations considered consume consumption contemporary continued cooked credence dagim david days dedicated defining details determine dinners dips direction disagrees discussion doesnt door eating eggs emotional end etapat everyone evidence exactly exclusive explaining explains extension extent family feared final find followed full gab gabe gabriel general gimal gone great ground haai hacham hai hamut haorez hatnut havero hazan helikauf hey himself historically house hundred idea idui ill immediately importance included incorporated independently ingredients intermarriage irrespective jubh kaphet kashav kegon knowledge lead lechol lend leolam leparperit lepateret lesson level line listen loopholes lparperet maaseh maharitatz maintained major making massechat medieval meiri melakhim melakim message middle minbet mind moment mornings nanju narrow narrowed neechal needs neichal nervous next nishmat nobodys noteworthy numerical odgima ohel ole opening order orez parpeyat part pat per peret peri personality peteh philosophy pinpoint piri points position potentially problematic produce producing products provided purpose purposeful put rabbi rabbinic rabbinically radvaz rambam rashbats rashi reached reading refer referring refers regular repeats respect rishonim rivash samech saying schramm sefarad sense sentence separate serves should shulhan shum significance since singularly situation somewhat sorts sound speak speaking standard stands still stringent suggested suggests summarize support take talking tapat terms thought time today truth tumaseikh type types understanding use used uses utensils value vdayisa veamen vetapat vhalania vision wait ways weddings went weve wherein whether world written wrote yahavedad yet yishai yishonim yod yosef youll zarah zetunian אבל דבר הפת לאכול מלאכים עולה שאינו שוחן",
+ "words": 2158,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

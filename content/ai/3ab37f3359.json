@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2zNVBB988jtJo6KnsnrHwT",
+ "title": "4:19- The cat vs the housewife",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shemuel HaKatan and the Leap Year Meeting",
+   "about": "Shemuel HaKatan, humility, Rabban Gamliel, leap year"
+  },
+  {
+   "at": 186,
+   "title": "Do Not Rejoice When Your Enemy Falls",
+   "about": "Mishle quote, Shemuel HaKatan, enemies falling"
+  },
+  {
+   "at": 280,
+   "title": "Motives Behind Rebuking",
+   "about": "rebuke, personal feelings, ego, pure reasons"
+  },
+  {
+   "at": 420,
+   "title": "The Cat and the Housewife",
+   "about": "chasing mice, teacher and student, rebuke motives"
+  },
+  {
+   "at": 560,
+   "title": "Yaakov Avinu and Dinah",
+   "about": "Yaakov Avinu, Esav, Dinah, Hafetz Hayim"
+  },
+  {
+   "at": 697,
+   "title": "Beruria's Advice to Rabbi Meir",
+   "about": "Rabbi Meir, Beruria, repentance, seventh day of Pesah"
+  },
+  {
+   "at": 834,
+   "title": "Shemuel HaKatan and the Laminim Blessing",
+   "about": "nineteenth blessing, Rabban Gamliel, Laminim, pure motives"
+  }
+ ],
+ "unsupported": [
+  "feelings",
+  "enter",
+  "lessons",
+  "meeting",
+  "behind",
+  "advice"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrahi discusses the teaching of Shemuel HaKatan in chapter 4, Mishna 19, which warns not to rejoice when an enemy falls. He explains that personal feelings often enter when rebuking others, comparing the housewife and the cat chasing mice. He also explores lessons from Yaakov Avinu, Beruria, and Shemuel HaKatan composing the blessing of Laminim.",
+ "subjects": [
+  "Shemuel HaKatan",
+  "Rabban Gamliel",
+  "Mishle",
+  "Mitzvah of rebuke",
+  "The cat and the housewife",
+  "Yaakov Avinu and Dinah",
+  "The Hafetz Hayim",
+  "Rabbi Meir and Beruria",
+  "Laminim blessing"
+ ],
+ "questions": [
+  "Why was Shemuel HaKatan chosen to compose the blessing of Laminim?",
+  "How does the difference between the cat and the housewife explain why people rebuke others?",
+  "What did Beruria teach Rabbi Meir regarding how to pray about wicked people?",
+  "Why was Yaakov Avinu criticized by the Hafetz Hayim for how he locked Dinah away from Esav?"
+ ],
+ "quality": "good",
+ "terms": "shemuel should youre hakatan make rabbi rebuke dont pray reason rejoicing bad feel person thats theres times year come personal problem sure talking blessing difference happy hashem time wish wrong add big cant day didnt good hope housewife mice never thank true whats yell become brother cat enemy every guy hes invited keep may mitzvah month rabbis rebuking rejoice somebody theyre wicked write yelling always around better came chaim chases daughter days die discipline door even fall forgive give late later level moving often original people pesach put sake someone story teshuvah three torah wasnt yaakov yivcha according added agenda allow amen answer arabs attention avinu baruch believe ben berakhah bothers calculate call cannot capital careful coming compose cycle different doesnt done either else end enemies enough eradicate evil extra falls first fol follow following gamaliel gods guys hafez help holidays hoping humility keeps kill knew laminim leap leave less listen locked long lunar makes malashinim marry meir mishnah moon name needs ourselves parts pasuk pay please punished punishment quoting remain remember repent rid roughly safe sensible sensitivity shemul shouldnt show sin sons soul student theyll tomorrow unfortunate vengeance weve whatever wife without world writing years yelled 19th able accused actions adjust adjusts adonai advantage against allows altismach altus amidah amidash amliel anyone aside atemomrim atonement attic away baal babies bankrupt base based bayam bed beddin bedi benefit bias biggest bin birakha biruria bitutora box boy brains bricks broke calculation called calls cards case catan cats cause caused celebrate celebrating certain chafetz change chapter chase chased chode chul circumstances closing coffee competition composed convene corrupt couldnt count creep cruel cry crying dare dashkenazim data daughters deep degree desensitized destroyed dinah discrepancy discuss domino eat effect ego egyptians eim eir embarrassed emotions enslaved erase event eventually everyone exactly exalt example exists experience experiencing eyes faith falling famous favorite finally flex foot forcing foremost full future galeel gemara gets gidullah gimbalah girl god golda hadin hamelech happen happened hatta head heart hebrew hidush high honor hooligans house however humble iakov ill incarcerate indeed inside instituted intact interact interesting invite isnt issues itll jacob jewish jews kapara katan kids killing knows laminin lanchek leaving leulam life line living lock lose losing lost loved maalava maaseh mah man mantra math medrash midat midot mind minute mishle mitzvot mixed moneser morning motives movement murderer murderers murdering mussar navigate needed negative news nice night noise noli nothing notice ocheach omer opinions opposed others paid pain part party passover pattern pekavot pleased pnireh prayed praying pride problems protecting pulled pure purely question rabbank rabotai raised ramadan rather reach realize realized rebbe rebim reform relationship religion reminding righteous ruins sad saint sanhedrin saw sayonara seasons sedukim seventh sezah shalom shamaim shamaulet shame shaovi shechem shiraq shiur short showing similar sing sinners sit sleeps smach smart smash smile smiled society solar someones springtime start starting taken takes taught tears tells tenants therell thought tidings tikkun tismah tochiyach today told tovim tried trip trips turning understand unfortunately vhashib vol vrabaina wanted wants wasting whether whoever winter within woman yaday yellat yethamu youll yourself yucha",
+ "words": 2503,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

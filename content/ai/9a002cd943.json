@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2384358570",
+ "title": "KiTese Rashi 3",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Misva of Ma'akeh on a Roof",
+   "about": "ma'akeh flat roofs balcony berakha"
+  },
+  {
+   "at": 230,
+   "title": "Kilayim in a Vineyard",
+   "about": "vineyard wheat pen tikdash asur behana'ah"
+  },
+  {
+   "at": 542,
+   "title": "Plowing with Two Species",
+   "about": "ox and donkey pulling wagon species"
+  },
+  {
+   "at": 614,
+   "title": "Sha'atnez in Clothing",
+   "about": "wool and linen suit story in the street"
+  },
+  {
+   "at": 862,
+   "title": "Sisit and Sha'atnez",
+   "about": "gedilim arba kanfot tekhelet exception"
+  },
+  {
+   "at": 990,
+   "title": "Claims Against a Wife in Bet Din",
+   "about": "betulim sheets parents lashes hundred kesef"
+  }
+ ],
+ "unsupported": [
+  "appears",
+  "case",
+  "husband",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines several pesukim in Ki Tesse with Rashi, starting with the misva of placing a fence on a roof and planting kilayim in a vineyard. He then discusses plowing with two different species of animals, wearing sha'atnez, and why sisit appears next to sha'atnez. Finally, he reviews the case of a husband who brings a bad name against his wife, including the role of the parents and the Bet Din.",
+ "subjects": [
+  "Ki Tesse",
+  "Ma'akeh on a roof and balcony",
+  "Kilayim in a vineyard",
+  "Plowing with an ox and a donkey",
+  "Sha'atnez of wool and linen",
+  "Sisit and tekhelet",
+  "Betulim and claims against a wife",
+  "Malkut and hundred kesef"
+ ],
+ "questions": [
+  "Does a person make a berakha when putting a railing on a balcony?",
+  "Why are the pesukim of sha'atnez and sisit placed right next to each other?",
+  "What must someone do if they discover their clothes contain wool and linen?",
+  "What happens in Bet Din when a husband claims his wife was not a virgin?"
+ ],
+ "quality": "good",
+ "terms": "thats youre means dont hes back guy asur allowed put roof father fall make theyre blood doesnt even pasuk together cant married mitzvah rashi virgin whos problem stay whats gorgeous happens still take wheat woman word check daughter give house look mixed next person shes someones come different divorce donkey eat fence field first good goy happen pulling shatnes sure torah vineyard wasnt wear wool become bracha bring clothes comes fine garment gemara goes grapes hashem hate hundred idea inside kilayim kinds kodesh linen making never planted question rabbinically saying shaatnez sheets spread technically telling therefore theres tzitzit whatever wife zero accusations against anyway anywhere axe bad bang becomes bed call came chadash contraction cover dash die ever face fix flat gedilim grain halacha improper kadosh lashes maakeh marry meal mixture morning mother need office people plant plow pull railing reputation separate supposed talks taut though time type wearing youll able allow already anger animal ask assumption away balcony betulim bing bought brought build burn buy causing certainty chair chita clear corners correct cow created deoraita deserves didnt disgusting door edim else fabric fail follow four fringes front fruits furthermore gave girl gmana gmanach ground grow halachot hang hara hates heres holiness home interesting isur kavod learn life lshon made makes man marries meaning mekach mezuzah might naara nice nourishment obligated offense opinion oranges parents paul pentik pentikdash percent pillow place point power protect putting rabbinical reason relations remember rest river roofs room scenario seeds send seora shadnes show side somebody someone speak speaking species street strings suit takes talking tell thread threads three tikdash tistaev top translated true tzitzi underwear unintentional use using wants watch went young yourself 6th absolutely accept accusation accused adon ago ahber amar anat animals annulled answer apparently apples arba around ashet asks assume assuming august aviyah baaleh background bag bait banaah barachah barachas barley bayl bayt beautiful bebudas beginning behind behudah beige ben bet beti better bird bitulat bitulebiti body boss botanist brings building built buying cad cain called calling care careful carriage certain chairs chase chet child chonarov claims clause close clothing coins color coloring combinations combine coming communities concerned connected connection considered continues counted couple course covering create creating creation cup damager danger day days define defines depending derashot derogatory discusses doctor dollars dolphin done downstairs dress drive drug either ele elul embarrassed enough enter envelope epine everyone everywhere example exception expecting explains eye fabrics falling family far farmer feel felt fertile finish five flavor flax flight force form fulfill fulfilled full furniture gader game gdilim general girls gives giving gkp god grafting grape great grows gumo guys hafa hakarem haken hameleah hamor han hand happened harakha harzan hasur hatred hazera heat hedol held hell hello hevel hiding high hold honest horse houses huh ikach ill increase individually information intention internally inventory ish ishaa items itself ive izraah jacket jealousy job kanfot karmecha kayin keseb kesef kesutecha key kid kilayn kiwi kiwis kohen korban korbanot ktana ktubahs lach lagag land last latin law lecha ledge leg libele light literally live long loses lshevach lucky lying majority malkut manah mans marah mario marriages matter meak meleah mimenu min minatora minutes misreputation mixes mixtures monday monetary moving must name nara near needed neighbor new nofeel obligation onculus ones open opened orders otzi ourselves outside pace pair pants parentheses payment pee persians pesuk piece pishtim plowing powerful precedence progression protection pulls purpose raal raising receive red redo remarries require rights rolling rome roots ruining rule saviv saw scarf scratch screws secretary section seed seem sell semer sense separated setting shaadis shamayim share shatnez sheep sheet shem shiny shipping shirt shot should shua shulach shy sickness silver sketch skip sofchal somethings somewhere sorry sounds source speaks spite spun stages standing start started starts step steps stood store story stretched stronger stuff swami taase taaseh taking talk tameh tave tavuinos techelet tegit tells test tetz tevne thank third thought tick tied tika til tilbash tire tiso tivnei tizrak today told trees tried truck try turns twisted uadim unbelievable unconnected underneath understand unfortunately upon upstanding urine usable used uses usnia utvoat vacation vedei vegetables veharzan vemapolet venatnul venoz vial vines vkshaatnes voice wagon wait walks wall water wedding wheres whoever whole without worthy write yachdav yad yashiv years yechud yep yet yisrael zot ואף ידיך מתתו תתגלגל",
+ "words": 4000,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

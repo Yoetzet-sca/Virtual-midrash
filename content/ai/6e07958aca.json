@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:49ab9731-785d-4655-ab09-18d44cd7b42f",
+ "title": "Unpacking Midrash Perashat Vayiqra Episode 3 - Lay it to Bare",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Korbanot and Teshubah",
+   "about": "Parashat Vayikra, sin, Ohel Moed"
+  },
+  {
+   "at": 54,
+   "title": "The Midrash on the Bird Korban",
+   "about": "removing intestines, Rabbi Tanhuma, stolen items"
+  },
+  {
+   "at": 146,
+   "title": "Domesticated Animals and Their Food Sources",
+   "about": "animal master, eating from fields"
+  },
+  {
+   "at": 202,
+   "title": "Laying Everything to Bear",
+   "about": "taking responsibility, casting aside dirt and muck"
+  }
+ ],
+ "unsupported": [
+  "items",
+  "watched",
+  "connects",
+  "must",
+  "food"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Vayikra regarding why the intestines of a bird brought as a korban are cast aside. He explains that the bird eats stolen items, whereas a domesticated animal is watched by its master. Rabbi Tobias connects this to Teshubah, noting that a person must lay all to bear before Borei Olam to cast away what should not be there.",
+ "subjects": [
+  "Parashat Vayikra",
+  "Korbanot",
+  "Teshubah",
+  "Rabbi Tanhuma ben Hanilai",
+  "Midrash on bird korban",
+  "Casting aside intestines",
+  "Mending relationship with Borei Olam"
+ ],
+ "questions": [
+  "Why are the intestines of a bird korban cast aside?",
+  "Why does the Midrash differentiate between a bird and a domesticated animal?",
+  "What lesson does the Midrash provide regarding Teshubah?",
+  "How does a person lay everything to bear when seeking forgiveness from Borei Olam?"
+ ],
+ "quality": "good",
+ "terms": "shouldnt animal should eating korban need inside fact intestines sin aside ate lay teshuvah away bear borei bring bringing carrying cast day eaten hashem olam place places rid supposed throw around back become ben bird blame brought concept continue dirt discussed discusses eats fashion first genuine habituated hes hope insides instead khoma looked mend midrash open opening parashat part process relationship stole stolen stuff symbolized take taken talking therefore theres thinking today wasnt went world yesterday ahead alava alef always ammar ashes asks baggage beginning behind belong benotzata bithan blood cant case casting class come coming conversation deep details dirty doesnt domesticated dont eastern else embedded etzelam ever everyone feathers fields flies forgiveness forward goes gone great hadashin hanilai haofhazhe hard holding human inasmuch ingrained interesting izbeach kach kedma killed korbanot korvanot leaving leo leon lesson liiluy looking loving make master meaning means mekom memory midash mistakes mizbeach mizveach moed move muck murato myself neemad next nisan nishmato ohel owner parasha pasuk pecking peoples perek perhaps person planet playing porayah praying pushing putting rabbi recognize recognizing regine remove responsibility rota ruled seeing seen shalom side sometimes spill sponsored stomach taking tan task tawel teshubah tetzayin third time torah treated type understand unpacking used vaikra vayikra vhesir vhishthlich virtue vtas wants waste weeks whatever whats whole willing wonderful writes yourself",
+ "words": 959,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:b084255e-adcd-4259-b210-f26dde6aa2c9",
+ "title": "Unpacking Midrash Perashat Pequdei Episode 6 - The Cycle of Time",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 52,
+   "title": "Waiting for the First of Nisan",
+   "about": "Mishkan inauguration date, Kislev delay, first of Nisan"
+  },
+  {
+   "at": 97,
+   "title": "The Ten Crowns of the First of Nisan",
+   "about": "Midrash, ten firsts, Kohanim, Shechina, offerings"
+  },
+  {
+   "at": 202,
+   "title": "Events of Nisan and Parashat HaHodesh",
+   "about": "Avraham Avinu, leaving Egypt, Rosh Hodesh, sanctification"
+  },
+  {
+   "at": 256,
+   "title": "Cyclical Time and Living Memory",
+   "about": "linear time, Rabbi Jonathan Sacks, reliving events, Yom Kippur, Sukkot"
+  },
+  {
+   "at": 421,
+   "title": "Becoming the Calendar",
+   "about": "cyclical calendar, sanctification of time, Parashat Pekudei conclusion"
+  }
+ ],
+ "unsupported": [
+  "asks",
+  "held",
+  "cites",
+  "emphasizes"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Pekudei that asks why Hashem waited three months to inaugurate the Mishkan on the first of Nisan. He explains that the first of Nisan held ten firsts in the Torah, and cites Rabbi Jonathan Sacks on how time in Judaism is cyclical memory instead of linear history. The lesson emphasizes how the Jewish people relive past events like Sukkot and Yom Kippur in their own lives today.",
+ "subjects": [
+  "Inauguration of the Mishkan",
+  "First of Nisan",
+  "Ten crowns of the first of Nisan",
+  "Parashat Pekudei",
+  "Parashat HaHodesh",
+  "Rabbi Jonathan Sacks",
+  "Cyclical time versus linear time",
+  "Memory versus history"
+ ],
+ "questions": [
+  "Why did Hashem wait until the first of Nisan to inaugurate the Mishkan?",
+  "What ten firsts occurred on the first of Nisan according to the Midrash?",
+  "How did Rabbi Jonathan Sacks describe memory and history in Judaism?",
+  "What does it mean that time in Judaism is cyclical and not linear?"
+ ],
+ "quality": "good",
+ "terms": "day first time month nisan rishon calendar celebrate jewish midrash mishkan today meaning commemorating judaism parashat people cyclical egypt fact hashem inauguration reliving 1st breshit firsts happened lamaaseh linear lives olam read shabbat should ten upon week yisrael become borei brought building chodesh commemorate concept course date days discusses dont earlier forgiveness hachodesh history hope important inaugurate inaugurated kippur kodashim kohanim later left look looking mishkanah pasuk pesach pikudeh redeemed sanctification shalom shechina shemot sons special story sukkot talk thank told torah wanted wonderful writes year 28th abraham adar add aharon ahead alls amazing amongst anonymously another appreciating asking atarot avinu avraham away ayom back beautifully bechorot bidkat bore born brit came celebrates celebrating check class commanded community comparing consume conversation creation crowns culminate cycle different discussing donated done earth eating either eldest elohim end eser events everyone extremely eyes fire fold followers follows forgiven forward freedom freedoms galo gave gifts gives habamot haesh haqqa hashems hashim hatzefer himself holy host house instead interpretation jerusalem kislev korbanot korvanot lakhilat last lava learning leaving lesson liiluy linearly liriyad lishkon list listing living love loved lvarechet made memory message midbar milah mimsaim misora mitzrayim mitzvah mitzvot mizveach mmisraim months moon moshe moving naavudah natal nation new nishad nishmato nisiim nisur officially ones oto ourselves parasha particularly past perik princes prohibition protected protection put quickly rabbeinu rabbi rabbis ready reason reenacting rehashing relive remember resided reverberates rishul rosh saksa saving second sedet sefer shackles shavuanik shavuon shavuot sit sorry spending started still students table talks taught therefore though thousands three ties tizkele tuck understand understanding unpacking vchodesh waited wants ways wears weekend weeks whatever whole work works world wrote years yitzchak yom yudbet",
+ "words": 1157,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

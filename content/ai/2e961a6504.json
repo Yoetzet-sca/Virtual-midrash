@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:cfd2f458-786f-4b3b-86ff-457fd11694ce",
+ "title": "Vayera: Ronnie Mizrachi on the Prophetic Experience",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "A physical story or a prophetic vision",
+   "about": "Rambam on visions versus physical action in Vayera"
+  },
+  {
+   "at": 99,
+   "title": "Angels eating food",
+   "about": "Visitors eating at Abraham's home compared to Manoach"
+  },
+  {
+   "at": 333,
+   "title": "Shared prophetic experience",
+   "about": "Sarah hearing the prophecy alongside Abraham and Har Sinai"
+  },
+  {
+   "at": 475,
+   "title": "From three men to two angels in Sodom",
+   "about": "Why only two visitors continue on to Sodom"
+  },
+  {
+   "at": 662,
+   "title": "Standing before Hashem",
+   "about": "Meaning of lifne Hashem and speaking through an angel"
+  },
+  {
+   "at": 803,
+   "title": "Reading Peshat without preconceptions",
+   "about": "Careful analysis of biblical terms without projecting ideas"
+  },
+  {
+   "at": 901,
+   "title": "Prophecy inspiring action",
+   "about": "Abraham tending to guests, Rabbi Sassoon, and Moshe"
+  }
+ ],
+ "unsupported": [
+  "narrative",
+  "arrival",
+  "took",
+  "traces",
+  "described",
+  "travel",
+  "remains",
+  "turns",
+  "travelers",
+  "without",
+  "preconceptions"
+ ],
+ "claims": [],
+ "summary": "Ronnie Mizrachi examines the opening narrative of Parashat Vayera, addressing whether the arrival of the three visitors to Abraham took place physically or as a prophetic vision according to the Rambam. He traces how the visitors are described as men and as angels, why two travel on to Sodom while Abraham remains before Hashem, and why Abraham turns from speaking with Hashem to care for travelers.",
+ "subjects": [
+  "Parashat Vayera",
+  "Abraham and the three visitors",
+  "the Rambam on prophetic visions",
+  "Angels eating food",
+  "Manoach and his wife",
+  "Sarah hearing the promise of a child",
+  "Two angels going to Sodom",
+  "Standing lifne Hashem",
+  "Prophecy inspiring action",
+  "Rabbi Sassoon and Reality Revisited"
+ ],
+ "questions": [
+  "How does the Rambam explain the three angels visiting Abraham and eating food?",
+  "Can two people share a prophetic vision at the same time?",
+  "Why do three men visit Abraham, but only two angels go to Sodom?",
+  "What does the Torah mean when it says Abraham was still standing before Hashem?",
+  "Why would Abraham leave speaking with Hashem to attend to wayfarers?"
+ ],
+ "quality": "good",
+ "terms": "god abraham hashem thats hes might people physical story vision dont prophecy torah himself thank time youre happening reading standing taking talking theres anashim angels communication experience still text world back doesnt find itself malach malachim manifest means place primary read saying try whats cant careful eat eating example explain fact food guy head later leave look maimonides may need point sarah shes sure three weird abrahams according action answer cave child comes coming correct different divine even everyone form interesting interpretation ish life messengers nation next parashat part parts peshat podcast probably question questions reality ronnie speaking spiritual tell telling third together trying understand upon ways adonai angel ask avraham bands bring brings call care certain come communicating confused deeply difficult dynamic entire especially exactly feel first forty goes great groups happened hear ideal inspires interact interaction interpreting issue leaving left literally lives looking lower made materialize meaning midrashic mindset mishkan model moshe natural never overhears parents person physically project rabbis rani real realities representative saddam sara should signifies start state stranger table talks tent terms theyre thinking throughout title understanding wants week weeks whoever wife wont 10th abduam absolutely accurate across act acts actualize actualizes actualizing advance ahmed akh alone along already analyzed angelic another answers anymore appear apply area around asks assistance assume attempt aware away barrage becomes becoming beda behavior behind beings big bigger bringing carefully cares carry change changes chayai christianity christians claim clear cohen consciousness contemplating counterintuitive course daily days decipher deciphering definitely derech details didnt direct discuss discusses discussion dom drink dufniad early easy educate elone else embedded emulating encourage end engage engages engaging enlightened enough envision equated ever everybody exclusively exemplary expecting express expression extension extent familiar feeds feels figurative figure finahashem finish fnei follow forth frequency fulfilling funny future getting give gives good guys hakeyunah hand happens har haron hello help heres hey hide higher hill hints history hittery homage hosts house human husband idea ideology implies impossible indeed influenced information inspire interested isha join joins jumping kinda laasot law learn learned least leaves lefenah lefin level lfnei liefne linda literal live lived living love loving maach maal madrashic mamre manawak manoach metaphor metaphorically middle midrash mind miscommunication mishpat mizrahi mountain moving musical name narrator navy nebuah nebuchadnezzar neha neviim nibuah nights nobody non obviously odenu often onto open opinion opportunity order originally outside pachmasat pesukim phnei pichant pichat plane plato plausible powershot preparing presence present principle prophetic prophets protecting put rabbi radio rambam rationalist readers reconcile representing responsibility revisited riddles road robin ron sacrifice sassoon scenes seeing seem seer sees sense sequitur shabbat shadows shalom shared shares sheet shem shimshon shimshons shoes sides sinai sir sodom someones sound specifically stands started starting stay step sticking stopping straight strange sudden supposed tablets take taken takes talk tanakh taught tells thanks thought thoughts today trained true tuned tzedakah ulay ultimately unashamed unfold urheem used using values vayera visions visitor voice wanted wasnt wear welcome weve whatever whenever whered whole whos within working works yaw year yet youll",
+ "words": 2734,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

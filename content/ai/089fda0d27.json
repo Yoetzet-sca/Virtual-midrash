@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:4624b801-8187-436d-b1b5-5fb8ff6777d9",
+ "title": "Unpacking Midrash Haggadah Shel Pesah 5785 Episode 1",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Opening of the Haggadah",
+   "about": "Ha Lahma Anya, bread of affliction, Aramaic text, Pesah"
+  },
+  {
+   "at": 103,
+   "title": "A Midrash in Megilat Eicha",
+   "about": "Galta Yehuda Me'oni, lehem oni, exile for eating hamess"
+  },
+  {
+   "at": 203,
+   "title": "The Danger of Forgetting History",
+   "about": "Comfort, national identity, failing to appreciate the journey"
+  },
+  {
+   "at": 300,
+   "title": "The Lesson of the Massah",
+   "about": "Remembering struggles, appreciation, Bet HaMikdash, Leil HaSeder"
+  }
+ ],
+ "unsupported": [
+  "connects",
+  "warns",
+  "against",
+  "growing",
+  "failing",
+  "emphasizes",
+  "seder",
+  "night",
+  "serves",
+  "vital",
+  "cherish",
+  "blessings",
+  "today",
+  "danger"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Megilat Eicha that connects the exile of the Jewish people to eating hamess on Pesah instead of lehem oni. He explains that this teaching warns against forgetting national history, growing too comfortable, and failing to appreciate Hashem's miracles. He emphasizes that the Seder night serves as a vital reminder to recount the nation's journey and cherish the freedoms and blessings of today.",
+ "subjects": [
+  "Megilat Eicha",
+  "Galta Yehuda Me'oni",
+  "Lehem Oni",
+  "Hamess on Pesah",
+  "Haggadah Shel Pesah",
+  "Exile and the Bet HaMikdash",
+  "Remembering national history",
+  "Appreciation and freedom"
+ ],
+ "questions": [
+  "Why does a Midrash in Megilat Eicha connect the exile to eating hamess on Pesah?",
+  "What deeper lesson does the Midrash teach about why the Jewish people were exiled?",
+  "How does the massah at the Seder remind us not to take our freedom and history for granted?"
+ ],
+ "quality": "good",
+ "terms": "people jewish forgot pesach yisrael exiled land midrash never pasuk affliction eating history journey time bread came comfortable forget haggadah happen hashem lest may national oni paragraph yehuda appreciate ben echal focus freedoms galta israel itll lives matzah meoni olam opening story words worship writes ability appreciating appreciative ate baa begin beth borei case celebrating chometz country day destroy dictator dont eretz ester fact foreign granted hamet hametz hamikdash hashatah holiday hope ill lechem living make need next opens paddic pogrom point reason remind rule saying slaves talking week written year youre adam add age ahalua aleph always america amongst anya anymore aramaic around ass association avdeh avodah barad baruch bat beezat beginning begins beit belief bethlehem boney book bore bpesach bsach bunei chasing children class come course creates dash depending desert destruction difficult distress donated echa echorin egypt embark end enid ennis erez ever every everyone exile family famous famously far find first following forefathers free galu gave gimel golden goyim great hakadosh halach halachma halishanah hamelech hamidash hangada happened haseder hatanah hebrew homes icon identity imagery incredible instead invite izzy jew kick kicked korban laws layer leading leil lishanah longer loving maanya means meant megilat megillah memory middle miracles mitzrayim mitzvot moment moved mozaesh nation new olams onto open oppressed overtook participate particularly piece poverty prayer properly purpose rachel read recounts reference reminder respite rest rosa servitude shabbat shachlu shalom shammah shavuatob shneiman should single sitting specifically state statement supposed symbol table take taken telling thank thats theres thought three throughout thrown tizkul toiled took towards trying tshabaah ulam unlike unpack unpacking weeks went whatever yitzhak youve",
+ "words": 1128,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

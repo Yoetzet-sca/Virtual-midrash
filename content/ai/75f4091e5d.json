@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:f15a3dd5-80c9-45a1-a088-607724451ee3",
+ "title": "Unpacking Midrash Haggadah 2025 Episode 3 - It’s Not My Story",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Abadim Hayinu in the Haggadah",
+   "about": "Pesah, Haggadah, Halakhmanya, Mah Nishtanna, Abadim Hayinu"
+  },
+  {
+   "at": 98,
+   "title": "The five rabbis telling the story",
+   "about": "rabbis telling the story all night, Shema, points from Abadim Hayinu"
+  },
+  {
+   "at": 191,
+   "title": "Exemption of the tribe of Levi",
+   "about": "Sefer Beresheet, taxes, priests exempt from servitude, Moshe Rabbenu"
+  },
+  {
+   "at": 241,
+   "title": "Backgrounds of the rabbis",
+   "about": "Rabbi Tarfon, Rabbi Elazar ben Azariah, Rabbi Eliezer, Rabbi Joshua, Rabbi Akiva"
+  },
+  {
+   "at": 289,
+   "title": "Connecting to the national story",
+   "about": "national history, national identity, stepping into the story"
+  }
+ ],
+ "unsupported": [
+  "told",
+  "person",
+  "must",
+  "without",
+  "taking",
+  "self",
+  "community",
+  "backgrounds"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the paragraph of Abadim Hayinu in the Haggadah and the story of five rabbis who told over the story all night. He explains that Rabbi Tarfon, Rabbi Elazar ben Azariah, Rabbi Eliezer, and Rabbi Joshua were from the tribe of Levi, while Rabbi Akiva came from a convert, so their families were not slaves in Egypt. Rabbi Tobias highlights how every person must step into this national history and tell over the story without taking one's self out of the community.",
+ "subjects": [
+  "Pesah",
+  "Haggadah",
+  "Abadim Hayinu",
+  "Tribe of Levi",
+  "Sefer Beresheet",
+  "Rabbi Akiva",
+  "Rabbi Tarfon",
+  "Rabbi Elazar ben Azariah",
+  "Rabbi Eliezer",
+  "Rabbi Joshua"
+ ],
+ "questions": [
+  "Why were members of the tribe of Levi exempt from slavery in Egypt?",
+  "What connection did the five rabbis telling the story all night have to the slavery in Egypt?",
+  "Why did Rabbi Akiva and the other rabbis tell the story all night if their families were not slaves?",
+  "How does the story of the five rabbis connect to the points in Abadim Hayinu?"
+ ],
+ "quality": "good",
+ "terms": "story rebi paragraph slaves telling egypt national ben exempt five levi tell eliezer even family hayinu men people rabbis still tribe anybody avadim brilliant children day excuse hashem history mitzrayim night paro priests taxes wouldnt akiva azariah beginning bmitzrayim came convert descendant different elazar esther fashion genius giants haggadah highlights hope identity joshua last lived lparo meaning nobody part praiseworthy sitting slave slavery table take taken tarfon task tells time verbose years yourself 10th affected ago aharon ahead anachno another avutenu back banenu bar bat beautiful become bereshit bnebenenu bnei brings buying certain chachamim challenge childrens city class clergy completely connect continue conversation discussed dont egyptians end enough enslaved entire essentially evening every everyone exemptions extended families famine far finds focusing following food four goes grandchildren great group hadnt hakivah halach hare hasidid himself holiday idea interestingly izzy jewish kadosh lasted learned left leil long loo looked loving maaniah made manish masha matter megillah memory midrash mimitzrayim minatibur miriam mishuvadim mitzvot morning move moves mozaesh nebi need nisan nonetheless number obligated opening order ourselves paran paruchu passion past perhaps perush pesach placed point points poresh previous prolongs rabbeinu rachel rebbe remained reverence rosa sefer servitude shabbat shama shema spends sponsored started step students subject tamidei tanah thank thats therefore though thus tizkul today took towards tziah understanding understood unpacking vilu week weeks wonderful yisriya yitzhak yitzhi yitzhiat yomitzrayim",
+ "words": 962,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2367193586",
+ "title": "VaEthanan: Investing in Others Without a Return",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "God's Anger in Parashat Vaethanan",
+   "about": "Moshe denied entrance to Erez Kenaan"
+  },
+  {
+   "at": 101,
+   "title": "The Silence of the People",
+   "about": "Rabbi Soloveitchik on Moshe saving the nation"
+  },
+  {
+   "at": 165,
+   "title": "Leading Without Reciprocity",
+   "about": "Helping others without expecting a return"
+  },
+  {
+   "at": 237,
+   "title": "Rabbi Aharon Lichtenstein's Experience",
+   "about": "Graduates calling during tragedy but not simhot"
+  },
+  {
+   "at": 297,
+   "title": "Selfless Leadership for Future Generations",
+   "about": "Moshe inspiring worthy causes selflessly"
+  }
+ ],
+ "unsupported": [
+  "phrase",
+  "citing",
+  "giving",
+  "expecting",
+  "highlights",
+  "throughout",
+  "faced",
+  "denied"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the phrase 'Vayitaber Adonai Bi Lema'anchem' in Parashat Vaethanan, where Moshe speaks about God's anger and barred entrance into Erez Kenaan. Citing Rabbi Joseph B. Soloveitchik (the Rav) and Rabbi Aharon Lichtenstein, he explains the nature of leadership and giving to others without expecting reciprocity. He highlights how Moshe saved the people throughout forty years yet faced their silence when he was denied entry into the land.",
+ "subjects": [
+  "Parashat Vaethanan",
+  "Moshe and Erez Kenaan",
+  "Vayitaber Adonai Bi Lema'anchem",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Rabbi Aharon Lichtenstein",
+  "Yeshivat Har Etzion",
+  "True leadership and reciprocity",
+  "Silence of the nation"
+ ],
+ "questions": [
+  "What does the phrase 'Vayitaber Adonai Bi Lema'anchem' mean in Parashat Vaethanan?",
+  "Was Moshe deflecting responsibility onto the people for being barred from Erez Kenaan?",
+  "How did Rabbi Joseph B. Soloveitchik explain Moshe's words regarding the silence of the people?",
+  "What reflection did Rabbi Aharon Lichtenstein share regarding graduates who called only in difficult times?",
+  "What does Moshe teach about leading and helping others without expecting reciprocity?"
+ ],
+ "quality": "good",
+ "terms": "people moshe rabbi moment others angry back cant certain father hes lives put saying even god responsibility times wont yeshiva baruch coming deflecting entrance every help land leadership life looking moshes occasions pain probably speaking upon worthy accepted adonai assume begged blame call canaan defended difficult difficulty dividends erez experience growth guidance hakadosh israel last lead lemaamchem lesson lmaanchim nature order ourselves paid past positive putting quote reality single time true truth truthful vayitaber wasnt word wrongdoing year aaron able alav alternatively amen anger another anyway aware barred begins believe benefits berit beseeched beyond blaming briefly causes certainly children choosing circumstances class come comes complaining contacted continue continued couldnt course days death dedicated defend destroy develop different dignity doesnt done dont dream easiest effectively endeavor enter exactly fault flip forth future generations good graduates guide guiding habalahem happened hashalom hasve heart himself hiram history hoping hurt immemorial include inspire inspiring instead invariably irrespective itll jarring kenaan later law leading lemaanchem leolam lichtensteins listen message might milah missions mitzvah moments mornings motions movements nation natured need nonetheless oli onus pained parashat personally pesukim positively promise pronounced rabbis reap reciprocity recounts reflected reflecting regards remember remembering remembers repeat respect responded room salvechik save saved searching seeking selfless setting settling shalom should side significant silence sion soloveitchik somehow sometimes spend stating stood tare teaching telling tells thats themselves therell together told torah tragedy translated understanding unwittingly vayetchanan veamen vracha wanted wedding whats words worth wrongdoings years zichron",
+ "words": 1017,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

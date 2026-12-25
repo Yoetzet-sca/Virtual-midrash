@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:da699e1b-712d-4b78-84cb-ba2d5671585b",
+ "title": "Unpacking Midrash Perashat Vayiqra Episode 1 - The Best You Can Give",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A Question on the Opening Pasuk of Sefer Vayikra",
+   "about": "Sefer Vayikra, Ohel Moed, wording of the pasuk"
+  },
+  {
+   "at": 96,
+   "title": "Gold, Jewels, and Wisdom in Sefer Mishle",
+   "about": "Sefer Mishle, gold, jewels, da'at"
+  },
+  {
+   "at": 240,
+   "title": "Moshe Rabbenu and the Purpose of the Mishkan",
+   "about": "Moshe Rabbenu, sadness, donations, purpose of Mishkan"
+  },
+  {
+   "at": 340,
+   "title": "Sharing Time, Foresight, and Wisdom",
+   "about": "money, donations, wisdom, vision, foresight"
+  }
+ ],
+ "unsupported": [
+  "text",
+  "specifies",
+  "connects",
+  "showing",
+  "considered"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explains a Midrash on the opening pasuk of Sefer Vayikra that addresses why the text specifies that Hashem spoke to Moshe Rabbenu. The Midrash connects this to words in Sefer Mishle about wisdom being more precious than gold or jewels, showing that Moshe was sad after collecting donations because he had not brought anything himself. Rabbi Tobias explains that Hashem considered Moshe's wisdom, foresight, and time more precious than any monetary donation.",
+ "subjects": [
+  "Parashat Vayikra",
+  "Moshe Rabbenu",
+  "Mishkan",
+  "Ohel Moed",
+  "Sefer Mishle",
+  "Da'at",
+  "Donations for the Mishkan",
+  "Takhlit of the Mishkan"
+ ],
+ "questions": [
+  "Why does the first pasuk in Sefer Vayikra state that Hashem spoke to Moshe after already stating that He called to him?",
+  "How does the Midrash explain the pasuk in Sefer Mishle regarding gold, jewels, and lips of wisdom?",
+  "Why was Moshe Rabbenu sad after all the items for the Mishkan were collected?",
+  "How can someone take part in a community project if they do not have money to donate?"
+ ],
+ "quality": "good",
+ "terms": "moshe pasuk give hashem mishkan wisdom important sefer midrash money people spoke called doesnt gold jewels mishle thats bring brought daat didnt foresight good new precious share sharing world bringing cant chodesh collected donation god ideas jewish moed part tent time together tov vision zahav acquired began begins conversations donations else even everybody fact knowledge lips meaning means missing monetary obviously person place princes process purpose question rabbeinu second silver speak take vayikra words worth yesh able adonai always answer answers anybody asks basu bearer begin book bore bothered built buy charge chaser clear clothing collecting come continues conversation correct count course create day dedication dibur discussion disturbed donors dont elav ele epith ever everyone exchanged explanation fantastic final financial finished first gem great greater hakol hamishach happened hes heviu himself hold hope humsheh ikulan items itself jewel kara kol korbanot kulum language lesson life live looking lots love man meohel mishkar moedemon month namely need neka nidvatan nisan nothing object oel oen ohel olam opening parable parasha pasuv pearls pninim position possibly product promise putting raai rabbi read rebbe repeats representing rosh sad saying sentence serve sharezei shavuah sheikh shekenhu shem sheneemar sivte sometimes speaking stone takhlit taking tedal tells themselves third today torah uchle vaikrai varlouaya vayidaber vedabed vekrayim vrav week whole worship writes yakar",
+ "words": 1105,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

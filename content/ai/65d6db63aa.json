@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:86266b24-e6c4-4eb3-afca-1bbd2dc51d55",
+ "title": "Ḥullin 78 - Don't Slaughter Two Generations on the Same Day",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna on Oto Ve'et Beno",
+   "about": "prohibition, mother and offspring, lashes"
+  },
+  {
+   "at": 120,
+   "title": "Permutations of Cholin and Sacrifices",
+   "about": "inside and outside courtyard, karet, lashes"
+  },
+  {
+   "at": 686,
+   "title": "Source in Vayikra 22",
+   "about": "pesukim, sacrifices and non-sacrificial animals"
+  },
+  {
+   "at": 866,
+   "title": "Applying the Law to Kilayim and Koi",
+   "about": "diverse kinds, derivations from seh and o"
+  },
+  {
+   "at": 1542,
+   "title": "Dispute on Father or Mother Animal",
+   "about": "Rabbanan, Hananya, em al banim comparison"
+  }
+ ],
+ "unsupported": [
+  "cases"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the Mishna in Masekhet Hullin on the prohibition against slaughtering a parent animal and its offspring on the same day. He reviews various cases of slaughtering non-sacrificial and sacrificial animals inside or outside the Bet HaMikdash courtyard. He also examines Gemara discussions on whether this law applies to kilayim and whether it applies to a father or only a mother.",
+ "subjects": [
+  "Oto ve'et beno",
+  "Shehita on the same day",
+  "Cholin and Kodashim",
+  "Shehute hus and karet",
+  "Vayikra 22",
+  "Kilayim and koi",
+  "Em al banim",
+  "Hananya and Rabbanan",
+  "Rabbi Yonatan and yachdav"
+ ],
+ "questions": [
+  "Does the prohibition of oto ve'et beno apply to non-sacrificial animals as well as sacrifices?",
+  "What happens if someone slaughters a mother and offspring outside the Bet HaMikdash courtyard?",
+  "Does the prohibition against slaughtering an animal and its offspring on the same day apply to a father or only to a mother?",
+  "How does the Gemara compare oto ve'et beno to the law of sending away the mother bird?"
+ ],
+ "quality": "good",
+ "terms": "beno mother offspring word second applies oto first animal father therefore lashes thats animals day karet slaughter cholin outside kilayim inside pasul shor doesnt extra law sacrifice cannot courtyard good korban liable need kodesh otavet otovet shechita tovet apply either gets separate slaughtered youre kosher means person since use answer ben pasuk sacrificial seh shod totally fact rabbanan talking according aviv holin kilel kodashim should case child cholim different even teach veet vet violates already comes compare eat eighth excluded hananiah hes kasher kinds nothing otobet otorvet parent prohibition slaughters still take temple theres theyre together yachtav arbaim clearly clings diverse eggs fine hananya however instead kilaim kill long male might opinion prepared question rebiyo regarding sacrifices sheep singular species uses vav violated vno whats words wrong assume baraita bchutz benah besides better bino cant chulin created curses derivation done dont emabanim give happen hekdesh karuch kelaim ketib koi laws learn lechaleq makes matter needs next order otherwise principle rabanan rebiyonatan shechutechutz shenehem slaughtering source though unfit upatur veimo yachdav acharav allowed although around ava bachutz back banim bet bifnim biyom bno boy buffalo certainly chutz cling connected connects continuation continues days demeshma deserves despite echad else every examples exclude expansive female following follows four gemara habayit hamikdash harishon hayav heres holim imo include itself kadashim kolban learned lomar looking meaning methodology midrash mishnah mitzvah mokdashin mothers nafshecha natan noheg oseh ota otot otov otove partially patur problem psulim punishment rabbi refers rishon separates separating seven shechutei shows similar simple sofeget someone sounds sure tamod tanya teaches third took torah upasul upon ushnehem valid vekadashim vese violation wait wants water whoever wilderness yonatan yourself zahar abraita absolutely across adds against agrees akartime akom alaretz albanim altogether amar amen amina analyze anese answered applied applying argument asher asks aspects associating assured atoned away axe ayin baaretz baele bana baruch basic batre bcholin bchots bchus bechus befne begin beginning behemah bekasher bekilayim bemukdashin benam benonu beracha beraita bfnim biological bird biyoshiya board born bottom breitah bring bshor built bull capital care caring catch category chananya changed chayaf chayav chazak cheseb chet chick chicken chickens chicks chidush combination combo come compared comparison conclusion connector consideration context continue counts couple cow curse cursed cursing daf daughter definite derive desachit deserve detanya diber didnt die disagrees discuss dishon disqualified domar donkey eav eda effective ela emal end eni eno equivalent eta everybody example expect explained explanation fashini fechit females field fifth figure fit follow gat generations gimbal girl giving goat goats guilty guy haashini hachalav hadishon hai hakilayim halacha hamukdashim hanenya hanging happens harbaim hare hashuchet haya hayiti hek hema hilkach holy hotz house identified ilu includes inference ingenious intergenerational introduced ish isnt israel juxtaposition kadatech kelain kera kesad kills kodeshim koin kolvan kom ksherim lama lastly leaves lechalec lechalik leechedetanya lehalek lelechalech leosiyat leraboteta libel limeed limited limiting line list lives lomad look losh maelav maetamad make males masachet masculine mashma mate may mechaleq mibaye mizuman mosif muflan mule mules must nafka nafkale natans necessarily neemar nekeba nest new nishon nisparaita niyan non notice nuheg nurse object obviously offer offering offsprings omar omer otav otob otor overrides paragraphs paraita pasu pasukam penguins people perik permitted permutation pestulim pesukim place plural point possibility possible principles probably problematic prohibited proof proper qualified rather read reason reasons referring regular reject rejects relevant repeat repetition sacred sacrificed saves saying seems sen send sense separation serious shall shechote shechotechutz shechotehots shechutechuts shelo sheneyemal sheni shenoheg shesher shiah shini shishchot shochet shohet short show significance sin sofeg sofei sofgim sometimes special starts stays stop symbolic taarbaim takaret taking tamo taught tetzal thought three till tishchatu tishhato tod topic twice ubachutz ubekoy ubifnim ubmukdashin ubnah uchthib uhtib unless ushtemsofkim using valed vamen vaseh vasheni vashini vayikra veamad veha veholin velechananya veod veseh veshor vetimo vim vimo violate vnekevot vshelobifne vzicharim walking whatever whether without witnesses worse wouldnt yachol yasa yehe yekallel youd zachar",
+ "words": 5071,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

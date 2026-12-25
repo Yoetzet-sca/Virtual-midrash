@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:b879aa70-c61a-408a-bc06-4eac4fe356d5",
+ "title": "Unpacking Midrash Perashat Pequdei Episode 3 - 10,000 Hours",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 34,
+   "title": "Putting Up the Mishkan on the First of Nisan",
+   "about": "Rosh Hodesh Nisan year two and pesukim about putting up the Mishkan"
+  },
+  {
+   "at": 67,
+   "title": "The Midrash on the Three Verbs",
+   "about": "Rabbi Hiyya bar Yosef on Moshe Rabbenu putting up the Mishkan during Yeme Hamiluim"
+  },
+  {
+   "at": 122,
+   "title": "Moshe Rabbenu Working Without Help",
+   "about": "Sefer Bemidbar and why the effort was associated with Moshe Rabbenu"
+  },
+  {
+   "at": 193,
+   "title": "Practice and the Concept of 10,000 Hours",
+   "about": "Putting in work and practice to master something"
+  }
+ ],
+ "unsupported": [
+  "yeme",
+  "speaks",
+  "task",
+  "connects",
+  "without"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias analyzes a Midrash on Parashat Pekudei describing how Moshe Rabbenu put up and took down the Mishkan multiple times each day during the Yeme Hamiluim. He explains that the Torah speaks of Moshe Rabbenu putting it up himself because of the great effort he put into the task. Rabbi Tobias connects this work to the concept of 10,000 hours, teaching that mastering something takes practice and hard work.",
+ "subjects": [
+  "Parashat Pekudei",
+  "Sefer Shemot",
+  "Sefer Bemidbar",
+  "Mishkan",
+  "Yeme Hamiluim",
+  "Moshe Rabbenu",
+  "Rabbi Hiyya bar Yosef",
+  "Concept of 10,000 hours"
+ ],
+ "questions": [
+  "Why is the verb for putting up the Mishkan written three times in Parashat Pekudei?",
+  "How many times did Moshe Rabbenu put up and take down the Mishkan during the Yeme Hamiluim?",
+  "Why does the Torah say Moshe Rabbenu put up the Mishkan himself without mentioning helpers?",
+  "What does Moshe Rabbenu putting up the Mishkan teach about practice and hard work?"
+ ],
+ "quality": "good",
+ "terms": "put day moshe mishkan rabbeinu times three work first effort happen nisan perfect practice take days doesnt dont even every hamishkan midrash people pesukim seven should time took torah twice wanted amudav come details done fact helped himself hope hours hukam implies jewish leading master month putting rabbi single thats today used vayakim went year yimei yiten 25th adana adar adunav afraid ahead almost amar amazing amiluim anonymously anybody associated bar based beams bechoyom become ben bmidbar brackets building call chiyab chiyah class clear community concept continue conversation desert discussing donated easy else entire everyone finished free great hakamat hamiluim hard hayah imagine inauguration itself kim kirasha kol last latifah least left lesson levi life liiloy live lives love loved loving meir memory meparkol mishkanah misora mitzrayim multiple nishmato ones paamin parashah parashat particular pekudeh pericham picks pillars poles real reality second sefer shemot shete shivat sifr somebody sounds students taking thank third tribe try understand understood unpacking vaya verb vkovro wasnt week weeks word world worth writes yakam yassam yoseh youre",
+ "words": 851,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

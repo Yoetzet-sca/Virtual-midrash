@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "joey-soffer:tag:soundcloud,2010:tracks/2390229855",
  "title": "Hulin daf 120",
@@ -9,72 +9,71 @@
   {
    "at": 0,
    "title": "Hair and Bones as Yad or Shomer",
-   "about": "tumat ohel, bones, hair, yad, shomer"
+   "about": "tumah bones hair yad shomer ohel"
   },
   {
-   "at": 306,
-   "title": "Hair Follicles and Tefillin Parchment",
-   "about": "hide holes, tefillin writing, skin, shomer"
+   "at": 255,
+   "title": "Holes in Skin for Tefillin Parchment",
+   "about": "tefillin parchment writing ink hair holes"
+  },
+  {
+   "at": 468,
+   "title": "Clumps of Hair and Milai on Grain",
+   "about": "milai shibbolim stalks grain yad tumah"
   },
   {
    "at": 807,
-   "title": "Gravy, Congealed Liquids, and Meat Scraps",
-   "about": "rotav, shuman, kefa, joining for food tuma"
+   "title": "Rotab and Congealed Fat Joining Meat",
+   "about": "rotab shumna gravy congealed fat tumah"
   },
   {
-   "at": 995,
-   "title": "Solids and Liquids on Yom Kippur and for Tuma",
-   "about": "satisfying hunger, liquid joining food, shiur"
+   "at": 1049,
+   "title": "Liquids and Solids on Yom Kippur",
+   "about": "kotebet vegetable juice satisfying hunger eating"
   },
   {
    "at": 1298,
-   "title": "Consuming Congealed Blood and Melted Heleb",
-   "about": "changing form of food, nefesh, eating versus drinking"
+   "title": "Melted Heleb and Frozen Blood",
+   "about": "heleb dam drinking solid nefesh chayab"
   },
   {
-   "at": 1585,
-   "title": "Drinking Liquefied Hames and Nevilat Of Tahor",
-   "about": "liquefied matsa, hames, nevela, scriptural derivations"
+   "at": 1641,
+   "title": "Liquefied Hamets and Nebelat of Tahor",
+   "about": "hamets matza nebelat of tahor nefesh sun"
   },
   {
    "at": 2347,
-   "title": "Liquids of Tebel, Teruma, and Bikurim",
-   "about": "mashkin yosein, tebel, hadash, bikurim, teruma"
+   "title": "Liquids Coming from Tebel and Bikurim",
+   "about": "tebel hadash shebiit bikurim teruma fruit juice"
   }
  ],
  "unsupported": [
-  "serve",
-  "dietary",
-  "prohibitions",
-  "scriptural",
-  "derivations",
-  "equating",
-  "forbidden",
-  "substances",
-  "follicles",
-  "consuming"
+  "acts",
+  "gemara",
+  "pesukim"
  ],
  "claims": [
-  "It also explores scriptural derivations equating drinking to eating for forbidden substances such as heleb, hames, nevela, teruma, and bikurim. (The derivation equating drinking to eating applies to heleb, hames, and nevela; teruma and bikurim are discussed regarding whether liquids pressed from produce retain the produce's status, not equating drinking to eating)"
+  "He analyzes whether liquids like gravy, congealed fat, melted blood, or melted heleb retain their status or join for tumah and Yom Kippur shiurim. (The transcript discusses freezing or solidifying blood, not melted blood, as blood is naturally a liquid)."
  ],
- "summary": "This class examines Masekhet Hullin daf 120, focusing on whether hair or bones on meat serve as a yad or a shomer to transmit tuma. The discussion addresses the status of liquids such as meat gravy, melted fat, and fruit juice regarding tuma, Yom Kippur, and dietary prohibitions. It also explores scriptural derivations equating drinking to eating for forbidden substances such as heleb, hames, nevela, teruma, and bikurim.",
+ "summary": "Rabbi Soffer discusses whether hair acts as a yad or a shomer for tumah, examining bones, pieces of meat, and tefillin parchment. He analyzes whether liquids like gravy, congealed fat, melted blood, or melted heleb retain their status or join for tumah and Yom Kippur shiurim. The Gemara also explores how liquids coming from tebel, hadash, hekdesh, shebiit, and kilayim take on the status of the food through pesukim and comparisons to bikurim and teruma.",
  "subjects": [
-  "Masekhet Hullin daf 120",
-  "Yad and shomer for transmitting tuma",
-  "Hair on meat and stalks of grain",
-  "Tefillin parchment and microscopic holes",
-  "Status of rotav, shuman, and kefa",
-  "Combining food and liquids on Yom Kippur",
-  "Deriving drinking from eating via nefesh",
-  "Melting heleb and liquefied hames",
-  "Liquids of tebel, teruma, and bikurim"
+  "Yad and shomer for tumah",
+  "Hair on meat and writing tefillin",
+  "Milai on stalks of grain",
+  "Rotab and congealed fat joining meat",
+  "Shiur of Yom Kippur and satisfying hunger",
+  "Melted heleb, frozen blood, and drinking",
+  "Liquefied hamets on Pesah and nebelat of tahor",
+  "The derasha of nefesh",
+  "Liquids coming out of tebel and hadash",
+  "Comparison to bikurim and teruma"
  ],
  "questions": [
-  "Can hair attached to meat serve as a yad or a shomer to transmit tuma?",
-  "Why do small holes in animal hide from hair follicles not invalidate tefillin parchment?",
-  "How does the Gemara distinguish between solid and liquid foods joining together on Yom Kippur versus for tuma?",
-  "How is liability derived for drinking melted heleb or liquefied hames when the Torah specifies eating?",
-  "Do liquids extracted from tebel, teruma, or bikurim retain the halakhic status of the solid food?"
+  "Can a single hair or a clump of hair serve as a yad or a shomer to transmit tumah?",
+  "Does a tiny hole where hair grows out of skin invalidate the parchment for tefillin?",
+  "What is the status of gravy or congealed fat that forms on cooked meat?",
+  "Is someone chayab for drinking melted heleb, liquefied hamets on Pesah, or frozen blood?",
+  "Where does the Gemara learn that liquids that come out of tebel or hadash share the status of the original item?"
  ],
  "quality": "poor",
  "terms": "thats hair tell meat shomer learn yad youre cant liquid saying dont three bikurim talking asur eat nefesh write chilev didnt even hes chelev comes drinking nevelah chayav derive different food form therefore top bunch drink means pasuk reason skin theres tirumah fine ill mishnah understand back doesnt either hairs hole need whatever blood bone container correct dried eating good kippur lakish make source tameh whole ate become call chalev involved juice list look milai mutar piece put tahor together use able bring chamez chaya coming dam goes karet kezayit sorry stuck tamer telling tent whats agree allowed ashish baraitah ben chel considered difference drank flesh happened holes join joining karish obligation ones passage satisfies shiur should solid still turned version wet yard adasha answer anymore break called case chalav day dry end five half hametz hanan khametz lechem love matter matzah melted mitamin nami natural nevela nima oil opposite part person places problem rebiyo satisfaction second sheretz status stop tavi tevel though times tomato torah true wants water wheat word wouldnt adam another anush basar baskets brought came chadash chameetz chamehs chametz changed chayab chometz cut definitely dom ela ever fat firma first froze fruit fulfill gave gravy hakosher hell hold hunger inside kanisha karit kilayim learning lift makes meaning milay mitamein never nothing pasuf pesach press regular resh satisfied sheken sherefs shumna small solidified sometimes state stay strict suffering sun tear tebel took tumah wanted without yohanan youll zayin achila afilu aha akhal alav already amar amen amina animal anyway ashi ask assuming away bah barayta beginning bird bishul bones born byelayim calling cares carry cases chada chalchulem challenge challenging chatzizite chazi chometh chomets come complete cook cooking diika edible feel fire following forget forgot four gabay god ground gufa haat halacha hanach harotav hatam hav hekdesh hikfa house human include included ink isnt israel itself kefa kepha kezayits khalib khelev kohanimim kuf kulan layer learned least less line lines liquefied liquids literally lose maal made man masa mashkina mehani metameh middle misdemeanor mishum mishumiad mitshtaref mitz mitzaref mitzarev mizbeach needed new niblat night nihu nivilah ochel original outside pass people pieces place plus point pri prophet protein question quoting rabbi rashi read record regarding remember rib rish shabina shibbolim shomay shomen side since situation smaller spices spoiled suit support supposed sur sure swallowed talk tefillin third time tiruma today told tuma turn tziv umika vea veavinan veof veshata vyashirits wasnt ways whatsoever yacht yom 15th 16th 1a1 aakov abdukmar abraham accepted according acha achalo achilahi achshu adama adashah add added affect afshotekhim agabay ahad ahaha ahamad ahead ahila aint akdera akfe aktiva alan alleviating alright always ama amal amarava amat amatnitim amatotototuchelu amin aminah amount amud animin announced apparently aramaic arami arent arguing arsikha asheh asher asor assume asura ata attached atya atzem august automatically aval avhacha aviv aywai bahamanami baita banan bar barata baraytas barley basah beachhi beard becomes beh behemah beires beoseh best bet beyom bila bilah bin biohanan blima bmilai boil book bottom broken btsiv btziv byyom calendar calls cans care celery chait chale challenges chamech chameh change changing chashuv chatevel chatzizites chayaf chayafit chayyav check chila chilif chiyuv chomesh chomet chulin clean clearly clump clumps combination comparison completely completes congealed continue conversation conversations cooked core couldnt created crop crush cube dac dash date dbeka deamar dechatat declared depending depends derasha derashah dha died dip dipped distributing done dregs dressing drinker drove drugged ears ech elame ella elsewhere elul emanu english enough eti etivey everybody exact explanation fact far fast fasuk fathers fatuma feeling fifth filling finished floating footnote forever forms free freeze freezer fridge front fulfilling full fun fund fundreila fundulayra gabbana getting gimaon give giving glaira gmanajah gmon gods golden goliath gotta grains grapes grass great guess guf guy haaf haalev haamid haba habayitame habet hachalev hachanami hachi hadash hadatanya hakefa hakefah hakipurim hakish hamakpela hamas hamats hamikdash hanaah hanakh hands hanogah hanogya haomer haor happening happens harishon harotiv hashakishli hashub hashuv hat hatemim hayat hayita hayotsa hayotse hayotzem hazid heat heavy hecha hechaat hediot hekesh herr heter hey hikdash hikfat history holding honey humay ice idea ideas ihachi ilah ilem impossible inan infer inference instead intentionally inuit inverted ira ishtarai ishterai issue istarfin isur item iyaki jewish job joined juicy kadimatnila kadosh kaf kalet katvinan kazayit kefah ken kernels ketiv ketiva kezayat khatsizah khezkevan khilav khilev kibitzah kifa kifat kilayakerem killer kilo kimotan kimu kirya kitivatama kizayit knock knocked kohen kol korban korin kosher kotevet kotibet ktiva kufa kuleh kulmuz laannot lacha laem laugh law laws lecha lee legavoa lentil leresh letametum letters letting level lifted ligma ligman ligmar liquefy lisod located lomar looking lord losing maa maadir maahil machayav machloket mahil majority makhnis making malah manazam mara marat masas maseche masechet matkif may maylo meacecha mealy mebetziruf mechada mechalolo meha mehem mehen melika memenu metarte miat mibatikim midstaref might mihav milagr milaim milayra million mimenu minala minalan minimum mis misalief mishu mistake mita mitah mitamaah mitamed mitshtarefin mitstarifin mitzah mitzchel mitziruf mitzitaref mitzvah mixture miztarifin mlaim morning motan mutan mutat nafshechem namiav namin nan nebele nebelea needs neficient neither nekev nekheta nenikusa nepes nevlat nibiyah nikusa nisan nivella nivlat nobody none nvla obviously official okheret okhli olim olive omer onions opening order originally otherwise oved parasha parchment patoor patsuk patur peeled period persons post pot premise pretend priha problematic produce protrude protruding prove quarter quote rab raila rava raw ready real receive received rechimo refer referring reheating rephosal replace rest rip rips rotav rote rotis rotten rule run sahur sarah satisfy saw scenario scrape scraps send sense sent seon separated sephardim seventh sezri shaat shabbat shabbos shake shalom shano shata sheal shealamarak sheba shebasan shebshib shebyelayim shekenegdoho shekin shekinigdol shekodin shemitahir shemon sheratim sheredz shesolel shetach sheur shevit shewaita sheyesh shibboleth shibulin shimcha shiny shior shiratzim shish shiurism shivit shkeen shomei shomesh shomir shot shoteh shouldnt showing showman shtiyah shul shuman shuta silver similar siva six skipping slaughtered smallest someot someplace son soul sources spoil stalk start statement steak stem sticking stopped story suor sword tabi tachilev tahoe take talmud tamir tanaka tanakamah tanakhama tanya taref tarfin tarif taught technically tefilin tehiti temein tenan terumah teshbitu tet teunin thought tip titi tivat toftahot tokyo tomar tommy tomorrow torn touch transgressed transmit tray tree tried trumah trumotum try trying tumat tummy tzir ubisaara ubsahara umay ummiikah upper vachalo vachshava vadaate vampire vara vat vay vechalev veem veema veer vegetable vehei veleka verses versions vha vhanakha villainous vishlama visible visitors vshiur vshomina vshtiyah wake watch wave wealthy weeks weight went whatevers whichever wicker wide wine wondering work working written wrote yaakov yadayim yadim yahoo yallah yamim yashomer yavish yayad year yechayav yehudah yerek yerushalayim yesh yesterday yet yod yoma yotsalim yotzin youve yud yudah yutzeh zahila zaid zakhan zayit zew zger zin",

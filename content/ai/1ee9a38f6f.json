@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2369379485",
+ "title": "\"Yehi Shem\" on the Bar Misvah Morning",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tahanun at a Zeved Habat",
+   "about": "naming a baby girl and Yehishem"
+  },
+  {
+   "at": 56,
+   "title": "Kol Yaakov and Shulhan Arukh",
+   "about": "Siman 131 and Shibbole HaLeket"
+  },
+  {
+   "at": 169,
+   "title": "Mishpetei Uziel on Tefillin",
+   "about": "Bar Misvah and Masekhet Rosh Hashana"
+  },
+  {
+   "at": 289,
+   "title": "The Title of Hatan and Yabia Omer",
+   "about": "Hakham Ovadia Yosef and peer"
+  },
+  {
+   "at": 338,
+   "title": "Halab and the Ashkenazic World",
+   "about": "community practice and Giorgio Zafrani"
+  },
+  {
+   "at": 398,
+   "title": "Celebrations of Bar Misvah and Zeved Habat",
+   "about": "suits and hazan singing"
+  }
+ ],
+ "unsupported": [
+  "congregations",
+  "omitting",
+  "shares",
+  "memories",
+  "title",
+  "yabia",
+  "omer"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines why congregations say Yehishem or Tahanun on mornings when there is a Bar Misvah or a Zeved Habat. He discusses the words of Maran in Shulhan Arukh, Kol Yaakov, Mishpetei Uziel, and Hakham Ovadia Yosef regarding omitting Tahanun. He also shares memories of community practice in Halab and explores how the celebration of a Bar Misvah boy putting on tefillin shifted over time.",
+ "subjects": [
+  "Yehishem and Tahanun",
+  "Bar Misvah mornings",
+  "Zeved Habat",
+  "Kol Yaakov Siddur",
+  "Shulhan Arukh Orah Hayim 131",
+  "Shibbole HaLeket",
+  "Mishpetei Uziel",
+  "Hakham Ovadia Yosef",
+  "Tefillin and peer",
+  "Community practice in Halab"
+ ],
+ "questions": [
+  "Why is Tahanun said on the day of a Zeved Habat?",
+  "Does the Shulhan Arukh exempt a Bar Misvah morning from Tahanun?",
+  "How did Mishpetei Uziel view omitting Tahanun for a Bar Misvah boy putting on tefillin?",
+  "What was the practice in Halab on Bar Misvah mornings?",
+  "What derasha connects a Bar Misvah boy to a hatan?"
+ ],
+ "quality": "good",
+ "terms": "mitzvah bar hatan day practice tahanun thats community even celebration decades saying tefillin theres understand baby became come didnt dont fact girl habat peer rabbi result siman talk whether addition ago aleph bebet bet boy change couldnt course doesnt example find girls halab knis means might minyan name naming opposed pasuk people reality respect shabbat shift should today writing yehishem youll zeved appropriate ashkenazic attests avi believe best boys cant celebrate certain chief communal communities days eastern effectively everyone excited felt first halak head household interesting israel jojo kneset likewise look looking made maran may mentioned mid middle milah mornings never new old put putting rabbis resides suit suits theyre though time told understanding uziel wearing wears wedding widespread women words wouldnt writes yechahin yesterday yishem yod yom young zafrani 20th 80s acceded accepted accord actual afterwards against akin algerian alif allowed although always amongst anand anyone approached arms aruch asked attested attesting avell ben berit beyond big births breakfast brit business came care carefully century citing comes contemporary continue contrast conversation countries country crown dalid dalit derasha derashah determine developed development either else encourage end every explain face feel festive follow formal former found fully gemara generation giorgio gives grew guess haatan haaveu habats hachayim hag hakneset hamila hanach harshly hazan heard hebrew hell helped hes hishim historically home honest imagine impossibility include individual initially itself kafzayin karkartad kehatan keshyeh kof koflam kohen kol laal lahem lamed last late least lehaleket lifetime lipo list listen lived lives loves make man masech meaning merit minhag minhagim mishpete mishpetei mishpitei moment morning moroccan mourners mournless nahagu named national need needs neither next nice nothing noticing observing open others page partial parties peercha penahem per place poskim practicing precedes pressure priestly properly question reading real realize refer referring regards related room rosh samech school second seeing sefer sephardic several sham sheelot shelo shibu shulchan sidur significant similar sing sion smile sorts sourcing speaks speed splendor sponsoring start still tachanun tahanunan taking tefeeret theyll thinking thinks timers tov true truth turn type tzushbot uziels vidui vision wasnt week werent without wonder wondering world wrong yaakov yabiaomah yehazkeel yehishim yeshayah yet yisrael yodalit yosef youre zaid zayin zikhot",
+ "words": 1503,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

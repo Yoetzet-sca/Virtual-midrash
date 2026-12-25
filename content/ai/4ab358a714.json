@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:d9cc2ec4-4335-4f8e-92cd-4375a193e7ed",
+ "title": "Noah: Lessons about Human Nature",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 51,
+   "title": "Introduction to Parashat Noah and the Flood",
+   "about": "questions about the flood and its reason"
+  },
+  {
+   "at": 97,
+   "title": "The Pesukim Before and After the Flood",
+   "about": "verses describing man's evil before and after"
+  },
+  {
+   "at": 248,
+   "title": "From Creation to Hamas",
+   "about": "Adam Hava Cain Hevel and hamas"
+  },
+  {
+   "at": 350,
+   "title": "A Warning for Future Generations",
+   "about": "expectations of human beings and lessons"
+  },
+  {
+   "at": 457,
+   "title": "Connection to Hashem and Owning Human Error",
+   "about": "responsibility connection to Hashem and change"
+  }
+ ],
+ "unsupported": [
+  "waters",
+  "come",
+  "traces",
+  "entrance",
+  "adjusted",
+  "learn",
+  "narrative"
+ ],
+ "claims": [],
+ "summary": "Vivian Cohen discusses the story of the flood in Parashat Noah and analyzes why Hashem describes man as bad both before and after the waters come. The discussion traces the entrance of sin from Adam and Hevel until the earth filled with hamas. She also explains how Hashem adjusted expectations of human beings and what lessons future generations learn from this narrative.",
+ "subjects": [
+  "Parashat Noah",
+  "The flood",
+  "Adam and Hava",
+  "Cain and Hevel",
+  "Hamas on the earth",
+  "Ben adam le-habero",
+  "Noah's korban",
+  "Expectations of human beings"
+ ],
+ "questions": [
+  "Why does the Torah say man is evil both before and after the flood?",
+  "What sins led up to Hashem sending the flood upon the earth?",
+  "How did Hashem change expectations of human beings after the flood?",
+  "What warning does the story of Noah offer to future generations?"
+ ],
+ "quality": "good",
+ "terms": "flood god bad man hashem hes men question destroy saying youre terrible first noah thank torah warning dont evil hamas level longer parashat point sin thats wont coming didnt everyone good great guys important life noach order ronnie scale story tell theres vivian whats world adam anymore beautiful beginning beings capable changed cohen connection created earth end entire error exactly fair haaretz hey hope human insight ive kol land moral new obviously peak people pesukim place podcast pre rak religious second still strike sure take telling thought understand wasnt week yeter actions actual alive already always answer answering arcapella ask back baruch batimale behavior ben bereshit bid birth bliss breach bring brings cain cant certain change chapter charge clearly closer comes confused contradiction creates creations currently curse data day deeper deserving destroying destroys difference done eden education either else ending enjoyed enjoying enough entering entirety episode even everybody exact except expectations extent fact fail fall far fault favorite feels filled finally flatbush funny future gan gave general generation generations global gods goodbye grace grad guess haadam happening happens harari havai hayon hear hello hevel high highlight himself hittery holiness ideally ill interesting intervene introduce introduced issues keep kill kills kindness knew known korban later lchaverol leave left lev liba linda live look machshebot main make mans mention meod mitzvah music muziek need never next noahs norse note noth nowadays nyu occurrence ourselves padashat pasuk pasukim perfect peshukim picture piety pistachim please rabbi raw reaches reaching reality realizing regrets regular relationship responsibility result rob robin ronnies sat save saw school sees serving sheva should shouldnt show showing shy similar since sins slide smells sophomore speak strive supposedly symbolizes table tanakh tav teach tells terms thoughts three time told treat tree try trying type versed vivco wait wants ways weeks welcome whether wondering words worse wouldnt written year yeshiva yourself youth",
+ "words": 1405,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

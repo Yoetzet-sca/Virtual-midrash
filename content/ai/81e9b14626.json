@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:c00c7f4d-95e6-4494-9a0a-3cda63abaa09",
+ "title": "Unpacking Midrash Perashat Pequdei Episode 5 - The Sale of Yosef?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Accounting of the Mishkan and the Mahatit HaShekel",
+   "about": "Parashat Pekudei, Moshe Rabbenu, Beka Lagulgolet, census"
+  },
+  {
+   "at": 124,
+   "title": "The Midrash of Yehuda Bar Simon",
+   "about": "sale of Yosef, twenty silver coins, ten brothers, measure for measure"
+  },
+  {
+   "at": 184,
+   "title": "Rectifying the Sale Through Communal Unity",
+   "about": "shared responsibility, breaking the family, building the Mishkan together"
+  },
+  {
+   "at": 308,
+   "title": "The Enduring Ramifications of Actions",
+   "about": "long-term consequences, past decisions, thinking before acting"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "requirement",
+  "calculation",
+  "connected",
+  "shared",
+  "communal",
+  "enduring"
+ ],
+ "claims": [
+  "\"Rabbi Tobias examines a Midrash from Parashat Pekudei concerning the requirement of the Mahatit HaShekel.\" (Rabbi Tobias is not named or mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Tobias examines a Midrash from Parashat Pekudei concerning the requirement of the Mahatit HaShekel. He explains how the half-shekel calculation is connected to the sale of Yosef by his brothers and the shared responsibility of the tribes. The discussion highlights lessons on communal unity through the Mishkan and the enduring ramifications of past actions.",
+ "subjects": [
+  "Parashat Pekudei",
+  "Mahatit HaShekel",
+  "Beka Lagulgolet",
+  "Sale of Yosef",
+  "Yehuda Bar Simon",
+  "Building the Mishkan",
+  "Communal unity",
+  "Moshe Rabbenu"
+ ],
+ "questions": [
+  "Why does the Midrash connect the Mahatit HaShekel to the sale of Yosef?",
+  "How does the mathematical calculation of twenty silver coins relate to the ten brothers?",
+  "In what way did contributing to the Mishkan rectify the family division caused by Yosef's sale?",
+  "What responsibility was borne by the brothers who did not actively sell Yosef?",
+  "What lesson does the Midrash teach about the long-term consequences of our decisions?"
+ ],
+ "quality": "poor",
+ "terms": "yosef people shekel sale decision midrash beka everybody jewish number still essentially half hashem involved parashat together torah center day decisions family give given look machasit make mishkan past respect taking telling time true unity work years accounting actions amplifications apart asks back break brothers building coins community concept continue conversation counted doesnt every golet hashekel hope idea joining kesef lagul later long love machatita machazit math may measure moment person point responsibility responsible reverberations show silver sold sometimes stand term therefore theres thinking united 27th able account act actively adar ago agree ahead always anonymously association atem attempting baa bar based basrim bina binyamin breaking bring brother bshekel bury camp cannot census chamisha class coin collection comes coming commanding consider counting crime deeper degree digs disunity divide donations done dont echad equivalent even everyone example exist fashion felt first follow future giving good great guilty guys haachim hakodesh happened havav highlight highlights hiiye huar interesting introducing kicking kol lagulgolet lamrchet last lepichach lesson liiluy live lives loved made magio mahatit mahazit measurement mechartem midbad might min minimum misora moshe move must national nishmato ones parasha pasuk peace perek perfect place price project putting rabbeinu rachel ramifications receipts rectification rectify reverberating save saw second sefer sell selling shehashekil shehem shekallim shekelim shekels shel shemot shiloh short should showing shows simon single speaking specifically sponsored stay students successful supposed talked teaching tear tearing tells thank thats tikudet times today tomorrow took traced traveled tremendous tribe tried unified unifying unpacking vayakel veechad wasnt weeks werent whoever wonderful worth year yehuda youre",
+ "words": 1080,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

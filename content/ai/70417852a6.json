@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:b0a874f2-528a-46a7-9a73-b6d5e362dcaf",
+ "title": "Ḥullin 81 - Sacrificing a Mother and Offspring on the Same Day",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mother and Offspring in Sacrifices",
+   "about": "Rav Hamnuna and Rabbi Shimon on sacrifices"
+  },
+  {
+   "at": 130,
+   "title": "Slaughtering Sacrifices Outside",
+   "about": "Rava challenges Rav Hamnuna with a baraita"
+  },
+  {
+   "at": 749,
+   "title": "Uncertain Warnings and Blood Sprinkling",
+   "about": "Rava resolves the challenge through hatraat safek"
+  },
+  {
+   "at": 929,
+   "title": "Shelamim and Ola Combinations",
+   "about": "Slaughtering holy and non-holy animals"
+  },
+  {
+   "at": 1228,
+   "title": "Slaughter That Does Not Permit Meat",
+   "about": "Terefa, egla arufa, and avodah zara"
+  },
+  {
+   "at": 1348,
+   "title": "Slaughtering for Avodah Zarah",
+   "about": "Rabbi Yohanan and Resh Lakish on punishments"
+  },
+  {
+   "at": 1654,
+   "title": "Unintentional Acts and Monetary Payment",
+   "about": "Comparing corporeal punishment and financial payment"
+  }
+ ],
+ "unsupported": [
+  "combinations",
+  "holy",
+  "positions",
+  "unintentional",
+  "acts"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains opinions on whether the prohibition of slaughtering a mother and its offspring on the same day applies to sacrificial offerings. He examines why a warning may be uncertain before the sprinkling of the blood and looks at combinations of holy animals and non-holy animals. He also discusses positions of Rabbi Yohanan and Resh Lakish when one slaughter involves both idol worship and the prohibition of a mother and offspring.",
+ "subjects": [
+  "Oto Ve'et Beno",
+  "Sacrificial animals slaughtered outside",
+  "Hatraat safek",
+  "Sprinkling the blood on sacrifices",
+  "Korban Ola and Korban Shelamim",
+  "Slaughter for Avodah Zarah",
+  "Rabbi Yohanan and Resh Lakish",
+  "Monetary payment and corporeal punishment"
+ ],
+ "questions": [
+  "Does the rule against slaughtering a mother and offspring on the same day apply to sacrifices?",
+  "Why is a warning considered uncertain before the sprinkling of the blood takes place?",
+  "Can an offering that is entirely burned count as proper eating for the law of mother and offspring?",
+  "What punishment applies if someone slaughters an animal for idol worship on the same day as its offspring?"
+ ],
+ "quality": "good",
+ "terms": "first second beno liable shechita case therefore punishment even thats lashes sacrifice valid according animal karet blood rabbi outside warning apply taaseh hes korban meat slaughter otovet shimon youre avodah inside mother eat since theres death getting kodashim kosher penalty rava slaughtered still zarah bishimon however otavet sacrificial fit law offspring severe totally tovet act allowed category different good make patur pay permitted proper animals cases doesnt dont makes malkut mizbeach ola should similar sprinkle theyre banan body bshogeg cant corporeal gets killed tell though true yochanan agree called cholin day didnt kill lesser might monetary never perfectly prohibition punishments question regarding sprinkling thought understand already benefit chutz consume consumption eating either everybody give hamnuna itself kol mizbech need opinion pasul payment person rav shalamim shechaitah shechotechutz sheni someone sprinkled time used violates whether words agrees anyway around atru bachutz comes considered fact gotten greater heres higher immediately language later long means menuna mistake money order otov problem sacrifices shechetah shechutech slaughtering sprinkles table technicality use veet warn warned witnesses yet zara aduma although amad applies ava avod azara basic bifnim byohanan call cancel certainly challenge chamim chayab consistent count definite definition deshaakish disagree done eats elsewhere hulin instead invalid kadashim kam kasher ketal kills lakish lbiyochanan lera less machloket made miktal misho mitah name offering omer otobet otot para people permissible rabbanan rather rebishimon regular revi rosh ruling sake saw shakish shechotei shechutechutz shechutei shelamim taase terms thinks third told tov types uncertain unfit violate violating wait whichever without yohanan abamineh able accept acceptable achila achilat adapleyot adonai affect afterwards akish alesh allah always amar amaravhamnuna amayi amen amodeh another anush anybody ashagish ashakish asham ashkish ask available avar away bachanan back bakadashim bamineh bar baraita baruch became beginning beha bekadashim belo belotasevetula ben benami benayta benho benol besides betel biohanan bishar bishon bmezid boh bring brings broken burnt cannot chachamim challenges chance chayav cholim chulin clarification clearly completely consider consumed corporal counts courtyard curious damar dav deals deatru dechi dehah dependent designated directions disagreed disagrees discussion double doubtful eaten echad eet ein ela else end ended ends eno epino ever exempt explain explains extent falls financial find fits fix fixing flesh follows forewarning forotovet fourth gemadat generation gigg giving goes gullet hachamim hachanan hachika hadau hakish hanan happen haraoi harehu hatat hatraat hayat hayav hazaman heg heifer hey hole holin human idol idolatry ilavu ill involved kaddashim kadet kalim kama kegon kera keret kish knew knows kodban kodesh kohanim kohen kolban kvan laatru laharzehman lav lavoh lead least lebedil lechayev lee leftovers leh leolam lhal libi lichayev llo lower lung main maitama makut massech mativ matter meaning meant meret mikabab minority missing mnuna murder mystery nami neck needs nevelah nevertheless next nobody none nuheg objecting obligation offer offered omed omedim otherwise oto otoa otoavet otoovet otto paraita part past patient patul pealif pedeq persons pipes point possibility potential pressed presumably previous principle punish purposes put quite quote rab rabanan ravah ravhamnuna read reason reasoning receive rectifying referring require resh reshachish reshakish reshla rishon sadiqah safek saying sense shachish shalamin shalim shall shani shechaita shechit shechitan shechitav shechutechus shechutechuts sheen shehayar shekhita shekita shema shichotehuts shor shorgeg simpler sin slaughters soon stabs start statement stoned stoning studied stuff sun sure talking tana technically temple terefa term three tiit tomorrow took tootov torah tot trigger try twice type tzayt understanding unless uproots usable vael vairei vamin vechad ved veen velo vepeno vepenoh verdict vet view waited whatever whole whose windpipe worship wrong yaakov yochai youll yubi",
+ "words": 4982,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

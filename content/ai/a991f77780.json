@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2380839474",
+ "title": "Inheritance 39",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Handwritten will and charity request",
+   "about": "widow, handwritten will, ten percent to charity, children"
+  },
+  {
+   "at": 98,
+   "title": "Wife as trustee and kinyan after death",
+   "about": "trustee, Gemara, kinyan, situmta, law of the land"
+  },
+  {
+   "at": 286,
+   "title": "Dates in documents and wills in Shulhan Arukh",
+   "about": "Shulhan Arukh Hoshen Mishpat 258, dates on documents, wills"
+  },
+  {
+   "at": 442,
+   "title": "Misva lekayem dibre hamet and minors",
+   "about": "fulfilling wishes of the dead, Mordechai Benet, minors, trustee"
+  },
+  {
+   "at": 689,
+   "title": "Charity funds for children's tuition",
+   "about": "ketanim, charity, tuition, education after age six"
+  },
+  {
+   "at": 888,
+   "title": "Rabbi Moshe Feinstein on American wills",
+   "about": "Rabbi Moshe Feinstein, courts, probate, law of the land"
+  }
+ ],
+ "unsupported": [
+  "directed",
+  "acts",
+  "functions",
+  "funds",
+  "cites",
+  "approach"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines a handwritten will in which a husband directed ten percent of his assets to charity while leaving young children. He explores whether the wife acts as an appointed trustee, whether a kinyan can take effect after death under the law of the land, and how misva lekayem dibre hamet functions for trustees and minors. He also discusses using charity funds for school tuition and cites the approach of Rabbi Moshe Feinstein regarding wills in America.",
+ "subjects": [
+  "Misva lekayem dibre hamet",
+  "Handwritten will with one witness",
+  "Wife appointed as trustee",
+  "Kinyan after death and situmta",
+  "Shulhan Arukh Hoshen Mishpat 258",
+  "Obligations of minors and trustees",
+  "Charity funds for tuition after age six",
+  "Rabbi Moshe Feinstein"
+ ],
+ "questions": [
+  "Does a handwritten will instructing ten percent to charity obligate a widow with young children?",
+  "Why is a wife considered a trustee when all assets are written to her?",
+  "Can a kinyan take effect after death through the law of the land or situmta?",
+  "Does the obligation of misva lekayem dibre hamet fall upon minors or their trustee?",
+  "Can charity funds be used to pay tuition for children over six years old?"
+ ],
+ "quality": "good",
+ "terms": "thats trustee hes first youre assets dont obligation dead wife date done even fulfill kenyan loan mitzvah shes charity document guy instructed law person therefore theres children doesnt give good land money anybody cant concept dying remember age another day make possession theyre transaction treat work wrote already death effect gave getting kids need obligated position problem question six son third wishes yesterday call called comes correct deal didnt else excluded idea instructions made mortgage party point saw saying situmta take transfer true use valid wants wills writing zmano alive america apply asked asking assuming away books carry change chol concepts courts earlier earliest end everyone exactly executed fathers fine finished follow form gets gives handwritten happen happened hook kinyan last listen looks man minor minors new nobody obviously page partys people personal persons properly put recognizing requirements shel should shtar silly someone still sudden takes talked teach technically tell time tomorrow transferred treating understand vchor wanted weeks whatever whats whos woman years yitomim 13th 1st 30th according adult adults advance alav alavah allowed alright altogether american amount amrinan amriyad answer anymore ask assumption august automatically back becomes bed beezat benet besides better big birth bishut bringing btzavaah business category certain checking chodesh chukah class constraints contradictory conversation correctly country criteria dated debit default definition deish diamond died dies difference discussed discussing district divramet divree double drop education either ella elul enough esitumta estate example executor exist explicitly eyes fact fall far father feinstein fight filings finish force format front full garam gemara general gift gifted girls giving god goes government guys habayinan halakha haleka hamikah hammet handing hands handshake haram haramor hashem herself hineh hmm hold hoshem however huh husband hushlash hyperlink industry inherit inheritance inheritor inheritors inshallah instruct instruction intended intention intentions interpret introduced involved isnt issue katan kedvareha kem ketanim kinia lagon lakach lakayem later learning least leave legal legally lien liens life limitations lkayim loans looking loose lord lou maasir machlok makes making matter mchiyach means medina mehoyevet mentioned mesh met mevua middle miners minute mitkhila mitsad mitzvot mochiach mordechai morning moshe moving muhzak needed needs never nunchet objects obligatory oclock old opinion opposite order outstanding owe owes owned part passed passes pat pay paying peoples percentage place possibility possible potroposias power predating probate proves qualify quoting rav read reading reason received receiving regarding rely request responsible reverse roh rok rosh sabaah sale samat sav scenario scythe second shevaday shoshtar show shtab shulchan signatures siman small somebody somebodys sorry spent starting stop summarize sunday supersede supposed sure svale system talking thehekhademehanim thought times today told took top torahs transactions treated trustees try tuition type tzavaa ucc umitsad understands val validity vayen verse vrehamet watching week weve whole widow wish within witness witnesses words works write written yaasu yatov yella yoroshim yoshev yosim yotamim young yourself",
+ "words": 2680,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

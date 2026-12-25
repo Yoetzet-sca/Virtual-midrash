@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:22094275-552b-4628-85c2-bb8b70558ced",
+ "title": "Unpacking Midrash Perashat Vayiqra Episode 6 - It Was An Accident",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A Mistake in Sefer Vayikra",
+   "about": "Vayikra 5:17 and accidental sin"
+  },
+  {
+   "at": 48,
+   "title": "The Question of the Midrash",
+   "about": "Why a korban is required for a mistake"
+  },
+  {
+   "at": 93,
+   "title": "A Fence Around the Torah",
+   "about": "Siyag laTorah and responsibility for actions"
+  },
+  {
+   "at": 194,
+   "title": "Owning Mistakes and Being Human",
+   "about": "Apologizing, learning, and growing from mistakes"
+  }
+ ],
+ "unsupported": [
+  "forbidden",
+  "shares",
+  "requires",
+  "offering"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a pasuk in Sefer Vayikra about a person who does a forbidden action by mistake and brings a korban. He shares a Midrash on why the Torah requires an offering even when an act was an accident. He explains that human beings must own mistakes, say sorry, and learn from them.",
+ "subjects": [
+  "Sefer Vayikra",
+  "Korban for an accidental sin",
+  "Midrash on making a fence for the Torah",
+  "Siyag laTorah",
+  "Teshubah",
+  "Owning mistakes",
+  "Learning from mistakes",
+  "Being human"
+ ],
+ "questions": [
+  "Why does the Torah require a korban from a person who sinned by accident?",
+  "What is the purpose of making a fence around the Torah according to the Midrash?",
+  "How should human beings respond after making a mistake?",
+  "What does Sefer Vayikra teach about human nature and errors?"
+ ],
+ "quality": "good",
+ "terms": "mistake make mistakes made purpose responsibility take whether didnt doesnt person still torah even human korban learn mitzvot vayikra wasnt actions cant intended midrash point sefer sin somebody sorry sure around become beings better blame bring brings conscious day dont entire finger hope liable need pasuk responsible saying should though weve wraps youre accident ahad ahead always amends apologize asher asks avonoh basic bears ben bisho boil book cannot carries carry category class cognizant comes conversation correct count course culminate discussing ela else end essentially everyone extra fact fantastic fence find first follows game gig grow guilt hashem held hes himself humanity idea inadvertent intend kadeh keep lasot learned leo leon life liilui lives look loving making matter may means meant memory mentioned mess mikom must needs negligent nisan nishmato note nothing occasion outward owned parasha parashah pass people perik play powerful process punish question read reason regine result rise sefen shabbat shalom side sins sixth siyag small speak sponsored started sum supposed talk tawel teasena tendency teshubah therefore theres times today together truly understand unpacking vashem vastha version versions vigilant violated violates vlo vnasah wanted weekend weeks whatever whitewash whos wonderful work wrong wronged yada yitzayim yourself",
+ "words": 871,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

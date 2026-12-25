@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:6c32749a-f6e8-41d4-911b-5ce8be08f7de",
+ "title": "Unpacking Midrash Perashat Vayiqra Episode 4 - Add Some Salt",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Korban Minha and the Pasuk of Salt",
+   "about": "korban minha, flour offering, pasuk, salt on korbanot"
+  },
+  {
+   "at": 108,
+   "title": "Salt Preserves the Berit",
+   "about": "salt covenant, preserving relationship with Hashem, Teshubah"
+  },
+  {
+   "at": 169,
+   "title": "Rabbi Shimon ben Lakish on Salt and Yisurin",
+   "about": "berit be-melach, berit be-yisurin, Sefer Debarim, suffering"
+  },
+  {
+   "at": 219,
+   "title": "Enhancing Food and Enhancing Life",
+   "about": "bitter salt, enhancing flavor, suffering improving a person"
+  },
+  {
+   "at": 333,
+   "title": "Viktor Frankl and Finding Meaning in Bitter Times",
+   "about": "rising to the occasion, refuah, healing, potential"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "brought",
+  "every",
+  "shares",
+  "times"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the Midrash on Parashat Vayikra concerning why salt must be brought on every korban. He explains that salt preserves the covenant with Hashem, and shares Rabbi Shimon ben Lakish's comparison between the covenant of salt and suffering. He notes that just as salt enhances food, suffering can enhance a person's life and bring healing.",
+ "subjects": [
+  "Parashat Vayikra",
+  "Korban Minha",
+  "Melach Berit",
+  "Salt on Korbanot",
+  "Rabbi Shimon ben Lakish",
+  "Sefer Debarim",
+  "Yisurin and Suffering",
+  "Viktor Frankl"
+ ],
+ "questions": [
+  "Why does the Torah say to put salt on every korban?",
+  "What comparison does Rabbi Shimon ben Lakish make between salt and suffering?",
+  "How can suffering enhance a person's life just as salt enhances food?",
+  "What idea from Viktor Frankl does the Midrash illustrate about suffering?"
+ ],
+ "quality": "good",
+ "terms": "salt berit suffering korban melach should covenant bring enhance midrash moment bitter difficulties meaning mincha pasuk sometimes used word yisurin comparison day hashem life long never offering scope without able baruch become ben better borei brit case challenges concept difficult discussed doesnt easily enhances flower food good hope idea improve kol korbanot make meal must neemad occasion olam ones parashat preserved process relationship rise taste therefore today try whole writes adam add added ahead akriv allows almost amazing animal another answer approach asks associated awonotav back bet bland book bothered bringing broad byisuri cases cavalier class come comes continue continuously conversation decha detail devarim devreha different discovery discussing ela elements elohecha else emar especially even everyone fact far figure find first fix flavor forgiveness fourth frankl gimbal gives greater grow habrit hakadosh hard healing hes humanity ideas improving incredibly inspiration intentions item itself kadosh keep korbanachat korvanot lakish least leo leon living look looked loving mansur maximize medicine melech memarkin memory menaqim mezakakim move nakish need nisan offered offers opportunities opposed people perhaps periket person picture pill potential pours preserve pull rabbi read reality rebbe rebuke refuah regarding regine robotic run second sefer self shemot shil shimon shvar sin sponsored supposed symbolism talked talking tashpit tashvit tawel tefillah tells teshubah teshuvah thats themselves thinking though thus time timlach topic torah trying unpacking use uses vaikra vayikra veering velo veneemad viktor vlo vyisunin weeks went wonderful words worthy yesterday yisurim yud",
+ "words": 925,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

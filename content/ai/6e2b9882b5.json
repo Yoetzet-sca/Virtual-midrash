@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2384450253",
+ "title": "Inheritance 40",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Validity of Secular Wills",
+   "about": "Rabbi Moshe Feinstein, law of the land, wishes of the deceased"
+  },
+  {
+   "at": 102,
+   "title": "Rav Akiva Eger and Kibud Ab",
+   "about": "parental requests, Kibud Ab, child obligations regarding assets"
+  },
+  {
+   "at": 182,
+   "title": "Unlisted Assets and Torah Law",
+   "about": "Mahadi HaLevi, movable household property, Torah distribution"
+  },
+  {
+   "at": 220,
+   "title": "Combining Torah and Secular Documents",
+   "about": "Rav Weiss, Mary Padua, secular court wills, two documents"
+  },
+  {
+   "at": 340,
+   "title": "Debt Vehicle for Daughters",
+   "about": "pre-death debt document, IOU, inheritance for daughters"
+  },
+  {
+   "at": 424,
+   "title": "How the Documents Work Together",
+   "about": "document A debt, document B distribution, conditioning payment"
+  },
+  {
+   "at": 481,
+   "title": "Available Estate Forms",
+   "about": "RCA documents, website forms, concluding the series"
+  }
+ ],
+ "unsupported": [
+  "prepare",
+  "receive",
+  "combining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer concludes the series on inheritance and wills. He explores whether secular wills have binding status in Halakha, examining views from Rabbi Moshe Feinstein, Rav Akiva Eger, and Rav Weiss. He also explains how to prepare a debt document before death so daughters can receive a share of the estate under Torah law.",
+ "subjects": [
+  "Secular wills in Halakha",
+  "Misva Lekayem Dibre HaMet",
+  "Rabbi Moshe Feinstein",
+  "Rav Akiva Eger",
+  "Kibud Ab",
+  "Mahadi HaLevi",
+  "Rav Weiss",
+  "Mary Padua",
+  "Inheritance for daughters",
+  "Debt document before death"
+ ],
+ "questions": [
+  "Why might a secular will be considered binding in Halakha?",
+  "Does the mitzva of Kibud Ab obligate children to fulfill a parent's written will?",
+  "How are unlisted movable household assets distributed under Torah law?",
+  "How can an estate owner use an IOU or debt document to leave assets to daughters?",
+  "Where can people obtain standard Torah-compliant estate forms?"
+ ],
+ "quality": "good",
+ "terms": "thats torah estate follow hes assets debt fulfill person should amount death document wants inheritors law laws left make might page requirements theres written become daughter distributed mitzvah obligated potentially reason regular series sure therefore wills write another available based bedinei ben best cant decide didnt distribute distribution documents dont due enjoyed father fit following forced hine idea inheritance kid language last million money notes objects obviously paid possibilities rav recording regarding relative request second section secular shtar son today transfer whatever whats wishes writes youre 6th actual adjustment agrees akiva allowed america anybody anyone applies apply arrange asha ashwaiz asset assuming august avaim avat back believe belongs bequeathing besides big binding book booklet boys brav breath called certainly chaining chassi child class close com come comes common consider contact copy couple court courts covered create creating current custom data dayan deal deceased deciding deem demarchut depending desire desires different din dina dinah dintorah discussed discusses discussing dying earlier ears easy effect effective eger elul email end erased even everybody everyone example exurbitant eze falling feinstein fill finale followed follows force form forth forward fulfilling furthermore gift gifting girls give good gosh government guy guys halakha halakhic halevi hamet handed hanohagim haolam higher hit hope house however humot inherit inserted instead instructions iou isnt joey kibbutz kibud known kvar land lawyer lchaim lecha lemaaseh libra life listed long look lsaddeh mahadi malchuta mary matter meaning mention mentioned mentions messed minute morning moshe movable name necessarily nobody nosach nowadays null number obligation orche original otherwise owe padua parents pekesher people persons piece pretty prior put rabbi rabbis rabbisofor rca reach read readily reasons requirement sabaa send shares sheyle shtarot sit situation spend statement status still summarize summarizing system take talked talking teaching technically tehillah telling theyd theyre though throw together tokef top transferring true tshuva use valid vehicle void wanted war weaken weiss whole wish within works wouldnt wrap writing years yisrael zachar",
+ "words": 1353,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

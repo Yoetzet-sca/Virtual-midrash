@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2368627826",
+ "title": "Covering Eyes During Shema",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Yehuda HaNasi in Masekhet Berachot",
+   "about": "Keriat Shema, Rabbi Yehuda HaNasi, Rav, Rabbi Hiyya, Masekhet Berachot"
+  },
+  {
+   "at": 101,
+   "title": "Reasons of Rav Hai Gaon and the Rosh",
+   "about": "crowning God, eye movement, kavana, Shulhan Arukh"
+  },
+  {
+   "at": 211,
+   "title": "Rabbi Moshe Hagiz and Barukh Shem",
+   "about": "Mishnat Hakhamim, trust in God, Ben Ish Hai, Arizal"
+  },
+  {
+   "at": 320,
+   "title": "Wearing Glasses and Special Cases",
+   "about": "glasses, Hakham Ovadia Yosef, left-handed people, blind people"
+  },
+  {
+   "at": 420,
+   "title": "Horizontal and Vertical Hand Placement",
+   "about": "Ashkenazim, Middle Eastern Jews, fingers forming Shin Dalet Yod, talet"
+  },
+  {
+   "at": 527,
+   "title": "Concluding Thoughts on Kavana",
+   "about": "minhag, Rishonim, first pasuk, concentration"
+  }
+ ],
+ "unsupported": [
+  "verse",
+  "poskim",
+  "remove",
+  "positioned",
+  "special",
+  "cases"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores the practice of covering one's eyes during the first verse of Keriat Shema, looking at its mention in Masekhet Berachot with Rabbi Yehuda HaNasi. He reviews explanations from the Rosh, Shulhan Arukh, the Ben Ish Hai, and other Poskim regarding concentration, mystical reasons, and practical details. He also addresses whether to remove glasses, which hand left-handed people use, and how hands are positioned.",
+ "subjects": [
+  "Covering eyes during Shema",
+  "Masekhet Berachot",
+  "Rabbi Yehuda HaNasi",
+  "Rav Hai Gaon",
+  "The Rosh",
+  "Shulhan Arukh",
+  "The Ben Ish Hai",
+  "Rabbi Moshe Hagiz",
+  "Wearing glasses during Shema",
+  "Hakham Ovadia Yosef",
+  "Hand positions and the name of God"
+ ],
+ "questions": [
+  "Why do people cover their eyes when saying Shema Yisrael?",
+  "Does covering the eyes include Barukh Shem Kebod Malkhuto Le'olam Va'ed?",
+  "Does someone need to take off their glasses to cover their eyes during Shema?",
+  "Which hand should a left-handed person use to cover their eyes?",
+  "What is the custom regarding the way the hand and fingers are held over the eyes?"
+ ],
+ "quality": "good",
+ "terms": "eyes cover shema hand glasses thats theres covering rabbi time youre dont even great pasuk yisrael concentration kiryat people put regards take back closed doesnt first moment name reason supposed top beginning god hands heaven need practice rosh yoke baruch certain class close envision fact interesting left leolam middle minhag move nasi others proper rav rishon should simple still students suggestion suggests talit understanding whether without writes accepting addition answer argument aruch attest attested ben berachot cant certainly chachamim cites closing conversation covered directions enough face father fingers focus four gave good guess havent head holding horizontally interpretation isnt ive kivod least levy life likewise look machuto matter mentions might morning moving mystical natural never old point post proof question rabihya reasons remember result samech saying scheme separation several shem shin shohan short siman speak story talet talmud taught tell thought told trust turn used wanted write years yishchai yod yosef younger ability accept adonai ago alav alef aleph always amen another answers anyone argue arizal arm around ashkenazim assist avigdor baby baed baghdad based become beforehand begins behind believe benjamin benu bet better beyond birth bishashim blind blinded book brai breakfast brief bunch carefully cares chagiz city clear combat come concentrating conclude connection cool corners covers crowning dafyot dalet decades dedicated deepened depicts designate didnt discusses distract done earth easier eastern editor else estelle everyone example except explain extent families fascinating focusing full fundamentally galet gayim gemara gemarat generally generations gimal gimel girl google government ground haigon haim hakadosh halakha hanasi happiness hatshimah hayah hear heard heavens help hes high homiletical honor hundred iconic idea imagine intentions interpretations itll jerusalem jewish jews joe judaism kavana kid kill kiri kiriach land large lazy leave lefties lives looked looking maavir mahat maintain make making malchut manlich masech masechet master matters means medieval mekabil mention mepharshim mishnah mishnat mishnayot misleading moments mornings morris moshe mudbet mystics nahat needs nervous nevins new nikla nobody nobodys often oftentimes onset opinion otvav ourselves ovadiyah panav parashat parchul pasu peering per perek period person picking pictures place placing please points poschim posghim poskin possible potentially practical precedes prevent previous properly purpose rabih rabihudah rationale real reasoning records redactor reference respect rishona rishonim saad saif saw seen sefer sense shahamayim shana shifted shohanaruch shouldnt site six somehow somewhat sons sorts sounds spans speaking specifically stick strange student success suggested support symphonies taken talk talking talmide talmidera teaches tefillin thank thinking three throughout torah transcribed truth turned tzliyach udah upon vaed vaera vertical vertically vision ways wear whats words writing yadav yedah yehuda yehudah yerushalayim yishmat yonah young zeman zilber",
+ "words": 2028,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

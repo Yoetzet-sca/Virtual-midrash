@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:1a512757-683d-49ef-bbaa-78f9c9c7758f",
+ "title": "Unpacking Midrash Perashat Pequdei Episode 1 - Honesty is the Best Policy",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Parashat Pekudei",
+   "about": "Sefer Shemot Mishkan details"
+  },
+  {
+   "at": 50,
+   "title": "The Midrash on Moshe's Accounting",
+   "about": "Eleh Pekude HaMishkan donations cheshbon"
+  },
+  {
+   "at": 150,
+   "title": "The 1,775 Shekalim and the Hooks",
+   "about": "forgotten money hooks curtains beams"
+  },
+  {
+   "at": 247,
+   "title": "Why the People Trusted Moshe",
+   "about": "appeasing the people transparency emet"
+  },
+  {
+   "at": 343,
+   "title": "Honesty Is the Best Policy",
+   "about": "trust honesty benefit of the doubt"
+  }
+ ],
+ "unsupported": [
+  "reminded"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the Midrash on Parashat Pekudei regarding the accounting Moshe Rabbenu gave for the gold, silver, and bronze in the Mishkan. He explains how Moshe forgot where 1,775 shekalim went until Hashem reminded him they were used for hooks behind the curtains. Because Moshe was honest and transparent from the start, the people trusted him and gave him the benefit of the doubt.",
+ "subjects": [
+  "Parashat Pekudei",
+  "Sefer Shemot",
+  "Accounting of the Mishkan",
+  "Moshe Rabbenu",
+  "Midrash on Pekude HaMishkan",
+  "The 1,775 shekalim",
+  "Hooks of the Mishkan",
+  "Honesty and trust"
+ ],
+ "questions": [
+  "Why did Moshe Rabbenu decide to do an accounting of the donations for the Mishkan?",
+  "What happened when Moshe Rabbenu could not remember where the 1,775 shekalim went?",
+  "Why did the people believe Moshe Rabbenu when he announced the money went to the hooks?",
+  "How does being transparent help when people come to question someone?"
+ ],
+ "quality": "good",
+ "terms": "moshe accounting mishkan didnt honest people last question come every hes hooks rabbeinu hamishkan money item jewish spent went cast donated give heart honesty information midrash suspect time transparent trust appeased asked aspersions build cheshbon chose couldnt curtains day dollar done dont ele figure first forgot generously given gold himself innocent line looking make man means moment necessarily need new parashah pekude piece pkodei reason sefer share shemot single suspicious talking tell theres theyre torah trying wanted whos work aaron account against alava amar announcement announcing anonymously answers arent around ask beams behalf behind believed ben benefit best better black books bronze builds came carry charge chaz chooses classes colors community conclude count counted cynics debeno debt details discusses donation donations drives easy ela emet end enlightened enter especially essentially everybody everyone exemptions felt found gave gives giving god gods great guy haani hands hanging happened hard haren hashem hashems hatsuat hell hem hioseh hope idea important instigators introduce issue itamar items jewelry kohen lagging lahem latifa leilui lesson leviim life list lives lose love loved made mahu math measurements meir melechet mickey midyuyat mikol misora never nishmat nobody nonetheless nuances ones otherwise paint parashat phrase pikudeh place pocketed point policy position problem protect purchase quickbooks rabble realized receipts recognized rely remember reputation respond rognim rousers saying shalom shared shavua shekeleim shekels should show silver situation son stand started starts stole students sudden take tax testimony thank thats therefore took tov transparency truly trusted truth used vezehu vshalom walking walls week weeks werent whole worth yisrael yoday אימהם אלה ועשה חשבון ידה שיישה",
+ "words": 1066,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

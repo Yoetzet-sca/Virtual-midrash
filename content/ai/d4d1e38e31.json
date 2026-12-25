@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:1dc257ba-62f7-4c1d-8a2e-f238f54cb6b0",
+ "title": "Unpacking Midrash Perashat Pequdei Episode 4 - Fake it Til’ Ya Make it",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 48,
+   "title": "Midrash on Moshe Erecting the Mishkan",
+   "about": "Moshe, Mishkan, Midrash, Hashem"
+  },
+  {
+   "at": 151,
+   "title": "The Duty to Try Before Seeking Help",
+   "about": "trying, effort, difficult tasks, assistance"
+  },
+  {
+   "at": 199,
+   "title": "Hishtadlut and Hashem Meeting Halfway",
+   "about": "Amida, hishtadlut, Bore Olam, divine help"
+  },
+  {
+   "at": 248,
+   "title": "Fake It Til You Make It in Leadership",
+   "about": "leadership, confidence, responsibility, faking it"
+  }
+ ],
+ "unsupported": [
+  "setting",
+  "expressing",
+  "alone",
+  "message",
+  "must",
+  "invest",
+  "personal",
+  "effort",
+  "hishtadlut",
+  "divine",
+  "assistance",
+  "completes",
+  "illustrating",
+  "confident",
+  "front",
+  "rely",
+  "ultimately",
+  "succeed",
+  "erecting",
+  "duty",
+  "seeking"
+ ],
+ "claims": [],
+ "summary": "This class examines a Midrash on Parashat Pekudei regarding Moshe setting up the Mishkan and expressing that it was too heavy for him alone. It explains Hashem's message that one must invest personal effort (hishtadlut), after which divine assistance completes the work. The lesson also addresses leadership, illustrating how putting on a confident front when people rely on you can help you ultimately succeed.",
+ "subjects": [
+  "Parashat Pekudei",
+  "Moshe erecting the Mishkan",
+  "Midrash on Moshe and Hashem",
+  "Hishtadlut and divine assistance",
+  "Melech Ozer U'Moshia U'Magen in the Amida",
+  "Leadership and projecting confidence",
+  "Fake it till you make it"
+ ],
+ "questions": [
+  "What Midrash is taught regarding Moshe's attempt to erect the Mishkan?",
+  "How did Hashem respond when Moshe said he could not lift the Mishkan by himself?",
+  "What does the phrase 'Melech Ozer U'Moshia U'Magen' teach about human effort?",
+  "How does the concept of 'fake it till you make it' apply to a leader's responsibilities?"
+ ],
+ "quality": "good",
+ "terms": "put moshe cant try hashem give meet youre day help hes itself number dont fake first god halfway ill leader make mishkan olam pasuk people saying shot yesterday aider amar best borei charge difficult doesnt eventually every hand happened hard heavy helper impression lut magin need protector rabbeinu reaction read single sometimes task till work achol amido amilah another answer asking asok atam avraham back baruchol become bin biyadecha brackets bring carey carry come community confidence conversation counting done end ends eni exactly explained face faked find gain gives great hakher half harmonize hashim helps hishad hooks idea identified ilu implies importance inauguration knows laamido lastly later latife leading leakadosh least libono lives look looking lord love loved mare meaning means meir melech memory mickey middle midrash mif misora mitkabel month moshiach myself nonetheless nosek often ones ozer parashat part peace pekude perhaps phrase pieces pillars practice pretend pretends putting rabbein reads reflection rest seems set shel should shouldnt sorry spectrum students tad takeoff tell thank thats themselves theres though three time times together torah troops turned veatam week write yehish yesterdays youll",
+ "words": 809,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
