@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:63wlnu3YPTinrTsSW9cTdW",
+ "title": "Rabbi Ike Hanon – Pesahim 61b-62a, Arelim and Shinuy Baalim | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rashi on Pigul and Zerika",
+   "about": "Rashi's explanation of pigul across the four services and Rav Hisda's view on zerika"
+  },
+  {
+   "at": 190,
+   "title": "Challenging the Derashot of Kol Arel and Zot",
+   "about": "Rav Ashi questioning whether 'kol' means all or any and the role of 'zot'"
+  },
+  {
+   "at": 424,
+   "title": "Rav Ashi's Reinterpretation of the Dispute",
+   "about": "Addressing the narrator's interpretation and introducing a new pasuk regarding kapara"
+  },
+  {
+   "at": 619,
+   "title": "Shinuy Baalim and the Status of an Arel",
+   "about": "Whether an arel qualifies as bar kappara and can invalidate via shinuy baalim"
+  },
+  {
+   "at": 867,
+   "title": "Distinguishing Shelo Limnuyav and the Role of Ho'il",
+   "about": "Registration for Korban Pesah, improper owner intention, and the concept of ho'il"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "disqualification",
+  "effect",
+  "across",
+  "culminating",
+  "ashi",
+  "dispute",
+  "capable",
+  "improper",
+  "intention",
+  "challenging",
+  "derashot",
+  "status",
+  "distinguishing",
+  "limnuyav",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Gemara in Masekhet Pesahim regarding an arel and the disqualification of pigul and shinuy baalim. He reviews Rashi's explanation of how pigul takes effect across the four blood services, culminating in zerika. He then analyzes Rav Ashi's reinterpretation of the dispute between Rabba and Rav Hisda over whether an arel is considered a bar kappara and capable of invalidating a Korban Pesah through improper intention.",
+ "subjects": [
+  "Pesahim 61b-62a",
+  "Pigul and the four blood services",
+  "Shehita and Zerika",
+  "Arel in Korban Pesah",
+  "Shinuy Baalim",
+  "Rashi on Pesahim",
+  "Rabba and Rav Hisda",
+  "Rav Ashi's reinterpretation",
+  "Bar Kappara",
+  "Concept of Ho'il"
+ ],
+ "questions": [
+  "At what stage of the sacrificial service does a Korban Pesah become confirmed as pigul?",
+  "How does Rav Ashi challenge the Gemara's initial framing of the dispute between Rabba and Rav Hisda?",
+  "Can thinking of an uncircumcised person (arel) disqualify a sacrifice through shinuy baalim?",
+  "Why might an arel still be considered eligible for atonement (bar kappara) despite not having had a Berit Mila?"
+ ],
+ "quality": "good",
+ "terms": "hes thats question rav theyre dont korban according saying thinking pigul whole youre zot arel case zerika bar different arelim arguing meaning pesach registered shechita talking doesnt eat eligible else even machloket means somebody theres wrong baalim guy hashem narrator pasul possible rabat shinoi time use used whats agree already asher ask bri bring cant chastah commentaries explain kapara kol owner pasuk person rabbi receive since stricter successfully works able back bottom call changing coming didnt friend hai happen hayuvah ill kula later long make mishnah mixat need parah people pre rabah rabba rashi ruin technically tell thank thought totally yesterday zedika zidika abba accusation adel adil answer applies around atonement bag barca bet big brings cannot court daalim dalim disagrees discussing entire everybody example feel finish fix goes gool habura learn learned love mashmaa mila milah mix nechasta next non obligated opposite orla page pasla posil possel potential pretend problem psalm rabbah reading register seems service shana sheh shiloh shinoy shinur shinuri shunui somethings sometimes source started stealing teach therefore though unless using wants wasnt weve wont work zedekah zedikah abodah accepted achev adelim adhesi agendas ago aleim alim allowed along amar amen animal another anymore anyway apply areelim argue ariel aril ashish asking asks avashir away baa baal baali bad bald balim barkha barqa based becomes behold belim beyond blood break breaking breaks brimila bringer bringing bsedika bshechita called camille car certainly chabuda chaburats change chasda chassah chassas chastain city clinched come comes commune concept confirm considered cool corban couple cut dehai deika didasha difference differently dioma dirasha doreshlu drew dum end exactly exclude excluding explaining explanation fact fakira famous fasta favor fes figure file finished finishes first fitting foucaire four frame fudged gets gives gmarah good government grabs great gubernador haastas hafamu halacha halakhot hamadzimians hamur hands haola happens hard hasdaa hashtar hatzerika havashem havent haverot haza head high himself hoil holacha igmana ignore inad incorrectly ineligible initially inserting instead interesting interpretation interpreted invalid invalidate invalidations issue kabbalah kabulah kapada kaparaa kaparahu kaparai kappara kasher katan katav kha knew kod kohen kosher krakament kurban lacking laws lemuyab lemuyav level line lines literally lmluyad lolem look lose machlok machmetel machoque machshaba mahalata mahroket mahud makes makhluket making makshava mashman mattered meh might miksad miksat mimai mind minuyim misinterpreted mitzvot mulim must nadel navasher necessarily needed needs neither neoyav nicole night nuyah obviously officially ola opinion order otherwise ought outside overlap owners par para part pasouk pasu pause picture pigoul piguil piguo point poselet posell post potentially primila prove ptukim put questioned questions quoting rabado rabasser rabbis rahasa rahasta rahmana rambam rasheed read reason redoing registration results rosh samicha samichal savar second seemingly sell services shalom shechaitan shehita shekhi should shunuy siddhi similar six sketched slaughter soul soup subbed substituting substitution subtly sudden svar tafes take taking taught tea teaches telling tessah theyll thinks times tochelu tomorrow top tosafoz touched trying understand understanding understood unlike uses vaalim vashem vchol vealim vekul vesamach vinitzalo virav visit vizidika vizote vkhol vraithah vzohat wanted wed weird went werent whatever withdrawal without word words worked wouldnt yadideh yado yerushalayim yil youve zedekiah zidikah zirika zirikah zohar",
+ "words": 2815,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

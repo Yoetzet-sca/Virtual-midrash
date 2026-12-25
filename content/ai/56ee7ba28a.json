@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:4v269rbi7",
+ "title": "VID-20261111-WA0016",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Hatob VeHaMetib",
+   "about": "Hatob VeHaMetib, wine, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 45,
+   "title": "Yayin Mebushal and Berakhot",
+   "about": "yayin mebushal, Hatob VeHaMetib"
+  },
+  {
+   "at": 92,
+   "title": "Cooked vs. Non-Cooked Wine",
+   "about": "yayin mebushal, yayin she'eno mebushal"
+  },
+  {
+   "at": 137,
+   "title": "Concluding Halakhot on Wine",
+   "about": "yayin mebushal, berakhot"
+  }
+ ],
+ "unsupported": [
+  "halakhot",
+  "reciting",
+  "berakha",
+  "distinction",
+  "yayin",
+  "refers",
+  "berakhot",
+  "cooked"
+ ],
+ "claims": [
+  "Rabbi Bassoul discusses the halakhot of reciting the berakha of Hatob VeHaMetib on wine. (Rabbi Bassoul is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Bassoul discusses the halakhot of reciting the berakha of Hatob VeHaMetib on wine. He focuses on the distinction between yayin mebushal and wine that is not mebushal. The class also refers to the opinion of Hakham Ovadia Yosef regarding these halakhot.",
+ "subjects": [
+  "Hatob VeHaMetib",
+  "Berakhot on wine",
+  "Yayin mebushal",
+  "Hakham Ovadia Yosef"
+ ],
+ "questions": [
+  "When is the berakha of Hatob VeHaMetib recited on wine?",
+  "How does yayin mebushal affect the recitation of Hatob VeHaMetib?",
+  "What is the ruling of Hakham Ovadia Yosef regarding cooked wine and Hatob VeHaMetib?"
+ ],
+ "quality": "poor",
+ "terms": "jain vse nekaj vseh nebojel mevushal naci vznikne ena eno hvala kar matirim mebushal mevushah mevushar potrebojte toh wine abdala alev ameti ametib ato aval bed bihain bilo borebelech bring brkat case chalav clear das dat dranj druga given habijo hachami haham halakha hatovo haya hibiru ima ime jahaz jahil jahin jai jeajin jesnje kaj kako kduj kiddush kredo kvala lahko lefana lepanova lepso magdeh mege mekberahad metib mevarekim mevene mevusha mibushal misanabim modotiv nacin nebo nevno nusav potem primer primeru pritajte rado razlicite razlicnosti sadu shode sorry svoj taj tech tistila toba tobo tobro tome ubalvad ulam vadiah vahajra varei vdala velha veli vero vestil vralbi vushal vznikaj vzpok vzpokaj zahrac zato zavrsov zdi zdravljiv zeh zivljiv znamen zvukaj",
+ "words": 289,
+ "language": "sl",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

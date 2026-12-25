@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:fak38z6fi",
+ "title": "Yehoshua: Crossing the Jordan River and the Twelve Stones",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Crossing the Yarden and the Twelve Men",
+   "about": "Yehoshua Perek Dalet, Jordan crossing on dry land, selecting twelve men"
+  },
+  {
+   "at": 153,
+   "title": "Gathering the Stones as a Sign",
+   "about": "taking 40 se'ah stones from the Yarden, memorial for future generations"
+  },
+  {
+   "at": 251,
+   "title": "Setting Stones in the River and the Crossing",
+   "about": "second set of twelve stones in the Yarden, Kohanim, armed tribes"
+  },
+  {
+   "at": 391,
+   "title": "Fearing Yehoshua and Waters Returning",
+   "about": "Minhat Shai on spelling of vayireu, waters returning without flooding"
+  },
+  {
+   "at": 548,
+   "title": "The Monument at Gilgal and Midbar Survivors",
+   "about": "Gilgal monument, Abarbanel on who was alive from Misrayim"
+  },
+  {
+   "at": 713,
+   "title": "The Miracle of the Flying Aron",
+   "about": "Aron lifting and flying with the Kohanim, Gemara Sotah, purpose of miracle"
+  },
+  {
+   "at": 861,
+   "title": "Har Ebal, Arebut, and Strength from Torah",
+   "about": "Musar HaNebiim, accepting Arebut at Har Ebal, Torah carrying its keepers"
+  }
+ ],
+ "unsupported": [
+  "memorial",
+  "drawing",
+  "hanebiim",
+  "grants",
+  "needed",
+  "spiritual",
+  "setting",
+  "returning",
+  "survivors"
+ ],
+ "claims": [],
+ "summary": "This class examines Yehoshua Perek Dalet, which describes Bnei Yisrael crossing the Yarden on dry land and gathering twelve large stones from the river bed. It details the placement of memorial stones both at Gilgal and within the Yarden, as well as the miracle of the Aron carrying the Kohanim over the water. Drawing on a teaching from Musar HaNebiim, the lesson explains that keeping the Torah grants people the strength needed to carry their spiritual responsibilities.",
+ "subjects": [
+  "Yehoshua Perek Dalet",
+  "Crossing the Yarden",
+  "Twelve stones at Gilgal",
+  "Twelve stones in the Yarden",
+  "The Aron carrying the Kohanim",
+  "Shebet Gad, Shebet Reuben, and Hatsi Shebet Menashe",
+  "Har Ebal and Arebut",
+  "Abarbanel",
+  "Minhat Shai",
+  "Masekhet Sotah",
+  "Musar HaNebiim"
+ ],
+ "questions": [
+  "Why did Hashem command Bnei Yisrael to take twelve stones from the river bed of the Yarden?",
+  "Where were the two sets of twelve stones placed after Bnei Yisrael crossed the Yarden?",
+  "Why does the text note an unusual spelling for the word describing the people fearing Yehoshua?",
+  "Who among Bnei Yisrael crossing the Yarden had been alive during the Exodus from Misrayim?",
+  "What was the spiritual purpose of the miracle where the Aron carried the Kohanim across the Yarden?"
+ ],
+ "quality": "good",
+ "terms": "people hashem torah miracle stones yarden kohanim went aaron back should gives land side bnei front place called israel jordan split took bnai feared keep left lord strength tell water yisrael amount arden came coming extra fear jewish person saw time another aron call crossing didnt dry ebal explain explained finished flew gilgal guy happened har however joshua learn mentioned moshe night river still take thats told twelve yehoshua yeshua youre able ask besides come die every give god holding isha led means mitzrayim mitzvot name nights perek purpose question responsible shebet show speak spelled standing therefore whats yerden accept alive armed away camp cant carried carries carry carrying command conquer cross crossed daunting day days dont edge ends entire everybody everyone feet fly gemara headed hell high interesting jew kept lashon lifted make mountain moved nations new nisan number ones original pasuk pick point put rabbi second sometimes special splitting starts stone stood stopped tells themselves times travel tremendous tuesday walked welcome whole witnessed wonderful word work yahushua yardin youll yourself yuds 10th abad accepted accepting actual adon adud afterday aibal allowed always amot arbot arbut around asher atom avanim banel beautifully bed began beginning begins berit bnais border born boulder bring brings build burden burn bye caleb chalishu chatsi chayav chazakahi children chizuk class comes commanded continue continued continues control controls couch created cry current currently curses dalet dalit davar deal depending despondent died different dried dwelling east effect else entered entering eretz esar even except explaining finish flooded flow four gad gather gemaraan gimal girl goes great guard guess habirit hade hadebal hadnt hagoi halacha handle hazar health height held help hes hit hold home ill imagine instill kaasher kahanim kasher keeping ken khazal kin koach kohanimu kol kola kosher kuhanim large laws lead leading leave levi life listen looking made man meant mechazek medaglim melting menasheh menchach meparashim mepharshim message midbar middle might mil mimatzav min mizrahi monday monument morah move multiply musara nation natural navi never neviim next nobody normal nosei nusai oath obvious occurred onto pack parnasa passed perech period pesach placed places powerful prepare prepared problem pshat pulled questions quran rabbeinu rabbis raglea rashi reached reading regular remain remember remembrance respect responsibility resume reuben riverbanks rocks rushed seah seeing sefer set shabbat shabbatim shai shouldnt shul shut shvet sign simple sinai sit siva sleep smaller snow someone sorry sotah spent spoke start storys strong sure tadat talking tamu task tem thakq theres theyre though tidbit tide today touched traveled trust tsavet tsunami turned understand usually vahika vayireu vayiru viva vyallu vyiru wall war warriors washed waters weak weapons whenever whoever wiped within working world write yad yadadan yadden yahshua yamsuf yarau yasu yerichot yourselves yud",
+ "words": 2599,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

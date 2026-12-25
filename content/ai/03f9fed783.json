@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:3u4hash89",
+ "title": "Moshe Up and Down the Mountain",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Moshe's Ascents and Akedat Yitzchak's Questions",
+   "about": "Moshe going up and down Har Sinai and debating Hashem"
+  },
+  {
+   "at": 103,
+   "title": "Why Hashem Kept Moshe at the Bottom",
+   "about": "preventing mistaken assumptions and calming the people"
+  },
+  {
+   "at": 204,
+   "title": "Moshe's Hesitation and the Promise of Aharon",
+   "about": "Moshe desiring closeness to Hashem and the role of Aharon"
+  },
+  {
+   "at": 271,
+   "title": "Lessons in Abodat Hashem and Sensitivity",
+   "about": "striving to be close to Hashem and leadership sensitivity"
+  }
+ ],
+ "unsupported": [
+  "commentary",
+  "repeatedly",
+  "went",
+  "insisted",
+  "remain",
+  "foot",
+  "among",
+  "revelation",
+  "summit",
+  "highlights",
+  "yearning",
+  "sensitivity",
+  "shown",
+  "guiding",
+  "ascents",
+  "kept",
+  "hesitation",
+  "promise"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani examines the commentary of the Akedat Yitzchak (Rabbi Yitzchak Arama) on Perashat Yitro regarding why Moshe Rabbenu repeatedly went up and down Har Sinai before the giving of the Aseret HaDibrot. He explains why Hashem insisted that Moshe remain at the foot of the mountain among the people during the revelation rather than on the summit. The class also highlights lessons in Moshe's yearning for closeness to Hashem and the sensitivity shown by Hashem in guiding him.",
+ "subjects": [
+  "Perashat Yitro",
+  "Akedat Yitzchak (Rabbi Yitzchak Arama)",
+  "Moshe Rabbenu ascending Har Sinai",
+  "Aseret HaDibrot",
+  "Rashi and Ibn Ezra",
+  "Rabbeinu Saadia Gaon",
+  "Moshe standing with the people during revelation",
+  "Sensitivity of Hashem as a teacher"
+ ],
+ "questions": [
+  "Why did Moshe Rabbenu repeatedly go up and down Har Sinai before the Aseret HaDibrot?",
+  "Why did Moshe debate Hashem when told to go down and warn the people?",
+  "Why did Hashem start the Aseret HaDibrot while Moshe was at the bottom of Har Sinai instead of waiting for him?",
+  "What two purposes were served by Moshe being among the people during the revelation?",
+  "What does Hashem's interaction with Moshe teach about sensitivity between a teacher and student?"
+ ],
+ "quality": "good",
+ "terms": "moshe hashem back god people rabbeinu doesnt wants aharon close experience har hes rabbi rather sinai theres warn yitzchak arama easy harsinai possible question top able answer aseret bottom brought clear come goes happy intense learning matter mountain needs number parashat pesukim sends theyre times already arguing aser bring calm careful debate dont doubt excuses first given lays leading look mission moshes perek stay striving supposed take tell thats told tremendous upset wait wanted without aaron adiboh admire adverim advisor agrees akedat almost amongst analyzing answers anyone aramas argue argues asedat aset asetidibot asked avodat beg begins better briefly bsuwkim casting change charge climb comfort coming commanded constant continue debates debrot desire dialogue dibrot eben ehen elohim embarrassed excited ezra feelings friends gaon gets gives giving gods good great haam hadibrot haele hamedaber hard harm hasinai hearing hello hesitant himself hope include incredibly interpretation kaf kedesh knows kol ladder later learn lemor lesson listening listens make makes master mind mishpatim mistakenly nathan next notice novel peculiar place provide provides rashi reader reasons rebuke refuses responds sadia saying second sensitive shadow shehu someone speaking starts stop strive students talk teacher tells thank time understood unique voice vyedaber vyered vyomer warned warning week wow yachshibu yitro yitzro youll yourself yutet zabulani zchak",
+ "words": 1147,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

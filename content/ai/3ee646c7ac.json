@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6MO1pNseNXRRo18VR5vWpX",
+ "title": "Hobot HaLebabot Episode 53",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Humility with Talmide Hakhamim and Torah",
+   "about": "Torah learning Talmide Hakhamim humility"
+  },
+  {
+   "at": 141,
+   "title": "Practicing humility when being praised",
+   "about": "praise accolades recognition God"
+  },
+  {
+   "at": 211,
+   "title": "Responding when others speak ill of you",
+   "about": "gratitude bad speech humility faults"
+  },
+  {
+   "at": 309,
+   "title": "Humility in success",
+   "about": "success gratitude midah keneged midah"
+  },
+  {
+   "at": 401,
+   "title": "Thought for the day",
+   "about": "people who humble us lessons"
+  }
+ ],
+ "unsupported": [
+  "encourages",
+  "listeners"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias reviews situations where Hobot HaLebabot says a person should practice humility. He discusses four situations, including engaging with Talmide Hakhamim or Torah learning, when being praised, when others speak ill of someone, and when finding success. He also encourages listeners to think about people whose presence humbles them.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Humility",
+  "Talmide Hakhamim",
+  "Torah learning",
+  "Praise and accolades",
+  "When others speak ill of you",
+  "Gratitude for success",
+  "HaKadosh Baruch Hu"
+ ],
+ "questions": [
+  "Why should Torah learning and being around Talmide Hakhamim humble a person?",
+  "How should a person react when being praised by others?",
+  "Why should someone feel humble when other people speak ill of them?",
+  "How does gratitude to HaKadosh Baruch Hu keep a person humble when things go well?"
+ ],
+ "quality": "good",
+ "terms": "should humility person olam borei torah fact chavot dont engaging humble humbled people situations truly approach coming day gratitude halevavot life remember small chachamim discuss even getting given heels knowledge learn learning make praised recognizing saying sense success theres thought today accolades act based behind closed doors engage feel goes good high hope humbling ill itself knowing knows means midah mitzvot nearly need piece practice presence successes talked thank true understanding weve without work working 27th acted adopt ahead alan allows always applauded ask asked award baruch beemet begin bet bode came category certainly chapter class clear come compassionate condense confident connection conquered consider conversation course days decha dedicated defined deprecating discussed discussing discussion done ego either ends event everyone fantastic find first flip foremost four fraction full gave giving god great hakadosh haqavod hashem haughtiness havavot head heart helene honor identifies improve improvement incredible infuse ingredients inherently iyad judge justice kenegle kol kula last makes may merciful mind moments months myself needs nothing number ocean others otherwise overly pedestal perhaps pick picture practicing praise public put rabbis rahmanut realize recognize regards regret reminded respond revealed scratched self seven shammah sheer shouldnt side similar similarities simply situation someone speak speaking spectrum sponsored stage standing stay still successful sure surface taken talmidei talmud tamidei task teach thanks tidings time tis trait understand vast whatever whose worthy writes yesterday youre yourself",
+ "words": 1153,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
