@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:5195ed27-c2cf-4cb2-892f-b3dc10bce4b4",
+ "title": "Unpacking Midrash Perashat Mishpatim Episode 1 - Rules Are Liberating",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Opening of Parashat Mishpatim",
+   "about": "Hashem, Moshe Rabbenu, laws for a functioning society"
+  },
+  {
+   "at": 48,
+   "title": "The Midrash on the Letter Vav",
+   "about": "Vav HaHibur, Aseret HaDiberot, Rebi, world depending on law"
+  },
+  {
+   "at": 144,
+   "title": "Rules Are Liberating",
+   "about": "Rules giving direction, growth, liberating structure"
+  },
+  {
+   "at": 190,
+   "title": "The Example of Two Marketing Groups",
+   "about": "Boss giving instructions, direction leading to success"
+  },
+  {
+   "at": 239,
+   "title": "Structure for the Am Segula Mission",
+   "about": "Aseret HaDiberot as mission statement, Mishpatim as the structure"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "uses",
+  "parameters",
+  "help",
+  "succeed"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores an opening Midrash on Parashat Mishpatim concerning the letter Vav in \"Ve'eleh HaMishpatim\" connecting these laws to the Aseret HaDiberot. He explains how rules liberate people by giving direction and structure to accomplish the mission of being an Am Segula. He also uses an example of two workplace marketing groups to show how parameters help people succeed.",
+ "subjects": [
+  "Parashat Mishpatim",
+  "Ve'eleh HaMishpatim",
+  "Vav HaHibur",
+  "Aseret HaDiberot",
+  "Midrash on Mishpatim",
+  "Rebi",
+  "Am Segula",
+  "Mamlekhet Kohanim VeGoy Kadosh",
+  "Rules as liberating structure",
+  "Marketing group example"
+ ],
+ "questions": [
+  "Why does Parashat Mishpatim begin with the conjunction letter Vav?",
+  "How are the laws in Mishpatim connected to the Aseret HaDiberot?",
+  "Why does the Midrash say that the world depends on justice and laws?",
+  "In what way can rules be liberating instead of restricting?",
+  "How do the specific laws in Mishpatim help the Jewish people fulfill their mission statement?"
+ ],
+ "quality": "good",
+ "terms": "rules laws need vav aseret gave gives idea midrash mishpatim oclock allow concepts dont group marketing mission morning people should sigula statement time tomorrow weeks ahead become begin built direction give given grow hadiberot hadibirot hes ideas item land last liberating live living meaning new often panasha parashat particular place product rebi successful tell theyre wants week world yerushalayim accomplish adding anonymous anonymously another answer answers asher asks bet bore borei born boss box building campaign class colors come comes conjunction connecting connection conversation create creating davara day demographic dependent desk didnt earth end essentially everyone examples fact famously fanciful figuring find follows founds functioning giving goal govern great groups haddeen haer hakadosh hakhibur hamishpatim hashem hatibrot honor hope imagine important incredibly itself justice kachizhir kadoshin keeps keshem king kohanim large law letter lfnehem life limiting look looking lord lucky major mamlechet means mitzvot model moshe move moving needed nishpatim number obvious obviously olam omer onerous ones opens otherwise panashat parahu parasha parashah passage pasuk portray put rabbeinu rabbis rest restricting righteous role saying second sefer shavuat shemot shihizhehir show society spend sponsored start statutes structure suggestion supposed tagline targeting tasim teach tedious thank tizkele torah tov truth trying ulam understand unpacking use veele veelech vigoy warned without wouldnt",
+ "words": 819,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

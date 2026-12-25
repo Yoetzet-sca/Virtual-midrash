@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2361115856",
+ "title": "The Month of Av & \"Bad Mazal\"",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Diminishing Joy and Bad Mazal in Av",
+   "about": "Gemara Ta'anit, decreasing joy, and Rav Papa on court cases"
+  },
+  {
+   "at": 134,
+   "title": "En Mazal L'Yisrael",
+   "about": "Masekhet Shabbat, Abraham Avinu, and astrology"
+  },
+  {
+   "at": 239,
+   "title": "The Ritva's Two Approaches",
+   "about": "mazal in Av and Adar versus a heavenly decree"
+  },
+  {
+   "at": 359,
+   "title": "Why the Rambam Omits the Halakha",
+   "about": "Mishne Torah, Shetei Yadot, and the Rambam's responsa on mazal"
+  },
+  {
+   "at": 544,
+   "title": "Duration of the Mazal: Full Month or Tenth of Av",
+   "about": "Magen Avraham, Mishna Berura, the Ben Ish Hai, and Kaf HaHayim"
+  }
+ ],
+ "unsupported": [
+  "talmudic",
+  "contrasts",
+  "resolutions",
+  "offered",
+  "omits",
+  "rule",
+  "concern",
+  "reduction",
+  "halakha",
+  "duration",
+  "full"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the Talmudic statement that one should avoid entering into court cases with non-Jews during the month of Av because of bad mazal. He contrasts this with the teaching in Masekhet Shabbat that there is no mazal for Yisrael, looking at resolutions offered by the Ritva and exploring why the Rambam omits this rule. He then addresses whether this concern and the reduction of joy apply to the entire month of Av or only through the tenth of Av.",
+ "subjects": [
+  "Masekhet Ta'anit",
+  "Diminishing joy in the month of Av",
+  "Rav Papa on court cases with non-Jews",
+  "Masekhet Shabbat and en mazal l'Yisrael",
+  "Two approaches of the Ritva",
+  "The Rambam's omission of mazal in halakha",
+  "Magen Avraham on the month of Av",
+  "Mishna Berura and the Ben Ish Hai on the tenth of Av"
+ ],
+ "questions": [
+  "Why does the Gemara suggest avoiding a court case with a non-Jew during the month of Av?",
+  "How does the concept of bad mazal in the month of Av reconcile with the principle that there is no mazal for Yisrael?",
+  "How does the Ritva explain the Gemara's mention of mazal in the months of Av and Adar?",
+  "Why does the Rambam leave out the Talmudic warning against going to court in the month of Av?",
+  "Do the restrictions and bad mazal of Av last for the entire month or only until the tenth of Av?"
+ ],
+ "quality": "good",
+ "terms": "gemara month mazal words adar harambam yisrael court baruch regards hakadosh dont jew astrology case entire happiness non thats writes abraham apply astrological fact mishin papa rather ritva should statement approaches bad based bsimcha day days determinations hes mazaleh mentions mishnah months nun pasuk practical result time aleph alternatively avoid business doesnt enter first happy hearing maintain may part ramification rav rea referring saw shabbat speak square tells therefore three torah 10th alef aruch basing beginning ben certain child clearly commentary concept context conversation dangerous determined diminish expand explains follows furthermore gave good happen himself ikhnas iknas indeed inherit insight jews kach kishim kof leaves left lines made maintains makes mazale mazali memaatin mentioned merit min moments nothing others outside period person point practically proceedings proof realize reference response roll rosh seems separate several shohan siman sometimes state taanit talk talking talks theres vav whats whole 14th 15th aatim accept according actions adonai afkaftet ago aharonim alenu alignment along amen among amud amudaluf amut another answer apologize appears applies argue ashen astrologically attests avinu avoids baav bahadeh bar bari baseline beautiful beav behadeh believed berra beti bishar book bottom brat bsim carefully cases certainly chabaab chachmet chaim children chodashim chodesh circumstance circumstances cite cites clear coming conclude continue daph dav davka deit derasha derea dereah descendants describes destruction determination devarim didnt different dina dirasha disagree disagreeing distinct effect effectively either eli elsewhere elu elul embrace end ensuing entering entirely epach even excuse exist existential expansive experience experienced explanations expression ezer famous feature financial find flip focus foremost gezeh gezera gezira gimara gives goes goy gozer great gzardin haat hachutza halachic hanemile hapai hard hashamayim hashanah hasiyun hazal head healthy heard hearings hilkhot hodesh hoping idea imply implying important income initial introduce ishhayin ishmat issue itle itztagninut jewish kafah kavtet kivyachol kofnun korban lahem language larger lav leave leaving ledina leolam lepuranut less life likewise lishdamit listen live lonzano lshtamit lsimcha magian magin maharsha marbet marbim masachet masech masechet masichet meagon meaning means meat megalgelin megillat memaatim memaet members meshek mezoneh might mim mind mineh mishiniknas mishneh mitzvot mne mukhan name need negative netanil never ngzara nice nobodys notably noted noteworthy nukhri onward otherwise oto overrides parashat place pointed positive possible predeterminations predetermined question quote quotes rab rabbi rabbis rabeleu rava realities reason recently refer reimagined relevant remove respect restrictions return rishonah ritba rounding saif second sense separately set shaar shamayim shanah sheelot sheen shekin shem shetei shouldnt side sifarad simcha similar simply situations solomon sorrow sounds speaking stand stars startling stated states success suggest summarize taanid taaniyot tab tafkof taken tavkov telling terrible tester theyre though throughout times told took tragic transformed truth try tube turned turns tushbot tversky ubar understanding unequivocally uses vafal vayosei veamen veevsharod views vishneh weighed whether whos wine wont wrote yadaim yalkut yamim year yesh yosef youre zliach zohar",
+ "words": 2002,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

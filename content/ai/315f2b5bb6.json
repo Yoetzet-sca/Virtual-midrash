@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:2ba463d9-f96f-4d1a-b3b7-d827f76286fe",
+ "title": "Unpacking Midrash Perashat Yitro episode 3 - Do You Need Me?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yitro's Advice to Moshe Rabbenu",
+   "about": "Moshe Rabbenu, Yitro, advice, downtime"
+  },
+  {
+   "at": 55,
+   "title": "Moshe Questioning Yitro's Leaving",
+   "about": "Midrash, Sefer Bemidbar, Parashat Behaalotekha, Ma'amad Har Sinai"
+  },
+  {
+   "at": 115,
+   "title": "A Candle Between the Sun and the Moon",
+   "about": "Candle, sun, moon, monotheism, spreading Torah"
+  },
+  {
+   "at": 170,
+   "title": "Recognizing Where You Are Needed",
+   "about": "Moshe Rabbenu, Aharon, luminaries, feeling needed"
+  },
+  {
+   "at": 220,
+   "title": "Finding a Spot to Fill a Need",
+   "about": "Hespek, fulfillment, service, filling a need"
+  }
+ ],
+ "unsupported": [
+  "comparison",
+  "show",
+  "questioning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Yitro regarding the conversation between Moshe Rabbenu and Yitro before Yitro goes home. He explains Yitro's comparison of lighting a candle between the sun and the moon to show that Moshe Rabbenu and Aharon were already leading the people. He highlights the life lesson of recognizing when one is not needed and finding a spot where one can be of service.",
+ "subjects": [
+  "Parashat Yitro",
+  "Midrash",
+  "Moshe Rabbenu",
+  "Yitro",
+  "Aharon",
+  "Sefer Bemidbar",
+  "Parashat Behaalotekha",
+  "Ma'amad Har Sinai"
+ ],
+ "questions": [
+  "Why did Yitro compare himself to a candle placed between the sun and the moon?",
+  "What conversation between Moshe Rabbenu and Yitro does the Midrash describe?",
+  "Where in Sefer Bemidbar is a conversation between Moshe Rabbenu and Yitro recorded?",
+  "What life lesson does Rabbi Tobias present about finding a spot where one is needed?"
+ ],
+ "quality": "good",
+ "terms": "need moshe needed dont find advice doesnt help people yitro candle conversation fact midrash sometimes torah adding already day gave good happened light place youre add bmidbar bring dad efficient father fulfillment great home hope later leading leaving life ourselves parashat rabbeinu sefer spot tells thats theres try 13th acknowledge acquiesce agreed aharon ahead altun amarlo anonymous anonymously anybody argument around aside away awesome back bat beneficial better challenge change chronologically class continue dark divret downtime end enough ester even everybody everyone exchange fantastic feel fill giant given giver gives god goes greater guys haasinai happens hashem havent hespek himself hopefully imagined important inasmuch ineffective insert invest jewish job law lesson litro lrefuata luminaries maamad machloket mitzvot monotheism moon necessary niche nonetheless order parasha perceived pesukim poses put reads rearrange recognize recorded refuah resign running seen sends service shabbat shelema shilema shining simply situation son sponsored spots spread sun system taalotichah takes talked terms text thank tizkeh today truth understand unpacking use wants weeks whatever whether whole word working yesterday yitroh yitzchel yudro yutro",
+ "words": 716,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:60b494de-5e99-4984-9489-bd1747c4278f",
+ "title": "Unpacking Midrash Perashat Yitro Episode 5 - Preparation, Preparation, Preparation!",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 48,
+   "title": "The Anomaly of Lemor in Parashat Yitro",
+   "about": "word lemor in the opening pasuk of Aseret HaDiberot"
+  },
+  {
+   "at": 106,
+   "title": "Rabbi Akiva and Preparing for an Aliyah",
+   "about": "story of Rabbi Akiva refusing to read Torah unprepared"
+  },
+  {
+   "at": 204,
+   "title": "Hashem Reviewing the Torah in Sefer Iyob",
+   "about": "Hashem preparing and reviewing before giving the Torah"
+  },
+  {
+   "at": 250,
+   "title": "Lessons on Preparing Before Speaking",
+   "about": "preparing presentations, speeches, and not underestimating an audience"
+  }
+ ],
+ "unsupported": [
+  "text",
+  "declined",
+  "connecting",
+  "practice",
+  "described",
+  "iyob",
+  "delivering"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a teaching from the Midrash on the opening pasuk of the Aseret HaDiberot in Parashat Yitro, examining why the text includes the word lemor. He discusses a story where Rabbi Akiva declined an aliyah until he could review the reading several times, connecting this practice to Hashem reviewing the Torah as described in Sefer Iyob. Rabbi Tobias then speaks on why preparing well matters before delivering Dibre Torah, addressing an audience, or making a presentation.",
+ "subjects": [
+  "Parashat Yitro",
+  "Aseret HaDiberot",
+  "Sefer Iyob",
+  "Rabbi Akiva",
+  "Meaning of the word lemor",
+  "Preparation before teaching Torah",
+  "Aliyah to the Torah",
+  "Speaking before the sibur"
+ ],
+ "questions": [
+  "Why does the opening pasuk of the Aseret HaDiberot contain the word lemor?",
+  "Why did Rabbi Akiva refuse when called up to read from the Torah?",
+  "What did Rabbi Akiva learn from Hashem's actions described in Sefer Iyob?",
+  "How many times should a person review Dibre Torah before speaking in front of the sibur?"
+ ],
+ "quality": "good",
+ "terms": "torah give hashem pasuk prepared himself lemur midrash youre audience important moshe people aseret didnt god jewish read time doesnt gave learned lesson means preparation prepare ready saying speak spoke talking thats told wing word adolescent akiva aliyah called certainly come conversation course day dont first gives giving hadiberot hope ill lemor life make never pahamim parashat rabbi season seem soon spring story students tell thank theoretically three times today underestimate vay wants yitro ability adam adonai ahead aleph allah allowed almost altun always anomaly anonymously art asks baruch bat beginning benatma benol best better bire bring brings bshvat business byachiva came cant chance chazan class classes clear continue continues cuff dabar dabber darti divari divrei duly effective elohim ena enough entire ester even everyone example fantastic features fit front gam getting good great haabuda hacibur hadibrot hadiverot haele hakadosh hard hazevarim heard however illustrate implies implying kaf kara keilu khina knows kol learn learns least lefne less lidafuata likrat lomar long look lost making man matter matzinu meaning mind mitzvot must nimnati office opening opportunity otham outside parasha particularly perek person picks prepares preparing presentation quotes raa rashay reason received refuah refused reviewed reviewing salas sale sapera sefer sense shalash shean sheken shot shtaim shyachin shyivshod sibur significant signifies speech sponsored stage staim successful teach theyre though tizkele truth turned unpacking usually week weeks whatever writes yov",
+ "words": 972,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

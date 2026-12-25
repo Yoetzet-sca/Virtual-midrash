@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2356220534",
+ "title": "\"Birkat Ha-Erusin\"",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Birkat Ha-Erusin",
+   "about": "wording and role of Birkat Ha-Erusin under the huppah"
+  },
+  {
+   "at": 98,
+   "title": "The Rambam: Birkat HaMisva",
+   "about": "the Rambam in Hilkhot Ishut and rabbinic sourcing"
+  },
+  {
+   "at": 147,
+   "title": "Questions of the Rosh",
+   "about": "length of the berakha, mentioning arayot, and Birkat HaShevah"
+  },
+  {
+   "at": 303,
+   "title": "Rivash and Rabbeinu Aharon ha-Levi",
+   "about": "combination views and who is reciting the berakha"
+  },
+  {
+   "at": 435,
+   "title": "The Approach of the Levush",
+   "about": "suggestion that Birkat Ha-Erusin is a Birkat HaNehenin"
+  },
+  {
+   "at": 495,
+   "title": "Practical Differences for the Hatan",
+   "about": "kavana, shome'a ke'oneh, and timing before the misva"
+  }
+ ],
+ "unsupported": [
+  "functions",
+  "timing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the berakha of Birkat Ha-Erusin recited under the huppah before kiddushin. He presents different views among poskim, including the Rambam, the Rosh, the Rivash, and the Levush, on whether it functions as a Birkat HaMisva, a berakha of praise, or a Birkat HaNehenin. He also discusses practical differences for the hatan regarding kavana and the timing of the berakha.",
+ "subjects": [
+  "Birkat Ha-Erusin",
+  "Masekhet Ketubot",
+  "The Rambam",
+  "Rosh",
+  "Rivash",
+  "Rabbeinu Aharon ha-Levi",
+  "Levush",
+  "Shulhan Arukh",
+  "Birkat HaMisva",
+  "Shome'a ke'oneh"
+ ],
+ "questions": [
+  "What is the dispute between the Rambam and the Rosh regarding Birkat Ha-Erusin?",
+  "Why does the Rosh question whether Birkat Ha-Erusin is a Birkat HaMisva?",
+  "How does the Levush explain the nature of Birkat Ha-Erusin?",
+  "What should a hatan have in mind when listening to the rabbi recite Birkat Ha-Erusin under the huppah?"
+ ],
+ "quality": "good",
+ "terms": "beracha mitzvah berkat baruch make hatan rosh birkat harambam moment berakhah engagement hakadosh rabbi approach chupa hamitzvah kiddushin known saying even groom making nature others shevach thats theres amen among asheh berachot dont erusin forth haerusin ketubot masechet questions should siman another beginning berachah berakhot berkata berkatanehenin bet birkata furthermore hashevach hes kaf kala kiddushanu kidushim lengthy levush lightning marriage performance praise precedence shechita shemot suggests thereafter thunder whats words youve according afterwards akin alternatively appropriate assume big blessing bmesvotah boreh bride called certain chuppah coin community conversation debate details dispute eat engaged erosin example fact find first flowery follows forbade forbidden fulfilling fundamentally future generally gimal great hashavach husband imagine ita kavana lamedal language maintains matter medieval mention mentioning netilat perform performed performing place position practice question regards relations ring several significant simple since smile spanish speaking specifically start suggested tefillin though understanding vsivanu wedding whether writes yisrael yosef youre 17th act actual add addition aezes afkamina afzayin against agrees aharon along already although always amo amongst angle anticipate approaches arayot arevna argument aruch aruzot ashe asiatah asked assuming authority avzaim avzayin bams baruchu basukah beforehand bekat bemitzvotav berachai berachan berachat biracha birkot bkidushin brought call cant careful carefully case century chachmei chupah circumstances cites clear cleverly come commanded commentary commentators conceptual conclude context course crackers dealing dependent derasha description difference different difficulty diracha disagrees divre done effusive eggs either else enjoying eva evan ever every everybody exact explains familiar family far filchot follow foremost fully fundamental gefen gemar gemara gemaraim gemaran gives giving glass goes haarayot haerusim halachah halachic hanaa hands hanehenin hanehinin haram harosh hatidushin hattan heard hebrew helping hilchot himself holy hope however hupa illegal iman immediately initial instead intention interlude involved ishu ishut isnt kalah kaoneh kedishanu kiddishanu lahalacha lamedalet lastly later leaves lechumra legal lehaniach lehaniyach lehchev levi line listened listening lulav machloket maintain majority makes married masech matters may mekadosh meneb mental mentioned mestader midst might minachai minah mind misadah misader mishabeach mistaken misuin moments months morning must nafka need nonetheless norm normally nosech noted notion occasion officiating officiator orvu pasuk peregimal perek performs permitted person peru pesachim pleasure point poland poskim practical praised praises priha probably procreate putting raa raavad rabbeinu rabbinic rather reason recited remez ribka rivash sacred samim sanctified saw seems sefarad sets seven sheelot sheelotu shekidosham shevah shomeah shulchan side similar sitting slaughtering sofrim someone sourcing speak speaks standpoint starts straightforward strict stringent structure sukkah summarize support take takes talacha talmud tavzivano teaches tefilin tell themselves theoretical theory therefore theyre time tishubot today together tora torah tosfot true truly truth turn turns tushbot uncertain upon usually value vasalano vesivanu view vitilano vshalom vsivano watched water whereas whos widespread wife word wording yadayim years yideh yitzhak yod yourself",
+ "words": 1874,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

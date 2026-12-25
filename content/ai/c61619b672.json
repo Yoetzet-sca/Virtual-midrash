@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:10739a62-d843-4690-9a54-975dc94ff4bc",
+ "title": "Unpacking Midrash Perashat Yitro Episode 6 - What Do You Think?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hashem's Message to the Jewish People",
+   "about": "Parashat Yitro, covenant, Am Segula"
+  },
+  {
+   "at": 52,
+   "title": "The Nation Answers Naaseh",
+   "about": "Perek 19 Pasuk 8, Parashat Mishpatim comparison"
+  },
+  {
+   "at": 100,
+   "title": "Midrash on Answering Together",
+   "about": "flattery, not taking counsel with one another"
+  },
+  {
+   "at": 170,
+   "title": "Approval and Following the Crowd",
+   "about": "majority vote, peer approval, unison"
+  },
+  {
+   "at": 269,
+   "title": "Doing What You Think Is Right",
+   "about": "decisions, asking advice, personal confidence"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "receiving",
+  "emphasizes",
+  "decide",
+  "instead"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Yitro concerning the response of the Jewish people before receiving the Aseret HaDiberot. The class explains how the people answered that they will do everything Hashem said and did not take counsel with one another. Rabbi Tobias emphasizes that people should decide to do what they know is right instead of waiting to follow the crowd.",
+ "subjects": [
+  "Parashat Yitro",
+  "Aseret HaDiberot",
+  "Moshe Rabbeinu",
+  "Am Segula",
+  "Parashat Mishpatim",
+  "Naaseh",
+  "Midrash on Shemot 19:8"
+ ],
+ "questions": [
+  "What message did Hashem tell Moshe Rabbeinu to deliver to the Jewish people in Parashat Yitro?",
+  "How does the response in Parashat Yitro differ from the response in Parashat Mishpatim?",
+  "What does the Midrash say about the nation answering together?",
+  "Why should a person make decisions based on what is right instead of looking for the approval of others?"
+ ],
+ "quality": "good",
+ "terms": "people decision jewish make dont else everybody ask asked follow midrash olam response theyre approval hashem nation need borei crowd day give hand look looking message moshe parasha pasuk ready shabbat somebody thats weeks always answer anymore command confidence didnt first gave genuinely giving hope important jump lesson made majority meaning mission naaseh name next parashat rabbeinu raise should tell thank together trying werent words yitro 16th able advice against along altun amim amsigullah anonymously another answered answering approves arets around aseret automatic back bat becoming believe bode bore buy challenge chet choice class context counsel course covenant details direction emperek end entire ested even everyone eyes family fantastic fit five flattering flattery focus follows found friends genuine gives global goes good hadiberot head ishma keep kilikola kiss konaam last learn learning light liked listen love meant mikola mishpatim model naasev nations older opinion panashat pause peers perek person pick popular priests question raising reaction reads refuah regards remember resounding resoundingly respond rest rise role room saying second shalema shalom shirt short shouldnt side sigula singula speak sponsored statement store successful sudden take takes tasked telling tells thought today unison usher ushmanetemetbereti vayomru vayyaanu vietemli vote wait wants whatever wrap yahda yotet youre yourself yutet",
+ "words": 1016,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
