@@ -98,7 +98,7 @@ const speakersIn = (t, title) => {
   const cut = (x) => x.split(/\s+on\s+|—|–|\s-\s|-\s|,|\|/i)[0]; // what follows a comma or dash is the subject, not a speaker
   const tries = [];
   if (tidy.includes(':')) tries.push(cut(tidy.slice(tidy.indexOf(':') + 1)));
-  if (/^\s*(Rabbi|Rav|Hacham|Hakham|Mrs?\.?|Ms\.?|Dr\.?|Yoetzet|Rabbanit)\s/i.test(tidy)) tries.push(cut(tidy.split(':')[0]));
+  if (/^\s*(Rosh Yeshivah?\s+)?(Rabbi|Rav|Hacham|Hakham|Mrs?\.?|Ms\.?|Dr\.?|Yoetzet|Rabbanit)\s/i.test(tidy)) tries.push(cut(tidy.split(':')[0]));
   if (!tries.length) tries.push(cut(tidy));
   for (const who of tries) {
     const parts = who.split(/\s*(?:&|\band\b)\s*/i).map((x) => x.trim()).filter(Boolean);
