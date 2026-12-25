@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:a9b2a8b7-e0d0-420c-8286-debe6858d33a",
+ "title": "Unpacking Midrash Perashat Vayakhel Episode 5 - Show Me",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Abundant Donations for the Mishkan",
+   "about": "Moshe stopping donations, generosity of the people"
+  },
+  {
+   "at": 49,
+   "title": "The Question on Dayam vs. Day",
+   "about": "Midrashic question on the pasuk, forgiveness for Chet HaEgel"
+  },
+  {
+   "at": 148,
+   "title": "Connecting Dayam and Yadam",
+   "about": "wordplay with Chet HaEgel, action of the hands"
+  },
+  {
+   "at": 193,
+   "title": "Words Versus Action in Forgiveness",
+   "about": "limitations of verbal apologies, repairing misdeeds with deeds"
+  },
+  {
+   "at": 295,
+   "title": "Show Me: Full Forgiveness Through Action",
+   "about": "Yud Gimel Middot, completing repentance through the Mishkan"
+  }
+ ],
+ "unsupported": [
+  "uses",
+  "unusual",
+  "contributions",
+  "links",
+  "actively",
+  "emphasizes",
+  "prayers",
+  "true",
+  "repair",
+  "require",
+  "concrete",
+  "abundant",
+  "connecting",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias analyzes a Midrash on Parashat Vayakhel that explores why the Torah uses the unusual word \"dayam\" when describing the contributions for the Mishkan. He explains how the Midrash links this word to the sin of Chet HaEgel, showing that the golden calf was not fully forgiven until the people actively built the Mishkan. Rabbi Tobias emphasizes that verbal apologies and prayers are important, but true forgiveness and repair require following up words with concrete action.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "Building of the Mishkan",
+  "Donations for the Mishkan",
+  "Chet HaEgel",
+  "The word dayam",
+  "Vayikkah miyadam",
+  "Tefilla and apologies",
+  "Yud Gimel Middot",
+  "Repair through action"
+ ],
+ "questions": [
+  "Why does the Torah use the word \"dayam\" rather than \"day\" regarding the Mishkan donations?",
+  "How does the Midrash connect the building of the Mishkan to the sin of Chet HaEgel?",
+  "Why were prayer and verbal apologies not enough to achieve complete forgiveness for the golden calf?",
+  "What lesson does the Midrash teach about backing up an apology with action?"
+ ],
+ "quality": "good",
+ "terms": "enough action word dayam important sometimes words day mishkan saying building forgiveness people show tell chet haegel jewish message midrash moshe apologize apology behalf donations dont egel followed gave give hands maaseha need needed needs pasuk prayed rabbeinu thats abraham actions amar asked calf continue fact follow golden great hope person should significant sin stop today understand using verbal wasnt work wrong yadam 20th acknowledge acknowledgement adad ahead amazing answers appears around asks assume avonatehen back bodeo borei borel bothered bringing brought build built came camp class come coming commanded conversation create cross dancing dayamik dichitiv didnt discuss eddie ege ela empty erwin even everyone ezra fall festive fix following forgiven full fully giml gold happened hence hes hurt incredibly interest jewelry jumbled kapir lama learned leiluy lesson letters line madua melamed memory mentioned middot miyadam move nation nimhalu nishmato olam parashat passed passionate past play point read reads reality reasonable recognition severe shelo shenar short shows shyisrael singing sinned somebody son sorry spoke sponsored start stopped susan teach tefillah thank took torah try trying understood unification unpacking usually vayakel vayikach velo verbiage version wants weeks willing without yud",
+ "words": 932,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

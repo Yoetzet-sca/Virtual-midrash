@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2376441878",
+ "title": "Inheritance 35",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 53,
+   "title": "Fulfilling the Wishes of the Deceased",
+   "about": "Rabbinical enactment to fulfill a dying person's wishes regarding a maidservant"
+  },
+  {
+   "at": 98,
+   "title": "Gifts Before Death vs. Inheritance",
+   "about": "Asset distribution, valuation changes, and gifts taking effect prior to death"
+  },
+  {
+   "at": 243,
+   "title": "Metzaveh Mechamat Mita and Rabbeinu Meiri",
+   "about": "Healthy persons giving instructions in case of death"
+  },
+  {
+   "at": 380,
+   "title": "Retroactive Transfers and Retractions",
+   "about": "Retroactive effect of instructions at death and amending bequests"
+  },
+  {
+   "at": 575,
+   "title": "Appointing a Trustee in the Responsa of the Rashba",
+   "about": "Powers of attorney for young children and verbal deathbed declarations"
+  }
+ ],
+ "unsupported": [
+  "mechanics",
+  "versus",
+  "operate",
+  "halakha",
+  "deceased",
+  "status",
+  "declarations",
+  "function",
+  "rashba",
+  "manage",
+  "responsa"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer explores the mechanics of transferring property before death versus after death, examining how wills and gifts operate in Halakha. He discusses the concept of fulfilling the wishes of the deceased, the status of verbal declarations made while ill, and how retroactive acquisitions function. He also addresses a case from the Rashba regarding appointing a trustee to manage assets for young children.",
+ "subjects": [
+  "Yerusha",
+  "Fulfilling the wishes of the deceased",
+  "Gifts given before death versus wills",
+  "Metzaveh mechamat mita",
+  "Rabbeinu Meiri",
+  "Rashba",
+  "Retroactive acquisition of property",
+  "Verbal instructions of a dying person",
+  "Appointing a trustee for children"
+ ],
+ "questions": [
+  "How does a gift given before death differ from an inheritance or a will?",
+  "Can a person change an instruction to leave an item to someone before passing away?",
+  "Why are the verbal instructions of a critically ill person valid without a physical kinyan?",
+  "Can a person appoint a trustee or power of attorney to manage assets retroactively upon death?"
+ ],
+ "quality": "good",
+ "terms": "hes death give time doesnt gift guy thats youre dont good question wants work away brother kids retroactively son today tomorrow watch assets make person problem whatever asked didnt different kach kenyan made power saying sick take acquire attorney bible called came comes die effect father free gave goes gold inheritors money passes please possession servants still story torah trustee worried worth wrong yerusha yesterday act agree alive around back backwards based block call case concept date day dies distribute double enough fathers fine fixed force gives hebrew idea interesting knaanit kofin lines lumas matter need never page passed people property rabbinical regular retroactive should shouldnt someone sorry start sure talked talking technically told transferred transferring understand verbally walking whos words working wouldnt yamut yet young 6th access acquisition afabadi allah allowed already alright amar american amount announcements answer anymore appoint arif asset august became beginning belong bichor bihar brajpa byohanan calm cant children city clauses coming couldnt couple course created dead deadly deathbed define disagree distributing disvaluation dividing done drop easier enactment equivalent estate eved even everybody exactly expect family far feel figure finished first five fulfill gitim giving gmarah goofa guys habari halakhic half hamid hand happen happens hashmo hayyorshim health healthy hit hmm holds house hyde inherit inheritor inserted instructions israel itself kenyanis khorat kiat kid klonit knows lakoratuach learned leploni less limit living long look lord lost mad maidservant means mechamat meiri mess metzeva mind mine minute mishnah mita mitah mityare mordechil morning moving nabear nothing number occur old ownership pass passing peace pera pesach physical pitom pocket point problems proper psukim put quickly rabbeinu rabbis rafa read ready reason retract roach sam sammy self set shares sheamar sheilah shema shepard shes shevcha shifkati shift showman simon simple situation somebody soon sounds started starting stuff supposed switch takana takes teshuvah thank theyre till transfers ulaakha upon valid veosin verbal wearing went whats wind wishes without won word worrying wrote yaaseva year years yinaten",
+ "words": 1792,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
