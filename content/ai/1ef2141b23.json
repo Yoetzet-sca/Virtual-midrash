@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:b6d14ac8-eca0-4fb1-8dab-5482f3100719",
+ "title": "Unpacking Midrash Perashat Tesaveh Episode 4 - Body and Soul",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Mizbeah Hazahav in Parashat Tessave",
+   "about": "Mizbeah Hazahav, Ketoret, Parashat Tessave"
+  },
+  {
+   "at": 92,
+   "title": "Importance of the Ketoret and Daily Reading",
+   "about": "Kohanim, Ketoret offering, reading Ketoret in minyan"
+  },
+  {
+   "at": 138,
+   "title": "Midrash: Two Altars Representing Body and Soul",
+   "about": "Mizbeah HaNehoshet, Mizbeah Hazahav, body and Neshama"
+  },
+  {
+   "at": 249,
+   "title": "Smell, the Soul, and Besamim on Motsa'e Shabbat",
+   "about": "Smell, soul, besamim, Motsa'e Shabbat"
+  },
+  {
+   "at": 299,
+   "title": "Worshipping Hashem with Both Body and Spirit",
+   "about": "Serving Hashem, physical and spiritual worship, tefillah"
+  },
+  {
+   "at": 390,
+   "title": "Kavana When Reciting the Ketoret",
+   "about": "Reciting Ketoret, proper intention, daily worship"
+  }
+ ],
+ "unsupported": [
+  "importance",
+  "maintaining",
+  "full",
+  "alongside",
+  "presence",
+  "particularly",
+  "reciting",
+  "daily",
+  "prayer"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the commandment in Parashat Tessave regarding the Mizbeah Hazahav and analyzes a Midrash comparing it to the Mizbeah HaNehoshet. He explains how the two altars symbolize worshipping Hashem with both the physical body and the soul. The class highlights the importance of maintaining full spiritual intention alongside physical presence, particularly when reciting the Ketoret during daily prayer.",
+ "subjects": [
+  "Parashat Tessave",
+  "Mizbeah Hazahav",
+  "Mizbeah HaNehoshet",
+  "Ketoret offering",
+  "Body and Neshama",
+  "Midrash on the two altars",
+  "Besamim on Motsa'e Shabbat",
+  "Kavanna in tefillah"
+ ],
+ "questions": [
+  "What do the Mizbeah Hazahav and the Mizbeah HaNehoshet symbolize in the Midrash?",
+  "Why does the Ketoret offering specifically correspond to the human soul?",
+  "Why is there a custom to smell besamim on Motsa'e Shabbat?",
+  "How does a person fulfill the obligation to serve Hashem with both body and soul?",
+  "What thoughts and intentions should accompany the daily recitation of the Ketoret?"
+ ],
+ "quality": "good",
+ "terms": "body mizbeach soul day offered incense upon hazahav mishkan olam smell every midrash offerings reading show thinking altar animals gold invest mind neshama persons spiritually therefore today zahav altars borei bronze hashem ketorah ketoret mizbeah read represents shul single symbolized symbolizes worship ahead already amy animal benefit besamim bore bring brought eats end essentially first game golden hanechoshet hope intellect intentions jack ketodet ketorit kodesh light made make margaret move offering oto outside packing parashat people perhaps person physically point precious sabiv sat shed should significant spirit stephen thats titzaveh wood writes youll 21st able adar alo altered amazing amizbiyah aniyani area asid ask asur atzeh beautiful becomes bed beezat begin bemizbeach benefits best better birth bodei boreolam bringing build building business cant center class cold commandment commit continue continues conversation converse course covered covers darech discussed doesnt dont duties eeny eleh everyone exactly explain feel fekama fifth fight finger following foremost fulfilling gagov gets getting give gives gloss god grandson great haketoret han hanaa hanechoset hanechoshe haya hayu heard heart honor hoshet important intending investment ironic kachiyo kanotav katholit kavanah kavanot ketod ketodic ketorda kirotav kishem known kohanim later learned leaving lekach losing mabruk machal makaribim manifestation mans match may meaning meeny mentally mifashim miny minyan mitsipita mizbechot mizveh moe morning motsae nashob need never new nikrav ochel offer ourselves parasha part partially pasuk played putting races reinvest respects rest sacrifices samim sasson saying score sense service shabbat shaguf shama shiitim significance specifically sponsored sponsorship struggle taaseh tahor tavan tefillah tells term thank thoughtfulness thoughts time towards tremendously underneath unfortunately unpacking used wanted weather weeks worshipping yankee yitera zahab zel zochay אדון בנפשו האדם העולמים הקודש וגופו לעבוד עליהם פני צריך שצריך תמיד",
+ "words": 1190,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

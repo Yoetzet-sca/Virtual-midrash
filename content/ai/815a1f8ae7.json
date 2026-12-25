@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:ba1b85ec-0bac-4fa9-ac8b-45ea66932506",
+ "title": "Ḥullin 65 - Kosher Grasshoppers",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Signs of Kosher Birds",
+   "about": "clawing prey, toes on a line, catching food in midair"
+  },
+  {
+   "at": 120,
+   "title": "Dwelling with Non-Kosher Birds",
+   "about": "orev and zarzir, opinions of Rabbi Eliezer and Hakhamim"
+  },
+  {
+   "at": 245,
+   "title": "Signs of Kosher Grasshoppers",
+   "about": "wings covering length and circumference, zahal growing legs"
+  },
+  {
+   "at": 365,
+   "title": "Four Types of Grasshoppers in the Pasuk",
+   "about": "kelal u-perat interpretation of arbe, solam, hargol, hagab"
+  },
+  {
+   "at": 530,
+   "title": "The Second Baraita on Grasshopper Signs",
+   "about": "kelal u-perat u-kelal, smooth forehead, tails, and head length"
+  },
+  {
+   "at": 771,
+   "title": "The Sarsur and the Name Hagab",
+   "about": "field cricket with signs, requirement to be called hagab"
+  },
+  {
+   "at": 888,
+   "title": "Rav Ahai Challenges the Derivation",
+   "about": "common denominators, long heads, solam teaching an extra rule"
+  }
+ ],
+ "unsupported": [
+  "verses",
+  "derivation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary discusses the signs taught by the Hakhamim to identify kosher and non-kosher birds, including how they catch prey and the birds they dwell with. He then examines the signs of kosher grasshoppers in Masekhet Hullin, such as wings covering the length and circumference of the body and jumping legs. Finally, he presents two beraitot that expound the verses naming the arbe, solam, hargol, and hagab to learn which grasshoppers are permitted.",
+ "subjects": [
+  "Signs of kosher and non-kosher birds",
+  "Orev and zarzir",
+  "Signs of kosher grasshoppers",
+  "Wings covering length and circumference",
+  "The zahal grasshopper",
+  "Arbe, solam, hargol, and hagab",
+  "Kelal u-perat and kelal u-perat u-kelal",
+  "Grasshoppers with tails or smooth foreheads",
+  "The sarsur field cricket",
+  "Rav Ahai on the extra word solam"
+ ],
+ "questions": [
+  "What signs did the Hakhamim give to identify kosher birds?",
+  "How much of a grasshopper's body must its wings cover to be kosher?",
+  "Is a grasshopper permitted if its jumping legs grow in only after time?",
+  "Why does the Torah name arbe, solam, hargol, and hagab?",
+  "Can a field cricket, or sarsur, be kosher if it has four wings and jumping legs?"
+ ],
+ "quality": "good",
+ "terms": "kosher four forehead tail thats solam smooth include therefore long bird common legs orev whether body kelal signs wings add arbe bring leminehu perat terms cover even first grasshoppers mentioned mishnah three doesnt features grasshopper hagav head identify klal rabbi read rule should youre air already birds called chargol different else feature jumping name non sign word zarziyid ahai catches chachamim comes denominator digits distinguishing dwell dwells eats extra far hargol heads matter nevertheless next pasuk prey second side taught together torah uklal uprat zahal zarzir achai adding ainyan alif amad another asks bainan baraita bdayta ber bieliezet chagav circumference claws coming context denominators dont eat ela elazah expand explain food gabacha gemara grow haba important included karim lamed last lemino liezer limino list look mehem must names need nipul ones opinion papa permitted rachamana rashon rather rav rbi reason rebiyah resemble rov saw still taba teaches theres time times type types use veen veyesh whatever without words written yoseh zanav zarazir חכמים abay abaya according acharim achirim achshav addition additional adoch ago alam ali although amar amara amen api apply arbee around aruch asher ask avir azad back banan baraytot baruch based baye beginning ben braita breita bringing brought category certain challenge challenges cheraayim continue creeping cricket criteria crop daf daphim definitely derive details differently digit dunay elazab ele eliyazer end essence example exception exclude expands expansion expansive expect explained explains familiar field fingers follows fours gadyan gamaliel gave general generalize give gizzard gobai gome govay haarbe hagab hairs hanach harbe heh hekefo hilka holin however identified identifies imeno including inclusive insects item itself kalal keramim keri klalim kol kolet lachal land lands law lbi learned leave legadel length lgufo lichtov liela limits line live lives lminehu lomal looking lrosho lvi makhluket masechet mate meanings mearbee midair min minayin minority mix modomat nature neighbors nipol olam omer opposite orko others paradigm parikh peeled peratim perats picture plus point pronounced pronunciation put puts reads refute regarding require rest roshan sadok sages salam samech sarsur saved seems sheen sheken shimon shmael significance similar simply since siparata sipporah small smaller someone source species specific specifically splits staff stated step stretch tails talked tameh tamod tchitib teach teaching tenor term test theyre though thought tneu tochelu tochhelu totally treat uchshaf uchtiv umechargol veamen veatid ven verita vineyard vteteh went whose within wouldnt yeterahu youd youll zeman אבל אומר אוף אמרו",
+ "words": 2454,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

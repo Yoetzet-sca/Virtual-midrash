@@ -1,0 +1,87 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:f5a6f0c9-7295-465a-990e-3a831b1859dd",
+ "title": "Ḥullin 61 - Bird Signs",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Kosher and Non-Kosher Birds in the Torah",
+   "about": "List in Vayikra, korbanot, and lack of explicit signs"
+  },
+  {
+   "at": 60,
+   "title": "The Four Signs Given by the Hakhamim",
+   "about": "Clawing prey, extra digit, crop, and peelable gizzard"
+  },
+  {
+   "at": 120,
+   "title": "Derivations from the Nesher and the Dove",
+   "about": "Nesher having zero signs and dove having all four"
+  },
+  {
+   "at": 288,
+   "title": "Why All Four Signs Are Not Required",
+   "about": "Implication of the Torah listing twenty-four non-kosher birds"
+  },
+  {
+   "at": 408,
+   "title": "Examining Birds with Three or Two Signs",
+   "about": "Deductions from the three-sign birds and the oreb"
+  },
+  {
+   "at": 532,
+   "title": "The Single-Sign Birds: Peres and Ozniya",
+   "about": "Why the Torah specifies peres, ozniya, and nesher"
+  },
+  {
+   "at": 712,
+   "title": "Two Verses Teaching the Same Rule",
+   "about": "Analyzing whether peres and ozniya share the same sign"
+  },
+  {
+   "at": 947,
+   "title": "Distribution of Signs Among the 24 Birds",
+   "about": "Tradition on sign distribution and the function of nesher"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "identifying",
+  "physical",
+  "taught",
+  "possesses",
+  "talmudic",
+  "debate",
+  "possessing",
+  "single",
+  "distribution"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary analyzes the discussion in Masekhet Hullin on identifying kosher birds based on the four physical signs taught by the Hakhamim. He examines the Gemara's derivations comparing the dove, which possesses all four signs, with the nesher, which has zero, as well as the other non-kosher birds listed in Vayikra. He details the Talmudic debate over birds possessing one, two, or three signs, explaining how the Gemara concludes that an unlisted bird with even one sign is kosher.",
+ "subjects": [
+  "Kosher bird signs",
+  "Four signs of kosher birds",
+  "Nesher",
+  "Dove (Tor and Ben Yona)",
+  "Oreb",
+  "Peres and Ozniya",
+  "Twenty-four non-kosher birds",
+  "Hullin 61",
+  "Principles of derivation in the Torah"
+ ],
+ "questions": [
+  "What are the four physical signs identified by the Hakhamim to determine whether a bird is kosher?",
+  "How does the Gemara derive kosher signs from the nesher and the dove?",
+  "Why does the Torah list twenty-four non-kosher birds if general signs exist?",
+  "Is a bird not listed in the Torah considered kosher if it has only one kosher sign?"
+ ],
+ "quality": "good",
+ "terms": "kosher signs sign list birds torah four even thats three nesher bird zero learn derive dove eat else ozniyah therefore orev neshed peres rule bother means non cannot different however allowed back certainly gemara make mishnah need ones unless answer claw come crop digit doesnt example exceptions extra fact find found give gizzard learned listed ozniah paradigm particular peeled prey prohibited sure teaching tell true 4th altogether among ask case echul explicit figure fourth gave gives goes listing lists long mentioned neshe nevertheless others otherwise overlap ozniya pedas pedis pes question rather reason sages saying similar special statements still teach though topic tor unique unlike use vulture word words youre 24th abaye absent adav adonai ahead amen another baraita baruch based basic beginning ben besides better black brata call cant chachamim chapter characteristics claws compare conclusion considered continues dechatav decide definitely delat delet deodam derivation derives deriving diit directly distributed dont eagle eats either elaborates ever everywhere except exception exclusive explains figured first following follows generalize given good haika heres horeen hypothesis identified imken impossible included includes individual interpretation items ketuvim kinds known korbanot lamali law laws least lehad lekelal look maneshed mentioning mentions missing must neshit none number ofot opposite original pedes pedest perez picture present provide put rachamana required responds sacrificable second seems separate shear should simply since skipped stringent taad taurin teaches telling tells temein theres theyre third thought today together tradition trying twice understand vamin vayikra verses wanted ways whats without write yonah",
+ "words": 2587,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
