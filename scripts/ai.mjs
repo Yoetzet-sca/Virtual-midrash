@@ -309,7 +309,7 @@ let done = 0, minutes = 0, failed = 0, groqResting = false, stoppedByGemini = fa
 // Several classes are worked on at once (AI_PARALLEL, four by default with paid transcription): each waits mostly on
 // the services, so this is several times quicker for the same cost. A class is counted when it is started, so the run
 // never begins more than its limit.
-const PARALLEL = Math.max(1, Number(process.env.AI_PARALLEL || (FLEX ? 12 : FAST ? 4 : 1))); // the half-price service is slow to answer, so more classes wait on it at once
+const PARALLEL = Math.max(1, Number(process.env.AI_PARALLEL || (FLEX ? 18 : FAST ? 4 : 1))); // the half-price service is slow to answer, so more classes wait on it at once
 let next = 0, started = 0, stop = false, outOfTime = 0, busy = 0, busyRow = 0;
 async function work() {
   while (!stop && next < queue.length) {

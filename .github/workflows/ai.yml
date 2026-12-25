@@ -62,12 +62,17 @@ jobs:
           # The order of the catch-up: the file .github/ai-order holds two dates, "audio=2021-12-24 video=2024-12-24".
           # Audio classes from the first date come first, then videos from the second date, then the older audio.
           if [ -f .github/ai-order ]; then export AI_AUDIO_FIRST_SINCE="$(grep -o 'audio=[0-9-]*' .github/ai-order | cut -d= -f2)"; export AI_VIDEO_SINCE="$(grep -o 'video=[0-9-]*' .github/ai-order | cut -d= -f2)"; fi
-          node scripts/ai.mjs
+          # Every ten minutes the summaries written so far are saved, so a run that is cut off loses little.
+          ( while sleep 600; do bash scripts/ai-save.sh || true; done ) &
+          SAVER=$!
+          node scripts/ai.mjs; rc=$?
+          kill $SAVER 2>/dev/null || true
+          exit $rc
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           DEEPINFRA_API_KEY: ${{ secrets.DEEPINFRA_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          AI_MAX_CLASSES: ${{ inputs.max_classes || vars.AI_MAX_CLASSES || '100' }}
+          AI_MAX_CLASSES: ${{ inputs.max_classes || vars.AI_MAX_CLASSES || '160' }}
           # 0 = no cap: work through the whole library, a couple of hours of audio per hourly run.
           AI_TOTAL_CAP: ${{ vars.AI_TOTAL_CAP || '0' }}
       # Transcripts are put back in the private cache whatever happened above, so nothing is transcribed (and paid for) twice.
@@ -79,26 +84,7 @@ jobs:
       - name: Save the summaries
         if: always()
         run: |
-          git config user.name "Virtual Midrash bot"
-          git config user.email "noreply@github.com"
-          # This run's summaries are lifted out, the copy is brought level with the site as it is now, and they are put
-          # back on top. Done this way nothing else that changed meanwhile can clash with them: twice a run's work was
-          # lost here to such a clash, after it had been paid for.
-          git status --porcelain content/ai content/ai-none.json | cut -c4- > /tmp/ai-files
-          if [ ! -s /tmp/ai-files ]; then echo "Nothing new to save."; exit 0; fi
-          n=$(grep -c 'content/ai/' /tmp/ai-files || true)
-          tar cf /tmp/ai-out.tar -T /tmp/ai-files
-          saved=0
-          for try in 1 2 3 4 5; do
-            git fetch -q origin main && git reset -q --hard origin/main && git clean -fdq content/ai || { sleep 15; continue; }
-            tar xf /tmp/ai-out.tar
-            git add content/ai; if [ -f content/ai-none.json ]; then git add content/ai-none.json; fi
-            if git diff --cached --quiet; then echo "Already saved."; saved=1; break; fi
-            git commit -q -m "AI summaries: $n classes"
-            if git push -q; then saved=1; break; fi
-            echo "Push did not go through (try $try); trying again."; sleep $((try * 10))
-          done
-          if [ "$saved" != 1 ]; then echo "::error::The summaries could not be saved after five tries."; exit 1; fi
+          bash scripts/ai-save.sh || { echo "::error::The summaries could not be saved."; exit 1; }
           gh workflow run update.yml || echo "Could not start the publish job; it will pick these up on its next scheduled run."
         env:
           GH_TOKEN: ${{ github.token }}
