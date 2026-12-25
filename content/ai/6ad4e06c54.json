@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:6c4efc2d-1c29-426c-81c7-7cd96ed96197",
+ "title": "Unpacking Midrash Perashat Yitro - Episode 1 Just Listen!",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Parashat Yitro",
+   "about": "opening verse of the Parasha, Yitro hearing about the Exodus"
+  },
+  {
+   "at": 56,
+   "title": "Midrash on Listening and Winning or Losing",
+   "about": "Midrash on those who listen and win versus those who lose"
+  },
+  {
+   "at": 102,
+   "title": "The Example of King Yehoash",
+   "about": "Divre Ha-Yamim Bet, Yehoyada, Yehoash ignoring sound advice"
+  },
+  {
+   "at": 206,
+   "title": "Yitro Hearing and Winning",
+   "about": "Yitro leaving Abodah Zarah, joining Moshe Rabbenu and the nation"
+  },
+  {
+   "at": 255,
+   "title": "Hearing versus Listening",
+   "about": "hearing as physiological versus listening as intellectual internalizing"
+  },
+  {
+   "at": 301,
+   "title": "Accepting Difficult Truths",
+   "about": "flattery versus truth, personal growth through genuine listening"
+  }
+ ],
+ "unsupported": [
+  "difference",
+  "lens",
+  "contrasts",
+  "embraced",
+  "failed",
+  "heed",
+  "guidance",
+  "emphasizes",
+  "spiritual",
+  "importance",
+  "rather",
+  "merely",
+  "pleasant",
+  "winning",
+  "losing",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores the difference between hearing and listening through the lens of Parashat Yitro. He contrasts Yitro, who embraced the truth and joined the Jewish people, with King Yehoash, who failed to heed good guidance. The lesson emphasizes the spiritual importance of internalizing difficult truths rather than merely hearing pleasant words.",
+ "subjects": [
+  "Parashat Yitro",
+  "Yitro",
+  "King Yehoash",
+  "Yehoyada",
+  "Divre Ha-Yamim Bet",
+  "Hearing versus listening",
+  "Moshe Rabbenu",
+  "Bet HaMikdash",
+  "Abodah Zarah"
+ ],
+ "questions": [
+  "What distinction does the Midrash draw between hearing and listening?",
+  "How does the story of King Yehoash in Divre Ha-Yamim Bet illustrate failing to listen?",
+  "Why did Yitro merit having a Parasha named after him?",
+  "Why is it important to remain open to hearing difficult truths?"
+ ],
+ "quality": "good",
+ "terms": "listen people truth listening yitro heard jewish hear hearing midrash moshe yehoash pasuk wrong lost make parashah saying son yehoyadah didnt dont ears even feel hard hears hes important king man number open shama therefore words yoash able advice against around attention became become begin bet brain brought came case come direction divre ends example fashion great happened hashem inasmuch join killed listened move named need new opening opportunity parasha parashat paying physiological priest recognize several talking though torah week willing yisrael abu accepted adonai age aishma alef allow altering altun amazing amim amo anonymously antithetical appeased appeasing applauding asa aseret asher asu baruch bat beliefs believed bore bowl brings chach chet chose choten circle class cling comes coming concept continued contradistinction conversation course daled day dazara despite determination dies difficult distinction done edition egypt elohim end ended ester everyone exactly exercise fact father feature find first flip focuses followed follows forward gave gazun getting gives giving god good grasp greater grips grow hadesinai hadiberot halftime hamikdash hand happen happening happens hashma help helped helping hem himself hope hotsi idea idol incredibly initial initially intellectual internalize internalized internalizing judge kills knew kohen kol law leadership led lel lessons levels life lose lrefuata made making may meaningful means medyan meet mekadesh melech merited message midian midrashim might mimitsaim miracles mitzrayim monotheism moves navi needed neemar negated noise nonetheless often olam opposed originally ostracized pachadu page path pedestal perek perekir person physical podcast powerful push putting rabbeinu recognized redeemed refuaah registering restoring rooftops saw screaming sea sefer shalema shamaim shammah shamu shavua shefatim shem shemot short someone sometimes special splitting sponsored super taking teach tell telling thats theres theyre threw told tonight took tov towards tutelage umbrella understood unpacking using veet vehisidu veken vhifseed vhissid vhivsid weeks whether win won wondering wonders word work worship writes yamim yesh yitroah young youre",
+ "words": 1300,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
