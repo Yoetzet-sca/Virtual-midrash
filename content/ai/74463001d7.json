@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:00a8e941-6469-4139-8c51-554cb030d256",
+ "title": "Unpacking Midrash Perashat Tesaveh Episode 3 - Why Aharon?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why Aharon Was Chosen as Kohen",
+   "about": "The question of why Aharon was chosen as Kohen"
+  },
+  {
+   "at": 57,
+   "title": "Moshe's Suspicion at the Golden Calf",
+   "about": "Moshe's initial impression of Aharon with the hammer"
+  },
+  {
+   "at": 108,
+   "title": "The Parable of the King's Son",
+   "about": "Parable of the king's son and the palace mentor"
+  },
+  {
+   "at": 202,
+   "title": "Aharon's True Intentions",
+   "about": "Aharon's strategy to stall the people"
+  },
+  {
+   "at": 249,
+   "title": "First Lesson: Do Not Jump to Conclusions",
+   "about": "The danger of jumping to conclusions"
+  },
+  {
+   "at": 299,
+   "title": "Second Lesson: The Value of Self-Sacrifice",
+   "about": "Aharon's self-sacrifice rewarded with leadership"
+  }
+ ],
+ "unsupported": [
+  "sons",
+  "serve",
+  "true",
+  "protecting",
+  "rebellious",
+  "prince",
+  "draws",
+  "avoiding",
+  "hasty",
+  "judgments",
+  "suspicion",
+  "self"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Tessave that asks why Hashem chose Aharon and his sons to serve as Kohanim. The teaching explores Aharon's true intentions during the sin of the golden calf through a parable of a mentor protecting a king's palace from a rebellious prince. From this Midrash, Rabbi Tobias draws two lessons about avoiding hasty judgments and the value of personal sacrifice.",
+ "subjects": [
+  "Parashat Tessave",
+  "Aharon",
+  "Moshe Rabbenu",
+  "Het HaEgel",
+  "Kehuna",
+  "Mishkan",
+  "Judging others favorably",
+  "Self-sacrifice"
+ ],
+ "questions": [
+  "Why did Hashem choose Aharon and his sons to serve as the Kohanim?",
+  "What was Aharon's actual intention during the sin of the golden calf?",
+  "What parable does the Midrash use to explain Aharon's actions?",
+  "What lessons can be learned about judging people based on appearances?",
+  "How does willingness to sacrifice for others lead to leadership?"
+ ],
+ "quality": "good",
+ "terms": "aharon midrash moshe people ill man willing hashem parable jewish never dont himself house knock palace person rabbeinu sacrifice saw son team whos conclusions day haron jump king put take thinking thought took top youre aaron against always bni bother came case children chosen continue conversation count end even father guy hammer hope intention kohanim kohen learn lessons logical looking main make making mentor nefuh number odds rod ruler running sin sinai therefore theres theyre went aarons adar adav ahead alav amalekadosh asks ata avihu azar background backstory baruch based bearon beat better bnav boreol boy boys bring butler calf cant certainly charge chet chisel chiseled choose come coming committing comparable conclusion confused context crazy creation destroy echicha egg egil elecha ends everyone eyes eylecha famous fantastic fathers first four fourth give god gold golden great haaron haegel hakrev han hand happen haqanoli haqrev haran hard hes history holding huan idol important initially intentions interesting involved ito judge kill leader life long looked lost lynch makes makish manager meaning midst mind mishkan mitoh mitz nam neeman nizmeh notice obviously parasha parashat parku participating particularly position positive prevent priests promote putting rational reading real recognize recognized records role sacrifices seeing shoes should silver somethings speak specifically stacked stall story tells terms text thank thats titzaveh today told understandable unpacking vata vhayam vkach vkurnas vtamar wanted wondering worship yisrael yourself zahav",
+ "words": 1033,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

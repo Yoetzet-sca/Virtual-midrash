@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2374111181",
+ "title": "Inheritance 32",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Takanot on Inheritance",
+   "about": "Examples of takanot dividing money between spouses and children"
+  },
+  {
+   "at": 296,
+   "title": "Unmarried Daughters and the Bekhor",
+   "about": "Shares given to unmarried daughters and maintaining the bekhor's share"
+  },
+  {
+   "at": 425,
+   "title": "The Power of Bet Din in Monetary Law",
+   "about": "Why rabbis must step in so people do not go to outside courts"
+  },
+  {
+   "at": 766,
+   "title": "The Father's Role Regarding the Bekhor",
+   "about": "Rabbi Elhanan Spector on whose misva it is to give the double share"
+  }
+ ],
+ "unsupported": [
+  "wives",
+  "property",
+  "must",
+  "step",
+  "solutions",
+  "outside",
+  "ruling",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines various takanot concerning how husbands, wives, and unmarried daughters inherit money and property. He explains that a Bet Din must step in and find solutions so Jewish people do not go to outside courts. He also discusses a ruling from Rabbi Elhanan Spector about whether a father must arrange for a bekhor to get a double share.",
+ "subjects": [
+  "Takanot on yerusha",
+  "Inheritance shares of husband and wife",
+  "Inheritance for unmarried daughters",
+  "Double share of the bekhor",
+  "Bet Din and monetary law",
+  "Avoiding non-Jewish courts",
+  "Rabbi Elhanan Spector",
+  "Masekhet Baba Batra"
+ ],
+ "questions": [
+  "What takanot were established regarding how a husband or wife inherits?",
+  "Under what conditions do unmarried daughters inherit alongside brothers?",
+  "Why does the text urge a Bet Din to get involved instead of sending people to court?",
+  "Is it the father's misva to make sure the bekhor gets a double share?"
+ ],
+ "quality": "good",
+ "terms": "torah children theyre thats theres away bechor brothers gets girls law first takanot youre daughter dont make third hes husband mother wife different father married places takana time boys doesnt double good involved last laws look need passed question second set cant column didnt getting give inheritance level paragraph rabbi saw sure thirds yakir yerusha around asked betin bottom brother correct equal even fathers figure goes line long mitzvah obligation power rabbis relatives saying section share sin tell unmarried whole able assets case countries court daughters din fez fine half instead kids money page passes problem recognize single small sorry therefore uproot without back beit belizeh bete childrens coming conversation end enough equally estate ever examples far find finish follow gave gdolim giving habanot harbe hundred inherit inheritors inherits israel kaet land listen looks love means minute monetary next number ones order part people perfect play questions quote quoting regular relative send shes sides still summary talking theyll times today towns whatever whats whose willing yet 3rd 50s 60s 80s accepted according across adat address alive allowed already alright amen answer answering anymore area arguing asfaradi ask asking august baruch barur bchelet beatzmo bechorah beddin beezat bekhor bekosh besides best bochor boom brings broke bshaveh bshlishi btzarih call care cases cause causing certain chalakins change citizen clarify class come concerned contradiction country course courts daashas dafkuf davka day deilo dela difference done dowry dugmaot easier easy effort elchanan eliyaz else emmechachme emmeshbeteh ena erase etzatet everybody everyone exactly except expanding family fantastic fight fix flooded forth generation goy goyim gray habal habonai hadorot haidif halacha hand happened hashem hechalakim hekerah heres hine hopefully however husbands important ishto issue italy jews job judges judgment kadmonu kama kav kayema kernel khanan known lawyers lazy lean learned lengthy leolam less letter liftar lines lishnadel lizeh looked looking loophole made mahana making mana marriage matter melavavatra middle miletaken missed month months morning morocco mutel nathan new nice niftar non opinion opinions parich paschut pasuk pay peoples percent persons pick picking piece place precedence proof proofs purpose put rabbana rainu raya read rearrange reason recognized regarding rely requirement rest seats sedukim sefaradim senior sent shabal shakayim shakir shav shaveh sheagil sheala shell shlishi show shul side simple somebody somewhat sons sources speak specter spector start takanah take taking talk talked tariq teshuvah tomorrow top topic totally town trying turn undoing uprooting use vague veachar veashlish vnoa voldemort wants wasnt wearing whichever whoever whos widow wild wills woman word write yarshu yechuy yisisu yoroshim yoshea youll youve zayin zera zulata",
+ "words": 2422,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

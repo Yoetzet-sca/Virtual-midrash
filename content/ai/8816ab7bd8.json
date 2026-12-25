@@ -1,0 +1,88 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2374799408",
+ "title": "Inheritance 33",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Responsibility for the Behor's Double Portion",
+   "about": "father versus brothers, Behor share, civil law"
+  },
+  {
+   "at": 101,
+   "title": "The Meaning of Yakir and the Father's Credibility",
+   "about": "pasuk, Yakir, believing the father, lifetime gifts"
+  },
+  {
+   "at": 434,
+   "title": "Preventing Children from Committing Gezel",
+   "about": "issur gezel, obligation to stop sin, brother's money"
+  },
+  {
+   "at": 541,
+   "title": "Resolving Estate Division via Lifetime Gifts",
+   "about": "lifetime gifts, equal division, preventing theft"
+  },
+  {
+   "at": 767,
+   "title": "A Shaliah When the Sender Passes Away",
+   "about": "holakh maneh liploni, missing recipient, death of sender"
+  },
+  {
+   "at": 828,
+   "title": "Misva Lekayem Dibre HaMet and Dividing Funds",
+   "about": "yoreshim, misva lekayem dibre hamet, yahaloku"
+  }
+ ],
+ "unsupported": [
+  "bear",
+  "ensure",
+  "receives",
+  "particularly",
+  "secular",
+  "mandate",
+  "derivation",
+  "duty",
+  "committing",
+  "withholding",
+  "passage",
+  "messenger",
+  "sender",
+  "subsequently",
+  "credibility",
+  "gezel",
+  "resolving",
+  "division",
+  "lifetime",
+  "hamet",
+  "funds"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer analyzes whether a father or his sons bear the responsibility to ensure the Behor receives a double portion of an inheritance, particularly when secular law does not mandate it. He explores the derivation from the word Yakir and examines a father's duty to prevent his children from committing theft by withholding the portion. Rabbi Soffer then introduces a passage concerning a messenger sent to deliver money when the sender subsequently passes away.",
+ "subjects": [
+  "Inheritance of the Behor",
+  "Double portion for the firstborn",
+  "Derivation of Yakir in the Torah",
+  "Preventing sons from issur gezel",
+  "Distributing gifts during one's lifetime",
+  "Civil law versus Torah inheritance",
+  "Sending money via a shaliah",
+  "Misva lekayem dibre hamet"
+ ],
+ "questions": [
+  "Is it the father's obligation or the brothers' obligation to ensure the Behor receives a double portion?",
+  "What does the Torah term Yakir teach regarding the father's credibility concerning his Behor?",
+  "Does a father have an obligation to prevent his sons from taking the Behor's share under civil law?",
+  "Can a father bypass Behor inheritance issues by gifting his property while alive?",
+  "What must a messenger do with funds if the sender dies before the intended recipient is found?"
+ ],
+ "quality": "good",
+ "terms": "give thats dont double hes guy father money bechor tell question find saying theyre whats cant gets kids make mitzvah sure back law theres believe fathers isaac kid boys doesnt responsibility follow need torah youre bchor person course didnt guys obligation write yaqir ask away bichor correct dead doubled first fulfill look opinion steal address bad bechors bottom brother brothers chachamim check couldnt happens inheritors land listen looking pasuk point pre problem recognize should wants whatever whos wishes written administrator answer anymore argument asking assuming belongs care children concept equal even everybody exactly fact finished getting gift hundred ill job knows matter moved obligated opinions rabbi second sent shaleh share sin stealing stop take telling tells whoa words wouldnt adult advance allowed always apparently assume avenue based bchohr becomes ben better called case clear concerned continue contract deal deliver depending determinize dies difference different dollars door favor fight friend gave given giving gmaran good halakha half hard hear heres house incorrect jersey lives means new oclock otherwise page passed pennsylvania preempt reason regular rest rule scenario section somebody someone sometimes son sorry split talking theft therefore thinks third time told tomorrow true went wife wills word yahaloku yerusha yesterday yosheim yoshim 4th ability able absolute according administers adonai age ahava aint akir alive already amen amet another anyway anyways appointed around asked asks assets assumption august azid backing balak baruch bchah bechoa bed beginning believed belong betim bichol bichors book boy bringing brought call certainty change child chor column commitment corrected court dalet day days death definition depends develop din discussing divide divrei either else end enough entitled equally estate everybodys everywhere exist explained extent extra false far fear fine finish fix forth found free freedom full gezo gifted gifting girl gives gmara god goes great greek guidance halacha hand handing happen happening heard heart holach hold however huh husband idea influence inform inside inspired instead instructions intro introduction isur kashlu keep knock knocked later latet laws leasing left leploni leulam lie line lkayim long lord loss love mahlokit man manay master meet mekayem middle minatura mind mishpatah mitzah month morning mother multiple nafkamina needed never next nobody none nothing nowadays number obvious ocean old omim omrim oops organized outsider part passes pay pijona pishnah pishnaim place portion possession prevent prize problematic product proof proofs prove public pushes questions rabbis read ready realizes recipients regarding remember repeat response sending separate shalikhu shiur side sides sign similar simple sinning sinua sit solely soli sons soon start state still strong stronger supposed talk teeth themselves thought times today tomim topic torahs town transferred trustees try trying underage understand unfounded unless usually valid vichor wanted warning weak welcome whole wives works world worried yacir yaten yet yosem yuck yucky",
+ "words": 3324,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

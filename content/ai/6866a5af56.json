@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:ffb830a8-9dcc-4d56-9f64-541209bbdcd2",
+ "title": "Unpacking Midrash Perashat Terumah Episode 5- Vision and Hope",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Atse Shittim for the Mishkan",
+   "about": "Acacia wood beams commanded in Parashat Teruma"
+  },
+  {
+   "at": 45,
+   "title": "Yaakov Abinu Plants the Trees",
+   "about": "Midrash on where the beams came from in the desert"
+  },
+  {
+   "at": 95,
+   "title": "First Lesson: Vision and Leadership",
+   "about": "Being proactive, looking ahead, and preparing for the future"
+  },
+  {
+   "at": 201,
+   "title": "Second Lesson: Miriam and the Drums",
+   "about": "Miriam bringing instruments out of Egypt with hope for redemption"
+  },
+  {
+   "at": 250,
+   "title": "The Power of Hope for Jewish Survival",
+   "about": "Holding on to hope and believing in Bore Olam's salvation"
+  }
+ ],
+ "unsupported": [
+  "obtained",
+  "atse",
+  "highlighting",
+  "long",
+  "term",
+  "foresight",
+  "musical",
+  "beshalah",
+  "emphasizes",
+  "power"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Teruma addressing where the Jewish people obtained acacia wood (Atse Shittim) to build the Mishkan in the desert. He explains that Yaakov Abinu planted these trees in Egypt, highlighting the importance of long-term vision and proactive leadership. Comparing this foresight to Miriam bringing musical instruments out of Egypt in Parashat Beshalah, Rabbi Tobias emphasizes that hope in Hashem's redemption is the key to Jewish survival.",
+ "subjects": [
+  "Parashat Teruma",
+  "Atse Shittim (acacia wood)",
+  "Construction of the Mishkan",
+  "Yaakov Abinu planting trees",
+  "Vision and proactive leadership",
+  "Parashat Beshalah",
+  "Miriam's musical instruments",
+  "Hope and faith in redemption"
+ ],
+ "questions": [
+  "Where did the Jewish people obtain the wood needed for the Mishkan in the desert?",
+  "Why did Yaakov Abinu plant trees upon going down to Egypt?",
+  "What leadership lessons are learned from Yaakov Abinu's preparation for the Mishkan?",
+  "How does Miriam bringing instruments out of Egypt demonstrate hope?",
+  "Why is hope considered essential for the survival of the Jewish people?"
+ ],
+ "quality": "good",
+ "terms": "hope people always egypt jewish living yaakov avinu midrash future knew mishkan trees ahead build instruments leader wood day great hashem hes leaving matter moment must never plant salvation take whats cant coming difficult drums forward getting give happening importance make massive middle miriam move number olam parashat pasuk period planted poles posts preparing redemption saw speaks team telling tells thank thats timbrels weeks 29th acacia actions ago aliyat almost anonymous anticipation ask asked asking asks back beginning believe bode borei bringing brought bshalach building came celebrate challenge class come command conquer continue conversation dancing desert deserts despair dies doesnt dont eretz everyone exist familiar find five focus food footing fruition good greatness guys hands hold honor important impossible ingredient kiryat kishima leading limitzvot listening longer looking lose meparashim mephashim might moments month moshe need next obvious parashan part person place podcast prime proactive question reactive read ready rise road rvii sack sanctuary seven shabbat shirt shittim should singing six slavery sorry sponsored standing steps still sure survival task tell theres thought time tirumah tiske today took towards travel understood unpacking vision visionary wasnt watching wearing whos wonderful words world writes yamsukh yet yisrael youre",
+ "words": 853,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2359643804",
+ "title": "Preparing For Shabbat - Mindset",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Conduct on Erev Shabbat",
+   "about": "proper conduct and eating on Friday afternoon"
+  },
+  {
+   "at": 46,
+   "title": "The Rambam on Kabod Shabbat",
+   "about": "washing with hot water and wrapping in sissit"
+  },
+  {
+   "at": 159,
+   "title": "Welcoming Shabbat with Kobed Rosh",
+   "about": "entering Shabbat seriously rather than lightheaded"
+  },
+  {
+   "at": 213,
+   "title": "Parallels to Preparation for Tefillah",
+   "about": "Rabbi Soloveitchik and Masekhet Berakhot on kobed rosh"
+  },
+  {
+   "at": 364,
+   "title": "Drinking and Kavana Before Shabbat",
+   "about": "Hilkhot Tefilla on drunk prayer and Friday meals"
+  }
+ ],
+ "unsupported": [
+  "contrasting",
+  "drawn",
+  "dressing",
+  "drinking",
+  "ruin",
+  "welcoming"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses proper conduct and mindset on Erev Shabbat, contrasting lightheadedness with the serious preparation described by the Rambam. He explores parallels drawn by Rabbi Joseph B. Soloveitchik (the Rav) between preparing for Shabbat and preparing for tefillah, including washing, dressing, and having kavana. He also addresses how meals and drinking on Friday afternoon should not ruin a person's focus when welcoming Shabbat.",
+ "subjects": [
+  "the Rambam",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Kabod Shabbat",
+  "Hilkhot Shabbat",
+  "Hilkhot Tefilla",
+  "Masekhet Shabbat",
+  "Masekhet Berakhot",
+  "Kobed rosh and kavana",
+  "Eating mazze on Erev Shabbat"
+ ],
+ "questions": [
+  "What does the Rambam write about preparing for Shabbat?",
+  "How is preparation for Shabbat compared to preparation for tefillah?",
+  "Can a person eat and drink mazze on Friday afternoon before Shabbat begins?",
+  "Why does the Rambam mention kobed rosh when discussing Erev Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "shabbat harambam tefillah preparation writes mindset rosh appropriate entering even furthermore gemara head kobed need proper words youre course erev hilchot intensity kavana sissit supposed eating eve face first foremost hands intention intoxicated lightheaded means mishnah morning order permitted pray rather referring terminology thats time used washing wrong yourself abomination akin anticipation attention cant certainly clear cloak clothing comes continues described describes describing drawing fashion focused following friday give good halakha haram heavy kabbalat kabod king language mind mipene opposed peneha perek perekei person prayer refer shekhinah tells themselves wearing weve whos yitpalel abamori accepting afternoon ago alef although amen amudalek anyone arambam associate awesomeness balash bam barely baruch based bears becoming beginning beit ben beyond body bombs breakfast bride btok calling careful certain cholei circumstances class cleared clearly conclude conduct context cover covering cup dalit davkafe day decided deeper deriving description descriptions determined detoxed didnt direction directly dish diving door early easy eat effectuated ela ena enjoying entirely excitedness explaining explicitly failed family feet fepila fifth finished focusing foggy forth front gather glass goes hakadosh hakki halacha halachat halachic hanging hashabbat helek hell honor hot ill impossible individual intense intentionality intentions involved kaden kala kibod kiddush kobet kofiotet kol lamed laws leading least legs lezeikhir life lifted lifts lihitpalel lines linked literally loud maaza made make mandate manner masech masechet massech may mazze meal meet melech mention might mitfaleel mitoch mornings moving must myself needs nonetheless nothing often omdin onset onward orim others ourselves parallels paraphrasing partying pasuk pay people perachot peric perspective place points preparing present pretty quantified rabbi rabbinic realized referred refuah reminiscent repeat ring scholars seed seems sefer sense seriousness set sets shea sheah sheen sheena shelema shikor should shower simple sit situations small soloveitchik speedy spend stand standing state statement stating stuck students stumble sunday table taking talk talked telling tfilato thinking times toiba true truth turn understanding uses using veeliyahu veyoshev vim wash water weeks whole wise without word wouldnt wrap wrapping wrote yishaiya yisrael yodzayin",
+ "words": 1213,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

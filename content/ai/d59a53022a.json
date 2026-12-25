@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:36662f8f-f660-47a2-8140-82f303895687",
+ "title": "Unpacking Midrash Perashat Terumah Episode 2 - For Better or For Worse",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Donations for the Mishkan",
+   "about": "Parashat Teruma and the request for gold"
+  },
+  {
+   "at": 46,
+   "title": "The Midrash on Gold and the Golden Calf",
+   "about": "questioning the use of gold after the Egel Hazahav"
+  },
+  {
+   "at": 139,
+   "title": "Gold as an Agent of Forgiveness",
+   "about": "Hashem granting forgiveness through Mishkan donations"
+  },
+  {
+   "at": 191,
+   "title": "Choosing Between Positive and Destructive Paths",
+   "about": "money, words, devices, and Teshubah"
+  }
+ ],
+ "unsupported": [
+  "serve",
+  "deeds",
+  "choosing",
+  "destructive",
+  "paths"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Parashat Teruma asking why gold was requested for the Mishkan when it had been used in the sin of the golden calf. He explains that Hashem specifically wanted gold in the Mishkan to serve as an agent of forgiveness for that sin. Rabbi Tobias discusses how items in life, including money, words, and devices, can be used for destruction or for positive deeds and Teshubah.",
+ "subjects": [
+  "Parashat Teruma",
+  "Midrash",
+  "Mishkan",
+  "Donations of gold, silver, and bronze",
+  "Egel Hazahav",
+  "Forgiveness for the golden calf",
+  "Teshubah",
+  "Using money, words, and devices for good"
+ ],
+ "questions": [
+  "Why does the Midrash ask why gold was chosen for the Mishkan?",
+  "How does the donation of gold help atone for the sin of the golden calf?",
+  "What lesson does the use of gold in the Mishkan teach about the choices people make in life?"
+ ],
+ "quality": "good",
+ "terms": "gold used mishkan sin use golden people question jewish life should take calf create day lesson make midrash put agent donations first forgiveness god icon kev money olam pasuk torah amazing amongst answer argument asks beautiful bore building choice come course damage egel either flip great hazahav head hope lamazahav might parashah parashat promote read specifically terrible weeks words worshipped 26th access against ahead almost although amar anonymously arama asking awful baruch begins boaz borei bronze build button case charity chronological class collect coming commandment commentaries continue conversation corruption damaging days debate degrade depths destroy destruction details devices discusses discussing donated donation eger egil encourage every everyone example fact followed give given glance hakadosh hand hands happen happened hashem hatiruma hazav hold honor idols image inasmuch institutions item jewelry learn listened matter media mentioned mitzvot myself negative nonetheless number odd often order podcast positive poskim press project reach reality reports requested sanctuary second secret seems shabbat shikatub silver single sinned social spread story support teaching tear terms teshubah thank thats therefore third time tirumah today took tool unambiguous understanding unequivocally unhoshet unpacking using vizot vkesef wants ways weapon whether wonder wonderful worship worshiped yesterday yet zahav",
+ "words": 898,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

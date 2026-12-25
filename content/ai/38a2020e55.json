@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2357117807",
+ "title": "Meals on Fridays",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Two families in Jerusalem",
+   "about": "Gemara Gittin, meals before Shabbat"
+  },
+  {
+   "at": 163,
+   "title": "Appetite versus eating until nightfall",
+   "about": "Pesahim, Rabbi Yose, Rashi"
+  },
+  {
+   "at": 274,
+   "title": "Reconciling the sources",
+   "about": "the Ramban, Rabbeinu Hananel, honor of Shabbat"
+  },
+  {
+   "at": 344,
+   "title": "The threefold approach of the Rambam",
+   "about": "the Rambam, Hilkhot Shabbat, Shulhan Arukh"
+  },
+  {
+   "at": 498,
+   "title": "Maggid Mishneh on festive meals",
+   "about": "Maggid Mishneh, seudah umishteh, mazzeh"
+  },
+  {
+   "at": 669,
+   "title": "Friday afternoon eating and appetite",
+   "about": "tenth hour, soup, entering Shabbat hungry"
+  }
+ ],
+ "unsupported": [
+  "versus",
+  "ordinary",
+  "gatherings",
+  "reconciling"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the Halakha of eating meals on Friday before Shabbat. He discusses sources from the Gemara, focusing on explanations from Rashi, the Ramban, and the Rambam regarding established feasts versus ordinary eating. He also considers community mazzeh gatherings and entering Shabbat with an appetite.",
+ "subjects": [
+  "Gemara Gittin",
+  "Gemara Pesahim",
+  "Rashi",
+  "the Ramban",
+  "Rabbeinu Hananel",
+  "the Rambam",
+  "Shulhan Arukh",
+  "Maggid Mishneh",
+  "Kevod Shabbat",
+  "Mazzeh"
+ ],
+ "questions": [
+  "Is a person allowed to eat a regular meal on Friday?",
+  "Why did the Gemara condemn the family that established meals before Shabbat?",
+  "How does the Rambam explain what kind of meal is forbidden on Friday?",
+  "Does eating mazzeh on Friday afternoon conflict with the honor of Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "meal thats shabbat friday youre gemara day statement eating dont even first established meals milah eat lavish problem should three appetite every mazes seuda seudah time weekday afternoon approach berit drinking fact family forbidden harambam instead mazah quarters rabbis regards still aruch bam brit establishing halacha haram might mishnah night properly rabbeinu rabbi saying second shohan single supposed talking theres umishteh whole words wrong ago allowed approaches certainly class conscious contrast different following forth getting hananel honor hour inappropriate jaime kovea last make masechet mazze mishteh morning number prohibition quarter question rashi resh siman sit snack soup suggested third throughout unless whats without writes yoseh young yourself allenhurst almost another anyway appropriately beit believe boy busy cant clear continue conversation crowd defying desire didnt difference drink either end enough enter erev families feast gabby goes hang hashabbat hes home hours interestingly interpretation issue kiddush latter law lost made magid masech matter men mishnet moment needs nervous ochel others pause people permitted pesachim point prepare preparing provided rait ramban regard remaining ronnie ruin sent sets shteshach shulchan sorts special standing studying suggests take talked tell tenth throwing tight today torah tradition uprooted veholech within word working accepted according actions address adult against age alok already alternatively although among amount anyways approached appropriate araf argument asaditet ashkenazim ask asked assure attending authority away barely baruch based beforehand begin begins believed belot better blatant bowl bread breakfasts brief cannot careful certain chachmeh cite cites closer clubs comes commentaries commentators community constant context contradicting contradiction copies count counter course cut dafna dalet days deal define defined defining definition deriving dictates difficult difficulty dirashah dishes dishonor distinguish doesnt done early easily easy elaborate engagement enjoying entering entire entirety eru evening events ever extravagant fancy festive flappish focus focusing follow forbidding friends front full fully fundamentally girls gitin gittin good grounds guess haimi hakadosh halachat halakha half hamotzi hamutveh hananil happens haramdab haruch hashem high hilchot honoring ill imagine imagined immediately important indeed instructions interpret interpretations itd itll jersey jerusalem joke kabod kibbehs kibbut kid kishuhu kiviut kivod kunst lahm lahmajin lam lamed learn leaves leecho letter lifestyle lighter lightly lines lingering long loosely maaz maintaining major mazahs mazat mazem medieval mekabod memchev memorable memtet memteth mentioned mentioning mentions mepharshim metchet middle midina mipenei mipine mishneh mishte mishter mitzvah myself nachamajins nature new nightfall ninth nonetheless notable nothing objective occasion often oftentimes old opinion opinions opposed oseh overdo part party past perek perik period personal personally pesach pitch place playing political posik potentially practical prepared prevent prohibited proper purpose purposes questions rabbinic rabbinically rashba rasheed rationalizing rbi read reason references relevant report resemble respect restaurants result returning rishonim sabayah saif sauda school seem sefarad sensitive set setting several shalah sheikhanes sheteshach shouldnt sin since sitting small smaller snacking socializing sorry spanish speaking specifically speech spent spirit spoke standard stop story summarize summer taava tanaim tanashi tells ten tendency tennis terms tested thankfully themselves theyll theyre thinking though threefold thursday told translated translation trouble truth trying type umotar understand understandable understanding understood unfair upon velishtot verbatim wait walk wasnt wealthy week werent whatever wheres wine winter wonder wont worked wow wrongdoing years yeshiva yet yiddish yosef yosei youd youve zone המנחה ולמעלה עדה שימנע",
+ "words": 2555,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:489a7097-5e7b-451a-99a6-c164538c56a2",
+ "title": "Unpacking Midrash Perashat Terumah Episode 4 - At the Center of My Life",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Curtains of the Mishkan",
+   "about": "curtain dimensions in Perek Kaf Vav"
+  },
+  {
+   "at": 94,
+   "title": "The Number 28 and Sefer Kohelet",
+   "about": "Midrash comparing 28 amot to Shelomo HaMelech"
+  },
+  {
+   "at": 188,
+   "title": "Centering Life in the Knis",
+   "about": "bringing births, weddings, and sadness to the Knis"
+  },
+  {
+   "at": 297,
+   "title": "Torah Structure for Mourning and Joy",
+   "about": "periods of mourning and Torah direction"
+  }
+ ],
+ "unsupported": [
+  "commanded",
+  "shares",
+  "written",
+  "prayer",
+  "belong"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the curtains of the Mishkan in Parashat Teruma and asks why Hashem commanded that their length be 28 amot. He shares the Midrash connecting this number to the 28 times written by Shelomo HaMelech in Sefer Kohelet. He explains that all times of joy, prayer, and mourning find their direction in the Torah and belong at the center of life in the Knis.",
+ "subjects": [
+  "Parashat Teruma",
+  "Curtains of the Mishkan",
+  "28 amot",
+  "Sefer Kohelet",
+  "Shelomo HaMelech",
+  "The Knis as the center of life",
+  "Torah guidance for mourning",
+  "Berit Mila in the Knis"
+ ],
+ "questions": [
+  "Why were the curtains of the Mishkan commanded to be 28 amot long?",
+  "How does the Midrash connect the curtains of the Mishkan to Sefer Kohelet?",
+  "What does Shelomo HaMelech teach about the different times people experience?",
+  "Why does the Torah give structure and direction for mourning and celebration around the Knis?"
+ ],
+ "quality": "good",
+ "terms": "should time times different emotions midrash feet curtains feel mourn occasions torah around centered life celebrate come hamelech knis tells theres amot away beautiful cubits day days gives happy kohelet loved make mishkan olam sanctuary thats amazing born build building connecting curtain dont essentially fashion gift hope inasmuch lament lives long meaningful moshe passes perek person pieces put question sad sefer shalom somebody teach verses writes 28th ability adar adequate ahead allows answers apparent appreciate approximately asking asks associated associating avav bar baruch births blues bodei bore borei brit came center certain child children chodesh close comes connection continue continuing conversation cry cubit cycle dance desert designs details didnt die dimension dimensions direction easier eight either engaged everyone experience express famous father find first following foot forget forward four gimel govern governed goy great guidance hakadosh half hashem heal huge iconic identified ill jewish kanish kavav kill kinnis knock laugh laws lengths lesson loss made major married math meant milah minan month mourning move never nowadays numbers often ones opening opens opposed parallel parashat passed pedeh people pesukim plant pray purples questioning rabbeinu react read releases religion religiously remedy rikod rollercoaster rosh saying sebed second sefod seven shabbat shilomo short shul shulomo sickness somewhere song structure subits supposed symbolize take taken talk talks temporary thank theyre tirumah today told travel trying twelve understandably unpacking uproot whats wide width write year years",
+ "words": 1047,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:65ea49cd-3db0-4e79-87ca-46808e30892d",
+ "title": "Unpacking Midrash Perashat Terumah Episode 3 - Space For Me?",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Pasuk and the Question of Betokham",
+   "about": "Mishkan, mikdash, dwelling in the people"
+  },
+  {
+   "at": 46,
+   "title": "Moshe Rabbenu's Confusion in the Midrash",
+   "about": "Moshe Rabbenu, Midrash, glory of Hashem"
+  },
+  {
+   "at": 102,
+   "title": "Hashem's Answer to Moshe",
+   "about": "Shekhina, shrinking to fit, meeting in the Mishkan"
+  },
+  {
+   "at": 150,
+   "title": "Inviting Borei Olam into Life",
+   "about": "space in life, heart and soul, feeling hashuv"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "asked",
+  "promises",
+  "person",
+  "confusion"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias shares a Midrash on the pasuk about building the Mishkan in Parashat Teruma. He discusses how Moshe Rabbenu asked how Hashem could fit into a sanctuary when His glory fills the heavens and the earth. Rabbi Tobias explains that Hashem promises to enter any place where a person invites Him and builds a sanctuary in the heart.",
+ "subjects": [
+  "Parashat Teruma",
+  "Mishkan",
+  "Moshe Rabbenu",
+  "Shekhina",
+  "Borei Olam",
+  "Ve'asu Li Mikdash"
+ ],
+ "questions": [
+  "Why was Moshe Rabbenu confused when Hashem told him to build the Mishkan?",
+  "What does it mean that Hashem will dwell in the people rather than in the sanctuary?",
+  "How can a person bring Borei Olam into daily life?"
+ ],
+ "quality": "good",
+ "terms": "moshe build borei olam hashem sanctuary conversation mishkan bring dwell jewish life midrash people place care come course day dont enough famous glory make rabbeinu should baruch continue earth fills hakadosh happened hope inside lesson started world 27th ahead anonymous anonymously attention back building cant chashuv class confused construction create creates details different dirasha discussion doesnt donated end entire every everyone fact fashion fit grand great happens heart heavens highlights home honor iconic important impossible incredible invite involved isolated kiv listening live man meet mikdash moment myself panashat parashat pasuk pasukh paying podcast point read reads rest saying scale shabbat shekhinah shrink soul space spot submit tell telling text thank thats today tremendous true truma unpacking vasuvimikdash vote vshachanti vtocham wants weeks whole worry writes yachol yourself",
+ "words": 628,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:d2572311-9328-4a26-b7e7-0180659a4ecd",
+ "title": "Unpacking Midrash Perashat Tesaveh Episode 1 - God’s House",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Parashat Tessave and the Eternal Menora",
+   "about": "Parashat Tessave, olive oil, Kohanim, lighting the Menora"
+  },
+  {
+   "at": 106,
+   "title": "The Midrash on Fulfilling the Misva Today",
+   "about": "destruction of the Bet HaMikdash, eternal misva, question of the Midrash"
+  },
+  {
+   "at": 158,
+   "title": "Synagogues Replacing the Mikdash",
+   "about": "Bet Knesset, Batte Midrashot, Ner Tamid, presence of the Shechina"
+  },
+  {
+   "at": 261,
+   "title": "Reverence and Demeanor in the Knis",
+   "about": "dress, behavior, speech, holiness of the sanctuary"
+  },
+  {
+   "at": 320,
+   "title": "Entering the House of Bore Olam",
+   "about": "frequenting the synagogue, holding it in high regard, Tefilla, Torah"
+  }
+ ],
+ "unsupported": [
+  "commandment",
+  "keep",
+  "perpetually",
+  "despite",
+  "destruction",
+  "study",
+  "explained",
+  "taking",
+  "allowing",
+  "prayer",
+  "proper",
+  "speech",
+  "emphasized",
+  "entering",
+  "replacing",
+  "demeanor"
+ ],
+ "claims": [],
+ "summary": "This class explores a Midrash on Parashat Tessave regarding the commandment to keep the Menora lit perpetually despite the destruction of the Bet HaMikdash. Synagogues and houses of study are explained as taking the place of the Mishkan, allowing this service to continue through prayer and learning. Proper reverence in dress, speech, and conduct is emphasized when entering the house of Bore Olam.",
+ "subjects": [
+  "Parashat Tessave",
+  "Misva of lighting the Menora",
+  "Ner Tamid",
+  "Mishkan and Bet HaMikdash",
+  "Bet Knesset and Batte Midrashot",
+  "Presence of the Shechina",
+  "Reverence in the synagogue",
+  "Torah and Tefillot"
+ ],
+ "questions": [
+  "How can the misva of lighting the Menora perpetually be fulfilled without the Bet HaMikdash?",
+  "In what way do synagogues and houses of study stand in place of the Mishkan?",
+  "How does regular prayer and Torah study relate to the lighting of the Menora?",
+  "What conduct and mindset are required when entering a synagogue?"
+ ],
+ "quality": "good",
+ "terms": "mishkan mitzvah place dont building lighting mikdash borei done fact midrash perpetuity places should walking day light menorah new olam olams walk week candle cant certain cognizant continue house knis month parasha remember shouldnt shul today torah adar baruch become begin behave candles chukat comes details eternal every hakadosh hard hold home importantly kohanim ledorotam lit minora need ner oil opens parashat particularly schools service shuls simply single standing tamid thats tov yisrael act aharon anana anano another answers anymore asking asks ava back bateh beezrat besorot bet bnei bore boreolam bshimcha children chodesh clothing colors come conduct constant continues cost creation den destroyed dimensions discusses dress due established everyone extra fashion filled focus focused frequent frequenting fulfill fulfillment given great habanerit haka halakat hamid hashem highest holy hope hopefully humbling inspiration instead involved kelay ken knesset large last learn lesson level lidorot lidorotam lives living locations longer lost marbim meaning meet message midrashot mitash moment mundane must needs nerot obvious officially olive ourselves pieces pisha pray presence preserved primarily purest qohanim question reality recognize regard representation representative reverence room sanctuary saying second shavua shechina sheniknas significant sins soon still stop symbolic synagogue taken talk tefillah tefilot tell thought three time times titzaveh tovot use vavonateno vein vessels vim virgin whenever wore world worship yet youre",
+ "words": 938,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
