@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2464043922",
+ "title": "Shemirat Halashon 54",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Losing Torah and Zekhuyot Through Lashon Hara",
+   "about": "Lashon Hara damage, Sha'ar HaZekhirah, losing Torah, zekhuyot taken"
+  },
+  {
+   "at": 100,
+   "title": "Blocked Tefillot and Evil Spirits",
+   "about": "tefillot not accepted, calling out ailments, needing others to pray"
+  },
+  {
+   "at": 194,
+   "title": "Speech Affecting the Entire Body",
+   "about": "248 limbs, spiritual ailments, mouth defining a person, healing flesh"
+  },
+  {
+   "at": 378,
+   "title": "The Mold with a Blemish",
+   "about": "play-doh mold blemish, blemished Kedushah words, ruah tum'ah"
+  },
+  {
+   "at": 579,
+   "title": "The Pure Speech of Little Children",
+   "about": "hebel pihem shel tinokot, sustaining the world, pure mouths without het"
+  },
+  {
+   "at": 721,
+   "title": "The Poor Man and the Stone for the King",
+   "about": "poor man finding royal stone, king palace, value of Divre Torah"
+  },
+  {
+   "at": 872,
+   "title": "Blemished Adult Speech Versus Pure Child Speech",
+   "about": "heshek, hitmadut, darkening the Torah light, teshuvah for speech"
+  }
+ ],
+ "unsupported": [
+  "reads",
+  "severity",
+  "rather",
+  "adults",
+  "whose",
+  "adult",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer reads from Shemirat HaLashon regarding the severity of Lashon Hara and how speaking bad words damages a person's mouth and Torah. He explains how words of Kedushah and tefillot become blemished when speech is contaminated by evil spirits. He also discusses why the world is sustained by the pure breath of little children learning Torah rather than by adults whose mouths have blemishes.",
+ "subjects": [
+  "Shemirat HaLashon",
+  "the Hafetz Hayim",
+  "Damage of Lashon Hara to Torah",
+  "Tefillot swallowed by evil spirits",
+  "248 limbs affected by speech",
+  "The mold blemish in speech",
+  "Hebel pihem shel tinokot shel bet rabban",
+  "The poor man and the royal stone"
+ ],
+ "questions": [
+  "Why does the sin of Lashon Hara affect the entire body unlike other sins?",
+  "How does speaking Lashon Hara blemish later words of Kedushah and tefillot?",
+  "Why does the world exist on the Torah speech of little children rather than adults?",
+  "What example of a poor man finding a stone is given to explain the value of Divre Torah?"
+ ],
+ "quality": "good",
+ "terms": "torah bah mouth youre come words thats body comes mold part speaking theyre whole blemish blemished good happens king person power sin speak spirits stone talking world blah disgusting doesnt effect end every evil first guy high idea make page thank theres whatever word affect allah appearance away bad barnash better bottom call cant day different dont earth even found give haval holy kids learned learning level makes mila musar opposite pray proper pure saw saying shabbat shape someone speech spirit sure tumah whats youll youve ability abona ailment air amar baruch careful church clue contaminated corresponds doh else eno entire ever everyone fine flesh gets goes goodness happening hashanah hes ill inviting kadosh kedoshah kedushah kid lashon learn limbs lord lose means morning need next onto people perik place play problem quran response ruach saba sins small star started teshuvah therefore time told using value wherever worth worthy yourself zayn 15th abam able accepted add adhari ahdaa ailments akab akdemai akharkah allow always amazing amilikh amount ani aniyah announce answer anyway apik arbim ash ashura babbles back badad baroq beautiful became becomes begin beginning beinyan believe benih bet bezewsh bible big bisha blemishes bohet book bow cause causing certain chabetz chaim chamber changed chet child children chit clinging coach com commandments concept constant continue continuing conversation corrupt couple course covenant created crown cult damage darken darkening dashura days definition depth destroyed devar diamond divari diveret divre doma domeh dress education effects encompassed enter esab esav example exists falqq fire floor footnote foremost forth four friend friends future gambe god grabs great greater hafez hakod halashon hamidrash hammur hamuizah handiwork handle haqtusha hara harai hard hash hava havonat hayah heal heard heaven hebel heevo heshek heshivo hevel hevopiv hidmat himself hitamadatam holding huya ilin important improperly impure individual inside inun inverse invited itself job judged kadapik kadisha kedusha khadibum khatai kiddushah killed knocked knowledge known knows koach kohen lamed lashonara latad leave life light locked lodi lofty look losing madal maidin meet mehmet memunim metached metsah midabir midrash min mishalem mishar mitkayem money msaaba msaabin musash naasas natnina near neshama never nevertheless new news nobody non nothing old open others palace particular pashut pegamit perfect period permission personal persons peshud phem pif placing ple pogam poor potential practical preparation pull purify purveh push put pyeh rabbi rabbisophra rabboteinu rebuke recorded reduce remember repeating requiring rest royal ruche ruh ruha sar section seen sense shamayim shammai shara share shariqa sharmayim shbetrapan sheen sheikh sheyish shibirat shona shonara shoram shot shotinokot shumutsi shuvah sibu sick sigara simple sinned solis somebody source specific spiritual stand stands start still strict stuck students stuff sudden super sustaining swallowed take teacher teaching tefillah tefillot tell tere terrible tet theyll though thought tibet tino tinufa today tola tongue top totally true tuma turn underlined understand upstairs valcha veaf veashu velazachy verse voice vyidhazil wants wasnt watch water weakened wealthy went weve whatsoever wife win wondrous wont works yaakov yatzarol year yesterday zeb zechira zechuyot zekhala zeyah zichut בעצמותה היא ונוראה כדושה מאוד",
+ "words": 2117,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
