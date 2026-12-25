@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:0dde400e-3928-451e-8d0d-cfbfe034b092",
+ "title": "Unpacking Midrash Perashat Tesaveh/Zakhor Episode 6 - Unconditionally",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction to Parashat Zakhor",
+   "about": "Remembering Amalek and the commandment on Shabbat Zakhor"
+  },
+  {
+   "at": 47,
+   "title": "Midrash on Whispering in the Back",
+   "about": "Interpreting the weak people who whispered against Hakadosh Baruch Hu"
+  },
+  {
+   "at": 99,
+   "title": "Three Conditional Demands of God",
+   "about": "Dispute between Rabbi Yehuda, Rabbi Nehemiah, and the Hakhamim"
+  },
+  {
+   "at": 205,
+   "title": "The Ramban on Conditional Worship",
+   "about": "Serving Bore Olam conditionally and vulnerability to the Yeser Hara"
+  },
+  {
+   "at": 256,
+   "title": "Doubts Created by Amalek",
+   "about": "Maintaining faith in God and remembering identity"
+  }
+ ],
+ "unsupported": [
+  "individuals",
+  "rear",
+  "service",
+  "bore",
+  "kingship",
+  "benevolence",
+  "knowledge",
+  "demands"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Zakhor explaining why individuals at the rear were vulnerable to attack by Amalek after leaving Misrayim. He discusses views from Rabbi Yehuda, Rabbi Nehemiah, and the Hakhamim regarding conditional service of Bore Olam, connecting them to teachings of the Ramban on Sefer Debarim. Rabbi Tobias explains that doubting God's kingship, benevolence, or knowledge leaves one vulnerable to the Yeser Hara.",
+ "subjects": [
+  "Parashat Zakhor",
+  "Parashat Tessave",
+  "Amalek",
+  "the Ramban",
+  "Sefer Debarim",
+  "Yeser Hara",
+  "Rabbi Yehuda and Rabbi Nehemiah",
+  "Conditional worship of Bore Olam"
+ ],
+ "questions": [
+  "How does the Midrash explain who was weak and attacked from the back by Amalek?",
+  "What three conditions for serving God are recorded by Rabbi Yehuda, Rabbi Nehemiah, and the Hakhamim?",
+  "What does the Ramban teach in Sefer Debarim regarding conditional service of God?",
+  "How does doubt make one vulnerable to the Yeser Hara?"
+ ],
+ "quality": "good",
+ "terms": "god amalek dont doubt believe borei forget midrash olam parashat worship people vulnerable able back country create hakadosh lacking read rebel remember situation tetzaveh theres yesterday adar against attack baruch become concept conclude creator day hearts hope making means open pasuk philosophy point rabbi ramban ribon rules shabbat therefore trying weak world zachor ability abiz achare acharecha addition ahead aleinu almost amar amount amru anechashalim another attacked attacks away baruchu belief benevolent biblical cannot chas chumash commandment conditional connect conquer conquered continues conversation creating deception describing destroyed devarim discussed discusses disparaging doesnt earlier egypt enter entire everyone exactly faith famous fantastic fear fledged food full gives gods habure hamalachashim happen happened happens haqq hara himself identities imlad incident invested jewish kederach king knowing kol kolam lachashim lachashu learning leave leaves left levels lose maasav machloket makes marks midbar missing mitzrayim multiple myself naavdenu nechemiah neches necheshalim nimrodbo nothing offer planned plenty pointing powerful putting rabbis redeemed referred regards remarks rule sefer sense seventh shalim shalom shehu soon spending stand started suspicious sustains take thank themselves thought thoughts three throughout time tired today tremendous ultimate universe unpacking upon vshalom vulnerability wanted weary week weekend whispering wholehearted wonderful working writes yetzir yetzirah yudah zahor zayin",
+ "words": 843,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

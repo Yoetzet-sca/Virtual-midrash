@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:417f57e8-4cf2-4222-88b9-c5d7e61d5f97",
+ "title": "Ḥullin 62 - White Bellied Snunit",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Signs of Kosher Birds",
+   "about": "four signs, nesher, peres, ozniya, and the role of the dove as a korban"
+  },
+  {
+   "at": 226,
+   "title": "The Orev, Zarzir, and Sinunit",
+   "about": "Rav Nahman, birds with two signs, and customs in Kephar Temarta and the Galilee"
+  },
+  {
+   "at": 449,
+   "title": "Amemar and the White-Bellied Sinunit",
+   "about": "birds with one sign, clawing, and belly color of the sinunit"
+  },
+  {
+   "at": 846,
+   "title": "Torin, Bene Yona, and Susayne Doves",
+   "about": "tasil, doves of rehava, Susayne birds, and unmodified names compared to ezob"
+  },
+  {
+   "at": 1265,
+   "title": "Eight Birds in Doubt",
+   "about": "sarda, barda, marda, and peeling the gizzard with a knife"
+  },
+  {
+   "at": 1424,
+   "title": "Swamp Birds and Other Species",
+   "about": "tannegola de'agma, shavor anderafta, piruz anderafta, and wine drinker birds"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "fowl"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explores the signs that distinguish kosher birds from non-kosher birds, focusing on discussions concerning the orev, the zarzir, and different types of the sinunit bird. He examines which birds are fit to be brought as a korban, including torin, bene yona, and doves from Susayne. He also reviews rulings and mnemonics for birds of doubtful status, swamp fowl, and other species named in the Gemara.",
+ "subjects": [
+  "Simanim of kosher birds",
+  "Nesher, peres, and ozniya",
+  "Sinunit levana (white sinunit)",
+  "Rabbi Eliezer and Hakhamim",
+  "Torin and bene yona",
+  "Susayne doves and ezob",
+  "Eight doubtful birds",
+  "Tannegola de'agma (swamp rooster)"
+ ],
+ "questions": [
+  "Why does the Torah mention a dove if its signs already show that it is kosher?",
+  "What is the halakha regarding a sinunit that has a white belly compared to one with a yellow belly?",
+  "Why can Susayne doves be brought as a korban even though they have an added name?",
+  "How does the Gemara explain the doubt concerning the eight birds and peeling the gizzard?",
+  "What mnemonic helps remember whether a swamp rooster or a swamp hen is permitted?"
+ ],
+ "quality": "good",
+ "terms": "kosher bird thats signs white birds sign torah permitted prohibited therefore called use eliezer yonah amar machloket orev rav hyssop list theyre allowed even modifier remember should sinunit bring dove however identify long nachman name peeled peres tasil tor yehuda zero bellied brought cannot doesnt dont doves drinks ezov forbidden four mentioned people rather regarding torin version water answer ask belly ben chachamim claw eat fact include knows might neshed ozniya plain since true velo zarzir according against agrees amemar anderafta assume back certainly challenge come comes definitely eight familiar given gizzard halakha kashrut mardu mishnah nebi nesher non ozniyah piruz place rabbi species susayneh swamp tell three type used wine yellow youre abaye able although another black bnai crow deagma desert didnt everyone evil ezob found gola good grasshoppers hand hen itself korban learned levana mention names others pada parva pedes peel purification rabbanan rehava roman rooster second statement sure tanne teaches word young aduma agree already amad amen ammonite among answered arguing around asar asir barda based bizerah bowing bunya cant certain coming disqualified disqualify doubt drips eating either else every father fine first fit follows furthermore future goes guy havyuda heard help hes items keresa knife known kupeshaneh lavaseh learn leminehu line literally machoket makes marda masechet meant meki mesorah mouth mozutra need nevertheless open opinion order ozniah pasuk pelige permit plaza pourer practice problem put question rab rava sacrifice sacrifices sages sarda saw sees senuna senunit shareh sharia sharu shavor shel shem shemuel shouldnt similar simple someone spit spits standard still subject sun susayin susayne talking taught teach telling time told types understand wait words worry wrong yona abeliezer abiy adama added adds adjective afterwards ali almost ama amal amarav amemars amgusha animal apply area areas arent aris asira asur avina avuna bar barn bat bechivara bediroka behud behuda beliezer bene benhen bet better bieliezer bother bottom bow braita bsimane cabbages careful case category ceremony chad change check claws colleagues common confusing container crop dafisi dasifi debateh desharu deukamti dibrer different discussing distinguish drinker duck elad eliezers enough everybody except exclude existence explain extrapolate female fits flew flogged food galilee gemara gets give gives giving gods greater greece griffon haba hamesorah hamikdash hane haneh heres hilkhetah hold house iberaita identifications identified ignorance implies impure instead israel jews judea judged karu kasherut kephar kerabbanan kerebi keshirim kilomar kinds kings knowledgeable kohari kol koten kotu kule kupishane lapukeh large law laws least lebi lechaba legabeh leh lehavi lehu leper letnehu levi liminua listed lists looked maika make male man manech marida marja marrying matan matnehachi meaning means meetibe mesaret midbari middle mineh mishra mishum misora misoran mizbeach mnemonic moazutra modification modified modifiers monaseh moremore moshe named necessarily negaim neshet never new next noticed older opposite ordev originally otherwise ozniyya paraadumah paradigm parvaa pedist peris persecuted persian peruz pick piduz pigeon pilcheta places plus possible power prey prohibits qualified qualify rabbis reads reason reb reclining recognize referring regular rid rishia romi rule rules ruling sabir saini sav scratching sefe sefecha sefeq sense separately serve ses sesu settled share sheyesh shimia shimona shrubs siman simanim sip sips sitama soft soften softened son sorcerer sounds space specifically starling status stibium swallow swarming tahar tahor tahrad talks tavalached temarta theres theyll thinks though thought tin tol torim totally town transgression trying unfamiliar unknown unmodified upon using various vatrayhu veainu veeno verabbanan versions vesimanech vezem vilcheta violating vrabbanan vsi vsimanech vulture wanted whats whereas whether winged woman wont worried yavan yehudas yet yishuv yudah zazir zemo ziphic zohi zoroastrianism",
+ "words": 3825,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

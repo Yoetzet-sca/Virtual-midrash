@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:706e8bbe-0e19-4fbf-abb7-c7452ffa2cb8",
+ "title": "Unpacking Midrash Perashat Tesaveh Episode 2 - Wear it Well",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Holy Clothing in Parashat Tessave",
+   "about": "opening pasuk, clothing for Aharon, glory and tiferet"
+  },
+  {
+   "at": 50,
+   "title": "The Midrash on Holy Clothing",
+   "about": "Hashem, Mishkan, Mizbeah, sacrifices, and Jewish people"
+  },
+  {
+   "at": 144,
+   "title": "How Dressing Affects How We Feel",
+   "about": "work attire, sweatpants versus formal clothes, dignity"
+  },
+  {
+   "at": 195,
+   "title": "Details of the Priestly Garments",
+   "about": "pants, shirt, breastplate, hat, belt, and sis"
+  },
+  {
+   "at": 249,
+   "title": "Looking the Way You Want to Be Treated",
+   "about": "attention to detail, dressing holy, representing dignity"
+  }
+ ],
+ "unsupported": [
+  "called",
+  "alongside",
+  "affects",
+  "themselves",
+  "others",
+  "priestly"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a Midrash on Parashat Tessave regarding why the clothing of Aharon and the Kohanim is called holy clothing. He explains that Aharon wore holy garments to serve Hashem in the holy Mishkan alongside a holy nation. He then discusses how clothing affects how people feel, how they carry themselves with dignity, and how others treat them.",
+ "subjects": [
+  "Parashat Tessave",
+  "Clothing of the Kohanim",
+  "Aharon",
+  "The Mishkan",
+  "The Mizbeah",
+  "Garments of the Kohen Gadol",
+  "Sis (headband)",
+  "Dressing with dignity"
+ ],
+ "questions": [
+  "Why does the Torah describe the clothing of the Kohanim as holy clothing?",
+  "How does the Midrash explain why Aharon had to wear holy garments?",
+  "What lesson does the Midrash provide regarding how daily attire affects a person's feelings?",
+  "Why does the Torah detail each specific garment of the Kohen Gadol?"
+ ],
+ "quality": "good",
+ "terms": "holy clothing feel dress midrash pasuk people day dignified look specifically today cannot detail hashem kadosh kohanim kohen mishkan put someone therefore wore work aaron details following gadol glory himself hope important lesson message mizbeach needs nice parasha read sacrifices shirt should slippers sweatpants thank tiktiv youre adad adults aharon ahead altar answers around asks attention attire bed beginning belt breastplate brother come completely continue continuing conversation dealing dichtiv different dignity discussion dissolved dit dressed eminence even everyone explains fantastic fear follow formal garments given god great hat headband holies idea involved jewish kadoshim kiddusha kings kodesh life looks make moed month moshe nataya nation nobody nonetheless note ohan order pair pants parashah parashat part particular pisgah place qanim question referred relate represented represents respect rolled sanctify school separate serve service slumpy society stand stands strongly suit surrounded tell telling testifies tetzaveh thats theres theyre third tie tiferet tired torah treat turn tzitz unpacking used vamizbeach vhamishkan vhaya vkidash weeks whether wholly yavu young",
+ "words": 746,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
