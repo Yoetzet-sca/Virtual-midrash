@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2346320666",
+ "title": "\"Va-Yikhulu\" on Friday Night & Saying Part of a Pasuk",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reciting Vayikhulu on Friday Night",
+   "about": "Masekhet Shabbat, testimony about creation, angels atoning for sins"
+  },
+  {
+   "at": 112,
+   "title": "Standing Up and Yom HaShishi",
+   "about": "Edut, Rema, Roshe Tevot of Hashem's name"
+  },
+  {
+   "at": 217,
+   "title": "The Rule Against Cutting a Pasuk",
+   "about": "Masekhet Megillah, Rab and Shemuel, Arukh HaShulhan"
+  },
+  {
+   "at": 281,
+   "title": "Hatam Sofer on Tov Me'od",
+   "about": "Midrash on death, entering Shabbat, teaching children half a pasuk"
+  },
+  {
+   "at": 353,
+   "title": "Kaf HaHayim and Magen Abraham",
+   "about": "Derekh tehina u-tefilla, Petah HaDebir, Vaya'abor and ve-nake"
+  },
+  {
+   "at": 409,
+   "title": "Ben Ish Hai in Rav Pe'alim",
+   "about": "Two words, sirtut, review of approaches"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the practice of reciting Vayikhulu on Friday night and why people begin with the words Yom HaShishi. He explains the rule in Masekhet Megillah against cutting a pasuk that Moshe did not cut, presenting approaches from the Arukh HaShulhan, the Hatam Sofer, the Kaf HaHayim, and the Ben Ish Hai.",
+ "subjects": [
+  "Reciting Vayikhulu on Friday night",
+  "Yom HaShishi",
+  "Roshe Tevot of Hashem's name",
+  "Masekhet Shabbat 119b",
+  "Masekhet Megillah",
+  "Rule against cutting a pasuk",
+  "Arukh HaShulhan",
+  "Hatam Sofer",
+  "Kaf HaHayim",
+  "the Ben Ish Hai"
+ ],
+ "questions": [
+  "Why do people begin Vayikhulu with the words Yom HaShishi on Friday night?",
+  "Why does the Gemara forbid cutting a pasuk?",
+  "How does the Hatam Sofer explain why the full pasuk before Vayikhulu is not recited?",
+  "What exception does the Kaf HaHayim cite for prayer and supplication?",
+  "What reason does the Ben Ish Hai give for saying only two words of a pasuk?"
+ ],
+ "quality": "good",
+ "terms": "words pasuk dont yom gemara saying should thats start suggests friday vaychulu baruch hakadosh hatam night tov youre alternatively end even full good half hashishi meod name several standing tradition abraham based ben class cut death dot earth fact fashion generally hashishih hayim inappropriate issue magin mention need people practice previous resh shabbat siman speaking split testimony three vnake writes yod aleph approaches beautiful cant cleanse clearly constitute creation custom derech doesnt entirety familiar hadevir hashi heaven home hus individual ishay katan last lastly look masech megillah midrash might morning needs others permitted person pesukim possible prayerful principle prohibition ramah rashi reason requesting significant sit sofeh sofer somewhat splitting statement tefillah tehinah tevot theres understand understanding vav whats whole word accompany according addressed afterwards against ago alav alif alluding almost already amen among amudbet angels another append arises aruch ashkenazim asking atoning attempt attest attesting authorities avor ayin bad baghdad baino beforehand beginning beit believes bin breakfast brings called camera certain chaim children christians circumstance circumstances cited clear come comes connotations contending context course crazy created creations cutting day dedicated different differently discuss distinguished domain done earlier easiest edut einalf either engraved entering entirely envision envisions exceptions excuse explains eyes face family famously fear feels felt fill final finished first follow four fundamentally furthermore game gemah generations gimara god hachamim hachayim hadnt haif hakamim halacha hands haram hard hasa hashalom hashamayim hashemayin hashuhan head hear heavens hebrew helek hint hinted holy however ideally idut ilui imagine importance important inappropriately intents ironic ironically ishchai itself jackson kafa kafah kafahayim kafeder knesset knew kofiotet lapas later life lines long looks mabisir maintain make massechit mdav mellowed mentioned mentioning mentions minutes mitkolasher moment moments mornings moshe mumsar nature negative nice nights nishmat nishmatos notion ora order ourselves partnership pasukim pealim pebet pesuk peta petah place practical prayed prayer problem prompted proof purposes pursuit putting quarter quarters question quote rab rabbi rabbinic rabbis rabbisroor ramar rationale rav reality rebi recitation recite refers regards remaining remember repeat request resolve resolving retain rule sacred sad saif saw seemingly seems sees segments sehag sheelotu sheilotu shemuel shouldnt significantly silently simanyod sins sinyar sir sirtut sixth skip smileful smirk sofers sometimes speaks spin square stand starting statements stuff suggest suggested summarize support taking talk talking teach teaching tefilah theyre thi though time times tishvot together torah transgress truth trying turn tushubot twice tzvaradim ushering vayah vayavor veadis veyarelu violation whatever willing wonder wont write wrong wrongful wrongfully yaakov yinake yisraelich yosef youll",
+ "words": 1575,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

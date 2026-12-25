@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3N7kLiftpuvrlPJin5tCCa",
+ "title": "Hobot HaLebabot Episode 80",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sha'ar Ahavat Hashem in Hobot HaLebabot",
+   "about": "Sha'ar Ahavat Hashem, final chapter, love of Hashem"
+  },
+  {
+   "at": 61,
+   "title": "Two Levels of Fear: Punishment and Reverence",
+   "about": "Yira, punishment and reward, awe, reverence"
+  },
+  {
+   "at": 157,
+   "title": "Progression to Love in Shema and Debarim",
+   "about": "Shema Yisrael, Ve'ahavta, Sefer Debarim"
+  },
+  {
+   "at": 270,
+   "title": "Example of a Child Becoming a Parent",
+   "about": "child and parent, fear, reverence, love"
+  },
+  {
+   "at": 374,
+   "title": "Levels of Relationship with Bore Olam",
+   "about": "fear, reverence, love Bore Olam"
+  }
+ ],
+ "unsupported": [
+  "seen",
+  "uses",
+  "show"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias begins the final chapter of Hobot HaLebabot, which is Sha'ar Ahavat Hashem. He explains how a person moves from fear and reverence to the ultimate level of loving Hashem, as seen in Shema and in Sefer Debarim. He uses the example of a child becoming a parent to show how fear grows into reverence and ultimately into love.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar Ahavat Hashem",
+  "Ahavat Hashem",
+  "Yira",
+  "Shema Yisrael",
+  "Ve'ahavta",
+  "Sefer Debarim",
+  "Fear and reverence"
+ ],
+ "questions": [
+  "Why is Sha'ar Ahavat Hashem the final chapter in Hobot HaLebabot?",
+  "What is the difference between immature fear of Hashem and reverence?",
+  "How does the order of Shema show the progression from fear to love of Hashem?",
+  "What does the pasuk in Sefer Debarim say Hashem asks of the Jewish people?",
+  "How does the way a child relates to parents change over time?"
+ ],
+ "quality": "good",
+ "terms": "hashem fear level love reverence understanding olam bore relationship bechol echa levav parents baruch chapter day parent begin child different hakadosh pasuk theyre understand ahavat become chavot discussed early halevavot last lead relate sefer shema stages approaches ask certain children come course dont essentially given higher hope immature life loves lower mature nuances person progression reach supposed today towards type ultimate unity worship worshipping yisrael yod yourself 10th able absoluteness abstinence ahead although always asks associate away awe basic becomes becoming beforehand best bet borei call cannot category cell coming complexities conditional consequence define defined difficult discuss discusses divarim doesnt done easier echad elohecha embedded emet entire even every everyone example family famous finding first follow gain gift give gives gone grasping great greater ground grow grown hagadosh hashems havat headed heart hopefully ingredient ingredients ive jewish kenu later layers learning levels lies literally loving meaning means mephashim mind moves myself necessarily need notion often outlines packed people perek phone pick point punish punished put question ramifications read reason relating rewarded shaar sheer single sophistications soul speak spectacular support taashem take tammuz teshuvah thats therein thoughts token tomorrow tricky trust trusting truth ulaavaotoh ultimately unpacked veahavta wants ways whereby whether working writes year yira young youth אלוהיך ליראה ללכת פחוד רחב",
+ "words": 1119,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

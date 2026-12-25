@@ -1,0 +1,96 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:27a77e97-c775-46a6-a9a8-250d4fe28456",
+ "title": "Unpacking Midrash Episode 1 (Introduction)",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to the Series on Midrash",
+   "about": "new daily podcast, studying Midrash on the Perasha, life lessons"
+  },
+  {
+   "at": 54,
+   "title": "The Rambam's Three Categories of Readers",
+   "about": "Rambam in Perush HaMishna, three approaches to Midrash"
+  },
+  {
+   "at": 101,
+   "title": "The First Approach: Literal Acceptance",
+   "about": "taking Midrash at face value, lack of depth, degrading Hakhamim"
+  },
+  {
+   "at": 206,
+   "title": "The Second Approach: Dismissal and Ridicule",
+   "about": "reading literally, finding stories fanciful, throwing out Midrash"
+  },
+  {
+   "at": 329,
+   "title": "The Third Approach: Seeking Deeper Truths",
+   "about": "appreciating the Hakhamim, uncovering secrets and hidden lessons"
+  },
+  {
+   "at": 433,
+   "title": "Unpacking Midrash for Life Lessons",
+   "about": "filling gaps in Torah, digging deeper, extracting life lessons"
+  }
+ ],
+ "unsupported": [
+  "introduces",
+  "study",
+  "series",
+  "dedicated",
+  "weekly",
+  "derive",
+  "meaningful",
+  "outlines",
+  "perspective",
+  "distinct",
+  "interpret",
+  "contrasting",
+  "mistaken",
+  "literal",
+  "pursuit",
+  "emphasizes",
+  "uncovering",
+  "underlying",
+  "messages",
+  "rather",
+  "strictly",
+  "dismissing",
+  "categories",
+  "acceptance",
+  "dismissal",
+  "ridicule",
+  "truths"
+ ],
+ "claims": [
+  "Rabbi Tobias introduces a daily study series dedicated to exploring Midrash on the weekly Perasha to derive meaningful life lessons. (Rabbi Tobias is not named in the transcript)"
+ ],
+ "summary": "Rabbi Tobias introduces a daily study series dedicated to exploring Midrash on the weekly Perasha to derive meaningful life lessons. He outlines the Rambam's perspective on three distinct ways people interpret Rabbinic teachings, contrasting mistaken literal readings with a deeper pursuit of wisdom. The class emphasizes uncovering the underlying messages of the Hakhamim rather than taking Midrash strictly at face value or dismissing it.",
+ "subjects": [
+  "the Rambam (Maimonides)",
+  "Perush HaMishna",
+  "approaches to Midrash",
+  "Hakhamim",
+  "literal reading of Midrash",
+  "finding life lessons in Midrash",
+  "Perasha",
+  "wisdom of the Hakhamim"
+ ],
+ "questions": [
+  "What are the three ways people approach Midrash according to the Rambam?",
+  "Why is taking Midrash strictly at face value considered an error?",
+  "Why do some people mistakenly reject Midrash as fanciful or unbelievable?",
+  "How should a person properly study Midrash to uncover the lessons intended by the Hakhamim?",
+  "What is the goal of connecting Midrash to everyday life lessons?"
+ ],
+ "quality": "poor",
+ "terms": "midrash group chachamim face understand value dont read midrashim first teach different lesson make throw trying deeper fanciful learn life rambam silly take torah understanding understands unpack day depths dig explanation parashah pshat rabbis second simple thats therefore three try without words world approach approaches approaching based basic beauty boil course digging discover doesnt explore follow hashem incumbent lack large laugh learning lessons look lose month new people reading rest saying sense simply sounds theyre third today understood vchashu whole writes wrote add adivirei advocating amount answer appreciate barely beezat beezrat begin beginning begins bekach buried call cant chachami cheap chochma class completely conversation correct couldnt crazy created daily darken days degrade delve delving depth development divrei dvarim ela embedded enumerates espousing essentially even everyone exactly explaining eyes fact fill find foolish fun gadlut gaps gave gives giving glean god goes great greatness groups hakata hamidrash hamishna happened hashems hear historical hope hopefully however important impossible incorrect instead intellect introduction itself jump kavanat kick krovot laitim last lemuzar light long looking mamarim masechet mashvau muzar obvious opened perek perush podcast pshte pull questions reader reads reason science sechel secret seek sheen sheenu shiniya small smarter start stories tackle takes taking taught tevet theres time tomorrow topic tremendous turn types tzadrin upon upside use using usually velachen vginu vyaligo ways whatsoever wisdom wise written yod zilzilubo",
+ "words": 1202,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

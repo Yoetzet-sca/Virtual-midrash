@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4bfiU5ZErdHus7FyHNBKBP",
+ "title": "Hobot HaLebabot Episode 82",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Love of Hashem in Hobot HaLebabot",
+   "about": "Torah study and Jewish history"
+  },
+  {
+   "at": 111,
+   "title": "Avraham Avinu as an Example",
+   "about": "wealth, Berit Mila, and Akedat Yitzhak"
+  },
+  {
+   "at": 204,
+   "title": "Iyov Remaining Steadfast",
+   "about": "debilitating disease and staying with Bore Olam"
+  },
+  {
+   "at": 305,
+   "title": "Personal Sacrifices for Bore Olam",
+   "about": "examples of Ahavat Hashem in our lives"
+  }
+ ],
+ "unsupported": [
+  "bodies",
+  "asks",
+  "individual",
+  "remaining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores how one comes to love Hashem according to Hobot HaLebabot through Torah study and the history of the Jewish people. He examines Avraham Avinu and Iyov as examples in Tanakh who showed love of Bore Olam through their wealth, their bodies, and their souls. Finally, he asks what sacrifices an individual is willing to make today in their personal journey towards Ahavat Hashem.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Ahavat Hashem",
+  "Torah study",
+  "Avraham Avinu",
+  "Iyov",
+  "Berit Mila",
+  "Akedat Yitzhak",
+  "War of the kings",
+  "Kiddush Hashem"
+ ],
+ "questions": [
+  "How does the study of Torah and Jewish history lead a person to love Hashem?",
+  "How did Avraham Avinu show love of Bore Olam with his wealth, body, and soul?",
+  "In what ways did Iyov remain steadfast in his love of Hashem despite his suffering?",
+  "What can a person sacrifice in daily life to demonstrate love of Bore Olam?"
+ ],
+ "quality": "good",
+ "terms": "love baruch hakadosh hashem olam people torah willing borei come life bore day examples give prime whole ahavat avraham body connect conversation course exemplify history iyov mention money pasuk study tanakh used war abraham avichah avinu bechol brought chavot debilitating disease essentially exemplified fact feeling find god gods hope identify inasmuch intellect kiddush last lastly learn levavot loved made mentioned point showed soul steadfast stood today tremendous understand wealth 12th addition adds afflicted age ahead akedat alan amount appreciate approach ask asking away back bchon beat bechom bechon beginning begins belief believe best bewilderment book calls cant cattle chapter chovot circle class coming commitment confusion connection considering continue continues danger depression descriptors different discuss discussing divine dont dreams dying eiov eiovs end even ever everyone example exemplary exemplifies family feel feels first focus fought future gave great halevavot happened havecha help highlighting honor hospitality houses itself iyuv jewish journey kings knowledge later learning level levy lives looking make michelle mitzvot months moves mraits nafshecha name need neshama nonetheless number odecha offered old opportunity ourselves passing person proliferate reiterating replaced required resources sacrifice sacrifices sefer shecha sits someone son spoke sponsored stayed still take taken taking tammuz tent terrible thank therefore thought time tiskeh took towards trait true truly turned ulam undying unpacked upon using venue vision wanted wealthy weve wife won wonderful word worth writes years yesterday yitzchak yom yuv",
+ "words": 923,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
