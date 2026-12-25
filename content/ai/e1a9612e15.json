@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1JVFhgL9mrNDMwzmfFZeKC",
+ "title": "Mr. Sammy Saka | Pirke Abot 3:13 \"Setting a Good Example\"",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Hanina Ben Dosa on Pleasing People and Hashem",
+   "about": "Rabbi Hanina Ben Dosa, Pirke Abot 3:13, pleasing others"
+  },
+  {
+   "at": 92,
+   "title": "Torah, Avodah, and Hesed",
+   "about": "three foundations, taking care of oneself, praying with kavana"
+  },
+  {
+   "at": 243,
+   "title": "Tov Shem and Setting an Example",
+   "about": "Tov Shem mishemen tov, Shelomo HaMelech, honest business dealings"
+  },
+  {
+   "at": 391,
+   "title": "Making Hashem Proud and Community Leaders",
+   "about": "loving Hashem, honoring parents, early community founders, Hillel Yeshiva"
+  },
+  {
+   "at": 631,
+   "title": "Educators Showing Care and the Havdalah Text",
+   "about": "teaching children with love, Havdalah verse, favor with God and man"
+  },
+  {
+   "at": 774,
+   "title": "Everyday Kindness and Handling Solicitations",
+   "about": "smiling at everyone, giving donations even after being rejected"
+  },
+  {
+   "at": 920,
+   "title": "Abraham Abinu and Being a Baal Hesed",
+   "about": "chesed versus Baal Hesed, Abraham Abinu, making others feel included"
+  }
+ ],
+ "unsupported": [
+  "reflects",
+  "acts",
+  "kindness",
+  "history",
+  "text",
+  "handling",
+  "solicitations"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses the teaching of Rabbi Hanina Ben Dosa in Pirke Abot regarding how being pleasing to other people reflects being pleasing to Hashem. He explains how setting an example through honest business, prayer with kavana, and constant acts of kindness makes Hashem proud. He also highlights community history, honoring parents, and reaching the level of a Baal Hesed like Abraham Abinu.",
+ "subjects": [
+  "Pirke Abot 3:13",
+  "Rabbi Hanina Ben Dosa",
+  "Tov Shem mishemen tov",
+  "Shelomo HaMelech",
+  "Abraham Abinu",
+  "Baal Hesed",
+  "Hillel Yeshiva",
+  "Kiddush Hashem",
+  "Prayer with Kavanah",
+  "Havdalah"
+ ],
+ "questions": [
+  "What does Rabbi Hanina Ben Dosa teach about a person's reputation among other people?",
+  "How does the Mishna's order of pleasing people and Hashem compare to the verse in Havdalah?",
+  "What is the difference between simply doing hesed and being a Baal Hesed?",
+  "How should a person respond when someone who previously declined to donate asks them for a contribution?"
+ ],
+ "quality": "good",
+ "terms": "hashem thats example good people important love others person thank make mishnah set someone sure feel pleased happy talking chesed give relationship should spirit idea saying theres tov level money name ones pleasing pray tell whether baal better called children every help ourselves products shem torah used whatever world another back buy comes day decades dont english high last light nice opportunity proud setting three time today youre always beloved come community donation earth even fellow first god hanina helping hes honest honor lived look making means measured myself oil rabbi raise school shul smile take teachers understand without across amen amidah area ask assure avenue basis ben business calls care certain didnt early easier everybody exist eyes fades feeling felt four guy hard house ill institution inviting involved learn live lives living loved loves mention min mshem next opposite parents pleasant prayer put ready real regular religiosity rises ruach ruhach sees show sidur sometimes sudden theyre thinking title todays took turn unbelievable werent wherever whos working wouldnt wow year years yeshiva 1900s 7th abino abraham ago already amazing amount anil answer applied ashkenazis avoda avodah bad basketball bediyot behind bendoza berecha besides best bin brought building calling calmness came cannot cant challenge charm chasadim chazin chesse class classes cleaning connected connection conquer constantly continue conversely dad davarim david dealings decade decisions difference difficult disappointed display dollars dosa drives dsn earned education educator efforts emphasis end ever everyone everyones exactly excited explain face fall families famous far fathers favor favorite feeding fellows fifth figure finds forever fought foundation founders frankos friendly friends front game gave generations gesserit gets gimel gimul giving goes grandchildren granddaughters grandkids guard guys halal hamakom hamed hamelech haminaa haolam happen hashelashad havda havdalah heart hearts hebrew hillel ideas importantly included incredible individual infinite inspire isaac isvar job kavanah ken ketoret kiddush knowledge kosh later law lawrence leaders lifetime lift lights liked lines listening loaf lunchroom mach makes makom man mashiach matter medzvot members men menu midash might million mirror mishachin mission mitzvot mode model modern moment moments months morning morris move multi musa need needs neighbors never nicely niece nochahe nothing nusayah october osad paddock pasuk perfume personality persons positivity practiced probably product pulling pumped rabbis radiance radiant raising reaches rebuilt represent represented represents reputation respected role sack salesmens saul schedule security selling sets shabbat shalom shalons shamayim shana short simple single skill small sonichina soon soul specific spreads starting students summertime surely taking talk tape taught teach teaching telling tells theyll third thought times tobias told treat treats tremendous true truly trust try uach ukraine wanted went whats whole work yet youll yudgimel",
+ "words": 2733,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

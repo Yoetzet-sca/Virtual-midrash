@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5HRplKbgLk40dj0FVj5FQM",
+ "title": "Daily Mishna #82: Peah 4:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction to Peah, Leket, and Shikhah",
+   "about": "Peah, Leket, Shikhah, and Shikhah BaKama"
+  },
+  {
+   "at": 93,
+   "title": "A Non-Jew Who Harvested and Converted",
+   "about": "Exemption from Peah, Leket, and Shikhah"
+  },
+  {
+   "at": 209,
+   "title": "Rabbi Yehuda and the Time of Bundling",
+   "about": "Rabbi Yehuda's view on Shikhah"
+  },
+  {
+   "at": 273,
+   "title": "Shikhah BaKama and the Final Halakha",
+   "about": "Two forms of Shikhah and the Halakha"
+  }
+ ],
+ "unsupported": [
+  "jewish"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Peah 4:6, discussing a non-Jew who cut his field and then converted. It explains the gifts for the poor—Peah, Leket, and Shikhah—and why a person who was not Jewish at the time of cutting is exempt. It also reviews the disagreement of Rabbi Yehuda regarding Shikhah at the time of bundling and the final Halakha.",
+ "subjects": [
+  "Masekhet Peah 4:6",
+  "Peah",
+  "Leket",
+  "Shikhah",
+  "Shikhah BaKama",
+  "Rabbi Yehuda",
+  "Converting during harvest",
+  "Gifts for the Aniyim"
+ ],
+ "questions": [
+  "What are Peah, Leket, and Shikhah?",
+  "If a non-Jew cuts his field and then converts, is he obligated in Peah, Leket, or Shikhah?",
+  "Why does Rabbi Yehuda say a convert must leave Shikhah?",
+  "What is the difference between Shikhah BaKama and Shikhah of bundles in the field?",
+  "What is the final Halakha regarding someone who converted after harvesting?"
+ ],
+ "quality": "good",
+ "terms": "person jew field cutting time bundles comes sheikha cut non harvest leaving obligated forgot items leket mishnah mitzvah pea leave shichah converted exempt later people point poor shikha tanakh therefore entire forgetting happens hes theres youre bundled cant even harvested imur land mitzvot peah piece process wasnt yehuda according applies barn became behind brief bundle bundling coming doesnt earlier floor halacha ham hamah idol introduction kochavim matter portion rabbi rebbe since tell though worshipper worth able aniyim applied ayurosh back bakama bakamah basadeh becomes besadecha bishat bringing called care chamim concept considered continues corner couldnt cuts daler daomed deal disagree disagrees dont dropped drops ela else end example forget forgotten gifts give ground hand happen happened happening harvesting idolater inside kama kamah ketzidecha ketzira kohabim learn learned left limud masechet maseret means mechayev mentioned middle nothing obligations omid opinion opposed oved ovet paah pasuk perek peshichah pesukim pick pisukim place previous processed produce ready reason remembers removing reveal saying shaat shecha sheen sheicha shicha should situation stay still take takes talk talking tanakhama technically thats three threshing tksod totality type types uncut vav vshachach weve whatsoever wheat whole work yehudah",
+ "words": 1121,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

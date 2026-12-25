@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:3zmfd9f6m",
  "title": "VID-20261117-WA0005",
@@ -8,57 +8,64 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Reward for Misvot and Kibbud Ab",
-   "about": "reward for misvot Kibbud Ab"
+   "title": "Hashem Rewards Every Misva",
+   "about": "Kibbud Ab Va'em and divine reward"
   },
   {
    "at": 52,
-   "title": "Esab and the Honor Shown to Yishak",
-   "about": "Esab Yishak berakhot kavod"
+   "title": "The Honor Esav Showed to Yitzhak",
+   "about": "Esav's respect for his father"
   },
   {
    "at": 100,
-   "title": "The Merit of Esab and Amalek",
-   "about": "Esab zehut Amalek"
+   "title": "Rabbi Yonatan Eybeschutz on Esav's Merit",
+   "about": "The lasting power of the misva"
   },
   {
    "at": 148,
-   "title": "Fulfilling the Misva to Counter Amalek",
-   "about": "misva performance zehut Amalek"
+   "title": "Fulfilling the Misva Properly",
+   "about": "Performing Kibbud Ab Va'em completely"
   }
  ],
  "unsupported": [
+  "importance",
   "misva",
+  "vaem",
+  "hashem",
+  "withhold",
   "reward",
-  "granted",
-  "fulfillment",
-  "misvot",
-  "merit",
-  "acquired",
-  "esab",
-  "honoring",
-  "yishak",
-  "relationship",
-  "amalek",
+  "anyone",
+  "righteous",
+  "wicked",
   "honor",
-  "shown",
+  "esav",
+  "showed",
+  "father",
+  "yitzhak",
+  "immense",
+  "merit",
+  "comes",
   "fulfilling",
-  "counter"
+  "properly",
+  "rewards",
+  "every",
+  "yonatan",
+  "eybeschutz"
  ],
  "claims": [],
- "summary": "Rabbi Bassoul addresses the misva of Kibbud Ab and how reward is granted for the fulfillment of misvot. He examines the merit acquired by Esab through honoring Yishak and discusses its relationship to Amalek.",
+ "summary": "Rabbi Bassoul addresses the importance of the misva of Kibbud Ab Va'em and explains that Hashem does not withhold reward from anyone, whether righteous or wicked. He discusses the honor that Esav showed to his father Yitzhak and the immense merit that comes from fulfilling this misva properly.",
  "subjects": [
-  "Kibbud Ab",
-  "Esab",
-  "Yishak",
-  "Hashem",
-  "Amalek",
-  "Berakhot"
+  "Kibbud Ab Va'em",
+  "Esav honoring Yitzhak",
+  "Reward for misvot",
+  "Rabbi Yonatan Eybeschutz",
+  "Merit of misvot",
+  "Amalek"
  ],
  "questions": [
-  "How does Hashem reward the fulfillment of misvot?",
-  "What merit did Esab acquire through honoring Yishak?",
-  "How does the merit of Kibbud Ab relate to Amalek?"
+  "Does Hashem reward a wicked person who performs a misva?",
+  "What merit did Esav receive for honoring his father Yitzhak?",
+  "How does the proper performance of Kibbud Ab Va'em impact a person?"
  ],
  "quality": "poor",
  "terms": "אומר anizhak blessing gave kavod הקב",

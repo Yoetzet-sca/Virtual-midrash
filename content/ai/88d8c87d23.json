@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2338060217",
+ "title": "Shelah: What You Say & How You Say It",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Mystery of the Spies' Error",
+   "about": "Perashat Shelah, Rashi, and the role of leaders"
+  },
+  {
+   "at": 55,
+   "title": "Interpretations of the Failure",
+   "about": "The Ramban and the challenge of understanding the sin"
+  },
+  {
+   "at": 105,
+   "title": "Insensitive Words and Leadership",
+   "about": "Phrasing of the report and sensitivity to listeners"
+  },
+  {
+   "at": 153,
+   "title": "Hakham Yosef Raful on How to Speak",
+   "about": "Expressing difficult ideas properly to an audience"
+  },
+  {
+   "at": 225,
+   "title": "Speech at Har Sinai in Perashat Yitro",
+   "about": "Differentiation between Bet Yaakov and others"
+  },
+  {
+   "at": 277,
+   "title": "The Importance of How You Say It",
+   "about": "Considering audience background and manner of speech"
+  }
+ ],
+ "unsupported": [
+  "questioning",
+  "despite",
+  "following",
+  "must",
+  "listeners",
+  "referencing",
+  "error",
+  "importance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the sin of the spies in Perashat Shelah, questioning where their report went wrong despite following Moshe's instructions. He discusses how leaders must speak with sensitivity to their listeners, referencing the Ramban, Rashi, and teaching from Hakham Yosef Raful. Looking also at Perashat Yitro, he explores the lesson that how a person speaks is just as significant as what is said.",
+ "subjects": [
+  "Perashat Shelah",
+  "The sin of the spies",
+  "Rashi on leaders",
+  "The Ramban on the mission of the spies",
+  "Hakham Yosef Raful",
+  "Sensitive speech in leadership",
+  "Perashat Yitro and speech at Har Sinai",
+  "Bet Yaakov and tailoring speech to listeners"
+ ],
+ "questions": [
+  "What was the core error of the spies in Perashat Shelah?",
+  "What advice did Hakham Yosef Raful offer about speaking difficult truths?",
+  "What does Perashat Yitro teach about adapting speech for different listeners?",
+  "Why is how something is said just as critical as what is said?"
+ ],
+ "quality": "good",
+ "terms": "people leaders speak wrong yisrael others thats understand bnei men words yaakov certain exactly land moshe needed spies women word youre age back bet cant easy expression eyes fact lesson need rabbis rashi sensitivity should supposed werent adonai anashim bnai come course describes description details difference entire give hear important interpretations israel looking mapped paran parasha parashat pasuk regards report saw saying sent sin speech tomar torah abound absorb addition adults alav alpia alternatively analysis another anshem aretz aspect assume audience background baruch based beginning believe broaden career careful children circumstances commanded community congregation conquer conversation couldnt dangerous day deciphering described desert develop difficult direction dont early ears efshar elav else envisioned ephes eretz exact expand explanations express expressions extent failure families family far father giants god good grasshoppers guidance haggavim hahar hakadosh hakol ham har hard harshness hashalom hayikra heard hearts hema imagine imbibe importantly influence inhabitants inspire instructed instructions itinerary jarring key kulam leading lebet lebnei lemor limited look matters means mentorship meragelim middot mikra min mind minds mission misunderstanding moment morning mystery nahmani names nation necessary none ochedet pause per person pesukim plan presented proper properly proud provided rabbinic raful ramban rasha rasheh read realize redundancy refers repetition sale seems sends sensitive shabita shelach short significant simple sinai situation sometimes sons speaking speaks spice spoke stature suggest suggests swallows taged tarim taught technique telling themselves theyre throughout times todays told torahs turn unraveling versus vetaged went whats whos wives yitro yosef yosheveha",
+ "words": 1011,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3L0fyTLONQdGXS0cjoHh7O",
+ "title": "Rabbi Moshe Tobal – Parashat Ki Tavo | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bikurim and the Berachot",
+   "about": "thanking Hashem, first fruit, berachot, kelalot"
+  },
+  {
+   "at": 196,
+   "title": "Human Power and Belief in Geula",
+   "about": "Queen of England, kochi ve'otsem yadi, geula shelema"
+  },
+  {
+   "at": 412,
+   "title": "Names of Hashem in the Amida",
+   "about": "Hakel Hagadol, Kel Elyon, Vilna Gaon"
+  },
+  {
+   "at": 515,
+   "title": "Hashem's Power in Tefilla",
+   "about": "Mi Khamokha, Mi Domeh, Hashem above nature"
+  },
+  {
+   "at": 614,
+   "title": "Overcoming Gava with Bikurim",
+   "about": "first fruit, profits, gava, subjugation to Hashem"
+  }
+ ],
+ "unsupported": [
+  "prevents",
+  "names",
+  "counters"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses bringing Bikurim to the Bet HaMikdash to thank Hashem for produce, as well as the berachot and kelalot in the perasha. He explains how belief in human strength prevents people from believing in a geula shelema, citing an address by the Queen of England and names of Hashem in the Amida. He also explains how bringing the first fruits counters gava by showing that Hashem is the source of all success.",
+ "subjects": [
+  "Bikurim",
+  "Bet HaMikdash",
+  "Berachot and Kelalot",
+  "Geula Shelema",
+  "Kochi Ve'otsem Yadi",
+  "Amida",
+  "Vilna Gaon",
+  "Gava"
+ ],
+ "questions": [
+  "Why do people focus on the kelalot rather than learning the berachot?",
+  "Why does belief in human strength prevent someone from believing in complete peace and geula?",
+  "What do the descriptions of Hashem in the Amida mean according to the Vilna Gaon?",
+  "How does bringing Bikurim counter a person's feeling of gava?"
+ ],
+ "quality": "good",
+ "terms": "hashem power believe thats world never people used biggest dont means saying whats bring encompassing even first hes millions rabbi strongest take youre able answer cant come day doesnt ever everyone free gave hakel kamocha peace person powerful should similar supreme adon asked believes better different explain gava growing hakol hamikdash higher holiest kelalot neighbors part point produce prophets question time week year address another anyways ask baal beit british buck city cloudy coming complete difference domelach domi elyon england every explained feels front fruits gadol gevorot give giving goy highest impossible inspiring islands kel keleleon kill kilowatt learn listen look make meaning mighty parasha place sees shes start strife sun tell thanking therefore though times truly try whos zat added addressing always amida amidah ankel anyone awe awesome balgivorot ball barachot baruch beginning belief believing berachot berahot bet bikurim bingdoresh blessed born brachot brachota brahame bringing business cannot cds charge charles cheered classes deep default devastating didnt discs dollar dome elach english essence evil exalted excited exciting exist existence explaining feel fiber forces frame fruit gavah geavan geula gilabash gives god goes gon good goyalashlim grandpa guy hadgadol hagadol haggadah hagibo hagibor hakadashim hakadot hanan hanorah hashems hatabair heard hearts hey himself hit hold holiday human idea imagine including income inderechatem instructed israel jew joy jubilee kale kaleh kaviachols kebacheh kelo killer kippur kochi kochiv kodash kohen kosmida lach last left leon life lifnag lifnim lifting lion lives living london lonely longer luck making male mamehla mechayeh melech midom might mightiest mika mind mitzah mocha moment moshe myth nature nervous new nothing ones operate oran ourselves paragraphs pasuk pasukim peder perot personal playing possible praise praised praising problems puppets purpose put queen ranora real redeem remember rises sentiment sets shalama shalom sheep shot show showing sick simple sinu sorry spirits still strength strong subjugating surprise talk talking team tefillah telling tells teshuah thank themselves theres theyre three together told topple torah tovot translation trying tsumir tzion understand understands using utopia van vatican veotam veth vetzemer vilma visited visiting wall weeks went whatever whole within wolf worlds worse yadi yeolah yeshua yolk yom",
+ "words": 1887,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

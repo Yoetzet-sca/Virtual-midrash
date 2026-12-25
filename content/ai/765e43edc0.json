@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1Qz4wFSf4iupREPzHuy1Bx",
+ "title": "Rabbi David Semah – Perasha Balak | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 47,
+   "title": "Bil'am Saddles His Donkey",
+   "about": "Bil'am traveling with Moab to curse the Jewish people"
+  },
+  {
+   "at": 92,
+   "title": "Rashi on Hatred and Love",
+   "about": "Hatred twisting correct action, Abraham Abinu waking early"
+  },
+  {
+   "at": 206,
+   "title": "Question of Hakham Yosef Edis",
+   "about": "Hakham Yosef Edis asking why Bil'am is called a wicked one"
+  },
+  {
+   "at": 297,
+   "title": "Waking Like a Lion for Misvot",
+   "about": "Hen am kelavi yakum, morning misvot, and Shema before sleep"
+  },
+  {
+   "at": 412,
+   "title": "Why Bil'am Woke Up Early",
+   "about": "Bil'am attempting to curse before Shaharit and morning misvot"
+  }
+ ],
+ "unsupported": [
+  "comments",
+  "inquiry",
+  "netilat",
+  "sisit",
+  "reciting",
+  "night",
+  "sought",
+  "send",
+  "reach",
+  "waking"
+ ],
+ "claims": [],
+ "summary": "Rabbi Semah explores why Bil'am woke up early to saddle his donkey in Perasha Balak, examining comments from Rashi and an inquiry from Hakham Yosef Edis. He discusses how the Jewish people wake up like lions with energy for morning misvot such as Netilat Yadayim, Sisit, Tefillin, and Shaharit, as well as reciting Shema at night. He explains that Bil'am sought to send curses early before the morning prayers and hesed could reach heaven.",
+ "subjects": [
+  "Perasha Balak",
+  "Bil'am saddling his donkey",
+  "Rashi on hatred and love altering behavior",
+  "Abraham Abinu waking early for Yitzhak",
+  "Hakham Yosef Edis",
+  "Hen am kelavi yakum",
+  "Morning misvot: Netilat Yadayim, Sisit, Tefillin, and Shaharit",
+  "Saying Shema by the bed at night",
+  "Hesed organizations"
+ ],
+ "questions": [
+  "Why did Bil'am personally saddle his donkey rather than have someone else do it?",
+  "Why does the Midrash call Bil'am wicked if he followed Abraham Abinu's example of early motivation?",
+  "What does it mean that the Jewish people wake up like a young lion?",
+  "Why did Bil'am wake up early in the morning to curse the Jewish people?"
+ ],
+ "quality": "good",
+ "terms": "early jews thats already youre abraham curse lion morning people bilam jewish theres theyre young donkey dont god sleep whats wicked doesnt first hate question wake yosef 26th answer beat book called correct destructive energy gets great june mitzvot moab shema start time torah work wrong afternoon angels answers balaam balak brian comes delam eat edis end enemies excited extra front full goes heavens hell hes ill interesting jew kukat lose love means message mitzvah motivated parsha penetrate perek rabbi rasha rashi realize saddles saddling talking tefillin tremendous wait woke abdelinu against almost amitato amke another anymore argument arm asha avinu away balance balayla barriers bed beyond bilal bilams bilan binus blood blutton bokeh break breaks bring busy call calls came cant chacham change chesed class come correctly cover crowd cursing date deal destroy dien different dir done drink etashura even find finish focus friday generation good grabbing greatest guard hand happens hashem hashura hatred hatzal heaven hen hire hurt islam jacob joins kasha kishahem krakat lachtov lamba late lavi learned lhaniach line lkot llbosh loves main make man mans mature mekakilet mekalkelet mekan men midrash mistaken mitzor mitzvahs moment nation nethil never new news next nothing officers opposite organizations outsmart packs padak parasha parashat passuf pasuk person poetic pounce prayed prayer prey prophecy protects put quote rahama rashis reb recognizes recording regular remember robert rolling rules saddle sees sefe shacharit shaharid shahasina sheharit should sisi slaughter sleeping someone son souls stands starts studying succeed sure svartic taler taught taurus tefilli tells teref thank thought took trade travels true trust tschuss tvstay twists und wanted washes wasnt watches week whatever working wrote yakom yakun yidayim yishkav yitzchak yochal youll",
+ "words": 1168,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

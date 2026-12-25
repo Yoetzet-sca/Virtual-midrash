@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:v6eygmhjv",
  "title": "VID-20261118-WA0001",
@@ -8,65 +8,73 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Rewards of Kibbud Ab VaEm",
-   "about": "Rabbenu Bahya in Kad HaKemah, success, and long life"
+   "title": "Rewards of Kibbud Ab Va'Em",
+   "about": "Rabbenu Bahya Kad HaKemah success long life"
+  },
+  {
+   "at": 47,
+   "title": "Kabed Et Abikha and Mashi'ah ben David",
+   "about": "gematria 424 bringing Mashi'ah closer"
   },
   {
    "at": 99,
-   "title": "Practical Duties for Honoring Parents",
-   "about": "Feeding, clothing, shopping, and medical care for parents"
+   "title": "Practical Care for Parents",
+   "about": "feeding clothing shopping and medical needs"
   },
   {
    "at": 153,
-   "title": "Miryam and the Multiplication of Time",
-   "about": "Miryam waiting for Moshe Rabbenu and reward from Hashem"
+   "title": "Miryam and Hashem's Measure of Reward",
+   "about": "Midrash Masekhet Sotah Moshe Rabbenu seven days"
   }
  ],
  "unsupported": [
   "misva",
   "kibbud",
   "vaem",
-  "blessings",
-  "long",
-  "life",
-  "associated",
-  "outlines",
-  "responsibilities",
-  "involved",
-  "caring",
-  "parents",
-  "feeding",
-  "clothing",
-  "attending",
-  "medical",
-  "drawing",
-  "example",
-  "time",
-  "dedicated",
-  "richly",
-  "rewarded",
+  "great",
   "rewards",
-  "duties",
+  "associated",
   "honoring",
-  "multiplication"
+  "parents",
+  "outlines",
+  "obligations",
+  "caring",
+  "parent",
+  "physical",
+  "medical",
+  "time",
+  "invested",
+  "never",
+  "lost",
+  "drawing",
+  "highlights",
+  "repays",
+  "dedication",
+  "kabed",
+  "abikha",
+  "david",
+  "measure",
+  "reward"
  ],
  "claims": [
-  "\"Rabbi Bassoul discusses the misva of Kibbud Ab VaEm and the blessings of success and long life associated with it.\": Rabbi Bassoul is not mentioned in the transcript."
+  "Rabbi Bassoul discusses the misva of Kibbud Ab Va'Em and the great rewards associated with honoring parents."
  ],
- "summary": "Rabbi Bassoul discusses the misva of Kibbud Ab VaEm and the blessings of success and long life associated with it. He outlines practical responsibilities involved in caring for parents, including feeding, clothing, shopping, and attending to their medical needs. Drawing on the example of Miryam waiting for Moshe Rabbenu, he explains that time dedicated to parents is richly rewarded by Hashem.",
+ "summary": "Rabbi Bassoul discusses the misva of Kibbud Ab Va'Em and the great rewards associated with honoring parents. He outlines the practical obligations of caring for a parent's physical and medical needs, explaining that time invested in parents is never lost. Drawing on Rabbenu Bahya and a teaching regarding Miryam waiting for Moshe Rabbenu, he highlights how Hashem repays such dedication.",
  "subjects": [
-  "Kibbud Ab VaEm",
+  "Kibbud Ab Va'Em",
   "Rabbenu Bahya",
   "Kad HaKemah",
-  "Arikhut Yamim",
-  "Miryam",
-  "Moshe Rabbenu",
-  "Masekhet Sota"
+  "Mashi'ah ben David",
+  "Gematria of Kabed Et Abikha",
+  "Obligations of feeding and clothing parents",
+  "Miryam waiting for Moshe Rabbenu",
+  "Masekhet Sotah"
  ],
  "questions": [
   "What rewards are promised for fulfilling the misva of honoring parents?",
-  "What practical obligations are involved in caring for one's parents?",
-  "How does Hashem repay a person for the time they spend assisting their parents?"
+  "How does the gematria of Kabed Et Abikha relate to Mashi'ah ben David?",
+  "What practical duties are included in caring for one's parents?",
+  "How does the story of Miryam illustrate Hashem's reward for time spent helping family?"
  ],
  "quality": "poor",
  "terms": "hashem need care take according brings closer day doctor gemara health make maryam mentioned moshe rabbeinu shopping should sick sure theyre value waited",

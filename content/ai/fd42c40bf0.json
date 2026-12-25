@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:7mmhubryh",
  "title": "VID-20261119-WA0000",
@@ -8,64 +8,59 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Pele Yoes on Honoring Parents",
-   "about": "Pele Yoes, Kibud Ab Va'em, listening to parents"
+   "title": "Teachings of the Pele Yoes on Kibbud Ab Va'Em",
+   "about": "Halakhot of Kibbud Ab Va'Em and listening to parents"
   },
   {
    "at": 49,
-   "title": "Parental Wisdom and Generational Gaps",
-   "about": "youth attitudes, technology, wisdom gained through age"
+   "title": "Respecting Parental Wisdom",
+   "about": "wisdom gained with age and avoiding disrespect"
   },
   {
    "at": 94,
-   "title": "Synagogue Honors vs. Kibud Ab Va'em",
-   "about": "opening the Hehal, Sandak at Berit Mila, voluntary misvot"
+   "title": "Synagogue Honors and Priorities",
+   "about": "Petihat HaHekhal and serving as a sandak at a Brit Mila"
   },
   {
    "at": 154,
-   "title": "The Weight of Misvat Aseh De'Orayta",
-   "about": "biblical commandment to honor parents, neglecting essential misvot"
+   "title": "Fulfilling a Misvat Aseh DeOrayta",
+   "about": "biblical commandment of honoring parents versus customs"
   }
  ],
  "unsupported": [
   "pele",
   "yoes",
   "vaem",
-  "attitudes",
-  "children",
-  "feel",
-  "superior",
-  "modern",
-  "contrasts",
-  "enthusiasm",
-  "synagogue",
-  "hehal",
-  "serving",
   "biblical",
-  "commandment",
+  "obligation",
+  "contrasting",
+  "tendency",
+  "prioritize",
+  "voluntary",
+  "synagogue",
   "parental",
-  "gaps",
-  "weight",
+  "priorities",
   "misvat",
   "aseh"
  ],
  "claims": [
-  "Rabbi Bassoul reviews teachings from the Pele Yoes regarding Halakhot of Kibud Ab Va'em. (The name Rabbi Bassoul is not mentioned in the transcript)"
+  "Rabbi Bassoul explains teachings from the Pele Yoes regarding the Halakhot of Kibbud Ab Va'Em: Rabbi Bassoul is not mentioned in the transcript."
  ],
- "summary": "Rabbi Bassoul reviews teachings from the Pele Yoes regarding Halakhot of Kibud Ab Va'em. He addresses generational attitudes where children may feel superior to parents because of technology and modern experience. He also contrasts the enthusiasm people have for synagogue honors like opening the Hehal or serving as a Sandak with fulfilling the biblical commandment to honor parents.",
+ "summary": "Rabbi Bassoul explains teachings from the Pele Yoes regarding the Halakhot of Kibbud Ab Va'Em. He discusses the biblical obligation to respect parents, contrasting it with the tendency to prioritize voluntary synagogue honors.",
  "subjects": [
-  "Kibud Ab Va'em",
+  "Kibbud Ab Va'Em",
   "Pele Yoes",
-  "Misvat Aseh De'Orayta",
-  "Petihat HaHehal",
+  "Misvat Aseh DeOrayta",
+  "Petihat HaHekhal",
   "Sandak",
-  "Berit Mila",
-  "Wisdom of elderly parents"
+  "Brit Mila",
+  "Respect for parents"
  ],
  "questions": [
-  "What does the Pele Yoes teach about listening to parents' guidance?",
-  "Why might younger generations mistakenly view their parents as old-fashioned?",
-  "How does the commandment of Kibud Ab Va'em compare to synagogue honors like opening the Hehal or being a Sandak?"
+  "Why does the Pele Yoes stress following parents even when one disagrees with them?",
+  "How does Kibbud Ab Va'Em rank in comparison to voluntary misvot?",
+  "Is opening the Hekhal considered a biblical commandment or a rabbinic obligation?",
+  "Why do people sometimes pursue voluntary synagogue honors while neglecting honoring parents?"
  ],
  "quality": "poor",
  "terms": "people parents torah good even left listen person smart take yisrael careful come dont echad honor law lomuzvade love mazda mezvah night open running tell words able according afraid ashreheim asim avdeleka aykhan baad babanim become bid bnai bota brit call calling continues day deorayta dhammas disrespect doesnt easy eda every everyone example experience fashioned father fortune fulfilling generation gets give glad god hadikhar hakehshirim hashem hashubah heard ignoring ill important jumping kavod ketog kibuda kids killed lakhot life looks lord lyokhehem make meaning meod mezvod mila misbod mizbah mizbo mizma moped neglecting old older orayta oraytah pay peace peleaeus rabbah rabbanan rabbi rav read remove respecting sandak secret shortcut should shouldnt show sickness since slide somebody southern still talking technology testified themselves therefore thinking time times tinun training translating understand understands upon using vahem vote wisdom wow wrong yourself yudhav",

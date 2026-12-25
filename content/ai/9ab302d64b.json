@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6EpsmNXnHIfDPk52GqarMb",
+ "title": "Rabbi Ike Hanon – Pesahim 62b, The Aged-Out Pesach | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "An aged-out Korban Pesach",
+   "about": "Ha-Pesach she-avra shinato and defaulting to Shlamim"
+  },
+  {
+   "at": 207,
+   "title": "Rabbi Eliezer and Rebbe Yoshua on Erev Pesach",
+   "about": "Slaughtering an aged-out animal or asham L'Shem Pesach"
+  },
+  {
+   "at": 409,
+   "title": "Applying the logic of ho'il",
+   "about": "Rav Huna questioning Rabbi Eliezer on year-round status"
+  },
+  {
+   "at": 561,
+   "title": "Zevach Pesach Hu",
+   "about": "Rav Pappa explaining why ho'il does not apply year-round"
+  },
+  {
+   "at": 712,
+   "title": "Rabbi Simlai and Rabbi Yohanan",
+   "about": "Learning Sefer Yuhassin and the mention of Bruria"
+  },
+  {
+   "at": 972,
+   "title": "Lishmo versus le'okhlav",
+   "about": "Differences between slaughtering lishmo and for its eaters"
+  }
+ ],
+ "unsupported": [
+  "status",
+  "rulings",
+  "recounts",
+  "differs"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon analyzes an animal that aged out of its status as a Korban Pesach and defaulted to a Shlamim, comparing the rulings of Rabbi Eliezer and Rebbe Yoshua on Erev Pesach. He examines the Gemara's discussion of ho'il and the answer from the pasuk Zevach Pesach Hu. The class also recounts Rabbi Simlai learning from Rabbi Yohanan about Sefer Yuhassin and the reasons why lishmo differs from le'okhlav.",
+ "subjects": [
+  "Ha-Pesach she-avra shinato",
+  "Rabbi Eliezer and Rebbe Yoshua",
+  "Defaults to a Shlamim",
+  "Zevach Pesach Hu",
+  "Principle of ho'il",
+  "Rabbi Simlai and Rabbi Yohanan",
+  "Sefer Yuhassin and Dibre HaYamim",
+  "Bruria learning halakhot",
+  "Lishmo versus le'okhlav",
+  "Four blood avodot"
+ ],
+ "questions": [
+  "What is the status of an animal designated for Korban Pesach that aged out after its first year?",
+  "Why does Rabbi Eliezer declare an animal pasul if slaughtered on Erev Pesach for another purpose?",
+  "How does the Gemara answer the question on Rabbi Eliezer regarding ho'il?",
+  "Why did Rabbi Yohanan refuse to teach Sefer Yuhassin to Rabbi Simlai in three months?",
+  "What makes the slaughter of lishmo ve-shelo lishmo different from le'okhlav ve-shelo le'okhlav?"
+ ],
+ "quality": "good",
+ "terms": "pesach year thats bring pasul lshem posel since dont round doesnt hes hoil meaning animal brought question eliezer ere korban youre sake first hashem lishmo rabbi saying should teach whole old shlamim years eat good kosher leg rebbe theres three aged apply ben bizmano passage time torah already always bad birthday body cant dangerous day didnt eaten even four lishma means months part people rav sheep slaughtered thank weve able amar answer applies blood book call comes commentary eaters eating find genius goof halakot happens hell idea invalidate korbanot lamb last lehumra leokhlav lineage lookhlav makshir potential prayed problem psul second services shes shlami special tried vshalo within wrong yuhassin according achirim against answers anyway asked back becomes big boom born byachid called came case cases cities combination communal couldnt deen defaults designate dirt divre either elet end entire exactly explanations fit following gave gears gemara goes halacha halakha hapapa hayamim huna ill individual introduce invalid islamim itd kapara kasher kazai kazaita learned life lishem live lord machshava machshir mativ meat mishnah next nishmaa number others pesachu point possible prohibition rabbis rashi rest sefer shana shmo slaughter small specifically stretched supposed talking tells thinking thought threw trash treat try type types use vshilo ways wont worried yeshno yeshua yochanan yohanan yoshua zedekah zeva zevach 14th abruriah absolutely achieve actual affect age ages ahead ala alishma allowed amad amil animals anytime asham ashi ashlamim avodot avra avunab azil baalim babil balim bar barba beliezer besiburke biela bilo bin birthdays bizmanon brings brit brother bruria bull byohanan calls carry chachamim chad charles chasda chodesh chops chorban chronicles clump coincidentally combos come completed concludes confused contaminate contaminates correct court dalet damar daughter debilia default defend designated destined detail difference direction directions dividing eater eel else embarrass english eno equally erev exaggeration example exchange explain explains external extra ezer fact family father finally finish forced fourth frustrated gabbana gersh gets getting giants give gmara goat guess gufo gulf hanayana hapensach hasa hashan hatat history hoyil huge husband hybrid ibn ibnu identify iith ishuloloklav israel isul isur jewish kafyeh kala kashe kavanah khlaav kodam kodesh koran korbanos kra later law learn learning least leh lehi lei lekula limitation limited line lineages lines lishmat listen locate lod lodhi logic lokhlav longer look love lslamim maai made make makes makhut man mara married mashava master matir matthew mehechanat meir mentioned mess milah mishnaya mitzvah naan nabi nahrdaa nema newborn nisan nooklav obviously outside owners page pastoral pasuk pasulot pasur perfectly person pest phase phenomenal picked pile place places plan poison posele poselet posil possell possibility possil post postale postelit pray probably psoul psual qualify qurban rahasta realizing reason reasoning reasons rebisi rebiyohanan redder remember requires restrictions ribi rosh rug salah salvage seen sel sense setem seven shakal shalom shanehatam shaqil shavrashinato shavrashinatoh sheepman shekita shelo sheloh shem shemot shilol shinato shinoi shinoy shohet shonato shouldnt shut simlai sins six somebody sounds spot start stay still story stretch stricter tabanah tahi take talented tamen tamidat tanahim tanaim taught teaching tell teradyon theyre titania today ton tradition ubizmano umar understood unlocatable uses using vamartem vartseh vekae versus vgufo vigmara vkhen vote vsheloh vsibur walking washington went whatever whats whos wide wife worlds worst yashar yav yihus yodalit youve yuhasim zachar zevar",
+ "words": 3212,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

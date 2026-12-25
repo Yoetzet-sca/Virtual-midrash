@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:udnh59kdr",
+ "title": "VID-20261116-WA0011",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Kibbud Ab Va'Em",
+   "about": "Kibbud Ab Va'Em and the three partners in a person"
+  },
+  {
+   "at": 47,
+   "title": "Gratitude and Hakarat HaTob to Parents",
+   "about": "showing Hakarat HaTob and taking care of parents"
+  },
+  {
+   "at": 94,
+   "title": "Hashem as Partner and Future Halakhot",
+   "about": "Hashem's partnership and preview of upcoming halakhot"
+  }
+ ],
+ "unsupported": [
+  "introduces",
+  "vaem",
+  "emphasizing",
+  "fundamental",
+  "duty",
+  "hatob",
+  "dedication",
+  "hashem",
+  "creation",
+  "directly",
+  "tied",
+  "previews",
+  "upcoming",
+  "lessons",
+  "specific",
+  "fulfilling",
+  "future"
+ ],
+ "claims": [],
+ "summary": "Rabbi Bassoul introduces the topic of Kibbud Ab Va'Em, emphasizing the fundamental duty of showing Hakarat HaTob to one's parents for their care and dedication. He explains that parents and Hashem are partners in a person's creation, meaning that honoring one's parents is directly tied to honoring Hashem. Rabbi Bassoul previews that upcoming lessons will explore the specific practical halakhot of fulfilling this misva.",
+ "subjects": [
+  "Kibbud Ab Va'Em",
+  "Hakarat HaTob",
+  "Three partners in man",
+  "Honoring parents",
+  "Honoring Hashem",
+  "Halakhot of Kibbud Ab Va'Em"
+ ],
+ "questions": [
+  "Why does a person have a duty to show Hakarat HaTob to their parents?",
+  "Who are the partners involved in the creation of a human being?",
+  "How is honoring one's parents connected to honoring Hashem?"
+ ],
+ "quality": "poor",
+ "terms": "person parents people gratitude care doesnt give should show vote discuss halakhot honoring hurt life mezbah name next part reward showing three torah word aba abiv alikhut amen apply avaim bareh birakha body bow buddha buddhas came christ commandments day didnt eem eternal except fact favor first good hakaratatov helechot hem honor humans iman important jesus kbh kibbut kibbutu kibuda kindness long lord make making man may means mezvahat mind nuh olam partner partners physical possible purpose put raising robotei seferah shame shes shouldnt sibad sleep sure take taking ten thats therefore theres theyre time tongue took tovar vahem vem week world yamim year years yotu",
+ "words": 376,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4q6mlntqfdtXLXPkL4rwxm",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 26 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tamanu Mir'a'ot and Sins in Galut",
+   "about": "Tamanu Mir'a'ot, troubles in exile, stubborn hearts"
+  },
+  {
+   "at": 113,
+   "title": "Tilting the Scales and Defending the People",
+   "about": "Gemara on fifty-fifty, silencing the Satan, finding good points"
+  },
+  {
+   "at": 337,
+   "title": "Moshe Rabbenu and the Thirteen Midot",
+   "about": "revelation to Moshe Rabbenu, Thirteen Midot of Rahamim"
+  },
+  {
+   "at": 392,
+   "title": "Al Ta'as Imanu Kala",
+   "about": "holding back judgment, not erasing names from the book"
+  },
+  {
+   "at": 505,
+   "title": "Tents of Yaakov and the Sanhedrin",
+   "about": "remembering the Torah, rebuilding the Sanhedrin, Kippur prayers"
+  }
+ ],
+ "unsupported": [
+  "thirteen",
+  "asks",
+  "show"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton examines the paragraph Tamanu Mir'a'ot said during the Selihot on Kippur before the Thirteen Midot of Rahamim. He explains how the Jewish people acknowledge their sins and troubles in Galut while asking Hashem to silence the Satan and find their positive points. He also reviews the prayer Elohenu Ve'elohe Abotenu Al Ta'as Imanu Kala, which asks Hashem to show mercy and rebuild the Sanhedrin.",
+ "subjects": [
+  "Tamanu Mir'a'ot",
+  "Anshe Emuna Abadu",
+  "Selihot of Kippur",
+  "Thirteen Midot of Rahamim",
+  "Moshe Rabbenu",
+  "Olam Haba scale of fifty-fifty",
+  "Sanhedrin"
+ ],
+ "questions": [
+  "What theme is addressed in the paragraph Tamanu Mir'a'ot during Selihot?",
+  "Why do we ask Hashem to silence the prosecutor and bring a defender?",
+  "What does the Gemara teach about Hashem tilting the scale for someone who is fifty-fifty?",
+  "What requests are made in the paragraph Elohenu Ve'elohe Abotenu Al Ta'as Imanu Kala?"
+ ],
+ "quality": "good",
+ "terms": "hashem dont mercy good therefore people paragraph still crying different saying sins tamanu actions behavior bring come compassion god moshe prayers sinned theres troubles weve asking attributes befallen book connected day despite erase even find great kippur look miraot mouth names ourselves paragraphs perfect restore somebody stubborn thats trouble whos yisrael youre allow answer back bad became bmishpat comes completely constantly exile fascinating front gear gods help household idea imanu jewish judgment justice kala low loyal merciful midot miraod munah need perfectly person prosecutor punish rabbeinu rebuke recitation return revealed sanhedrin scales shea should silence sin someone taas take talk tell tense terrible time times tohez turn twisted types upon ways yadecha yet acknowledging alerts allowed alyon ami amysael anger anshay anshei anyway appealing asked astonished automatically avadu avoteinu awareness ayah badinu based beautiful become begins bevor cause cease challenges change claims close closing coming committed continue court create cry daat decree dedicated defend deserving destroyed destruction disappear doesnt done dust edatino elitz eloheinu emuna end ends enter entrances eternal everybody evil evils excuses faced finished fix forget forgive forgiveness form forth functional galut galutzah gemara gimmel goodness haba hainu hand hard hashems havent hear heart hearts heres hide high hold holiday hope hopefully imperfections imprisoned institutions inu israel judge justify kachim keep kindness known kuf lach lead leads libeinu life lines lips loss lost love make mazik meaning means mechahi meolam milits mind mishpat missarot morning munavada name nechdecha necked never next open opposed order overcome petal pitiful please positives positivity poured pray praying precede print pronouncing protect rachamecha rahamim rather reach recognize recognizes recognizing referring reflection reflections regret religious rely remember rish saddik sar satan saw scare screamed section sedic semicircle send sense service shemenu sheorifahumamlimahnechno silchay silent silihot sinners sinning sit speaking speaks stand starting stay stiff straight support supporting talking tam tashashku tashin telling tells though three throughout tilt tilts tochicha torah tov towards true try trying tul turning tzaddik ulam understand understanding used value veelohi veikesh vim wants weakened whenever wine work wrong yaakov yagid years yeshua yom yourself youth yushrenu zahkino zoeik",
+ "words": 1299,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
