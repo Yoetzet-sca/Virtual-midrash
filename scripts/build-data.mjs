@@ -255,6 +255,34 @@ for (const url of FIXTURES ? [] : settings.probe || []) {
     console.log(`? Probe ${url} → ${feedUrl} — "${f.title}", ${f.items.length} classes, newest "${f.items[0]?.title}" (${f.items[0]?.date.slice(0, 10)})`);
   } catch (e) { console.log(`? Probe ${url} failed: ${e.message}`); }
 }
+// ---- Daily Halakhah from birkathatorah.com (Mr. Morris Arking's own site, added with his agreement) -----------------
+// The site has no podcast feed; its archive page reads this list, so the app reads the same one. Each halakhah is a
+// short recording that stays on his site and plays from there in the app's own player. They carry no length, so the
+// AI step (which only takes classes over two minutes) leaves them alone.
+for (const src of settings.halakhaSites || []) {
+  try {
+    if (!teachers.some((t) => t.id === src.teacherId)) throw new Error(`no teacher "${src.teacherId}"`);
+    const origin = new URL(src.api).origin; const found = [];
+    for (let start = 0, total = Infinity; start < total && start < 20000; start += 100) {
+      const q = new URLSearchParams({ 'filters[status][$eq]': 'archived', populate: 'audio', 'sort[0]': 'date:desc', 'pagination[start]': String(start), 'pagination[limit]': '100' });
+      const res = await fetch(`${src.api}?${q}`, { signal: AbortSignal.timeout(30000) });
+      if (!res.ok) throw new Error(`${res.status}`);
+      const page = await res.json();
+      total = page.meta?.pagination?.total ?? 0;
+      if (!page.data?.length) break;
+      found.push(...page.data);
+    }
+    let added = 0;
+    for (const d of found) {
+      const a = d.attributes || {}, file = a.audio?.data?.attributes?.url;
+      if (!a.title || !/^\d{4}-\d{2}-\d{2}$/.test(a.date || '') || !file) continue;
+      classes.push({ id: `${src.id}:${d.id}`, teacherId: src.teacherId, title: String(a.title).trim(), date: `${a.date}T12:00:00.000Z`, durationSec: 0, audioUrl: new URL(file, origin).href, image: '', link: `${origin}/halacha/${d.id}`, topic: src.topic || 'Halakha', kind: 'audio' });
+      added++;
+    }
+    console.log(`✓ ${src.name}: ${added} recordings (of ${found.length} listed)`);
+  } catch (e) { console.log(`  ! ${src.name}: could not be read (${String(e.message).split('\n')[0]}); its recordings are missing from this update`); }
+}
+
 // ---- The old site's own archive ---------------------------------------------------------------------
 const docs = [];
 {

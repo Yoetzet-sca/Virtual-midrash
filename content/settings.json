@@ -265,5 +265,14 @@
       "teacher": "Rabbi Yehuda Azancot",
       "url": "https://open.spotify.com/show/0UTv2vJOErWbuwy3Ljec70"
     }
+  ],
+  "halakhaSites": [
+    {
+      "id": "bh",
+      "name": "Daily Halakhah (birkathatorah.com)",
+      "api": "https://birkathatorah.com/api/daily-halachas",
+      "teacherId": "morris-arking",
+      "topic": "Halakha"
+    }
   ]
 }
