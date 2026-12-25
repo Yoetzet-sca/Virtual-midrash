@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:1508027e-a108-4029-951e-88044460c5a2",
+ "title": "Ḥullin 11 - Majority Rules",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Counted Majority Versus Statistical Majority",
+   "about": "source for majority, judges, stores, Yibum with minors"
+  },
+  {
+   "at": 419,
+   "title": "Rejected Proofs: Korban Olah and the Fat Tail",
+   "about": "brain membrane, checking whole limbs, spinal column"
+  },
+  {
+   "at": 975,
+   "title": "Proofs from Eglah Arufah and Para Aduma",
+   "about": "atonement, whole heifer, red heifer as chatat"
+  },
+  {
+   "at": 1216,
+   "title": "Yom Kippur Goat and Striking a Parent",
+   "about": "Azazel cliff, lottery, biological father assumption"
+  },
+  {
+   "at": 1601,
+   "title": "Murder Cases, Autopsies, and Nivul Hamet",
+   "about": "victim as terefa, autopsy, saving life, knife wound"
+  },
+  {
+   "at": 1932,
+   "title": "False Witnesses and Shehita of the Esophagus",
+   "about": "testimony, kasher zamam, checking esophagus, minority"
+  }
+ ],
+ "unsupported": [
+  "trials",
+  "obligation",
+  "compared",
+  "versus",
+  "goat",
+  "striking"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explores the Gemara in Hullin regarding the source for relying on a statistical majority when the majority cannot be counted in front of us. He analyzes potential proofs from animal offerings, Eglah Arufah, the red heifer, and capital trials. He also examines how the obligation to follow the majority applies when checking is impossible compared to when checking is possible.",
+ "subjects": [
+  "Statistical majority versus counted majority",
+  "Eglah Arufah",
+  "Para Aduma",
+  "Capital punishment and terefa",
+  "Nivul Hamet and autopsies",
+  "False witnesses and kasher zamam",
+  "Shehita and checking the esophagus",
+  "Yibum and minors"
+ ],
+ "questions": [
+  "What is the source in the Torah for following a statistical majority?",
+  "Why does capital punishment rely on the assumption that a murder victim was not a terefa?",
+  "When does saving a life override the prohibition of Nivul Hamet?",
+  "How does the law of shehita demonstrate that we follow the majority when an animal cannot be checked?"
+ ],
+ "quality": "good",
+ "terms": "majority terefa check follow therefore case even cut theres dont punishment capital first whole thats witnesses cannot hole proof set yibum youre shechita animal korban law cant defendant father give open tail person animals head autopsy break kosher pasuk people should torah wait allowed another cases killed means minor mother murder must pesach rather still vertebrae able brain burn child children esophagus kill membrane neck pieces second worry assume based bimeir count example fertile front hes however learn limbs make place someone yet alive bone death eat heres intact leave meat minority order permitted possible rav sacrifice source talking testimony theyre time according answer came comes doesnt fat hamet healthy husband judges life meaning murderer never skull stabbed successful take tell together amad anyway bones bring brother dead entirely fact find good grow guy important inside kedashim killer man mighty non organ organs parts perforated problem prove rely rule since statistical sure though timima victim whats whether act already although apply asking assuming attempt azazel back body born completely court didnt dna either false falsely gemara general given grows heart hitting kidneys kills last liars likely look lottery months mothers mountain nivul nowadays opposite penalty possibility prison question save severed smaller spot testified three till true wasnt wont world wrong yavam zamam zomim adayot against agree applies arufah ask atones azar bar biological boy brings burned burning burnt butchers chatat clear coal context convict damage depending die dies difference differently dim dima eating edim eglah entire equal every faithful favor fourth future gets guardian halitza happened himself hits illness impossible join joined judge kana kasher killing kovan lashem least limb live long looking looks major matter might mishtaleach mishum murdered name need nine obviously olah piece precisely probably prohibited put quite rabim read reads reason rebi regarding rumors saying selling shekita shouldnt side simple sireidim son split statistically statistics supposed suspect teaches technically temima testing third throw uphold use valid velechu violating werent weve without witness wonders words work wouldnt yavamah youd youll zomemin acceptable accepted acha achadeh actions additional adonai aduma advise afterwards ailonit ale always amen amri amrin answers anymore arav arayot arent ariv around ashe assumes astounding atia atiyah atonement atya autopsies avoid badly baruch basamot bat bayalan bear beforehand benefit besides betasurim big birth biyanay bleed bnau bom bottom boys breaking breaks broken brought butcher calls carcass care carry cause caused causes certain challenge chance chazakah cheated checking chedbo chei childs chiyuv choose chulin chutashidra clearly cliff collect column come conceived consideration considered couldnt course crack crime criteria damaged damalachamana darach davas davina day dealing deber deceased defatak dele desert deserves died discounting disease dispute distinct donation dufa duma eaten eglad ela else enough etiba ever everybody everyone exactly examples except exception executed exists expect family faraway fatherhood fifth file final finds fits flaw flesh following follows food found fulfill gamada generally girls glarufah goes grew grown guarantee guard guilty haaliyah hachamana halacha half halfway hamechatech hands happens hasheh hashem heads health heifer height hell help high holes home hook identical identify immorality imohabushim incarcerated include includes including indeed infertile information ingredients injustice interesting interpretation invalid isnt ive jail jailer justice kaashel kadashim kaman kami kamina katan kegon kid kigon kinds kippur knife known knows kolban label lahashem lamb later laws learned leaving lehatot less leulam liable light lintot lots lraot lung lying maachad maamayik made main malicious manam mari married marries may maynaf mealiyad meedim memal middle midrash mimai mimay minelan minors misair mishnah mizbeach mizbech mor mostly mri murders mutilating mystery nachman necessarily neither nevertheless nifsika nivol nivu nobodys normally note number object offer offered offers ones opinion otherwise packaged para parah parak parents particular perhaps pervert perverting pesukim point possibly potentially presume previous principle problems prohibition proper protector provide purification purpose rabbi rabbis ravina rays reach realize rebiyanay regla regular reject relying remain remember require required respect rest rich ritual ruba rump sacrificeable sair sanedzin segments seila seirim send sending series serve sever sexual shana shanahem shavim shdir sheep shema shes shevirat shimi shiyu shops sides similarly sin sinews sister situation skin slept slightly slit somehow somewhat somewhere speak speaking special spinal stab stakes statistic store street stringency stuff sufficient surgery swear swears taaneh tamimah tarefa taruba taught temimah terefot terepha terminal torn totally towards town translate trends tried truly trusted truth turn turns ufa uktana unfaithful union used value vamen vasitem vasodech vchitema vegetarian velakach vgomed vigidim violate violated vlaita vlo ways wed went whatever whos whose widow wisdom women works worried yaakov yava yavama yevama yibom yiboum yisrak yohabive yom zil",
+ "words": 6376,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

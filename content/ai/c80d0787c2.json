@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:aba01208-cfe1-49c4-a3da-9dec20c34d3d",
+ "title": "Unpacking Midrash - Beshalah, Episode 1 - Enjoy the Process",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Circuitous Route Out of Misrayim",
+   "about": "opening pasuk of Beshalah and Hashem guiding the people through the desert"
+  },
+  {
+   "at": 52,
+   "title": "Avoiding War and the Attack of Amalek",
+   "about": "fear of war, Eretz Pelishtim, and the war with Amalek at the end of the Perasha"
+  },
+  {
+   "at": 112,
+   "title": "The Midrash on Why Not the Straight Route",
+   "about": "Midrash explaining that Torah would take root in their bodies through the desert"
+  },
+  {
+   "at": 160,
+   "title": "The Process Versus the Destination",
+   "about": "learning faith through the man and drinking from the well"
+  },
+  {
+   "at": 232,
+   "title": "Learning to Share and Matan Torah",
+   "about": "slaves learning to share and Moshe Rabbenu teaching Torah in the desert"
+  },
+  {
+   "at": 279,
+   "title": "Appreciating the Step-by-Step Process",
+   "about": "having goals without rushing, hippazon, and valuing the journey"
+  }
+ ],
+ "unsupported": [
+  "allowed",
+  "absorb",
+  "account",
+  "reflects",
+  "valuable",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores why Hashem led the Jewish people on a circuitous route through the desert instead of the direct route to Eretz Yisrael. He examines a Midrash explaining that the time in the desert allowed the people to eat the man, drink from the well, and absorb the Torah. From this account, he reflects on how the journey and its lessons can be more valuable than rushing to the destination.",
+ "subjects": [
+  "Perashat Beshalah",
+  "Circuitous route in the desert",
+  "The attack of Amalek",
+  "Midrash on the route from Misrayim",
+  "Eating the man",
+  "Water from the well",
+  "Moshe Rabbenu teaching Torah",
+  "Value of the journey over the destination"
+ ],
+ "questions": [
+  "Why did Hashem lead the Jewish people through the desert on a circuitous route instead of the short route?",
+  "If the longer route was meant to avoid war, why did Amalek attack the people anyway?",
+  "What answer does the Midrash give for why Hashem did not take the direct route?",
+  "What lessons did the Jewish people learn from the man and the well in the desert?",
+  "Why is the process sometimes more valuable than the final destination?"
+ ],
+ "quality": "good",
+ "terms": "route destination circuitous hashem important jewish learn people take torah process war desert getting journey straight anyway back elohim eretz fear final finish great line midrash should sometimes takes wont along amal antiby basic cant conversation day didnt drink encounter end enter hostile instead learning life light long make mitzrayim mitzvahim new nothing parashat part pelishtim question quote share step theyll theyre time took week weeks without worth yamsuf yisrael amalek anamakom answers antiskula appreciate appreciating area aritz around ask asks ate attacks automatically avoid baderech bahibhishalak baruch beed begin ben bilo biratam bodies bpeshuta bshalach build challenges chippazon class close comes cross cut derek diminishing direct directly dont easier eating else environment every everyone experience experiencing fact faith family famous faster felishtim find follows goals goes guided haam haan hakadosh happen happened happens harigila hembi hevi hope impending incredible ingredients jack kriyat lama land last leave leaving lesson lessons logic longer lose man matan memory mentioned midbad midbar milhamah miracle miriam misrahima miss mitzanaim mitzvot moshe nacham necham need night number offers officially opening opportunities panahot parasha parashah paros pasuk penginachim peshalach point product quickly rabbeinu refrigerator reminds risk root running rush rushing sent shavu shavua sheds short sit slaves sleep speak sponsored taught telimina thank thats therefore theres tov trust turn understand unpacking vision vlo water waters writes yaakov",
+ "words": 890,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

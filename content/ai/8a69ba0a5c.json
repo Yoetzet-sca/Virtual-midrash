@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:21TKA9LBxObrAGf6FHBaWS",
+ "title": "Rabbi Ike Hanon | Lighting Procedures for Shabbat Hanukkah | Breakfast Class",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Calculating Oil and Wax for Friday Afternoon",
+   "about": "Friday night Hanukkah, sunset, Set Hakokhabim, oil amounts"
+  },
+  {
+   "at": 93,
+   "title": "Rules for Lighting and Singing at Home",
+   "about": "relighting, Shabbat candles, Hanerot Halalu, singing"
+  },
+  {
+   "at": 193,
+   "title": "Going to Shul on Friday Night",
+   "about": "minhag of Hasidim and Mekubalim, leaving for shul"
+  },
+  {
+   "at": 254,
+   "title": "Praying Minha Gedola on Friday of Hanukkah",
+   "about": "Minha Gedola, Bet HaMikdash menorah, afternoon korban"
+  }
+ ],
+ "unsupported": [
+  "calculation",
+  "must",
+  "used",
+  "calculating",
+  "rules"
+ ],
+ "claims": [],
+ "summary": "Rabbi Ike Hanon discusses the halakhot and procedures for candle lighting on Friday afternoon when Shabbat falls during Hanukkah. He explains the calculation for how much oil or wax must be used so the candles stay lit for a half hour after stars come out. He also discusses the reasons for praying Minha Gedola before lighting the menorah at home.",
+ "subjects": [
+  "Oil and candle amounts for Friday night",
+  "Set Hakokhabim calculation",
+  "Lighting Hanukkah candles before Shabbat candles",
+  "Rules if candles go out on Shabbat",
+  "Singing Hanerot Halalu",
+  "Minha Gedola on Friday",
+  "Afternoon korban and the Bet HaMikdash menorah"
+ ],
+ "questions": [
+  "How much oil or wax should be put into Hanukkah candles on Friday afternoon?",
+  "Can a person relight a Hanukkah candle if it goes out on Friday night?",
+  "Which candles are lit first on Friday afternoon, Hanukkah candles or Shabbat candles?",
+  "Why do many people pray Minha Gedola before lighting the menorah on Friday?"
+ ],
+ "quality": "good",
+ "terms": "candles minutes friday light lit sunset hour lighting night pray thats time candle hanukkah oil shabbat year amount shul first good half make put come enough even extra hours keep mind quarter sing start stay sure talking three top twice wax youre afternoon cant chazan correct couple falls home menorah mincha minhag people person prayer reason school speaking stars thank theres accordingly account add afterwards always amongst approximately arbit around arrange away back beautiful beit believe benchah broken brought calendar circumstances coming common corban corresponding corresponds course covered cups definitely depends different doesnt dont earlier edola especially everybody exactly figured flexibility forbid fridays fun generally generous getting god goes gotta haa halachot halakhot halukah hamikdash han hanero hanukkahs happen hasidim hold hug important ish itll kochavit korban lasts late later least leave left length lenient less lift lighter lightning likely long look maasur man market men menchagidola menchah menhah mikubalim min minhad minhah morning next obligation opinion order others parenthetically please plus possible potential preferable procedural prominent range reasons regular relight result routine safe schedule second setak shlomo should shouldnt singing size starts supposed take takes talalu technically therefore try use usually weekday weeks whatever whos wont work youll youve",
+ "words": 1045,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

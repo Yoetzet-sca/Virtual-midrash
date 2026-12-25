@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1ahQS6IYFYJqsbX70KwGZ4",
+ "title": "Daily Mishna #96: Peah 6:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Declaring Produce Ownerless and Terumot",
+   "about": "Hefker, Terumot and Ma'asrot, Kohanim and Leviim"
+  },
+  {
+   "at": 59,
+   "title": "Bet Shammai on Ownerless Property for the Poor",
+   "about": "Bet Shammai, Aniim, leket and peah"
+  },
+  {
+   "at": 108,
+   "title": "Bet Hillel and the Comparison to Shemitah",
+   "about": "Bet Hillel, Shemitah, rich and poor"
+  },
+  {
+   "at": 154,
+   "title": "Bundles Left in the Field and Shikha",
+   "about": "bundles, kav, four kav, shikha"
+  },
+  {
+   "at": 262,
+   "title": "The Rambam on Bundle Size Limits",
+   "about": "the Rambam, bundle size, Bet Hillel, Bet Shammai"
+  }
+ ],
+ "unsupported": [
+  "alone",
+  "laws",
+  "exemptions",
+  "among",
+  "schools",
+  "comparison"
+ ],
+ "claims": [],
+ "summary": "This class explores a Mishna discussing disputes between Bet Shammai and Bet Hillel regarding ownerless produce and bundles left in a field. It covers whether property can be made ownerless for poor people alone, comparing this to the laws of Shemitah and exemptions from Terumot and Ma'asrot. It also examines whether a bundle of four kav among one-kav bundles counts as shikha according to both schools and the Rambam.",
+ "subjects": [
+  "Bet Shammai and Bet Hillel",
+  "Hefker",
+  "Terumot and Ma'asrot",
+  "Kohanim and Leviim",
+  "Shemitah",
+  "Leket and Peah",
+  "Shikha",
+  "The Rambam"
+ ],
+ "questions": [
+  "Can a person declare produce ownerless only for poor people?",
+  "Why does Bet Hillel compare ownerless property to the laws of Shemitah?",
+  "What happens to bundles in a field that are four times the size of regular bundles?",
+  "How does the Rambam explain the limit of Bet Hillel regarding the size of a bundle?"
+ ],
+ "quality": "good",
+ "terms": "poor take bet bundle ownerless person field four make shammai thats times beit hefkid hillel therefore anybody produce allowed considered even forget half hefker kav making man rich size theyre unique canned comes concept farmer hafqed item mishnah people sheikha shemitah somebody according amount automatically back beti bundles cant come distinct everybody fully give halfway hell hes huge kohanim land leave leaving left maasrot never otam pasuk question regular remember shel shichah taken work youre agree alike amai aniim another arbaat available barrel bech ben beth big bigger call cannot certain characteristic commentaries comments concerning continues counts declares didnt different dispute dont eat einu else find five flute forgetting fruit giving hefked including kabin kashem kol laaniyim lashirim later learns leket lelargue lelomrim lelsay leviim levim likewise limit limited made mahloka makes makhlukah means mitah obligated omnim omreha opinion owner ownership peah pick point product property rambam random remote retain sadeh seems seventh shamai sheikah shi shicha since specific stealing still stranger tadals takes talk talking talks terms theres theyd tirumot ubeti ufqar ushechah veehad whether without word works year youd",
+ "words": 868,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
