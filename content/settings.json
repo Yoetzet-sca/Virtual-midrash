@@ -41,6 +41,13 @@
       "channelId": "",
       "teacherId": "joseph-dweck",
       "aiSummaries": true
+    },
+    {
+      "url": "https://www.youtube.com/@Chazak",
+      "channelId": "",
+      "teacherId": "",
+      "onlyNamed": true,
+      "maxPages": 40
     }
   ],
   "maxVideosPerChannel": 15,

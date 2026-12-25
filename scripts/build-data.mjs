@@ -196,7 +196,7 @@ for (const y of settings.youtube || []) {
       if (!channelId) throw new Error('could not find the channel id — set "channelId" in content/settings.json');
       // With a YouTube API key the whole channel is listed; without one (or if the API fails) the public feed's 15 newest.
       if (process.env.YOUTUBE_API_KEY) {
-        try { all = await allVideos(channelId, process.env.YOUTUBE_API_KEY); whole = true; }
+        try { all = await allVideos(channelId, process.env.YOUTUBE_API_KEY, y.maxPages ? { maxPages: y.maxPages } : undefined); whole = true; } // maxPages: a very large shared channel is read only so far back (50 videos a page)
         catch (e) { warnings.push(`YouTube ${y.url}: ${e.message} — showing only the newest videos`); }
       }
       if (!all) all = parseYoutube(await get(feedUrl(channelId)));
