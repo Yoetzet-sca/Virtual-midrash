@@ -14,9 +14,15 @@ function GiveLivelyForm({ url }: { url: string }) {
   useEffect(() => { const t = setTimeout(() => setLate(true), 7000); return () => clearTimeout(t); }, []);
   useEffect(() => {
     const el = box.current; if (!el) return;
-    const seen = () => { if (el.querySelector('iframe, form, input, button')) setDrawn(true); };
-    const o = new MutationObserver(seen); o.observe(el, { childList: true, subtree: true }); seen();
-    return () => o.disconnect();
+    // "Drawn" is judged by what a person would see: the form's box has grown, or something has been put in it. (The
+    // form arrives in a way that looking for its fields alone did not catch, so "Loading…" stayed up under a form that
+    // was already there.) Looked at when the page changes, and on a timer as well for the first half minute.
+    const wrap = el.parentElement || el;
+    const seen = () => { if (el.offsetHeight > 90 || el.childElementCount > 0 || !!el.shadowRoot || wrap.querySelector('iframe, form, input, button')) { setDrawn(true); return true; } return false; };
+    const o = new MutationObserver(seen); o.observe(wrap, { childList: true, subtree: true, attributes: true });
+    let n = 0; const t = setInterval(() => { if (seen() || ++n > 75) clearInterval(t); }, 400);
+    seen();
+    return () => { o.disconnect(); clearInterval(t); };
   }, []);
   useEffect(() => {
     if (!slug) return;

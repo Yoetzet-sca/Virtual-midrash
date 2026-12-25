@@ -622,6 +622,19 @@ if (readerIssue?.sections?.length) {
 }
 await writeFile(new URL('public/data/app.json', root), JSON.stringify(out));
 // Loaded by the phone only when someone searches.
+// The words said in each class are the bulk of this file (up to 1,200 a class), and the phone has to download and sort
+// through all of it. A word said in a quarter of all classes does not help find one, and the long tail of words said
+// once adds little: each class keeps its 220 most-said words that are not common across the library. This cut the
+// file to under half; without it the full library would be a download of tens of megabytes.
+{
+  const wordsOf = (t) => (Array.isArray(t) ? t : String(t || '').split(/[\s,;]+/)).filter(Boolean);
+  const seenIn = new Map();
+  for (const e of search) for (const w of new Set(wordsOf(e.t))) seenIn.set(w, (seenIn.get(w) || 0) + 1);
+  const tooCommon = Math.max(8, search.length * 0.25);
+  let before = 0, after = 0;
+  for (const e of search) { const all = wordsOf(e.t); before += all.length; const kept = all.filter((w) => (seenIn.get(w) || 0) <= tooCommon).slice(0, 220); after += kept.length; e.t = kept.join(' '); }
+  if (search.length) console.log(`✓ Search words: ${search.length} classes, ${Math.round(before / search.length)} words a class cut to ${Math.round(after / search.length)}.`);
+}
 await writeFile(new URL('public/data/search.json', root), JSON.stringify(search.filter((s) => classes.some((c) => c.sid === s.i))));
 console.log(`\nWrote public/data/app.json — ${teachers.length} teachers, ${classes.length} classes, ${schedule.weekly.length} weekly classes.`);
 [...new Set(warnings)].forEach((w) => console.warn('! ' + w));

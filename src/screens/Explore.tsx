@@ -33,6 +33,30 @@ function AnswerCard({ c, teacher, a }: { c: ClassItem; teacher?: Teacher; a: Ans
   );
 }
 
+type Ready = ReturnType<typeof prepare>;
+// Background work waits for the phone to be idle where the browser can say so, and otherwise leaves gaps, so a tap or a
+// page being drawn always goes first.
+const later = (f: () => void) => { const ric = (window as unknown as { requestIdleCallback?: (f: () => void, o: { timeout: number }) => void }).requestIdleCallback; if (ric) ric(f, { timeout: 400 }); else setTimeout(f, 24); };
+const NOT_READY: Ready = [];
+// Someone is waiting on a search: the preparing goes at full pace (still in slivers, so typing stays smooth).
+let hurry = false;
+type Prep = { index: unknown; classes: unknown; ready: Ready; done: boolean; subs: Set<() => void> };
+let prepNow: Prep | null = null;
+function prepareSlowly(index: SearchEntry[], classes: ClassItem[], bySid: Map<string | undefined, ClassItem>): Prep {
+  if (prepNow && prepNow.index === index && prepNow.classes === classes) return prepNow;
+  const mine: Prep = (prepNow = { index, classes, ready: [], done: false, subs: new Set() });
+  const todo = index.filter((e) => bySid.has(e.i));
+  let i = 0;
+  const step = () => {
+    if (prepNow !== mine) return; // a newer list of classes has arrived; that one is being prepared now
+    const began = performance.now();
+    while (i < todo.length && performance.now() - began < (hurry ? 14 : 8)) { mine.ready.push(...prepare(todo.slice(i, i + 8), (sid) => bySid.get(sid)?.title || '')); i += 8; }
+    if (i < todo.length) (hurry ? setTimeout(step, 0) : later(step)); else { mine.done = true; mine.subs.forEach((f) => f()); }
+  };
+  later(step);
+  return mine;
+}
+
 let words: Promise<unknown[]> | null = null;
 const searchWords = () => words || (words = fetch('./data/search.json').then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).then((j) => (Array.isArray(j) ? j : [])).catch((e) => { words = null; throw e; }));
 
@@ -55,17 +79,32 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   const typing = !!needle;
   // The words to search (every summary and topic) are a separate file. It is fetched as soon as this screen opens, not
   // at the first letter typed, and kept for the rest of the visit: the first search used to wait seconds for it.
+  // It is a large file, so it is not fetched just for opening this screen: it is fetched when the search box is tapped
+  // (a moment before the first letter), or straight away if a search is already typed.
+  const [wanted, setWanted] = useState(false);
   useEffect(() => {
-    if (index || indexFailed) return;
+    if (index || indexFailed || !(typing || wanted)) return;
     let live = true;
     searchWords().then((j) => live && setIndex(j)).catch(() => live && setIndexFailed(true));
     return () => { live = false; };
-  }, [index, indexFailed, tries]);
+  }, [typing, wanted, index, indexFailed, tries]);
   const [allPlaces, setAllPlaces] = useState(false);
   const box = useRef<HTMLInputElement>(null);
   useKeptScroll('explore', index ? 1 : 0);
   const bySid = useMemo(() => new Map(data.classes.map((c) => [c.sid, c])), [data]);
-  const ready = useMemo(() => prepare((index || []).filter((e) => bySid.has(e.i)), (sid) => bySid.get(sid)?.title || ''), [index, bySid]);
+  // Getting the words of every class ready to search is seconds of work on a phone. It used to be done in one go each
+  // time this screen opened, which froze the whole app for those seconds (a tap on Explore changed the address and then
+  // nothing moved). Now it is done once per visit to the site, in the background, a sliver at a time.
+  const prep = useMemo(() => (index ? prepareSlowly(index, data.classes, bySid) : null), [index, data.classes, bySid]);
+  hurry = typing;
+  const [, prepared] = useState(0);
+  useEffect(() => {
+    if (!prep || prep.done) return;
+    const f = () => prepared((x) => x + 1);
+    prep.subs.add(f);
+    return () => { prep.subs.delete(f); };
+  }, [prep]);
+  const ready = prep?.done ? prep.ready : NOT_READY;
   const answersAll = useMemo(() => (slow.length >= 3 ? ask(slow, ready) : []), [slow, ready]);
   const answered = new Set(answersAll.map((a) => a.sid));
   // Results follow the typing a beat behind, so the keyboard never waits on the search.
@@ -91,8 +130,10 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
   // While the results are still catching up with what was typed, the old ones are taken away, not left on show.
   // …and held back until the index of what was said in each class has arrived, so the list is drawn once, in its final
   // order, and never shifts under someone who has started reading it.
-  const behind = slow !== needle || (!!needle && !index && !indexFailed);
-  const looking = behind || (!index && !indexFailed) || !!data.older;
+  // Matches by title and teacher are shown at once. Matches from what was said inside the classes join them when that
+  // (large) list is ready, under a line saying it is still looking. Holding everything back for it meant seconds of blank.
+  const behind = slow !== needle;
+  const looking = behind || (typing && !index && !indexFailed) || (typing && !!index && !prep?.done) || !!data.older;
   // This week's shortcuts
   const now = new Date();
   const todayKey = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
@@ -120,7 +161,7 @@ export function Explore({ data, place: startPlace, pickTopic }: { data: AppData;
     <div className="page">
       <div className="head"><h1>Explore</h1><span className="grow" /><a className="chip outline" href="#/saved">My Classes</a><img className="sca" src="./brand/sca-icon-white.png" alt="Sephardic Community Alliance" /></div>
       <label className="search"><ISearch size={20} /><span className="sr">Search</span>
-        <input ref={box} type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search or ask a question" />
+        <input ref={box} type="search" value={q} onChange={(e) => setQ(e.target.value)} onFocus={() => setWanted(true)} placeholder="Search or ask a question" />
         {q && <button type="button" className="search-x" onClick={() => { setQ(''); box.current?.focus(); }} aria-label="Clear search">×</button>}
       </label>
       <FilterBar data={data} base={needle ? everyFound : data.classes} reading={needle ? filterDocs(everyDoc, filters, prefs).length : allDocs.length} />

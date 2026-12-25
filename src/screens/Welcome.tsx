@@ -23,12 +23,22 @@ export function Welcome({ data, onDone }: { data: AppData; onDone: () => void })
   // While the search box has the keyboard up, the Start button steps aside: on a phone the keyboard and the button
   // together left room for one row of teachers.
   const [typing, setTyping] = useState(false);
+  // The surer sign on a phone is the screen itself getting shorter when the keyboard comes up (on Android the search
+  // box can lose "focus" while the keyboard is still open, which brought the button back).
+  const [keyboard, setKeyboard] = useState(false);
+  useEffect(() => {
+    const vv = window.visualViewport;
+    let tallest = Math.max(vv?.height || 0, window.innerHeight);
+    const look = () => { const h = Math.min(vv?.height || window.innerHeight, window.innerHeight); tallest = Math.max(tallest, h); setKeyboard(h < tallest - 140); };
+    vv?.addEventListener('resize', look); addEventListener('resize', look);
+    return () => { vv?.removeEventListener('resize', look); removeEventListener('resize', look); };
+  }, []);
   // Whoever posted most recently comes first; teachers with nothing posted yet go last, by name.
   const latest = new Map<string, string>();
   for (const c of data.classes) if ((latest.get(c.teacherId) || '') < c.date) latest.set(c.teacherId, c.date);
   const teachers = [...data.teachers].sort((a, b) => (latest.get(b.id) || '').localeCompare(latest.get(a.id) || '') || a.name.localeCompare(b.name));
   return (
-    <div className={'welcome' + (typing ? ' typing' : '')}>
+    <div className={'welcome' + (typing || keyboard ? ' typing' : '')}>
       <div className="welcome-scroll">
         <div className="welcome-top"><img className="sca-logo" src="./brand/sca-logo-white.png" alt="Sephardic Community Alliance" /><span className="grow" /><button className="skip" onClick={onDone}>Skip</button></div>
         <div><h1 className="huge">What should your feed put first?</h1><p className="muted">Choose what you want up front. Everything else is still there, just further along.</p></div>
