@@ -1,0 +1,88 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:1a88ef88-c36a-4dd7-b91f-338f18ee5ea4",
+ "title": "Unpacking Midrash Perashat Yitro Super Bowl Edition - Swimming Upstream",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Parashiyot Named After Individuals",
+   "about": "five parashiyot named after people in the Torah"
+  },
+  {
+   "at": 92,
+   "title": "Centrality of Characters in Other Parashiyot",
+   "about": "Korah, Balak, and Pinehas as dominant figures"
+  },
+  {
+   "at": 193,
+   "title": "The Anomaly of Naming Parashat Yitro",
+   "about": "Yitro's brief appearance versus Matan Torah"
+  },
+  {
+   "at": 242,
+   "title": "The Midrash of Paro's Three Advisors",
+   "about": "Masekhet Sotah, Bilam, Iyob, and Yitro's flight"
+  },
+  {
+   "at": 369,
+   "title": "Yitro and Avraham Challenging the Status Quo",
+   "about": "standing for truth, Avraham HaIbri, leaving Midian"
+  },
+  {
+   "at": 525,
+   "title": "The Calling of an Am Segula",
+   "about": "Torah instructions, holiness, and swimming upstream"
+  }
+ ],
+ "unsupported": [
+  "despite",
+  "containing",
+  "pivotal",
+  "events",
+  "iyob",
+  "earned",
+  "fleeing",
+  "rather",
+  "complying",
+  "emphasizes",
+  "illustrating",
+  "remain",
+  "distinct",
+  "holiness",
+  "individuals",
+  "centrality",
+  "anomaly"
+ ],
+ "claims": [],
+ "summary": "This class addresses why Parashat Yitro is named after Yitro despite containing pivotal events like Matan Torah and the Aseret Hadibrot. It explores a Midrash describing the three advisors to Paro—Bilam, Iyob, and Yitro—and the merit Yitro earned by fleeing rather than complying. The discussion emphasizes how Yitro stood up against the status quo for truth, illustrating the calling of the Jewish people to remain distinct and pursue holiness.",
+ "subjects": [
+  "Parashat Yitro",
+  "Parashat Noah",
+  "Parashat Korah",
+  "Parashat Balak",
+  "Parashat Pinehas",
+  "Aseret Hadibrot",
+  "Matan Torah",
+  "Midrash in Masekhet Sotah",
+  "Advisors to Paro",
+  "Bilam and Iyob",
+  "Avraham HaIbri",
+  "Am Segula"
+ ],
+ "questions": [
+  "Why is Parashat Yitro named after Yitro when it contains the seminal event of Matan Torah?",
+  "What were the responses and outcomes of the three advisors to Paro according to the Midrash?",
+  "What reward did Yitro receive for refusing to participate in Paro's decree against the Jewish people?",
+  "In what way did Yitro embody the concept of challenging the status quo like Avraham HaIbri?",
+  "How does Yitro's choice reflect the mandate of being an Am Segula and a Mamlekhet Kohanim?"
+ ],
+ "quality": "good",
+ "terms": "people parasha parashat yitro parashah jewish named truth advice world quo status torah avraham holy midrash noach weeks whole willing day else entire god listen look moshe name olam person rabbi sefer sense stand against balak borei didnt easy end found four happened kill korach made makes man mark need pinchas podcast reason rest someone stands three throughout abba accept advisors aleph although amar appears aseret away based beginning bilam challenge character chiefs concepts course curse descendants entirety everybody first following game gets given gives giving goes hadibrot haivri happen hashem hes history idea ideas inheritance innocent iyov judaism killed laws line listening lived mitzvot moment move nation paro presence priest rabbeinu sand share should side sigula silent simai skin starts steeped succession suffering super throw title tremendous wrong yet able abstained acting adam ambassador amur answer appear argument around asedet avodazara babies back balach beautiful bedin behind bemidbar bereshit bereti bilishkat bnav bnei bore botah bowl bowls bring bystander call cant capture care career challenging characters chosen comes coming commands commit concept conceptually continue convert correct cost crazy dafir deciding denial difference difficult direction discussed dont drawing draws early eclipse eclipsed edition effect emet epitomizes essentially etzah everyone faith family father final follows gave genocide give good hadiberot hakasit handful handle happens haron hatibrot havent hayu hayyabar hayyam hear hearing hears hebrew hiring hope hopefully however icon idolatry imagine inasmuch incredible injustice instruction instructions itaro jew jews judge judged judgment kadosh killing kills known kohanim kohen korachs kozbi labeled large larger lastly law leader leadership leaves lies life listened mabur major make mamlechet manual masechet mastermind matan matter may meaning means mentioned merit merited midian midianite might mitzrayim morning mornings moved murder necessarily nfl nice noah nows ones opposite otherwise pado panasha parashiyot parashot party perfect permeates personalities pinechas pinehas pisukim polytheism priests proselytize protagonists prove punishes pushed ran read reads rebellion recognized recognizes recording repeated representative response revelatory revolving rise row sat scene score seem seen seminal separate setup shalom shatak shebarach shehach shelosha shemot sheyashou sit snowball solution son special statement stay stood survive swimming takes task telling thank theme throws time timeless transcendental tries trying understand unpacking upstream vaishma vayishma vgoy vishma walks wanted welcome whats win winning wonderful word yasseret yitroah yitros yob youre zachou zayim zimri zotah",
+ "words": 1728,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

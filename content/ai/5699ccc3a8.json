@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:5decf661-21c8-47d6-b6f2-75599c2e214f",
+ "title": "Unpacking Midrash Perashat Yitro episode 2 - Take a Break!",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yitro Meets Moshe at Har Sinai",
+   "about": "Yitro, Moshe Rabbeinu, Sipporah, Har Sinai, judging the people"
+  },
+  {
+   "at": 52,
+   "title": "Setting Up Smaller Judges",
+   "about": "delegating questions, hierarchy, it is not good"
+  },
+  {
+   "at": 119,
+   "title": "Midrash on Doing Everything Alone",
+   "about": "running out of steam, learning to delegate, giving guidance"
+  },
+  {
+   "at": 170,
+   "title": "The Airplane Oxygen Mask Lesson",
+   "about": "oxygen mask rule, taking care of children, helping others"
+  },
+  {
+   "at": 217,
+   "title": "Taking a Break and Delegating",
+   "about": "vacation, exercise, delegating tasks, circle of influence"
+  }
+ ],
+ "unsupported": [
+  "words",
+  "advice",
+  "shares",
+  "comparison",
+  "setting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias reviews Parashat Yitro and a Midrash on Yitro's words to Moshe Rabbeinu, 'It's not good, the thing that you are doing.' He discusses Yitro's advice to set up judges, delegate smaller questions, take a break, and not run out of steam. He also shares the airplane oxygen mask comparison as a lesson about taking care of your needs so you can help other people.",
+ "subjects": [
+  "Parashat Yitro",
+  "Moshe Rabbeinu",
+  "Yitro",
+  "Har Sinai",
+  "Sipporah",
+  "Midrash",
+  "Delegating leadership",
+  "Airplane oxygen mask lesson"
+ ],
+ "questions": [
+  "What did Yitro mean when he told Moshe Rabbeinu that what he was doing was not good?",
+  "Why did Yitro tell Moshe Rabbeinu to delegate questions to smaller judges?",
+  "What does an airplane oxygen mask teach about helping other people?",
+  "Why does a leader need to take a break and rest instead of doing everything alone?"
+ ],
+ "quality": "good",
+ "terms": "yourself great people care take good make moshe yitro youre break come continue course day delegate first greater kid law learn midrash need ourselves oxygen put system able cant circle conversation difficult eventually fact fashion hes hope invest jewish less mask moshes nobody pasuk rabbeinu run servicing set smaller sometimes son successful sure taken thats wins 12th ahead airplane alone altun always amazing answer around ask asks bat beautiful becoming begins behalf better bringing brings case chain chet child children class clear comes court criticizing daughter deal decisions different doesnt dont egypt elav erchoten ester even everyone exactly exercise eyes father find follows forbid give giver givers giving god ground guests guidance happens har hearing help hierarchical important influence instinct issues judges judging larger leaders lesson life long looks lrefuata makes making man masks meet myself needed order parashat perekir practice problem questions refuah rule ruling running saying shabbat shelema should sinai sipporah someone speak sponsored spread standing steam suggests supreme taking tell telling theres time today torah truly understand unpacking upon vacation vayom watches weeks wife working writes zayin",
+ "words": 749,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

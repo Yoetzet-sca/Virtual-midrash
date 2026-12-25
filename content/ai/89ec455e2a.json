@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2354655629",
+ "title": "Learning Torah on Shabbat",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shabbat as the Partner of the Torah",
+   "about": "Tur, Midrash, cessation of work, time for Torah"
+  },
+  {
+   "at": 106,
+   "title": "Gathering to Teach on Shabbat",
+   "about": "Bet Yosef, Parashat Vayakhel, Midrash"
+  },
+  {
+   "at": 204,
+   "title": "Rabbi Zera and the Scholars",
+   "about": "Masekhet Shabbat, pausing study, eating and drinking, Rashi"
+  },
+  {
+   "at": 252,
+   "title": "Talmud Yerushalmi on Torah and Meals",
+   "about": "Rabbi Yosef Karo, Bach, working people, scholars"
+  },
+  {
+   "at": 446,
+   "title": "Level of Intensity in Learning",
+   "about": "Rabbi Yaakob Emdin, the Hida, pleasure, difficulty in study"
+  },
+  {
+   "at": 558,
+   "title": "The Ben Ish Hai and Intensive Study",
+   "about": "Sefer Torah Lishma, shakla vetarya, Ravina and Rav Papa"
+  },
+  {
+   "at": 730,
+   "title": "Finding Meaning in Shabbat Learning",
+   "about": "balance, Midrash, Kedusha, immersion in Torah"
+  }
+ ],
+ "unsupported": [
+  "role",
+  "meant",
+  "divide",
+  "intensive"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the role of Torah study on Shabbat, looking at whether the day is primarily meant for learning or for eating and drinking. He reviews sources from the Midrash, the Tur, Bet Yosef, the Talmud Yerushalmi, and the Bach about how scholars and working people divide their time. He also discusses views from Rabbi Yaakob Emdin, the Hida, and the Ben Ish Hai regarding whether study on Shabbat should be light or intense.",
+ "subjects": [
+  "Tur in Siman Resh Sadi",
+  "Parashat Vayakhel",
+  "Rabbi Zera in Masekhet Shabbat",
+  "Talmud Yerushalmi on Shabbat",
+  "Rabbi Yosef Karo",
+  "Bach (Rabbi Yoel Sirkish)",
+  "Rabbi Yaakob Emdin",
+  "The Hida",
+  "The Ben Ish Hai (Sefer Torah Lishma)",
+  "Ravina and Rav Papa"
+ ],
+ "questions": [
+  "Why does the Midrash describe Shabbat as the partner of the Torah?",
+  "Why did Rabbi Zera tell Torah scholars to pause their learning on Shabbat?",
+  "How should working people divide their Shabbat between meals and Torah study?",
+  "Is intensive study with give-and-take appropriate for Shabbat according to the Hida and the Ben Ish Hai?"
+ ],
+ "quality": "good",
+ "terms": "torah shabbat day rabbi study people dont midrash gemara maran talmud throughout yourself class eating involvement thats theyre week words youre baruch bet break cites different drink drinking ill intense need should supposed tell achila always certain eat feel intensity interesting nobody onig place saying shakla siman studying summer take time yerushalmi alternatively although approaches beginning busy concepts family find first following full groups hakadosh imagine immerse immersed involve involved morning needs ourselves pause primarily rabbis resh running saw seems someone sometimes specifically talking tells understand ways wrote youll zera able ago amud another anyway asleep bae beautiful ben book called chachamim change classes constant context contradiction contradictions days difficulty dispute eczleno emdin engagement especially even every fact fall field fit give goes good hai halakha hard heart home immersing instead ish kaddosh kivyakol kofiotet lishma looking make masech matters mealiyata might mile mitzvah mornings name neglect night orah pechet person pesukim pleasurable primary proof properly purposed put ras rashi rav ravav resolve resolving scholars second several shtia shtiah significant speaking style suggests taanug taking thank themselves tiskei together vayakel vineyard vtariah vtariya whatever within work writes years yosef zehra zerah abaye absolutely according achillah adaf add address afternoon against ahad ahadadeh alarmed alay aleph alternative amar amongst amrat amukot anim anonymously answer approach approached appropriate aqob asking asot assume awaiting baalei bach back baghdad balance barely bashas batim bazrah bederech beg behalf betelim beze bizehra bizerah bodies bodily books bottom brains breakfast brechia brief brings business byom calming cant caro chacham chakibalash chavarim chief cited come command comments compliment conclude concludes connectedness continue conversation conversations correct course cuff dachilak dead deal dear dechachamim describes desert detailed details develop difficult discovered doesnt dozens earlier easier edithi effectively else emelachtah encouragement end ends envisioned eshtircha establish etzevachim etzvahim ever everybody example explain explained explaining explains explicitly expounding faces facilitates feeling fields fkof focused forth found frankl friday function fundamental gather gathering great grow guys haashi hachamim hachida hadrutot hajah hakam hamasech hamidei hamudbet happen haram harder havent hes hida high highest hold honor ideas immersion important intensely interpretation intricacies irrespective isis kahli kedusha keep keyn kish kivyachol knesset kodosh kof laam laaretz lach lahodia laolam learn learned learning least leave legal lekamo less lesson level light lighter limud list listam listened lomadim long longer lsadehu masechet matehe meal means meet melachai men mention mentioning midrashot mikubalim mind minutes mitzvot mizaveg mode myself named natural near needed neglected neglecting nervous newness next nobodys note nothing office often omasah omron ones online open opens opinion opportune opposed papa parashat partner passed perfect personify peshutim pesigta picks pikpek please pleasure plunging preceding presented problem profane proper published putting quotes ramayim ramaz rashba rashis rava ravina read reality reason reh remarked respect responds ribbono sadi sami sanctity sareikh schedule sefer seodah seseh settle sha shabbats shed sheela sheh shelishit shem shemo shetiyah shivaa shop shpecha sidur simple sirkish sites sleep smile sorts soul souls spend statement stop straining stress strongly suggesting sugiot surprising sweat tahanug talmid tamideh tamidei tanchuma teach tehaliluneh telling theres theyll thum tob today told top topic tosfot tosvat touches tour truth try tur turned turns type types ultimately understanding unfortunately vayakil veani vezeh vineyards violating vlimut vsabbat vshanaylehum wait walking werent whats whole women wonderful wonders working written yaakov yahazgel year yemar yesh yidola yikansu yikbeu yisrael yod yoel yom yotet youve zeh zug",
+ "words": 2409,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

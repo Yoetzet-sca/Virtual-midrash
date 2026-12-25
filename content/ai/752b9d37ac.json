@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:7f070926-9b22-4912-b1c1-ac1d484b7714",
+ "title": "Unpacking Midrash, Beshalah episode 4 The Problem is the Solution",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Arriving at the Bitter Waters of Marah",
+   "about": "Yam Suf, entering the desert, Marah, bitter water, complaint to Moshe"
+  },
+  {
+   "at": 109,
+   "title": "The Midrash on Moshe's Thought",
+   "about": "Moshe expecting devash or fruit to sweeten the bitter water"
+  },
+  {
+   "at": 157,
+   "title": "The Meaning of Vayorehu",
+   "about": "Word root yarah, Hashem instructing and teaching Moshe His ways"
+  },
+  {
+   "at": 203,
+   "title": "Rabbi Shimon on the Bitter Tree",
+   "about": "Rabbinic debate on the tree, consensus that it was bitter, Rabbi Shimon"
+  },
+  {
+   "at": 256,
+   "title": "Miracle Within a Miracle",
+   "about": "Noten davar hamichabel betokh davar hamichabel, healing damage with damage"
+  },
+  {
+   "at": 303,
+   "title": "The Problem as the Solution",
+   "about": "Life lessons, difficulties moving people forward, unanswered tefillah"
+  }
+ ],
+ "unsupported": [
+  "humans",
+  "items",
+  "draws",
+  "serve",
+  "arriving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Beshalah regarding the bitter water at Marah and the tree Hashem showed Moshe to sweeten it. He explains Rabbi Shimon's teaching that while humans use sweet things to sweeten bitter items, Hashem fixes bitter with bitter. Through this miracle, he draws a lesson on how difficulties in life can serve as the very solutions people need.",
+ "subjects": [
+  "Parashat Beshalah",
+  "Bitter waters at Marah",
+  "Midrash on Vayorehu Hashem Etz",
+  "Rabbi Shimon",
+  "Sweetening bitter with bitter",
+  "Nes betokh nes (miracle within a miracle)",
+  "Unanswered tefillah",
+  "Finding solutions in life challenges"
+ ],
+ "questions": [
+  "Why did Moshe think Hashem would tell him to put honey into the water at Marah?",
+  "What lesson did Hashem teach Moshe by using a tree that was bitter?",
+  "How does the way Hashem heals differ from the way people heal?",
+  "How can a difficult challenge in life serve as a solution?"
+ ],
+ "quality": "good",
+ "terms": "hashem bitter moshe water people tree hes lesson olam borei come sweet follows make pasuk vayorehu best day else life midrash move often throw add called damage direction etz jewish lhashem marah mayim need place showing solution teaching adonai another baruch branch causes crossed davar difficult dont drink forward give happens heal hope kaddosh later lives michabel miracle nes opinion quick rabbeinu rather sea showed sugar sweeten tefillah tell thats therefore undrinkable ways works able adds aftermath agent ahead amongst amsouf answer answered antiby argue argument arms asot bank beeznat bekach ben betoch beyond bidrachav bore break came cause causing challenging class cleaning complain complained completely continue conversation couldnt creates cried cries crying desert devash devela develops didnt difficulty discussed doesnt easiest ela ended enemy enter ever every everyone exactly family famously figures find finds fired fixes focus found fruit gave gets given gives giving good great greater greatest guy hachamim haetz hafei happened happening happier happy harahu healing hoch hold holds honey idea imatekin incredible instead instruct instructed instructing jacks job judge jump keshembao lashon learn lemara lengthy lmitzvot look loving lshtot mahayah maim maktisham matter means memory midyam mishpat mmara moce moving mysterious nechlekou needed nisao noten obviously omer operate pain painful parashat pasukim patient perek person problem question questioned questioning rabbi rabbis realized ree regular response river samloch savur seen seventh shabbat sham shha shimon shm should shows shyishlik since sometimes sponsored stood sweetening sweetens tadvav take takes tastes taught teach tefillot tells thank theres thinks thought time tizkut today translate try turns type unlike unpacking upon use vayarehu vaytach vaytzakhah vehan vhaya vlo vshalach vsham vtoch vyashlech vyimtiku wasnt waters weeks weve within wondrous word writes yaakov yara yeklo yesterday",
+ "words": 1143,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

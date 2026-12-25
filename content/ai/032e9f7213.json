@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:5f3fbffd-2bb3-43dd-a3b8-ce25433b4fb8",
+ "title": "Unpacking Midrash - Beshalah Episode 6 Just One Shabbat…",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Commandment of Shabbat in Beshalah",
+   "about": "the man and the commandment of Shabbat"
+  },
+  {
+   "at": 49,
+   "title": "The Missing Letter in HaShebii",
+   "about": "missing letter Yod in Perek Tet Zayin"
+  },
+  {
+   "at": 95,
+   "title": "Midrash: Keeping Only One Shabbat",
+   "about": "Midrash teaching Israel kept only this one Shabbat"
+  },
+  {
+   "at": 144,
+   "title": "Korbanot and Keeping Shabbat Properly",
+   "about": "Korbanot and keeping Shabbat in the proper fashion"
+  },
+  {
+   "at": 212,
+   "title": "Why We Stand for Friday Night Kiddush",
+   "about": "standing during Kiddush to act as a witness"
+  },
+  {
+   "at": 260,
+   "title": "Testifying to Creation and Shabbat Reflection",
+   "about": "testifying Bore Olam created the world and family Torah Tefillah"
+  }
+ ],
+ "unsupported": [
+  "textual",
+  "indicates",
+  "bore"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines a Midrash on Parashat Beshalah regarding the missing letter Yod in the word 'HaShebii.' He explains how this textual nuance indicates that the Jewish people kept only their first Shabbat properly. Rabbi Tobias also discusses standing during Friday night Kiddush as testimony that Bore Olam created the world.",
+ "subjects": [
+  "Parashat Beshalah",
+  "Commandment of Shabbat",
+  "The man in the wilderness",
+  "Missing Yod in HaShebii",
+  "Midrash on keeping one Shabbat",
+  "Korbanot of Shabbat",
+  "Standing for Friday night Kiddush",
+  "Testifying that Bore Olam created the world"
+ ],
+ "questions": [
+  "Why is the letter Yod missing from the word HaShebii in Parashat Beshalah?",
+  "What does the Midrash teach about how the Jewish people kept Shabbat after the first week?",
+  "Why do people stand for Kiddush on Friday night instead of sitting?",
+  "What does resting on Shabbat testify about Bore Olam?"
+ ],
+ "quality": "good",
+ "terms": "shabbat day kiddush jewish kept midrash parashat people fact sit world borei created important keep missing seventh stand word bshalach commandment concept connect olam pasuk rested show supposed week wonderful years antiby asks bereshit bring collect commanded drink eating family first friday god havent hope letter make man meal means missed nation night number occasion place proper saying shavii should time torah wine yod youre able ago ahakravat ahead allow already amru another answers ask based bayom begin believe ben beshalach best board called cant chasid class committing conclude connecting conversation court creation didnt discouraging disheartening doesnt dont double ela elohi else embedded end enhance enter even everyone except explain fall fashion gave given giving haam halachic hashem hashivii intended introduces investing jack judaism kavanah korbanot korbanu lamed laws learn lives loving lumitzvot made melamed memory mifar might miriam mitzvot musafin new ninth nuance officially opportunity ourselves pedek pereshit pesukim picks plus properly quality question reason reflect reflecting reinvest repeating rest rise sad sanctifies sefer shalom shelosh shima simply since single sitting sixth small spending sponsored stands structured tantamount teach ted tefillah testifies testify testifying testimony thank tizku today transcends ulam unpacking vayishpetu wants weekend weeks witness writes written yaakov yesh yisrael zayin",
+ "words": 873,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

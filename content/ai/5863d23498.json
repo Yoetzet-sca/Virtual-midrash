@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2353901078",
+ "title": "Tevilat Kelim - Glass & Plastic",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hekhsher Kelim and Tevilat Kelim in Matot",
+   "about": "spoils of Midian, purifying metals, v'taher derivation"
+  },
+  {
+   "at": 141,
+   "title": "Status of Tevilat Kelim: Biblical or Rabbinic",
+   "about": "Rambam, Ramban, Vilna Gaon, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 245,
+   "title": "The Purpose of Tevila and Meal Utensils",
+   "about": "comparison to a convert, kele se'udah"
+  },
+  {
+   "at": 356,
+   "title": "Glass Utensils in Masekhet Abodah Zarah",
+   "about": "Rav Ashi, melting down, Sefer HaEshkol"
+  },
+  {
+   "at": 404,
+   "title": "Opinions on Plastic Utensils",
+   "about": "Hazon Ish, Rabbi Moshe Feinstein, Minhat Yitzhak, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 569,
+   "title": "Conclusion and Practical Summary",
+   "about": "recap of metals, glass, and community practice with plastic"
+  }
+ ],
+ "unsupported": [
+  "derive",
+  "behind",
+  "extension",
+  "rule",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the misva of tevilat kelim, which the Hakhamim derive from the word v'taher in Parashat Matot. He analyzes whether dipping utensils is min ha-Torah or miderabbanan, as well as the reasons behind dipping food utensils. He then explains the extension of this rule from metals to glass and examines rabbinic opinions regarding plastic.",
+ "subjects": [
+  "Parashat Matot",
+  "Tevilat Kelim",
+  "Hekhsher Kelim",
+  "Masekhet Abodah Zarah",
+  "the Rambam",
+  "the Ramban",
+  "the Vilna Gaon",
+  "Hakham Ovadia Yosef",
+  "Rabbi Moshe Feinstein",
+  "Glass utensils",
+  "Plastic utensils"
+ ],
+ "questions": [
+  "What is the difference between hekhsher kelim and tevilat kelim?",
+  "Is tevilat kelim considered min ha-Torah or miderabbanan?",
+  "Why are glass utensils included in the misva to dip utensils?",
+  "Do plastic dishes need tevilat kelim according to the poskim?"
+ ],
+ "quality": "good",
+ "terms": "plastic torah utensils glass tevilat kelim mitzvah metal non thats need used mentioned regards word min yosef back didnt even exist gemara means nature poskim rabbi rabbinic reason tevilah without additional alternatively avodah beracha called chacham dipping jew jewish large maintained metals morning needs part rabbis rishonim siman status theyre tushbot understand ago aluminum assume banan coming convert description done dont enactment food interestingly keilim majority midrubbanan original others parashat people quotes should similar speak theres veet wasnt whats words zarah abu asheh berakha biblical case certainly chalk clear commentary concept contrast dazara debate different dipped dispute doesnt eating fact first foods gotten hacham hands hatorah hechshir jews kesef killing kosher maintain maintains masechet matot matter melted mentions midrash mikveh mishneh moment never new nonetheless obligation ones pans person production purified question rashba rather rav reasoning result sefer shailot sheelot significant state talmud time types understands usage view vtahir week wide widespread yaakov years yerushaumi yimau able absolutely acceptance ach acquired actual address adya afterwards against aharonim aleph alluding altogether amen among amongst applies aside asim assumed asurot avod ayin azarad bam barzel bedil best betz beyond binding blessed bmidbar bnai bones book bought breich bring broken brought came cant certain chachamim chalkat charles chlek cites class cleaning clearly come community concludes context conversation conversion count course dafain dafu dea dedicated defiled defilement derasha describes detail details diane dip discuss doresh earthenware either eliyahu embedded enstatement eshkol essence eternity existed expand expanded explain explains explanation explicit explicitly fashion feinstein fighting fill find focused foremost full furthermore gaon gdalid gelim general gimbal give gives glance goes good great hadin halakha haram harambam hashkol hat hazon hea heksher hekshir henkin heta history hope hundred idea immerse immersed immerses imply implying important importantly included ish israel kaf kaleh kasef kedusha kelimbi kibbol knowledge kof kofsamach kohen lamed least leave lehumrah lekula lenient life liken likens line logic long looks loving maachalot made maintaining make makes making man mandate masikhet meals measure meikar memdal memory mention method midian midrab midst mit mivilna mornings morris moshe mudbet nachmani necessary nechoshet none ofaret okach old omech opinions order ovad ovadia ovadjah ownership pasuk perek perk permitted places points polto pottery practice principle principles prior produced purchased pure purify put putting quite quote quoting rabbanan ramban ramifications reading recrafted refer refers related removed respect return ritual safiq samech scholars scissors scribes seah seeing seem seudah several shearing significantly since situations six somewhat soprim sounds spit spoils stand stephanie stop stringent sultan summarize swallowed take taking talked taste tavoa tells ten teshubah tevila therefore though told treating troops try tumah turning type tzvi uncertain underpinning understanding unfortunately unkosher unnecessary uses vadiyah vadya vav vchot vtaheir war water weighed weiss whether within wont wouldnt writes yabiya yachavidat yahavedat yitzhak yodzayin yore yorede youre zahav zara",
+ "words": 1860,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

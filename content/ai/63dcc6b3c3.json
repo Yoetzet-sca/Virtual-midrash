@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:fed35c6c-f24b-4ce4-b0bf-f868477c48ee",
+ "title": "Unpacking Midrash Perashat Yitro episode 4 - No Excuses!",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 36,
+   "title": "Preparation for Ma'amad Har Sinai",
+   "about": "people requesting to see Hashem and hear His voice"
+  },
+  {
+   "at": 101,
+   "title": "The Revelation and the Wedding Parable",
+   "about": "the people falling and the Torah advocating like a wedding"
+  },
+  {
+   "at": 166,
+   "title": "Preventing the Excuse of the Egel",
+   "about": "Hashem anticipating abodah zarah and answering all claims"
+  },
+  {
+   "at": 272,
+   "title": "No Excuses for Not Learning Torah",
+   "about": "studying every day and passing Torah to children"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "despite",
+  "survive",
+  "later",
+  "worshiped",
+  "egel",
+  "since",
+  "emphasizes",
+  "given",
+  "across",
+  "daily",
+  "study",
+  "preparation",
+  "parable"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a Midrash on Parashat Yitro concerning Ma'amad Har Sinai and why Hashem revealed Himself directly to the nation despite knowing they could not survive the experience. He explains that Bore Olam prevented the people from having an excuse when they later worshiped the egel, since they had witnessed His glory and heard His voice firsthand. Rabbi Tobias emphasizes that because the Torah was given directly and preserved across generations, no one today has an excuse to avoid daily Torah study.",
+ "subjects": [
+  "Parashat Yitro",
+  "Ma'amad Har Sinai",
+  "Midrash",
+  "Moshe Rabbenu",
+  "Wedding Parable for the Torah",
+  "Abodah Zarah and the Egel",
+  "Torah Study"
+ ],
+ "questions": [
+  "Why did the Jewish people want to hear Hashem speak to them directly at Har Sinai?",
+  "Why did Hashem reveal Himself if the people could not survive the experience?",
+  "How did the Torah advocate for the people after the revelation?",
+  "What excuse did Hashem prevent regarding the worship of the egel?",
+  "Why does Rabbi Tobias argue that there are no excuses to avoid Torah study today?"
+ ],
+ "quality": "good",
+ "terms": "torah day excuses hashem people jewish give himself midrash came excuse revealed able fact learn avodah away children event everybody everyone hard heard knew maamad married part revelation sinai third voice zara behind camp class coming continue contract couldnt dead didnt die done entire experience glory god happened har hashelishi hayom hear hide hope incredible make need occasion olam open pasuk preserve read rise saw saying shofar should spoke ted thank time told trembling vahib wanted wedding withstand world wouldnt yourself 14th accessible age ahead altun anonymously anticipated antiskelem around atidim ayyad back baruch batistir batsmo behalf bkhodou bliss blowing bode body bore borei brought chain come conversation daughter days detailed died directly doesnt dont elah end even exactly fall fawah first follows gave gemara generation glalahem great hadassinai haegel handle happy harasinai hayinu hazaq heranu horeg human ignorance ilu important kaddosh killed kills king kivodo knowing knows kol kolo laasot last learning left life link listen lives loudly maintain making mamad marries masih melech meod millions minutes moshe mountain myself nation next nishamot omrim osim overtaxing parachan parashat participate participates particular party passed perek piece pito prepare preserving probably purpose rabbeinu records refuatah religion request reveal revealing rid sabah sense shabbat shebaul shedibayimahem shehim shekevat shelema shem sheveto sit sound sponsored step take takes talk taught testifies thats theres theyre though three today todays took ukevodo ukodeshe ulam understand unpacking vhishmiyanu vote wagon weeks willing witness witnessed words written wrong years yesh yid yishmatam yisunani yitro youre yud zayin",
+ "words": 1060,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

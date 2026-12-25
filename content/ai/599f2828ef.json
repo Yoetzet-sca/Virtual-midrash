@@ -1,0 +1,87 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:8f7ef0c7-56ad-476c-8b0e-01e7d2d8eec3",
+ "title": "Ḥullin 37 - Near Death Experience",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shehita of a mesukenet and distinction from terefa",
+   "about": "mesukenet, terefa, sick animal, shehita, nevela"
+  },
+  {
+   "at": 134,
+   "title": "Signs of being alive during shehita",
+   "about": "Rabbi Shimon ben Gamliel, Rabbi Eliezer, convulsing, blood spurting"
+  },
+  {
+   "at": 247,
+   "title": "Opinion of Hakhamim and healthy animals",
+   "about": "Hakhamim, convulsing foreleg or hindleg, tail wagging, healthy animal"
+  },
+  {
+   "at": 410,
+   "title": "Searching for a Torah source that mesukenet is permitted",
+   "about": "Vayikra, zot ha-chaya, Debarim, nevela, kal vahomer"
+  },
+  {
+   "at": 673,
+   "title": "Distinguishing mesukenet from terefa",
+   "about": "Shemot, terefa, vital organs, kal vahomer"
+  },
+  {
+   "at": 904,
+   "title": "Proof from the fat of nevela and terefa",
+   "about": "heleb, forbidden fat, nevela, terefa, tumah"
+  },
+  {
+   "at": 1217,
+   "title": "Animal that dies instantly without sickness",
+   "about": "shasa'a gistera, cutting down the middle, mesukenet purta"
+  },
+  {
+   "at": 1452,
+   "title": "Proof from Yehezkel and his piety",
+   "about": "Yehezkel, bread, piety, avoiding mesukenet, Hakham"
+  }
+ ],
+ "unsupported": [
+  "performing",
+  "known",
+  "traces",
+  "arguments",
+  "verses",
+  "distinction",
+  "searching",
+  "instantly",
+  "sickness"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the laws of performing shehita on a sick animal that is about to die, known as a mesukenet. He explains the differences between a mesukenet and a terefa, and analyzes the signs that show whether the animal was still alive when slaughtered. He also traces Gemara arguments and verses from Vayikra, Debarim, Shemot, and Yehezkel that prove meat from a mesukenet is permitted.",
+ "subjects": [
+  "Shehita of a mesukenet",
+  "Difference between mesukenet and terefa",
+  "Signs an animal is alive after shehita",
+  "Rabbi Shimon ben Gamliel and Rabbi Eliezer",
+  "Hakhamim on convulsing and tail wagging",
+  "Pesukim in Vayikra, Debarim, and Shemot",
+  "Forbidden fat of nevela and terefa",
+  "Cutting an animal in two (shasa'a gistera)",
+  "Yehezkel and piety beyond the law"
+ ],
+ "questions": [
+  "What is the difference between a mesukenet and a terefa?",
+  "Which movements show that a dying animal was still alive during shehita?",
+  "Does a healthy animal need to convulse or spurt blood after shehita to be kosher?",
+  "How does the Gemara prove that a slaughtered mesukenet is permitted?",
+  "Why did Yehezkel avoid eating an animal that was about to die?"
+ ],
+ "quality": "good",
+ "terms": "terefa misukenet thats animal permitted dead alive kosher mesukenet nebelah eat prohibited shechita torah nevelah pasuk even means cannot need already die healthy prohibition therefore case eaten make didnt dies theres totally another ase blood still tell yechezkel cheleb chilev law sick violate almost called different fact isur organ source vital wouldnt answer aseh beyond chaleb chayleb foreleg meat must nebele never question separate since tameh technically time use yet youre added animals applies apply ate call chaya come convulse cut enough fine first goes hainu hashem homed however includes learn lota minutes night otherwise process prohibitions reason regarding slaughter small someone adding assume bread categories category certainly comes coming convulses cutting died dying eating extends extra haya heart hes immediately include intact kavachomer kohen late leg letter mishnah neck next non old organs parts proof rabbi rather separated signs squirt status teach though tumah walls words פיגול able according adds age allowed amat ask attack basic biologically cant carcass causes chamim considered convulsing cook course covers cow danger day deficiency deficient difference disgusting doesnt dont eats echezkel edible excrement ezekiel figure find fit forbidden give gmon greatness hayah hayleb himself hind important impure infection ingredients kalbach kill kos lacking lav lavin least live look lotaaseh may melacha mentioned middle natural near nebela nevela none obviously order overlapping pesukim point possible pretty put rebutet referring reject shall should show soon spurt start sufficient synonyms take talking teaches teaching theyre together vayikra vecheleb vyachol wait went without word yavoi yeaseh zot abiding abstained actual alone although among amount amrat anyway around asher asira asked asking asks assumed away back baregel bayad beating become becomes behelezer beings bela bent better beznava big bishlamah boasts calls cases causing certain chakesh challenge chayila checked chelet chelib chereb chile chometh clause close completely completes concludes continue convulsed criteria cuts deal death decided defines dirmah disease distinguish doubt dvarim earth echol either ela elahave eliezer else end enter examination explaining extending farkes fat following follows gamliel gemara general gets gistera good grains ground guess guilty hachaya hachomet happen hard hatam haylev hed hindleg holes human identical iefshad illness imminent imminently included infer innocent instead interpretation invalid itself jew kaba kadatech kalvach kav kava kavach kavah kheleb khomer kicks kills kinds kiyamut knet lachar large laws lchol leave lechol length lenient level likhtob line list lists living long looks luckily lung lungs made mai majority matter meacha meant mechayim meh mekamed mibaya midrash mirim misvat mita months mouth move msu msukenet naameh nabi nattan naturally nevertheless new nice nowadays objecting objects omed omission onto open opinion opposite particular pasuken people perfectly pierced piety pigul pious position prepare principle problem proven proves purposes purta quick quickly quite rachamana rashpag reading referred regular result room rule sacrificial saying scenario second sections seems sharia shasaa sheep shemom shemot shiman short side sign simanim similar simple solve sometimes somewhat soul specific split sprouts spurts squirted squirting squirts stop straight strategy sudden sure surely synonymous taharah tahor tail takes tchitib telephah tells terms thereby till tochal tochilu tochiluhu today toheluhu told touches true umaa understand unhealthy unless unslaughtered usually utrefah veachol veanamina vechayleb veikra veyizha vha vshehena wags walking wanted wants wasnt whatever whats within world worth writing youd youth אין אכלתי אני בחחם בסר בפי ולא חחם מבהמה שיורה שלא",
+ "words": 3940,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

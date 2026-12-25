@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-tobias:3a88d219-d485-4b3b-9d41-20f2615c39c7",
+ "title": "Unpacking Midrash Beshalah Episode 5 - In Good Faith",
+ "topic": "Parasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to the Pasuk in Parashat Beshalah",
+   "about": "Aliyah Rebi'i, Moshe, listening to Hashem, statutes and misvot"
+  },
+  {
+   "at": 51,
+   "title": "The Question of the Midrash",
+   "about": "Ma hu hayashar be'enei Hashem, 613 misvot, Derabbanan, hukim"
+  },
+  {
+   "at": 100,
+   "title": "Business in Good Faith and Keeping the Torah",
+   "about": "Masa u-matan be'emuna, good reputation, keeping the entire Torah"
+  },
+  {
+   "at": 150,
+   "title": "Difficulties of Making a Living and Honest Mistakes",
+   "about": "Overcharging, decimal point errors, speaking up when it costs money"
+  },
+  {
+   "at": 223,
+   "title": "The Question in Shamayim and Real World Challenges",
+   "about": "Gemara in Shas, 120 years, upright in business, bitahon"
+  }
+ ],
+ "unsupported": [
+  "financial",
+  "dealings",
+  "years"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a Midrash on Parashat Beshalah about the pasuk where Moshe speaks of doing what is right and just in the eyes of Hashem. He explains the teaching that this refers to doing business in good faith, which brings a reward as if a person kept the entire Torah. He also speaks about the challenge of being honest in financial dealings and the question asked in Shamayim after 120 years.",
+ "subjects": [
+  "Parashat Beshalah",
+  "Midrash",
+  "Masa U-Matan Be'emuna",
+  "Doing business in good faith",
+  "Yashar Be'ene Hashem",
+  "613 Misvot",
+  "Questions asked in Shamayim"
+ ],
+ "questions": [
+  "What does the Midrash say it means to do what is right and just in the eyes of Hashem?",
+  "Why is doing business in good faith compared to keeping the whole Torah?",
+  "What question does the Gemara say a person is asked in Shamayim after 120?",
+  "How does the Torah expect a person to handle honest mistakes made in financial transactions?"
+ ],
+ "quality": "good",
+ "terms": "torah business mitzvot hashem good eyes faith should keep pasuk day easy listen midrash sometimes amount correct didnt difficult entire honest important kept kol people theres though tora upright world youre antibi asks bshalach considered continue conversation dollars exactly guy hes hope jewish laws lesson living make making mistake moshe parashat person point put question realize saying statutes talking thats today trustworthy upstanding vacuum yashad 8th action adonai ahead alav aliyah always answers anyone asked beemunah beemura beeneh beenei ben bitachon bring brought bubble buck case challenged cheaper choice chukim citizen class complicated conclude consider considers corrects costs decimal diseases doesnt drabbanans egypt empedek end ended everyone extra family famous follows forgot fulfill fulfilled gemara give giving great habiriot havav havero hayashar healer hear hemenu implement imploring incredible intend item jack juxtaposes kiilu known kyim limit line lives loving maalin made masa matan means memory milamed miriam money multiple nocha nosev noteth overcharged phrase place places plagues position powerful push putting questions rabbi rapport referring refers reputable reputation reward shabbat shas shehu shekol shemaim short sicknesses simple somebody someone somewhat speaking specific sponsored statement straight tadvav take teaches terevii thank thought thousands tizkula told tomorrow unpacking viruach vnoten voice ways weeks wiser wish wonderful writes wrong yaakov zeh",
+ "words": 914,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

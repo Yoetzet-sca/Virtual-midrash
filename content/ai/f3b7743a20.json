@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:1f885053-4c2f-4b02-a30f-c306174bfefb",
+ "title": "Ḥullin 40 - Slaughtering a Friend's Cow to Idolatry",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Slaughtering for Natural Phenomena",
+   "about": "Mishna Hullin 40, slaughter for mountains, seas, rivers, deserts"
+  },
+  {
+   "at": 179,
+   "title": "Abaye on Mountains and Angels",
+   "about": "Distinction between slaughtering for a mountain and slaughtering for its angel"
+  },
+  {
+   "at": 317,
+   "title": "Rav Huna on a Friend's Cow",
+   "about": "Slaughtering an animal belonging to someone else designated for an idol"
+  },
+  {
+   "at": 437,
+   "title": "Challenge from Korban Hatat on Shabbat",
+   "about": "Baraita of slaughtering outside the courtyard on Shabbat for idolatry"
+  },
+  {
+   "at": 557,
+   "title": "Rav Papa's Resolution with a Bird Hatat",
+   "about": "Slaughtering a bird hatat with one siman for simultaneous liability"
+  },
+  {
+   "at": 684,
+   "title": "Resolving the Start of the Cut",
+   "about": "Intent at the end of slaughter and a partially severed windpipe"
+  },
+  {
+   "at": 988,
+   "title": "Rav Papa on the Definition of an Action",
+   "about": "Cutting one siman versus cutting both simanim on someone else's animal"
+  },
+  {
+   "at": 1230,
+   "title": "Ownership of a Korban Hatat",
+   "about": "Whether a person retains ownership over a Korban Hatat designated for atonement"
+  }
+ ],
+ "unsupported": [
+  "phenomena",
+  "objects",
+  "involving",
+  "resolution",
+  "definition"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines a Mishna in Masekhet Hullin discussing slaughter performed for natural phenomena like mountains or deserts, and explains Abaye's distinction between natural objects and angels. He analyzes Rav Huna's discussion regarding someone who slaughters a friend's animal that was placed before an idol. He also discusses a baraita involving slaughtering a Korban Hatat on Shabbat outside the courtyard for idolatry, alongside Rav Papa's explanations of simultaneous prohibitions and sacrificial ownership.",
+ "subjects": [
+  "Mishna Hullin 40",
+  "Shehita for natural phenomena",
+  "Zibhe metim",
+  "Abaye",
+  "Slaughtering a friend's cow for idolatry",
+  "Rav Huna",
+  "Korban Hatat on Shabbat outside the courtyard",
+  "Rav Papa",
+  "Ownership of a Korban Hatat"
+ ],
+ "questions": [
+  "Why does the Mishna declare slaughter for a mountain invalid to eat while a baraita prohibits any benefit?",
+  "Can an individual make a friend's cow forbidden to benefit from by slaughtering it for idolatry?",
+  "How can someone become liable for three sin offerings at the exact same moment when slaughtering a sacrifice?",
+  "Does someone own a Korban Hatat that was bought for personal atonement?"
+ ],
+ "quality": "good",
+ "terms": "shechita animal thats even korban avodah prohibited zarah cut siman slaughter hatat action already make bird case cow makes means shabbat liable someone idol mountain sake talking therefore time chatat start three act avod avodazara benefit cutting dont pipes hes idolatry papa question valid baraita becomes bring didnt doesnt eat law outside ravuna since azara bible bowing chutz come courtyard dead echad kosher matter mind mine mishnah need rav though violating yet angel become beginning bow cant designated fit happen however lshem meat pipe proper small youre chidush complete considered different elses front full hazara kohanim longer lying majority metim might name neck people prohibitions rather sacrifice sense shekita should simanim similar still thought ula violate zivcheh along answer back basic challenge destroy end exactly friends happens invalid itself kick kolban look luck maaseh michael moon offerings order person pissula pointing problem saying shechutei significant skin specifically stipulation sun turn windpipe wouldnt abaya actual amar atonement bad barayta belong big bnayta brita brought buy cannot cases completes cuts define deserts dirt distinction enough finishing first following forbidden gada give good great hada half hashem hashokhet hills holding huna idols immediately including knife making mar natural naturally point points power rabbi rabhuna rabnachman rivers sacrificial service shechitato shekhitat shirchutei simply simultaneously slaughtering slaughters slicing starts take teaches temple true ulas used version whats wont worm worship worshipped worshipping accordance according adonai adulterous affecting alive allowed although amad amen amim angels another answered answers applies apply asara ask asked assume baadeh bachus barakorban baruch beautiful bechatat behanaah behemat beomer besakin beshabbat better bigmar bir body braita breita bringing brings buying came car cause certainly challenges changing chidushim cholin chopping coming condition consecrated constellations continue contradict couple created dafmem damya davar dechuluhu decide dehar designate dies differently dollars easy either ela elu error examples except exception explains extends factors final fine finishes formulated friend gemara general gevaot given hacha hadadeh halachik halfway hanaa haofas hapapa happened harim hash hasnt hatatot havera hayav hebrew heres holin holy house important impossible include insight isnt kaateh kam kaneh kanile kapadach kasher kedidei kevan khanan killing kina knives kohens kvan laavod lahar lakashya language lapapa leaving lecha led left legada limit list literally lots loved maalan masechet mau mentioned midbarot middle mikol mishnahs mistake moment mosutra mountains mravuna needs neharot new nice notes nothing obvious obviously ochanan ochazin okim olam ones opinion others otherwise ovda owned ownership parah part path pay perfectly performing permitted peshita pesuda pesula phenomenon pisula place planning powers prohibit purposes rabah rapa rapaas reason relied remember resolve ritual rule seas second sent severed shalosh shanaim shechat shechit shechitah shechotechut shechutechut shechutechuts shechutechutz shel shouldnt simple simultaneous single slaughtered slaughterer slice slit stars starting stated statement takes tat technically tell tema terefa theres theyre thinking thinks third thousand times together touch touching tradition triggered ulaah unpack upon use usually vamad vamin vechad violation vshochatin weekday whereas without wood wording words worships yamim yochanan zara zevicha zibchemetim",
+ "words": 3821,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
