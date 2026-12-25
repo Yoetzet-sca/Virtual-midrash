@@ -1,0 +1,15 @@
+{
+  "title": "Shabbat Reader",
+  "label": "Shabbat Vayehi · December 25–26",
+  "sections": [],
+  "letters": [
+    { "shul": "Ahaba Ve Ahva", "title": "Newsletter · Vayhi", "url": "https://images.shulcloud.com/13508/uploads/NEWSLETTERS/Vayhi_2026.pdf", "outside": true },
+    { "shul": "Bnei Yitzhak", "title": "Shabbat Vayehi Newsletter", "url": "https://f9z.qx7rk2.workers.dev/f/69663b593d94480eb6373c9370c36155f43292ec.pdf",
+      "inside": ["Rabbi Joey Mizrahi", "Rabbi Morris Mizrachi", "Rabbi Nathan Zaboulani", "Rabbi Yehuda Tawil", "Rabbi Shlomo Bokobza"] },
+    { "shul": "Congregation Beth Torah", "title": "Shabbat Bulletin · December 25", "url": "https://files.constantcontact.com/703ef816be/414453da-8e01-4acd-b4e3-017d3c277ca1.pdf?rdr=true",
+      "inside": ["Rabbi Daniel Kahana", "Jonathan Zemmol", "Jack Dweck", "Dr. Albert Matalon"],
+      "more": [{ "label": "Debar Torah by Morris Arking", "url": "https://birkathatorah.com/articles/bereshit/vayechi/vayhi-the-ruling-scepter-will-not-leave-yehudah" }] },
+    { "shul": "Mikdash Eliyahu", "title": "Newsletter · Shabbat Vayehi", "url": "https://pub-8e45651c79d44a4ea20d239de4143204.r2.dev/384ypmpxzwkk.pdf",
+      "inside": ["Rabbi Avi Harari", "Rabbi Uri Lati", "Isaac Dweck", "David M. Betesh"] }
+  ]
+}
