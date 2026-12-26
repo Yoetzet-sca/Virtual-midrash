@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ag5caxb9b",
+ "title": "Tefillah: Praying for Others in Need",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Seeing a person fall and need help",
+   "about": "stepping over someone, being cruel, feelings"
+  },
+  {
+   "at": 94,
+   "title": "Trying to help people who are hurting",
+   "about": "ambulance, Hatzalah, health, parnasah"
+  },
+  {
+   "at": 189,
+   "title": "Connecting someone to a person who can help",
+   "about": "means, wealthy father, parnasah trouble"
+  },
+  {
+   "at": 239,
+   "title": "The claim against someone who does not pray",
+   "about": "Chazal, sinner, health, parnasah, marriage"
+  },
+  {
+   "at": 334,
+   "title": "Turning to Hashem as the first address",
+   "about": "power of tefillah, direct connection, turning to Hashem"
+  }
+ ],
+ "unsupported": [
+  "ought",
+  "family",
+  "cites",
+  "fails",
+  "fall"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses why people ought to pray when they see someone going through trouble with health, parnasah, or family life. He cites Chazal, who teach that anyone who is able to pray for a friend and fails to do so is considered a sinner. He explains that tefillah is powerful and should be a person's first address whenever someone is in pain.",
+ "subjects": [
+  "Tefillah for others",
+  "Helping people in trouble",
+  "Difficulties with health and parnasah",
+  "Calling an ambulance or Hatzalah",
+  "Chazal on failing to pray for a friend",
+  "Turning to Hashem for help"
+ ],
+ "questions": [
+  "Why does Chazal consider someone a sinner if they do not pray for a friend in trouble?",
+  "What should a person do when they see someone hurting or facing hardship?",
+  "Why does Rabbi Mizrachi describe Hashem as the first address to turn to when someone needs help?"
+ ],
+ "quality": "good",
+ "terms": "help someone person dont whos able pray man hashem hes always call cruel difficulty feel people sometimes theres whether believe considered either father knew means question saw situation try within address anytime cant class clearly direct doesnt doubt else exactly face feelings first friend good health human imagine least nature parnasah prayers real reason sinner tell tephila therefore tripped trouble walking youre abilities against agree ambulance amen anger another anyone applies around begin begs behoove big bleeding blood busy calling capable chazal children claim close connect connection correctly course day difficult especially even every everyone feeling fell financially flat foremost forget full god great guy happening happiness hard hatzalah hurting involved jogged jogging joke kept life lip litmus looking lying manner mans marriage may morning near need needs never obviously pain pannasar physically powerful president problem roll run seeing sees service should shows sinful situations son speak step stepped street struggling talk tefillah tests thank thats time truth trying turn uncomfortable unconsciously ways wealthy welcome whatever without wonderful wouldnt wrong חברו לבקש רחמים שאפשר",
+ "words": 918,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

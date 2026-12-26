@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2310124736",
+ "title": "Counting the Omer Before or After Alenu",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Placement of Sefirat HaOmer in Arbit",
+   "about": "dispute over counting before or after Aleinu"
+  },
+  {
+   "at": 67,
+   "title": "The Vilna Gaon and Kaf HaHayim",
+   "about": "Maaseh Rav and Kaf HaHayim on counting after Aleinu"
+  },
+  {
+   "at": 124,
+   "title": "Tadir Veshe'eno Tadir versus Temimot",
+   "about": "precedence of frequent prayers and counting early for complete days"
+  },
+  {
+   "at": 182,
+   "title": "Tefilla LeMoshe and Rabbi Meir Mazuz",
+   "about": "Aleinu as a minhag and preventing people from forgetting the count"
+  },
+  {
+   "at": 294,
+   "title": "Rabbi Soloveitchik on the Nature of Aleinu",
+   "about": "Bach and Hatam Sofer on saying Aleinu before stepping outside"
+  }
+ ],
+ "unsupported": [
+  "leshabah",
+  "idea",
+  "drawing",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the dispute over whether to count Sefirat HaOmer before or after Aleinu LeShabah at the end of Arbit. He presents the reasoning for both customs, including the principle of Tadir Veshe'eno Tadir and the idea of temimot. He also explains how Rabbi Joseph B. Soloveitchik (the Rav), drawing on the Bach and the Hatam Sofer, views saying Aleinu before leaving the synagogue.",
+ "subjects": [
+  "Sefirat HaOmer",
+  "Aleinu LeShabah",
+  "the Vilna Gaon",
+  "Kaf HaHayim",
+  "Mishna Berura",
+  "Tadir Veshe'eno Tadir, Tadir Kodem",
+  "Rabbi Moshe Levi",
+  "Rabbi Meir Mazuz",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Bach on saying Aleinu"
+ ],
+ "questions": [
+  "Should Sefirat HaOmer be counted before or after Aleinu LeShabah?",
+  "What is the principle of Tadir Veshe'eno Tadir, and how does it apply to counting the Omer?",
+  "Why do some poskim argue that counting the Omer should come first because of temimot?",
+  "How did Rabbi Joseph B. Soloveitchik (the Rav) understand the placement of Aleinu before leaving the synagogue?"
+ ],
+ "quality": "good",
+ "terms": "aleinu tadir should count prayer haomer lshabach rabbi conclusion leaving thats complete even matter minhag moshe though counting day done knis kodem mentioned omer prevalent principle prior regards sefirat tefillah vsheenot words youll youre afterwards alenu approaches book certain congregation different dispute every fact last levi lshabeach per precedence reason sfirat shabbat siman synagogue take time times wrote according already amen arbit argues beforehand beit bet case chaim come comes common congregations context counted days discussed either end find first forget furthermore halacha happens indeed kabal kaddish leshabeach likewise livracha make mishnah morning nature next nonetheless outside part people placement possible qualification quotes soloveitchik specific specifically weeks whether world zichrono abit accept acceptance accepting admit aileen albert aleno almer although always angle apply approach appropriate argument attest avribi ayin bach backward baruch batei begin berulah bijou bimekabel bin brai breakfast bumped business careful chalik chet chilak cites claim class clear coming commentary commitment community concept conceptualizing concluding considered contrast core counter customs daily debated dedicated definition described doesnt dont door earlier earliest early encounter enot entity erev everyday everyones exact example excited fathers finish fledged follow foot forth friday fulfill full gaon geonim gimal give good great hakadosh halakha hararei hashem hatam heaven ideally interestingly israel jews kadishtit kafah kedem knesset knessiot knowledge known kodim kof koflamit least leave lem less listen lives logic long lose maalot maasei maintain majority malchut margie matters mazuz meaning means meir mekhtet memory minchan mitzvah mivilna moment mornings motsaa motza needs night nisi nun often opinion option order others otza page parasha parts pasuk perspectives petet petit place point praying pronounce proofs rabbis rather rationale rav rbiyo reality reasoning rebim recorded religions resh result salem salvechik saturday saying secular sefirah set shabach shabbatot shabech shabeh shabih shanayim sheva shila sides simantav similar single sirkish sofer sofers standing stanley status step stepping suggests synagogues takana takes talmud taomer tav tefilah temimot tetvav theres theyre three throughout timimot tip titkabal today traditional traditions truth turin understanding verified vsheino wasnt week whats wont wouldnt writes yaakov year yehoshua yoke",
+ "words": 1278,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

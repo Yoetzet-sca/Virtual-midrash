@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7jbr8rBhS1hU47cEkIv79e",
+ "title": "Rabbi Ike Hanon – Pesahim 38a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Challah of Maaser Sheni for Matzah",
+   "about": "Rebi Shimon Ben-Lakish asking about a Kohen using challah in Yerushalayim"
+  },
+  {
+   "at": 138,
+   "title": "Lechem Oni and Yerushalayim",
+   "about": "Rabbi Akiva and requirements for bread eaten in mourning or outside Yerushalayim"
+  },
+  {
+   "at": 276,
+   "title": "Sanctity of Challah and Impurity",
+   "about": "Redeeming Maaser Sheni versus burning tameh challah"
+  },
+  {
+   "at": 370,
+   "title": "The Mechanism of Ho'il",
+   "about": "Treating challah according to its potential redemption status"
+  },
+  {
+   "at": 654,
+   "title": "Purchasing Challah with Money",
+   "about": "Alternative case of buying challah with Maaser Sheni funds"
+  },
+  {
+   "at": 946,
+   "title": "Mishna on Redeeming Purchased Food",
+   "about": "Rabbi Yehuda and the rabbis on burying or redeeming food"
+  },
+  {
+   "at": 1177,
+   "title": "Single Classification of Maaser",
+   "about": "Evaluating multiple steps of ho'il through one primary rule"
+  }
+ ],
+ "unsupported": [
+  "inquiry",
+  "raised",
+  "misva",
+  "issue",
+  "unfolds",
+  "permits",
+  "accepted",
+  "single",
+  "classification"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the inquiry raised on Pesahim 38a regarding whether a Kohen can fulfill the matzah misva using challah of Maaser Sheni in Yerushalayim. The class examines how this issue unfolds according to Rabbi Akiva and considers whether the rule of ho'il permits sanctified bread that might become tameh. Rabbi Hanon also explores the case of challah purchased with Maaser Sheni money and whether applying ho'il more than once is accepted.",
+ "subjects": [
+  "Pesahim 38a",
+  "Matzah from Maaser Sheni",
+  "Challah given to a Kohen",
+  "Rabbi Akiva on Lechem Oni",
+  "The concept of ho'il",
+  "Food bought with Maaser Sheni money",
+  "Rabbi Yehuda on burying redeemed food",
+  "Redemption of impure Maaser Sheni"
+ ],
+ "questions": [
+  "Can a Kohen fulfill the matzah misva using challah separated from Maaser Sheni?",
+  "Why does the ability to redeem food outside Yerushalayim affect its use for matzah?",
+  "How does the concept of ho'il apply to bread that has become challah?",
+  "What is the law if someone buys challah using Maaser Sheni money?",
+  "Can the concept of ho'il be applied multiple times to permit the matzah?"
+ ],
+ "quality": "good",
+ "terms": "shani thats money maser use produce cant question hoil according challah became since becomes chala eat even matzah original redeem take jerusalem kohen ask case make back dont food fulfill meaning obligation path redemption yerushalayim youre done add confusing farmer impure maaseh whole akiva halah machloket still tameh bring burn didnt galilee gemara good ignoring masayi maseh name saying shem sheni talking theres able bread bury buy chalah difference different fact give grandfathered great khala layer masesh means mix person rabbi rabbis regular session side stricter super sure another ben beudah buying called chachamim chulin come coming doesnt echad end exactly extra hand kiddushah lechem look lose makes masa masya mourning oni page permission pesach point possibility problem purchased rakish redeemed relative rule should status takes tamer teruma thank therefore time today turned whats within yisrael added allowed already answer automatically ava bake bikurim bottom bought brings brought call church comes concept derivative donated eels eliminated exact explain gets goes grant hala happen happened hashtag heels heter khutlaaretz lakish last leniency line masasheni masay mundane nafik nafiq nebiyoseh need opinion opinions options perhaps possibilities preceded purchasing rebbe rebimeir ribiya rules sagalili sanctified sanctity seems sell sells sense shanih shimon sorry straight strict taken talk theyre thought top treat upon using wanted wasnt wheat whether word wouldnt yudushalayim 38a adding adds affect afikpah ago aleh ali aliba aliyev allah amad amar aminan amirinan amrinan ani answers anymore applies apply argues asked baailach baale baayalach badribiyah baeh baked bakes banana beama becholin bechulinehudinafik become behalatoah believe best bia biakiva bin bkesef bmoshavot boatechem byakiva cares carry cases certainly chalaa chalaah chalab change changed charles chetamu chim circumstances closed cohen comfortable common complicate consumed continues couple court dalef day dead debiuda degree dibyakiva differently direct disqualified ditsnan double dough eel eight eir either else enriched erhala est explicitly extend extent family finally fulfilling gabbana gala galilie gave getting given gmana gmara gmonah greatest grew grow hadu hainu halakha halakuch halal halam hashani heavy hell help hes heted hey hill himself hoils home honey hoyel hoyels hoyil hoyo hoyos huil imitamya inside isnt israel itself kara karaa kedushachala keep khalat khalim kick kiddusha kifi kiva koanim kohanim kohed kohel label lachish lahen lakuach lament lamrina lash lati law laws learned least lechemoni lechimoni lehshem leila lenient limit local locations logic logical logically loophole lost love maasay maaser maasishani machloka magic mahasrish making man mans market masat masayashanim masayoshani mased masish matzot mccoy meant mechanism mibaya middle might mishnah moderately modification moment moshavot moshe moshevot moving multiple nabi nebiyakiva nesh never nibi nothing obviously oil oils opposite option ordinary origin originally outside owner pages paris parts passing pasuk pechol perfect phen place places plug pointed poor portion present presents pretend pure purity questions rabbinan rabiyakiva rasha rashi ravahs ready real rebiakiva rebim rebios rebishimun rechakish redeeming redeems regarding related rish rubiakiva rubios ruins saa safety selling semi ser shari shema shemhala show siddhartha sides sights simply sin sins sir smack somebody somehow somewhere sounds step superpower tachala tama tamek tamih tamir technically tehrumah terumah test tevadai thanks thatll theoretically though tibaelach tibailach tibayelach tiberias tiberius times tirumah torah tre trick true truth turn type underlying understand unsanctified vealiba vehoil velo vendor versions vil vilu vitmeh waliyah whos words yesh yesterday yield yikaber yil yosah youd youll youve",
+ "words": 3759,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

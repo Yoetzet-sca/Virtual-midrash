@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:cc6ebaf1-edc8-46cf-a234-48d3cb53d0db",
+ "title": "Zevaḥim 120 - Shaul's Sacrifices",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sacrifices Moving Between Private and Public Altars",
+   "about": "bamat yahid, bamat gedola, rabbah, rav yosef"
+  },
+  {
+   "at": 431,
+   "title": "Limbs Falling Off the Mizbeah",
+   "about": "olah, limbs, fire, mizbeah, rami bar hama"
+  },
+  {
+   "at": 491,
+   "title": "Slaughter at Night and Shaul's Actions",
+   "about": "shehita at night, shaul, pelishtim, pesukim"
+  },
+  {
+   "at": 720,
+   "title": "Flaying and Cutting on a Bamat Yahid",
+   "about": "hafshit venituah, rabbi yohanan, rabbi yose hagelili"
+  },
+  {
+   "at": 894,
+   "title": "Comparing Bama Gedola and Bama Ketana",
+   "about": "baraita, differences, similarities, shehita, blemishes"
+  },
+  {
+   "at": 1014,
+   "title": "Laws of Time, Notar, and Pigul on a Bama Ketana",
+   "about": "notar, pigul, bird offerings, shelamim"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "moved",
+  "small",
+  "large",
+  "moving",
+  "mizbeah",
+  "actions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines questions on Masekhet Zebahim daf 120 concerning sacrifices moved between a private altar and a public altar, as well as meat that falls from the altar. He discusses whether one may slaughter at night on a private altar according to the story of Shaul, and analyzes requirements such as flaying and cutting. He also explores whether the laws of time, notar, and pigul apply to a small altar just as they do to a large altar.",
+ "subjects": [
+  "Masekhet Zebahim daf 120",
+  "Bamat Yahid and Bamat Gedola",
+  "Kodshe Kodashim slaughtered in the south",
+  "Shaul and the Pelishtim",
+  "Slaughter at night on a private altar",
+  "Flaying and cutting on a Bama Ketana",
+  "Differences between Bama Gedola and Bama Ketana",
+  "Notar and pigul on a Bama Ketana",
+  "Bird offerings and blemishes"
+ ],
+ "questions": [
+  "What happens to a sacrifice designated for a private altar if it enters and then leaves a public sanctuary?",
+  "If meat on the altar falls off, must it be placed back on the fire?",
+  "Can an animal be slaughtered at night on a private altar?",
+  "How does the Gemara reconcile conflicting statements about day and night in the story of Shaul?",
+  "Do the laws of notar, pigul, and improper time apply to a private altar?"
+ ],
+ "quality": "good",
+ "terms": "bama back put gedola ketana laws yosef ketanah rabbi bamat time area even apply day korban sanctuary thats night brought kohen make mizbeach pasuk question yachid blood comes cutting designated flaying goes notar private regarding therefore bring case dont left rabah talking zeman gedolah invalid learn leave need ola rabbah rav sacrifice sacrifices went within animal answer bird burnt eat falls fit give however intention kan law needs people permanently pigul rab ribi seems shaul slaughter slaughtered status still take wrong yechid against altar bam bamah base becomes chaze clear fire hagedola kasher leaves level limbs makes matter meat mishnah must ochanan opinion outside permitted proper sacrificed second shalimim shok slew south tameh torah uktana whatever absorbs ali allowed already although amad amar animals anywhere applies argue ask aval azad bahen bamaot basin bebama become bekocheh bigdola birds blemishes breita byohanan cannot cant certainly chad compare comparison consume consumes corners course courtyard criteria cut daf debating desert devarim different doesnt domain eben effectuates entirely first flayed hadad hagishu hand hashem hayom hold homed ish issue items kavach kemanda kodshe kodshim korvan lan long made major masechet melika merila minor mizbech mor new next non north offer offerings ofot olah omoed originally oseged pasu pasul pieces pigol pisukim point ramp require sacrificial sacrificing sheep shoro side similar sin slaughtering sprinkling stone stringent support supports supposed sure teaches temple theres thought totally treated tyachid use vha wave weve whereas yerdu yet yisaref yohanan youre zaman abama abbanan abraita accomplishment according achatem across activities afil aflan aladam alai alehu alu amal amara amininan amor anamiz anayi anymore arav arguing argument around asked asks assume ate atonement avad ayla azar baam badarom baed bah bat bdi beach becholin beginning behold bekodashim belong belongs bet biyado blemish bnai board bohemoyed brbi burned bzeh bzera bzev bzs came cases cattle chaf chita chomer clearly combining commit complete consistent contradict counter dam dealt decided dehad depends derma detremekomot didnt difference disagreed disperse distinction domains eating either ela elayi elazar end entered everybody everywhere exactly fact fell fine fix follow following fought four gain gilgal great ground haam hacha hadadeh hageli haim halayla hamachloket hamutash hashim hatam hazar heres high holin holiness holy including individual inside interpret interpreted ipalgei israel item itmar kaama kadosh kaltala kam katana kava kchekot kerae keshara kevatedri kitana kodashim kodesh kodeshi kodeshim kodshi kof kol kolban kolvan ladonai lahem lahots lamim lasot last layla lazar lbama lcha lechol leniency lenient less lifnim line list logical lose loses loyaalu machloket machroket maho mahu maketana making makom matiachid matir mbamai means mechitsta mechitzah meshane might minayin mishane moalin moed mumin necessarily ninhu nisa notice odima offered ohel olat ones ophot original past pelishtim perform pesrula pesukim physically presumably previous prior problem properly public pusu raba rabaa rameh rebbe rebizera reconcile refers reflected reject required requires rest roll sages seem seemed separate seyehu sham shavin shavta shchattem sheben shechita shechitat shechitav shehazar sheken shekh shemal sheshechatan sheyaalu shit shmuel should shouldnt since slay spoils sprinkle square standing started statement stay stick sticks story supporting surely tanya taught teach techatu tehid tehillah tenor teona theyre though titnan together told toma took top topic treacherously treat true tulan turn types ubzeh uchtiv ufigul umfager unanswered uzman validity vama vamartem vayomechol veen veibai veim vekan velach veotsiya verav vish vishchattu vlo vnituach waiting wasnt werent whether whoever whole words wouldnt yaalu yadola yahid yil yosei yourselves zerah zerahs zevachim",
+ "words": 3161,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
