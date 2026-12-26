@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ng3dd6jsx",
+ "title": "Chovot HaLevavot: The Group That Takes Hashem Hostage",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 20,
+   "title": "Perek Vav and the Group That Takes Hashem Hostage",
+   "about": "Hobot HaLebabot on people expecting collateral before serving Hashem"
+  },
+  {
+   "at": 92,
+   "title": "The Analogy of the Untrusted Store Customer",
+   "about": "store credit collateral compared to expecting parnasa upfront"
+  },
+  {
+   "at": 185,
+   "title": "Worrying About Personal Needs and Resentment",
+   "about": "questioning whether Hashem will provide health and money"
+  },
+  {
+   "at": 279,
+   "title": "Serving Hashem on a Separate Heshbon",
+   "about": "doing misvot without a tit-for-tat mindset"
+  }
+ ],
+ "unsupported": [
+  "expect",
+  "individuals",
+  "expecting",
+  "sustenance",
+  "without",
+  "calculation",
+  "analogy",
+  "customer"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses Perek Vav of Hobot HaLebabot, focusing on people who expect collateral before serving Hashem. He explains how individuals treat Hashem like an untrusted business associate by expecting parnasa and sustenance upfront. He teaches that a person serves Hashem and does misvot without treating service as a tit-for-tat calculation.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Perek Vav",
+  "Bitahon",
+  "Parnasa",
+  "Ebed Hashem",
+  "Hashkafa",
+  "Misvot",
+  "Sisit and Tefillin"
+ ],
+ "questions": [
+  "What does Hobot HaLebabot say about the group that takes Hashem hostage?",
+  "Why is it foolish to expect parnasa upfront before serving Hashem as an ebed Hashem?",
+  "How does the store credit comparison explain our attitude toward Hashem?",
+  "Why should a person avoid a tit-for-tat attitude when doing misvot like sisit and tefillin?"
+ ],
+ "quality": "good",
+ "terms": "hashem give need category credit willing doesnt dont needs question serve ability people separate sometimes theyre trust come course goes group hes live living mitzvot money pay perek person sounds take times wear whos able care certain cheshbon collateral comes different even feel find front gives look myself new parnasat part questions seven situation someone sure tefillin therefore whatever wrong youre affiliated ailment almost always areas ask associate away begin beginning begins ben beto better bills bitaron bnei business buy called calls card categories chavod class completely continues crook cut day delavot deserve devoid dollar dollars evad fall first foolish foolishness forever forward giving god good goods guaranteed guy guys happen harlot hashems hashkafah health himself hook hostage ill imagine important jehovah kol lavod lavot leads leave lemeshech level license long lords love make mazab mechayahem merosh meshken mind minds miryan morning name obviously ourselves paid parnasah period problem pull put putting questioning reached religion report resentment reward sees send service serving shoot shop somebody starts stop store subservient taken takes tat teaching tell tells terms tested thank thats thinks though time tip tit totally treats trusting trustworthy tzitzit understand vav view wants welcome weve whats wonderful wont work yav yemecha yichavot",
+ "words": 911,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

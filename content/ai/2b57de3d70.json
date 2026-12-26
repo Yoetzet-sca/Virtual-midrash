@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:an2x5jafv",
+ "title": "Chovot HaLevavot: How Bitachon Changes What We Worry About",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Bitahon and Seeking Financial Security",
+   "about": "difference with bitahon, earning only what is needed, security in Hashem"
+  },
+  {
+   "at": 93,
+   "title": "Trusting Hashem for Life and Parnasa",
+   "about": "not worrying about tomorrow, combining life and livelihood into one reliance"
+  },
+  {
+   "at": 140,
+   "title": "Facing the Future Without Excitement or Fear",
+   "about": "pasuk in Mishle, neither overexcited nor saddened by the future"
+  },
+  {
+   "at": 186,
+   "title": "Focusing on Duties Toward Hashem",
+   "about": "what truly worries a person with bitahon, fulfilling spiritual obligations"
+  },
+  {
+   "at": 232,
+   "title": "Teshuva and the Teaching of the Mishna in Abot",
+   "about": "Mishna in Abot, doing teshuva one day before dying, being ready every day"
+  }
+ ],
+ "unsupported": [
+  "reshapes",
+  "individual",
+  "daily",
+  "frees",
+  "chasing",
+  "excess",
+  "wealth",
+  "distressed",
+  "uncertainties",
+  "drawing",
+  "upon",
+  "rather",
+  "concentrates",
+  "taught",
+  "abot",
+  "seeking",
+  "financial",
+  "security",
+  "trusting",
+  "facing",
+  "without",
+  "excitement",
+  "fear"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses how bitahon reshapes what an individual focuses on and worries about in daily life. He explains that relying on Hashem frees a person from chasing excess wealth or being distressed over future uncertainties, drawing upon a pasuk in Mishle. Rather than worrying about parnasa, a person with bitahon concentrates on fulfilling duties toward Hashem and doing teshuva every day as taught in Abot.",
+ "subjects": [
+  "Bitahon",
+  "Parnasa",
+  "Relying on Hashem",
+  "Mishle",
+  "Mishna in Abot",
+  "Teshuva",
+  "Duties of the heart",
+  "Olam Hazeh"
+ ],
+ "questions": [
+  "How does having bitahon change a person's attitude toward earning money?",
+  "Why does trust in Hashem prevent a person from worrying about tomorrow's livelihood?",
+  "How does a person with bitahon react to anticipated future events according to Mishle?",
+  "What should be the primary concern of someone who relies on Hashem?",
+  "How does the teaching in Abot about teshuva connect to daily preparation?"
+ ],
+ "quality": "good",
+ "terms": "hashem doesnt hes knows someone tomorrow day life make person worry duties give happen money relies therefore able bitachon class dont end feel makes need needs never secure worried always bad become big bring brings btachon btahon excited fulfill future good heart hell himself interesting properly sees towards try working achieve amount avot back ben bitahun bithahon bonus born byom care case clearly come comfortable constantly continue continues control course created date dies difference donated done eliyahu every exactly expects extra feels flesh fulfilling guy happy havalavod hazeyyah heavy important israel kishem last live lives machad machah machshibotav mashiyye matrid may meaning means miriam mishle mishnah morning moves nazar next olam package padmasa padnasa parnasar pasuk patnasah people piece praise puts ready realize reason refuerah relying saddened seems shem should since small sure taking tamid teda teshuva thats theres thought tithalel today todays tons toz true vainu vinechayabad week weeks welcome whats wonderful work worries worrisome yechavod yeled yom",
+ "words": 722,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

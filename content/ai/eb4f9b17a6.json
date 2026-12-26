@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2284659911",
+ "title": "Selling Sourdough Starter",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sourdough Starter and the Prohibition of Seor",
+   "about": "distinction between hamets and seor, Lehorot Natan"
+  },
+  {
+   "at": 99,
+   "title": "History of Mechirat Hamets and Early Boundaries",
+   "about": "Tosefta, Bach, liquor, beer in Prague, Eliya Rabba"
+  },
+  {
+   "at": 291,
+   "title": "Rabbinic Objections to Holding Leavening Agents",
+   "about": "Yeshuot Yaakov, Rabbi Meshulam Igra, bitul, hamets gamur"
+  },
+  {
+   "at": 464,
+   "title": "The Issue of Rotseh Bekiyumo",
+   "about": "lending pots to non-Jews, benefit from hamets, intent"
+  },
+  {
+   "at": 632,
+   "title": "Kovetz Halakhot on Baking and Selling Hamets",
+   "about": "Rabbi Shmuel Kamenetsky, Rabbi Forchheimer, rotseh bekiyumo"
+  },
+  {
+   "at": 851,
+   "title": "Halakhic Conclusions on Sourdough Starter",
+   "about": "practical rulings, grounds for leniency, saving starter"
+  }
+ ],
+ "unsupported": [
+  "halakhic",
+  "considerations",
+  "known",
+  "traces",
+  "historical",
+  "early",
+  "objections",
+  "concerning",
+  "baking",
+  "boundaries"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari addresses the halakhic considerations involved in selling sourdough starter, known as seor, before Pesah. He traces the historical development of Mechirat Hamets, analyzing early rabbinic objections concerning hamets gamur, bitul, and the concept of rotseh bekiyumo. He then explores contemporary discussions, including Kovetz Halakhot regarding buying or baking hamets before Pesah to sell for after the holiday.",
+ "subjects": [
+  "selling seor",
+  "Mechirat Hamets",
+  "Rabbi Natan Gestetner",
+  "Bach",
+  "Yeshuot Yaakov",
+  "Rabbi Meshulam Igra",
+  "hamets gamur",
+  "bitul hamets",
+  "rotseh bekiyumo",
+  "Kovetz Halakhot",
+  "Rabbi Shmuel Kamenetsky"
+ ],
+ "questions": [
+  "How does the Torah define sourdough starter compared to edible hamets?",
+  "Why did certain earlier authorities object to selling full-fledged hamets or leavening agents?",
+  "How does the concept of rotseh bekiyumo apply to Mechirat Hamets?",
+  "What does Kovetz Halakhot rule regarding buying or baking hamets before Pesah to sell for after the holiday?",
+  "What grounds exist in Halakha for individuals seeking to sell their sourdough starter before Pesah?"
+ ],
+ "quality": "good",
+ "terms": "hametz pesach possession thats sell dont selling need starter hamet using youre pot rabbi sourdough time dealing question issue starting whats writes agent give great hes point seor situation allowed beer book buy fact ill jew liquor make non reality according course distinction even gamur history holiday mind needs problem prohibited rabbinically regards second shmuel take told understand understanding afterwards asked bitul bread cant contrast definition fire gamor halachot igra kamenetzky leave mindset permitted person place planned quotes result sheelot someone still stuff talking theres today torah upon waffles without youll addressed addresses alike appropriate argument around aruch asur back based benefit bkiyomo bought business century circumstance comes concept conversation day days deal deterred diane difference different difficult donkey dust earlier eat edible excited explicitly extension family farach first follows food foremost furthermore gave getting goes grandmother hamech hamits heres idea individual interestingly kovetz late law leavening lehorot letter loaf logic lose makes maltsin mentions mishulam money natan never order part physical physically pidin posed poskim prague prohibition purposefully reason reasoning rosei saif sale several shohan shor shouldnt siman sold specifically talked tishubot tivuot utensil wanted wants whatever words 16th 18th accept access account adam additional address adonai afford ago alef aleph allowing altogether amen amigra amount amounts ample annulling apply arduous area arrived aspects available aware baah bach bake baker bakers barrels baruch base basing bechanan beforehand began bekiyumov benaka benefiting best biblical bidika bikiumo bitu bkiumo boat borrow break bring brought bump buyback called came case certain certainly cetera chaim cheaper chilektet chor christopher circumstances clearly comfortable commercial consistently contemporary contexts continued cooking crack daily date davar deals dealt delicious derabbanan determine developed development develops didnt difficulty dirt discuss dispensing document dog door dough draw draws earliest eastern effectively engagement entire entirely european everybodys exactly example extensively farchheimer financial find fledged forbade forbidden forbids forth full future gained gemara gestetner gimal giving good grounds haarama haayim halachotis halakha hameds hametzga hamez hamitin hapesah haul havent help himself hold home however ideal important importantly impossible inappropriate intends intention interest interesting involved isur itll jews kaf katanhe kavanetsky kedeh keep kept knowledge kof kor kosher kovitz laasot lachar lahanihan lakewood lametet lamitet last lastly later leavened leaves lechol leniency lenient lies ligoy likewise line lines listen live loaves lost maam mach machshavav made majority means mechanism mechirat memchet men mentioned meshulam mess middina midina midst might miguleh milah mimchit minhag mishul mixture moment morning neighbor nelson next nobody none notes notion oel old opposed opposite ora orivi otkaf owned owners page partner past pays period pessah planning poland popular posgim prepare pressing prior process proverbial put putting questions quite rabbinic rabbis raises ramifications read realize realizes rebbe reclaim reitz remove rent rental respect restarting room rose rosed rotzeh rub ruin sales saw saying secondly security sentence settles shabbat shalita sheilot should shubot siban simantav sirkish sources speaking specific state stays suggestion supplied taarovit taf talk talks tell therein theyre thinks thirdly though throw tibor together took tooled tosef tosvot traditions trickery trip true turn tushbot type ulehakhin ultimately undergo uphold usage use used veamen veolam wait werent whenever whether whos wife women wont word wouldnt write wrong wrote yaakov yam yara yeshuot yet yishi yisuv yourself בידם דבר הפסח ואומנם וגם וזהו לאחר להשאיר מוכרח מזומן מקודם נהגו שאור שאינו שהאופים שהיה שכר שמרה",
+ "words": 2682,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

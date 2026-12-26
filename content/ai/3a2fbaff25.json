@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2284167887",
+ "title": "VaYikra: Rising to the Occasion",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Netziv of Volozhin",
+   "about": "Rabbi Naftali Tzvi Yehuda Berlin, childhood decision, Talmud Torah"
+  },
+  {
+   "at": 102,
+   "title": "A Life-Changing Decision",
+   "about": "maximizing potential, Sefer publication, legacy"
+  },
+  {
+   "at": 148,
+   "title": "Vayikra and Vayikar in Rashi",
+   "about": "Moshe, Bil'am HaRasha, Lashon Hiba, Malakhe HaSharet"
+  },
+  {
+   "at": 241,
+   "title": "Perceiving Daily Moments",
+   "about": "hesed opportunities, studying Torah, personal calling"
+  },
+  {
+   "at": 361,
+   "title": "Rising to the Occasion",
+   "about": "small letter in Sefer Torah, Lashon Hiba, seizing the moment"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "youth",
+  "changing",
+  "daily"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari shares a story about the Netziv deciding in his youth to passionately dedicate himself to Talmud Torah. He analyzes Rashi on the opening of Perashat Vayikra, contrasting the word Vayikra said to Moshe with Vayikar said to Bil'am HaRasha. He explains how one should hear everyday opportunities for hesed and Torah study as personal callings.",
+ "subjects": [
+  "the Netziv",
+  "Yeshivat Etz Chaim of Volozhin",
+  "Perashat Vayikra",
+  "Rashi",
+  "Moshe",
+  "Bil'am HaRasha",
+  "Vayikra and Vayikar",
+  "Lashon Hiba",
+  "Malakhe HaSharet",
+  "Hesed opportunities"
+ ],
+ "questions": [
+  "How did an overheard conversation change the life of the Netziv?",
+  "What distinction does Rashi make between the words Vayikra and Vayikar?",
+  "Why is calling Moshe considered a Lashon Hiba?",
+  "How should a person approach opportunities for hesed and studying Torah?"
+ ],
+ "quality": "good",
+ "terms": "vayikra vayikar letter moshe aleph single opportunity rashi addressed calling conversation moment bilam himself isnt language never situation thats torah understand connection contrast decision endearment explains god jump kof lesson life maximize nitziva pasuk potential question realize resh sefer serious should story talmud theres told upon vav yod act acted alternatively arises assuming baruch based blacksmith call called course decided determined distinction even expression extremes feel first hakadosh hasharet head hear heard hed hiba hidden history hour judaism lashon later listen next nitziv overheard perceived person seize separated shoemaker significance situations stood students thought time tomorrow track word words written years ability accordingly altered altogether always angel angels another answer anyone apart approaches around arrive become becoming begins berlin bilav boy caused celebrating chaim character chesed chiba circumstances comes commonly concerned conducted connectedness continues continuing contrasts couldnt critical dealt decades decide dedicate dedicating description determine difference different difficulty directed disconnect doesnt dont education either else embedded encounters ends entire etz ever every everyday existence experience experiences experiencing expressed fact final financially focusing friendship front good grateful great greatest hakam handle handled haolam happened happening happens happenstance harasha heaven help honest hundreds ignore ignoring ill immerse instead jewish known knows kosher lasoon latest leave led legacy letters live look loud made malach malachi malachim man might mikre mind minute missing moed moments moreover morning mot musar naftali nations natural need neglect neglected netzivs nevie night nobodys occasion ohil opened opposed opposite parasha parashat parents passionately pay perceive perception perhaps personally place point portrays possibly prominent prophets publication publish pull put rabbi read realizing refined rest rise saying seem sefarin sense sensitive sensitivity separates seriously shift slightly small smaller someone speak speaking spectrum spoke standard strapped study subtle suggests sure table takes talking teach thankful three together took traditional traits trajectory truth type tzvi understanding understood use valajan valashin velashim volazhin wait whereas whether whos worlds wrap writing year yehuda yeshaya yeshivat yeshivot young youre yourself",
+ "words": 1169,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

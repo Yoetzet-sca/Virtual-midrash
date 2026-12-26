@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4763",
+ "title": "Nazir 48",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 90,
+   "title": "Tum'at Met and Other Impurities",
+   "about": "tum'at met vs other tum'ot for Nazir and Kohen Gadol"
+  },
+  {
+   "at": 240,
+   "title": "Kohen Gadol and Kohen Hedyot Regarding Relatives",
+   "about": "halakhot of becoming tameh for relatives and kal vahomer"
+  },
+  {
+   "at": 390,
+   "title": "Sources for Nazir and Human Corpses",
+   "about": "derivation that tum'at met applies to humans not animals"
+  },
+  {
+   "at": 750,
+   "title": "Exemption for Met Misva",
+   "about": "deriving permission to become tameh for a met misva"
+  },
+  {
+   "at": 1050,
+   "title": "Met Misva versus Pesah and Mila",
+   "about": "balancing met misva with misvot that carry karet"
+  },
+  {
+   "at": 1260,
+   "title": "A Kohen Gadol Who Is Also a Nazir",
+   "about": "met misva rules for one who holds both statuses"
+  }
+ ],
+ "unsupported": [
+  "prohibitions",
+  "forms",
+  "tuma",
+  "derivations",
+  "members",
+  "overrides",
+  "restrictions",
+  "individual",
+  "perform",
+  "misvot",
+  "gemara",
+  "evaluates",
+  "halakhic",
+  "status",
+  "simultaneously",
+  "impurities",
+  "corpses",
+  "exemption",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer analyzes the prohibitions of becoming tameh for a Nazir and a Kohen Gadol, focusing on which forms of tum'a apply and derivations from pesukim regarding family members. The discussion examines how a met misva overrides restrictions, including scenarios where an individual is on their way to perform the misvot of Korban Pesah or berit mila. The Gemara also evaluates the halakhic status of an individual who is simultaneously a Kohen Gadol and a Nazir encountering a met misva.",
+ "subjects": [
+  "Nazir",
+  "Kohen Gadol",
+  "Kohen Hedyot",
+  "Tum'at met",
+  "Met misva",
+  "Korban Pesah",
+  "Berit mila",
+  "Rabbi Yishmael"
+ ],
+ "questions": [
+  "Does the prohibition against becoming tameh apply to dead animals as well as human corpses for a Nazir?",
+  "Why does the Torah specify individual relatives like a father, mother, or sister for a Nazir and a Kohen Gadol?",
+  "Does the obligation to bury a met misva override the misva of offering the Korban Pesah or performing berit mila?",
+  "How does the law of met misva apply to someone who is both a Kohen Gadol and a Nazir?"
+ ],
+ "quality": "good",
+ "terms": "nazir allowed leachiv ene mitameh hes become gadol kohen tamer brother aviv come dont even mitzvah nefesh therefore mother relatives thats father tell gado gadoo kheri love need pesach cant met pasuk adyot call connect family general learn quen side source still time told animal care complemented course diot homer kohingadol koyeng make naseer regular though abi achoto aint behemah chor chum connected dead doesnt elo fathers first human ill imor kalba koreng korn lech lomal low mayat mev midzvah mothers nakhshut name nefeshmet non others person push put quran scenario should sure taase tells theyre tumat whats yavo yitama youre achotor adam avi beamad believe big brain called cannot cares coin committed connecting contact dado detanya dock drop element eno extra found fukim god good guys hediot idea imol kaba kameel kareem kathar klalot koen kol learned literally look loyavoh maali man means meh middle might mikamil mila milah mimil mitame mith neimo nevertheless nice ohel parents passage pesah problem pursuit queen question saying son sorry tameh theres toat today torah true woman write yavu abhi abkorn abs achiv adol adola afterwards agnetin airport akum akvalot already amal amar amath amitla amor amurot ane ani animals another applied applies apply areas around ash asmaq atidu aval avilimol avonai azir back bamitamel barata basho batuv beautiful benazir beno best bicham binin bitamele blema book boy bringing brings brothers build built burn bury buy camera carried choose cloud comes coming commit common comparison concepts connects continues couple cover culture cut dafim datog demon derashah didnt difference different din dish dog dollars double doubling ella else emah encounter essa fassu fellow fish flying following friends full fun gap gave gay gerasho gets getting gidipi girls give given google grave great guess habatemol hagsholol halakhot half halomet hameh harei hashem hasud havahana healthy heklohing hero hey history hold home hope horah humans idiot ima image imova include indistinguishable influence intamele isaiah ishalak issue ive kanah karet katu keba keen khabha kisarad kiva kno koin kom korban kvalot last law learning lechfoteh legzerah limits listen live lobitamea local loitam lomar looking loy lshuk lviat maah mainly maintenance makom mamar manasas mar matmet matol matter mehizidol meil men metamete minute mit mithar mode monday morning move mufnei nafshot nafshotam nakshot nasir nazim nazis needed nefes nepe neteshmeh new next nidavya night nothing pashuk passive pastor pasuf pazhut people pitzama piva place point president pretty probably process psukim read reconnect recording refer referring refers relative remel ribidim ruh run running salah samet saraat saturday script second seven shanitin shavah sheeimah shikim shimah shmetomet shmoyitamma shock shomea shuttle simple sitting slava soup sources specify speed statement story subrelative sunday tabud takes talaam talk talking talmud tamal tamayah tamor tanta tanya technically tfisho thank thanks theology thought three tongue track transgressing types tzvah used vah veshama vidya vila vlamur vnazir vrimo wait wanted weve whole wont word work world wouldnt yachotli yado yago yahol yakon yant york youll zerash zia ziba zimra zirut ziva",
+ "words": 2683,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
