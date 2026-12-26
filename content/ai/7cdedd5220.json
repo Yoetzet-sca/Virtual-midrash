@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4ZA2IO077JAmjQ6J681uht",
+ "title": "Daily Mishna #44: Berachot 8:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna Berachot 8:3 Introduction",
+   "about": "drying hands with a towel during a meal"
+  },
+  {
+   "at": 52,
+   "title": "Bet Shammai on Towels and Tables",
+   "about": "sheni letumah and liquids transferring tumah"
+  },
+  {
+   "at": 149,
+   "title": "Bet Hillel and Putting Towels on Cushions",
+   "about": "fear of liquid becoming rishon letumah and impurifying food"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "putting",
+  "permitted",
+  "preventing",
+  "moisture"
+ ],
+ "claims": [],
+ "summary": "This class analyzes Mishna Berachot 8:3 concerning putting a towel used to dry hands onto a table during a meal. Bet Shammai allows putting the towel on the table because one is not permitted to sit at a table that is a sheni letumah. Bet Hillel directs one to put the towel on a cushion, preventing moisture from becoming a rishon letumah and impurifying food.",
+ "subjects": [
+  "Mishna Berachot 8:3",
+  "Bet Shammai",
+  "Bet Hillel",
+  "Tumah transferred by liquid",
+  "Sheni LeTumah",
+  "Rishon LeTumah",
+  "Drying hands during a meal",
+  "Putting a towel on a cushion"
+ ],
+ "questions": [
+  "Why does Bet Shammai permit putting a towel on the table?",
+  "Why does Bet Hillel instruct a person to put the towel on a cushion?",
+  "How can liquid transfer Tumah to a napkin and food?",
+  "What rule does Bet Shammai hold about sitting at a table that is a sheni letumah?"
+ ],
+ "quality": "good",
+ "terms": "table youre towel hands allowed put eat food liquid onto therefore become becomes bet nervousness wet allows beit dry impure latumah mishnah napkin shammai sit tumah use according allow clean cushion days directly doesnt dried filayadayim generally hillel impurify issue meal mishna pick rather rishon scenario sitting take talking touch touching whenever yesterday ability applying atuma automatically became beek beth chet circumstance constantly continues different dirty drying eating else entire especially even filet gimel hakeset hillels hivel holding holds impurified introduction itself latoumah lenient levels mahruq masechet may moments near number omrim part perek point power practice previous reason refer rules shammah shemi shenil shenila shenilatumah shini shinila since situation somebody thats though thud transfer tuma turn type used wanted whatsoever yadayim",
+ "words": 645,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

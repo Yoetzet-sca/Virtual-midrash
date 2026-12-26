@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2onu5lLCaTIOFVF6Qr3ZxE",
+ "title": "Daily Mishna #43: Berachot 8:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tumah on a Torah Level",
+   "about": "Av hatumah, levels of tumah, deoraita impurity"
+  },
+  {
+   "at": 51,
+   "title": "Rabbinic Enactments on Liquids and Utensils",
+   "about": "Liquids becoming rishon latumah, utensils becoming sheni latumah"
+  },
+  {
+   "at": 102,
+   "title": "Hands as Sheni Latumah and Washing Hands",
+   "about": "Hands midrabanan, washing hands before bread, kohanim and teruma"
+  },
+  {
+   "at": 158,
+   "title": "Bet Shammai: Washing Before Pouring Wine",
+   "about": "Bet Shammai, pouring wine, unwashed hands, cups becoming sheni latumah"
+  },
+  {
+   "at": 258,
+   "title": "Bet Hillel: Pouring Wine Before Washing",
+   "about": "Bet Hillel, pouring wine first, wet hands, utensil impurity"
+  }
+ ],
+ "unsupported": [
+  "dispute",
+  "enactments"
+ ],
+ "claims": [],
+ "summary": "This class discusses Mishna Berachot 8:2, looking at tumah, liquids, and washing hands for a meal. It explains how hands, utensils, and liquids become a rishon latumah or sheni latumah midrabanan. It then reviews the dispute between Bet Shammai and Bet Hillel over whether to wash hands first or pour the cup of wine first.",
+ "subjects": [
+  "Mishna Berachot 8:2",
+  "Tumah on a deoraita level",
+  "Av HaTumah",
+  "Rishon LeTumah and Sheni LeTumah",
+  "Liquids becoming Rishon LeTumah",
+  "Utensils becoming Sheni LeTumah",
+  "Hands considered Sheni LeTumah",
+  "Bet Shammai on washing before pouring wine",
+  "Bet Hillel on pouring wine before washing"
+ ],
+ "questions": [
+  "How do levels of tumah decrease from an av hatumah on a Torah level?",
+  "What level of tumah do liquids acquire according to the Hakhamim?",
+  "Why are hands considered a sheni latumah midrabanan?",
+  "Why does Bet Shammai require washing hands before pouring a cup of wine?",
+  "Why does Bet Hillel hold that one pours the wine before washing hands?"
+ ],
+ "quality": "good",
+ "terms": "hands tumah wine latumah make liquid impure level shenila first hillel keli utensil beit bet cup drink nervous rishon shammai therefore youre cant goes instituted mishnah person shenilatumah theyre wet yadayim automatically become considered edayim hes holding pour source tilay touch touches touching whole abanan afterwards alone avatumah basic becomes body contact decrease deoraitah disagree doesnt dont drinking entire falls hold impurify issue kos laayadayim law meal neti original overview properly rabbis removal second separated shani situation tameh thats third time torah wash washes abba aded another atumah avhat avoid ayadayim basis bedin beforehand berachot beth big bread broad chachamim connects corpse crazy deal dealing defeats didnt dried dry earlier eating either even everybody everybodys fall falling filat following glass good habits hachamim hakamim hanayim hand happen hat himself huma impurity item kak levels limited liquids lishon logic major making masechet mention mephilat midr midrabanan mosgin nature nethilayadayim nikhil nithil nithilaa number obligated onto opposite order otilim people perekhet place pouring pours process purpose quranim rabbanan remain removed risk secondary shemi sheni shenil shenilat shini shlishi someones specifics splash sure technically theres tila tilumah tuma turn type unwashed using usually washed wetness whats whenever works yadaim אומר",
+ "words": 996,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

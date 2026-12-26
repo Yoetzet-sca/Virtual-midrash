@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:hggekhrtw",
+ "title": "שבת מלכתא · Class 1",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Beginning Sefer Shabbat Malketa",
+   "about": "Rabbi Pinkus, Sefer Shabbat Malketa, Tefillah, what Shabbat is"
+  },
+  {
+   "at": 49,
+   "title": "Themes of Holidays and the Inyan of Shabbat",
+   "about": "Pesah, Shabuot, Matan Torah, Emunah, creation of the world, resting"
+  },
+  {
+   "at": 95,
+   "title": "Yom Hemedato and the Kedusha of Shabbat",
+   "about": "Hazal, Yom Hemedato, Hakadosh Baruch Hu, Kedusha of holidays, day off"
+  },
+  {
+   "at": 143,
+   "title": "Drawing Berakha and Strength from Shabbat",
+   "about": "utilizing Shabbat, Sukkot, Simhat Torah, Shefa, Berakha, vacation, koah"
+  }
+ ],
+ "unsupported": [
+  "instead",
+  "asks",
+  "merely",
+  "pesah",
+  "receive"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi begins the sefer Shabbat Malketa by Rabbi Pinkus, explaining that this sefer addresses what Shabbat is instead of the halakhot of Shabbat. He asks why we rest to remember creation, and whether Shabbat is merely a vacation or a source of Kedusha, Berakha, and strength. He also notes that while holidays like Pesah, Shabuot, and Sukkot have specific themes, all holidays receive their Kedusha from Shabbat.",
+ "subjects": [
+  "Sefer Shabbat Malketa",
+  "Rabbi Pinkus",
+  "Inyan of Shabbat",
+  "Creation of the world",
+  "Yom Hemedato",
+  "Kedusha of Shabbat",
+  "Shefa and Berakha",
+  "Pesah and Shabuot"
+ ],
+ "questions": [
+  "What is the sefer Shabbat Malketa about?",
+  "Why do we rest on Shabbat to remember the creation of the world?",
+  "How do holidays receive their Kedusha from Shabbat?",
+  "What are we supposed to draw from Shabbat every week?"
+ ],
+ "quality": "good",
+ "terms": "shabbat holiday day every certain people special supposed take able book concept continue feel hashem offer rest sephed understand week world beautiful beracha chat created deeper discuss discussing exactly follow holidays however inyan kiddushah love next properly remember remembrance satisfaction sefer should single tefillah torah weve whats work along another apply associated aware barah baruch begin beginning beloved built called catch chamedato chazal chill cifid class comes concepts create creation danced days different dont draw drawing earned easier emunah enjoy entire everyone explains finished gift good halakhot hashems heavier infuse insharing itll joy kauach kedosh lament lighter lives long lord malkita matan miss morning name new obviously order pesach pinkus powerful pull pulled question rabbi recorded rested resting screens sefir semchat sephir seventh shavuot shefa six somewhat specific spotify strength sukkot sure talking talks tell thats theme theres time today took top unfortunately utilize vacation welcome whatsapp wonderful wont yanim yom",
+ "words": 647,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

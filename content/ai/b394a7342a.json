@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4Tmh0cmMEgXHPPCa3egeFv",
+ "title": "Hobot HaLebabot Episode 21",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 47,
+   "title": "Serving Bore Olam Through the Torah",
+   "about": "Hobot HaLebabot third perek, gratitude, worshiping Bore Olam"
+  },
+  {
+   "at": 115,
+   "title": "The Struggle Between Body and Soul",
+   "about": "opposing parts, physical and spiritual, body upper hand"
+  },
+  {
+   "at": 175,
+   "title": "Three Reasons the Body Holds the Upper Hand",
+   "about": "head start in life, hinukh at age six, physical comfort"
+  },
+  {
+   "at": 273,
+   "title": "Atrophy of the Neshama",
+   "about": "feeding the soul, Torah limits on physical desires"
+  },
+  {
+   "at": 336,
+   "title": "Using Physical Desires for Misvot",
+   "about": "Ki Tob Meod, Yetser HaRa, sedaka, raising children"
+  },
+  {
+   "at": 386,
+   "title": "Daily Time for Learning",
+   "about": "feeding the intellect, putting the soul in the driver seat"
+  }
+ ],
+ "unsupported": [
+  "holds",
+  "side",
+  "urges"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias reviews the beginning of the third perek of Hobot HaLebabot, discussing how serving Bore Olam through the Torah faces the obstacle of the opposing body and neshama. He explains three reasons the physical body holds the upper hand over the soul, warning that the spiritual side can atrophy if not fed. He examines how Torah regulations direct physical desires to serve Bore Olam, and urges daily learning to feed the soul.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Bore Olam",
+  "Body and neshama",
+  "Head start of the body",
+  "Hinukh at age six",
+  "Atrophy of the neshama",
+  "Torah regulations on physical desires",
+  "Yetser HaTob and Yetser HaRa",
+  "Ki Tob Meod",
+  "Sedaka",
+  "Daily Torah learning"
+ ],
+ "questions": [
+  "Why does the physical body hold the upper hand over the neshama?",
+  "What causes the soul or intellect to atrophy?",
+  "How does the Torah regulate physical desires like food, intimacy, and money?",
+  "How can the Yetser HaRa be considered 'tov meod' according to the Midrash?",
+  "How much daily learning does Rabbi Tobias recommend to feed the neshama?"
+ ],
+ "quality": "good",
+ "terms": "physical body day able should tov dont feed neshama olam world borei torah worship begins bodies chavot desires feeding god intellect needs pursue pursuits regulations spiritual time atrophy begin constantly drivers every hand head life meod minutes number opposed part particular seat single spirituality three upper wants writes bring chodesh coexist comfortable eating embedded eternal give good gratitude halevavot hara hope intimacy midrash month night nisan obstacle odds often people problem refers rosh six soul start take talked therefore theres today together understand use yetzir yetzirah 28th acknowledged adar age agent ahead allow amen asking asks basis benevolence bet bore born care case catering caught charity child children chinuch class closely come commit concept continue course create created creation curb daily debt desire devarim diametrically dimensional direction discussed doesnt drive driver eat emet emotions end energy enough essentially everyone existence extended famous fashion fed feels fight figuratively first five flesh flip focus freedom fulfill geulah gives great grow guides happen happens hours however human humble journeys keeping ketan key kindness laws lead leading learned learning lest levavot literally live look lost made make maturity meant mephashim mitigate mitzvot monday monetary money months nature necessarily need nishamot opposing overcome parashat parts perakim perik period place point primarily proper psak put raise realize reason reasons redemption referred runs saying sense serve seven sharon shavua sleeping souls sponsored stand strength struggle system taking telling theyre third thought threshold tlevavot told tomorrow truly tuesday understood unity vehicle warns watch ways week weve wisdom wonderful word words writing year",
+ "words": 1095,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

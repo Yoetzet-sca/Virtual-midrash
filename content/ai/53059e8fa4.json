@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:70jKDYaacc5hkALlJgn8J1",
+ "title": "Rabbi Ike Hanon – Pesahim 54b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Work on Tisha B'Av and Yuhara",
+   "about": "melakha mourning Talmide Hakhamim yuhara"
+  },
+  {
+   "at": 102,
+   "title": "Public Fast Days in Bavel",
+   "about": "Shemuel rain in Bavel and Israel fasts"
+  },
+  {
+   "at": 188,
+   "title": "Eating During Dusk on Tisha B'Av",
+   "about": "ben hashemashot sunset Shemuel eating during doubt"
+  },
+  {
+   "at": 451,
+   "title": "Comparing Doubts on Yom Kippur and Tisha B'Av",
+   "about": "beraita sefeko asur sefeko mutar"
+  },
+  {
+   "at": 576,
+   "title": "Rashi and Tosafot on Calendar Doubts",
+   "about": "new month diaspora desert fasting two days"
+  }
+ ],
+ "unsupported": [
+  "rules",
+  "choosing",
+  "viewed",
+  "arrogance",
+  "apply",
+  "compared"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara in Pesahim examining the rules of work on Tisha B'Av and whether choosing not to work is viewed as arrogance. He explains Shemuel's statement regarding public fast days in Bavel and analyzes whether eating during dusk is permitted on Tisha B'Av. The class also explores how doubts apply to Yom Kippur as compared to Tisha B'Av according to Rashi and Tosafot.",
+ "subjects": [
+  "Melakha on Tisha B'Av",
+  "Yuhara and Talmide Hakhamim",
+  "Public fast days in Bavel",
+  "Shemuel on eating during ben hashemashot",
+  "Doubt on Yom Kippur and Tisha B'Av",
+  "Rashi on calendar doubts",
+  "Tosafot on fasting two days"
+ ],
+ "questions": [
+  "Is it considered arrogant for an ordinary person to avoid work on Tisha B'Av?",
+  "Why was Tisha B'Av the only strict public fast day observed in Bavel?",
+  "What is Shemuel's view regarding eating during dusk on Tisha B'Av?",
+  "What kind of doubt makes Yom Kippur different from Tisha B'Av?",
+  "How do Rashi and Tosafot explain the doubt that requires fasting two days?"
+ ],
+ "quality": "good",
+ "terms": "day fast tisha bav doubt public kippur yom days youre eat thats eating saying talking dont ben time doesnt dusk hashem meaning night referring shemuel sure thank work allowed case explicitly stop theres comes coming dark end exactly keep month new shmuel sunset support already assumption cant certain didnt everybody except fully hes initial permitted should twice back based bible considered consistent difference guy hashot lost message opposed people place prohibited rain still take theyre track whats whether according arrogant asho away bavel bavil calendar caliber call chapter contradiction customary declare diaspora drink eliminate established establishing even explain find forth gemara hashemashot initially isnt israel make masichet might minhag mishnah nightfall ones regard safek sense shabbat shecha soon sounds statement stringencies suspect theyll thought three today topic tosafot true trying whatever yet yuhara 10th accept accustomed aintahani always amount analyze anymore argue ashok ashoot ashot aspect assuming assumptions asur balvad bavail bavell baville became beings beraitah bevavel bnai board brayta bunch chance claim clock command commentaries comparison consider construct context contradicts darkness davai demonstrative deoraita desert different differently doubtful doubts ela elements eliminated enough equated equates establish everywhere exclude explains famous fasties feel figure fine first five fixed focusing four fourth full fun gamaliel gets getting good hachem hachemim hagim hagu halakha hamad happen hard hashanah hashuah hed holiday host human idea imagine job karet key laben labor lashi later leniency lists living loosely makom melacha melachah min minhaag minutes morning mourning mutad mutar narrowed need next nobody number original page pass pause perform person pertinent places plentifully possible practice prevent put question quotes rabbis rashi receive reconcile regular reigned robert rosh saffet scholars second seconds sfe shalom shes shina shmuels shodesh sifiko sin sometimes spanish speak stars started strictest stringency supports taanit tamidech taniyitzi teach teaching test tevith themselves thirsties tishabbaa tosafod totally translated tzibur understand unsure used vav vmiute wait wearing werent whole whos wisdoms women wont word works world yishabab אלah",
+ "words": 2124,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

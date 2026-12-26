@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2kj1U3ZqjcUH00fOq7Y2br",
+ "title": "Rabbi Joseph Dana – Berachot 16b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 58,
+   "title": "Verses from Tehillim on Shema and Tefillah",
+   "about": "Tehillim, Keriat Shema, tefillah, korban, olam haba"
+  },
+  {
+   "at": 270,
+   "title": "Rambam on Why the Amidah Was Fixed",
+   "about": "Rambam, fixed Amidah, personal connection, conversation with Hashem"
+  },
+  {
+   "at": 431,
+   "title": "Personal Prayers of the Rabbis",
+   "about": "adding personal prayer, Rabbi Yohanan, exile, Rabbi Hiyya, Torah study"
+  },
+  {
+   "at": 797,
+   "title": "Rav's Prayer After the Amidah",
+   "about": "Rav, long life, peace, fear of sin, love of Torah"
+  },
+  {
+   "at": 991,
+   "title": "Rabbi's Prayer and Antinonus",
+   "about": "Rabbi, bad friends, bad neighbors, Antinonus, trusting in Hashem"
+  },
+  {
+   "at": 1230,
+   "title": "Rav Safra and Learning Torah Lishma",
+   "about": "Rav Safra, peace in heaven, peace for rabbis, Torah lishma"
+  }
+ ],
+ "unsupported": [
+  "verses",
+  "reward"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explains verses from Tehillim about Keriat Shema and tefillah, and how saying them brings a person reward in this world and the next world. He then discusses the Rambam on why the fixed Amidah was set up and how rabbis added their own personal prayer at the end. The class reviews the words said after the Amidah by different rabbis, including Rabbi Yohanan, Rabbi Hiyya, Rav, Rabbi, and Rav Safra.",
+ "subjects": [
+  "Berachot 16b",
+  "Tehillim",
+  "Keriat Shema and Tefillah",
+  "Fixed Amidah and Rambam",
+  "Rabbi Yohanan",
+  "Rabbi Hiyya",
+  "Rav",
+  "Rabbi and Antinonus",
+  "Rav Safra",
+  "Torah Lishma"
+ ],
+ "questions": [
+  "What does Tehillim say about one who says Keriat Shema and tefillah?",
+  "Why did the rabbis fix the text of the Amidah according to the Rambam?",
+  "Why did rabbis add their own personal prayer at the end of the Amidah?",
+  "What did Rav ask for in his personal prayer?",
+  "Why was Rabbi guarded by soldiers sent by Antinonus?"
+ ],
+ "quality": "good",
+ "terms": "life hashem prayer dont torah allow people rabbi youre thats bad every words following live next personal peace reasons world good theyre ability exactly god rabbis thank alright amidah amongst even friend give korban learn learning prayers put shalom shema start talk time wrong certain come coming deserve embarrassment end fixed front involved look means multiple neighbor real save students throw use youll always amar antinonus around big bless bringing call consistent day deal embarrassed fear finish haba hands hes ill impact jewish judgment level lift lord lost negative page person praise rav realize sin someone soul stop studying sudden sure talking thankful turn yourself zohim able abundance add adonai ahava another automatically back basis beautiful benefits body brought cases connection continue correctly dealing definitely destroyed dwell eloheinu encounters eventually everyone exile eyes fat fathers feeling fighting filled full goodness great guarded haki heart helev help honor hope israel jews kid king knowing lishma long losing love main make may mercy minutes morning name occupation olam omdim pasuk piece pious quality reap rebbe redeem redeemed renanot roman saved seluta session set shehidat sing structure take tefillah therapy theres theyll though times touch tov try trying understanding upon used wake watch whether whole yochanan access act acting adapt adapted address adeshen adraaiduhenu adroa ahmad aina alav already amarach amida amudet ancestors answer anxieties anybody anymore aosetis appointed appreciate arokim arshi asking attendance away azad azar azhar bakasha bases basic bata batal batar beat beboshtenu bemitsvat bepamalia berachot berakhah beshimcha besides besivte better biel bkola bodys bones bonus book boom bother boundaries brazen bring brotherhood bshah care chaba chafilatons chaim change chasuk chaveh chief class clock clothe clothing coffee confidant continuation continuing continuous conversation covering covers crazy daily damage deshen dibsayem didnt die different difficult dim dimmed disrespect disrespectful doesnt done dots drawback elaborates elu emperor emphasize enthusiasm evil expensive faith falls family famously fanecha feet finished finishes focus forces friendly friendship fulfilled galut game gareden gets getting gift gird gotta government governor grab grace grammar guard habitual hachi hanunim haolam happens happy hashems hate hayah hayim heaven heavens hed heres high hodaya huh iacema idea imar impactful incorporate influences information inherit insight isa job judgments kaba keryat khafai kippur knock lahakot lakim lano last lawsuit lefanecha legacy legions light liilad likewise lines lips literal looks lose lucky maidikin makes making malachim malah matan matter metaphor midin mishachen mizapanech moment money mouth myself nabi nation need needs negatives nervous night non nonsense norm normally nothing opposite otegaz parts passion pasuf pasukrum pepper perfect pesach physical pick point policy politics porecha port portion portions praises praising praying price privilege privileged protect punishment purpose puzzle quantity questions quran rabbit rambam rashi reading realms reason rebiel representative reut riches rid rinah role safra satan satiated satiating satiation school seconds sensitivities sentence seth shall shame shamecha sheba sheel shehayu shel shetadzits shetasim shetitin shirea shotrim shouldnt showing shriq shul siluta sincerity singing sitting somebody someones songs sorry spiritual spirituality stand started strength strong sued support supposed survive taheilim taken teaching tefilah tegat tehillim tell teriyah tet thanking thanks thirds thought thoughts thrown tisban told top tova tremendous trust tsulta type ulam umanuten umbrella upper vatal vehaolam veterbekebogheir vnashkiv vnivsa walk wants weak whatever whats whos widened work working worlds worries worse wrap yahallal yearning yeduhinu yehalil yehashkuu yehidat yehulavavin yet yidatso yiranot yiratom yislam yitzat yom zion הזה",
+ "words": 2866,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
