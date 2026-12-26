@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2318037122",
+ "title": "Bemidbar: The Aura of Identity",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Counting the Levim from 30 Days",
+   "about": "census in Bemidbar, Rashi, counting Levim"
+  },
+  {
+   "at": 98,
+   "title": "Growing Up in a Levi Household",
+   "about": "mission, identity, home life, Bet Knesset"
+  },
+  {
+   "at": 208,
+   "title": "Ages of Hinukh in the Gemara",
+   "about": "Lulav, Tefillin, teaching Torah Sivalanu Moshe"
+  },
+  {
+   "at": 304,
+   "title": "Building a Household of Torah and Misvot",
+   "about": "aura of Misvot, family mission, Shabbat"
+  }
+ ],
+ "unsupported": [
+  "asking",
+  "rather",
+  "service",
+  "established",
+  "youth",
+  "references",
+  "illustrating",
+  "homes",
+  "nurture",
+  "loyalty"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the census in Perashat Bemidbar, asking why the Levim were counted from 30 days old rather than when entering service in the Mishkan. Citing Rashi and the Midrash, he explains how growing up in a Levi household established a child's mission and identity from youth. He references the Gemara regarding Hinukh, illustrating how homes can nurture love and loyalty to Torah and Misvot.",
+ "subjects": [
+  "Perashat Bemidbar",
+  "Counting the Levim",
+  "Rashi",
+  "Midrash on reward for service in the Mishkan",
+  "Levi household and family identity",
+  "Gemara on Hinukh",
+  "Misva of Lulav and Tefillin",
+  "Torah Sivalanu Moshe",
+  "Shabbat observance"
+ ],
+ "questions": [
+  "Why were the Levim counted from 30 days and above rather than when beginning work in the Mishkan?",
+  "How does the Midrash explain the reward given to young Levim?",
+  "At what stages does the Gemara say to begin Hinukh for Lulav, Tefillin, and Torah?",
+  "How can a home cultivate commitment to Misvot before a child understands their reasons?"
+ ],
+ "quality": "good",
+ "terms": "age mishkan family children even days midrash torah levim member count gemara levi thats already child defined different grow household means mitzvah moshe part years every families fighting give knew life meant men might mission mitzvot properly saying shabbat start understanding understood young appropriately army aspect begin beginning certain childhood contrast day decades defining definition develop didnt educating explain explaining groomed house ideal imagine instead interestingly involved knowing members order per picking point points rashi reward sherut shul sivalanu strange surprising teaching theres war wasnt werent without words worship yisrael advance ages ago aharon akin ambition another answers apply appreciate appropriate aura avoda avodah away basis began begun bet bishvil bmikdash bnai bnei body brother build cared census chinuch cites clan clean comfort commitment conditioned conduct constant continued counted counting define defines describing don else engagement entailed entered entering essence ever everyday example explains expressed extra familys feeling feet fight first focus foot fully gives goal goes grew groom growing hamudalif hands happens healthy hearing history home households ideals identity imagining imbue important importantly indeed ingredient instructed involvement irony keep knesset lahem lanu lesson levy lichpol likewise lives love lulav makes making masechet melchimet mentioned mentions merit midbar mimbet mind moment need never older others ourselves paradigm parashat path perhaps philosophical pick pinpoint pleasant practicing raise raised realized realizing reared reason reinforcing remember reminds rewarded sachar seeing sense separate shake shemirat shivatim shomer should shouldnt siva sounds specifically speech stage stepped success suggest sukhandach surrounds teach tefillin terms theyre told tribe true underpinnings understand uttering went worshipping youd younger",
+ "words": 1183,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

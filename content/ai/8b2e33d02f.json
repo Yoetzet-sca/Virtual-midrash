@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7aRmmHgT8A5MVUMrDSVRSc",
+ "title": "Rabbi Ike Hanon – Pesachim 43b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Kol to include women or tarovet",
+   "about": "kol ochlin versus food"
+  },
+  {
+   "at": 250,
+   "title": "Learning from the prohibition of chelev",
+   "about": "chelev tamim baal mum hullin"
+  },
+  {
+   "at": 513,
+   "title": "Why chelev includes food instead of eaters",
+   "about": "running out of eaters to include"
+  },
+  {
+   "at": 754,
+   "title": "The view of the Rabbanan and ki kol",
+   "about": "Rabbanan tarovet derabanan"
+  },
+  {
+   "at": 910,
+   "title": "Seor on the mizbeah and Rabbi Eliezer",
+   "about": "ki kol seor korban mincha mizbeah"
+  },
+  {
+   "at": 1215,
+   "title": "Selling tarovet hametz and Hakham Ovadia Yosef",
+   "about": "hametz gamur custom Hakham Ovadia Yosef"
+  },
+  {
+   "at": 1282,
+   "title": "Practical mezuzah questions",
+   "about": "pergola covered porch sliding glass doors"
+  }
+ ],
+ "unsupported": [
+  "comparison",
+  "upon",
+  "shares"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara on Pesachim 43b about whether the word kol comes to include women or a mixture called tarovet. He explains the comparison to the prohibition of eating chelev and examines why Rabbi Eliezer does not apply karet to a mixture of hametz. He also touches upon selling hametz and shares everyday questions about mezuzah.",
+ "subjects": [
+  "Pesachim 43b",
+  "Kol and ki kol",
+  "Eaters versus food",
+  "Chelev of tamim, baal mum, and hullin",
+  "Rabbi Eliezer and tarovet hametz",
+  "Seor on the mizbeah",
+  "Hakham Ovadia Yosef",
+  "Mezuzah on porches and sliding doors"
+ ],
+ "questions": [
+  "Why does the Gemara use kol to include women instead of a mixture of hametz?",
+  "How does the Gemara compare the pasuk of chelev to hametz?",
+  "What is the disagreement between Rabbi Eliezer and the Rabbanan about tarovet?",
+  "What does the pasuk of ki kol seor teach about the mizbeah?",
+  "What questions come up about mezuzot on covered decks and sliding doors?"
+ ],
+ "quality": "good",
+ "terms": "include thats kol women pasuk theres eaters hametz dont karet tarovet food use talking eliezer animal mixture korban call chilev question answer kikol kosher included learn make ochel people questions still doesnt give prohibition allowed animals didnt different fat kadet mentioned should using word youre add big bring chametz chamez even every first fit forbidden gemara made matzah min punishment rabbi seor tamim thought tradition wait words anybody back behema chalev comes day derasha difference doors eat eats goes last look means meat minute mizbeach never opposed part regular since sorry summer therefore theyre whole anyway asking backyard blood coming door eater equally far galev gmana good hamet house includes including kashya keep key kohl lav meaning men mitzvah moves next number ochil pesach pick railing school seeing sell sliding taarovet teaches thank though torah abiy according aita answers argue asks available baamun became bet blemish blemished butcher certain chazit chelev chometz clean combination command consecrated context covered custom cut darish darshe differentiate doar doorway eating else eruvo exactly example family flower foundational gerama giving guy hanashim hopefully ill inner instead knew learning leave leaving line machmetzet making marbene margin mars mezuzah mixed nabi necessarily need negative obligated ochlin ones oraita outside perfect porch possible problem put questioning rabbinan rabot ravuna regards remember saying scandal second serious tamul taroven teach terms third topic topics trying umay used usually wrong year yubi 43b abeliezer able across added adding additional admire ago agree almost alone already although always amar amongst amu another answerable answering anticipates anytime applies apply area argues arking around ashem asher auerman avud azman azusa baal bad balmum basuk becoming behemoth believe bema beokhlin besides blemishes box bringing brooklyn brought butchers called cases category ceiling chacham chachami chamat chaylev check choice choline chomets chulin chumash chumin coast colleagues comfort commandment commentary conclude confusing connects considered controversy cousin cow dam days deal death debi deck definitely deka delelehu delicious deoraita derafanat derashot didarish dirashah dirashot dirty discussion eaten echalin edible effort either eka eluv emma enclosed ends enter entrance eruv eruva ervot ever everyone exclude excluded excluding exit eyes falls father favorite feel fell figure final find fortune front function gamur garet general getting gimbal given glass gmanas great gvara hag hakol hamavadiah hameds hametzin hamits hand happening har harobet harovet hattanya height hes high holds homet hope hot huge ignore interesting isheh israel ive joke kaeh kairobit kamat kareh kareht karit kasha kik kohs korah lamar law laws learned least left leh leko lerabu lighter lines listen live lotocheleu love lrapotit maad machmeseh machmetze mahmetsed makes man manad marbee mashaallah mata matzot may mea meant meats meha mem mentions miksatoa mikzato milk mimena minahi mincha minimum mixtures mizuza mizuzah morning moshe move multiple mum must nachela nafkavinah nashim natan nazamina nebel nechretah neechalin needs nefesh nighmana nobody non ocheel ochelet offered often okel omar opinions oran oraytah order page partially particular parts passed pergola personal picking picture pokes practical preparing previous prompt properly qamana rabbeinu rabbinic ramam ran rav read reading real reason rebi rebilia rejection related rid roof run sacrifice sada sambal sanctified schedule seems selection selling sent separate serve seven several shambling shemaa shivat shubhanadu side sigmarah sinai skipped soul soup specifically spent spoon squeezing src staircase stairs stand stationary stay steak steps strict summers sure taarov taaseh tador take taktiru taliban tamun tanaim tanakama tanakamah tanakh tanakhama taravet tarot tasesh tasesha tchuta teoraita theyll thousand time tochelu tohelu touch training trimming trouble truth tshufta tub type unavailable understand unresolved vchitema vitans voice vrabbanan vrbi vtchamet weird west whatever whats whenever wheres whether whoever whos wife wish woman working world yakri yami years yeh yezer yimatsah",
+ "words": 3709,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

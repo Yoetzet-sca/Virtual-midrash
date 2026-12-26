@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:61P1PhxPNc51efrCfGKROz",
+ "title": "Rabbi Ike Hanon – Pesahim 43a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mixtures and Hametz Nuksha in the Mishna",
+   "about": "Mishna author, hametz nuksha, mixtures, lav vs karet"
+  },
+  {
+   "at": 111,
+   "title": "The Baraita on Si'ur and the Contradiction",
+   "about": "si'ur, burning, feeding to dog, lashes"
+  },
+  {
+   "at": 210,
+   "title": "Whitening versus Cracking",
+   "about": "Rabbi Meir, Rabbi Yehuda, stages of si'ur"
+  },
+  {
+   "at": 508,
+   "title": "Rav Yehuda's Kal Vahomer for Rabbi Meir",
+   "about": "nuksha, breadcrumbs, kutach habavli, kol sheken"
+  },
+  {
+   "at": 764,
+   "title": "Rashi on Dough Edibility",
+   "about": "Rashi, fermentation, spoiled dough"
+  },
+  {
+   "at": 918,
+   "title": "Rav Nahman Citing Rabbi Eliezer",
+   "about": "Rav Nahman, Rabbi Eliezer, Hakhamim, mixture, lashes"
+  },
+  {
+   "at": 1123,
+   "title": "Dough Making and Borders of Nuksha",
+   "about": "bread making, challah, matzah, dense dough"
+  }
+ ],
+ "unsupported": [
+  "follows",
+  "behind",
+  "position",
+  "citing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the debate in Gemara Pesahim 43a about the author of the Mishna regarding mixtures of hametz and hametz nuksha. He examines the explanation of Rav Yehuda in the name of Rav, who points to Rabbi Meir and analyzes a baraita about burning or feeding si'ur. He also presents the view of Rav Nahman, who says the Mishna follows Rabbi Eliezer, and explains the kal vahomer behind each position.",
+ "subjects": [
+  "Pesahim 43a",
+  "Hametz nuksha",
+  "Ta'arobet hametz",
+  "Si'ur",
+  "Rabbi Meir",
+  "Rabbi Yehuda",
+  "Rabbi Eliezer",
+  "Rashi",
+  "Rav Yehuda in the name of Rav",
+  "Rav Nahman"
+ ],
+ "questions": [
+  "Who is the author of the Mishna about mixtures of hametz and hametz nuksha?",
+  "How does the Gemara explain the contradiction between burning si'ur and feeding it to a dog?",
+  "At what stage does dough become si'ur according to Rabbi Meir and Rabbi Yehuda?",
+  "Why does Rav Nahman explain that the Mishna follows Rabbi Eliezer?"
+ ],
+ "quality": "good",
+ "terms": "thats hametz burn rav rabbi eat dont mixture dog saying still dough feed good lashes karet level line mishnah youre give meir siur yehuda according cant didnt gets make means worse looking mixed nuksha starts trying white already bake become fully matzah nukshah piece whitens yudah abimeir absolute alone amarav benefit breadcrumbs cracking doesnt edibility eliezer first question second spoiled sure theres visible allowed chametz dissolved edible enough figure finish full gamor gamur gemara grain kol kosher minutes nachman next opinion rashi understand whats actual alav anymore author becomes bidaita bread called commandment commentaries considering definition discussed downgraded else even exact explains friday hametzifying hes implies inedible look meaning negative partially pets possible rabi rise sheken sits sourdough started total totally uda whatever yogurt air although asur back beloved bhanaa bihuda bimeir biuda bunch categories chachamim challah chomets claimed contradiction contradictory correct crack cracks cut difference eir explaining far ferment finished fledged gemini getting gmana hamed hamesh hametzified hear hours invisible karit kazayit leave lenient liribimir long luksha machloket makes making malkut name nothing order part point problem punished rebim rebuda sense seor should sour subject tagan talking tarot taught third though udha versus whiten whitened whos yeast yet advance advanced allow alma alternate always amar animal answer antenna anush anushkaret apparently argued argues ashi ask asking assume assuming atan ate automatically ayet ayyedet baked bakhila ball bana barbaim became becoming beeneh belav better beudah bible biblical bid biggest bilav bimeirs bimii bimiir bimir blast ble blown bnai borderline bottle braitah brought burned burning call came care category certainly chad chala challenger chameetz chamezified chamezifying cho chometz chunk claim confused considered consult contradictions cracked cracker cryptic dagan danger dangerous danny debate defect dense depth difficult discusses ditanya divrei doge dogs dots doughs ears eating either eruvah euda exactly explain explanation extremely fact feeding fermenting fit fix flaw fluffy focus forbidden form forth four gan gift gippur gmanah god grasshoppers habavli half hamet hamets hametzification hametzmukshah hamit hamitzification happening hard harden hardened hardens harder haroven harovet hashem heard hearted hold holds homer human hummus incomplete incredibly information instead interpret itself judah kalva kamud kamur keep ken khametzified klum kmonah knows koshiken kutach law layers learn liribimirs looks love makers makhlokah malakut malkuk manasseh mantana matah may meet meil meirhi meirs mentioned mixes mixtures mutar nahman nashi nebuchadnezzar necessarily need nit normal nutshah obligate okhlo ones opposed opposite others outside permitted pin potentially process prohibited prohibition punishable quantitatively quantity ravim raw refresh regardless regular requires roll rotten rubbed sell shekin show shows shuken sit sitting siud somehow stage starting strength stricter supposed sur taa taarobet take tarovet taste teaches terms thank theyre thinking time tiny titania told torah tornebreita tough try tzor upon use using viuda wait wasnt water ways weird whether whole win worked wouldnt yomar youd yudha zone",
+ "words": 3104,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

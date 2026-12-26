@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3qx8x5eqkkZGjmDaeWoHR9",
+ "title": "Rabbi Ike Hanon – Pesahim 44a-44b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Heter Mitzaref Le'Isur and Akhilat Peras",
+   "about": "Abaye, Rav Dimi, kazayit, akhilat peras"
+  },
+  {
+   "at": 96,
+   "title": "Spices Mixed into Teruma and Hulin",
+   "about": "hulin, teruma, pots, Derabbanan spices"
+  },
+  {
+   "at": 435,
+   "title": "Grain Boxes and Teruma Nowadays",
+   "about": "grain, Rambam, Ezra HaSofer, Derabbanan"
+  },
+  {
+   "at": 935,
+   "title": "Mishrat and Taste in Nazir",
+   "about": "mishrat, Nazir, bread soaked in wine, taste"
+  },
+  {
+   "at": 1279,
+   "title": "Comparison to Kil'ayim and Orla",
+   "about": "kil'ayim, basar behalab, orla, Rabbi Akiva, Rabbanan"
+  }
+ ],
+ "unsupported": [
+  "orla"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the debate between Abaye and Rav Dimi on Pesahim 44a and 44b about whether permitted and prohibited food combine to make a kazayit. He explores mixtures of teruma and hulin regarding spices and grain, along with the Rambam on teruma nowadays. He also explains the word mishrat by a Nazir and the rule that taste is like the actual food.",
+ "subjects": [
+  "Heter Mitzaref Le'Isur",
+  "Kazayit and Akhilat Peras",
+  "Teruma and Hulin mixtures",
+  "Dagan, Tirosh, and Yitzhar",
+  "The Rambam on Teruma nowadays",
+  "Nazir and the word Mishrat",
+  "Taste like the food",
+  "Rabbi Akiva and the Rabbanan"
+ ],
+ "questions": [
+  "Why can one say that teruma spices fell into the teruma pot and hulin fell into the hulin pot?",
+  "Why does the Rambam state that teruma and ma'aser are only Derabbanan nowadays?",
+  "How does the Torah show that the taste of food is treated like the food itself?",
+  "What do Rabbi Akiva and the Rabbanan learn from the word mishrat regarding a Nazir?"
+ ],
+ "quality": "good",
+ "terms": "thats eat wine hes spices should youre dont mishrat taste bread grapes theres answer saying kazait first water allowed even mixed second time boxes israel question word back end idea make non pig terumah tirumah torah actual apply banan different eating food hulin kazai meaning pot went anyway based fell grain kazayit kosher problem rabbi another doesnt good nowadays prohibited shani shot soak tiruma whats whole asur attack big called didnt difference example hacha interesting jews learn lenient minority need permitted pots since still take tastes theyre though worried yomer youll ashkenazim assume bavil bites bowl bowls cant case chunks combine come deoraita dimi drink examples exceptions fruit fruits gave goes hang heter ikat leniency line live look main mamashut meat midrash mixture nazir piece punished rabbanan rambam ravdimi reason soaked taam talking tam teach thank thought three turma within able amar amen ate benefit box call came casite certain chidush chulin combined create deflect doraita echad empty everybody fact five front funny galut gemara gets getting given gives halakha haomer high hint hmm ila jewish juice kilaya kilayim kohen korban lashes liable limiting majority means mitzaref mixtures mundane oleh opposed outside page partial patel pedas people peras percentage pieces places plan rabbis rashi rav return run sees shal shishim sorry surah sure tamki tasting term third thirds total tried turns turumah use used using wait wake words worse wrong yashan year yohanan zar 44a abaya abayase abaye abiyah achila added akhilat akiva aliyah allow alone america amrin anavim anazir anymore apartments apidas applies asked asks assumed asya ativa author avdimia away azir babel bad bam banana basar bchadach bchala become beda believe believes beraitah best bhanaa biat bikhti birayta bishmarazay bishtayim bisman bite bizmanaze bless bold bomb brings brought card chadasch challenge changed chayyush chen chulien cod comes comparison concentrator concept count counts dagan daganti dambam dangan day days debate deflected dera din direction dooraita dough drabanan drinks dumped early easy eddie ele else entire essence evrahem exactly expect experiment explains extending ezra fighting fill flat flew forever forgiveness forth frame full gas general giant give god granted guy guys hacer hakira half halfway haman hanaa happens harvested hashem hasofar hathiruma hayab hayyad hazeh hell hen hey hilchot hold holds homie ikad ill imply important incentive infomercial inheritance investigation isnt issues itar ive kar kari kashrut kavah kavahom kazaitim kchadach kedachil keep keeps kenam kerim khalin khan khutro kikata kikhtiachila kitru kohanim kulchem lashon last laws learned learns leave leisur less life lightest liisur limited lissur loaf long looks lorla love maasair machloket malkut malkuth mashiach masirot mat math matobu measurement mideoraita midirah midra midrabanan midukhot miktash minimum mishnat mishraq misleading mit mitzteraf mix mortars muddah mutarin nation nature nazian negate new next nullified obligate oil opinions oraita oratah order orlaa otro ounces pasuk perek permanent physically picture place placement point por pork pras present president previous product prohibition proof prove pulp pushing put quantity rabbanani ramadan ramam range ready real rebana recently regarding regular resettle responds rest retarded returning reused rind round rounds rule rumah rush russian safek scene seeing seems sefaradi sefaradim sense ser several shalila shamm shteh shteku siin sir sirumat smaller soaks somebody somewhere sounds species spice standards statement stayed stipulates stricter subject sudden super supposed sur surahanaah suruma taamyayin taken takes temporary ten teruma theory therefore thrown tilman times tirosh tirumot tithe today tom topics towards tree true truma turman turning twenty uncle uses usually velifnehen versa vhai vhuwa vice vineyard votar walks watch watches wed wont world worry wouldnt wow yavim yeshbahen yesterday yet yil yisrachilah yisrael yitar yitzhar yomet zarim",
+ "words": 3666,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

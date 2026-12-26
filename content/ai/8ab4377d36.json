@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2318576708",
+ "title": "Bikur Holim - In Person or On the Phone?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The parts of Bikur Holim",
+   "about": "Ramban, Masekhet Nedarim, Rabbi Akiba, prayer, nachat ruach"
+  },
+  {
+   "at": 110,
+   "title": "Rabbi Asher Weiss in Minhat Asher",
+   "about": "phone calls, bikur mamash, physical visit"
+  },
+  {
+   "at": 177,
+   "title": "Rabbi Yitzchak Hutner on bikur as investigation",
+   "about": "Pahad Yitzhak, ma'aser behema, boker, investigation"
+  },
+  {
+   "at": 282,
+   "title": "Rabbi Moshe Feinstein on calling versus visiting",
+   "about": "performing versus fulfilling, face-to-face, prayer, Shekhina"
+  },
+  {
+   "at": 400,
+   "title": "Video calls and contemporary poskim",
+   "about": "Be'er Moshe, Minhat Yitzhak, FaceTime, presence"
+  },
+  {
+   "at": 531,
+   "title": "Summary and Bikur Holim during coronavirus",
+   "about": "comparing views, phone calls during corona"
+  }
+ ],
+ "unsupported": [
+  "definition",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether the misva of Bikur Holim can be performed over the phone or by video call. He examines the views of Rabbi Asher Weiss, Rabbi Yitzchak Hutner, and Rabbi Moshe Feinstein regarding the definition of visiting and investigation. He also explains the difference between being present in person with the sick person and speaking by phone.",
+ "subjects": [
+  "Misvat Bikur Holim by phone call",
+  "the Ramban (Nahmanides) on prayer and nachat ruach",
+  "Rabbi Akiba in Masekhet Nedarim",
+  "Rabbi Asher Weiss in Minhat Asher",
+  "Rabbi Yitzchak Hutner on the meaning of bikur",
+  "Rabbi Moshe Feinstein on visiting in person",
+  "The Shekhina above the head of a sick person",
+  "Video calls and Bikur Holim",
+  "Minhat Yitzhak and Be'er Moshe"
+ ],
+ "questions": [
+  "Can someone fulfill the misva of Bikur Holim over the phone?",
+  "How did Rabbi Akiba perform Bikur Holim in Masekhet Nedarim?",
+  "What does Rabbi Yitzchak Hutner explain about the word bikur?",
+  "Why does Rabbi Moshe Feinstein differentiate between visiting in person and calling on the phone?",
+  "Does a video call count as Bikur Holim according to contemporary poskim?"
+ ],
+ "quality": "good",
+ "terms": "bikur mitzvah call rabbi youre phone cholim person means visit calling gemara moshe asher even ramban thats didnt feinstein find individual make need nice perform pray prayer video words writes bkuholim conversation course dont face fulfill great number performed ruach sick siman terms time visiting weiss although bet calls cant difference extreme extremes fact fulfilled fully inspire issue look middle nachat nachmani physically present regards should still strong suggest three torah word yitzhak youll yourself absolutely ago akiva angles baruch beyond book bring called chachamim clear describes different distinguish end facetimed felt first front fulfilling fundamentally goes good hand hat heard inspired investigate investigation least levaker listen looking maran mentioned might minchat minhat nonetheless often pachad people performance places positively qualitatively question remember respect room separate sheelot someone speak spectrum step talk talking told tushbot went whats written wrote yitzchak absolute actual addressing adonai age aharonim aid always amal amen amongst amru animals another anyone arguments asherah ask asking assistance avinu aware away azra back bad basing began behemah beit bereshit bkoholim bkuh bmitzfat boker bringing btorat came care certain chaleh checking chesed cheseh chleleti choleh class cleaned come coming connectedness contemporary context continuously contrast conversations corona coronavirus correctly couldnt dalid dalit day days debritzin decide described description diane differentiate directly discerning distinguishing doesnt donated door effort emotions encouraged encouraging engagement english entirety erev evening example experienced explain explained explicitly extend extended extension extent family feels flip floor foremost friends fullest gedole give given gives grandchildren hachamim hacholeh hakadosh halim hare havent hayem haylik head hes himself holeh holim hopefully huttner ideal ideally igeret ill important including indeed indwelling inspiring interaction interpretive introduce involve involved involvement itll itzva jolted kaf kibed knocking kof kohen kohn kol korban kotner lamedhe late likewise literal logically maasad made mahalik majority mamash maseche matter meet meeting mekhtav members messages met mikayim min mitzvot mixed morning mugeshet must nahmani necessity nedarim needs negaim negative nothing notwithstanding obviously onward open opening part partially pashtanim passion pasuk peh per performing pesukim physical points poski poskims praying presence probably properly purpose quoted rabbis raised rav saw seeing sefe sense several shailot shalita shechina shekhina shin significant significantly simple smiling somehow sounded specifically suggests summarize tefillah tell tells tenth text theres tishubot todays true try tshubot turn tzareich used vahiberev vahiboker vea vealam veen vhabshalik viribetz walked weak werent wise wouldnt writing yaakov years yideh yivaker yosef zorak",
+ "words": 1740,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4ft6zp6fh2lG5V6PhDudnS",
+ "title": "Rabbi Ike Hanon – Pesahim 44b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Combining Permitted and Prohibited Food",
+   "about": "Mishrat, Rabbi Akiva, Rabbanan, ta'am ke'ikar"
+  },
+  {
+   "at": 98,
+   "title": "The Nazir Soaking Bread in Wine",
+   "about": "Masekhet Nazir, kazayit, bread and wine, baraita"
+  },
+  {
+   "at": 385,
+   "title": "Deriving Ta'am Ke'ikar from Basar BeHalav",
+   "about": "meat and milk, taste, skirt steak, Rashi"
+  },
+  {
+   "at": 624,
+   "title": "The Novelty of Meat and Milk",
+   "about": "kilayim, sha'atnez, derech bishul, cold soaking"
+  },
+  {
+   "at": 964,
+   "title": "Gi'ule Nokhrim and the Pots of Midyan",
+   "about": "war of Midyan, Elazar HaKohen, purging pots, fire"
+  },
+  {
+   "at": 1117,
+   "title": "Pagum Taste and Gentile Pots",
+   "about": "pagum taste, 24 hours, nevela, purging pots"
+  }
+ ],
+ "unsupported": [
+  "principle",
+  "cases",
+  "deriving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Gemara in Pesahim 44b regarding combining permitted food with prohibited food and the principle of ta'am ke'ikar. He discusses whether ta'am ke'ikar is learned from meat and milk or from the pots of Midyan mentioned in the Torah. He also explores why the rabbis consider meat cooked with milk and Gentile pots to be novel cases that cannot teach the rest of the Torah.",
+ "subjects": [
+  "Pesahim 44b",
+  "Masekhet Nazir",
+  "Rabbi Akiva",
+  "ta'am ke'ikar",
+  "basar behalav",
+  "kilayim and sha'atnez",
+  "gi'ule nokhrim",
+  "war with Midyan",
+  "pagum taste",
+  "Elazar HaKohen",
+  "Rashi"
+ ],
+ "questions": [
+  "What is the source for the rule of ta'am ke'ikar according to Rabbi Akiva?",
+  "How does the Gemara analyze a Nazir who soaked bread in wine?",
+  "Why is basar behalav considered a novelty that cannot teach other prohibitions?",
+  "What was taught regarding the pots from the war with Midyan?",
+  "Why is gi'ule nokhrim treated as a novelty regarding taste that has become pagum?"
+ ],
+ "quality": "good",
+ "terms": "milk wine meat taste thats bread cook even prohibited learn pot still theres akiva allowed cold pots youre basar source torah rabbi dont good kazait saying word hours kosher purge though cant inside mishrat old problem take together combined cooking gemara level permitted piece chidush combine didnt food half make nazir soaked theyre use combination cooked day meaning mishnah novelty probably prohibition prohibitions pull whats absorbed actual bhalav bishul clean derech dip forbidden idea next quantity rabbis separate soak taam whatever agrees case chicken different dunk eat enough isnt kazayit moshe need negative nevelah ounce pieces put question rabbanan surface tam teach used walls whole wipe already answer comes ela elazar everybody explicit first gentile gentiles khidush kikar kilayim mention midyanim mishra nohrim pagum physical rashi ribi rotten should speaking steak sure sweater talking technically unique using wait wrong yesterday absorption accident alone amongst animals anymore argue ask assume assuming bechalav becomes behind bishuleh call combinations combining coming commentaries consider contribution cut disappeared doesnt dooraita drink easier eventually example fire form giuleh grill guys halakha hashim heter hey hiddush hot ikar isur kibosh learned learns lehude liable linen liquid look looking made means midianim midrabba mix mixed name new pans particles pig quality quoting rabbinic remains soaking tamki tell thank therell towards transference true types understand uses war wear went wool yalif absorb absorbing accidentally according ach achamim agav ago akivas always amnifgam anavim anyway apparently asked asks ate avenge away ayim azeit back bchalavaday bechav behalav belong better bidaita bigger book born breeding bun burn called came cannot careful charles cheese circumstances clothing code combo come commentators concepts considered consume contact contradiction contributing controversial course cream create crumb cup dairy deaf debiya defend dehal deoraita detaarovet detailer died difference differentiating diitarule done doraita drinking dushu eating eight either elah else ended ends entire equal essence ethan excited explicitly extra extreme fact falls fell fight find fine finish flavor forbade forbid forbids forget found four full general getting girls giulein gmanach grapes grift gwlee hakohen halav hanan hand hanging hanok happened hashem hayav hear hidush hivashil hmm holds holes ikad ilemah ill illustration important instead involved itd items itll jews kamashmalan kazai kazaid keep keikar khar kikat kil kilaim kuleyoma lashnah law learning least left lesson life lifkam line lines long machoket makes makeup mamashut manifest masechet mashmala mechanism medium meet meh mibasar middle midoaraita midyan milchaymet minute mit mitzaref mitzarefli mutad mutar nan needing nevertheless nine nmishnah non noten notenta nothing nuance opinion oraita pages pagun parasha part parts paul penetrate people perfect period peshat pic plant planting point pores pork potential prohibits psukim pulled pulp pure purpose rabbeinu rancid rather read reading real rebbe rebi rebiyakivat recall refkidek remaining rest rinse russia sandwich season seems sending sense sentence sew shareh shatanez shelf shoots shot show side six size skirt slice smart solution somebody sometimes somewhere speak species spills spit spits spoiled spoils spot starifli start statement stay stays straight strainer strings stuff super taking tastes tatm teaches telling tells terms thought three time today todays told took top topic trying uhrim umimai universal vchitema vehal vehalav vhalav vineyard wash water ways wearing wed weeks whatevers wondering work world worried worry written yakiva yesh yet yidush yochanan yohanan yohanans youd youll",
+ "words": 3807,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

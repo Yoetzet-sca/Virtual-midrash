@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5rC0TBKyuDWZs2foU5Zb0g",
+ "title": "Daily Mishna #5: Berachot 2:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna Berakhot 2:1 and Shema",
+   "about": "reading Torah during the time of Shema"
+  },
+  {
+   "at": 46,
+   "title": "Kavana and the First Pasuk",
+   "about": "intent to fulfill the obligation and the Rambam"
+  },
+  {
+   "at": 93,
+   "title": "Intent for Misvot",
+   "about": "whether misvot need kavana"
+  },
+  {
+   "at": 139,
+   "title": "Greeting Out of Honor and Fear",
+   "about": "opinion of Rabbi Meir between perakim and in the middle"
+  },
+  {
+   "at": 199,
+   "title": "Rabbi Yehuda on Responding",
+   "about": "leniency for responding to greetings out of kavod"
+  },
+  {
+   "at": 299,
+   "title": "Comparing Rabbi Meir and Rabbi Yehuda",
+   "about": "differences in responding and greeting"
+  }
+ ],
+ "unsupported": [
+  "without",
+  "position",
+  "concerning",
+  "concept",
+  "people",
+  "debate"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 2:1, focusing on whether a person reading the Torah fulfills the obligation of Shema without intent. It reviews the position of the Rambam concerning kavana for the first pasuk and the concept that misvot need kavana. The discussion also covers greeting or responding to people out of honor or fear, noting the debate between Rabbi Meir and Rabbi Yehuda.",
+ "subjects": [
+  "Mishna Berakhot 2:1",
+  "Shema",
+  "Intent for Misvot (Kavana)",
+  "The Rambam on the First Pasuk of Shema",
+  "Greeting out of Honor (Kavod)",
+  "Greeting out of Fear (Yir'ah)",
+  "Responding to Greetings",
+  "Rabbi Meir",
+  "Rabbi Yehuda"
+ ],
+ "questions": [
+  "Does a person fulfill the obligation of Shema if they read it while learning Torah without intent?",
+  "How much of Shema requires kavana according to the Rambam?",
+  "May someone greet a father or a rabbi in between perakim of Shema?",
+  "How do Rabbi Meir and Rabbi Yehuda differ regarding responding to a person while reading Shema?"
+ ],
+ "quality": "good",
+ "terms": "allowed youre somebody person greet respond hes honor middle mishnah shema obligation rabbi first fulfill even fear mitzvah paragraph reading should terms answer doesnt fearful greeting greets kavana kavanah kavod meir mitzvot panic perak perakim rambam responding torah adonai agree chapters definitely entire father figure fulfilled hashas hashem house individual intent kabod learn lenient mafioso obviously paragraphs political sentence show situation suyum talking thats within yatsah yehuda yisrael adam agrees ahavta aleph always answering anybody applies ardeh area back barachot batorah beeudah bnai body bprakim celebrating comes completed continues dealing deoraitah different disrespectful echad eloheinu engaged explain finished five god grow hakaavod halakhically half hamikrah happened hayak hello honorable honoring intend jiraah journey kelyat kiliac kiven koreh lav learning least lechah left lekol level libo listen looking lower massechet may meshif meshiib meshiv mipnea necessarily need nerves nervous next opinion oraytah order pasuf pasuk pedakim penea pentech peraqim pesukim piddahakim pisukim pna portion posseh previous probably rebimiira redo ridi selichot shalom shamoah shoei shoel six soal speaking starts stops studying talks theyre time together type vayomer vhayayim vhigiyah wanted world years yiraah yirah zman",
+ "words": 971,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
