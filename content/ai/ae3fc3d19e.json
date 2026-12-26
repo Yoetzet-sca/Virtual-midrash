@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6vdML23YqpVEjBGGM5Ax6H",
+ "title": "Rabbi Ike Hanon – Pesahim 51b-52a, Nitzavim-Vayelech | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Abstaining from Work and Local Custom",
+   "about": "local custom, abstaining from work, Mishna"
+  },
+  {
+   "at": 96,
+   "title": "The Second Day of Yom Tob in Settled Areas",
+   "about": "second day of Yom Tob, settled areas, messengers"
+  },
+  {
+   "at": 142,
+   "title": "Rav Natan Bar Asya, Rav Yosef, and Abaye",
+   "about": "Rav Natan Bar Asya, Rav Yosef, Abaye, nidui, lashes"
+  },
+  {
+   "at": 418,
+   "title": "Shebi'it Fruits and Local Custom",
+   "about": "Shebi'it fruits, running out in the field, Mishna"
+  },
+  {
+   "at": 521,
+   "title": "Rav Shisha's Explanation of Rabbi Yehuda",
+   "about": "Rav Shisha, Rabbi Yehuda, Tanna Kama, traveling with fruits"
+  },
+  {
+   "at": 825,
+   "title": "Explaining Rabbi Yehuda as a Stringency",
+   "about": "Rabbi Eliezer, Rabbi Yehuda, stringency, removing fruits"
+  },
+  {
+   "at": 1016,
+   "title": "Tracking Shebi'it Produce and Masekhet Shebi'it",
+   "about": "Shebi'it produce, Masekhet Shebi'it, pickled vegetables, Heter Mehira"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "travelers",
+  "versus",
+  "incident",
+  "punished",
+  "statement"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara in Masekhet Pesahim concerning travelers and local custom, including observing the second day of Yom Tob in settled areas versus unsettled areas. He examines the incident where Rav Yosef punished Rav Natan Bar Asya for traveling on the second day of Shabuot, as well as Abaye's discussion of excommunication versus lashes. He then explores the rules of Shebi'it fruits and analyzes how the Gemara interprets the statement of Rabbi Yehuda.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Local custom and work",
+  "Second day of Yom Tob",
+  "Rav Safra and Rabbi Abba",
+  "Rav Natan Bar Asya",
+  "Rav Yosef and Abaye",
+  "Nidui and lashes",
+  "Fruits of Shebi'it",
+  "Rabbi Yehuda and the Tanna Kama",
+  "Rav Shisha the son of Rav Idi"
+ ],
+ "questions": [
+  "Under what circumstances may a traveler act according to his own custom on the second day of Yom Tob?",
+  "Why did Rav Yosef punish Rav Natan Bar Asya for traveling to Pumbedita on Shabuot?",
+  "What argument took place between Rav Yosef and Abaye regarding lashes versus excommunication for a rabbinic scholar?",
+  "How does the Gemara interpret Rabbi Yehuda's statement regarding produce of the Shebi'it year?"
+ ],
+ "quality": "good",
+ "terms": "place dont thats saying run didnt youre case eating hes rabbi ran custom come put stop different first lashes rav work excommunication give israel keep mishnah shemitah fruit local meaning punishment thank yosef day doesnt fruits harsher new remove second should back breaking bring cant city gave town working yudah allowed came nidui people somebody theres close coming even limits means old question rabbinic reverse scholar still story stricter though throw time track uda year abaye abstain according afata afatah ammar answer answers better brought call cases commented eat either expire expires explanation explanations guy hey house idea instead left lenient opinion page person reach regular rhetorical ribi runs sense take talking tanakhama third traveled understand veha vote went west yourself always anymore anyway around asya attempted bet biudah book brings budah buddha bunch cauliflower chacham cucumbers customs desert eliezer end enough established fact family far fitting gemara giving gmarah goes good great guys harsh harvested heard hell holiday home ibi inventory jar kept last line made makes master meant mehecha messengers mishan month must natan next nothing pencil peppers pick pickles point produce sell shmuel similar stringencies subject tamit theyre three today wanted whatever wont 52a abayeh abba abin abiyah able abuse accurately adifa agrarian ahead amad amal amar analyze angida another appear area arrived ask attempt available avdeh avdeleh aviosaf azami baar bananhu bar barrel bearing bedav beerav believe berav best beuda bikvi bimkomo biuda bottom bow break bred brooks btnei buddy bye byom called certain check circumstantially claim clear company confusing contemporary continuing controversial copy date daughter days deaitinhu deal debar debarberav debuta decided declare definitely destination dibi differently diinuhu directions diya done dots ela ends eno enochayav ere exactly excommunications expiration explain factor factories farmers field fields fine fixed found four funny gentile gets gmada gman gmarak goal gotten hadith halakhic hametz happen havelicha hayav heter hmm hometown idi idui ill illustrate inan intense interesting interpret kalu kalulihu kama keeping laavina language later layer leabaye learn leher lehu lehumra lekulak less levaed levair licha light literally lived lkula logic long longer look lpumbidita machloket make market masechet matter may mechida melacha mentioned middle midra midrash might mine mixing moon mor moralness mudalev mutt nan need neighbors niduy nishmitee nuna nunvetta objective observe offer omer ones opposite original pencils perfect permitted perot perspectives pesa potentially precedent produced prohibited provoked provoking pumidita putting questioning qumranas quote rabbis ravidi ready reason reb rebiyudah regarding reimond reject remember resident respect responded rid rules safra seda seems seer settled settlement seve sevehavah several shall shavii shavuot shekalu shemte sheni shevehavalecha shimitah shinoi shisha shishabaray shouldnt shviit since sit sounds spot standalone start stocking strict sudden surba tanakama tanakh tava tell telling terakama thanks theyll threw thud tomb top totally tov trackers tradition transports tried trying types udah ultimate unsettled use vavelecha versions visiting watching weird whats works worry wouldnt wrong yarha yehuda yehudah yeshuv yishuv youll",
+ "words": 3189,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

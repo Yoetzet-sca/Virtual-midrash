@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2joDHVXGq0vAomQjHOniKK",
+ "title": "Rabbi Ike Hanon – Pesahim 52b-53a, Nitzavim-Vayelech | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Cutting Down a Tree During Shemitah",
+   "about": "Rabbi Eli cutting down a palm tree with dates, Shemitah restrictions on wasting produce"
+  },
+  {
+   "at": 436,
+   "title": "Comparing Developing Dates to Orlah",
+   "about": "Husk of dates, stage when small dates count as fruit, opinion of Rabbi Yose"
+  },
+  {
+   "at": 683,
+   "title": "Bet Shammai and Bet Hillel on Fruit Development",
+   "about": "Carob, grapes, and olives compared to other fruit trees"
+  },
+  {
+   "at": 990,
+   "title": "The Male Palm Tree",
+   "about": "Why the tree was cut down, dates ripening in baskets after being cut"
+  },
+  {
+   "at": 1103,
+   "title": "Hanistarot LaHashem and Reward in Olam Haba",
+   "about": "Ketav Sofer, the Rambam, Keli Yakar, and using life in this world to serve Hashem"
+  }
+ ],
+ "unsupported": [
+  "passage",
+  "issue",
+  "belonging"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses a Gemara passage in Pesahim about a palm tree cut down during Shemitah and whether destroying the berries on it is an issue. He examines opinions on when buds or small dates count as fruit, including debates between Bet Shammai and Bet Hillel. He concludes with an explanation from the Ketav Sofer and the Rambam on a pasuk in the Parasha about the hidden things belonging to Hashem.",
+ "subjects": [
+  "Pesahim 52b-53a",
+  "Cutting down fruit trees during Shemitah",
+  "Kedushat Shebi'it and not wasting produce",
+  "Orlah and the husk of developing dates",
+  "Bet Shammai and Bet Hillel on stages of fruit growth",
+  "Male palm trees and dates ripening in baskets",
+  "The Rambam on reward in Olam Haba",
+  "Ketav Sofer and Keli Yakar on Hanistarot LaHashem"
+ ],
+ "questions": [
+  "Why was Rabbi Eli allowed to cut down a palm tree that had unripe berries during Shemitah?",
+  "At what point in development does produce count as fruit according to Bet Shammai and Bet Hillel?",
+  "What makes a male palm tree different regarding its dates ripening?",
+  "Why does the Torah promise health and wealth in this world if true reward is in Olam Haba?",
+  "What is the meaning of the pasuk stating that hidden things belong to Hashem and revealed things belong to us?"
+ ],
+ "quality": "good",
+ "terms": "thats fruit tree allowed hashem cut good youre come dates considered life theres fruits leaves world shemitah year bet dont end even idea meaning grapes israel ripen throw true berries defense didnt eat explains means reward still trees eli give grow looks problem small thank theyre time underdeveloped cant different eating gemara harvest itself next opinion palm remember serve special therefore waste white wine word able amar back bud developed first gmanah grape hes hidden learn made nachman point produce rabbi rav shells torah use wouldnt actual always ambaam argue around away case develop doesnt early god hanistarot harvested health keep later leave lumber might never olives page pere producing promises purposes put question rashi relying revealed shammai should size supposed take thought three trip wasnt agree another anybody anymore apple asks asur bean beans betilel book bottom bring brother buds call carib carob chachamim commercial date development ever exactly explain famous field following forbid fun garbage giruah great growing halacha happen hearts hecha ill kufre last law leniently leokhla line look madar majority make male mataleh mishe nabi name neglot order ownerless part passive pasuk people pera pereh person private public reason rebi refers saying semadad serving shemai shomer sins sister story took topic unripe used wealth whatever work works worry yosef yoseh abal abilai adolam advanced ago allows along already amad amen amudbet amy animals anot answer answers area areas argues asking assuming baba baby bad banana bar baravu based baser basket baskets bead beautiful becomes beit believe benizchaneh better bin biose biud biur bosair boset bosr bossed bottle braided bundles buy bye called calls care chains challenge change children coming comparison compost context cool court crazy cutting daa debate deckel decompose defines dekel denachile deorila destroy destroyed dhrash dila dirt distraught ditenan dorms dropped eaten effect ela elderly ema enables etrog examples experience expert extensively factories familiar fault figure food form fourth free ful fully gariyu general gephanim gets girwa given gives gmana gmaraj grassy grown growth guards haalin haba hacharuvin hain halakha halavan hane hanimile hard hatshvayit hazetim healthier heavily hed help higher hillel hillels hint hold homer hugiruah husks imagine inside invisible isnt ive jagriu janicu job judge justice kafniyot kakare kedush kedushat kere ketav kliakar knows kol lah lastly led leh lehu lie light lines live living lokhla lola loopholes lord machloket madara mafsidh mahloket mahluket makes making mathele meant meishu menehar middle mimne mine minority misha mishayagriu mishiyah mishiyanitsu mishnah missed mistake mistakes money nakhili nebi necessarily nisan nishanae nothing nunbet odla olam omer omrim orchard ordalah original orla orlah parasha parashah patsuk pear permission plan pray pressure privately probably produces profit profiting prohibited prohibition promise prosperity protect protector protectors pum puts quantities quick quman quoted rabah rabbanan rabbanon rabbis rambam ravu read real rebiosah rebiyose rebiyoseh rebiyoses rebiyosez recurring referring regret related remove researched rest reveal ripened room root rope rot rots rule run running sac sake sanctity saw scenes separate seventh shabbat shamita shamitah shared sharsharaot shaviiit shel shell sheu shimi shimita shirashirim shviit side simadad similarly simple since sofer somebodys soon sounds sour spoiling stage stages start starts stay street struggle stunted sukkot summer system tangent taun tavah tefillah tehillat tell temarim thatll theme third though thousand tilel tiny told truer trying twice type tzimadat ubetilel umanshma umanshman understanding valuable violated vshomer wait walking wants wasteful ways weeks went whined whoever whos whose wide wish wonder wood wow wrong yashrishishiru yatsiyou years yechitema yerushalayim yeshiva yet yomrim yose youd yulai zakhar",
+ "words": 3532,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

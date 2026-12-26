@@ -1,0 +1,86 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:646d4eb6-4a87-46b5-9a0c-761987d597b0",
+ "title": "Menaḥot 55 - Fresh Figs Are Better than Dried Figs",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Teruma from Fresh and Dried Figs",
+   "about": "quality of produce, fresh figs, dried figs, Teruma"
+  },
+  {
+   "at": 126,
+   "title": "Reconciling the Baraita on Kohen Availability",
+   "about": "presence of a Kohen, spoilage, interpreting two cases in one Baraita"
+  },
+  {
+   "at": 342,
+   "title": "Mishna: Preventing Hametz in Minha Offerings",
+   "about": "lukewarm water, kneading, watching dough, sheyareha, negative prohibition"
+  },
+  {
+   "at": 473,
+   "title": "Deriving Liabilities for Minha Stages",
+   "about": "Lo te'afeh hametz helkam, lashes, kneading, shaping, baking"
+  },
+  {
+   "at": 713,
+   "title": "Hermeneutic Rules and Kelal Uferat",
+   "about": "rules of interpretation, Kelal uferat, verses separated in the text"
+  },
+  {
+   "at": 884,
+   "title": "Slaughtering the Hatat in the North",
+   "about": "safon, sin offering of the king, burnt offering, sa'ir of Nahshon"
+  }
+ ],
+ "unsupported": [
+  "rules",
+  "governing",
+  "versus",
+  "resolves",
+  "apparent",
+  "remnants",
+  "detailing",
+  "scriptural",
+  "impose",
+  "liabilities",
+  "hermeneutic",
+  "principles",
+  "clauses",
+  "reconciling",
+  "availability",
+  "preventing",
+  "deriving",
+  "uferat"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary analyzes the rules governing Teruma separated from fresh figs versus dried figs and resolves apparent contradictions regarding whether a Kohen is present. He then examines the Mishna prohibiting a Minha offering or its remnants from becoming hametz, detailing the scriptural sources that impose separate liabilities for kneading, shaping, and baking. Finally, the class addresses hermeneutic principles regarding general and specific scriptural clauses and where sin offerings must be slaughtered.",
+ "subjects": [
+  "Separating Teruma from fresh and dried figs",
+  "Availability of a Kohen for fresh produce",
+  "Mishna on guarding Minha dough from hametz",
+  "Liability for sheyareha of a Minha becoming hametz",
+  "Separate counts of lashes for kneading, shaping, and baking",
+  "Derivations from Lo te'afeh hametz helkam",
+  "Rule of Kelal uferat when verses are far apart",
+  "Slaughtering a Korban Hatat in the north",
+  "The goat offering of Nahshon"
+ ],
+ "questions": [
+  "Under what conditions may one designate fresh figs as Teruma for dried figs?",
+  "How does the presence or absence of a Kohen determine whether fresh or dried produce is separated?",
+  "What is the source that the prohibition of hametz applies to the remnants of a Minha eaten by Kohanim?",
+  "Why does the Torah specify baking separately from the general prohibition of making hametz?",
+  "Can the principle of Kelal uferat be applied when the general rule and the specific detail appear far apart in the Torah?"
+ ],
+ "quality": "good",
+ "terms": "kohen pasuk even hametz north liable thats away king place teach kelal far figs fresh chelkam give portion theres becomes coming dry korban make separate talking theyre youre baking cannot different grogrot teanim vayikra bake done generality particular perat quality better chalmitz chathat dates dont dried eat learn mishnah next offerings ola take though word action always case chapter included itself kohanim means offering point rule seems sefa shall spoil taafeh taanim terumah uperat uprat water accustomed actions afiyah anonymous answer anyway apply ask baked baraita become bidiavad cant category come conclusion deleka discussion every generally grot item kneading lashes lesser llamed long made oto permit question rather regarding resha shaping sin still torah use accepted adaba allowed already apart asks back bemakom besafon bring cases chada chatat chometz comes count dika doesnt dough end entire exclude fact fit follows general given giving goes good haamim hakilal hamet hatat haunzafon hes higher ignore include invalid items klaloplat laasot law learning lecha lichayev loteafeh lower lukewarm mai makes making mentioned must nachshon need objectively others outside part phrase previous probably problem produce quen rabbi rahava rav regilin second section sections shechita should slaughtered source specifies sure taaseh takes tanaim teaching teafe tehillah therefore third three true violates words yasa yet abad according achet activities activity adonai against akulehu ala although amad amayla amen analyze anan another anytime ape applies arguing around asher asmo assume atafe available avashiyah avzeh bad barachamana barayta baruch bdaita bdayatah became beginning best bikelal binyanav bkhlal bklal blata block bmakom bmekom braita braitha braithah breitah brings brought burnt bye called chance chapters chat chattat chidami chilkam clearly compare comparing consecration considered continue continues contradict contradiction counts danin davad defarat difficult downside dryer drying easy else ema endure enumerated equal error establish excluded explicitly fig first fits fix flogging focused focusing followed full furthermore gemara gemma gero gets goat habanan half halves hashem hechan hell however ikhtob implied inach including inclusive indeed internal interpret interpretation interpreted isnt kamrinan keep ken khatat klal klaluuperat kohenner kohens kolban kolo kom kometz korbanot kubban lakidi last leachihudata least leaven leftover leftovers leoram levim levin lifnadonai live living lkobo look masechet masichat massechet mativ matter matzah meal mechelkam meishai mekom menachot menuchakin methodologies might min mincha mishkan mishum mixing mnemonic natat nearby nishchetet non ones opinion order otan otob papa paradigm paragraph people perhaps permitted permitting pesach peshat pesuk pesukim petorigi petoriki pick prat present process prohibited puts quickly ragiel rasha rashiach read reason reasoning reasonings receives regular reisha relatively remainder required sair save saying scenarios self separately set shachat shazet shema sheyareha shir shragila side siman single smoothing somewhere specific specified spoiled stage statement step steps stuff suggesting surface taama taamim talmud tamud tanah tarteh teaches tease teaseh telling tenor thought tidumot time tmina tomorrow toriki tormin treat treating treats type ufat ukhalad vaafilu vamen vamri veafilu veema veemakuleh veen vehatanya velo veshachat vetanya veyasa village vloh vshachat wait warm watch week whats whole within worse wouldnt wrath written yideisha yish yota youll zemizeh בפשרין המנחות ומשמרן יחמיסו מנחה נילושין שלא",
+ "words": 2998,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
