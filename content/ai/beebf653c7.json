@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4q8MUMGKEdhnNbs97E4XIb",
+ "title": "Daily Mishna #25: Berachot 5:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Recognizing Gevurot Geshem",
+   "about": "Gevurot Geshem and rain"
+  },
+  {
+   "at": 51,
+   "title": "Rain and the Resurrection of the Dead",
+   "about": "Mashib HaRuah and sustaining life"
+  },
+  {
+   "at": 103,
+   "title": "Dates for Asking for Rain",
+   "about": "Barech Aleinu and the 7th of Heshvan"
+  },
+  {
+   "at": 161,
+   "title": "Separating the Sacred and the Mundane",
+   "about": "Saturday night and Ata Honen"
+  },
+  {
+   "at": 215,
+   "title": "Modim and the Halakha",
+   "about": "Thanksgiving for Shabbat and final Halakha"
+  }
+ ],
+ "unsupported": [
+  "transition",
+  "weekdays",
+  "connected",
+  "pesah",
+  "dates",
+  "text",
+  "separating",
+  "belongs",
+  "honen",
+  "modim",
+  "gevurot"
+ ],
+ "claims": [],
+ "summary": "This class explains Mishna Berachot 5:2, which discusses mentions of rain and the transition from Shabbat to the weekdays. It explores why rain is connected to the resurrection of the dead from Shemini Aseret to Pesah, as well as the dates for asking for rain in Eretz Yisrael and outside the land of Israel. It also examines where the text separating the sacred from the mundane belongs on Saturday night, such as in Ata Honen or Modim.",
+ "subjects": [
+  "Mishna Berachot 5:2",
+  "Gevurot Geshem",
+  "Resurrection of the dead",
+  "Shemini Aseret and Pesah",
+  "Asking for rain in Eretz Yisrael",
+  "Seventh of Heshvan",
+  "Separating sacred and mundane",
+  "Ata Honen",
+  "Modim"
+ ],
+ "questions": [
+  "Why is rain mentioned alongside the resurrection of the dead?",
+  "From when until when is Mashib HaRuah Umorid HaGeshem recited?",
+  "When do people begin asking for rain in Eretz Yisrael compared to outside the land of Israel?",
+  "Why is the text separating the sacred from the mundane placed in Ata Honen?",
+  "What is the rationale for placing the Saturday night prayer in Modim?"
+ ],
+ "quality": "good",
+ "terms": "rain רבי forth god hashem עקיבה תחיית bringing day life mishnah water ברכה amazing answer atahonin bring continues dead dont enough fact first giving good logic mentioned mind mundane part person pesach resurrection sacred shabbat supposed tell thank thats understand whats world ביקת גשמים הליגליהו המטים המתים השנים התחונן כדש לדעת משיב שריך תודה 7th ability able added aleinu ask asking asks atah atzeret barech berakha berakhah brought called chutzla connection continue days didnt disagrees distinguish done ending epideon eretz experience financially finishes focus geshem halakha harvest hell heshvan intellect israel kadosh kanakama land living lucky musaaf musaf need night obviously offering onto outside powerful precious put rains rather recognize recognizing refer ruוח saturday shecharit shemini should significant start starts strength sufficient sustenance talk talks thanks thanksgiving third treasure warrants wed year yisrael אדונאי אומר אחר איןו איתן אליעזר אמרה אסכס אצר בירחה בפני ברוך ברכות בתחיית גבולות גבורות הgeshem הוא המדעת המולית המעבידל המתתים הרוח הרקה התחון ובי וחל ומוריד ומטד ועשת ותן זכירים יבור כמה כתבלוייברוי כתובל לדעדת לְולמם ליברחה לךול לעד מודים מזכיר מסכת משנבט משנה עצמה עצרת עקיבהs עתה עתיבה פרעים רבה רבילי רביעית ריבי שבחר שמני תןו תעשת תרע",
+ "words": 530,
+ "language": "he",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

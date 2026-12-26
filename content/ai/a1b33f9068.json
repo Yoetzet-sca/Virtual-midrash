@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:63IkAURK9yHK4kpeN2mG9x",
+ "title": "Hobot Halebabot Episode #6",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Exploring the Meaning of Adonai Echad",
+   "about": "Hobot Halebabot, intellectual capacity, Shema Yisrael, God's oneness"
+  },
+  {
+   "at": 96,
+   "title": "Every Design Has a Designer",
+   "about": "Creator, rational argument, universe, human body"
+  },
+  {
+   "at": 200,
+   "title": "The Water Wheel and the Bottle of Ink",
+   "about": "irrigation wheel, bottle of ink, poem, Borei Olam"
+  },
+  {
+   "at": 293,
+   "title": "The Intricacy of the Vocal Cords",
+   "about": "doctor visit, vocal cords, speech, finding God"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "recognize",
+  "requires",
+  "bringing",
+  "examples",
+  "irrigation",
+  "anatomy"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores the teaching in Hobot Halebabot that before understanding God's oneness, one must recognize that the world has a creator. He explains the rational argument that every design requires a designer, bringing examples of an irrigation wheel and ink knocked over onto paper. Rabbi Tobias also describes how the intricate anatomy of the vocal cords points to Borei Olam.",
+ "subjects": [
+  "Hobot Halebabot",
+  "Rabbenu Bahya",
+  "Shema Yisrael",
+  "Adonai Echad",
+  "Borei Olam",
+  "Creation of the world",
+  "Design and designer",
+  "Water wheel",
+  "Bottle of ink"
+ ],
+ "questions": [
+  "How does Hobot Halebabot prove that the world has a Creator?",
+  "Why is it irrational to claim the world came about by chance?",
+  "What does the mashal of a knocked-over bottle of ink demonstrate?",
+  "How do the vocal cords show the sophistication of God's creation?"
+ ],
+ "quality": "good",
+ "terms": "world come conclusion creator itself came created day god olam somebody together able argument body borei designer sophisticated wheel writes adonai beautiful beauty comes discuss doesnt find gave hes ink make randomly today water week accidentally anybody bottle brilliant capacity chance comprehend cords create creation cuts design echad essentially every fact famous happen idea imagine intellect intellectual last logical makes may nothing puts rational responsibility sense simple sonnet speak statement thats theres vocal ability absolute adarbet ahead answer away baibor baruch begins believe blue bmikredra boils boreh brains cannot cause certainly certainty chavot children complexities concluded creates criteria designed different discover discovering discussing divine doctor eloheinu entire environment eulam even everybody everyone existence exists explore exploring eye eyes feel field figure finger first focus focusing following forward fruition fulfill gives gods great hakadosh haphazardly happens hope human illogical impossibility impossible initial intricacies intricate irrational irrigate issue knocked knocks knowledge laughter learn learning live lives logically look looked mashal means mibili miracle miyotzer mouth muscle myself nehiya never oneness onto paper part particular people perfect person pieces planets poem point position possibly premise problem pronged proves purim put question rationally rendered rolls saying seventh shavua sheha shema shitchilo shitzharu should shouldnt singularly sky sophistication speechless spirituals sporadically studying sunset thank thinking thought thousands three time times tiny tlevavot torah tov true unable underlies understand unique uniquely universe vibrating virtue voice went whether without wonderful works wouldnt wrote yisrael",
+ "words": 1037,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

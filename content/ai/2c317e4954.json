@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7wRRzqIp9aQBh3PPPqsfYt",
+ "title": "Rabbi Ike Hanon – Pesahim 50a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Zechariah and Olam Hafukh",
+   "about": "Zechariah, Olam Hafukh, wealth, coma"
+  },
+  {
+   "at": 285,
+   "title": "The Pasuk of Mesilot HaSus",
+   "about": "Zechariah, horse bells, Kodesh LaHashem"
+  },
+  {
+   "at": 440,
+   "title": "Rabbi Yehoshua ben Levi and Borders",
+   "about": "expanding Yerushalayim, horse shadow, korbanot, Ma'aser Sheni"
+  },
+  {
+   "at": 627,
+   "title": "Donating Bells and War Loot",
+   "about": "Rabbi Elazar, bells, war of Gog and Magog"
+  },
+  {
+   "at": 884,
+   "title": "Pots Turning Like Gold Bowls",
+   "about": "copper pots, gold bowls, wealth in Bet HaMikdash"
+  },
+  {
+   "at": 1022,
+   "title": "Kena'ani as Merchant and Kan Ani",
+   "about": "merchants, Rabbi Yirmiya, Yehuda, Yeshayahu"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "donations",
+  "understood",
+  "absence",
+  "hafukh",
+  "yehoshua",
+  "turning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines prophecies in Zechariah concerning the end of days and the meaning of the bells of the horse. He discusses explanations in the Gemara regarding the future borders of Yerushalayim, donations made to the Bet HaMikdash, and loot gathered from the war of Gog and Magog. He also looks at why the word Kena'ani is understood to mean a merchant or an absence of poor people.",
+ "subjects": [
+  "Prophecy of Zechariah",
+  "Olam Hafukh",
+  "Expansion of Yerushalayim",
+  "Rabbi Yehoshua ben Levi",
+  "War of Gog and Magog",
+  "Pots and bowls in the Bet HaMikdash",
+  "Rabbi Yirmiya on Kan Ani",
+  "Kena'ani understood as merchant",
+  "Yehuda and Ish Kena'ani",
+  "Yeshayahu"
+ ],
+ "questions": [
+  "How does the Gemara explain the prophecy in Zechariah about the horse?",
+  "Why will the borders of Yerushalayim expand in the future?",
+  "What is the significance of the pots becoming like the bowls in the Bet HaMikdash?",
+  "How does the Gemara show that the word Kena'ani means a merchant?"
+ ],
+ "quality": "good",
+ "terms": "thats people horses dont theyre pasuk hashem world next means theres bells horse rabbi yerushalayim doesnt idea shadow exactly good makes merchant word ben gold guy poor pots respected thank wealthy according always beit borders different directly end expand israel kanaani mashiach meaning merchants saying sense sun trying wealth away bowls day donate either explains explanations figure first gives hamikdash important interesting kodesh midday mitzilot rashi referring rich shade torah underneath zechariah bet bigger bring canaanis chachamim considered corrupt days deserve didnt difference dirasha distance ever explain gemara hes ill jews knaanim last levi loot lords made make married nobody opinion overhead put respect room saw sell son space statement take talking talks time took war whats wont yehuda yosho accolades amar amikdash another ashirim avot azhar back become beth big blanket certain conquer crowded dad deal death decorate definitely dei drivers eat egypt enough everybody expanded explanation fit food footnote four getting give giving gmonah god goes grandfather great hasus kenaani learning legs light live look making meant miracle miracles navi necessarily need needed overlooked parasha person peshat philanthropists pick point probably prophecy read refers resident run runs sanctified scale sets specifically story sure talk test thief third together tommy translated true understand used wagon warned weeks whatever whos wow yirmiya yushalayim ability able abraham adashah afuq agra already answer answers anyway area articulate assuming atida azio bad bam baruch bat bayom beautiful beginning believe benassiib benefit better bishimon bishlamad bizarre book bowing bozizin bred broadly brother burn buy buying buys byosho bzash call calls camel canaan canaanim cant capacity categories certainly chacham chairs chapter charitable chasho chatzot checking class cleans clear close closer closest coma come comes coming commentaries commentary comparison complained connected conquered contraction copper course cram cryptic dash daughter david dawn deals decides dedicate dedicated depends deserves difficult dignity dikhtiv discussing disrespect disrespected dollars donating done donkey dubyosho east easy edible elaborate eli elsewhere enemy entire especially europe even example exotic expanding expansion experience explaining fascinating father fifth finally finish finished fits forgot found fourth friends front future gave gavrat generous gmana gog governments hainu half hamiktash hamstrung hands happens hard hashov haul head hebi hidden hmm horizon hours humash hundreds increase individual individuals injured instead instrument ishkani issues italy itll jerusalem jewish kadashim kaddash kadosh kam kanaan kanani keep keeping kemetiotasus killed knaaneha kol korbanot lakish lashem lavi lead leads letters level levy lhashem life line living local looking lowly lutz magog mamash man marry maser measure meat mechameh medically memory mesilot metrics metzilot michael midrash might millions mishnah mitash mitzaltayim mitzi mitzlath mitzlathayim mitzvot mitzvotayim mizbeach mizrakim money moom nabi name near nesilah never nibir noblemen noise noon notes offend offer offered olam ones opened options organization organus ornaments osiris ozearys paamon pale particular parts paruch passed pazuk peek pekah perform persons pishat place preparation produce proven qanayim radius raised rashah rasheed rashid rebbe refer removes research residents respects rest riding role sadiqim saved school secretly separate sevaot shani shape shlomoa shoban short show side sidot similar sohari soldiers somebody sometimes sorry sounds started stories stuff summers symbols talked tamiq telling theyll thousands three tirashah topics tova train umatzil umetzel uncle using usually valuable veahaya versa vet vhashuvim vice violated vita walk wants washingtons week went werent west wherever whole wicked wide work yaakov yamim yeshaya yeshiva yigmarah yikarot yisrael yitzchak yosef youre yukerovikipala zivreha",
+ "words": 3020,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

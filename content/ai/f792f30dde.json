@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2vrHtO9FcctJO2wMOngzL8",
+ "title": "Daily Mishna #26: Berachot 5:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Prohibited phrases in the Amidah",
+   "about": "Al kan sipor and shiluah haken"
+  },
+  {
+   "at": 47,
+   "title": "Blessing Hashem for the bad",
+   "about": "Baruch Dayan HaEmet and silencing improper prayers"
+  },
+  {
+   "at": 98,
+   "title": "Saying Modim twice and understanding misvot",
+   "about": "Modim modim dualism and understanding Hashem's misvot"
+  },
+  {
+   "at": 146,
+   "title": "A Hazan who gets mixed up",
+   "about": "replacing a Hazan during Tefilla"
+  },
+  {
+   "at": 196,
+   "title": "Stepping in to replace the Hazan",
+   "about": "taking the role quickly without refusal"
+  },
+  {
+   "at": 244,
+   "title": "Where the new Hazan begins",
+   "about": "middle berakhot versus the first and last three berakhot"
+  }
+ ],
+ "unsupported": [
+  "additionally",
+  "contrasting",
+  "stepping"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Berachot Perak 5 Mishna 3, which discusses phrases that a person may not say during the Amidah, such as saying Hashem's mercy extends to a bird's nest or saying Modim twice. It also covers what to do if a Hazan gets mixed up in the middle of the Tefilla and another individual takes his place. Additionally, the class explains where the replacement begins, contrasting the middle blessings with the first three and last three blessings.",
+ "subjects": [
+  "Masekhet Berachot 5:3",
+  "Prohibited phrases in the Amidah",
+  "Shiluah haken and God's mercy",
+  "Baruch Dayan HaEmet",
+  "Saying Modim twice",
+  "Replacing a confused Hazan",
+  "First three and last three Berakhot"
+ ],
+ "questions": [
+  "Why does the Mishna say to silence someone who says Hashem's mercy extends to a bird's nest?",
+  "Why is a person not allowed to say Modim twice in the Amidah?",
+  "What should happen if a Hazan gets mixed up during Tefilla and cannot continue?",
+  "From where should a new Hazan begin when taking over the Amidah?"
+ ],
+ "quality": "good",
+ "terms": "amidah hashem hazan person mishnah three should somebody dont first gods mercy beginning doesnt good last mistake mitzvah start allow continue even made modim moment mother new point takes tefillah thank thats unit away bad barakot berachot birds cant comes commentaries connect didnt different extends god goes imply knows middle nest obligation order part persons previous reason seems series sidur silence talking therefore worthy access add adds alcanzi alkan alluding always another answers baal back barachot baruch bed behind beracha beta big bird bless blessed blessings break children childs common completed congregation controls correctly course criticize dayan days dualism eggs embarrassing end entire entity everybody examples feel generally gets gimbal giudah grab grand haemet haken hamashna hamecha haomer happen happened heart hes honor human implies implying individual issue items judge jump kavanah knew lastly line listed look magnitude masachet meshach mishna misleading mitzvot mixed name obviously olden opinion opportunity original pain pause peh perak perceive perception phrase phrases pity place plan por praise prayed prohibited publicly pushes rather real reality reasons refuse remembered replace represent respectful saying second seem shevah shiluah shoo shouldnt shter sipor spend spot starts taking talk tease tekinot theres time tremendous true twice ultimately understand usually within witness works yeshuyot",
+ "words": 910,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

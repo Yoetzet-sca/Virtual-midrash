@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3jPkV4lIgVBBLCy75SydyI",
+ "title": "Daily Mishna #29: Berachot 6:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Takana of the Hakhamim",
+   "about": "blessings before eating, Berkat HaMazon, thanking God"
+  },
+  {
+   "at": 60,
+   "title": "Fruit of the Tree",
+   "about": "perot ha'ilan, tree definition, Boreh Peri Ha'es"
+  },
+  {
+   "at": 107,
+   "title": "Blessing on Wine",
+   "about": "Boreh Peri HaGefen, Rashi, orange juice"
+  },
+  {
+   "at": 213,
+   "title": "Fruit of the Ground and Bread",
+   "about": "Boreh Peri Ha'adama, Hamosee, bread being hashov"
+  },
+  {
+   "at": 264,
+   "title": "Vegetables and Rabbi Yehuda",
+   "about": "greens, Boreh Mine Deshaim, Boreh Mine Zera'im"
+  }
+ ],
+ "unsupported": [
+  "receive"
+ ],
+ "claims": [],
+ "summary": "This class discusses the blessings said before and after eating food or drinking, explaining the takana of the Hakhamim to thank God before benefiting from this world. It examines the blessings said on fruits of the tree, wine, fruit of the ground, and bread, explaining why wine and bread receive unique blessings. It also presents the disagreement between the first opinion and Rabbi Yehuda regarding what to say on greens, vegetables, and seeds.",
+ "subjects": [
+  "Takana of the Hakhamim for blessings on food",
+  "Berkat HaMazon from the Torah",
+  "Fruit of a tree and Boreh Peri Ha'es",
+  "Wine and Boreh Peri HaGefen",
+  "Rashi on planting grapes and orange juice",
+  "Fruit of the ground and Boreh Peri Ha'adama",
+  "Bread and Hamosee Lehem Min Ha'ares",
+  "Rabbi Yehuda on Boreh Mine Deshaim and Boreh Mine Zera'im"
+ ],
+ "questions": [
+  "Why did the Hakhamim institute blessings before eating food and drinking?",
+  "What defines a fruit of a tree compared to a fruit of the ground?",
+  "Why does wine receive its own blessing instead of Boreh Peri Ha'es or Shehakol?",
+  "Why is bread treated differently from other items that come from the ground?",
+  "What blessings did Rabbi Yehuda say should be said on vegetables and seeds?"
+ ],
+ "quality": "good",
+ "terms": "person fruit types wine bread creates god boreh different eating tree year fruits ground mishnah talking adama beans cabbage grains haadama lettuce peri squash thats therefore beehudah branches defined drinking food grapes items melons opinion planting purposes stay vegetables away berkat besides blessing brings bush certain created dont drinks eat eats grasses greens hachamim haetz hamazon hashov hes interesting juice meal min omer orange people piriha rabbi rather regular satiates seeds special takana tanakhama thanking type unique usually wither yudah according allowed appreciate argues atayim back barachot barthinura baruch benefit beracha berachah berachot berakha berchav biblical bless chutz come comes concept consumes create creating creator define designated didnt disagree doesnt drink earth edible else even every exists extend fall first follow foods geteems gets gives giving gladdens global goes grapevine grow grows haaret hagefen hailan halacha halachic hamoseed hapat haperot happy hazal hold hunger hypothetically implying individual institution itd juices juicing kesa ketism koveh leaves lecha likewise liquid main make makes making melon mind mishnayot note nowadays opposed oranges part peric perot persons picked place plant plants predating purpose question quote rabbis rashi reason recognizable recognizes sandwich satiated seems seudaan shehakol somebody somebodys stalks sustenance takes taking talk thank theres theyre though torah trees tropicana uniquely unquote used varikhin veal vegetable verachah wasnt whether whole whose world yehuda yirakot youre zeraim",
+ "words": 955,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

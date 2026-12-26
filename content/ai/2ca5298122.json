@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:irbf49yhx",
+ "title": "Tefillah: Speaking to Hashem in the First Person",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "First-Person Language in Tefillah",
+   "about": "speaking to Hashem, Baruch Atah, conversing with Hashem"
+  },
+  {
+   "at": 164,
+   "title": "Shelomo HaMelech and the Ant",
+   "about": "midrash, mashal, greatness of Shelomo HaMelech"
+  },
+  {
+   "at": 210,
+   "title": "Bowing at Baruch and Standing at Hashem",
+   "about": "halakha, Gemara, Bet HaMikdash, Yom Kippur, hachna'ah"
+  },
+  {
+   "at": 381,
+   "title": "The Universe and Earth's Purpose",
+   "about": "astronomy, universe, earth, misvot"
+  },
+  {
+   "at": 430,
+   "title": "The Mashal of the Eagle and the Chicken",
+   "about": "mashal, eagle, chicken, greatness of Hashem"
+  }
+ ],
+ "unsupported": [
+  "uses",
+  "rule",
+  "contrasting",
+  "meshalim",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi discusses why tefillah uses first-person words like Baruch Atah, speaking to Hashem as if He is standing across from us. He explains the rule of bowing at Baruch and standing up straight at Hashem's name, contrasting this with how people bowed in the Bet HaMikdash on Yom Kippur. Rabbi Mizrachi also brings meshalim, including Shelomo HaMelech speaking with an ant and an eagle flying above a chicken, to explain how Hashem's greatness connects Him to us.",
+ "subjects": [
+  "Tefillah in the first person",
+  "Baruch Atah",
+  "Shelomo HaMelech and the ant",
+  "Bowing at Baruch",
+  "Standing straight at Hashem's name",
+  "Bet HaMikdash on Yom Kippur",
+  "Mashal of the eagle and the chicken",
+  "Hashem as Kol Yachol"
+ ],
+ "questions": [
+  "Why do we speak to Hashem in tefillah in the first person?",
+  "Why do we bow at Baruch and stand up straight when saying Hashem's name?",
+  "How does the story of Shelomo HaMelech talking to an ant explain Hashem listening to our prayers?",
+  "What does the mashal of the eagle and the chicken teach about the greatness of Hashem?"
+ ],
+ "quality": "good",
+ "terms": "hashem greatness hes hashems chicken eagle able speak bow conversation great person world ant baruch garbage means name next stand converse eat show talk talking tefillah concept eating even first flies front gives hamelech himself lower opposite ourselves point pray standing still straight time understand universe wants air around away beautiful began blessed blessings chickens connected control controls course dont dump eagles earth ego endless entire fact far feet find flew food goes hear high however imagine king language looks man mashal need obviously people piece realize roof saw shalom should shows small thats thinks whats wise word wow yet ability across actual allow animals astronomy atah aunt begin bet beyond birds bring called cause class come comes continues conversing couldnt created day decided deeper disconnected encompassing enough every exalted exaltedness explained fall family feel finally flaps floor flying found gemara gift give given god good hachnaah halacha hamikdash hand heard higher hopping hops human idea important inhabit inhabits insignificant interesting itself kippur kol landed large lashon left life light lives longer look looking low lowering luck makes melech men mention met midrash mitzvot mochiach moment morning never onto opposed part pecking persons picked planet prayer prays pretend properly proves push put quite rabbi raises read realizing reason removed royal rubbing seemingly sees separates separation shalama shavah shawl shilomo shoulders showing smart someone sometimes soon speaking specifically speck stands starts stems steps straightens study sudden sure take takes tell tells theres thought thousands understood use wasnt welcome whatever whenever whole wings wisest wonderful yachol years yom",
+ "words": 1345,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

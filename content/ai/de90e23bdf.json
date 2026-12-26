@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:vgzjx7tsb",
+ "title": "Tefillah: Kavanah and Physical Presence during Prayer",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction and Thoughts in Tefillah",
+   "about": "Sefer She'arim BeTefillah, Rav Shimshon Pincus, kavanah, mental focus"
+  },
+  {
+   "at": 50,
+   "title": "Two Forms of Connection to Hashem",
+   "about": "Kavanah in the first berakha, physical reality versus thought"
+  },
+  {
+   "at": 101,
+   "title": "Physical Reality of Standing Before Hashem",
+   "about": "Standing in the Amidah with feet together, wandering thoughts"
+  },
+  {
+   "at": 148,
+   "title": "Severing Connection Through Physical Distraction",
+   "about": "Gesturing during Birkat HaMazon, breaking the physical connection"
+  },
+  {
+   "at": 199,
+   "title": "Remaining Present in Prayer",
+   "about": "Being physically and mentally present, avoiding hand motions"
+  }
+ ],
+ "unsupported": [
+  "teachings",
+  "sefer",
+  "dual",
+  "aspects",
+  "emphasizes",
+  "importance",
+  "remaining",
+  "mentally",
+  "birkat",
+  "forms",
+  "distraction"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains teachings from Sefer She'arim BeTefillah regarding how a person connects to Hashem through prayer. The class discusses the dual aspects of prayer connection through thought and physical reality, noting how wandering thoughts or physical distractions affect this standing. Rabbi Mizrachi emphasizes the importance of remaining physically and mentally present before Hashem during prayer and Birkat HaMazon.",
+ "subjects": [
+  "Tefillah",
+  "Kavanah",
+  "Sefer She'arim BeTefillah",
+  "Amidah",
+  "Birkat HaMazon",
+  "Standing before Hashem"
+ ],
+ "questions": [
+  "What are the two ways a person connects to Hashem during Tefillah?",
+  "Does a person have a connection to Hashem during the Amidah if their mind wanders?",
+  "In which berakha of the Amidah does a lack of kavanah invalidate the prayer?",
+  "How does gesturing or signaling to someone during Birkat HaMazon impact one's prayer?"
+ ],
+ "quality": "good",
+ "terms": "hashem moment person connection reality thoughts hes ben even front standing youre hagem praying tefillah try connected elsewhere kavanah lose rabbi should wants almost amidah course day focus himself important inyan mentioned might physical physically prayer shalama shem show sitting sometimes stands wait yesterday according actions affects allow always amo around bar berachav betuch birkal body book broken btephila called came cholei class classes comes complete concept connections considering correct credit different disconnect discussed done doni dont else end feet finished firm first gives good hamazal hand hands happen heart however ill imagine kavana lailu level looking machshava makes meake meal meriam meshach mike mind minds minute morning motions moving number ove persons pinkes placing pray prays proper rav reading reb remove repoah saper saying seem sees severed shiar shiarim sign someone somewhere starting take talk talking tareis tell temazon tephila thats therefore ties time together truth tzema tzutana wander wanders waste ways welcome whats without wonderful yara yisraev yotzeh yourself",
+ "words": 672,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

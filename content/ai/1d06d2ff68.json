@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:30s6UcwCMtT7wSEhjULkxu",
+ "title": "Hobot HaLebabot Daily #5",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Categories of understanding in Hobot HaLebabot",
+   "about": "Hobot HaLebabot on rational exploration of Hashem's oneness"
+  },
+  {
+   "at": 51,
+   "title": "The obligation to use intellect",
+   "about": "Using mind and research to connect to Bore Olam"
+  },
+  {
+   "at": 96,
+   "title": "Knowing what to answer an apikoros",
+   "about": "Diligence in Torah study and the origin of the term apikoros"
+  },
+  {
+   "at": 200,
+   "title": "Answering questions from children",
+   "about": "Educators, parents, and answering youth who question religion"
+  },
+  {
+   "at": 252,
+   "title": "Understanding Shema Yisrael and faith",
+   "about": "Shema Yisrael and Rambam's 13 principles of faith"
+  },
+  {
+   "at": 365,
+   "title": "Moshe Rabbenu and Har Sinai cartoon",
+   "about": "Bore Olam wanting human beings to think and discover truth"
+  }
+ ],
+ "unsupported": [
+  "directive",
+  "importance",
+  "critics",
+  "illustration",
+  "show",
+  "bore"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias reviews the teaching in Hobot HaLebabot about using logic, research, and human intellect to understand the oneness of Hashem. He examines the rabbinic directive to know how to answer an apikoros, explaining the importance of answering questions from critics as well as from children. He concludes with an illustration of Moshe Rabbenu at Har Sinai to show that Bore Olam wants people to think and explore.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Oneness of Hashem",
+  "Intellect and research",
+  "Da ma shetashib la-apikoros",
+  "The philosopher Epicurus",
+  "Questions asked by children",
+  "Shema Yisrael",
+  "Rambam's 13 principles of faith",
+  "Moshe Rabbenu at Har Sinai"
+ ],
+ "questions": [
+  "What obligation does Hobot HaLebabot describe regarding intellect and research?",
+  "Where does the word apikoros come from?",
+  "Why does Rabbi Tobias argue that parents and educators must be able to answer difficult questions?",
+  "What ideas are contained in Shema Yisrael and Rambam's principles of faith?",
+  "What message is drawn from the cartoon of Moshe Rabbenu on Har Sinai?"
+ ],
+ "quality": "good",
+ "terms": "world god questions hes obligation answer ideas discover dont intellect means people today truths values wants adonai agenda answers cartoon difficult driven existence first heretic higher make olam principles process question religion serious torah ultimate understand writes apikoros borei categories challenging children comes concept created day engaged even fact fascinating find four gave generation give great har idea ideals intent learning live mountain next often oneness ourselves represent research responsibility sign sinai use wonderful write able action adar ahead alevavot ambassadors anyone apikotis approach argument astray atheist avot back bad beauty believe bet bode campuses category causes challenge challenges chavot child chobot chovot college comment commentaries confidently connect consistent consistently daler dama denied denies describes diligent discovery discussed discussing disgusting dismiss doubts echad educator ehad eloheinu embedded end epicuris epicurus eternal every everyone exploration explore faith finally following footsteps force frame frames fundamental gets getting glory goes govern grasp ground growing hadesinai halev halevavot hashem hashems hebrew heels heveshakud himself hope human ill important importantly intellectually jam judaism lilmod line livracha logic look looking makes man matters meaning message migune moshe nation need order outside packed parent particularly perhaps perpetuate person pervasively philosopher philosophical point post premise progressive proliferate prove punchline putting rabbeinu rabotenu rambams rational reason religiously rest revolutionary satisfactorily saw saying second seek sees selling shema shirks short someone stand striving study supposed system talk tashiv tell thats theyre top true truth uncomfortable understanding uniquely vamru walking went whether wisdom words worse writing yesterday yisrael zichronam",
+ "words": 1066,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
