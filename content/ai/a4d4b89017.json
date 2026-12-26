@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:a7dfzvc29",
+ "title": "Tefillah: The Meaning of Mizmor Shir in Tehillim",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mizmor Shir and Shir Mizmor in Sefer Tehillim",
+   "about": "Sefer Tehillim, Shir Mizmor, Mizmor Shir, music without words"
+  },
+  {
+   "at": 96,
+   "title": "Otiyot, Nekudot, and Ta'amim in the Torah",
+   "about": "letters, nekudot, ta'amim, tasting food, flavor of words"
+  },
+  {
+   "at": 242,
+   "title": "Acting on Inspiration and Formulating Song into Words",
+   "about": "untapped inspiration, sisit, music, bringing song into words"
+  }
+ ],
+ "unsupported": [
+  "phrase",
+  "true",
+  "growth",
+  "happens",
+  "acting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explores the phrase Mizmor Shir in Sefer Tehillim and compares it to Shir Mizmor. He explains how the otiyot, nekudot, and ta'amim in the Torah reveal deeper meaning, comparing the ta'amim to tasting the flavor of food. Rabbi Mizrachi teaches that while Mizmor reaches a deep level through music, true growth happens when a person formulates that inspiration into words through Shir.",
+ "subjects": [
+  "Mizmor Shir",
+  "Shir Mizmor",
+  "Sefer Tehillim",
+  "Mizmor Shir le-Yom HaShabbat",
+  "Rav Shimshon Pincus",
+  "Otiyot, nekudot, and ta'amim",
+  "Ta'amei HaTorah",
+  "Untapped inspiration",
+  "Wearing sisit"
+ ],
+ "questions": [
+  "What is the connection between Shir and Mizmor in Sefer Tehillim?",
+  "How do the otiyot, nekudot, and ta'amim bring out the meaning of the Torah?",
+  "Why does tasting a food compare to the ta'amim of the Torah?",
+  "Why can untapped inspiration become dangerous if a person does not act on it?",
+  "Why does a person have to bring the deep music of Mizmor into the words of Shir?"
+ ],
+ "quality": "good",
+ "terms": "mizmor person words inspiration shir torah concept level theres able song taamim taste find however thats cake taam whats word come letters nekudot almost ben course dangerous end give good hell hes means never power sometimes tell therefore theyre understanding without acts certain change comes day deep deeper different dont example explains feel feelings feels higher inspired interesting made mentioned music parts pasuk people remains sissit start starting tefillah themselves three trying understandable wearing actual allows anywhere beautiful beautifully began bring called chaim cinnamon class classes coming connection connotations depth direction discussing doesnt else enter even fired flavor flavors flour following food formulate formulated formulating fruition gives grow hashabbat hashem hear hidden high ikudot inside insight item kam language life lora lower make may mbushim meaning meryem misha mizmorshir morning moshe moshem move necessarily nistarot number opposite orange order otiyot paper piece pinkas place proper pulling push put putting question rabbi rabbis reach reading reads real realized reason reflection results reveals revelation rule sees sefer shiit shin shon shonim simple singing speak speech starts state story sugar taamea take tastes tasting tehillim though times todays together translate tunes understand untapped vanilla vivian welcome whatever wonderful world worshiped written wrong yitzhak yom youre zaman zepar",
+ "words": 957,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

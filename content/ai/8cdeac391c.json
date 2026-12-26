@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:8nqpbnfnk",
+ "title": "Psukei D'zimrah: Finding Meaning and Joy in Praising Hashem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 30,
+   "title": "Difficulties with Kavana in Pesukei DeZimrah",
+   "about": "Pesukei DeZimrah, repetition, length on Shabbat, feeling like a punishment"
+  },
+  {
+   "at": 120,
+   "title": "Contemplating the Creations in the Heavens",
+   "about": "Halleluyah, moon, sun, Rambam, Malachim in Yehezkel"
+  },
+  {
+   "at": 295,
+   "title": "Understanding the Phrases of Hodu Lashem",
+   "about": "Hodu Lashem, Kiru bishmo, telling the nations, singing, praise"
+  }
+ ],
+ "unsupported": [
+  "instead",
+  "verses",
+  "joyful",
+  "contemplating",
+  "phrases"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains how a person can find enjoyment and meaning in Pesukei DeZimrah instead of feeling that it is long and repetitive. Using Sefer Shearim Ba-Tefilah, he looks at the praises of creations in the heavens as well as the verses of Hodu Lashem. He explains how taking time to understand each praise transforms tefillah into a joyful experience.",
+ "subjects": [
+  "Pesukei DeZimrah",
+  "Sefer Shearim Ba-Tefilah",
+  "Kavana in tefillah",
+  "Praising Hashem",
+  "Halleluyah praise from the heavens",
+  "Yehezkel and the Malachim",
+  "The Rambam on the sun",
+  "Explanation of Hodu Lashem"
+ ],
+ "questions": [
+  "Why do many people find Pesukei DeZimrah difficult or repetitive?",
+  "How does reflecting on creations like the sun and moon change how one reads the praises in the heavens?",
+  "What does the Rambam state regarding the size of the sun?",
+  "What is the meaning behind the phrases of Hodu Lashem?"
+ ],
+ "quality": "good",
+ "terms": "hashem youre tefillah person praise different malachim moon however praising sun ben heavens saw saying thats world around becomes call feel hes higher read sing speak theres time tremendous type understand understanding whats ability already another back beginning beings bishmo called chaim class day enjoyable explain find greatness hodu home imagine kiru lashem life meaning min miriam name need number obviously planet praises put rabbi rav second seemingly shabbat shalom shamayim singing someone take thank times wants wonderful able actions adagil adam added alarm amo amuraim angle artemis ask ball baruch beautiful bechol belongs betok bmazhab breaks brooklyn bshem building burn bus calling celestial china chole clothes clouds come concentration concept continue course creations creator deep describes details difficult donated dont ears earth enjoyment especially even every example experience explained explains explanation extra extremely eyes fall farshim father finish fire focus forms forwarder freeze gaim gemara goes good great haav halel hallalua hallelujah hand hashamayim hashemayim haya holy house huge important imrah india interesting itself kavanah known kocho laiwi left lgammer london long lora lyau maaseh mars meanings means mentioning meshmat minute mitzlag miyukhad mizmo morning moscow moshe nations nature neflaotav next noraot normal obvious parnasah pasuk people perfect pesuket pesuketiz pincus place point portion prayer president promised punishment rabbis rambam reading repetitive samalek secrets sefer serve sheamar shear shearim shem shil shini shirolo should sichhu simple sit sitting size space specific speed spot standing start starting stop sure taanug takes talelu tefilah tell telling tells theyre thinking todays top tov traveling turn tzad understands universe used vivian welcome went weve wonders wouldnt yechizkel yishtabbah yisrael yom yourself zimra zimrah",
+ "words": 1083,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

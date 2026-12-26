@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2308515674",
+ "title": "Aharei Mot: Tradition & Renewal",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Instructions for the Kohen Gadol",
+   "about": "Kohen Gadol instructions specifics Mikdash"
+  },
+  {
+   "at": 54,
+   "title": "Discarding the Four Garments",
+   "about": "Aharon clothing four garments nignaz Mikdash"
+  },
+  {
+   "at": 125,
+   "title": "The Question in Masechet Yoma",
+   "about": "Masechet Yoma garments mamon Rabbi Mordechai HaKohen"
+  },
+  {
+   "at": 177,
+   "title": "Tradition on Kippur and Daily Life",
+   "about": "Kippur tefillin sidur tradition knis"
+  },
+  {
+   "at": 233,
+   "title": "Freshness Within Tradition",
+   "about": "new clothing guidelines renewing refreshing"
+  },
+  {
+   "at": 279,
+   "title": "Finding New Meaning in Tefillah",
+   "about": "tefillah sidur berachah personal experience"
+  },
+  {
+   "at": 329,
+   "title": "David HaMelech in Tehillim",
+   "about": "David HaMelech Tehillim Bet Hashem dwelling"
+  },
+  {
+   "at": 384,
+   "title": "Renewing Each Day",
+   "about": "Hasidim new clothing renewed tefillah"
+  }
+ ],
+ "unsupported": [
+  "connects"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the instructions for the Kohen Gadol on Kippur, focusing on why he wore new clothing every year while leaving the old garments buried in the Mikdash. He cites Rabbi Mordechai HaKohen to explain how Jews search for freshness and renewal within tradition and structure. He connects this lesson to tefillah and a pasuk from David HaMelech in Tehillim.",
+ "subjects": [
+  "Kohen Gadol",
+  "Kippur",
+  "Four garments of the Kohen Gadol",
+  "Masechet Yoma",
+  "Rabbi Mordechai HaKohen",
+  "Tefillah",
+  "David HaMelech",
+  "Tehillim"
+ ],
+ "questions": [
+  "Why did the Kohen Gadol put on new clothing every year on Kippur?",
+  "What principle from Masechet Yoma applies to spending on garments for the Mikdash?",
+  "What did Rabbi Mordechai HaKohen teach about tradition and renewal in Jewish life?",
+  "How can someone bring renewed excitement and focus into tefillah each week?",
+  "What did David HaMelech request in Tehillim regarding Bet Hashem?"
+ ],
+ "quality": "good",
+ "terms": "new clothing year tradition every needed within dont gadol kippur thats torah experience find kohen place specific tefillah today clear day details following fresh need rabbi renewed slight answer basis certain challenge hashem judaism last leave means might mikdash minute morning necessary regards should single take theres understanding visitor whats words yesterday according accounted ask berachah bet cause come david detail different dwelling entirely eternity exact fact feeling finding forth four freshness fullest game garments grandfathers great guidelines hamelech heres hes hinting jews life live masechet mishnah newness nignaz ones opposed pasuk pasukah people perhaps perspective renewing side sidur simple specifics still strict structure time vivian week wore yoma able aharon amazing amen another anyone aspect away awkward baruch beautiful bebet best beyond book breach breakfast built buried calamities careful causes chachamim cited class community confined confines consistently context daily danger daunting dedicated derashah derashot describes description determining didnt difficulties difficulty direction directions discard discarded done doubt dweck dwell effect elaborate embrace energy entering envisioning even everyday everyone exactly exceptionally excited excitement exciting exercise existence expensive experiencing explicit familiar fathers feature feel fitting fluidity focus follow franco frivolously full gemara gimah gimbal god good hachamim hakadosh hakohen hamsham hasa hasidim heart heeded highest himniham house idea ill imagine innovative instance instruction instructions interpreting isnt jew knis kuehim lamb lamech leaving lebaker level listened lives look loving makes mamonam matter memory men met mind moment mordechai mornings myself nation next norman odeh often oftentimes open paradigm per perek perik personal pesukim point prayer principle procedure process proverbial purposeful put question quoted quotes rabbis realizing recite refreshed refreshing repeat requests respect rewarding rita room sam sanctuary sarabat searching second sentence sets sham sharon shel shifti someone sorts speak speaking speaks spend stayed step structured suggest suggested system tefillin tehilim tells terms tetzayin though threat tomorrow traditional true turns undergoing upon used vachaz veer veering vehechalo vihini waba wake walk walking walls wants wasnt waste wear wearing whatever whatevers whereas years yesterdays yet yisrael yourself zayin zeke zichron",
+ "words": 1336,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:n5n2cxzdf",
+ "title": "Sha'arim b'Tefillah: General Concepts versus Specific Details",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "General Inspiration and the Structure of Shema",
+   "about": "Sha'arim Batefillah, general concepts, Shema declaration"
+  },
+  {
+   "at": 93,
+   "title": "Specific Requests in the Amidah",
+   "about": "Koneh HaKol, specific berakhot, details in tefillah"
+  },
+  {
+   "at": 144,
+   "title": "The Mashal of the Apple Seeds",
+   "about": "Parable of planting seeds versus eating them"
+  },
+  {
+   "at": 194,
+   "title": "Zimrah and Breaking Down Inspiration",
+   "about": "Concept of zimrah, applying broad concepts to details"
+  },
+  {
+   "at": 256,
+   "title": "Mizmor Shir and Lasting Inspiration",
+   "about": "Mizmor Shir, expressing inspiration through words"
+  }
+ ],
+ "unsupported": [
+  "teachings",
+  "broad",
+  "prayer",
+  "prayers",
+  "follow",
+  "proclamations",
+  "requests",
+  "parable",
+  "illustrates",
+  "importance",
+  "channeling",
+  "structure"
+ ],
+ "claims": [
+  "Rabbi Mizrachi explores teachings from the sefer Sha'arim B'Tefillah regarding broad concepts and specific details in prayer."
+ ],
+ "summary": "Rabbi Mizrachi explores teachings from the sefer Sha'arim B'Tefillah regarding broad concepts and specific details in prayer. The class examines why prayers such as Shema and the Amidah follow general proclamations with detailed breakdown and requests. A parable of planting apple tree seeds illustrates the importance of channeling broad inspiration into specific actions and words.",
+ "subjects": [
+  "Sha'arim Batefillah",
+  "Shema",
+  "Amidah",
+  "Koneh HaKol",
+  "248 limbs",
+  "Apple tree seeds mashal",
+  "Zimrah",
+  "Mizmor Shir"
+ ],
+ "questions": [
+  "Why does the Shema specify details like serving Hashem with all one's heart and limbs after declaring His oneness?",
+  "Why does the Amidah list individual requests after stating that Hashem owns everything?",
+  "What lesson does the parable of planting apple seeds teach about spiritual inspiration?",
+  "How does the concept of Mizmor Shir relate to turning general concepts into specific words?"
+ ],
+ "quality": "poor",
+ "terms": "hashem concept inspiration general person seeds break talk thats details entire world apple apples comes continue tree connected five need orchard therefore trees understand able almost day discuss eat echad elokeinu every four great grow hakol heart hell however idea israel itll kone limbs living lose mizmor new probably question refuah seven shema shir words zimrah action amidah amount answer apply atachonen ate batefillah brings broken chazal chidush class come concepts controls corners course create daat detail detailed die donated dont drinking drive earth eating eats enough eventually extended feel feels field fool ganea garners geulah good grind ground grows hand hands happen health hear hears heavens home hundred hunger hungry ideas ill imagine important inhabits inspire instead isnt king knowledge kol last life lives lord lunashat mashal means megami money morning moshem needs nothing obviously order owns parnassah people persons plant planting point pronounce puts quiz rabbi receive received remain required sages sakhnemora saying seas sefer serving shaarim shlama shul similar skies smaller sometimes song soul speak still stomach studying subservient take takes talking tefillah tells teshubah thelma thousand three time todays tremendous understands usually waste welcome weve whatever whole within wonderful works years yisrael youll",
+ "words": 806,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

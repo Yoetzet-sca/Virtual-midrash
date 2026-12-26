@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1D8rV0md7Hwyw1xLOnAlbH",
+ "title": "Mr. Sammy Saka – Mishna 1:2 | Pirkei Avot",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Family unity and introduction to Mishna 1:2",
+   "about": "unity and Mishna intro"
+  },
+  {
+   "at": 47,
+   "title": "The world stands on three things",
+   "about": "Shimon HaSaddiq and fundamentals"
+  },
+  {
+   "at": 94,
+   "title": "Learning Pirkei Avot with Rabbi Lobaton",
+   "about": "Rabbi Lobaton and youth class"
+  },
+  {
+   "at": 235,
+   "title": "Torah, prayer, and Gemilut Hasadim",
+   "about": "Amidah and acts of kindness"
+  },
+  {
+   "at": 379,
+   "title": "Leadership and communication",
+   "about": "calling versus texting"
+  },
+  {
+   "at": 516,
+   "title": "Stanley Chera and Hillel",
+   "about": "Stanley Chera donation story"
+  }
+ ],
+ "unsupported": [
+  "recounts",
+  "connects",
+  "unity"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses the second Mishna in Pirkei Avot taught by Shimon HaSaddiq, which says that the world stands on Torah, Abodah, and Gemilut Hasadim. He recounts how Rabbi Lobaton taught him ethics from Pirkei Avot and Tanakh when he was a senior in high school. He also connects these fundamentals to prayer, acts of kindness, leadership, and communication.",
+ "subjects": [
+  "Pirkei Avot 1:2",
+  "Shimon HaSaddiq",
+  "Torah",
+  "Abodah",
+  "Amidah",
+  "Gemilut Hasadim",
+  "Rabbi Lobaton",
+  "Stanley Chera",
+  "Hillel"
+ ],
+ "questions": [
+  "What three things does Shimon HaSaddiq say the world stands on?",
+  "How did Mr. Sammy Saka start learning Pirkei Avot with Rabbi Lobaton?",
+  "What are the parts of the Amidah mentioned in the class?",
+  "Why does the speaker advise calling people rather than texting?",
+  "Why did Stanley Chera give money to Hillel?"
+ ],
+ "quality": "good",
+ "terms": "fundamentals thats day every thank class people great hillel mishnah rabbi school shimon tell torah didnt give important learned put single teach ask became communication community dont ethical grade guy hashem high kindness learning letters minutes open play sammy talking theyre three today told years come deal everybody feel giving goes good guys keep kids laws learn listen lives misinterpret never pick silent someone stands stanley started talk telling used week whatever word youre advice ago amidah anybody back business chance coming crazy divisions drive drives eighth ethics face fine first football forget foundation gain god grass help hes integrity involved ive key lasted leadership letter listening money morris mother need ocean oclock person phone played please questions quiet radio sbh second senior shul stand stay successful tanakh thanking theres thinking third together township utilize varsity watch went weve whats whether worried writing 30s 9th abodah acts affected against age agree allah allenhurst almost always annual answer answered anyone avot bailey basketball beginning behind better big board book books bought boys brooklyn brought building cain call called calls came chaim chairman chapter charity chassadim chero clear cohen coincidence committee communicating contribute cookie dad david dedicated deel deep deeper different differently dil disputes division done dweck easy end especially estate eventually exactly families family father feels finally follow forgot found franco friday friends fulfilled future game getting gimlut grandchildren guest halacha happened hard hasaddiq hasadim honest hope hours house idea ill importance incorporate interested jacob jaime jeff jira judaism junior justin labrador last lastly lavathan leader lemonade less listened live look lovaton love loving low mag margie married marry maudim meetings memory middle might misunderstand mitzvah mixed monday moved myself needs new next nothing november oceantown office opinion opportunity originally outside peace pekab pekhi plural polka popular porch possible praising prakav pray prayer praying president presidents pretty principles problem raise reading real rearrange reasoning regular related remember repeat respected respond rest robert saka saying schools send sent settled seventh shaking should shows sick sit son sons speeches steps stop story strong sudash summer sunday talmud taught tells tennis text texting thanks tiffany till times todays tried tripod try trying unbelievable understood walks wanted wants weeks westville wholeheartedly wholesale whos world worry write year yeshiva yishli young youth",
+ "words": 1700,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

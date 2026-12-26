@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:cmcevkhp3",
+ "title": "The Power of Focused Prayer and Tefillah",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Praying for Famine or Plague",
+   "about": "Gemara Ta'anit sustenance and life"
+  },
+  {
+   "at": 102,
+   "title": "Focusing Kohot on One Goal",
+   "about": "ta'anit Amidah requests and rikuz"
+  },
+  {
+   "at": 148,
+   "title": "Avraham Avinu and Tefillah as War",
+   "about": "Vayigash Rashi milhama and plan"
+  },
+  {
+   "at": 244,
+   "title": "A Wife's Prayer for Her Husband",
+   "about": "hozer beteshuba kolel and Tehillim"
+  },
+  {
+   "at": 347,
+   "title": "Staying in the Battle of Tefillah",
+   "about": "yomam balayla prayers answered"
+  }
+ ],
+ "unsupported": [
+  "rather",
+  "dividing",
+  "clear",
+  "seen",
+  "shares",
+  "woman",
+  "whose",
+  "helped",
+  "talmid",
+  "fifties"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains a Gemara in Ta'anit about praying for one thing when making a ta'anit rather than dividing one's focus. He compares focused prayer to going to war with a clear plan and goal, as seen with Avraham Avinu. He also shares a story of a woman whose daily tefillot helped her husband become a Talmid Hakham in his fifties.",
+ "subjects": [
+  "Gemara Ta'anit",
+  "Famine and plague",
+  "Amidah requests",
+  "Kohot and rikuz",
+  "Avraham Avinu",
+  "Rashi on Vayigash",
+  "Tefillah as milhama",
+  "Sefer Daniel and Sefer Ezra",
+  "Reading Tehillim for a husband to learn Torah"
+ ],
+ "questions": [
+  "Why did the rabbis in Gemara Ta'anit choose to pray for the famine instead of the plague?",
+  "How can the Amidah contain many requests if a person only prays for one thing during a ta'anit?",
+  "How does Rashi explain the approach of Avraham Avinu?",
+  "What story does Rabbi Mizrachi share about a wife praying for her husband?"
+ ],
+ "quality": "good",
+ "terms": "pray learn day theres famine person able away cant concept goal guy inyan sit started time every find man need plague shalom slowly thats war whats youre abraham focus gemara happened hashem hes however husband knew needed never plan religious should someone taanit tefillah told used years another around battle become called certain chacham children decided didnt different enter family first generations gives goes kolel lord making means needs old older pasuk prayed praying rabbi referred saw single sitting specific strategy tamit tells tremendous understand whenever wife yeshua abilities accomplish advice already amidah answer answered appease area ashramah asked atarte avinu balayla bchubah became bismaba book bring brings bshubah bteshuvah came chazer chokmah chozer city close concentrated conquer daniel deal directions disease dont easy end enemy everywhere explains finally focused follow geula gisha good gosh gozer gun halakha health heavily hope ill israel jose judaism kachot kill kochot kohot lack learned learning lemaseh life long make makes march maseke matter mercy met milchama morning motive nach night nowhere obviously opened order ourselves parnasah parnassah pegiah pek people pesukim pigiah pius prayer put putting question rabbis rashi reach read refa refua requests rezat rikuz rings salvation saved sefir shabbat shooting silinan similar slow sometimes son sourced split start stick story sultana sustenance taani take takes tefillot tefilot tehillim tell teshubah therefore theyre together torah trying turn turned uncommon wasnt weaken welcome went wonderful word work world worlds yach yomam young zirah",
+ "words": 1079,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

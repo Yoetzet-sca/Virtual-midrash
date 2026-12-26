@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:70aQmm9qV0I3uhgzcNmrTP",
+ "title": "Rabbi Ike Hanon – Galut vs. Geulah | Yom Ha'atzmaut",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yom Atzmaut and Miracles Since 1948",
+   "about": "UN vote, 1948, air strikes, gratitude to Borei Olam, reciting Hallel"
+  },
+  {
+   "at": 138,
+   "title": "Letters of Galut and Geula",
+   "about": "Gimel Lamed Heh, Gimel Aleph Lamed, five on a die, center point, exile"
+  },
+  {
+   "at": 278,
+   "title": "Access to Eretz Yisrael and the Nebiim",
+   "about": "unrestricted access, predictions of the Nebiim, agriculture, Torah capital"
+  },
+  {
+   "at": 375,
+   "title": "A Jewish Army and Continuing Miracles",
+   "about": "army, David, Yehoshua, Talmide Hakhamim, air force, gratitude"
+  }
+ ],
+ "unsupported": [
+  "surrounding",
+  "contrasting",
+  "showing",
+  "stands",
+  "spoken",
+  "pass"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon speaks on Yom Atzmaut about the miracles surrounding the state of Israel and the reasons for reciting Hallel. He shares an explanation contrasting the letters of Galut and Geula, showing how Eretz Yisrael stands as the center point for the Jewish people. He also discusses how words spoken by the Nebiim are coming to pass through agricultural, military, and Torah success.",
+ "subjects": [
+  "Yom Atzmaut and Hallel",
+  "Miracles since 1948",
+  "Comparison of Galut and Geula",
+  "The letter Heh and the letter Aleph",
+  "Eretz Yisrael as the center point",
+  "Predictions of the Nebiim",
+  "Israel as the Torah capital",
+  "Jewish army compared to Tanakh",
+  "Gratitude to Borei Olam"
+ ],
+ "questions": [
+  "Why do we recite Hallel on Yom Atzmaut?",
+  "What is the difference between the letters in the words Galut and Geula?",
+  "How does the number five on a die relate to exile?",
+  "What predictions of the Nebiim are visible in Eretz Yisrael today?",
+  "How does having a Jewish army connect to the era of Tanakh?"
+ ],
+ "quality": "good",
+ "terms": "thats galut people back hashem jewish miracle israel aleph center even middle scattered theres yisrael five miracles point eretz four geula amazing book coming geulah mashiach theyre time access army benny centered corners die different end exile fueling gimel iraq lamed letter means represents saw since success tanakh tremendous unbelievable word wow yom already better bring brought called capital difference directions doesnt edith ever explains fantasy final first flying forth gimol hazikaron hope hoping idea iran itll lamedheh last look make niece number planes predicted redemption religious salvation sandwiched school seeing sense should special state strike torah unrestricted wed words world zachino agricultural air airline airstrikes amen amid anybody atop attacking atzmaut baruch beginning believe boom borei boys brings cant cast centuries century certainly checked commercial commuter comparison conclude conducted continuous david defend description destroyed destroys didnt distant dot east entire every everybody existed express eyes force gaal galutas generation generations gimbal gimmu gimo give goes gratitude great hachamim hakarat hallel hard harvest heh heiyah heroes hes highly iaf importantly increased instead ken kindness lamedhe lameth land leader letters line live living lost maharaami may military miraculous moni monis morning movie nabiim nephew neviim nice north novel nuclear numbers obvious obviously occasion olam old ones opportunity opposed opposite permission place posted prague previous process produced productive raid reactor read reading recite recommend redemptions rejected risky root serving session share shared similar smaller sorry south speak started statistic step strikes struck students sun sunset tamidech thank therefore though thought thrilling together totally true truly understand unified united unity use voted war west wind working written wrote yeshiva yeshua yesterday yidon yiftach yirbu",
+ "words": 1264,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

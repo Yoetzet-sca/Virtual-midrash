@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:gxtun37hw",
+ "title": "Shaarim baTefillah: The Power of Persistent Prayer",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 46,
+   "title": "The Meaning of Pegiah and Ribui Bakashot",
+   "about": "Pegiah hafsara ribui bakashot banging the door down"
+  },
+  {
+   "at": 109,
+   "title": "Moshe Rabbenu Praying 515 Times",
+   "about": "Moshe Rabbenu 515 prayers Eretz Yisrael Gemara"
+  },
+  {
+   "at": 157,
+   "title": "Hannah and Marbeh ba Tefillah",
+   "about": "Hannah praying for a child Rashi Yerushalmi marbeh ba tefillah"
+  },
+  {
+   "at": 217,
+   "title": "Stubbornness in Tefillah",
+   "about": "akshan not giving up Yerushalmi ancestors"
+  },
+  {
+   "at": 267,
+   "title": "A Child Asking a Father",
+   "about": "father giving to a child what is truly good"
+  }
+ ],
+ "unsupported": [
+  "book",
+  "refers",
+  "cites"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the concept of Pegiah from the book Sha'arim Ba Tefillah, which refers to praying excessively and not giving up until Hashem answers. He examines how Moshe Rabbenu prayed 515 prayers to go into Eretz Yisrael and how Hannah prayed to have a child. He also cites teachings from the Yerushalmi and describes how a father gives what is truly good to a child who pushes and asks.",
+ "subjects": [
+  "Tefillah of Pegiah",
+  "Ribui bakashot and hafsara",
+  "Moshe Rabbenu and the 515 prayers",
+  "Going into Eretz Yisrael",
+  "Tefillah of Hannah",
+  "Marbeh ba tefillah in the Yerushalmi",
+  "Being an akshan in tefillah",
+  "Hashem granting what is truly good"
+ ],
+ "questions": [
+  "What does the term Pegiah mean in relation to tefillah?",
+  "How many prayers did Moshe Rabbenu pray to go into Eretz Yisrael?",
+  "What does the Yerushalmi teach about a person who is marbeh ba tefillah?",
+  "How did Hannah pray when she wanted to have a child?",
+  "Under what condition does a father give a child what he pushes for?"
+ ],
+ "quality": "good",
+ "terms": "pray hashem prayed moshe answered rabbeinu tefillah dont keep person concept door give told answer bang eretz father good learn someone tefillot time yisrael always asking back ben chazal class condition didnt end explains find hannah holy means midah needs new number prayer praying prays rabbis shirt tell times truly type use word yerushalmi youre able akshan almost ancestors anymore asks away bakashot begin behalf beloved bother brings called certain chapter child context continue day dirmiyat discuss donated elia even excessively forgive gabi gematria gezerah giah gimara giving grabbed hafsara hasuk hauzas hebrew hell hes however insult insulting inyan isak jewish kegiah lashon leave lelum long loosely lora maav mab marbeh mashal meaning meet meeting miyai modern morning nation need needed nishmat non opening order outif pasuk pegiah pesuk pigia pinkas places pogea prayers presses puribui pushes pushing rabbi rafael raise rashi receive referenced reflection rites salmo saying sfer shaarim shinsh sometimes speak start stop stubborn stubbornly teaches tefilot tells therefore theres tifgabi tifgaibi tifgavi today todays torah try types used usually vagam vataa vivian wanted welcome wonderful wouldnt yaitad",
+ "words": 742,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

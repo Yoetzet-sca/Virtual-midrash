@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3T3PTTP40NK0Q5ztkrHMnY",
+ "title": "Rabbi Ike Hanon – Pirkei Avot 2:9 Which of These Doesn’t Belong? | Pirkei Avot",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Yohanan ben Zakkai's Question",
+   "about": "five students, good eye, good friend, good neighbor, good heart"
+  },
+  {
+   "at": 91,
+   "title": "The Bad Path to Distance From",
+   "about": "bad eye, borrowing without paying, bad heart"
+  },
+  {
+   "at": 188,
+   "title": "Rabbenu Ovadya on Anticipating the Future",
+   "about": "spiritual matters, loss and gain of a misva versus sin"
+  },
+  {
+   "at": 234,
+   "title": "The Maharal on Ben Adam LaHabero",
+   "about": "anticipating the future in relationships, borrowing and not paying"
+  },
+  {
+   "at": 342,
+   "title": "Connecting to Sefirat HaOmer",
+   "about": "students of Rabbi Akiva, working on ben adam lahabero"
+  }
+ ],
+ "unsupported": [
+  "name",
+  "alongside",
+  "brings",
+  "showing",
+  "connecting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses a Mishna in the second perek of Pirkei Avot, where Rabbi Yohanan ben Zakkai asks his five students to name the proper path a person should cling to. He analyzes Rabbi Shimon's answer of anticipating the future alongside answers such as a good heart, a good friend, and a good neighbor. Rabbi Hanon brings the explanation of the Maharal, showing that Rabbi Shimon also addresses ben adam lahabero and proper relationships between people.",
+ "subjects": [
+  "Pirkei Avot 2:9",
+  "Rabbi Yohanan ben Zakkai",
+  "Rabbi Shimon",
+  "Ro'eh et hanolad",
+  "Lev tov",
+  "Rabbenu Ovadya",
+  "Maharal",
+  "Ben adam lahabero",
+  "Sefirat HaOmer"
+ ],
+ "questions": [
+  "What question did Rabbi Yohanan ben Zakkai ask his five students in Pirkei Avot?",
+  "Why does Rabbi Shimon's answer of anticipating the future raise a question compared to the other answers?",
+  "How does Rabbenu Ovadya explain the answer of anticipating the future?",
+  "How does the Maharal explain Rabbi Shimon's answer in terms of ben adam lahabero?",
+  "Why did Rabbi Yohanan ben Zakkai prefer the answer of Rabbi Elazar?"
+ ],
+ "quality": "good",
+ "terms": "good rabbi person bad doesnt path relationships ben future shimon somebody thats friend interpersonal omer pay tov whats worth adam ayin best heart means mishnah nobodys opposite people positive proper question yohanan anticipate borrowing borrows different explains eye fellow five included lev life long looking make mitzvah neighbor next run students successful understand words zakkai agree answer answers arent business commentaries didnt distance dividends elazar encompassing gain guys hanola live look mentioned omed ones others rabbis respect saying tovah understands whether yosef youre abishyuan able account akiva anticipates anticipating aromed around asks associate avadya avot azads azhar back baruch bechaladivaravdivarachem belong belongs benadam benadamah bigger bioshomer book chachamim chader chesed chooses cling context cost deal debilia demise described destroy determine dont eber eliezer else elsewhere encompasses enhance even eventually ever everybody exactly fact famous finally fit fits found fully give grace great group guy habero haikm hakavero hang hanolad haomer haroet hashem havera haverah hes himself important influence interpreted investment jealous lack lahaviro learn lend levtov lhavrero likes list lists lose loss made mahadal maharal man manzakai mark matters meaning meant men middot min morning mourning nabi nebishimons need nobody opinion order overlaps paid part paying peace perek perspective pesach pirkei pitcavot positively praise raa rabbani rabbeinu raise realize reason rebishimon referenced rehoban rest road roayat roe roetanolah roya ruayat satisfy scam second seeing sefirat sesame shachan shachana shavuot shechen should shriqtara similar sin sit spiritual spoke stocks street succeed succeeding success sure suru take talking tanolad tanolat teachings terms thank time towards type ultimately understanding usually validity versus wanted wicked wisdom working yoshua איזווי בעדם דרך ישרה שידבק",
+ "words": 1179,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2307172604",
+ "title": "Yom Ha-Assmaut: Thankful For Every Step",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Questions Regarding Yom HaAzmaut",
+   "about": "shira hoda'ah physical security religious observance"
+  },
+  {
+   "at": 113,
+   "title": "Inheritance and Conflicting Emotions",
+   "about": "Shulhan Arukh Berachot Dayan HaEmet Shehehiyanu"
+  },
+  {
+   "at": 215,
+   "title": "Shehehiyanu at a Berit Mila",
+   "about": "Avi HaBen Sa'ar DiYanuka Rash MiShans"
+  },
+  {
+   "at": 267,
+   "title": "Appreciating Medinat Yisrael",
+   "about": "security Yeshivot Kiddushah Borei Olam"
+  }
+ ],
+ "unsupported": [
+  "faces",
+  "religious",
+  "examples",
+  "shehehiyanu",
+  "times",
+  "loses",
+  "applies",
+  "appreciating"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether one can sing and feel thankful on Yom HaAzmaut when Medinat Yisrael still faces dangers and incomplete religious observance. He reviews two examples from Jewish law where a person says the berakhah of Shehehiyanu even during times of sorrow or pain, including an inheritor who loses a parent and a father at a Berit Mila. He explains how this applies to Medinat Yisrael and turning to HaKadosh Baruch Hu with shira and hoda'ah.",
+ "subjects": [
+  "Yom HaAzmaut",
+  "Shulhan Arukh 223",
+  "Masekhet Berachot 59",
+  "Baruch Dayan HaEmet",
+  "Berakhah of Shehehiyanu",
+  "Mishna Berura",
+  "Shehehiyanu at a Berit Mila",
+  "Sa'ar DiYanuka",
+  "Rash MiShans",
+  "Medinat Yisrael"
+ ],
+ "questions": [
+  "Why should someone sing or say Hallel on Yom HaAzmaut if Medinat Yisrael is not yet complete?",
+  "Why does a sole inheritor recite both Baruch Dayan HaEmet and Shehehiyanu upon the passing of a parent?",
+  "Why do Sephardic fathers recite Shehehiyanu at a Berit Mila despite the pain of the baby?",
+  "What aspects of Medinat Yisrael warrant turning to HaKadosh Baruch Hu with shira and hoda'ah?"
+ ],
+ "quality": "good",
+ "terms": "saying youre yisrael moment thankful baruch time haemet medinat shehiyanu thats yom dayan hakadosh halakha look place regards asked berakhav birit child course father hatzmaut jewish life long made milah need passing security singing still theres admit amazing aruch avi berachav berit circumstance day eretz even every exciting fact feeling haazmaut havent homeland inappropriate inheritance inheritor joyful kiddushah likewise live make oftentimes oozing pain persons provide rishonim secure sheahiyanu shechyanu shulchan significant sole terms told turning understand vivian ways year years yet able accepting among appreciation ashkenazic ashkenazim asking assume away baby barakah baruchu based basing bayan ben bequeathed berachot berakhah berakhot better bob borei breakfast called certainly circumstances claim claims class close comes communities community complete concept conflicting contradictory contrast control counter crying cubits custom dafmem dafnun dangerous dangers dedicated deservant didnt different difficult difficulty dispute dweck ege elsewhere emotions entire entirely erez eruvin estate excited existence experience eyes familiar feel find finish first foremost four franco full gemara gimau god good gotten greater habin halacha halal hand happy healing himself history hodaa hodaah holiness holy hus imagine israel ive judge kaf katanteh knis known laakadosh laaretz least lesson level line literally living loalenu loving maintain majestic mara masechet massech medina mehalil memory mention message mila milahs mishans mishnah mitzvot morning mornings nations neglectful never next nonetheless observance olam others outside pace painful parent parents passes past people perhaps person physical physically places practice presumptuous prevalent promised provides question questions quote quotes ramah rash rashba real reality realize rejoicing relative repair resh rita ruhaniyot saaradi safe saif sam sanctity sarah secret seen self sense serve sfaradim shabbat sharing sharon sheachiyanu shehianu sheyach sheyano shira shiraah shoulder siman sorrowful specifically spiritual standing states stress surprising svaradim syrian tap tet thankfulness theyre thought thousands threat tishbchataah today together torah tosvot tragic truth turn unmeshabeach unprecedented waba wait weve whats whether whined without working world yanu yanukah yeshivot youll youve zeke",
+ "words": 1114,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1e9iHGZX0vL9kTfLgdttuf",
+ "title": "Rabbi Ike Hanon – Pesahim 120a-120b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Falling Asleep During the Korban Pesah",
+   "about": "Mishna on minority or all sleeping at Seder"
+  },
+  {
+   "at": 116,
+   "title": "Rabbi Yose on Dozing Off Versus Slumber",
+   "about": "Rabbi Yose qualification and whether it is strict or lenient"
+  },
+  {
+   "at": 402,
+   "title": "What Constitutes Dozing (Nim Velo Nim)",
+   "about": "Gemara definition and examples of nodding off"
+  },
+  {
+   "at": 496,
+   "title": "Abaye and Rabba at the Seder",
+   "about": "story of Rabba nodding off and Rashbam proofs for Afikoman"
+  },
+  {
+   "at": 858,
+   "title": "Hasot or Daybreak for Korban Pesah",
+   "about": "Torah verses and the deadline of midnight versus morning"
+  },
+  {
+   "at": 1139,
+   "title": "Rava and Shulhan Arukh on Afikoman Deadline",
+   "about": "eating Afikoman by Hasot and the ruling of Shulhan Arukh"
+  }
+ ],
+ "unsupported": [
+  "distinguishing",
+  "full",
+  "yose",
+  "affect",
+  "constitutes",
+  "velo",
+  "rava"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Mishna on Pesahim 120a regarding people falling asleep during the Seder meal, distinguishing between dozing off and full slumber according to Rabbi Yose. He discusses whether these rules affect the Afikoman nowadays based on a story with Abaye and Rabba. He also examines the machlok over whether the deadline to eat the Korban Pesah and the Afikoman is Hasot or daybreak.",
+ "subjects": [
+  "Mishna Pesahim 120a",
+  "Falling asleep at the Seder",
+  "Dozing off versus slumber (nim velo nim)",
+  "Eating the Afikoman nowadays",
+  "Story of Abaye and Rabba",
+  "Pigul and notar",
+  "Hasot deadline versus daybreak",
+  "Rabbi Akiva on the morning deadline",
+  "Shulhan Arukh on eating Afikoman before Hasot"
+ ],
+ "questions": [
+  "What happens if people fall asleep while eating at the Seder?",
+  "What is the difference between dozing off and actual sleep in the Gemara?",
+  "Does the rule about falling asleep apply to eating the Afikoman nowadays?",
+  "Is the deadline to eat the Korban Pesah and Afikoman midnight or morning?",
+  "How does the Shulhan Arukh rule regarding eating the Afikoman by Hasot?"
+ ],
+ "quality": "good",
+ "terms": "asleep eat thats pesach korban fell night eating time youre morning cant midnight still dont good notar pigul day fall guy mishnah saying applies even everybody should theres abaye didnt meal ribi akiva awake back days dozing hes hold leave pasuk people story 15th afi careful chatzot coming deadline eaten hands meals means might never rabbi saw sleeping started thought agrees allowed answer aruch daybreak egypt gemara hours matzah meat nowadays person pigula problem question rabbah ramah rashbam read sacrificed second seder since talking total understands 16th amar ask based boker considered contaminates continue crack different dozed either explain first fully guys hamikdash hashem hazeh hot kalim keep koran look meaning middle mik minority nights nim nodding number places put qoman rav satan shulchan six spotter start torah try usually wake whats 120a abayahs achatzot afikoman already always amongst anywhere apparently apply azar balayla ben bet beyond big bottom call case certain come commentaries cup cutoff deoraita describe doesnt drops ela else erase every exactly expired fact falling fikoman folio friday game give halachik hand hear inconvenience inside kadashim kadeshim kafa katav kodam kof kulan lamb learn logic machlok majority make master mid milk mudalef nabi neachal next obvious page past penalty pesachs presence promoted ravah rebbe rebiyakiva rush sacrifice sense seriously several shalim shilamim sidur signed sitting sleep slumber statement status strong sure talk tameh therefore theyre thinking though three tir together told use versus vlo wait waking walk weve yadayim yashnu yoseh 14th 9th abayah abiyazah according achar against ago almost ama amai amarava amarulah amina anbam anchored another answers anytime anyway aram arbit aruf ashbabs asking ate attention author azabar azariyahu balaila bam banan bchol becomes beginning behind beit belt bite bnafi book bought brings brother called came car cause chami changed chapter chatsot chaza chippazon city clear coffee command connected corban corresponds couple course cut decha defends demoted designated destroyed destroying dibhi difference dip dira door drabana drink drinking echal edited eliminate elisabeth end endeavor ended enigma eno erases erasure example explained explains ezeyaz felt five followed following food foul found fresh front fulfill funny gag gamera getting gezera gives gmarah gmonah gverna habayat hadat hair hakodesh halayla happen haste hatsot hatzot hau hava haze head heard hello hesei hey himself holding house however huge ila imke initially instead interpret issue ive jewish kagon kaleem kamash karele katimazur kavan kazai keeps kekadashim kiddush kivah kmara kohanim komad koman komana korbanot kospagum krad last later law lecha left leftover leniency lenient lighter limited literally lived logical logically lomar looking machloka machlokin made magid mahaloge major makhah makhluk malan marches matamul mechatsot menchah metaminit midday miksatan mikveh miloti mind minimum mishna mishnahiyot missed mitahed mitkar mitkeruleh myth nafkaha name nechalim need nephew new niknamnu nobody noddingworth notada obligation obligatory offered officially omar omer ones original others pages pahisach pass pay pchorot pesas peshat peshita picture pigoula play point points posek possek post pot potato pretty prevent probably process proof proofs psychologically publicize purity qualifications qualifies qualifying quarter questions quran rabba rabbis rachmana rahmana reading ready rebiyal rebiyoseh recording refill regular related remember remind return rishonim roshmam ruined rules rushed rushing sacrificing sanctified saria saved seen shalamim sharp shekhar shema sheni shlamim shoes shokhan shul shulah similar sivara slaughter slumbered sometimes sorry sounds spoke stage state stays stick stories straight strapped strict stronger substitute sunset suur sword tahrad take taken tamul taught taurah teach tell thank theyll tied till times tiru today took totally touched touching tumah tumat turn turning understanding understood unique unless ushilamim vchi veeino vhanotar vikoman vilonim walking warmer wasnt ways werent whole whos whose wins woken wont word work working wow yachol yakiva yaqiva yashif yashiv yehene yeheza yesterday yisrael yitkash yodayim yol yosef yudushalayim zabra zarayah zedet ziyah",
+ "words": 3540,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

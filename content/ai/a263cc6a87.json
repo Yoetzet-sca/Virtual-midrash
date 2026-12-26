@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1hhnSv7QUIfwrCyIvhS1Bs",
+ "title": "Rabbi Ike Hanon – Pesahim 120b-121b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pigul and Notar Making Hands Tameh",
+   "about": "pigul notar tumah hands"
+  },
+  {
+   "at": 92,
+   "title": "Suspecting Kohanim and Slow Kohanim",
+   "about": "Rav Huna Rav Hisda decrees Kohanim"
+  },
+  {
+   "at": 400,
+   "title": "Measurements of Kazayit and Kabesah",
+   "about": "kazayit kabesah food tumah Rambam karpas"
+  },
+  {
+   "at": 560,
+   "title": "Berakhot on Korban Pesah and Korban Hagigah",
+   "about": "Rabbi Yishmael Rabbi Akiva Tzelah eating order"
+  },
+  {
+   "at": 806,
+   "title": "Pouring and Sprinkling the Blood",
+   "about": "shefikha zerika Mizbeah blood service"
+  },
+  {
+   "at": 1006,
+   "title": "Who Says Sheheyanu at Pidyon HaBen",
+   "about": "Rabbi Simlai father Kohen berakhot Pidyon HaBen"
+  }
+ ],
+ "unsupported": [
+  "brought"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains why the Hakhamim decreed that pigul and notar make hands tameh, examining explanations involving Kohanim as well as the measurements of a kazayit and a kabesah. He analyzes the Mishna on whether the berakha on the Korban Pesah exempts the Korban Hagigah according to Rabbi Yishmael and Rabbi Akiva. He also discusses a question brought before Rabbi Simlai about who says the blessing of Sheheyanu at a Pidyon HaBen.",
+ "subjects": [
+  "Pigul and notar",
+  "Tum'at yadayim",
+  "Rav Huna and Rav Hisda",
+  "Kazayit and kabesah",
+  "Korban Pesah and Korban Hagigah",
+  "Rabbi Yishmael and Rabbi Akiva",
+  "Zerika and shefikha",
+  "Pidyon HaBen and Rabbi Simlai"
+ ],
+ "questions": [
+  "Why did the Hakhamim decree that pigul and notar make a person's hands tameh?",
+  "What is the difference between a kazayit and a kabesah regarding tum'at yadayim?",
+  "Does the berakha said on the Korban Pesah cover the Korban Hagigah?",
+  "How do zerika and shefikha explain the opinions of Rabbi Yishmael and Rabbi Akiva?",
+  "Who says the blessing of Sheheyanu at a Pidyon HaBen?"
+ ],
+ "quality": "good",
+ "terms": "korban thats pesach eat amount beracha pigul chagiga rabbi kohanim kohen mitzvah question theres blood hes notar talking time dont hands pouring youre different exactly comes kazayit korbanot people pidyon saying throwing berachot causes cover covers eating end good make opinion thinking accident commentaries distance father fulfilling kazait matzah meal therefore theyre throw according akiva answer ate away become bringing chachamim closer covered didnt exempt first looks machloket made mishnah neither order persons sheficha similar tumah understand yishmael asked aviyah ben chagigah close difficult guy hadamar hagigah halacha halachically happened happens hell idea inclusive ishmael kabetzah koran last lazy major mentioned miracle night part pay purpose purposely quantity rabbis rambam range referring related service set should significant tameh thought whats zerika abed agree ahead amar anyway baby back bad barakha bchalal becomes beginning berakha better bring called cant case clean contaminates day days decreed disagree eggs either enactments explain explains far fault fit floor food forbidden fulfill full gemara gezera gigah habben haben hachamim harabayit hashbam havent hole honor included incorrect ishmaels kabeza kabitzah karpas kazai kohens least leftovers mahloket manda meaning means minimum minute money nice olives owner peoples person pigou point pour presumably protect quranim rav read ruin seder shlamim sides sometimes speed stink story stream suggested suspect suspected suspicion system tell third torah tumat twice types unless vesach violations wants within wouldnt yourself zidika 120b accuracy activating actual add admit afashot against ajilat alach allowed amazing ambaam amishnah amruleh answers argue argues around asher asheretz ask asova asurat ato atom atzlekihuna atzleku automatically avid avipsachim avoid barren based bau benefit berachah berachane berachav berakhot bichlal big birech birkata biyadeh blessed blessing bottle bottom bound bracha bread brings cannot chacol charles chastah chilling claims clear code cohen coin come coming community complain complicated concentration conclude connection contaminate corban core correct couldnt crazy creates dead dei dekha depends dhidush dipping direction divrera divrere doesnt earlier eaten eats egg elk enact enacted enactment enough esivanu event ever every evidence examine exempts extra fact fail famous fbi feel fight final find five flies friend fun garbage gitin give gizirot gizroth gmana gmanach gmaram gmaraz goes growth guys gwana habenh hadran haggiga hagiah hakanot halakhic halakhically hamim hard hashdeh hasheku hashem hashteku hasta hava hayadai hayadayim hayanu hazait hegel hey highest honest honestly hopefully hour huna hunav ideas ikla inconvenience inside instead interesting involved involvement israel jesus kabetsah kafa kazayt kedishanum kehuna ken keri ketum khabitzah kibitzah kishetimseh koanim kodvan kof koher koman korbanso korvan kosher kurban lafi laim later law lazing ledivere leftover lepidyon line literally lizrok lomar long longer lopatad lost lots maachalot machloka makes mar markazaid maror masechah masechet measurements meat mepagel mess metameh metamet mevarech midrash might minds mine mishayot mishpat mishum mistake mitamed mitamedah mitmeh mitzvot mizbeach mizbeah mouth must nebuchadnezzar necessarily nechachamim needed next note nothing obvious offered offhand open opinions otherwise overtime owners page paraduma patar peraja perak perakim perfect pesah peshitta picture pidiyon pinyon plug podeh positive power problem put qarim quality rabbanan ran ravuna reasons rebissim redeems refresher reminds rep requires returning revenge rishon ruined ruins sachim safe save saw second seems seen selaim shady shall shalu share sharm sheachianu shechayano shehiyano shek shekhet shlamy shows simlai since sketching slaughtered slaughtering slow son sorry spoiled sprayed sprinkle sprinkling start still supposed surah sure swapping take taking tamed tamih tavad terms thank thinks though tibul times toav together told touch trouble trying tuma tumaf turns tzalach tzlach umanda unplug usually velo violate vracha wait wanted wash watching water ways whole whos whose without wont work works world worried worry worth wrapping yadaim yadayim yakib yet yisad yishmaels yisrael zedika zerubzanu zeva zewach",
+ "words": 3354,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0u9Sj2kF8aLPBJnrSheXno",
+ "title": "Rabbi Ike Hanon – Pesahim 119b-120a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Afikoman in the Mishna and the Haggadah",
+   "about": "Mishna in Pesahim wise son Haggadah afikoman"
+  },
+  {
+   "at": 59,
+   "title": "Rav and Shmuel on the Meaning of Afikoman",
+   "about": "Rav second group Rashbam Shmuel dessert mushrooms"
+  },
+  {
+   "at": 356,
+   "title": "Rabbi Yohanan and Desserts of Dates and Nuts",
+   "about": "Rabbi Yohanan dates kelayot egozim dessert"
+  },
+  {
+   "at": 558,
+   "title": "Dessert After Matsa at the Seder",
+   "about": "modern Seder matsa afikoman Shmuel halakha"
+  },
+  {
+   "at": 710,
+   "title": "Taste of Lamb Compared to Matsa",
+   "about": "ta'am of Korban Pesah and matsa"
+  },
+  {
+   "at": 809,
+   "title": "Snack Matzot and the Final Kezayit",
+   "about": "sufkenin duvshenin iskritin kezayit proof for Shmuel"
+  }
+ ],
+ "unsupported": [
+  "given",
+  "connects",
+  "ancient",
+  "kezayit",
+  "compared"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Mishna in Masekhet Pesahim regarding afikoman after the Korban Pesah, exploring explanations given by Rav, Shmuel, and Rabbi Yohanan. He analyzes whether afikoman refers to eating dessert or going to eat with a second group, and how the Gemara connects this to eating matsa at the Seder. He also considers ancient snack matzot such as sufkenin and duvshenin eaten before the final kezayit of matsa.",
+ "subjects": [
+  "Afikoman in Masekhet Pesahim",
+  "Korban Pesah eaten with one group",
+  "Rav and Shmuel on afikoman",
+  "Rashbam on eating in a second house",
+  "Rabbi Yohanan on dates and nuts",
+  "Ta'am of the Korban Pesah and matsa",
+  "Eating dessert after matsa at the Seder",
+  "Sufkenin, duvshenin, and iskritin"
+ ],
+ "questions": [
+  "What does the Mishna mean when it says not to have afikoman after the Pesah?",
+  "How do Rav and Shmuel explain the word afikoman?",
+  "Why does the Halakha forbid eating dessert after matsa at the Seder?",
+  "Can varieties like sufkenin, duvshenin, or iskritin fulfill the misva of matsa?"
+ ],
+ "quality": "good",
+ "terms": "eat dessert pesach thats cant dont matzah shmuel house means mishnah rav question saying time even taste allowed doesnt lamb opinion youre afi another end hamikdash hes koran last different group koman korban might should according else good maftirin meaning mushrooms name pigeons shmuels supports agree argue call come eating familiar halacha nuts powerful second snack somebody sorry still theyre achad afikoman amar answer beit bet braithah case clear finish fruit gemara getting guess haggadah halakha hanan hapesach made matzot night rashbam real rebiyo seder small today type abba answers asks ate away back bread bya command commentaries concerned disagree easily egozim everybody first gets gezera gmanah guys hell honorable lami locations long look maftidin main masechet meal mention modern need next person point potentially proof qumad referring rightah shouldnt sound strong support sweets teach teaching thank three wants whatever word wouldnt yehuda abad abilities able achsiuda actionable advance afik afiqoma afiqoman agrees ahead ahina akharah always ama amended amorah anybody anyway appear appetizing aramaic arguing asking author avala avallah avikoman bar bayaka beginning ben beth better bidaita bird birds bizzir book bottom braqta bring building buy cakes called calls came certainly chabuda chacham chachami chicks coffee coming conclude consumed contemporaries correct course cuts dadaw danny dates david day decree delaying delicacy delicious desert deserty deserved destruction details develop dewarayta didnt dila discussing dofshinin double duvshenin eaten either elses entitled everybodys exact exactly examples explain fair fancy features figure fill final find finishes flavors flesh following food four gamalah generation gezerat give goaz goes gozal gozlaia haadon habura haftarah halves hanina happen hara hard harma harmatza head hichot holds honey hop houses hung idea important include infer interesting interprets invented iskritin kabatea kazai kegon kelayot kigan kinua kodan komar koron kosheken kritin lame layah learn lechem lee lie mainly make making maqtiri marat marc masa matzafi matzav mayafi meant meat men mentioned mentions menu mine mishnayot motzi mouth nabi nachara nafik nafish nafishtamayu never new none nosh nothing nowadays obviously odd oni opinions opposite order pages pause pazuk perhaps pesa pesachim pies pitriot pizza place places pre pretend problem prohibition prominent published qamara quran ravs refer register reject relying removed roasted round rsvp saravs sense separate shilah shilav show side simanim since sometime son specifically spongy stay stomach subway sufkenin sufkinin sure survive syrians taa taam taamet take talking tanya tasted tasting therefore theres thought tila timarim times torah translate true types understand understanding unique use uses using varieties vrav wafer walnuts weve whats whole wise wont worried yachana yehudas york youll",
+ "words": 2474,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:01ac05c5-d65e-43f3-a178-5fad813b7ec2",
+ "title": "Zevaḥim 109 - Rabbi Eliezer Says All or Nothing",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sacrifices Burned Outside the Courtyard",
+   "about": "liability for valid and invalid offerings burned outside"
+  },
+  {
+   "at": 290,
+   "title": "Sources in Vayikra 17 for Invalid Sacrifices",
+   "about": "verses showing which invalid offerings bring karet"
+  },
+  {
+   "at": 558,
+   "title": "Combining Flesh and Sacrificial Parts",
+   "about": "olah versus shelamim and combination for a kezayit"
+  },
+  {
+   "at": 768,
+   "title": "Pigul, Notar, and Sprinkling Blood",
+   "about": "intentions of pigul and ruling of Rabbi Yehoshua"
+  },
+  {
+   "at": 1178,
+   "title": "Kezayit Versus the Entire Amount",
+   "about": "Mishna on minha, ketoret, and opinion of Rabbi Eliezer"
+  },
+  {
+   "at": 1404,
+   "title": "Ketoret Amounts and Rav's Interpretation",
+   "about": "peras, half a peras, and burning inside versus outside"
+  },
+  {
+   "at": 1620,
+   "title": "Yom Kippur Ketoret and Views of Abaye and Rava",
+   "about": "two handfuls, chukah, and learning outside from inside"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "dispute",
+  "versus",
+  "days",
+  "interpretation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the teachings in Masekhet Zebahim concerning one who burns sacrifices outside the courtyard. He examines how flesh and sacrificial parts combine for liability, as well as the dispute between Rabbi Eliezer and the Hakhamim about offering a kezayit versus the entire amount. The discussion also explores offerings such as the olah, minha, and ketoret on regular days and on Yom Kippur.",
+ "subjects": [
+  "Burning sacrifices outside the courtyard",
+  "Combining flesh and sacrificial parts",
+  "Korban olah and korban shelamim",
+  "Intentions of pigul and notar",
+  "Rabbi Yehoshua on sprinkling blood",
+  "Minha offerings and ketoret",
+  "Rabbi Eliezer on offering the entire amount",
+  "Ketoret on Yom Kippur versus daily ketoret",
+  "Explanations of Rav, Abaye, and Rava"
+ ],
+ "questions": [
+  "What types of offerings make a person liable if burned outside the courtyard?",
+  "Do flesh and sacrificial parts combine to form a kezayit for liability or for pigul?",
+  "How much flesh or fat must be left in order to sprinkle the blood according to Rabbi Yehoshua?",
+  "What is the dispute between Rabbi Eliezer and the Hakhamim regarding burning a kezayit outside?",
+  "How do the Hakhamim, Abaye, and Rava understand the amount of ketoret burned on Yom Kippur?"
+ ],
+ "quality": "good",
+ "terms": "outside half thats liable korban burn kezayit together burnt courtyard ketoret sacrificial mizbeach parts kezait amount inside flesh meat join bring even peras youre blood put supposed olah learn mincha time law need pigul regular should sprinkle therefore full part since theyre dont kippur left make mishnah notar patur whole yom eliezer entire less means doesnt eat invalid kohen someone still burns comes fulfill instead karet kodesh offering ola rabbi rav regarding sense valid animal brought cant hechal kodeshim mind mizbech obligation order sacrifice agree agrees became however joins lost offers totally types altar ama brings burned burning chelib combine emurin flour handful hes long pasuk pgul point proper properly shechita talking tameh theres type abaye along although anyway bachutz baraita become body chukah chutz daily different done eaten everybody gets give golden gone hashem kodashim kohanim kol kolban last lugin machloket meaning min moed offered outer pigol place placed psalim question rather rebbe rest sages shalimim take three whatever yet yoshua according act agreement anankohen another applies ate bediavad bifnim braita breita cannot case cases categories chasi chasizait chayav chazayat come considered consume consumed contradiction count derive didnt disagree eating eats either eliyazid entrance except explains figure following goes halakha hand handfuls include intention items itself kalim kan kasha kazayit ketodet kezayat korbanot korvanot leave liability made maneh masechet mashiach minayin minchat misitarfin non notad nothing offer oil opinion overnight pasul pesach pgula portion pours precise rabbis rabi rava rebi shalamim somewhere takes temple though understand veemur whos words youd abbanan able acceptable accepted accompanies actual adam adonai afilu afternoon ahead alav amai amar amen amin amishnah analyze animals answer anymore anytime author back bad bae banan barayta baruch basar bchotz bdaita beginning beha behak beliezer bhak brata brayt bringing call certain certainly chatat chathat chayaf chayvin cited cloves community continuation course cut dava dchitib dedicated defnim destroyed difficulty discussion domar ela elaborates eli emorin end eno enough entirely everyones exactly example exception exempt exempts exist explained explanation ezer far fat fill fine first fit focusing form frankincense fulfilled furthermore general gives good hahen hain haktara haktarahi hamakrib hamaleh hamitkabel hands haola happened hashta hasru hatat hayav hed hefe heres improperly imurin included includes indeed infer inner kadatin kaddashim kadeshim kasal kashya kazait keshirim ketiba kezayt kick kidneys kinds kittah koanim kodoshim kolan komets kometz komis korvan kula kushash laasot lacking leabaye learning least leolam levona line liquids lishman list liye maaleh main makes maktir marshevet matter may meal meilada mentioned meshelamim mezbeth mezveh michutz might mishnan mishnava mitkabel mitzvah mixed mizbacha modeh morning must navot nesech nevertheless next normal notarin notice official pani panim pelige people pesulin piece pigulin pissulin possibility prahita pras precisely previous principles problem process prohibition prohibitions propose psul purpose purposes puts ravs red regard repeats resha sacrifices sake sanctuary saw saying second separate sheh shel shelamim shelo shilamim shiur slaughtered slaughtering small solution sorting source statement statements stuck substance sufficient supports sur sure tamar tanakhama tanya tara tarab teaches tenor terms thinks thought tomorrow took torah true umaneh uses vaki vayikra veamen veemurin vepetach vifnim vrita water went whereas whether wine word worst wrong yalfed year yibienu yisrael zabach zait zar zavach zayit zera zetim zurek",
+ "words": 4887,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

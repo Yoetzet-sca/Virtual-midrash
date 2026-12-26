@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2306551604",
+ "title": "Yom Ha-Zikaron: Silence",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 15,
+   "title": "Elie Wiesel in the Classroom",
+   "about": "Elie Wiesel, Boston University, Hasidic melody, student reaction"
+  },
+  {
+   "at": 143,
+   "title": "Why Words Confine Concepts",
+   "about": "nigun, silence, Gemara, hazan rebuked, descriptions of God"
+  },
+  {
+   "at": 198,
+   "title": "Silence in Finding and Praising God",
+   "about": "Tehillim, lecha dumia tehilla, Eliyahu, kol demama daka"
+  },
+  {
+   "at": 251,
+   "title": "Silence in Avelut and Mourning",
+   "about": "Yehezkel, Masekhet Moed Katan, Eicha, Parashat Shemini, Aharon"
+  },
+  {
+   "at": 313,
+   "title": "Silence as Infinite Potential",
+   "about": "common denominator, loss of human life, Yom Hazikaron"
+  },
+  {
+   "at": 406,
+   "title": "Remembering Lost Lives on Yom Hazikaron",
+   "about": "looking at pictures, silence, lost potential, Gadol Hador"
+  }
+ ],
+ "unsupported": [
+  "yehezkel",
+  "eicha",
+  "observing",
+  "moments"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari shares a story about Elie Wiesel teaching through a wordless nigun to explore why words can confine ideas. He explains how praising HaKadosh Baruch Hu in Tehillim and the silence of avelut in Yehezkel, Eicha, and Parashat Shemini share a common denominator. He suggests observing Yom Hazikaron through quiet moments looking at pictures of lost lives to appreciate their infinite potential.",
+ "subjects": [
+  "Yom Hazikaron",
+  "Elie Wiesel",
+  "Nigun and silence",
+  "Praises of HaKadosh Baruch Hu",
+  "Kol demama daka and Eliyahu",
+  "Avelut in Masekhet Moed Katan",
+  "Yehezkel and Eicha",
+  "Vayidom Aharon in Parashat Shemini",
+  "Infinite potential of lost lives"
+ ],
+ "questions": [
+  "Why did Elie Wiesel choose to hum a nigun rather than read texts with his university class?",
+  "Why did the Gemara rebuke a hazan for adding more descriptions of HaKadosh Baruch Hu?",
+  "What connects the silence used to praise HaKadosh Baruch Hu with the silence of avelut?",
+  "How does silence express the potential of lives lost on Yom Hazikaron?"
+ ],
+ "quality": "good",
+ "terms": "silence today baruch hakadosh understand potential theres wiesel absolute elie story essence minutes person best course different express humming looking lost read students talk words although avelut classroom feel front give instead life lives melody message mourning oftentimes realities texts thats together understanding understood youre aaron across ago another answered badad better cant class common confine dare denominator describes dom dumia find furthermore gemara generally greatest hand heres ideas infinite likewise means mentioned messages minimizing morning mourner pasuk perhaps pictures points professor quote rabbis silent slowly speak speaking started stories taught utter vivian wasnt wordless yeshev yom according acts aharon almost along already alternative altogether amidah ancient anek answer appreciate articulate ask audacity avihu avil away back based bat become beginning board booming boston bravery breakfast brother capable carefully certain closed come community concepts conclusion conducting confused contributor courage courses crux cute daka day deaths december dedicated definition delude describe described describing descriptions developing discussing documentation dweck dwells effect eliyahu else emotions encounters entered everyone existence expanding experience expresses expressing eyes fact father feelings fell felt films finds fire forth franco friday gadol giel given giving god gods good hador halakha happened hasidic hazam hazi hazikaron heanik helped highlight historian historical holocaust hope human idea identical idf imaginary immediate individual informed innovator inspirational ironically ishtana isolation jewish join karan katan kept key kol large learns lecha listening loaleinu loss loud louder loving magnify make mama man mandate mandates masechet memory middle midianat mind mission moan moed mornings mother moving myself nadav nation necessary necha nice nigun ones options orchestra ourselves papers parashat part past pasukah per peregimah pesukim point possibilities praise profound profoundly projector put putting rather reaction reading readings real reality realize realizing rebuked records regular related remember remembrance response rigorous rita room sahal sam sarah sat searching seeking seemed seems semester sensitive separate setting settle share sharon shemini significant silently sister sits sitting slain snowy sometime songs sons sorts soul souls sound sounds specifically still storyteller student studied suggest survivor swaying take teach teacher teaches tehillah tehillim tells terror text themselves therein thinking thunder told traditional transfixed tried truly try uncomfortable undergo unfortunately university vayidom veyidom vyidom waba walked watching week weeks whats world wrong wrongfully yahwehs years yisraels zeke",
+ "words": 1381,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
