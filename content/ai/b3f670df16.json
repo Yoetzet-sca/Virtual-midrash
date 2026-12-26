@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1mI6MKKIfIX4SurSFsXxuU",
+ "title": "Daily Mishna #56: Peah 1:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Minimum Requirement of One Sixtieth",
+   "about": "Torah obligation rabbinic minimum one sixtieth"
+  },
+  {
+   "at": 50,
+   "title": "Size of the Field and Giving Sedaka",
+   "about": "large field wealth Sedaka twenty percent limit"
+  },
+  {
+   "at": 143,
+   "title": "Number of Aniyim and the Harvest Condition",
+   "about": "rov haaniyim rov haanava Rambam stalks of wheat"
+  }
+ ],
+ "unsupported": [
+  "large",
+  "rules",
+  "apply",
+  "condition"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 1:2, which discusses the rabbinic minimum of one sixtieth for Peah. It explains situations where a farmer gives more than one sixtieth, including a large field, many poor people, or stalks with little wheat. It also discusses how rules of giving Sedaka apply to a wealthy person giving more than twenty percent.",
+ "subjects": [
+  "Mishna Peah 1:2",
+  "Minimum of one sixtieth",
+  "Godel hasadeh",
+  "Rov ha'aniyim",
+  "Rov ha'anava",
+  "the Rambam",
+  "Giving more than twenty percent to Sedaka",
+  "Poor harvest and wheat stalks"
+ ],
+ "questions": [
+  "What is the rabbinic minimum amount that a farmer gives for Peah?",
+  "When should a farmer give more than one sixtieth of a field for Peah?",
+  "Can a wealthy person give more than twenty percent of their money to Sedaka?",
+  "How does the Rambam explain giving more when wheat stalks have little grain?"
+ ],
+ "quality": "good",
+ "terms": "give field 60th amount even person wheat mishnah money should theres youre according stalk thats though able aniim enough growing hes minimum number pea sixtieth somebody telling 160th ability around away collect course dont farmer fulfill gives giving haaniyim himself huge law look piece rich sadaqah situation size torah tremendous ulfiruv wants wont 20th abanan account aleph allowed always ani aniyim anyim back barely become bet bill call cant chatin children chokhmah city commentaries continues crop discussed earlier eat ein end eventually example explains extend food gates given godel good grain grandchildren haanava hakole harvest hasadeh hasnt hell help humble ill isnt issue jersey kernels knows last less level life limit live major make massechet matter may means mekhomesh midr mishna mitzvah nervousness new obligated obligation obviously order pay peah people percent perek plot point poor properly provide rambam reason regular requirement rest rob saying set shishim siddhaka similar sit slokes someone state super sure sustain take talking technically ter theyre turn twenty typical variables wealthy whatsoever whole words year",
+ "words": 764,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

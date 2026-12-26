@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4DubLqkyIKUfAe0cWGmzo6",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 11 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Alphabetical Requests in Selichot",
+   "about": "Aramaic prayers, Petah Shemaya LeTzelotin, Tzelotana Kabil"
+  },
+  {
+   "at": 70,
+   "title": "The Gates of Tefillah and the Bet HaMikdash",
+   "about": "Gemara on locked gates, Shelomo HaMelech, Mishkan, Hannah, Moshe Rabbenu"
+  },
+  {
+   "at": 170,
+   "title": "Hoping to Hashem Again",
+   "about": "Kaveh el Hashem, praying after rejection, opening the heavens"
+  },
+  {
+   "at": 237,
+   "title": "Requests for Redemption and Return",
+   "about": "Galei Geburtakh, Arim Yeminakh, Berit of Hashem, ending anger"
+  }
+ ],
+ "unsupported": [
+  "recited",
+  "order",
+  "fell",
+  "hoping"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses requests recited in alphabetical order during Selichot. He explains the Gemara teaching that the gates of prayer were locked when the Bet HaMikdash fell, even though Shelomo HaMelech inaugurated it as a place of tefillah. He highlights how these Selichot ask Hashem to open the heavens, accept our tefillot, and bring redemption.",
+ "subjects": [
+  "Selichot requests",
+  "Sha'are Tefillah",
+  "Bet HaMikdash as a Bet Tefillah",
+  "Shelomo HaMelech",
+  "Hannah praying in the Mishkan",
+  "Moshe Rabbenu",
+  "Kaveh el Hashem",
+  "Aramaic pizmonim in Selichot"
+ ],
+ "questions": [
+  "Why do the Selichot ask Hashem to open the heavens to our tefillot?",
+  "What does the Gemara say happened to the gates of prayer when the Bet HaMikdash fell?",
+  "How did Shelomo HaMelech inaugurate the Bet HaMikdash?",
+  "Why does the pasuk say to strengthen your heart and hope to Hashem again?"
+ ],
+ "quality": "good",
+ "terms": "hashem prayers beit hamikdash time tefillot accept day mishkan open place pray requests ask desire destroyed heavens inaugurates people please praying rejected start thats theres abraham almost anger asking change comes coming couple dont forgive gates god good hamelech hes hope hopefully interact long make need oftentimes pei prayer proper redemption saying sealed shilomo spoke talk tefillah therefore tifilah times vyaavod weve accepting ago aleph alphabet ami anshi answering anymore aramaic arim back bantamikdash based behave berit better bicha bidil bishvil braava brazon bring brit byoti chazak chuteh closed come continue continuing corresponded covenant dash days despite different dignified dinana end english equation even exists far feel focused follows format fully gabun galei gemara gimel givutach glory goes haamin habim hadrach hamakdash hamersi hannah happening havent heart help highlight hii hora hot idea initial interacting interesting internalize irahu jewish kabil kaviil korbanot kuf kufa lchul letter letters listening locked making message morning moshe munah needs never ninaalu notion offer offered offering opened peta petah piklin prays proceed purkarach rabbeinu rahaman rahamana rahamim raise realize redeem reject rejecting remember request restore return sacrifices sadi salit sel sense shaarit shehara shemayali shevialan show silutin sin since still stop strength strengthen talking tefilah though thought thousands today tommy tomorrow translation trying tzlotana tzlotin ufruklan understand veayresi vekaviil vesmach vet vhanun vocabulary whats word years yikalei yiminach yom yosef youve yur",
+ "words": 763,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
