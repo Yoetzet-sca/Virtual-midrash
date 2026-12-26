@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:wnn2g96rt",
+ "title": "Tefillah: How to Focus and Calm Your Mind During Prayer",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Calming the Mind and LeShem Yihud",
+   "about": "calming the mind, tefillah, LeShem Yihud"
+  },
+  {
+   "at": 91,
+   "title": "Kavana on the Yamim Noraim",
+   "about": "Yamim Noraim, kavana, Uman travel"
+  },
+  {
+   "at": 186,
+   "title": "Preparing and Envisioning Prayer",
+   "about": "mental preparation, envisioning tefillah, Arbit"
+  }
+ ],
+ "unsupported": [
+  "maintain",
+  "mental",
+  "readiness",
+  "reciting",
+  "performing",
+  "often",
+  "carries",
+  "deep",
+  "exhausting",
+  "daily",
+  "feels",
+  "harder",
+  "enter",
+  "demonstrates",
+  "taking",
+  "moment",
+  "mentally",
+  "service",
+  "intention",
+  "preparing"
+ ],
+ "claims": [
+  "Rabbi Mizrachi explains how a person can calm his mind and maintain focus during tefillah, comparing this mental readiness to reciting LeShem Yihud before performing a misva. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi explains how a person can calm his mind and maintain focus during tefillah, comparing this mental readiness to reciting LeShem Yihud before performing a misva. He discusses why prayer during the Yamim Noraim often carries deep kavana even after exhausting travel, whereas daily prayer throughout the year feels much harder to enter. He demonstrates how taking a moment beforehand to mentally envision the shul and the prayer service can help one pray with proper intention anywhere.",
+ "subjects": [
+  "Tefillah with kavana",
+  "Reciting LeShem Yihud before a misva",
+  "Kavana during the Yamim Noraim",
+  "Hasidim traveling to Uman",
+  "Preparation and mindset for prayer",
+  "Focusing during Arbit after travel"
+ ],
+ "questions": [
+  "Why is it often easier to pray with kavana on the Yamim Noraim than during the rest of the year?",
+  "How can the idea of reciting LeShem Yihud be applied to tefillah?",
+  "What mental preparation can help a person focus during prayer after a tiring trip?"
+ ],
+ "quality": "poor",
+ "terms": "pray tefillah able person year different hes traveling amim even people find focus kavanah mind mitzvah noraim shul sit sometimes type yichud arbit calm certain comfort days enjoy erev hand hard hashanah kippur long night norayim preparation rabbi regular rosh shem three travel tuesday whats yamim yom zone advice another answer apply ask batefillah beforehand busy called came class come coming concept continues day deets difference difficult doesnt drove emulate end envision far flight following fulfill good grow guy hashem hazan hearing help himself imagine kavana kavanaugh knows lands last learn lshem lucky makes mashal may mbshim mignon minute minyan morning normally oman ourselves paragraph picture piece place plan possible praying preparations proper properly question raeem read ready reid remember rest saying schedule sefer set settle shaarim shintinkas similar sing situation small somehow somewhat spot starting talk task tefillahs thank theres theyre though throughout throw time totally try tunes used wed welcome whatever whereas whos wonderful youll youre zichut",
+ "words": 712,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

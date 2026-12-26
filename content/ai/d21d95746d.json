@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5AdMrZkukKgePOsBusykeG",
+ "title": "Hobot HaLebabot Episode 16",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Hobot HaLebabot and Sha'ar HaBehina",
+   "about": "Hobot HaLebabot Sha'ar HaBehina benefit in everything"
+  },
+  {
+   "at": 99,
+   "title": "The Purpose of Darkness",
+   "about": "darkness nighttime sleep pausing nourishment"
+  },
+  {
+   "at": 202,
+   "title": "Birkat Hanoten Lasekhvi Bina",
+   "about": "Birkat HaShahar Tur sekhvi heart rooster"
+  },
+  {
+   "at": 313,
+   "title": "Circadian Rhythms and Finding Benefit",
+   "about": "jet lag body clock finding purpose in everything"
+  }
+ ],
+ "unsupported": [
+  "alongside",
+  "showing",
+  "vital",
+  "life",
+  "birkat"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines Sha'ar HaBehina in Hobot HaLebabot, focusing on how everything in the world has a benefit. He explains the positive purpose of darkness and sleep alongside light, showing how both are vital for life. He also discusses the Tur on Birkat HaShahar and the ability to differentiate between day and night.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBehina",
+  "Benefit of darkness",
+  "Birkat HaShahar",
+  "Hanoten Lasekhvi Bina",
+  "Tur Siman Mem Vav",
+  "Meaning of Sekhvi",
+  "Circadian rhythms and jet lag"
+ ],
+ "questions": [
+  "What benefit does darkness provide according to Hobot HaLebabot?",
+  "Why did Hashem establish cycles of day and night?",
+  "What does the word sekhvi mean according to the Tur?",
+  "Why is a rooster able to differentiate between day and night?",
+  "How does jet lag relate to our internal body clock?"
+ ],
+ "quality": "good",
+ "terms": "day benefit light time world need darkness rooster understand able dark understanding ability ben differentiate heart hours meaning night apparent beneficial bina body gods item look man nighttime particular sechvi sleep theres amount appreciate benefits bible birchot bodies borei circadian clock concept continue created everyone fact focuses hashachar hence hope imperative jet lag layla live may men mevin olam positive readily result rhythms running sharon should stop symbolizes thanking today toilet try writes yom 21st adam adar ahead always arabic awake baracha barakah baruch bat batya bavot belashon beracha berachah bet biracha brains call called cant change chavot chovot class come comes coming construct continues correct countries create crowing cycle cycles dichtiv differentiation differently discuss discussing doesnt embedded emunah end essential essentially established even every example exhaustion exist existence extra feed finding forces forward gives giving god good great habechina hagadosh halev halevavot hamikra hanoten hear help hidden hilchot holy hour however instance intellect items iyuv keep ketan knows lasechvi lasehvi less lhavchein lmitzvot lord mabhin make mans means mem memory merchet messing might mixed months morning moving natan negative negativity never nikra non none nourishing nourishment obvious omi opportunity otherwise paradigm partially particularly pasuk pause pausing pedek perek perspective perush piece point purpose referred reflection relax relaxation reminds research responsibility rina scary second sefer sense shaar shah shavua sheer shut signifies siman simon single sleeping sorry spirit sponsored symbolizing talking tarinagol tarnegol thank thought tizki tov tur umipnei universe use used val vav vhalev whack whether wind wisdom wonderful working wouldnt write yideh youre",
+ "words": 1015,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

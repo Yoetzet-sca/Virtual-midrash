@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4Op79dGffjEnJIuBLPV6QR",
+ "title": "Hobot HaLebabot Episode 15",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 47,
+   "title": "Bringing Life into the World",
+   "about": "creation from dust, pregnancy, and birth"
+  },
+  {
+   "at": 153,
+   "title": "The Paradox of Body and Soul",
+   "about": "coexistence of neshama and the physical body"
+  },
+  {
+   "at": 201,
+   "title": "Childhood and Parental Love",
+   "about": "innocence of children and the never-ending love of parents"
+  },
+  {
+   "at": 302,
+   "title": "The Digestive System",
+   "about": "internal organs, nourishment, and gratitude"
+  },
+  {
+   "at": 354,
+   "title": "Faculties of the Soul",
+   "about": "memory, forgetfulness, shame, reason, and speech"
+  },
+  {
+   "at": 451,
+   "title": "Appreciating Your Children",
+   "about": "partnering with God and raising children"
+  }
+ ],
+ "unsupported": [
+  "creation",
+  "development",
+  "bond",
+  "inner",
+  "appreciating"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses teachings from Hobot HaLebabot regarding God's wisdom embedded in the creation and development of a human being. He examines the process of birth, the bond between a parent and child, and the inner workings of the digestive system. He also explains the gifts of human faculties, including memory, forgetfulness, shame, reason, and speech.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Wisdom of God in the human body",
+  "Physical body and neshama",
+  "Process of human birth",
+  "Parental love for a child",
+  "The digestive system",
+  "Memory and forgetfulness",
+  "Shame, reason, and speech"
+ ],
+ "questions": [
+  "How does the birth of a child reflect the wisdom of God?",
+  "Why does Hobot HaLebabot describe human beings as a paradox of body and soul?",
+  "Why is the enduring love of a parent considered a miracle?",
+  "How does the digestive system demonstrate the body's internal design?",
+  "Why are forgetfulness and shame considered gifts from God?"
+ ],
+ "quality": "good",
+ "terms": "child body world human ability born comes embedded god love miracle soul today couldnt earth itself matter olam reason shame sophisticated times together wisdom birth chavot children day essentially gift goodness halevavot imagine man parents process raising should thank thats thought adult allows begins canal case claim class continuing creature dies discusses dont dust end fact fashion fed feeding food forget forgetfulness gods innocence lays made memories men moment naivete never nourished paradox particular people person physical recognize reflection restroom simple speak speech spirit sponsored weve yesterday acha act adar alan always aside ask avot awe back bathroom beautiful beauty become becomes beginning beings bet bid birthing bladder blowing bode bore boreh borei brain bring bringing broken brought builds check chovot clicking coexist come completely conceived conversation conversations cope cord course crazy create created creative different digesting digestive dignified direction discussed discussing dissipate done eating egg encourage ending engaged entity epidural eventually every exit explore express extra eyes faculties feel firstly focuses focusing forces granted great grows hair halev happen happening hard healthy heart heavily honor ideas ignoring imperative importantly infused inside inspiring intelligent interpretation intestines jacqueline jadedness job keep keeps kids knows lastly lay learn learning leave level life liver logically lose make material maturity may memory mention mentioned milk mind minds minutes miracles months mother mothers mouths move need needs neshama nine nothing nursed opposing orderly particularly partner partnered past perfect perhaps personality piece point points produce protected proud put raise ralph rationally reality relationship relationships remember reminisce repetitive rip salient section seemingly separate shama share shouldnt showing single sour speaks spend sperm spoke spouse stomach strong stuff system take talking talks task terzi time tipasiruha traits trust umbilical unfortunately unique upset uterus viable vocalize walk wanted waste watch watching ways weeks whether within womb women work working writes youre yourself",
+ "words": 1205,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
