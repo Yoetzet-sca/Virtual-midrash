@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:544tWeoi6w1LXvrItzya7s",
+ "title": "Rabbi Ike Hanon – Pesahim 48b-49a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Defining Si'ur and Sidduk in Dough",
+   "about": "Visual signs of fermentation, grasshopper antennae cracks, and karet"
+  },
+  {
+   "at": 145,
+   "title": "Baraita on Rabbi Meir and Hakhamim",
+   "about": "Pale dough versus cracking, reconciling opinions and punishments"
+  },
+  {
+   "at": 488,
+   "title": "Rava's Explanation and Rules of Halakhic Decision",
+   "about": "Internal cracks beneath the surface and how Rishonim determine psak"
+  },
+  {
+   "at": 744,
+   "title": "Mishna: Fourteenth of Nisan on Shabbat",
+   "about": "Obligation to remove hametz before Shabbat according to Rabbi Meir"
+  },
+  {
+   "at": 844,
+   "title": "Rashi on Food for Shabbat and Teruma",
+   "about": "Leaving meals for Shabbat and the difficulty of finding Kohanim for Teruma"
+  },
+  {
+   "at": 1003,
+   "title": "Rabbi Eliezer ben Sadok's Testimony in Yabneh",
+   "about": "Zonin announcing the time for bi'ur hametz on Shabbat"
+  }
+ ],
+ "unsupported": [
+  "halakhic",
+  "status",
+  "debate",
+  "visible",
+  "penalty",
+  "moves",
+  "removing",
+  "fourteenth",
+  "requirement",
+  "retaining",
+  "handling",
+  "involving",
+  "decision",
+  "testimony"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the definitions and halakhic status of si'ur and sidduk dough on Pesahim 48b, analyzing the debate between Rabbi Meir and Rabbi Yehuda over visible cracking, turning pale, and the penalty of karet. The discussion then moves to Pesahim 49a, addressing the rules for removing hametz when the fourteenth of Nisan falls on Shabbat. Rabbi Hanon explores Rabbi Meir's requirement to dispose of hametz before Shabbat, Rashi's explanation regarding retaining Shabbat meals and handling Teruma versus Hullin, and a story involving Rabbi Eliezer ben Sadok in Yabneh.",
+ "subjects": [
+  "Masekhet Pesahim 48b-49a",
+  "Si'ur and sidduk dough",
+  "Signs of hametz fermentation",
+  "Liability to karet for eating si'ur",
+  "Rabbi Meir and Rabbi Yehuda",
+  "Fourteenth of Nisan on Shabbat",
+  "Bi'ur hametz before Shabbat",
+  "Rashi on retaining Shabbat food",
+  "Disposal of Teruma versus Hullin",
+  "Rabbi Eliezer ben Sadok in Yabneh"
+ ],
+ "questions": [
+  "What physical signs distinguish si'ur dough from sidduk dough according to the Gemara?",
+  "Why does Rabbi Meir view surface cracks as an indicator of advanced fermentation?",
+  "How do the opinions in the Mishna and the Baraita align regarding the penalty of karet for eating cracked dough?",
+  "What must be done with hametz when the fourteenth of Nisan falls on Shabbat?",
+  "Why might Teruma present a greater challenge to dispose of before Pesah on Shabbat than Hullin?"
+ ],
+ "quality": "good",
+ "terms": "opinion thats mishnah first eat dont saying youre shabbat cracks siur burn hametz look rid theres time tirumah already hold cut second chachamim exactly pale rabbi theyre though burning called cracking doesnt dough even food karet means need rashi saturday siduk surface usually wants advanced came cant friday give grasshopper hes majority regular sidduk siud tiduma turned turns web white whole 14th according ago allowed amount anonymous answer antennas arguing call didnt difference discussion either end except form fully gemara hakol hayav ill indicative inside interesting learn looks meaning meirs mentioned minutes nabi night page patur pesach punishment puts question rules seems small story stuff throw top wait abimei agavim agree amongst animal antenna anyway author back bake baking ball beginning big bimeir bimiyir brackets braithah category chachamims chametz comes commentaries confusing crack defining duke edge eliezer examine figure gave grasshoppers guy guys hagavim hair hear holds including keep keret khulin kol kosher leave left machloke make may meir morning named opinions perspective practically problem put read reason rishonim seor should sounds stopwatches subjective sure text thank therefore try type view ways whether whose worse wrote years yehudah yudah zewa 15th abanan abbanan actual against always amarava amen appeared approximately argue around assume ate authoritative avoid away bad bakery bar baraita barayta base based becoming bedaitah behudah believes ben beuda beyosef beyudas bidaita bim birayta bmeirs bomb bottom braita braith braitha braq break brought budgeted cadet calls case certain chapter chaya chayev check chet chulimah chulin clearest coin combine community compromise confused connected consider considers construct continuation continuing correct create criteria dad day days debbie decide decided deep define defines definition definitions destruction deveret different dig dirbimeir direction disposing divrei dogs double ear eaters eir eirs ereph extent eyesights ezhu ezhusiur ezo face falls father feed find finding flip flipped flush follow followed found fourth fried friends full fun gamliel garbage goes good haa hachamim hachol halacha hamet harder hell hour husiur igmaraz interior interlocking invite jews kadett karat kare karenech kareted kareth karne keeping kekanech khlo kickarne kim koanim kuhanim laid lamata lashes last late lenient level line literally live long looking lotasseh love machloket mahmir main makes makhlaka man market matzah meal meant meeer memteth might minute mir mishnayot mitziyut monstrous move mundane nachum name negate never new next nisan nobody nothing obligated ocean offset offsetting often oklocha omrim opposite options order others otherwise panav part pasek paused people period petrifying posseq potentially prohibited purpose qadar quick rabbis rabi rav rava raymond rebi rebim recently rely remember removal report representative requiring reversed ribimios rock rocks sabbath sadok safety sahadok saw science scientifically seawood selling several shachal shano shows sifu signs sikur sitting situation siyur sometimes speaker spooked sprinkle stam standing stands started stationary stats stretching strict stricter stronger sudden super taad taama taken takes talking tanakhama tanur tanya taught tell tenur theoretically third tidur times tivre toilet told torah tricks trouble true truma turn uda udai udais ukhlo unholy use vechachamim vedayta vedaytah verere versus via visual vizzer walk wanted weekday weird whats wit wont word world worry written yav yavne year yehuda yesterday yet yich yisadif yisaref yishonim yot yudahs zer zunin",
+ "words": 2920,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

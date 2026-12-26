@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2c4yWzqtTjfhidD8aZCv4s",
+ "title": "Daily Mishna #16: Berachot 3:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ezra's Enactment and Keri'at Shema",
+   "about": "Baal Keri, hirhur, Shema, Ezra HaSofer"
+  },
+  {
+   "at": 48,
+   "title": "Purpose of the Mikveh Enactment",
+   "about": "abstinence, kedusha, Talmid Hakham, de'oraita"
+  },
+  {
+   "at": 93,
+   "title": "Birkat HaMazon and Berakha Rishona",
+   "about": "Birkat HaMazon, de'oraita, derabbanan, food Berakha"
+  },
+  {
+   "at": 142,
+   "title": "The View of Rabbi Yehuda",
+   "about": "Rabbi Yehuda, analytical study, prayer, Amidah"
+  },
+  {
+   "at": 191,
+   "title": "Ruling Nowadays and the Barta Nura",
+   "about": "Barta Nura, nowadays, mikveh"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "without",
+  "treated",
+  "differently",
+  "halakha",
+  "purpose",
+  "ruling"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berachot 3:4 concerning a Baal Keri and the enactment of Ezra HaSofer. It discusses thinking Keri'at Shema and Birkat HaMazon in the mind without saying the words verbally, and why rabbinic Berakhot are treated differently. It also covers the view of Rabbi Yehuda and what the Barta Nura explains regarding halakha nowadays.",
+ "subjects": [
+  "Mishna Berachot 3:4",
+  "Baal Keri",
+  "Keri'at Shema",
+  "Birkat HaMazon",
+  "Takana of Ezra HaSofer",
+  "Hirhur (thinking in the mind)",
+  "De'oraita and Derabbanan",
+  "Rabbi Yehuda",
+  "Barta Nura"
+ ],
+ "questions": [
+  "Why did Ezra HaSofer enact that a Baal Keri may not speak Dibre Torah before going to the mikveh?",
+  "How does a Baal Keri fulfill biblical obligations such as Keri'at Shema and Birkat HaMazon?",
+  "Why does a Baal Keri not think the Berakha Rishona before eating food?",
+  "What was Rabbi Yehuda's opinion regarding the scope of Ezra's enactment?",
+  "What does the Barta Nura state regarding the enactment of Ezra nowadays?"
+ ],
+ "quality": "good",
+ "terms": "shema torah allowed hes berachot doesnt baal berkat ezra keri mazon mishnah whole wife words apply beracha kiryat meharher obligation reason baalkeri barachot beforehand berachah biblical concept eats enactment food fulfill level mind nowadays rabbi recite saying scholar somebody study talking talmid therefore thinking wasnt yehuda able abstinence afterwards allowances allows amidah amount analytical arguing attain barta behir behuda body cant come continues dalar day deep definitely derabanan dip divrei dont ends engage ensure entire etc frequently full gemara general gimel goes hacham hachamim hakham hasofen hasofir higher hirhud hur immediately ineffective instituted intense intimate israel kedushah keliyad kiliach kilyat knows leacharea lefanav lefanea limit limitation limits made masechen megvah melibo mikveh morning necessarily negveh nura opinion oraita order perek person prayer rabbis rather reasons regular rishonah scholars semen sense similar specifically studies tahara takana takanah talmideh terms thank theres times tumaah type types understands velo verbally wont",
+ "words": 581,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:48f1urpf1gPrGslYCpEwbK",
+ "title": "Rabbi Ike Hanon – Pesahim 49a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Remembering hametz on the eve of Pesah",
+   "about": "Korban Pesah, brit mila, Seudat Erusin"
+  },
+  {
+   "at": 192,
+   "title": "Torah rule and rabbinic additions",
+   "about": "bi'ur, bitul, bedika, morning deadline"
+  },
+  {
+   "at": 580,
+   "title": "Emergency rescue situations",
+   "about": "piku'ah nefesh, fire, river, bandits, soldiers"
+  },
+  {
+   "at": 724,
+   "title": "Extending city limits for personal travel",
+   "about": "tehum, koneh shebita, returning home"
+  },
+  {
+   "at": 918,
+   "title": "Leaving Yerushalayim with holy meat",
+   "about": "kodashim kalim, burning meat, Sofim"
+  },
+  {
+   "at": 1084,
+   "title": "Dispute over kezayit and kebesa",
+   "about": "Rabbi Meir, Rabbi Yehuda, Hakhamim"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "sufficient",
+  "rule",
+  "holy",
+  "dispute",
+  "measure",
+  "additions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon reviews a Mishna in Pesahim about someone who travels on the eve of Pesah and remembers he still has hametz at home. He examines when a person returns to dispose of the hametz and when verbal bitul is sufficient, including situations involving a misva, emergency rescue, or personal travel. He also explores the rule for someone who leaves Yerushalayim with holy meat, along with the dispute over the required measure of a kezayit or a kebesa.",
+ "subjects": [
+  "Mishna in Pesahim",
+  "Bitul and bi'ur hametz",
+  "Korban Pesah and brit mila",
+  "Seudat Erusin and Seudat Misva",
+  "Piku'ah nefesh and saving lives",
+  "Tehum for Shabbat and Yom Tov",
+  "Holy meat outside Yerushalayim",
+  "Sofim and Har Sofim",
+  "Measures of kezayit and kebesa",
+  "The Rambam and Rashi"
+ ],
+ "questions": [
+  "What should someone do if he remembers he has hametz at home while traveling to perform a misva on the eve of Pesah?",
+  "In what emergency situations can a person rely on bitul instead of returning home to burn hametz?",
+  "What is the rule if someone leaves Yerushalayim with holy meat and remembers after passing Sofim?",
+  "How do Rabbi Meir, Rabbi Yehuda, and the Hakhamim define the amount of kezayit and kebesa?"
+ ],
+ "quality": "good",
+ "terms": "youre thats back mitzvah hametz allowed case pesach theres dont hes talking cant morning tool throw time party burn different make mishnah people selling three anymore day jerusalem kabetzah rid though bitul city food keep limits shabbat still whats cases didnt dispose either exactly holiday parties question second sudat village walk whole yerushalayim anywhere doraita eat eating even example examples extend far gives home house leave meal means meat point reason remembers saturday shes shoot surat traveling wasnt zeva ability able already amount another apply b2l betul big called came comes consider difference discussion doesnt enough ere explains extra find first forth found great kadeshim level life middle might new next nullifying person place rabbi random rashi real rescue save saving saw saying should slaughter sofim somebody today torah true violating wedding afternoon allow almost amot answer around bandits beit bet bidika board bring brit brought building cabeza chameetz chametz chemists circumstances come coming commentaries considered dangers default deoraita discussions drowning eaten else emergency enemy engagement eretz erev every extent fallen falls fire friend gave general gentiles given hamikdash hang idea interesting kalim leaves less lives look machloket matzo meaning milah mouse need needed never nullify oclock omer opinions options outside part patur post prevents rabbis realizes referring regular rely required river sanctified sensitive shifts significant similar since soldiers son sure taaseh take terms throughout throwing top trying unless verbally view vsudat wait warehouses ways wherever wouldnt youd youll abanan abrimila action agayas agree ahmed air ali aliyah ambaim amort anu anyway applies apropos attack attitude aware away bad baruch basar belabor belibah beto betok beyond biggest bilibo bilibohi birah bishnah bites bitool bitwoh biud biul biur btoole btul btwil buddha burned byosh cause cereal certainly chachamim chatzot chomets choseer chum circumvented clear compelling concern connection corbanot danger deir delay delaying depending detail direction discusses dismiss disposes distance doh edusin edusine elusine elusiv end eni entire ereph erucine erusin eruzin eve everybodys except extends eye eyesight father fell fifth finally footnote forgetting forgot friday fulfilled fulfillment full furthest gemara gets getting god goes good guy hair halakha halakhic hamet hamez hamid hamiv hanahar happens har haram harishut hatzala hatzot hed hey hmm hold holech hood hour however huldah ill illegitimate indeed infamous ingrained inside involved israel kabitzah kaleem kavitsah kazai kazayi kazayit kdu kill kodan kodban kodesh koneh korban koron late later lav law laws learn learns least left litzpot loo lotaseh makes maracha married masses master matter maya maza mazath meats meatze meet meir memteth mentioned menu michael millions minimum miracle misham mishtet missed mitigating mitzah mitzvot mitzvotaseh miyad mostly mount mule nambam nefashot nefesh nikmana nisuin nobody noodles nowadays obviously odd omerim ones optional ordinary ounce ounces owned owning pass passed patrick pay permitted pertinent pesa pezak phobia physically pikuach pino pischa placeholder placement pocket points poskim possession possible possibly posthum practical preservatives presumably pretend product proof psychological purposes put puts quantity quran rambam raseq read reasons refrigeration related removal remove removes require requirement respects rest return scared scenarios scene seem seemingly seems separate setting seudat shelf shemachalukit shevita shevitat shooting shot shouldnt shul sitting situation skopis slaughtering sorry soudat special specific specifically spend spirit stage stages stand started starting status stay stipulates storage store stricted stuck substantial sudden sudoat suini summer super supposed suspended taasa table tchum tear tel telling temps thank theory thousand tihun tooled tosafor tosefta tov tradition transgressing troop trumps try twice tzofim umin understand used vat vchachamim vchameetz velechod versach vesorfa vhim vidika vila vipnei vishhot visit vlishbot vnizekar walls wants werent whatever within wood world worried yachzor yalaregah years yedrusim yehuda yesh yom yushalayim הנוכרים להציון",
+ "words": 3574,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

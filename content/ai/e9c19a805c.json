@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:62UVKFzgJFqBFlFgPu749k",
+ "title": "Hobot HaLebabot Daily #1",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction to Sefer Hobot HaLebabot",
+   "about": "Hobot HaLebabot, Rabbenu Bahya, Rabbi Yehuda ibn Tibbon, duties of the heart"
+  },
+  {
+   "at": 93,
+   "title": "Sha'ar HaYihud and the Foundation of Faith",
+   "about": "Sha'ar HaYihud, oneness of Hashem, cornerstone of religion"
+  },
+  {
+   "at": 197,
+   "title": "Har Sinai and the Proclamation of Shema",
+   "about": "Har Sinai, Aseret HaDibrot, Moshe Rabbenu, Shema Yisrael"
+  },
+  {
+   "at": 294,
+   "title": "Understanding Shema and Believing in the Creator",
+   "about": "Shema, listening versus hearing, acceptance, Hashem as Creator"
+  },
+  {
+   "at": 391,
+   "title": "A Personal God and Singular Unity",
+   "about": "Adonai Eloheinu, Hashgaha Peratit, Modeh Ani, Adonai Ehad"
+  }
+ ],
+ "unsupported": [
+  "introduces",
+  "study",
+  "opening",
+  "line",
+  "requires",
+  "active",
+  "internalization",
+  "outlines",
+  "core",
+  "principles",
+  "establishing",
+  "affirming",
+  "proclamation"
+ ],
+ "claims": [
+  "\"Rabbi Tobias introduces the study of Sefer Hobot HaLebabot, focusing on Sha'ar HaYihud and the foundational belief in the oneness of Hashem.\": The speaker is not identified as Rabbi Tobias anywhere in the transcript."
+ ],
+ "summary": "Rabbi Tobias introduces the study of Sefer Hobot HaLebabot, focusing on Sha'ar HaYihud and the foundational belief in the oneness of Hashem. He analyzes the opening line of Shema Yisrael, explaining how true listening requires active acceptance and internalization of faith. The class outlines the three core principles found in the verse: recognizing Hashem as the Creator, establishing a personal relationship with Him, and affirming His singular unity.",
+ "subjects": [
+  "Sefer Hobot HaLebabot",
+  "Rabbenu Bahya",
+  "Rabbi Yehuda ibn Tibbon",
+  "Shlomo Ibn Gabirol",
+  "Sha'ar HaYihud",
+  "Shema Yisrael",
+  "Aseret HaDibrot",
+  "Har Sinai",
+  "Moshe Rabbenu",
+  "Hashgaha Peratit"
+ ],
+ "questions": [
+  "What is the background and purpose of Sefer Hobot HaLebabot?",
+  "Why is acknowledging the oneness of Hashem considered the cornerstone of Jewish faith?",
+  "What is the deeper meaning of the word Shema beyond simple hearing?",
+  "What three levels of belief in Hashem are contained within the opening verse of the Shema?"
+ ],
+ "quality": "poor",
+ "terms": "god believe listen hashem adonai day world yisrael book baruch exists first hakadosh ibn personal shema words acknowledge embrace hear shaar accept concept creator echad eloheinu every hearing heart jewish life means mitzvot oneness recognize theres took understand writes years acknowledging another anyone begin beginning bible break cannot closer commanded continue delves different discussed discusses doesnt dont duties end faith gods harishon hes ideas initiative known later looking lord name olam pakuda part religion sefer sense singularly speak spend take thought together torah translate truly unique upon wonderful writing written adar age allegiance amar arabic arena aseret attribute author bachya back bavot become begins belev belief believer bet bezat bin bore borei broken chavot chodesh chovot come connected cornerstone correlate course deanil delve diberot didnt difference english enter essential everyone exactly famous fashion felt five forth found foundation gabirol gate gates golden haelohim haktama halevavot hamechaber har hashkacha hatorah havkayim hayichud hebrew hierarchy himself hopefully huashar hundred idea imperative included inspiration inspire interesting internalize internalizing introduction israel last leap level listening lived logically long love make mantra masterpiece meaningful melech might minutes mishari month morning moshe musad new noise number obligated originally others otherwise ourselves overlapped pakudah paragraph parallel passage people philosophy piratit pledge point probably punishment purim rabbeinu rabbi random read reason reciprocation relationship reward role saying scholar sefadim sefid sentence shalem share sharim sharing shilomo shorashah sinai single sorry sounds spain sporadically start statement stone tanecha ten thats thorough three tibbon time tob token told tomorrow towards translated translator true trying unity universe unpack using vatano veers vyisodash wake warned within word woven write yahaduq year yehuda yerav yosef yuchud",
+ "words": 1199,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

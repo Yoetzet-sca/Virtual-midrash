@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4sqOBZZYpFwKKB1ewtdsns",
+ "title": "Rabbi Ike Hanon – Pesahim 48a-48b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Solutions for Impure Dough on Pesah",
+   "about": "impure dough, hafrashat hallah, Rabbi Eliezer, Ben Betera"
+  },
+  {
+   "at": 146,
+   "title": "Maximum Amount of Dough on Pesah",
+   "about": "kama shiur isa, kabin, wheat and barley, Rabbi Yishmael"
+  },
+  {
+   "at": 297,
+   "title": "Debate Over Wheat Versus Barley",
+   "about": "fermentation speed, 18 minutes, machloket bemitziyut"
+  },
+  {
+   "at": 394,
+   "title": "Flour Quality and Kabin",
+   "about": "cheap flour, high quality flour, Rav Papa, ratio difference"
+  },
+  {
+   "at": 786,
+   "title": "Rav and the Kav in Milogna",
+   "about": "Rav, kav in Milogna, five quarters, hallah amount"
+  },
+  {
+   "at": 1023,
+   "title": "Baking a Kafiza and Combining in a Basket",
+   "about": "Rav Yosef, kafiza, basket, seruf keli"
+  }
+ ],
+ "unsupported": [
+  "without",
+  "occurs",
+  "statement",
+  "debate"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Gemara in Pesahim regarding the maximum amount of dough to bake on Pesah without it becoming hametz. He reviews opinions on wheat and barley flour, flour quality, and how fast fermentation occurs. He also discusses Rav's statement about a kav in Milogna and the practice of women baking a kafiza at a time.",
+ "subjects": [
+  "Masekhet Pesahim 48a-48b",
+  "Baking matzot on Pesah",
+  "Impure dough and hafrashat hallah",
+  "Rabbi Eliezer and Ben Betera",
+  "Measures of wheat and barley dough",
+  "Fermentation of high quality flour",
+  "Rav Papa on flour quality differences",
+  "Rav on a kav in Milogna",
+  "Five quarters of a kav for hallah",
+  "Rav Yosef on baking a kafiza"
+ ],
+ "questions": [
+  "How much dough can a person bake on Pesah without worry of it becoming hametz?",
+  "Does wheat flour or barley flour become hametz faster?",
+  "Why did the baraita give different measures of kabin for high quality flour versus cheap flour?",
+  "How does a kav in Milogna compare to a standard kav for hallah?",
+  "Why did women bake only a kafiza of dough at a time on Pesah?"
+ ],
+ "quality": "good",
+ "terms": "thats barley three flour wheat kav dont quarter rabbi hametz quality make saying youre amount bake difference hes theyre time become becomes four youll cheap faster should third allowed batch ben cant dough even good kabin long matzot mishnah pesach quarters theres worry anyway basket dream eat eliezer question thank whats whole able arguing assuming burn cold doesnt eggs follows halah halakha high kohen meat milog people sorry standard yishmael yohanan ago amar better bigger butcher clear drop first five food give halacha issue less making milogna mitzvah mother naa need nobody opinion opinions opposite put rav robert salted sell solution son takes terms though water wouldnt yosef accountant allows already anybody ate baking became becoming bottom bread burning challah challenge changes combine complimenting correct differences differently eddie either eleazar end equal every exactly expensive family far footnote full gave hafashachala hafreshah hamet hayav itll ive kabim kafiza kapiza kemach last least leave loaves log lord machloket man meaning must nebel never new ounces person place potentially practically prep problem process quoted rashi reb rebbe reminded second seems sense separate speaking strict talking thinking thirds thought topic tov unsalted word working worse wrong yom yoshua 48b absolutist account actual advantage ahead aligned allah allowing almost amarav animal animals another arbaa ask assume assumption astringency avinu avoiding back baked barleys baruch based bechitin beg behalah bekamashirurisa belong beno betara beterah bidokaf big bisorin bithira bittara btedah buy cabin cabines call called calves cans care case celiac certain chachamim chakebim chala chalak challenging chamesha chametz cheaper client come common comparison conclusive consumer contradiction correlation couldnt cow cup davdan days decision defending didnt dietetically different discussed discussion disparity dollar done dunk egg eight else english entire especially everythings exact experience experiment factor fast father feel ferment fifths figured finishing flower followed fourths free friday funny garbage gemara giant gmanah gmara gmarah god goes gohan greater grinding grinds habimau hachika hafnashachala hafra halachic hang haomer hapapa happen happens hard harping harvesting hate hav havarashach havent hayavim health hmm hoil however huge humra idea iluhata impure industrial instead interesting interpret isa issues jogged joshua judah kaav kaba kabid kabinim kavi keep kemah khabin knew knowing kosher kov ktanim later leading leniency level leveled lines longer look looking machlokit made marshmallow math matzah maximum meant measure measures memory mentioned mifah milognae minhag minutes mitziyut mmm months moving nahog nakav name neshachalah next night number oat obligated omad ones opposed option others pachim page pause phase pin pischa plugged plus pointed pointing points post practice probably purposely puts quranim rare rarely rasha ratio reality reasons redo regarding regardless regular relying remember removed removes replenish responds revaim rinsed risk rivaim safer saw schemes seeing sensitive seorin serufklih shah shall shes shiud shiur shmaminah six slaughtered slower small solutions solve sometimes sounds specific spelt spoke staying step strictly sure tables talk tamekizim tanya taste tastes terrible testable tfeh thai theory therefore theyll threshold tilta today total towards trap trapped tried triple try trying turning twice understand unless use version versus vesler vidayta vkama vor walk wasnt weakness whatever whether women wont work world worrying yaakov yerusha yeshua yet yeza yitzchak yoshuas yosseth",
+ "words": 2947,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

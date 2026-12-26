@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5w399e1OUtAjY5QPuIVpfs",
+ "title": "Rabbi Ike Hanon – Pesahim 48a - Vaethanan | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Examining Rami Bar Hama on Ho'il",
+   "about": "Rabah, Rav Hasda, Rabbi Eliezer, Rabbi Yeshua, ho'il"
+  },
+  {
+   "at": 192,
+   "title": "Rabbi Yirmiya and Rabbi Zera on the Baraita",
+   "about": "Rabbi Zera's question, Rabbi Yirmiya's defense, missing responses"
+  },
+  {
+   "at": 536,
+   "title": "Decisions of Rebbe and Rabbi Yitzhak",
+   "about": "following Rabbi Eliezer, Ben Betera, cold water, matsa dough"
+  },
+  {
+   "at": 676,
+   "title": "Challah in Hus LaAres",
+   "about": "Rambam, Hakham Baruch Ben Haim, Kohen eating challah"
+  },
+  {
+   "at": 727,
+   "title": "Remembering Har Sinai and Birkot HaTorah",
+   "about": "Perashat Vaethanan, the Tur, Asher Bahar Banu, Keri'at HaTorah"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "argument",
+  "aligns",
+  "evaluated",
+  "comparison",
+  "baraitot",
+  "shares",
+  "thought",
+  "decisions",
+  "laares"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon studies Gemara Pesahim 48a, exploring whether the argument between Rabah and Rav Hasda over ho'il aligns with the mahloket of Rabbi Eliezer and Rabbi Yeshua. He examines how Rabbi Yirmiya and Rabbi Zera evaluated this comparison using baraitot, as well as the later views of Rebbe and Rabbi Yitzhak. He also shares a thought on Perashat Vaethanan regarding the misva to remember Har Sinai and explains the Tur on Birkot HaTorah.",
+ "subjects": [
+  "Pesahim 48a",
+  "Ho'il and baking on Yom Tov",
+  "Mahloket of Rabbi Eliezer and Rabbi Yeshua",
+  "Rabbi Yirmiya and Rabbi Zera",
+  "Ben Betera and dough in cold water",
+  "Separating challah on Pesah",
+  "Hakham Baruch Ben Haim",
+  "Perashat Vaethanan and Har Sinai",
+  "The Tur on Birkot HaTorah",
+  "Silence during Keri'at HaTorah"
+ ],
+ "questions": [
+  "Why did Rabbi Zera question the idea brought in the name of Rami Bar Hama?",
+  "How did Rabbi Yirmiya explain the silence of Rabbi Eliezer in the baraita?",
+  "What opinions did Rebbe and Rabbi Yitzhak adopt regarding dough on Yom Tov?",
+  "According to the Rambam, can a Kohen eat challah outside the Land of Israel?",
+  "What reason does the Tur give for the berakha of Asher Bahar Banu?"
+ ],
+ "quality": "good",
+ "terms": "rabbi dont youre thats saying doesnt hes torah yeshua bake every respond believe cant hametz harsinai hoil rebbe another day even hold kohen mishnah mitzvah recorded always case eat himself line question rabbis responds theres allowed arguing back bar berachot challah come dough eliezer garbage khala loaf mitzvot opinion problem rami reason remember talk tell theyre tov violating yom accept answer asher assume baking become beginning ben braitah cold defend dialogue didnt difference enough fact forget halah hama hand hashem hidush learning machloket make name night nobody number public response separate technically water weve whole yoshua according allah anyway ask bacharbanu baked batch became beracha berachan bidaita big bitra braita byezer came defense depends discussion elias expert far feel fight first follow give good guy halachah har hatorah heard holds holiday itll khidush knew lachem later maamad machlok makes makhloket matzah middle nebel need neither next nyu owning pesach quantity rabbanan rambam rav real regular should silent sinai smack sometimes source spot still story sure tfilin theyll three time voil waiting wondering world worry yezer yisrael yitzchak zerah zira 29th able accepted accusing afrasah against age aik aim alamo aliyot allow already amar amazing amrur anymore applies apply aratz argue around aseret ashkenazim asks away aziz bahal banu baram bdaitah beast beating beliezar beliezer belong belongs beraitah berkat better bharmah bigger birakha birayta birkot biyarmiyyah book bottom braithah bread breakfast breaking bring broke broken brought buckets byoshuas cell chaim chala chalah challenged chastah chutzlarets class collectively commemorate commemoration commended comment commentary common concept concluding conclusion considering couldnt cousin daily deal defended defends deliver derasha descendants different difficult discuss divrei eaten eating echo edith eel elaborate eliyaz eliyazer elsewhere end especially everyone except excited existence explicitly ezer falsi famous fetched fill finally find flip flour foil four front full gabbana gavohah genius given great guess guests haas hachassa hadibroat hadush hafadashah halacha halal halat hamad hamelometor hamitzvah happened happening happens harsinayim hasda havrashah hear heg help hiddush hindush holding hora hot hoyu ill important ingredients interesting joshua kameh kept khutla kibla kiddush knowledge koanim koharim kribi kriyat laniach last laws lay learn learned leave legavoah letting lezer lines living long looking lord love mafri mahloket matter means meditate melacha miah might mistaken moshe must nabi nebiyel needs negative never new nibialesha nice nobodys noheg nowadays obviously omer orally orchim owner pages parasha parashat pasha passed pasuk people persian place posseq possibility prayer present press presumably prohibited prohibition property pulling put quantum questions quick rabah rabbah rabban rabbanam rabhastha rahma ramiya read reading rebe rebeleez reception redeem rejected remembering repetition ribir roberts rule salah scope second settin shakhalah shalosh shalyad shet side six skeptical small solution solve solves somebodys somewhere soon speaking standing strong suggested sukkim sultan suspect sweet tahor take talking tame tamer tamu tamut tanayim tanya taught tells ten text thank threw throw throwing tiah timeless today told totally tower trabanan true tua unless vacharvanu vachavano vashar vida violates virtual vlo vshatikleh weak week whats whos wide within without witnessed worked working worried wrote year years yemiah yirmiyya yourself zedah zera",
+ "words": 2468,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

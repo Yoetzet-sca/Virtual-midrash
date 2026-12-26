@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2321176289",
+ "title": "Bemidbar: \"As We're Commanded\" In All Places",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Encampments and the Mishkan",
+   "about": "Shebatim, encampment, Mishkan parallel, Midrash on the banners"
+  },
+  {
+   "at": 108,
+   "title": "Following Hashem Outside the Bet Knesset",
+   "about": "Bet Knesset, business honesty, Tefillin, Lulav, travel"
+  },
+  {
+   "at": 222,
+   "title": "Books in the Home and Office as Reminders",
+   "about": "Jack Cohen, father's speech, books at home, office desk reminders"
+  },
+  {
+   "at": 272,
+   "title": "Building a Mishkan in Regular Life",
+   "about": "Midrash, workplace, supermarket, home, command of Hashem"
+  }
+ ],
+ "unsupported": [
+  "bene",
+  "shares"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the parallel in Parashat Bemidbar between the encampments of Bene Yisrael and the construction of the Mishkan, both noted for doing as Hashem commanded Moshe. He explains a Midrash teaching that following Hashem's command when traveling, at home, or in business is more challenging than in the Bet Knesset. He also shares stories about how having books at home and in an office reminds a person of their mission.",
+ "subjects": [
+  "Parashat Bemidbar",
+  "Encampment of the Shebatim",
+  "Construction of the Mishkan",
+  "Midrash on the Degalim",
+  "Honesty in Business",
+  "Bet Knesset and Tefillin",
+  "Books as Reminders in the Home and Office"
+ ],
+ "questions": [
+  "Why does the Torah repeat that it was done as Hashem commanded Moshe for both the Mishkan and the encampments?",
+  "What does the Midrash say about the banners of Bene Yisrael?",
+  "Why can it be harder to follow Hashem's command in business or at home than in the Bet Knesset?",
+  "How can having classical books in a home or office help a person remember their mission?"
+ ],
+ "quality": "good",
+ "terms": "thats mishkan moshe torah god encampment midrash siva youre adonai bet bnei books chachamim construction described description encamped even important mission shivatim able away baruch behind believe bmidbar building command commanded decision deeper describe describes dont end every father hashem home homes israel ive kaashe kashe lesson life look make moments parashat pasuk perek pesukim place rabbis reinforcing set significant someone speak studying told travel trying wants whats within words years alav already always amen another appropriate asked aspect banner banners beamen beloved bnai business buy capable careful certainly chair challenging children classes classical cohen commands comport compose concluding conclusion consistently cool counting critical decisions degel describing desk different difficult dishonest earlier easier easy encamp evenings example explained explicit eyes family fashion find following follows forgetting found fulfill fulfillment generally good hadigalim hakadosh hamakom hamishkan harder havivin hear hem hes himself hint honest ideal ideals identity indeed jack jewish kashem katav knesset later learning lechit led lefnei leolam lines lives living looking lose losing lulav made mahane mahaneh marker means mentioned mentions message minyan morning mornings nailah nation needs nesia nesiat never nisiah nonetheless notice office onset opened outside parallel part particular passed people person picking picks places point points praying proper purpose put quote rashi rather reading reason regular remembered remembering remind reminded reminders reminiscent repeated room sameach saying shaaretzion shalom shehare sheik shekatubim shofar should simple single speaking specific specifically speech spoke story streets suggest supermarket tantamount teach tefillin telling theres time times tosvot traveled traveling tribes underlying unquote used vahen walked wording work workplace yerushalayim yisrael yom yourself",
+ "words": 954,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
