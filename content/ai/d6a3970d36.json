@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5Xcrj31iXsLwis0UTuS34r",
+ "title": "Rabbi Ike Hanon – Pesahim 53a-53b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Saying Meat Is for the Holiday",
+   "about": "Rav, Korban Pesach, meat"
+  },
+  {
+   "at": 94,
+   "title": "Rashi and Tosafot on Meat Value",
+   "about": "actual meat, value, Yerushalayim"
+  },
+  {
+   "at": 139,
+   "title": "Rav Papa on Safeguarding Wheat",
+   "about": "meat, wheat, matzah, hametz"
+  },
+  {
+   "at": 187,
+   "title": "Todus in Rome and Gedayim Mikulasin",
+   "about": "Todus, Rome, spit roast, goats"
+  },
+  {
+   "at": 332,
+   "title": "Warning of Excommunication",
+   "about": "herem, nidui, kodashim outside Yerushalayim"
+  },
+  {
+   "at": 427,
+   "title": "Spit-Roasting Versus Explicit Words",
+   "about": "mikulas, spoken words, simulation"
+  },
+  {
+   "at": 521,
+   "title": "Rabbi Shimon and Voluntary Minha",
+   "about": "barley, wheat flour, voluntary offering"
+  },
+  {
+   "at": 662,
+   "title": "Intentions in Offerings",
+   "about": "words, barley, donor intention"
+  }
+ ],
+ "unsupported": [
+  "cause",
+  "warning",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explores the discussion in the Gemara about saying that meat is for the holiday and the concern that people will think one means the Korban Pesach. He explains the machloket between Rashi and Tosafot regarding whether this refers to the meat itself or its value, as well as why wheat does not cause this issue. He then examines the story of Todus in Rome and the opinions of the rabbis and Rabbi Shimon concerning spit-roasted goats and voluntary offerings.",
+ "subjects": [
+  "Saying meat is for the holiday",
+  "Machloket of Rashi and Tosafot on meat value",
+  "Looking at the zroah on the Seder plate",
+  "Safeguarding wheat for matzah",
+  "Todus of Rome",
+  "Gedayim mikulasin and spit-roasting",
+  "Threat of herem outside Yerushalayim",
+  "Rabbi Shimon on voluntary minha from barley"
+ ],
+ "questions": [
+  "Why should a person avoid saying that meat is for the holiday?",
+  "How do Rashi and Tosafot differ on whether the issue is the meat itself or its value?",
+  "Why is wheat treated differently from meat when someone says it is for the holiday?",
+  "What did Todus do in Rome with roasted goats, and why did the rabbis criticize him?",
+  "What is the view of Rabbi Shimon when someone pledges a voluntary minha of barley?"
+ ],
+ "quality": "good",
+ "terms": "pesach bring meat barley problem thats rabbi even voluntary dont good korban offering exactly hes meaning person shimon talking words according didnt doesnt looks mikulas mincha rabbis theres make people rashi spit todus yoseh accidentally holds important look page reason rome saying take wheat amar cant donate eating fact guy koran roasted use amarav animal answer basar call consecrating criticizing cut first flour flower goats hold kadashim last line literally machloket means name outside rav roast sanctified sheep similar sounds taught theyre understand value wanted yerushalayim youre accident account actual afikoman amara author become borderline butcher buying debu eat ebi else end explains gidayim gmanach guts israel king learav legs making man maror matter matzah middle minhah night nothing papa piresh point put question rebbe second seder shankbone side slaughtered story sure tell third torah true wants whats yisrael abishuman abiyah acha achlootz agree agrees allowed almost already always amay ammunition amre answers argues armed asheh ask assumption asur aval bakhut basad bechulas belalep bielsa bioseh biosen bishimon bishimor bishimun biyo body braithar bread brought buy came catch chamed chashuv chiteh chops clean clear close concern controversial cook cooked criticize criticized custom davka debishimone definitely describes difference different either ekhol elah emma entrails everybody exact excommunication exempt exempts exist explicitly fast feeding following forward gave gemara gets gmanah goat government guarding haama hacham half hamavadi hametz happen harem hatosafot havidah idui ill intention interesting ishrami issue itself jew jewish karob kavala kodvan konam korba korvan kurvan lamb lehachil leolam lepesach letter looked love machlok mahmira main marita matthew matzai meant meats medrbishim mefaresh mekulasin messiah might mikula mikulasin mikulassim minchas minhat mintar must nabi named nearest nebuchadnezzar nedava neutral next niha nobodys nowadays nullifies offer onsavadla open opinion option osehold package packaged persons pick pishak plate poter prepared previous problematic purposely putt putting quran rava rbiyas reasoning rebishim rebishimon rebushimon refer result rich round safeguarding sahim sanctifying savar seems sell sen sense sent sentence shachulo shell sheyomar shi shomer shouldnt simulation slaughter soldier somebody sorry still street strict tamil tanakama tanakhama tarakaba tat teaches telling theyll thought threatening todos todusata told tosafor tosaforze tosafot towards tradition treat turning ubasad unless uses using valid velelepsachim vidayta weed whole wonder wont word work works yinah yomaleh yosef yourself yudah zefer zeh zroah",
+ "words": 2288,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:c9umfeqff",
+ "title": "Tefillah: Preparing Properly for Prayer and Kavanah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Yohanan on Preparing for Tefillah",
+   "about": "Rabbi Yohanan, Shema, tefillin, yifneh, yoke of heaven"
+  },
+  {
+   "at": 91,
+   "title": "Clearing the Mind and the Mashal of the Bama",
+   "about": "clearing the mind, kavanah, Mizbeah, bama, korban"
+  },
+  {
+   "at": 184,
+   "title": "Mental Preparation and the Briska Rav",
+   "about": "proper preparation, the Briska Rav, Havdalah"
+  },
+  {
+   "at": 229,
+   "title": "Mashal of the Surgeon",
+   "about": "surgeon, surgery, thinking in advance"
+  },
+  {
+   "at": 323,
+   "title": "Preparing for Minhah During the Day",
+   "about": "Minhah, private audience with Hashem, kavanah"
+  }
+ ],
+ "unsupported": [
+  "receiving",
+  "achieve",
+  "advance",
+  "recognize"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi discusses the teaching of Rabbi Yohanan regarding preparing for tefillah and receiving the yoke of heaven. He explains how clearing the mind before tefillah, like building a bama before bringing a korban, helps a person achieve kavanah. He also explains how thinking about Minhah in advance helps a person recognize that tefillah is a private audience with Hashem.",
+ "subjects": [
+  "Rabbi Yohanan",
+  "Preparation for tefillah",
+  "Kavanah in tefillah",
+  "Building a bama and offering a korban",
+  "The Briska Rav and Havdalah",
+  "Mashal of a surgeon",
+  "Mental preparation for Minhah"
+ ],
+ "questions": [
+  "What does Rabbi Yohanan teach about preparing for tefillah?",
+  "What does the word yifneh mean beyond its simple definition?",
+  "Why does building a bama make a korban more meaningful?",
+  "In what way did the Briska Rav prepare for Havdalah?",
+  "How can thinking about Minhah during the day help with kavanah?"
+ ],
+ "quality": "good",
+ "terms": "hes person rabbi tefillah thats mind bathroom even means mencha pray weeks able goes himself imagine korban properly surgeon surgery take theres bama built coming gemara kavanah oclock though three time beit biyohanan build builds clear complete day decide different difficult doctor done given hamikdash havdalah however knew level literally long look make meaning mentally mizbeach moment morning need needs never obviously preparation prepares preparing regular schedule serves shabbat should speak special steps therefore theyre yifne youre acceptance action adav alav allowed almost anyone army ask asks audience avdallah back basic bifne body bother bring brings briska brought building called came class come comes concentrate concept course didnt difference dont else envision every expect feel forward give gives good great halakha hamasad hands hashem head heart heaven help helps high hours invested keep keeps king kurban lived lives makabel malchut mashael mashal may meant menchah meryem mesbah mezbeach middle mincha minutes mitzvah mizbech monumental motions needed new nowadays office open patients people place point praying prays pre preparations prepare prepared prevent private pull put rav read reflection remove required set shalom shamiyim shema shows simply someone sometimes study successful sultana surgeries talented talking tefillin tell tells thank thoughts times took tool transplants tremendous try tuesday type understood universe use used utoli wants washed welcome wonderful word work yemrez yifneh yoke yourself",
+ "words": 1029,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

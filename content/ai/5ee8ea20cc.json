@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7eY2AosqqBkCS87LcVPtF8",
+ "title": "Daily Mishna #40: Berachot 7:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Obligation of Zimun for Three to Five People",
+   "about": "three people bread meal obligation not allowed to separate"
+  },
+  {
+   "at": 47,
+   "title": "Splitting Groups from Six to Ten People",
+   "about": "six people splitting into groups ad asara"
+  },
+  {
+   "at": 102,
+   "title": "Ten People and Haskarat Shem Hashem",
+   "about": "ten people minyan Haskarat Shem Hashem splitting"
+  }
+ ],
+ "unsupported": [
+  "share",
+  "diners",
+  "presence",
+  "affects"
+ ],
+ "claims": [],
+ "summary": "This class explores the laws of Zimun from the Mishna when individuals share a bread meal. It discusses when diners are not allowed to separate or split into smaller groups. It also explains how the presence of ten or more people affects splitting with Haskarat Shem Hashem.",
+ "subjects": [
+  "Mishna Berakhot",
+  "Laws of Zimun",
+  "Bread meal",
+  "Individual obligation of Zimun",
+  "Splitting into groups",
+  "Haskarat Shem Hashem",
+  "Minyan of ten men"
+ ],
+ "questions": [
+  "Are three people who ate a bread meal together allowed to separate for blessings?",
+  "When are six people eating together allowed to split into two groups for Zimun?",
+  "Why are ten people eating together not allowed to split into two smaller groups?",
+  "How many people must be present before a group of ten is allowed to split?"
+ ],
+ "quality": "good",
+ "terms": "people allowed together split zimun different group ten youre even three five groups individual lose mishnah asara ate eating god hashem leave meal name separate shem still therefore theyre zimuns add apart asaraina bakat bekat bitkat bread continue continuously dont exists falls four gods good hamaazon hamazon haskarat hindu hovah ill joined laws leaves may mazor men mention minyan nechelakin nehalakim nine obligation obligations part person previous prohibited rests room shall shisha sides situation six smaller splitting technically terms theres though unit whole without",
+ "words": 432,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,96 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2373754673",
+ "title": "Yevamot Daf 8",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 3,
+   "title": "Kivan De'ishtarey and Ulla's Case",
+   "about": "azara, mesora, korban pesah, karet"
+  },
+  {
+   "at": 304,
+   "title": "Order of Marriage: Eshet Ah and Ahot Isha",
+   "about": "eshet ah, ahot isha, order of marriage"
+  },
+  {
+   "at": 763,
+   "title": "The Need for the Word Aleha",
+   "about": "aleha, hekesh, yibum, arayot"
+  },
+  {
+   "at": 1333,
+   "title": "Rabba on Erva and Sara Regarding Karet",
+   "about": "rabba, aseh doheh, karet, sara, erva"
+  },
+  {
+   "at": 1921,
+   "title": "Sara Shelo Bimkom Misva",
+   "about": "sara, misva, yibum, bimkom misva"
+  },
+  {
+   "at": 2520,
+   "title": "Textual Analysis of Litsror and Legalot Ervatah",
+   "about": "litsror, legalot ervatah, behayeha, pesukim"
+  },
+  {
+   "at": 2711,
+   "title": "Concluding the Sugya of Aleha",
+   "about": "aleha conclusion, sugya, mutar, asur"
+  }
+ ],
+ "unsupported": [
+  "gemara",
+  "principle",
+  "deishtarey",
+  "alongside",
+  "ulla",
+  "entering",
+  "necessity",
+  "explicit",
+  "positive",
+  "prohibition",
+  "carrying",
+  "outside",
+  "context",
+  "order",
+  "marriage",
+  "ahot",
+  "shelo",
+  "bimkom",
+  "textual",
+  "analysis",
+  "litsror",
+  "legalot",
+  "ervatah",
+  "sugya"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the Gemara on Yebamot daf 8, analyzing whether the principle of kivan de'ishtarey applies to a brother's wife who is also a wife's sister, alongside Ulla's case of entering the Azara for Korban Pesah. He discusses the necessity of the word aleha and whether an explicit pasuk is needed for an erva or for her co-wife (sara). The discussion analyzes whether a positive misva can override a prohibition carrying karet and addresses the status of a sara outside the context of yibum.",
+ "subjects": [
+  "Masekhet Yebamot daf 8",
+  "Kivan de'ishtarey ishtarey",
+  "Ulla and entering the Azara",
+  "Eshet ah and ahot isha",
+  "Aseh eino doheh lo ta'aseh sheyesh bo karet",
+  "Derivation of aleha",
+  "Sarat erva",
+  "Rabba on erva and sara",
+  "Korban Pesah and the mesora"
+ ],
+ "questions": [
+  "Why does Ulla permit a mesora awaiting atonement to place his thumbs into the Azara?",
+  "How does the order of marriages affect whether the prohibition of a wife's sister is lifted alongside the prohibition of a brother's wife?",
+  "Why is the word aleha needed if an aseh does not override a prohibition carrying karet?",
+  "How does the Gemara determine the status of a co-wife (sara) when there is no obligation of yibum?"
+ ],
+ "quality": "good",
+ "terms": "wife dont sister thats pasuk shes brothers need make married wifes therefore tell torah asur brother dimatorzok even marry matir mutar allowed girl yibum became first tsara youre ach aleha alehah another answer boom doesnt scenario come erva good guy isur law should aleh already arayot aye case daughter eshet goes herself irva might mitzvah alayah ava baamen back cant died fact kurban learned mutah number possible problem raoi read reason remember stick theres theyre time ula whats according achot alea aleah allow aseh away azara comparison elohim exactly happened happens hasel hes made means nami pasukah shalom side since still tamer telling together told tzara whatever whos adonai aleja amar araya area asad ase ask barakhan baruch becomes besach besides bring challenge choose compare compared day dead definition derived deriving difference divorced either ela elba elva end ervaah finally fine girls great hafaham hekish humra ibum ill ishtere itself karet komitzvah language laulam learn line lotase marries mitzorah morning muta name never nevertheless normally obligation pasu prove question relative son starts suray svarah take though trei wait wanted white wrote abbas accept acharkach achrot across agree ahim ahotah allah alleyah altogether always amit answers anybody anyone anyway apparently applied around asked assorted asurat automatically avapir barat baratah basket batehsach bechayah ben betta biohanan bionaki bkowai bunched call called carefully chachamim chalitah chapter chayav child chot church chuta comes compar comparable comparing concept connected court courtyard current deflecting depending depends derives didnt dies different disagreed disappear doc docheh door doorway duhelot duties dvar easier ebot echot eight ema emel eshedach esherach eva extra faal far fast fastening feel finish finishes form gav geisha give given gizr granted guess gzair hacha hachaal haeleh haislam hamur hands harabay harvest hashanah hasur hear heavy hikish hisur hisurim homed homet however ially ibait ibun ilva inferring intro irba irvaa irvah isha ishaala ishaq ishtah ishter ishto istarich isud isudim isurach isurim itzidich kalba karek karev katav kauai kawai ketty kibbut kibun kicked kippurin kiryu kiss korban kowai kra krav kula kurbanot lakikha lemesar libyona look lord lose love luck makhluk marat matter matthew maya meet mezvah middag mikdash miksat mikveh mind mine mishivin miss moment move multiple muman mutatami mutati nabi nechusar next nifu night nikolatot nirva nishrakish oivotaele ones option otherwise override overrunning pages pasub pasukh pasukim patur penalized people person pesach pick placed platform plural point push put questions rabbah rafa rahmana random rather reasons relation remains remove rigid ruhanan sara saraa sarot saw saying second self sense sharia shariah shavah sheni sherah sight simple situation soar sorry sounds specifically status story sub sudats sudden sudyat sunset suor supposed sur surah suya sword system taaseh takes talk talks tara taseh taught tells tenach terebanan thought throw thumb thumbs times tishtroh tomorrows took top tough treating tries true try tumultuous tzanaf tzarotehend ulas ullah understand upon ura use used using valka vatisha vehacha vtzara waiting wants wed went weve wheres whoever wipers without wives woman women word words work wow write written yavimavilakichah yet yevum yibu yidpum yiva youll yourself zara zekuka zera",
+ "words": 6438,
+ "language": "ru",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

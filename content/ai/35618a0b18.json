@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1WfIKpVYYqESCoHqH3l06U",
+ "title": "Hobot HaLebabot Episode 17",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Finding Benefit in All Creation",
+   "about": "Hobot HaLebabot and the purpose within nighttime and darkness"
+  },
+  {
+   "at": 48,
+   "title": "Benefit in Difficult Events and Unanswered Prayers",
+   "about": "unseen good in life events and unanswered tefillah"
+  },
+  {
+   "at": 145,
+   "title": "The Bitter Water at Marah",
+   "about": "Moshe Rabbenu sweetening water and the symbolism of the tree"
+  },
+  {
+   "at": 253,
+   "title": "Trusting Borei Olam Through Challenges",
+   "about": "reflecting on difficult times in hindsight as gifts"
+  }
+ ],
+ "unsupported": [
+  "events",
+  "prayers",
+  "contain",
+  "good",
+  "citing",
+  "inviting",
+  "personal",
+  "reflection",
+  "proved"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a teaching from Hobot HaLebabot about recognizing the benefit in all of God's creations and experiences. He explains how difficult events or unanswered prayers can contain hidden good, citing a derasha about Moshe Rabbenu sweetening the bitter water at Marah with a tree branch. He concludes by inviting personal reflection on challenging times that in hindsight proved to be gifts from Borei Olam.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Rabbenu Bahya",
+  "Borei Olam",
+  "Moshe Rabbenu",
+  "Marah",
+  "Yam Suf",
+  "Tefillah"
+ ],
+ "questions": [
+  "How does Hobot HaLebabot explain the benefit found in difficult life experiences?",
+  "Why might Borei Olam leave a tefillah unanswered?",
+  "What lesson did Borei Olam teach the Jewish people by having Moshe Rabbenu sweeten the water at Marah with a branch?",
+  "How can a person view challenging situations in hindsight?"
+ ],
+ "quality": "good",
+ "terms": "day fact life benefit water end give olam difficult sweet understand bitter borei branch challenging difficulty dont ever fruit happen happening obstacles shade sometimes time tree yesterday apparent beneficial benefits best bitterness challenge chavot darkness find god gods halevavot happened hope idea jewish make making marah might people planted purpose readily sharon theres times today trust world writes yourself 22nd able adarbet ahead amsuf asking back bat batya bear beautiful begins beracha bode bore call cant certain challenges class come comes concept connection courage create creation creations crossing currently days derasha difficulties direction directions discussing drink drinkable drunk eat else eventually everyone example experience famous filled gave gift given goes great greatest half haperatit hard hashka havent hes hidden hindsight indeed interesting ketan landed leading leave left lies looked meaning memory message mitzvot moment months moshe muster namely need negative never nighttime nothing occurring opportunity opposite order pan particular pick picks point positive potentially pray push pushing rabbeinu realize recognize result rina seen ship side somewhere sponsored steering strength successes suffering supposed sure symbolism take talk talked talking tefillah telling tells thank thanked thought three throw throwing tiskele todays top tremendous unanswered upset used weve whatever whenever without wonderful wrong youre",
+ "words": 918,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

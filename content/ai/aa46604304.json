@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1EiWDSsT3He0aoJQ0Rxf2l",
+ "title": "Hobot HaLebabot Episode 18",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Divine Wisdom in Life's Experiences",
+   "about": "Hobot HaLebabot, divine wisdom, challenges and blessings"
+  },
+  {
+   "at": 59,
+   "title": "The Miracle of Jewish Survival",
+   "about": "Jewish standing in the world, distinctiveness, persecution, miracles"
+  },
+  {
+   "at": 123,
+   "title": "Small Numbers and Global Impact",
+   "about": "world population statistics, Nobel Prizes, thriving through adversity"
+  },
+  {
+   "at": 170,
+   "title": "Mark Twain and the Secret of Immortality",
+   "about": "Mark Twain quote, Bore Olam, Hashgaha Peratit"
+  },
+  {
+   "at": 235,
+   "title": "Pride in Being a Yehudi",
+   "about": "Am Yisrael Hai, ambassadors of HaKadosh Baruch Hu"
+  }
+ ],
+ "unsupported": [
+  "recognizing",
+  "throughout",
+  "history",
+  "severe",
+  "small",
+  "open",
+  "reflecting",
+  "underscores",
+  "hashem",
+  "hashgaha",
+  "true",
+  "endurance",
+  "divine",
+  "global"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores the teaching of the Hobot HaLebabot regarding recognizing the wisdom of Bore Olam embedded in the world. He explains how the survival and thriving of the Jewish people throughout history, despite severe persecution and small numbers, stands as an open miracle. Reflecting on a famous quote by Mark Twain, he underscores that Hashem's Hashgaha Peratit is the true source of Jewish endurance.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Hashem's wisdom in the world",
+  "Survival of the Jewish people",
+  "Persecution and modern miracles",
+  "Jewish population and global impact",
+  "Mark Twain on Jewish immortality",
+  "Bore Olam",
+  "Hashgaha Peratit",
+  "Pride in being a Yehudi"
+ ],
+ "questions": [
+  "How does the Hobot HaLebabot suggest one can see modern miracles today?",
+  "Why is the ongoing survival of the Jewish people considered a miracle?",
+  "What did Mark Twain observe regarding the immortality of the Jewish nation?",
+  "What is the true secret behind the endurance of the Jewish people?",
+  "How does Hashgaha Peratit explain Jewish survival throughout history?"
+ ],
+ "quality": "good",
+ "terms": "people jewish miracle time world day fact wisdom despite different embedded still todays challenges direction faced feel gods hope immortality impact jew making often person planet secret sharon sheer talking today twain wants writes 23rd accomplishments adar age ahead always ambassador amongst answer anywhere awarded away babylonian baruch bat batya beat beforehand bet biggest billion blessings bore chavot chay class continue continues decadence difference difficulties egyptian end every everyone exhibiting existence experiences famous fantastic fashion filled flip followed forces given god goodness great greek hakadosh halevavots hashkacha imagined imperative important infirmities itself ketan kindness life lives look make makes mark memory million miracles mitzvot months mortal near nobel number obstacles olam oppression particularly parts pass passed peace perhaps persecuted persecution persian piratit point points prizes proud proudly quote remains remember representative rest rina roman rose saw ship should side significant single sometimes sound splendor spoke sponsored standing steering successes suffering survival talked thank thought thriving tiskeel tremendous turn vein watches weakening wear wiped yehudi yesterday yisrael",
+ "words": 606,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

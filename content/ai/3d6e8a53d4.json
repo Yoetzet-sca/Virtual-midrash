@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2327570582",
+ "title": "Setting a \"Makom Kavua\" for Tefilah (2)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Makom Kavua and Humility in Gemara Berachot",
+   "about": "Gemara Berachot on Avraham Avinu and setting a place"
+  },
+  {
+   "at": 53,
+   "title": "Tziyun LeNefesh Haya on Humility in Prayer",
+   "about": "Needing kedushat makom to provide inspiration"
+  },
+  {
+   "at": 163,
+   "title": "Rabbi Frank on Synagogue Attendance",
+   "about": "Humility required to remain in one synagogue"
+  },
+  {
+   "at": 221,
+   "title": "Rivash and Simplicity in Tefillah",
+   "about": "Rabbenu Shimshon MiKinon and straightforward prayer"
+  },
+  {
+   "at": 292,
+   "title": "Sho'el U'Meshiv on Boundaries in Prayer",
+   "about": "Humility and approaching HaKadosh Baruch Hu with anava"
+  }
+ ],
+ "unsupported": [
+  "connection",
+  "quality",
+  "haya",
+  "reflects",
+  "upon",
+  "perspective"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the connection between establishing a permanent place for prayer and the quality of humility. He presents explanations from the Tziyun LeNefesh Haya and the Sho'el U'Meshiv on why setting a set place reflects anava rather than haughtiness. He also touches upon the perspective of the Rivash regarding simplicity in tefillah.",
+ "subjects": [
+  "Masekhet Berachot",
+  "Makom kavua for tefillah",
+  "Avraham Avinu",
+  "Anava and tefillah",
+  "Tziyun LeNefesh Haya",
+  "Rabbi Pesach Frank",
+  "She'elot UTeshubot Sho'el U'Meshiv",
+  "She'elot UTeshubot Rivash",
+  "Rabbenu Shimshon MiKinon"
+ ],
+ "questions": [
+  "Why does the Gemara associate setting a permanent place for prayer with humility?",
+  "What does the Tziyun LeNefesh Haya explain about needing a set place to inspire a person?",
+  "How does the Sho'el U'Meshiv interpret the concept of a makom kavua?",
+  "What advice does the Rivash cite from Rabbenu Shimshon MiKinon regarding prayer?"
+ ],
+ "quality": "good",
+ "terms": "place prayer set makom certain dont need permanent person words anava heights abraham baruch god hakadosh humility instead synagogue another aside assume established gemara inspire kiviut means rabbi realize saying slach understanding youre yourself although finding focus highest moment piety pray problem rabbis sheelotu should statement tefillah anav berachot chalagimal come commentary connectedness demands else enhance fact find following forth front haughty imagine individual interpretation jump kavanot kavua level medieval might mikinon mind modesty myself names nun others people pious prayed reach realizing result rivash sheelot show siman simple speak standing straightforward students suggests thats today tried tshubot understand yesterday aaron able accepting aleph along already amara amava amazing amot anee anyone anywhere appears approach appropriate appropriately aspiring assist assumption attendance baisroh batei beyond bihelbo books boundaries bracha cant case caught chaya cites coming conclude context dalifne davdav death detail dialogue didnt discussed eanav earlier easy ehasid elohei endeavor endeavoring enter eshiv establishes establishing every exert explanation extend extending extent external famous fashion filled finds former frank french full gemaraam glossed goes good great groove haka hakobea halakha hamaziel haughtiness heart heres hes hezkel highlights hopeful hows humble ill impact inappropriate inherent inspiration inspiring intensity interpretations issue itself ivash ive jewish kabbalists kabuam kavana kiddushat knesiot kol landa last letvilato levels limits lines litaa lnefesh lowest madino mahadurat make making mansur masaych masech matter mavinu meaning mechavin meshiv miataumet mitalmidav modest morning mutbet mystics name nandah needs next normal occasion oli order otet paid passion pesach pesukim physical places point possible posture proverbial question quotes rabbeinu rapport rash rather reaching realizes referred relationship reminder requests return rosh saw sejjah sets setting several shamosh sharpens shel shimshon shoeilu shuelum simplicity siun smile sometimes sorts spanish speaking specifically stands statements still stood suggestion summing talk talked temara terms tet theyll theyre thinking tishbot together tomorrow top true try tshushubot tushbot tzi understandings understands understood unless valid vava voice vuna wards whos wipe wont wrapping write wrongful yerushalayim youll zichron",
+ "words": 1302,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

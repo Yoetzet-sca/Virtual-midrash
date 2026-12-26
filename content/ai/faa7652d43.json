@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ck24qf2ws",
+ "title": "Tefillah: Focusing on the Amidah Despite Distractions",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Praying Minha in the Paris Airport",
+   "about": "layover Paris airport Minha Amidah"
+  },
+  {
+   "at": 48,
+   "title": "Flight Intercom Message During Amidah",
+   "about": "intercom message boarding thoughts luggage"
+  },
+  {
+   "at": 96,
+   "title": "Choosing Not to Stop for Calculations",
+   "about": "hashbonot normal way missed flight tefillah"
+  },
+  {
+   "at": 142,
+   "title": "Talking to Hashem Who Controls Everything",
+   "about": "creator Hashem controls world finish tefillah"
+  }
+ ],
+ "unsupported": [
+  "tells",
+  "heard",
+  "went",
+  "rather",
+  "understands",
+  "choosing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi tells a story about a rabbi who was in the middle of the Amidah for Minha at an airport when he heard a message that his flight was boarding. He discusses the thoughts that went through the person's head and the choice to continue praying in his normal way rather than praying quicker. Rabbi Mizrachi explains that when a person feels he is talking to Hashem, he understands the need to take time and finish tefillah properly.",
+ "subjects": [
+  "Amidah",
+  "Minha",
+  "Tefillah",
+  "Paris airport",
+  "Hashbonot in tefillah",
+  "Talking to Hashem"
+ ],
+ "questions": [
+  "Why did a rabbi choose to miss his flight in Paris while praying Minha?",
+  "What should a person think about when distracted during the Amidah?",
+  "How does understanding that Hashem controls the world affect how someone finishes tefillah?"
+ ],
+ "quality": "good",
+ "terms": "flight rabbi amidah dont pray tefillah course middle moment should appreciate hashem luggage make quicker story talking able america anyone began care class happens head israel lose mincha paris people person properly stopped supposed take thoughts time understood whats youre airport answer automatic beauty begin big boarding calculations choice continue continued control controls corner country creator day deal different donated earlier either eri expected explained feel felt finish foreign found gate good habshem hashbonot hear hes hows hundreds imagine intercom layover leaving message mind mishim miss missed misses money morning needs normal normally number pankah persons please point praise praying probably quickly quiet realize rezebher sad shabbat shalom shealim situation sometimes stop stopover stuck system tern thank thought ticket times todays traveling welcome whatever whole whos wonderful world wouldnt writes",
+ "words": 549,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

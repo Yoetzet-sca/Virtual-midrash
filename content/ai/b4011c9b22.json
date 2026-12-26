@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0Qxnlbf6Dam5JTMIXoFmH6",
+ "title": "Daily Mishna #38: Berachot 7:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Who can join the count of three for Zimun",
+   "about": "women, slaves, children, minimum three people for Zimun"
+  },
+  {
+   "at": 55,
+   "title": "Reasons regarding an ebed Kenaani and a katan",
+   "about": "ebed Kenaani, katan recognizing Hashem, Bartenura"
+  },
+  {
+   "at": 101,
+   "title": "Kazayit versus Kabesah to join Zimun",
+   "about": "how much bread one eats, Kazayit, Kabesah, Rabbi Yehuda"
+  },
+  {
+   "at": 147,
+   "title": "Women answering or doing Zimun together",
+   "about": "women answering three men, three women doing Zimun"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "masekhet",
+  "must",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "This class studies Masekhet Berachot, Perek 7, Mishna 2, focusing on who can be counted in a group of three people for Zimun. It examines why women, an ebed Kenaani, and a katan are not joined with two men, as well as when a child who recognizes Hashem may join. The lesson also addresses how much bread one must eat to join the group, discussing a Kazayit versus a Kabesah according to Rabbi Yehuda.",
+ "subjects": [
+  "Mishna Berachot 7:2",
+  "Zimun with three people",
+  "Women and Zimun",
+  "Ebed Kenaani",
+  "Katan joining for Zimun",
+  "Bartenura",
+  "Kazayit of bread",
+  "Kabesah according to Rabbi Yehuda"
+ ],
+ "questions": [
+  "Can a woman join two men to have three people for Zimun?",
+  "Why is an ebed Kenaani not counted in the group for Zimun?",
+  "Under what circumstances may a child be counted in a group of three for Zimun?",
+  "How much bread must someone eat to be included in Zimun?",
+  "Can three women choose to do Zimun together?"
+ ],
+ "quality": "good",
+ "terms": "zimun group people order theyre three woman cant katan men together allowed comes god included kazayit meshna obligated part therefore blessing child count different eat eating ebed halakha holds include kabetzah kama kenani minimum obligate person slave someone tanakh women worth yourself acting add added additionally alayhim answer appropriately bar basic batinura berachot bet bless bread brings children collective concept continue counted course create doesnt dont earlier grouped hashem hes immature immoral join joining kata kavah kazayan kazayi knows last listed maaseh machloket mahlokin masaket mazon meal mentioned mevarekh mishnah mistareff mizaminin moon nashim need note olive perek points rabbi reason recognize rikhat saying scenarios seberkatamazon size slaves small specifically talking tamazon tanakhama terms terura theyd tiraani types understand uqtanim use usually vavadim word yehuda yehudah young zaminin zion",
+ "words": 521,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

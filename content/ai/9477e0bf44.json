@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2328848597",
+ "title": "Saying \"Sidkatekha\" During Minha on Shabbat",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reasons in the Tur for Saying Sidkatekha",
+   "about": "Tur Sidduk Hadin Geonim Moshe Rabbenu Gehenam"
+  },
+  {
+   "at": 147,
+   "title": "Question of a Hatan in Knis",
+   "about": "hatan tahanun Sidkatekha on Shabbat"
+  },
+  {
+   "at": 207,
+   "title": "Did Moshe Rabbenu Pass Away on Shabbat?",
+   "about": "Rabbenu Tam Zohar Rabbenu Moshe 13 Sifre Torah"
+  },
+  {
+   "at": 437,
+   "title": "Connections to the Three Abot",
+   "about": "Halakha Berura Rabbi Yehuda ben Yakar Abraham Yishak Yaakob"
+  },
+  {
+   "at": 486,
+   "title": "Three Pur'anuyot and Conclusion",
+   "about": "Masechet Shabbat three seudot Gehenam Ashkenazim Sephardim"
+  }
+ ],
+ "unsupported": [
+  "linked",
+  "abot",
+  "connections"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines why three pesukim of Sidkatekha are said during Minha on Shabbat, presenting explanations from the Tur, Geonim, and Rishonim. He discusses the tradition of Moshe Rabbenu passing away at that time, as well as the return of the wicked to Gehenam. He also mentions other explanations linked to the abot and the question of whether Sidkatekha is said when a hatan is present in knis.",
+ "subjects": [
+  "Sidkatekha at Minha on Shabbat",
+  "Tur",
+  "Sidduk Hadin",
+  "Passing of Moshe Rabbenu",
+  "Gehenam",
+  "Zohar",
+  "Rabbenu Tam",
+  "Halakha Berura",
+  "Rabbi Yehuda ben Yakar",
+  "Hatan in knis on Shabbat"
+ ],
+ "questions": [
+  "Why do we say Sidkatekha during Minha on Shabbat?",
+  "Did Moshe Rabbenu pass away on Shabbat?",
+  "What connection is there between Sidkatekha and the three abot?",
+  "Is Sidkatekha said on Shabbat afternoon when a hatan is in knis?"
+ ],
+ "quality": "good",
+ "terms": "shabbat time moshe three rabbeinu day gemara passed pesukim thats away mentions passing saying theres torah baruch david means according alternatively dont gehenam judgment mentioned sidkatecha zohar back moment today tzedakah yosef adin behema conversation even geonim hakadosh harim hatan kadin mashiach midrashim pasuk period proper recorded referring shel sidhu sidkatik siduk speak specifically take talk tradition ways wrote yod abu adam adonai among approaches asked ben bet book born break chesed chet days dharam difficulty easy else emeet every evidence example forefathers halacha hazan kaddish kadosh least leave leaves likewise lomar masechet maseich mention mincha name nice ones order parashat pass per person places question rabbis reason reference regards resh return returning righteousness rishonim rosh sadi sedaqah sedeq sifrei siman sounds suggests tahanun talmud tam tefillah terrible thinking try tur tzedek tzidkatecha weeks whats wouldnt writes written years abraham acceptance adamu afkof afterlife alam alluded alludes allusions amen amidah another anybody anyone appears askerazim asking avinu avot background basis beamen bechananam bechol behemah berura brief briefly brings calamitous called certainly chacham chak chedek cites class coming commentary confusion correspond creative custom dach daflamid deceased deen describes details devarim didnt die dina discovered diyo doesnt echadem either entering envision eshaim ever experience explanations explicit fact family feat filling finish following forget franco fulfilled fundamentally furnacy furnishing gehenem gehenna gevura goes good groom hadin hagim hailu hakahar ham hamekomot hamelech hasadiq hashad hashkava hataam hatefilot hatzedek hazara hazarat heat heblo hes hundred indeed instead interestingly interpretations introduce isur katav knessa knis known kol lakasham larger lastly latayam later leading leolam likens look lrabbi made mantle marom meave meha member menachot mencha midrash miggila minchatim minha mishle mordechi morning mountain mourning movement mysterious notably number open orzah otah others page pair pangs pasukim pasukin perek perush pesachim pesigta pisukim place plus potentially practices precede pretty primary proved puranuyot purgatory quoting rabbi rabbinic rav read reasoning recently reception records reel refer referred reis relative repetition reshaim respite resting riber righteous ruah sam sameche sanaitrin sar saved saw scant sefer serious seuda seudot several shalom sharing sheloshah sheteknu shilishit shivati sidduk sidu sidur similar simple since sitka sitkatecha situation someone sometimes sorts source step suggestion superhuman swearing talking talks tehillim terms teruma tet text textual theme theyre third though tichadan tidkabal times told toratik tosfot toshi traditional tua turn turned type tzedekat tzfaradim understand veiled veritable vhabarachot war wed weekly whatever wicked write writing yaakob yaakov yakar yaqares yehishem yehoshua yehuda yesterday yimad yitro yitzchak youre zugeh",
+ "words": 1733,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

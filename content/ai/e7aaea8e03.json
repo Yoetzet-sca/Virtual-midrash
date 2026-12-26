@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1eMVrOzHA04xWpIs3lQlXt",
+ "title": "Daily Mishna #39: Berachot 7:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Zimun with Three Men",
+   "about": "Nevarekh, Barekhu, including oneself"
+  },
+  {
+   "at": 47,
+   "title": "Zimun with Ten Men",
+   "about": "Nevarekh Elohenu, minyan, ten people"
+  },
+  {
+   "at": 150,
+   "title": "Zimun for Hundreds and Thousands",
+   "about": "Rabbi Yosei HaGelili, multipliers of ten, wording changes"
+  },
+  {
+   "at": 306,
+   "title": "Rabbi Akiva's View and Bet HaKeneset",
+   "about": "Bemakhelot, Barekhu in synagogue, Halakha"
+  }
+ ],
+ "unsupported": [
+  "debate",
+  "upon",
+  "follows"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 7:3 regarding what a person says during Zimun with three or ten men. It presents the debate between Rabbi Akiva and Rabbi Yosei HaGelili about whether the wording changes for one hundred, one thousand, or ten thousand people. The discussion also touches upon Barekhu in Bet HaKeneset and notes that the Halakha follows Rabbi Akiva.",
+ "subjects": [
+  "Mishna Berakhot 7:3",
+  "Zimun",
+  "Rabbi Akiva",
+  "Rabbi Yosei HaGelili",
+  "Minyan",
+  "Nevarekh Elohenu",
+  "Barekhu",
+  "Bet HaKeneset"
+ ],
+ "questions": [
+  "What does a person say when making a Zimun with three people?",
+  "How does the Zimun change when ten men are present?",
+  "Does the wording of Zimun change when one hundred or one thousand people gather?",
+  "Why does Rabbi Akiva compare Zimun to Barekhu in Bet HaKeneset?"
+ ],
+ "quality": "good",
+ "terms": "people bless rabbi god hashem zimun doesnt part hes name nevarech ten thousand akiva barechu baruch formulation himself mishnah opinion theres times word change crucial different gatherings include israel three adds besides end group hagelili hit hundred line lord multiplier number ribi additional adonai akivas applies asara barehu blessed changes commentaries dont ehad even first food fulfills hamivorach huet ibiakiva ishmael lelohenu matter means minyan obligation omen originally pasuk person second should start technically types vahu yosea youre according across adam add allowed amar answer answering answers ate baasaraomer back baqiva baruchot beelef beit bekahal belef bemak berachot beriboh biosah bkata blessing bmakhelot board boseah bshlo certain comments dealing difference differs disagree disagrees dwells eaten element eleven eloheinu elot eluhei eluhenu every faithful fashion formula functioning gathering gelili gemara general generally gileli gilili gimel goes hakneset halakha happens hidmah hosts imply including jews kaddish kah kiinyanchu kilya kiruvim laadonai ladonai leeluhinu limit lir look maharav makhloka mark masechet mashnah maximum mazon men mentioned mevarech mishna must needs next nothing omed omer ones oni opinions opposed osegi oseh perek phrase piece position prayer probably reads respond rests revealed riboh rokit saying shah shema shul similar since sits somebody source starting still synagogue talk terms thats though till time together understanding vashibiktushah whether whole whose without works yasser yibyakibah yishmael yisrael yosei youve zion",
+ "words": 1149,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
