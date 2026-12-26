@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1RxA7X37CcoGV9LzfzhrHY",
+ "title": "Rabbi Ike Hanon – Pesahim 51a-51b, Ki Tavo | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Customs of Fat in Israel and Babylonia",
+   "about": "Rabbah bar Bar Hana, heleb hayeter, local custom"
+  },
+  {
+   "at": 196,
+   "title": "Abaye on the Authority of Eretz Yisrael",
+   "about": "Semikha, wisdom of the air, Tosafot"
+  },
+  {
+   "at": 620,
+   "title": "Planning to Go Back Home",
+   "about": "local stringencies, two days of Yom Tob, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 835,
+   "title": "Relying on Rabbi Yohanan and Rabbi Shimon bar Yohai",
+   "about": "sons of Rabbah bar Bar Hana, cabbage during Shemitah"
+  },
+  {
+   "at": 1069,
+   "title": "Amalek, Ingratitude, and Bikurim",
+   "about": "Yalkut Yehuda, Rashi in Beshalah, Rav Shimon Schwab"
+  }
+ ],
+ "unsupported": [
+  "traveling",
+  "specific",
+  "affects",
+  "offering"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara in Pesahim regarding traveling between Eretz Yisrael and Babylonia and following different local customs. He analyzes why Rabbah bar Bar Hana could eat specific fat in Babylonia and how planning to go back home affects keeping one or two days of Yom Tob. Rabbi Hanon concludes with a teaching on the weekly Perasha about gratitude and the offering of Bikurim.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Rabbah bar Bar Hana",
+  "Customs of Eretz Yisrael and Babylonia",
+  "Abaye on Semikha",
+  "Keeping two days of Yom Tob",
+  "Hakham Ovadia Yosef",
+  "Rabbi Shimon bar Yohai",
+  "Bikurim and Amalek",
+  "Rav Shimon Schwab on gratitude"
+ ],
+ "questions": [
+  "Why was Rabbah bar Bar Hana permitted to eat fat in Babylonia that the locals forbade?",
+  "How does planning to go back home change whether someone follows local stringencies?",
+  "What did Hakham Ovadia Yosef say about a single visitor keeping two days of Yom Tob?",
+  "Why did Rabbah bar Bar Hana forbid his sons from eating what he ate?",
+  "What is the relationship between the war with Amalek and the offering of Bikurim?"
+ ],
+ "quality": "good",
+ "terms": "israel thats rabbi dont front hes youre custom saw back eat cant good hashem rav theres place rabbis theyre allowed lenient people story even great air bavil days saying stringencies times another different eating fat gemara goes idea line stay yohanan abaye amalek answer bar ben coming didnt keep makes meaning mishnah part person somebody sons wise wrong amar appointed better city comes contradiction customs dollars enough eretz explanations first follow hanah look make parashat plan problem reason samichah seems still strict yochai abiyah america around asked ate authority bad bavell bound couldnt day definitely either gets hanan hard himself interesting keeping last local means might million next planning question rely semicha shimon should staying stomach subservient take talking therefore torah witnessed wont yisrael youll 4th 50b abayes achzor aleph answers anywhere applies archanah ask automatically babylonia bavel beautiful befanav big bikurim call called came cause certain change chose commentaries connection considered context continue covered curved deviate difference doesnt else ereti explains explanation eyes family feel food forget gave give gmana grateful gratitude hana heard ingratitude jews leaving left leniency life minhag moshe moving need nothing page parasha point practice prayer produce publicly put quote quoted rashi reasons relying remember represents safikim second shalom shemitah show showing sick significant simicha since single smooth son statement stricter thank third today told top treatment true use used vitamin wasnt weeks whats whether wide within worry yeshua abab ababa abba abred according adifah allow alternatively always amud animal anybody argument assumption ata atah avira aviraat avirad babil bach banned baruch based bekirben benih bfanae bfanai bible bifanai binding bni body bottom break brings brother brought cabbage calls caught chachmea chalev charles chilev chosen class clear come commentary community complicated concealing contradict contradictory covers daatol dad daughter dead depending depends dere despair dib directly disagreeing discuss done eats ebi echol egypt elsewhere ended erase eskimi europe exact exactly explain extent extrapolate fact flip following forbid forsake garden gemaraat gemaras gematot german gifted given gives god grew ground grows haana habachanaidah hakanah halacha halakha halakot halib hamavad hamavadiyah hamavadiyahs hanas hand hanemileh hantanil happen happened hasda hasheh havar hayash hayeter hazinu health healthy heavyweight heg heights heir hell heritage hey hold holiness home house huayah humor hunah ill importantly inameh infuses insult intend interim introduced jewish job joking kafuf karet kasie kedaihu kedusha kekutaeh kevan kid kids kidush kutim lagba lagma later law least lebaveh legina leniently libne ligabeh likunia limiting literally long loraita loves low machanan machkim machlok main majorly malek marry meat melacha merit mibaveh mibavele milta minayu minhagim mirsky mistake monetary myself nabah night nowadays nun omer omr onayta ones ordained order ota otherwise parashaah parents pay permitted perspective peshalach planted practically pray preferential preferred premise present private prohibited putting quasi questions quick raba rabab rabbeinu raised read rebishamon rebishimon regarding reported resident residents rid rishon romans root rule sabah sarchei schwab seem seen send serious setup several shabbat shavinchu shouldnt side sing slogan smart sometimes sounds spikhim spirituality sprouted start starts stopped student students sudden supposed surda surprising tala talk talmud taught teach tell tend thinks though thousand three time tocha tomorrow tone took tosfopir tosofov treating try trying turning tvili twenty tzisrael ungrateful unlearned unlikely unpack upon uproot upset usually version versus visit vshalov war washington water ways went weve whatever whole wondering worth worthy wrap yaatol yakut yatera years yehuda yer yesterday yeter yishimon yochanan yosef",
+ "words": 3440,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

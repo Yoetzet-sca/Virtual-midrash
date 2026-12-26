@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7fn48CyeoT7udNfjgqJRsp",
+ "title": "Rabbi Ike Hanon – Pesahim 51a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rav Hisda and Strict Customs Before Kutim",
+   "about": "local customs, Rav Hisda, Kutim, leniency"
+  },
+  {
+   "at": 98,
+   "title": "Two Brothers Bathing in Kabul",
+   "about": "bathhouse custom, Kabul, Yehuda, Hillel, Rabban Gamliel"
+  },
+  {
+   "at": 345,
+   "title": "Wide Shoes on Shabbat in Bered",
+   "about": "kordikisan, shoes, Shabbat, carrying, Bered"
+  },
+  {
+   "at": 437,
+   "title": "Gentile Benches on Shabbat in Akko",
+   "about": "benches of Gentiles, commerce concerns, Akko, Rabban Shimon ben Gamliel"
+  },
+  {
+   "at": 590,
+   "title": "The Status of Bnei Medinat HaYam",
+   "about": "towns lacking rabbis, Kutim comparison, respecting local practice"
+  },
+  {
+   "at": 736,
+   "title": "Who A Person May Bathe With",
+   "about": "father, father-in-law, stepfather, brother-in-law, rabbi, Kabul decree"
+  },
+  {
+   "at": 968,
+   "title": "Stomach Fat and Travel Between Israel and Bavel",
+   "about": "fat of the stomach, traveling between communities, Yom Tob days"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "shimon",
+  "yielding",
+  "stringencies",
+  "observed"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon studies Gemara Pesahim 51a regarding local customs and whether a person may show leniency in front of people who follow a strict custom. The Gemara examines stories of the sons of Rabban Gamliel and Rabban Shimon ben Gamliel yielding to stringencies in Kabul, Bered, and Akko. The lesson also explores who a person may bathe with and customs observed when traveling between Israel and Bavel.",
+ "subjects": [
+  "Pesahim 51a",
+  "Rav Hisda on Kutim",
+  "Bathing in Kabul",
+  "Yehuda and Hillel sons of Rabban Gamliel",
+  "Wearing wide shoes on Shabbat in Bered",
+  "Sitting on benches of Gentiles in Akko",
+  "Bnei Medinat HaYam",
+  "Rules of bathing with a father or rabbi",
+  "Differences between Israel and Bavel"
+ ],
+ "questions": [
+  "When is a person not permitted to show a leniency in front of people who keep a strict custom?",
+  "Why did the sons of Rabban Gamliel stop bathing together when criticized by people in Kabul?",
+  "Why did the people in Bered choose not to wear wide shoes on Shabbat?",
+  "Why did the people of Akko avoid sitting on Gentile benches on Shabbat?",
+  "Which family members or teachers is a man not permitted to bathe with?"
+ ],
+ "quality": "good",
+ "terms": "allowed dont youre thats theyre didnt people brother minhag law kutim father israel front kabul lenient reason answer benches brothers custom meaning might respect worry bathe everybody guys halacha rabbi saw side together city different rashi regular story talking theres thought bent cant first keep rabbis shabbat went wrong allow anybody bathhouse call came even example fear gemara halakha jews knew local mess place rav servants shoes should sit though trying undressed whats wouldnt answers bring business calendar carry case criticizing else end examples factor factors gave gentiles good help ignorant jewish made medina must needs never permitted question seems shouldnt sons stepfather still stopped strict tell thank three understand walked youll according akko animal ate aviv back bad bathing big bless bread cases chala chastah cities come crazy criticized curved customs days discussion done doubt explains fall fat fitting fixed gamliel give happens hey hillel hind husband inappropriate interesting known kutin later look loose matobu means menhag mistake nameh need next number ones qutim rabban real rice saying second since sister somebody spoil started stomach take tayam third throws took top used walking wear world worried youve 51a abayaz abbasheh able accepted achotah action actual affinity afraid against agendas ahanan ahoto akhal amehaaretz america amot analyze anatomy anymore apply arent ashi ashkenazim ashkenazims ashkiche asks assume avchastah away ayterah baal baalimah bait banavshah barhana bat bavel bavil beaviv becomes bed behind bench bequid bered bill bkodik bne bnei bottom brahita break bshneachim butcher byehuda cannot caused chachamim chamber changing characters chasa chastas chilev circumstance class clearly closer coast comes commentaries communities compromise concern concerned confused considered consumed continue contradicts damu dangerous danny deals debate decree deeply delve depends diaspora differentiate dilma dioma doesnt domain dooraita dough eat eating elsewhere encouraging engage enough eruv everythings fast fats fight figure floor follow friday gabayu gamaliel gemana gemaras gender gezerah given gmana gubana guess gufa gwana hafrasha hakeva halachai halachot hamiv happened hard hasda hayam heard heg heted honest humra huwadien ill ima immodest imraba inhu introduce jsor judaism kabod kashrut kevan khala khutm kikutim kish kison knowledgeable kol kordikisan laazalahem lead leaning learned leniencies leniently letter line list listened live longingly looks loomutar loosely lord lose machlok machmir mahmir main mainland man market matir medinah medinat meet mercy middag mind minds minhags minhah minhaq mischun mishka mishum mivne mondani moon mothers move mutarinatem name natu negative nice ninth nowadays nuances obligated obvious obviously ocean opinion opinions options others outer parents parkway particularly percentage permits person pleasant presentation pritzut problem prohibited property public punishment purposes quarter quoted raba rabbanan realized reasoning regulated relations relationship respected respecting reveal room rule sabbath sammys sarikh sat scared seemingly seen selling separating set shemarim shev shihatsu show shower sigmatas simon sirloin sisters sitting smooth sorry sources specifically start statement status step stop stories street student supposed svechah taken tanakhama taught teach team temple therefore tied time told torah totally town travel truth ubaal ubal uda umas universal uns uproar vatanya veatu vedaita vegazur vehilil verbi verse versus view vkvivat vzachur wandering ways werent west whether white wide wife woman wonder written yehuda yerushalayim yerushalmi yotzin yuda",
+ "words": 3204,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2324224364",
+ "title": "Learning All Night on Shavuot",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Zohar and Arizal on staying up on Shabuot",
+   "about": "minhag, Zohar, marriage with Hakadosh Baruch Hu, Arizal"
+  },
+  {
+   "at": 101,
+   "title": "The Midrash in Shir HaShirim Raba",
+   "about": "Magen Avraham, Am Yisrael sleeping before Matan Torah"
+  },
+  {
+   "at": 260,
+   "title": "Kolot at Har Sinai and lack of excitement",
+   "about": "kolot, thunder, Moshe, Har Sinai, pasuk in Yeshayahu"
+  },
+  {
+   "at": 379,
+   "title": "Staying up appropriately on Shabuot",
+   "about": "reasons to stay up, tefilla, enjoying Yom Tob, personal capabilities"
+  }
+ ],
+ "unsupported": [
+  "presented",
+  "causes",
+  "miss"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the minhag of staying up the entire night of Shabuot to study Torah. He explores reasons presented by the Zohar, the Arizal, and the Magen Avraham, including a Midrash about Am Yisrael sleeping before Matan Torah at Har Sinai. He also addresses whether a person should stay up if it causes them to sleep through tefilla or miss enjoying Yom Tob.",
+ "subjects": [
+  "Shabuot",
+  "Minhag to stay up all night",
+  "Zohar",
+  "Arizal",
+  "Magen Avraham",
+  "Shir HaShirim Raba",
+  "Pirke DeRabbi Eliezer",
+  "Matan Torah at Har Sinai",
+  "Yeshayahu"
+ ],
+ "questions": [
+  "What reasons does the Zohar give for staying up and studying Torah on the night of Shabuot?",
+  "What explanation does the Magen Avraham suggest based on Midrash?",
+  "How does the Midrash describe Am Yisrael before Matan Torah?",
+  "Should someone stay up all night on Shabuot if it will lead to sleeping through tefilla or Yom Tob?"
+ ],
+ "quality": "good",
+ "terms": "night torah yisrael youre baruch based sleep stay abraham asleep hakadosh midrash come fall good might rabbis shabuot sinai sleeping theres zohar even excited excitement feels finally following har magin marriage means minhag morning ourselves pasuk pesach place properly reason should throughout whole absolutely according alternatively amen anticipation back brakim camp certainly chassidim claim communion day description dikhtiv doesnt dont early emotionally eyes fix forward god hadahu hes historically individuals kolot lines maamad making moshe mountain need noise people pious referring rushing shavuot show siman somewhat sorts statement still study suggests tell thats time today vahi veen writes yesterday yom able adorn adorned ago air ala allude allusion almost answering anticipating anticipatory appreciate appropriately arizal around aruch ashan atan backward bar bati bayom beautiful beautifying beforehand berakim bleary bnai bnei boker boy bride briefly brought called cant capabilities case chance charged chehigia class close cold commentary connection continued continues course crisp criticizing daled damage daydream death derbili describes development didnt die diktiv done doubt driven eder either ends enjoy entering entire envision ever everyone except experience explanations explicit explicitly eyed ezer fact factly falling family feeling first fortified found gemara giving haasinai hachamim happens harishonim hashirim hasidim hasinai hatunateinu home hot hundred implicit indeed initial interpretation introduction ish israel jewelry jolted kabbalistic kadosh kala karati kib kishutim kivyachol kivyachola known kol kolotu kulo lacking lahem layla lefnehema leil life limut lomdim longer look looking maamat madua magian major majority make matan matter meforeshed mehalech memory menhag mentioned miluim move mystical nights nobody notion obligations oneh onto opinion orachayim order otoha parents part past perek perhaps person personal peshat pesuchim pesukim picking pirkei pleasant poland possibly preceding prepare prior promises proper put raba read reasoning receive reception recorded references regards rested running saved scale school seems several shilishi shir shohan shorter simple sounds sources sourcing speak started stated staying steps strong studied stuff suggestion sunday tafsad talk tefillah theyll theyre third thunder tikkun tired tob trample truth trying turning used vgomer vhaya vhi vision wake wanted warn warning wasnt whats writing wrong wrongdoing yachol yashnu year years yishaya yot yoteh youll young younger",
+ "words": 1206,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
