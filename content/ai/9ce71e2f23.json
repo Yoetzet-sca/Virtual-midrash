@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4r0cDwLiPTgGHuz0dB6sGW",
+ "title": "Rabbi Joseph Dana – Berachot 16a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Exemption of the Hatan",
+   "about": "hatan keriat shema betula wedding night"
+  },
+  {
+   "at": 103,
+   "title": "Derivation from Travel on the Road",
+   "about": "pasuk ublekhtekha baderekh reshut misva"
+  },
+  {
+   "at": 491,
+   "title": "Betula Versus Almana",
+   "about": "widow virgin anxiety marriage"
+  },
+  {
+   "at": 602,
+   "title": "Kiddushin and Nisuin",
+   "about": "kiddushin nisuin chuppah ketuba"
+  },
+  {
+   "at": 771,
+   "title": "Kavana in Prayer Today",
+   "about": "kavana Shulhan Arukh travel prayer"
+  },
+  {
+   "at": 1040,
+   "title": "Anxiety of Business and an Abel",
+   "about": "cargo ship sunken boat shiba tefillin"
+  },
+  {
+   "at": 1340,
+   "title": "Tirda of a Misva Versus Reshut",
+   "about": "tirda demisva tirda dereshut focus"
+  }
+ ],
+ "unsupported": [
+  "amud",
+  "alef",
+  "derivation",
+  "abel",
+  "merchant",
+  "sank",
+  "remains",
+  "directly",
+  "differs",
+  "prayer"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana examines the Gemara in Berachot on daf tet zayin amud alef about why a hatan who marries a betula is exempt from Keriat Shema while a man who marries an almana is obligated. He discusses the derivation from the pasuk regarding travel on the road and why an abel sitting shiba or a merchant whose boat sank remains obligated in misvot. The class explains how anxiety caused directly by a misva differs from personal anxiety, and how Shulhan Arukh views kavana in prayer today.",
+ "subjects": [
+  "Berachot 16a",
+  "Exemption of a hatan from Keriat Shema",
+  "Betula and almana",
+  "Ublekhtekha baderekh",
+  "Osek bemisva patur min hamisva",
+  "Tirda demisva and tirda dereshut",
+  "Abel and tefillin",
+  "Kiddushin, nisuin, and ketuba",
+  "Kavana in prayer",
+  "Shulhan Arukh on travel and prayer"
+ ],
+ "questions": [
+  "Why is a groom marrying a virgin exempt from Keriat Shema while a groom marrying a widow is obligated?",
+  "How does the Gemara learn an exemption for performing a misva from the words ublekhtekha baderekh?",
+  "Why is an abel sitting shiba obligated in all misvot except tefillin on the first day?",
+  "What is the difference between anxiety over a sunken cargo ship and the anxiety of a new groom?",
+  "Why do travelers pray today even though travel creates distraction and fatigue?"
+ ],
+ "quality": "good",
+ "terms": "hes thats mitzvah exempt guy youre married dont shema involved obligated marrying shes travel should therefore business focus marriage person theres theyre days first virgin widow anxiety cant marries night patur point question whole whos betula bottom day gemara mitzvot nervous nervousness relations somebody stress together trip almana causing come doesnt fact halakhic learn line nowadays personal persons problem still tefillin three time tirdah whats woman anxious certain connected custom deal difference different even find glory good halakha happens optional part read road room sitting stay traveling type wife yourself ago amar another arbeed automatically avel become becomes berachot betulah case cause combination coming conclusion correct engaged feel god halakhically hatan hotel hows ill kiddushin kirtuba making man marry merchandise obligation opinion pasuk people pray reason reshut ring shiva sudden taking talking tears technically tiradah tzvah went whatever worried wrong afterwards agreement allowed almanah away back betullah big boat brings burden call called circumstances comes comparing daytime decha derech either end engagement eshut exempted exemption exempts exit form front getting goes groom guys happen hayav heres home keriyat ketubah kiriat kupa leisure lost mahloket matter means meh mind mishnah months never nice original papa place plan poor put rabbis relaxation saying seemingly shabbat similar sinks six sorry stage starts status stuff talk tell telling tense thinking third today trying ublech usually wedding weeks without word work year 12th abba action active actual adim adulterous afternoon allah allahi almanac already ammuraleh amurot appropriate aruch assume assumed assumes assumption avail avell avelut avelutis aver azadus baderech barely barzabda based begins behezchat beitullah bekabat belechet believe besides bin bkudesh bothered brooklyn brought btorah burdened burial byisrael calls card cares cases catching caused chesed children choice chupai chuppah class compare context continue covering creates creating daftet davad deceased dereshut deulah deutayah devar didnt die distress divorce dock door driver driving earlier ederech eggshells else enjoyment entity exception exertion expecting extra father finds five flights focused following four friday fully gazing general gets girl give gman gritty guidance haazadis habanana hair halachically happening hareach hashem head heads hear help hildam himself hold honor hormuz house husband imagine improper infinite inherent intentions israel itself jeffreys jesus journey kavan kavana kavanah kediyat kedoshim keep keria kiddash kids kiriyat knows kydushin lama land level life limited long looks lose loud love mad main make makes manah mashma maurice may meetings mention mentioned middle moment money moshe mouth need needs negative nesuin newark nicely nightlife nighttime nisulin nitty normally nothing oblech obligating obligations oclock old onen opposite option osech osik outlook page palet parts passed pasu patul peace pesachim pidur please posts praying prenup previously process proper purposes quo rabbi rav reasons regular relation relative represents round rule sacred sakana sekte self selfish selling sense shetli shoot shot shulchan shut sign slip space speak specifically stages start suin sunk super talit talks tallet tame tanur tariffs teaches tells temporarily thatd though tibda tiza top torah true tshema tylers umbrella understanding unuse vacation versus vuk wasnt watch wednesday whether whose words worked works wouldnt yehud youd youll zion zot",
+ "words": 3523,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

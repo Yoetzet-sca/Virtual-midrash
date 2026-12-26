@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1WTM7GJGtAhJXj8Ntk334J",
+ "title": "Daily Mishna #52: Berachot 9:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shehehiyanu on a New Home or Clothing",
+   "about": "blessing on purchasing a house or kelim hadashim"
+  },
+  {
+   "at": 47,
+   "title": "Blessing on Bad News in the Moment",
+   "about": "Barukh Dayan HaEmet and the case of a flooded field"
+  },
+  {
+   "at": 106,
+   "title": "Saying Shehehiyanu for Treasure",
+   "about": "good news right now despite fear of the king"
+  },
+  {
+   "at": 158,
+   "title": "Tefilat Shav and Praying About the Past",
+   "about": "prayers to change past events and baby gender"
+  },
+  {
+   "at": 216,
+   "title": "Hearing a Scream in the City",
+   "about": "unacceptable prayers when approaching town or seeing hatzalah"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "buying",
+  "else",
+  "might",
+  "hearing"
+ ],
+ "claims": [],
+ "summary": "This class studies Mishna Berakhot 9:3, discussing blessings said for joyous occasions like buying a new home or new clothes. It explains why a person blesses for good or bad news as it happens right now, even if something else might happen down the road. The class also addresses tefilat shav, which is praying to change events that already happened in the past.",
+ "subjects": [
+  "Mishna Berakhot 9:3",
+  "Shehehiyanu",
+  "Kelim Hadashim",
+  "Barukh Dayan HaEmet",
+  "Flooded field",
+  "Finding treasure",
+  "Tefilat Shav",
+  "Praying for a miracle"
+ ],
+ "questions": [
+  "What berakha does a person say after buying a new home or a new suit?",
+  "Should someone bless Barukh Dayan HaEmet if a flooded field will help the soil down the road?",
+  "Does a person say Shehehiyanu on finding treasure if they worry the king will punish them?",
+  "Why is it considered tefilat shav to pray for the gender of an unborn baby?",
+  "Can someone pray that a scream or siren heard in the city is not at their house?"
+ ],
+ "quality": "good",
+ "terms": "person news bad good mishnah example may prayer doesnt change happened hashem moment new tefillah already another baby baruch brings city continue kelim kiemanu king pray road shav thats within alive bless bought calls considered crops destroyed field find gemara give happen happening hes inform joyous kept matter miracle mixed past recognize shehechiyanu shei sustained tefilat therefore try useless wife yahyaanu allowed arriving ask atzon bar berachah berachot big birth block boy bringing brought built cant case chidush clothing come continues course craziness dayan deserve determined either even events eventually examples existence fact feels flooded flooding found gender gimel gives god goodness governments hadashim haemet happens happy harezo hatzalah hayemet hayta heard home hope house inverse ishti ishto kamashmalan ketzal knows kot last later line loaleinu mans masechet meaning means meuberet miracles misfortune mishnas months nervousness nonsense occasions omen perek point portion prayed pregnant probably punish purchased ready recognizes reporting rezot saw scream screams season sees shaavad shaykh should shouldnt shtered situation soek soil somebody still story suit supposed take talking taxes tayar terrible tet thank thanking theyre though time times tinge tinurla traveling treasure trouble types unacceptable universe usually valuable veamar whatsoever world yanu yigid zachar",
+ "words": 745,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
