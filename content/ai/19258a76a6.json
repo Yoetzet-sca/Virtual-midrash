@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:5066",
+ "title": "Pirkei Avot Perek 4 mishna 4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Levitas and Rabbi Yohanan in Mishna 4",
+   "about": "Rabbi Levitas, Yavne, Av Bet Din, Chilul Hashem"
+  },
+  {
+   "at": 120,
+   "title": "Reactions to kavod from leaders throughout history",
+   "about": "Avraham Avinu, Moshe Rabbeinu, David HaMelech, Paro, Nimrod"
+  },
+  {
+   "at": 303,
+   "title": "A mashal on human insignificance before Hashem",
+   "about": "Mashal of the king, speck in the world, gifts from Hashem"
+  },
+  {
+   "at": 417,
+   "title": "The Rambam on character traits and Moshe being humble",
+   "about": "The Rambam, anger, kavod, me'od me'od, Moshe Rabbeinu"
+  },
+  {
+   "at": 658,
+   "title": "Rabbi Akiva Eger and the Hatam Sofer on marriage",
+   "about": "Shiddukh, talmid hakham, Gemara Pesahim, letters"
+  },
+  {
+   "at": 827,
+   "title": "Respecting others and looking at personal weaknesses",
+   "about": "Hasid, respect, misvot and sins, two eyes"
+  },
+  {
+   "at": 900,
+   "title": "Chilul Hashem in private and exposed sins",
+   "about": "Chilul Hashem, baseter, arayot, shogeg, mezid"
+  }
+ ],
+ "unsupported": [
+  "nimrod",
+  "acted",
+  "insignificance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer analyzes the teaching of Rabbi Levitas and Rabbi Yohanan in Pirkei Avot Perek 4, Mishna 4. He discusses why leaders like Avraham Avinu and Moshe Rabbeinu stayed humble, while rulers like Paro and Nimrod acted haughty when given kavod. He also explains how the Mishna treats Chilul Hashem done in private and whether inadvertent sins are penalized the same as intentional sins.",
+ "subjects": [
+  "Pirkei Avot 4:4",
+  "Rabbi Levitas of Yavne",
+  "Kavod as a test from Hashem",
+  "Moshe Rabbeinu and Avraham Avinu",
+  "Paro and Nimrod",
+  "The Rambam on character traits",
+  "Rabbi Akiva Eger and the Hatam Sofer",
+  "Masekhet Pesahim",
+  "Chilul Hashem in private and in public"
+ ],
+ "questions": [
+  "Why did Rabbi Levitas tell people to be very humble?",
+  "How did figures like Moshe Rabbeinu and David HaMelech view their kavod compared to Paro and Nimrod?",
+  "What does the Rambam teach about anger and kavod?",
+  "Why did Rabbi Akiva Eger and the Hatam Sofer hesitate to call themselves a talmid hakham?",
+  "How does the Mishna explain Chilul Hashem done in private versus in public?"
+ ],
+ "quality": "good",
+ "terms": "hashem people moshe thats kavod given humble mishnah chacham world public back daughter everybody hes meod person should tamid day even look rabbi sofer eger guy letter need nothing sin whatever earth inadvertently intentionally levi obviously private small writes advice akiva called didnt exposed eye gift give human level listen made marry matter mind name older penalized possible someone test therefore theres theyre torah younger youre abraham allow always chatham come comes conceited different doesnt done end friends great kiva learn levels means night properly rabbeinu reached reacted samech sends somebody supposed tass tell time top town understand whats whos absolutely actions allowed alone anav areas around asher avinu away baruch behave bet calling chachamim character chatam chilul chose climb coming country cover dalet decided deserve din disgraces dont efforts else fact far first fourth fruits gedula giving gmarah god greatness half haron hashems haughty hidden himself humbling imagine inhabited ive job keep khatam king lamborghini leader less live make measure mechalel medical midak mitzvot money moon must number obligation pasuk pay praising punishment questions rav realize referencing relations respect revit saying second shem side sinned sometimes statement story sure tet theyve thinking though traits unfortunately uninhabited value vis wants went whole worms young abi able accept accident adam age already alright anab angel angels anger another answer answers anyone apply arayot area ask asked asks assets avenue avonot avot ball based baseter bat battle bear beautiful became become beginning behaving bidot bilevitas bishnah bmezid bnai bore borrows bothering bought business calls cannot careful carry center chain chair chapter characteristics chilush chokhmah chosen chulin city closet clouds compared comparing complain conceded contrasting course created cross david dealing decision difference dinner dirt disgraced driving dust earlier eat effort egger ended ending endless entire episode eshit eshma ever every explain extreme extremely eyed eyes face fal favor fields flaunting following forbidden forefather forget forward fulfill future galui gave gemaran gets getting giant giants girl gives glass goes good gosh gotten governor goyim greater ground haadam haadamah hakohen happen hard hashov hasid hatam head heart hebish hello high higher history honking however humbly hundred idea ideal ill illicit impossible improper improperly information inside involves ish israel issue issues johanna judged kabot kingdom kol kolor learned levitas line list living location lowest lvi maizid makes male marriageable married mashal mashiach medicine meizat met mighty mikol minutes mirrod misupak mosheanav mountains nation nature nebuchadnezzar necessarily never nobody nomer numerical ocean old opposite owns paid paro penalty pene peoples perk perkei pesachim pesukim piece place portion potentially problem proper property put question rambam rashbet reaction reactions reading realization realized reason rebekah recording regardless reign rest river ruach ruler sanhedrin school sell selling sense set shamaim shamayim shemayim shemayin shiduch shogeg sins sitting situation sky smart smartest sofei solely speck speed stars starting starts statements stay still strange succeed sun talk talking talks tamf tamidei telling tend testified thank throughout today together tovot treat treated true ultimately used vaagar valleys versus vhaish vineyards vyisa walk wanted water weakness weaknesses welcome whenever witnesses wonder wonderful wondering word work wouldnt wow write written wrote yavne yereh yesh yimkor yohanan youve",
+ "words": 2938,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

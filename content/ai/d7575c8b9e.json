@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:5067",
+ "title": "Pirkei Avot Perek 4 mishna 1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Reading Pirkei Avot 4:1",
+   "about": "Ben Zoma teaching on four traits"
+  },
+  {
+   "at": 160,
+   "title": "Learning from Every Person",
+   "about": "asking questions and learning from teachers, peers, and students"
+  },
+  {
+   "at": 333,
+   "title": "Conquering the Yeser Hara",
+   "about": "balance of tests and evil inclination"
+  },
+  {
+   "at": 443,
+   "title": "Story of the King and the Loyalty Test",
+   "about": "advisors testing ministers and the mission of the yeser hara"
+  },
+  {
+   "at": 598,
+   "title": "Being Satisfied with One's Portion",
+   "about": "Maharam Schiff on human desires and livelihood from Hashem"
+  },
+  {
+   "at": 736,
+   "title": "Reb Zusha and Blessing Over Bad Events",
+   "about": "understanding that all that happens from Hashem is good"
+  },
+  {
+   "at": 913,
+   "title": "Giving Honor to Hashem's Children",
+   "about": "giving respect to people and avoiding the pursuit of honor"
+  }
+ ],
+ "unsupported": [
+  "drawing",
+  "passages",
+  "nature",
+  "serving",
+  "approach",
+  "feeling",
+  "showing",
+  "individual",
+  "conquering",
+  "events"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer discusses the teaching of Ben Zoma in the first mishna of the fourth perek of Pirkei Avot. He examines what makes a person smart, strong, wealthy, and honored, drawing on passages from the Gemara and stories about human nature and serving Hashem. He explains how to approach learning from others, controlling the yeser hara, feeling satisfied with one's portion, and showing honor to every individual.",
+ "subjects": [
+  "Pirkei Avot 4:1",
+  "Ben Zoma",
+  "Learning from every person",
+  "Gemara Taanit",
+  "Overcoming the yeser hara",
+  "Story of the king testing his cabinet",
+  "Being happy with one's portion",
+  "Maharam Schiff",
+  "Reb Zusha and blessing over bad events",
+  "Honoring Hashem's children"
+ ],
+ "questions": [
+  "Who is considered smart according to Ben Zoma?",
+  "How does the yeser hara work to test a person?",
+  "Why is it difficult for people to be satisfied with what they have?",
+  "How could a person say a blessing over bad events with joy?",
+  "Why should someone give honor to other people?"
+ ],
+ "quality": "good",
+ "terms": "king hes guy wants someone good person yetzirah need hashem world youre ask bad children dont guys mishnah whos doesnt theyre ever never people should thats therefore hashems honor learn learned listen nothing test theres zusha another come course even knowledge knows lord matter next question rabbi smart torah against always answer certain eat everybody fields including loyal man questions raah start starts thank try understand weve work able advice afraid break cabinet care considered couple different dumb follows friends gemara give half hard help higher hired jealous kavod knowledgeable learning level life looking pasuk portion rabbis realized sent shul students take talk talking tell tells thousand tova trying weeks whats whole yitzhara adam additional around asherecha ben better bless blessed called causes chapter comes corner day depending desire difficult embarrassed every experience famous first fourth gibor gives giving great grow happened happy hell hello himself job joyful learnt love make makes meeting mevarech mission myself others packed piece point praiseworthy problem put quotes reading realize rebel receive recording satisfied servant sitting sometimes statement stop teach tehillim telling times tov true warrior wealthy went zoma abba absolutely actions advisors advisory aleph alone amar amazing anger angle angles ani announcing answers anybody anytime ashir asked attached attacks avon avot away azeh baalam back baffled balance bara barachah baraita battle beings beit big blessing board born bracha bring business came cant capture cave chalka challenge chashuvim city clothes command commandments commensurate committee complete consider continue continues control conversations convince cup dalid deep defend desires difference disrespecting door edut elevated else empty end enlightened equal especially etzitro evil except experiences explains ezo ezu ezuhu families field fight figured find following form found front future gabbayistaka gained genius gets getting glass gmana grade greater hakobesh halomed hands hanging happen happens hara haraah harbet hasnt hatur hazid heat heaven hevra honorable human hushu important inclinations ive join kadisha kapecha keep khacham kidding kill kings kirkei kish knock known ksheh lach lamati last laughing lead learns lines listening live livelihood loaleinu long look made magimim maharam manero maram matayim may means mekol mesit mevarecha midayi midrash might mikulan mirabotai mitzvah moment morning needs neither nimshah obligation obviously old onto opinion opposite ourselves overcome palms panel part passes past peers perek persons pirkei place plan planted plants poor pop position powerful professional proof purpose push reach reached reads rebellion replace respect reward rid ripped running sahara sameh saying scout screaming sea seeing seems send set shall sheh shif simcha sin sinning slow somebody speaking specialties specific speech stand stigma still story strength stronger stuff subjects supposed surface sustenance taanit tanena taught tea teachers teaching tests thinking time tochel todays together toils told took tools train trip ulam umediah umital understood use usually vlaalechem wait wanted watching week welcome werent whoa whoever willing wonderful working works wow wrong yegia yesh yet yeti yetzahara yotel yourselves",
+ "words": 2780,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

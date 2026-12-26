@@ -1,0 +1,86 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:5113",
+ "title": "Pirkei Avot Perek 5 mishna 5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Perek 5 and Yom Yerushalayim",
+   "about": "Mishna structure, Yom Yerushalayim perspective, what is missing"
+  },
+  {
+   "at": 98,
+   "title": "Listing the Ten Miracles of the Bet HaMikdash",
+   "about": "Reading Mishna 5, ten miracles occurring in the Bet HaMikdash"
+  },
+  {
+   "at": 256,
+   "title": "The Smell and Preservation of the Korbanot",
+   "about": "Aroma preventing miscarriage, issur of linah, meat on the mizbe'ah"
+  },
+  {
+   "at": 394,
+   "title": "The Backup Kohen Gadol and Human Effort",
+   "about": "Kohen Gadol on Kippur, appointing a backup, not relying on miracles"
+  },
+  {
+   "at": 522,
+   "title": "Time-Bound Mitzvot and Torah Focus",
+   "about": "Omer and Shete HaLechem, mitzva overet, phone distractions during learning"
+  },
+  {
+   "at": 764,
+   "title": "Rain, Fire, and the Era of Hester Panim",
+   "about": "Fire not extinguished, parnassah and Torah, living without open miracles"
+  },
+  {
+   "at": 880,
+   "title": "Miracles of Space and Safety in Yerushalayim",
+   "about": "Standing crowded and bowing with room, privacy in Viduy, scorpions and snakes"
+  }
+ ],
+ "unsupported": [
+  "enumerates",
+  "human",
+  "effort",
+  "guaranteed",
+  "urges",
+  "listeners",
+  "reflect",
+  "currently",
+  "dedicated",
+  "study",
+  "listing",
+  "preservation",
+  "panim",
+  "safety"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines Pirkei Avot Perek 5, Mishna 5, which enumerates the ten open miracles that occurred in the Bet HaMikdash. He analyzes several of these miracles, explaining why human effort was still required—such as preparing a backup Kohen Gadol—even when miracles were guaranteed. Connecting the Mishna to Yom Yerushalayim, he urges listeners to reflect on the open relationship with Hashem that is currently missing and to treat dedicated time for Torah study with absolute focus.",
+ "subjects": [
+  "Pirkei Avot Perek 5 Mishna 5",
+  "Ten miracles in the Bet HaMikdash",
+  "Kohen Gadol on Kippur",
+  "Korban HaOmer and Shete HaLechem",
+  "Mitzva overet and time for Torah",
+  "Cell phone distractions during prayer and study",
+  "Standing crowded and bowing with room",
+  "Yom Yerushalayim and yearning for the Bet HaMikdash"
+ ],
+ "questions": [
+  "What were the ten miracles that took place in the Bet HaMikdash?",
+  "Why was a backup Kohen Gadol appointed if a miracle guaranteed the Kohen Gadol would remain tahor?",
+  "What lesson does the Korban HaOmer offer regarding time management and Torah study?",
+  "How did the miracle of having room to bow down protect individual privacy during Viduy?",
+  "Why should Yom Yerushalayim inspire both celebration and a longing for the Bet HaMikdash?"
+ ],
+ "quality": "good",
+ "terms": "time never korban thats hashem yerushalayim need miracle day didnt bring even fire hamikdash kohen room beit relationship theres torah dont ever every meat miracles top brought chapter god korbanot matter open pasul showing though yisrael able backup became bow cant cut doesnt done fires gadol haomer happen kippur learning missing mizbech next obligation problem purpose set shavuot smell still year yet 16th always animal anybody bad baruch beautiful building cabinet call column come depending else everybody gone happened happening hes imagine issue lechem level look make makeups mezbach mishnah nisan nothing number person realize rest roasting scorpion shalom should stand ten therefore today try water weve without world yom youre absolutely aliyah allowed almost amar another appoint aside avot baby bite blowing bunch called care case celebrate chose city connect count crowded damaged days enough extinguish extinguished face first friend holiest holy idea important ive jammed kodesh leave light lina looking love main makeup might mind miscarriage miscarried mitzvah mizbeach night numbers occurred omission onto overnight parnassah peace phone pidkei plenty poisonous prepare prepared rains rely seminal seven shouldnt situation smoke snake somebody sometimes spoiled start take talking tefillah text theyre together tomorrow viduy waiting walk whatever wind women wonderful wouldnt 14th abudah access achieve adonai against air alechem altar amazing amot answer anymore anyway apanim apikoris application apply arabs arbor aroma around ascent ask attached attention avonot back barbecue bavin bayha bayom bbeit beauty become begging beginning bekdushav belongs bench bessara best bezat bittu block blocked blood boggling boom bothering bowing bringing brings burning byirushalayim cabinets came careful cause celebrating cell chalm chavad check checking coming confessing conversation cooking counts craving cravings creating creator cry daily damage decides delicious desire desires desiring dim directly double doubts edifice edition either email emphasis enjoy especially evarim eve event everyone exciting expanded extremely fantastic fat feel feet fifth final floor fly flying follows forefathers forward found four friday front full give given giving gods goes graduated ground haara hakadosh halacha halechem hamaqob haou happy hash hashems havero hayah hayukorim hear heard heavens hello hester hidden higher highest himself holidays house ill impurity indisputable instead interrupt interrupted invalid ishtachavim isnt isud isur itself job joy juice kapara keep kid kinds kodeshim kotel kurban laavotenu laregel late later law lesson life lifted living loaves lock lose lost loves luhusriah maasim made may means mephorash message messages metaphor meulam mid middle mikdash mishhtachavim mishnayot missed mitzvot moriah morning moved muscle must naasara naasul nachash nature necessary needs neither nice nisim nobody occurrence occurring offering omdim omer opening opposed opposites order otherwise pani part parts past paying pekohen perspective phones place placed play pocket point portion potentially practice prevent priorities psalm put putting question qurban rain rainstorms reads real redemption regardless represents require reunification rivachim rose satisfy scrunch search second separate series setting shabbat shalim shekhinah shem shemem sheteh shoshamim shte shteya shuls shuvot simcha single sins sit site sitting slaughtering sleep someones soon space speaking specific spoil standing starting starts stay steak steps stick stoned straight strengthening strong stuck succeeded sudden sufim sunday supposed talked tara taste technically tenasun three throw todays tomorrows toss tovim truth tzali tzufi understood untenable vajah velo veomrim vidui visit vshalom wake walking wall wanted wants wasnt watching weak week weeks welcome whatsoever whole windy woman wont work working worthless yad years yisraels yoseimim youll yushalayim zeek",
+ "words": 2811,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

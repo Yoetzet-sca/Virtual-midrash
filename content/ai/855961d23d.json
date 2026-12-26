@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:97xfmssgi",
+ "title": "Chovot Halevavot: How Lack of Torah Study Harms Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Lack of Torah Knowledge and Bitachon",
+   "about": "Torah study, misvot, trusting Hashem"
+  },
+  {
+   "at": 48,
+   "title": "Torah Commands to Trust in Hashem",
+   "about": "Chovot HaLevavot, pesukim, Bithu b'Hashem Ade Ad"
+  },
+  {
+   "at": 95,
+   "title": "Connecting to Hashem Through Torah",
+   "about": "relationship with Hashem, learning Torah, misvot"
+  },
+  {
+   "at": 187,
+   "title": "Feeling the Relationship in Hard Times",
+   "about": "trusting Hashem, overcoming problems, keeping connection"
+  }
+ ],
+ "unsupported": [
+  "shows",
+  "builds",
+  "enables"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains how a lack of knowledge in Torah and misvot prevents a person from trusting in Hashem properly. He describes how learning Torah shows Hashem's command to trust Him and builds a personal connection with Him. He notes that keeping up this relationship through Torah study and misvot enables a person to trust that Hashem is watching over them.",
+ "subjects": [
+  "Bitachon and trust in Hashem",
+  "Chovot HaLevavot",
+  "Torah study and connection to Hashem",
+  "Misvot of Hashem",
+  "Pesukim commanding trust in Hashem",
+  "Bithu b'Hashem Ade Ad",
+  "Relationship with Hashem"
+ ],
+ "questions": [
+  "How does a lack of Torah knowledge affect bitachon?",
+  "Why does learning Torah make it easier to trust in Hashem?",
+  "How do misvot help build a relationship with Hashem?",
+  "What does Chovot HaLevavot say a person must do for bitachon to work properly?"
+ ],
+ "quality": "good",
+ "terms": "hashem torah person trust connected hes relationship care learn mitzvot youre able christian believe cant connection properly take taking therefore bitachon connects day doesnt dont easier himself knowledge lack learning learns told ability absolutely allows another aside aspect asset assure avod bchubah beracha besides bible bittachon brings btahon cannot causes chovot commands connect convince deeper different difficult every explanation feel fold foreign forever give good grow happen hard harder hashun hear inyan inyanim keep keeping lavot logical long main make may morning nara never number order part pesuk pesukim prevents problem quest rav read required shem simple speak sudden sure telling tells thank thats theres time times trusting understand understanding walk wants watching ways weak welcome without wonderful wont word work yourself",
+ "words": 672,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

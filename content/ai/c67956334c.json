@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:9a2ef8da-e9d5-4951-aa02-121cd6031d6e",
+ "title": "Zevaḥim 66 - Upside Down",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Opening Mishna on Bird Hatat and Olah",
+   "about": "bird offerings, red line, intention, and actions"
+  },
+  {
+   "at": 282,
+   "title": "Melika or Blood Squeezing",
+   "about": "deshaneh b'mai, Rabbi Elazar ben Rabbi Shimon, and haza'ah"
+  },
+  {
+   "at": 690,
+   "title": "Bird Olah and Laws of Me'ilah",
+   "about": "an olah done like a hatat, eating meat, and Me'ilah"
+  },
+  {
+   "at": 880,
+   "title": "Dispute of Rabbi Eliezer and Rabbi Yehoshua",
+   "about": "whether an olah changes into a hatat below the line"
+  },
+  {
+   "at": 1126,
+   "title": "Reconciling Melika and Mitsui",
+   "about": "assigning melika and mitsui across the parts of the Mishna"
+  }
+ ],
+ "unsupported": [
+  "affect",
+  "contrasting",
+  "dispute"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary begins the seventh chapter of Masekhet Zebahim, analyzing cases of a bird offering consecrated as a hatat or an olah. He discusses how intention, place above or below the red line, and the actions of melika or squeezing the blood affect whether an offering is kasher. He also examines how Me'ilah attaches to an offering when a Kohen does the actions of a hatat on a bird olah, contrasting the views of Rabbi Eliezer and Rabbi Yehoshua.",
+ "subjects": [
+  "Masekhet Zebahim daf 66",
+  "Chatat ha'of and olat ha'of",
+  "Actions of melika",
+  "Sprinkling and squeezing bird blood",
+  "Above and below the red line",
+  "Rabbi Elazar ben Rabbi Shimon",
+  "Me'ilah on bird offerings",
+  "Rabbi Eliezer and Rabbi Yehoshua"
+ ],
+ "questions": [
+  "What factors determine whether a bird hatat or bird olah is kasher?",
+  "Does a change in action mean a change in melika or in squeezing the blood?",
+  "Why does Rabbi Yehoshua hold that Me'ilah does not happen when an olah is offered like a hatat?",
+  "How does the Gemara reconcile the resha, mesiata, and sefa regarding melika and mitsui?"
+ ],
+ "quality": "good",
+ "terms": "hatat mishnah korban ola thats melika talking chatat change bird olah rabbi line supposed wrong therefore place blood case commit moalin pasul meilah taof next procedure red still cases lshem mind pesula squeezing take theres different head intention maaseh shimon according deshaneh explain means meila opinion read rebbe three action chata designated even however kolban make makes milika previous rather reading sefa sense should sprinkling treated yeshua youre zabit animal beginning byoshua call clause completely end first invalid leave matter part problem put since sprinkle though time treat treats turns wall abishimon accordance actions already although anonymous another ask attached biela cant continuation correctly done eat good hazaa hes ingredients kemaaseh kemasei kesherah machloket masechet milikah mitzui offering regarding remains resha steps true try yoshua asa bahen becomes begin bemisui benefit better bhen chathat clear combinations comes consecrated detach discuss dont elah elazab elazad eliezer established everyone exclude gets hazaah kohanim kohen kosher kulan laws lemala lemata likely look made meat middle mizbeach must never onto properly rebiliyaz referring saying second sheasaa smooth standing step tradition types wanted weve whatever words yahshua act adonai afilu against agreement allowing altogether always amen animals answer anywhere asalimata assumes back baruch bemai bemelika bet beyoshua bmai bmay bmelika bmellika bmilika bring brings cannot careful caused ceremony certain changed changes changing chapter chataat chatata clauses come coming compare complicated continue continuing correct daf deamar depth deshkema detached deviating didnt difference difficult diidiya directly discussed discussion doesnt easy effectively elazah else emar entire exactly except explanation fact far figure fine flesh following fulfill fully gemadana gemara ground habiliah hakedita haof happens hashem help heres higher holy ideal ile ilema important include includes including instead isnt joshua kasher kema kemaase kemaasei kemase kemaseh kemasekulan keshera keshira key kimaase kmaaseh learn learned leaves left leftover lemar leolam leshem limit looking loses maala maasei main makhloket may meaning meilai melikah melila mellika mer merila mesiatah miamar midniketani mistake mitsui mitziatah moalim moalinba move none obligation obviously offers olat open otherwise owner partially particular parts pedic people personal phraseology pipes pisula placed preferred proof propose prove question quote rebiyah reconcile regard reject remain required rest result samech sanctification sanctified saw section seeing sefah sehatat seola separate sepha setup seventh sever severed shake shasaa shehasalimata shem similar simple someone sometimes sprinkles squeeze squeezes stick stuff takes talks tauf theyre thinks till took trying tumah unanimous use used uses valid vamin vav vchulam vchulan vechuleh vhakidita wait wed whats whereas whether whole word works wouldnt yet yosha zevachim",
+ "words": 3476,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:5068",
+ "title": "Pirkei Avot Perek 3 mishna 16",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirkei Avot 3:16 and the Open Store",
+   "about": "Ribi Akiva, guarantee, open store, notebook, collectors"
+  },
+  {
+   "at": 150,
+   "title": "The Guf, the Neshama, and the Watchmen",
+   "about": "Guarantor, Antoninus, Rebbi, mashal of the blind and lame watchmen"
+  },
+  {
+   "at": 429,
+   "title": "Tichiyat HaMetim and Olam Haba",
+   "about": "Two stages, reward in the kever, body and soul judged as one"
+  },
+  {
+   "at": 481,
+   "title": "Yom HaMita and Naming a Korban",
+   "about": "Trap of death, Masekhet Nedarim, saying Hashem's name on a korban"
+  },
+  {
+   "at": 589,
+   "title": "Store Credit, Shemita, and Debt Collection",
+   "about": "Hanut, makif, why Shemita does not cancel store credit, yisurim"
+  },
+  {
+   "at": 699,
+   "title": "The Hafetz Hayim's Story of the Tenant",
+   "about": "Magid Mesharim, 20 lashes, deed for half a house, value of yisurim"
+  },
+  {
+   "at": 987,
+   "title": "Hillel HaZaken and the Final Meal",
+   "about": "Screaming in town, accepting Hashem's decrees with love, din emet"
+  }
+ ],
+ "unsupported": [
+  "taught",
+  "role",
+  "sharing",
+  "naming"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the mishna in Pirkei Avot chapter 3 taught by Ribi Akiva regarding how everything is given with a guarantee. He discusses the judgment of the neshama and the guf using the mashal of the blind and lame watchmen, as well as the purpose of Tichiyat HaMetim. He also explains the role of yisurim as collectors of debts, sharing stories from the Hafetz Hayim and about Hillel HaZaken.",
+ "subjects": [
+  "Pirkei Avot Perek 3 Mishna 16",
+  "Ribi Akiva",
+  "Guf and neshama",
+  "Antoninus and Rebbi",
+  "Mashal of the blind and lame watchmen",
+  "Tichiyat HaMetim",
+  "Masekhet Nedarim",
+  "Store credit and Shemita",
+  "Yisurim as debt collection",
+  "The Hafetz Hayim",
+  "Hillel HaZaken"
+ ],
+ "questions": [
+  "How does the mashal of the blind and lame watchmen explain the judgment of the body and soul?",
+  "Why is Tichiyat HaMetim necessary for reward and punishment?",
+  "Why does the mishna compare our actions to store credit rather than a regular loan?",
+  "How does the story told by the Hafetz Hayim explain the benefit of yisurim?",
+  "Why was Hillel HaZaken confident that screaming heard in town was not coming from his house?"
+ ],
+ "quality": "good",
+ "terms": "guy cant hes neshama thats theres hashem ill house come tells youre store back body coins credit every person day doesnt gold mishnah reward world blind dont fruit beat comes end give half story town walk anyway beautiful coming getting goof korban left pay people remember shoulders themselves wants year call care didnt given giving good guys happened midaato officer ola open orchard problem rent shemitah tell time times understand whatever antoninus around away beneficial bring bunch collect deep definitely din eat first gets goes great hand happen happening hashems heres hillel hit home judged judgment knock knows looks make mashal meal money move name need nice opens real screaming second should taking thank told took tough upset used whos writing yom amazing angry another anytime big borrowing brings charge collectors crying days debts deed drop emet enjoy entire explain explanation gabayim gate gave gosh guarantee guarantor haba habibi hakol hamitim hanut happens hard haya idea jenna jew keep knowledge lashes later least life listen loan looking lord mahazir man master minute mitzvot months natun nishama nobody olam omer owes paper patoah pinkas pirek put reason recording rely rented rents rule ruler secret set shouldnt sin sins sometimes statement suffering take takes talking tamid therefore theyre tichiat today together trap truth turn type wasnt wealthy week whats whip wiped wish wrap yisurim 16th 28th 4th abayit abonot absolutely accordingly account act actions additional adin ago ahad air akiva alive allah allegorical already amita amitah amitim amount animal asked assets available averot avonot avot azaken baa baal baaravon ball bee beeravon beginning behaving benefit berusao better blame bodies break broken business calling cancel canceled careful caused chance chanut chapter checking chosen claim claims clearly close clue coffee coin collateral consecrate continuation couple cup daily dead death decides deeds delicious done dream either emperor ends enjoying estate events everyone everythings example excuse excused expand explained explaining eyes face fair fairly family favorably figure final finish flying follows forefront forever forgot forward free friend friendly fruits gabaim gabayi gift gives god gone grave grosser growing guess guf gufa guide haayim habetz hachayim hadin ham hanbani hatat hayad hayim hayyad headaches hechanut hello hilal hips hits hold holy hook huge increase individually intend involved isnt jahash jews joy jumping justice kachomer kaparat kavana keber kedai ketzad kever kivet kol kotev kotevet kul lame laseudah learn lending levat lived lives long look magid makif makiif mamzir manah masachet mashiach matter may meahava mesharib metim metsudah might minds mishnahiyot missing mistakes mitukan musa must myself needs never nidarim non notebook occurring omir oof ourselves owe owned owner pain pains palace passes paying penalize penalized penalty perfect petucha piece pirkei pirosa placed potentially powerful preparation pretty prior problems proof properties property ptoha pull pulls purpose puts quotes rabbi raise reach reads realize reap receive receiving reference referring regular religion remind rewards ribi road roman round running savings saying sell series shaman shamayim shelves shem shilishi shlamim shopkeeper short shows simple sisters sit six sketch sketching smart son sorry souls source spirit stages start starts stays steps street suda sure telling ten tenant tetzayin thinks third tichiyat tichyat totally trained traveling trees trip truthful try uchalasna ugras ulama understanding understands understood vacation vachinvani vajah valid value veakol version vineyard vishilom visit vpinkas vshilo wages wait walking wanted watch watchmen welcome went whenever wheres wherever whether whole wife wipe without wonderful word working worlds worried worth writes wrong wrote yad years yehudi yitzhara yusurim zat zing",
+ "words": 3217,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
