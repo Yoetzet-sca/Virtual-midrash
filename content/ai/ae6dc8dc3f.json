@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:6131",
+ "title": "Bava Kama 76",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Exemption from four and five after making it kadosh",
+   "about": "stealing an animal, hekdesh, four and five"
+  },
+  {
+   "at": 290,
+   "title": "Comparing hekdesh to an ordinary sale",
+   "about": "transfer of possession, Reuven and Shimon"
+  },
+  {
+   "at": 395,
+   "title": "Rabbi Shimon on stealing a korban",
+   "about": "mi bet ha'ish, replacing the korban, dalet v'he"
+  },
+  {
+   "at": 503,
+   "title": "Slaughtering inside the Bet HaMikdash",
+   "about": "Rabbi Yohanan, spilled blood, unfit shehita"
+  },
+  {
+   "at": 711,
+   "title": "Notar and tumat okhalin",
+   "about": "sprinkling blood, food tumah, Rabbi Shimon"
+  },
+  {
+   "at": 984,
+   "title": "Redemption of the red heifer",
+   "about": "pidyon, burning on the pyre"
+  }
+ ],
+ "unsupported": [
+  "designates",
+  "ordinary",
+  "evaluates",
+  "status",
+  "exemption",
+  "heifer"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer analyzes the case of a thief who steals an animal, designates it as hekdesh, and then slaughters or sells it. He explains why the thief does not pay four and five, comparing this scenario to an ordinary sale. The discussion also addresses how Rabbi Shimon evaluates slaughtering a korban inside the Bet HaMikdash and the status of notar regarding tumat okhalin.",
+ "subjects": [
+  "Payment of four and five",
+  "Designating a stolen animal as hekdesh",
+  "Transfer of possession",
+  "Rabbi Shimon on stolen korbanot",
+  "Slaughtering inside the Bet HaMikdash",
+  "Unfit shehita",
+  "Status of notar",
+  "Tumat okhalin"
+ ],
+ "questions": [
+  "Why does a thief who makes a stolen animal kadosh not pay four and five?",
+  "How does designating an animal as a korban differ from selling it to another person?",
+  "Why does Rabbi Shimon distinguish between a korban the owner must replace and one he does not?",
+  "Under what conditions does notar become subject to tumat okhalin?"
+ ],
+ "quality": "good",
+ "terms": "animal thats blood pay slaughtered possession therefore korban doesnt food mishnah shimon replace whats called sprinkled stole five four makdish receive chayav even ganav owner yohanan amar dont eat means notar slaughtering sold still time tumat zirika beit hamikdash hes left ochalin opinion part should since sprinkle call cant didnt difference kaddashim make materet needs person rabbi responsible shekita youre allowed answer ayin considered eaten guy kodashim lakish nebi nibi reuvens selling sprinkling talking according already baalim back brought case chance come dami day ele good haomed inside kadosh laan lcha lezrok lord makes matering metametumat mizbeach mum must ochlin para process prove question rashi ready reason reb sale shimons slaughter spilled stolen though transfer without yesh add allah allow amud another becomes bet beyond bih burning byosei dalet distinction done dots ebi end friend ganaf hagelili happened hashem hold kizaruk kodoshinir kol lefnei line look lshem minute mitame mitametumat name need never night okhli omer outside owners patur paying pidjon pidyon previous raui rav rebbe rebunah reish remember reuven rish saying shechita shinir shochet similar someone sorry source spring stage steals stuff tamir technically third told top torah totally transferred tumah understand vav veamen vheh zayin 16th abishimon able actual afternoon agrees aharitika aleph alf ali alma amilta amun answers anymore arba asu asur azar azaz baal baalem baamum bachayyotan bachrayutan bachutz backwards baking banaa baruch behanaah behind bekaim bekol belonging belongs benefit bepenim best beth better big bil bishimons bishman bishmans bishmon bishmons blemish bohanan bshet burn bye came cannot challenging chayab church classified close comes coming comparable consecrating considering couple dalat days declares definition derive detania dumah earlier else ended enu ere eshes eshlakish everybody exact exactly excuse explains eye ezerika fact feed find first forget forgot fun gave gavoah ghanav goy great gunav guys haamanayi haish hakdesh halopidia hanaa hekdesh holds however ill intent ish isurei itolat izov january jew joe kalim kana kedushah ketsad ketzad kid kiddushah kifadu kutche lan learned least lefne leholam lflog lina liquids lists looks lose love machar magdish makdash making mamadish mamun man maraham mark master matiyah middle mikdash mimim mitameim morning myself nebedideh neither neshchat next nice normally notars obligated ochil ola olah order original overnight pachutz page party pasuk patool patul period pick piece pijon plus podeh point potential prescribed punta puzzle pyre rather rauy redeem redemption regular requires reuya safe saw scenario sense separa separat seven shamaim shammim shchita shechat sheenoh shehna shelo shem shichita shlameim shlamim shmo shrug stay stays stop sunset switch tahirah tama tamim tavach tavachum tell tells teret thank theres thief throwing thursday took touches transferring travel travels trenched trip true tuesday tuma umin uven vachakach vachutz valashchita valid vchamisha vechule vhey vilit vshem wasnt wednesday wheres words wow yikdish yoseg youd zelika",
+ "words": 2753,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

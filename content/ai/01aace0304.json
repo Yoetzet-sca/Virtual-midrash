@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:d9367f2c-b841-4fef-9a96-6e724e9212fd",
+ "title": "Zevaḥim 79 - Diluted Colors in Liquids",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Yehuda and the Principle of Ro'in",
+   "about": "impure bucket milk mikveh majority ro'in"
+  },
+  {
+   "at": 114,
+   "title": "Three Liquids in Masekhet Mikvaot",
+   "about": "spit urine hashaka me hatat Para Aduma"
+  },
+  {
+   "at": 361,
+   "title": "Answers of Abaye and Rava",
+   "about": "Rabban Gamliel derabbanan gezera exterior of vessel"
+  },
+  {
+   "at": 664,
+   "title": "Taste, Majority, and Appearance",
+   "about": "Rava min be-mino and min be-she'eno mino"
+  },
+  {
+   "at": 734,
+   "title": "Prohibitions and Hillel's Sandwich",
+   "about": "Resh Lakish Rabbi Elazar pigul notar Hillel"
+  },
+  {
+   "at": 943,
+   "title": "Zav Urinal and Saliva on Flax",
+   "about": "Masekhet Teharot washing out urine saliva nidda"
+  },
+  {
+   "at": 1230,
+   "title": "Mixtures of Blood on the Mizbeah",
+   "about": "dam pesulim dam ha-tamsit Rav Zevid Rav Pappa"
+  }
+ ],
+ "unsupported": [
+  "practice",
+  "mizbeah"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explores Gemara Zebahim Daf 79, examining Rabbi Yehuda's principle of ro'in and how liquids mix in a mikveh. He discusses whether prohibitions or misvot nullify each other, citing Hillel's practice of eating matza, maror, and the Korban Pesah together. He also analyzes mixtures of valid and invalid sacrificial blood and whether the Hakhamim make a gezera in the Bet HaMikdash.",
+ "subjects": [
+  "Zebahim Daf 79",
+  "Principle of ro'in",
+  "Mikveh and hashaka",
+  "Me hatat and Para Aduma",
+  "Abaye and Rava",
+  "Resh Lakish and Rabbi Elazar",
+  "Hillel Hazaken and the Korban Pesah sandwich",
+  "Earthenware vessel of a zav",
+  "Flax wet with saliva of a nidda",
+  "Dam ha-nefesh and dam ha-tamsit",
+  "Rav Zevid and Rav Pappa"
+ ],
+ "questions": [
+  "How does the principle of ro'in apply when dunking an impure bucket into a mikveh?",
+  "Why did Hillel eat the Korban Pesah, matza, and maror together in one sandwich?",
+  "Can prohibitions or misvot cancel each other out in a mixture?",
+  "What is the argument between the Tanna Kamma and Rabbi Eliezer about mixed sacrificial blood?"
+ ],
+ "quality": "good",
+ "terms": "water thats majority blood urine case make need bucket even theres different tameh mikveh tahor three still put taste roin wash mechatat min nullify pigul prohibited should wine color enough gezera kosher mishnah youre dam dama dont eat flax law likely liquid mino rabbi tanakh time times together touches zav according agrees comes consider first gezerah invalid makes milk opinion outside question saliva sufficient valid vessel yehuda appearance cases doesnt food full interposition maror mitzvot mixed notar permitted principle rav rebiyudah red second spit tamsit therefore whole back batel become hes kama look matzah mixture nida nullified papa pesach situations tamer theyre white zavid allowed animal another banan biyuda cant dilute diluted disagree everyone external general hanefesh hilal himself however immerse item laws liel making masechet matter mizbeach moist moves part person previous rabangam rabi rather rebi regarding remains revi rooyin sacrificial sense shechita sprinkle substance tamay thick third though true types used washes yudah absorbed against altogether amar answer application arguing ask asking author azar baraita becomes bedam called cancel cannot clean come contradiction contrast depending depends dip dried eats ebele either employs empty end everybody ezer follow gallon gamliel gemara gizera goes half hashaka interpretation koin korban lakish lama leezid letter level liquids made man may meat methodology minority nefesh nullification ones order overcome pasuk people pissulim problematic prohibitions putting rabban rare rava sacrifice sages sandwich seems separately shes since someone strong stuff sufficiently tada tahod tahol tanakhama teacher teharot thinks top tosefta type uda use washing wet whatever whereas words yet zavah abanan abaye abeliezer abeliyah absorb absorbent absorbs adds adonai adumah agree already although amen animals answers argues argument astringency away ayin bad baruch batir beeliezer berubah beta betaama beudah bieliazid big bimino bioda bor braita braithah bsheno carefully causes certain certainly challenge characteristic charm charsan cite cleaned completely consideration considered context contradict courtyard covers daf decree definitely desegile diameter didnt difference differently dilutes directly disagrees discussion drain drips dunk dunking earthenware ela eliezer eliyazer emits eno entire essence example fact falls farot female figure fill focus fulfill gave gets good gozrin halachically hamas happen hatamsit hazaken heres high hillel idea immersed impure initial inside itll itself judge kamah kaman karier kashya kedushah kezait kisses koban koshering laama lafa lashes learn learned ledamar lediit leniency leolam leroyin liable liarabinhu line lines liquidy lists literally looks lose mabav machlokad machloket machroket mah maim male maser masot massechet medaglaim medaglayim mederabanan merorim mid middle might mikdash mikvaot mikvehot mishomashke mixing moving must name nebi needed nevertheless next nitaarev non notad nowadays number often open opinions otherwise outcomes overpower pada pale pam pappah particular pasul period personal pesul pesulim pieces pigol piha pipe plus pot pour poured presents probably process prohibition proof proper proved punishable pure purpose puts quoting rabbis ravah reaches realize reb rebidah rebiyuda rebiyudahs regarded regular relate require resh rest rid rish rishon roov save saw scenarios separate shamat shanerok shani shel shelishi shemaat shenitameh shilishi significant significantly situation slightly soon special sprinkling squirting statement statements story stringent substituting supposed sure take takes talk talking tamatavsi tame tamseit tanaka tanakama taor tap tarek tastes teaches technically temple ten tenor tet tevila thread till tiny totally touch touched touching treating treats tub tuba tuma tumah udas unanimous understand urinal uses usually vafilu vamen veelitninhu vekatane vshen watered waters whether whiten whos wont wouldnt woven yehudas yishafech yishafek yishayach youll zevachim zevid",
+ "words": 3826,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

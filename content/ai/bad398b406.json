@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:dfky3jyx7",
+ "title": "Sha'arim baTefillah: Preceding Trouble with Prayer",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction to Sha'arim BaTefillah and Ahavat Hesed",
+   "about": "Sha'arim BaTefillah and the Hafetz Hayim"
+  },
+  {
+   "at": 47,
+   "title": "Humility in Times of Danger and Ease",
+   "about": "Marganita Taba and lowering oneself before Hashem"
+  },
+  {
+   "at": 97,
+   "title": "Preceding Trouble with Prayer",
+   "about": "Rabbi Shimshon Pinkas and Gemara on prayer before difficulty"
+  },
+  {
+   "at": 145,
+   "title": "The Purpose of Difficulties and the Forefathers",
+   "about": "Why the forefathers were barren and awakening prayer"
+  },
+  {
+   "at": 191,
+   "title": "Maintaining Connection to Prevent Hardship",
+   "about": "Constant humility and prayer to avert difficulties"
+  }
+ ],
+ "unsupported": [
+  "concept",
+  "drawing",
+  "sent",
+  "build",
+  "humble",
+  "relationship",
+  "maintaining",
+  "times",
+  "ease",
+  "spared",
+  "purpose",
+  "prevent",
+  "hardship"
+ ],
+ "claims": [],
+ "summary": "This class discusses the concept of preceding trouble with prayer, drawing from the sefer Sha'arim BaTefillah by Rabbi Shimshon Pinkas and the Hafetz Hayim's work Ahavat Hesed. It explains that difficulties in life are sent to awaken a person to pray and to build a closer, humble relationship with Hashem. By maintaining that humble connection and turning to Hashem even in times of ease, a person can be spared from suffering.",
+ "subjects": [
+  "Sha'arim BaTefillah",
+  "Rabbi Shimshon Pinkas",
+  "the Hafetz Hayim",
+  "Ahavat Hesed",
+  "Marganita Taba",
+  "Preceding trouble with prayer",
+  "Purpose of difficulties in life",
+  "Prayers of the forefathers",
+  "Humility before Hashem"
+ ],
+ "questions": [
+  "What does it mean to precede trouble with prayer?",
+  "What does the Hafetz Hayim teach in Marganita Taba about humility in prayer?",
+  "Why does Hashem bring difficulties and hardships upon people?",
+  "Why were the forefathers barren for so many years?",
+  "How can maintaining constant humility and prayer protect a person from hardship?"
+ ],
+ "quality": "good",
+ "terms": "person hashem always connection tefillah chaim hes himself front anger ben chafetz come difficulties difficulty gem needs order should theres time able ahavat already called chesed children class connect feeling feels gemara house humility life lowering marganita means miriam need pinkas pray precede remember sefer situation strengthen tabah therefore tzaddik tzara writes acts almost amo atheist awaken barren bat bsakana call careful certain chafet chaya chode closer currently day desperate didnt donated dont easier end english enjoys essay even explained explains felt focus forefathers foxhole good great guaranteed hachmaah harder hashems help kick knows leader lelui lizahir long longer loved lower lowers ltsaraah makdim make man mavshim mazah meorehr mishmat moment morning moshe noheg nowhere people perfect perform prayers praying prize protected rabbi rabbis refuge sadistic sarah saved shem shiarim shimshon shirei shlama sick sigula sometimes special sper starting step strongest suffer tell tells thats theyre todays tough translate translated try turn turning type tzamo vaa vin walks wants welcome weve wonderful wont work yahu yisrael yisurim yom youre yourself",
+ "words": 624,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:pg5qeczca",
+ "title": "Tefillah: Preparing for Connection and Dialogue with Hashem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tefillah as a Conversation with Hashem",
+   "about": "tefillah dialogue and two sides wanting to meet"
+  },
+  {
+   "at": 93,
+   "title": "Making Hashem Will the Conversation",
+   "about": "mafik rason and the work of tefillah"
+  },
+  {
+   "at": 139,
+   "title": "The Rambam on Devekut and the Physical",
+   "about": "the Rambam spirituality physical needs and thoughts on Hashem"
+  },
+  {
+   "at": 234,
+   "title": "Showing Interest and Receiving Help",
+   "about": "haba letaher mesayein lo and showing respect"
+  },
+  {
+   "at": 285,
+   "title": "Preparation Steps Before the Amida",
+   "about": "Pesuke DeZimra Shema relaxing and coming early to shul"
+  }
+ ],
+ "unsupported": [
+  "taking",
+  "making",
+  "receiving",
+  "preparation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses tefillah as a dialogue and conversation between a person and Hashem. He explains the Rambam's teaching on how thoughts on Hashem create devekut while physical needs create separation. Rabbi Mizrachi suggests taking time to sit, relax, and prepare before tefillah so that Hashem also wills to meet with us.",
+ "subjects": [
+  "Tefillah as a dialogue",
+  "Sefer Shearim BeTefillah",
+  "Rav Pincus",
+  "The Rambam on spirituality and devekut",
+  "Physical needs and separation from Hashem",
+  "Thoughts on Hashem (Mahshaba)",
+  "Haba letaher mesayein lo",
+  "Pesuke DeZimra and Keri'at Shema",
+  "Preparation before the Amida"
+ ],
+ "questions": [
+  "How does tefillah function as a conversation between a person and Hashem?",
+  "According to the Rambam, what creates devekut with Hashem?",
+  "Why do physical needs separate a person from Hashem?",
+  "How can a person prepare before starting the Amida?",
+  "What steps can a person take in shul to show they want to speak with Hashem?"
+ ],
+ "quality": "good",
+ "terms": "hashem speak youre connected tefillah therefore interested minute person pray show thats come conversation order showing take talk close connection dependent dialogue explains extra give giving good meeting need obviously persons physical prepare respect side wants automatically away comes coming concept deserves early great interest mishmat morning needs ourselves place proper separate shul slowly someone talking theres tremendous try whats work yourself able ala amidah amu anyone automatic avodah bad bars baruchu based begin ben berachot betalk breakfast breathe bring business call cant class clear closeness continue convince correct course day devekut difference doesnt donated dont duty eat either even every farther glue goes habal hashems haslacha heart help however include inyan kadosh keeps khola kiryat lab laura listening machshava mafik make may mention mentioned mimenu mincha mind minutes misseyyain mitzrayim moment moshe never part parties party pesuchet pincus possible praying probably properly pushes rabbi rabbis rambam rammam ratzon rav reason reforah relax remove ruchniyut salmovi saying scary separation shaarim shamayim sheer shema shemsh should sides sit sleep somewhat spiritual spirituality start stops strong studying sufrid suggest tahel tell tells thank thoughts tiffy time todays tomorrow trying understand upon walks welcome whatever whether whos wonderful working worth wrong yad yidbarach yisrael yitzchia yutif zemra",
+ "words": 998,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

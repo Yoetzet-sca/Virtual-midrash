@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3kOW3bkh7PYpRZPod91xQs",
+ "title": "Rabbi Ike Hanon – Vayakhel-Pekudei-HaHodesh | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Vayakhel and Gathering on Shabbat",
+   "about": "Moshe, congregating the people, Har Sinai, shul"
+  },
+  {
+   "at": 140,
+   "title": "Pekudei and the Mishkan as Collateral",
+   "about": "Rashi, Rav Asher Weiss, mashkon, Bet HaMikdash"
+  },
+  {
+   "at": 300,
+   "title": "HaHodesh and Sanctity of Time",
+   "about": "Kiddush HaHodesh, slaves, freedom, Rabbi Yitzhak Mirsky"
+  },
+  {
+   "at": 421,
+   "title": "The Hafetz Hayim on Money and Time",
+   "about": "Hafetz Hayim, value of time, Kedushat HaZeman"
+  },
+  {
+   "at": 466,
+   "title": "Hakham Ovadia Yosef on Making Use of Time",
+   "about": "Hoshana Rabba, misvot as clothing, Yetser Hara, learning"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "introduced",
+  "connects",
+  "asher"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses themes from the portions of Vayakhel, Pekudei, and HaHodesh. He shares Midrashic lessons on gathering in shul on Shabbat, explains why the Bet HaMikdash was taken as collateral, and discusses the sanctity of time introduced through the first misva given to the Jewish people. He connects these ideas with teachings from Rav Asher Weiss, Rabbi Yitzhak Mirsky, the Hafetz Hayim, and Hakham Ovadia Yosef.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "Parashat Pekudei",
+  "Parashat HaHodesh",
+  "Gathering in shul on Shabbat",
+  "Rashi",
+  "Rav Asher Weiss",
+  "Bet HaMikdash as a mashkon",
+  "Kiddush HaHodesh",
+  "Kedushat HaZeman",
+  "Rabbi Yitzhak Mirsky",
+  "The Hafetz Hayim",
+  "Hakham Ovadia Yosef"
+ ],
+ "questions": [
+  "Why did Moshe Rabbenu gather the Jewish people before teaching them the laws of Shabbat?",
+  "Why does the Torah repeat the word Mishkan at the start of Parashat Pekudei?",
+  "How does Rav Asher Weiss explain the concept of the Bet HaMikdash being taken as collateral?",
+  "Why was sanctifying the new month the first misva given to the Jewish nation before leaving Egypt?",
+  "What story did Hakham Ovadia Yosef tell about the Yetser Hara and making good use of waiting time?"
+ ],
+ "quality": "good",
+ "terms": "time jewish people hashem shabbat youre collateral first money thats mishkan back hamikdash take waiting moshe rabbi theres theyre torah watch word bet egypt god mashkon midrash mitzvah mitzvot teach congregate give goes great learn mikdash month parasha read should twice valuable vayakel beautiful break charge come coming customers doesnt dollars explains gives guys hell hint immediately important kiddushat leave lesson make million opens parashah parashat rabbeinu rashi ready relationship slave tells wants amen beginning begins beit book bus centuries class clothing comes congregated context custom everybody expression finally free gather hachodesh haziman hes idea ill israel keep kill killing knis learning leaving listen loan master mountain need new nisan productively rather sanctify sanctity satan saying send slaves sleep spoke start starts story takes traffic tremendous use using whatever whats adorned always amim analogy answer appointment asset attend away azman bare bate batemidrash bekneset beta bring buses busy call called cant chachamovad chayim classes clock comment commentaries common commute conclude congregating consider continues counts crown delayed destroyed destruction destructions dirasha dont dwell dwells ecclesiastes end entire even every evil exactly except excited exists experience famous flight follow follows forbid formula freed fully gathering gathers gets getting given good hadesinai hafetz hakhodash hakhodesh hamishkan happens har hara hate holy hoshana importance inclination judaism judgment kafnun kiddush knows lavashiti laws learned lender line lishkon looking love loyal makes mashken masters meaning means mem mictas midnight mirsky morning named navi nay neshama never night number observe opportunity opposite owners parashiyot pekude pekudeh person personal persons phone pikudeh pikudim portion practice precious prefer privilege productive quotes raba rabbis rav remez root sanctified sanctifying saw schedule second sedek shechina shenit shi shne shodesh shul sigula sinai single sinned sinning sins sitting specifically stand store stuck surashi sure synagogue taken taking talk talking talks teaches teaching tehillim tell term thank thought thoughts three today together told took try turn unique used uses usher value vayakhel vayakhil vayakil veta wasted weiss werent wonder work working works world wrong years yetzir yitzhak youll",
+ "words": 1701,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

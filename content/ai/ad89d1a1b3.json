@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:de8573fc-90b6-4eea-9252-96309a4cf04b",
+ "title": "Zevaḥim 78 - Milk-veh",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Blood mixed with water, wine, or other blood",
+   "about": "Mizbeach, wine, water, Rabbi Yehuda, nullification"
+  },
+  {
+   "at": 243,
+   "title": "Order of liquids mixing",
+   "about": "Rabbi Yochanan, stream of blood, permanent nullification"
+  },
+  {
+   "at": 370,
+   "title": "Dichuy and covering the blood",
+   "about": "Rav Papa, misvot, bird blood, dirt"
+  },
+  {
+   "at": 421,
+   "title": "Prohibited meats mixed together",
+   "about": "Resh Lakish, pigul, notar, tameh, lashes, warning"
+  },
+  {
+   "at": 649,
+   "title": "Wheat flour and rice flour",
+   "about": "Masekhet Challa, taste, majority, Pesah"
+  },
+  {
+   "at": 821,
+   "title": "Min bemino and min beshe'eno mino",
+   "about": "taste, volume, estimating substances"
+  },
+  {
+   "at": 995,
+   "title": "Bucket with white wine or milk in a mikveh",
+   "about": "tevilah, interposition, red wine estimate"
+  },
+  {
+   "at": 1158,
+   "title": "Tanna Kamma and Rabbi Yehuda",
+   "about": "majority in mikveh, Rabbi Yehuda, batel"
+  }
+ ],
+ "unsupported": [
+  "status",
+  "determines",
+  "cases",
+  "involving",
+  "dipping",
+  "holding"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the status of sacrificial blood that gets mixed with water, wine, or other blood before being placed on the Mizbeach. He discusses whether prohibited foods nullify one another and whether taste or majority volume determines the status of a mixture. He also explores cases involving dough of wheat and rice flour, as well as dipping a bucket holding white wine or milk into a mikveh.",
+ "subjects": [
+  "Sacrificial blood mixed with water or wine",
+  "Dam HaNefesh and Dam HaTamsit",
+  "En dam mevatel dam",
+  "Dichuy and covering blood with dirt",
+  "Resh Lakish on pigul, notar, and tameh",
+  "Taste versus majority in mixtures",
+  "Dough of wheat flour and rice flour",
+  "Putting a vessel with white wine or milk into a mikveh"
+ ],
+ "questions": [
+  "What happens if sacrificial blood mixes with water, wine, or non-sacrificial blood?",
+  "Does dichuy apply to the misva of covering blood with dirt?",
+  "Why is someone not liable for lashes when eating a mixture of pigul, notar, and tameh?",
+  "When does a mixture follow taste rather than simple majority?",
+  "Can a bucket holding white wine or milk become tahor in a mikveh?"
+ ],
+ "quality": "good",
+ "terms": "blood water wine taste min majority thats dont consider different case even nullified pigul theres flour lashes still comes follow look mishnah mixed valid full kosher prohibited sacrificial therefore looks mizbeach gets put wheat white youre batel cant dam dama falls give gives meat mino rice true warning bucket chala color eat fact good invalid law mikveh milk mixture notar red regarding take theyre together use vessel watery according answer bimino considered cover doesnt dunk goes hes make might non pale piece proper rather second substances talking three throw types another became beudah bmino cannot contrast deoraita dirt eliezer fell fine first giving however liable long minority number omino opinion pasul permanently problem question revi rov rule should smaller supposed tameh tamsit though uda words against anymore apply back bad based basin becomes beedam behuda beidam bemino besheen bird bsheno called came certainly chalat challenge chaya considering depends distinction dough drain estimate following foods gemara hatamsit inside itself kama kezayit lakish last later leama learned less level line liquid machloket matter mid midoraita minah mix moment nefesh nesh nullify otherwise papa permitted prohibition prohibitions punishable rabbi ratio read rebih replace sacrifice shechita soon source statement substance sufficient tahod tanakh tastes tasty therell whatever whole yishafek adev adonai agrees allowed alone already amad amen anyone appearance around asa ask asked asks assuming ate bachanan barayta baruch bdubah behemah bemisvat besheenomino big bilo bino bishin bmina bminoah bottom braitha bshen btaama call care category challenges change changes chitin cite collect combining come coming commandment compared conceptually conclusion consistent continuation correct courtyard covering dechui define definitely deli dichuy dilute dip disagree disagrees doraita drop dunked eating ela enoken eorayta erdam evatel eventually every example explains face falling fills fulfill fully furthermore getting guys half hanefesh hayah hebate heres humayim ilu ilumayim immediately important impossible insert instead interposition item items keep keeps kemin kiish kisui kohen korban lakishs lavan leave lefishen leniency lenyan leolam liquids listen longer looked looking made makes makhloket making masechet mass mativ matzah meats midaodayta middle midirabana midorabanan mikvah minatirat mitzvah mitzvot must netarev new next nidcheh night nita notad notat nothing nullification offering omed ones onto order orez partially particular patoot perbedded person pesach physically pisulim placed point principle produce proof punished purpose putting qualify quarter quarters quote quoted rabbanan rava rebi remember required resh reshachish reshrakishs reshtakish rest risa rishnan roino sacrificed saying seems seorin shaer sheen shema shi shiut similar simple simpler simply smishna snapshot someone sprinkle squirts stream streamed stringency stronger stuff taama tahor talk tamay tamer tanahehi tanahim tanakama tanakhama tanya teaches tell terms tevila tevilah time totally touches treat type uncertainty underneath used using veamen veimlav veod versa versus vice vim volume wasnt went whats within wont wouldnt wrong yain yehuda yehudah yesh yet yochanan youd youll",
+ "words": 3399,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3hLTHWRvSgfRnYEAgvcMo9",
+ "title": "Rabbi Ike Hanon – Vayikra: Maximizing Our Potential | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rashi on the Voice in the Ohel Moed",
+   "about": "Hashem calling Moshe, voice reaching only Moshe, not extending beyond the tent"
+  },
+  {
+   "at": 46,
+   "title": "The Strength of Hashem's Voice",
+   "about": "Tehillim, Kol Hashem bakoah, loud voice confined to the tent"
+  },
+  {
+   "at": 91,
+   "title": "Rav Shmuel Berenbaum on Hearing the Call",
+   "about": "Why Hashem spoke loudly, developing oneself, maximizing potential"
+  },
+  {
+   "at": 138,
+   "title": "The Rambam and Reaching One's Potential",
+   "about": "Rambam on being like Moshe, levels of prophecy, fulfilling personal potential"
+  }
+ ],
+ "unsupported": [
+  "opening",
+  "perashat",
+  "rather",
+  "sharing",
+  "capacity",
+  "references",
+  "emphasize",
+  "person",
+  "strength"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the opening of Perashat Vayikra, where Hashem speaks to Moshe from the Ohel Moed in a voice that did not extend beyond the tent and was heard by no one else. He questions why Hashem spoke in a booming voice rather than a quiet one, sharing an explanation from Rav Shmuel Berenbaum about developing the capacity to hear. He also references the Rambam to emphasize that every person has the ability to maximize their own potential like Moshe Rabbenu.",
+ "subjects": [
+  "Perashat Vayikra",
+  "Moshe Rabbenu",
+  "Ohel Moed",
+  "Rashi",
+  "Tehillim",
+  "Kol Hashem bakoah",
+  "Rav Shmuel Berenbaum",
+  "the Rambam",
+  "Maximizing personal potential"
+ ],
+ "questions": [
+  "What does Rashi point out about Hashem's voice calling to Moshe from the Ohel Moed?",
+  "Why did Hashem speak in a booming voice if it did not travel beyond the tent?",
+  "How does Rav Shmuel Berenbaum explain why only Moshe heard the voice?",
+  "According to the Rambam, in what way can every person be like Moshe Rabbenu?"
+ ],
+ "quality": "good",
+ "terms": "moshe voice hashem heard loud didnt hear potential speak whats anybody dont nobody rambam tent thats theres able answer booming either first lesson low moed ohel rashi sound tells ability another bakoach beautiful behind berenbaum bet beyond book called calls cedar definitely developed ears else enough ever every everybody explains explanation extend famous great hakol himself holech indoor indulge jew kabbalat kol level limited live make maximized meaning might mosheh new oil order points prophecy quote rabbein rav reach read reason righteous shabbat shmuel smashed spoke still strong tehilim tell terms thanks thought trees use used using vaikra vyikra wasnt wicked yerogam youll",
+ "words": 526,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

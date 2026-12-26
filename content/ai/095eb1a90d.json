@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2293255301",
+ "title": "When to \"Tell More\" About Yesiat Misrayim",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A grandfather's swift Magid",
+   "about": "skipping Divrei Torah during Magid and saving them for the meal"
+  },
+  {
+   "at": 121,
+   "title": "Grabbing matza so children do not sleep",
+   "about": "interpretations of the Beraita in Rashi, the Rambam, and Shulhan Arukh"
+  },
+  {
+   "at": 236,
+   "title": "Three explanations in Mishna Berura",
+   "about": "Sha'ar HaSiyun on eating quickly, feeding children, and reaching the meal"
+  },
+  {
+   "at": 389,
+   "title": "Telling more during the meal",
+   "about": "the Abarbanel, Kolbo, Ritva, and Rashbam on the story of the five rabbis"
+  },
+  {
+   "at": 557,
+   "title": "The Rambam on expanding during Magid",
+   "about": "Hilkhot Hames UMatza and explaining Arami Oved Avi during Magid"
+  },
+  {
+   "at": 739,
+   "title": "Keeping children engaged on Leil Seder",
+   "about": "balancing swift Magid with longer discussions after Mosi Matza"
+  }
+ ],
+ "unsupported": [
+  "expand",
+  "acting",
+  "expanding"
+ ],
+ "claims": [],
+ "summary": "Rabbi Avi Harari discusses whether to expand on the story of Yesiat Misrayim during Magid or later during the meal at Leil Seder. He reviews the Beraita about acting swiftly so children do not fall asleep, citing explanations from Rashi, Shulhan Arukh, the Mishna Berura, the Rambam, and the Abarbanel. The discussion addresses how to keep children awake and engaged while fulfilling the mitzva to tell the story.",
+ "subjects": [
+  "Leil Seder",
+  "Magid",
+  "Yesiat Misrayim",
+  "Shulhan Arukh",
+  "Mishna Berura",
+  "Sha'ar HaSiyun",
+  "the Rambam",
+  "the Abarbanel",
+  "Rashbam",
+  "Ritva",
+  "Hilkhot Hames UMatza"
+ ],
+ "questions": [
+  "Should lengthy Divrei Torah be shared during Magid or during the Seder meal?",
+  "What does the Gemara mean when it says to grab matza so children do not fall asleep?",
+  "How does the Mishna Berura interpret the Shulhan Arukh's statement to eat quickly?",
+  "According to the Abarbanel, when did the story of the five rabbis in the Haggadah occur?"
+ ],
+ "quality": "good",
+ "terms": "children should time eating magid pesach youre mitzvah thats torah might engaged later matzah meal questions quickly writes even grandpa haggadah harambam keep words aruch certain eat gemara hasiyun leil rabbis seder shaar conversation dont entertained getting kol long mishnah passage sleep told yishnu asked asleep divrei everyone fall family five grab interpretation interpretations section shulchan tell telling truth abar ago angle arami ask awake bam come diver earlier elongate final following food give giving haram ill lengthy maaseh make meaning means mentioned night ovedavi per person place quick read relevant result seems shil shohan story supposed swift take used written zevach able according afterwards already alternatively although always anyone approach appropriate appropriately ate back bar beginning benel beraitah brah called causing clear commentary continuing course detail different distracted divret egypt elongated explained extra fact felt find first forth fulfilled fulfillment goes good grandchildren haakila halakha hasty hatinokot hotvin ideal kolbo leave lechol lemaher likewise longer lose making man matzot may mention meshubach middle misaim mitzrayim morning need older order part perek pesachim point rabbi rashvam real regards respect rishonim save second shelo shi speak speed stories swiftly theyre three times tinokot turn version wasnt wasted week whether without worth years yisrael young ability absolutely accordingly achar actual addressing adds adonai adults afichot afikomin afilu age akiva alef alehema aleph allowed amen amudalif anhotvin answer answers appealing appreciated approaches appropriateness arguing aruchas aspect attuned aware baa baruch bat become bed beforehand belis berbili berebi beroshot beruah bet blele bneu boy bshvil bsyamitzrayim bsyat btzim call came cause chachamim chakha chewed child chotfin close codified conduct confronted consideration consistent continuous contrary core couch counterproductive cranky cutting daf dalet dav decide derasha describe describing description detailed determine deveret didnt difficult dii dipping direction disagree divar divarim doesnt durrah early easiest eats egozim either elongating else emerges ends engage engagement engaging enhance ensure entertaining erev exactly exposing ezeh ezer finish focused follow fulfill fulfilling full furthermore gave gematriot generation gives glance gmor grain grandfather grandparents haamrin hachamim halacha hamad hamarbe hamarbeh hamarbele hamed hameh hameshubah haparasha hapebiz happens harambams harazah hard harez harize hatsiyun hazal hear hilchot honestly hotef hour house hurry idrosh ikar imagined initial interject interpret interpreted interpreting intuit involved involvement isnt kdesh kearam kept kids klayot knew kodem koftet kosot kovtet kulanu lean leaning lecture leel lengthier leolam leyishnu life line literally look losing lots love lsaper maarich maaseb maintain majority manibah marbeh masah masech matah matter matza meinav mentality mindset minutes mishraim mitzvot moments moseph mosif motzi mouth mozi mpreshe nature never nibah nishetana notwithstanding number nuts objective onward opportunity opposed others pace past people peppered perekhav perekzah perform perhaps perushim picking plan posgims practicing praised praiseworthy preaching primary proof prophesying put question raavad rai rashbam rashi reading realizing rebiliezer refer references referring repeated rest revealing ritba ritva saif sapeh saper school seared sedarim seem sentence sentences seriously servitude sets settle shaal shalom sheela sheelo shel short show sipu sipur situation slave sleeping sorts specifically stages start starts starving statement stay steady stealing stop strongest stuffed suggested sumatza taken talks tefillah tells terms teshuba themselves theory theres theyll third though throughout thrown together took tried true tumatza understand unsettled veamen velel velo vetorah vhu view vision vshir vzehaya werent whatever whole wise wont word yada yamsayim year yeshia yisiyam yitzhak younger zayin zion אומר",
+ "words": 2354,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

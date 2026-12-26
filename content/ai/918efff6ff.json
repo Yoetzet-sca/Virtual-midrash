@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:xeysu8ywc",
+ "title": "Tefillah: Praying with Kavanah and Avoiding a Burden",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to tefillah keba",
+   "about": "halakha cited in Gemara and Shulhan Arukh regarding tefillah keba"
+  },
+  {
+   "at": 47,
+   "title": "Two definitions of keba",
+   "about": "treating prayer as a burden versus lacking tahanunim"
+  },
+  {
+   "at": 93,
+   "title": "Fulfilling the obligation of prayer",
+   "about": "whether one is yose and praying with genuine feeling"
+  },
+  {
+   "at": 139,
+   "title": "Asking Hashem for one's needs",
+   "about": "praying for life, health, parnasa, and teshubah"
+  },
+  {
+   "at": 230,
+   "title": "Shifting perspective to achieve kavanah",
+   "about": "viewing tefillah as an opportunity to speak with the Creator"
+  }
+ ],
+ "unsupported": [
+  "proper",
+  "contrasting",
+  "manner",
+  "emphasizing",
+  "should",
+  "genuinely",
+  "sustenance",
+  "recognizing",
+  "speak",
+  "attain",
+  "definitions",
+  "fulfilling",
+  "shifting",
+  "perspective",
+  "achieve"
+ ],
+ "claims": [
+  "Rabbi Mizrachi discusses the proper mindset for prayer, contrasting tefillah keba with praying in the manner of tahanunim. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi discusses the proper mindset for prayer, contrasting tefillah keba with praying in the manner of tahanunim. The class explores why prayer must not be approached as a burden, emphasizing that one should genuinely ask Hashem for life, health, and sustenance. By recognizing tefillah as a personal necessity and an opportunity to speak with the Creator, a person can attain greater kavanah.",
+ "subjects": [
+  "Tefillah keba",
+  "Tahanunim",
+  "Kavanah in tefillah",
+  "Shulhan Arukh",
+  "Gemara",
+  "Amidah",
+  "Parnasa",
+  "Teshubah"
+ ],
+ "questions": [
+  "What does it mean for a person to make their tefillah keba?",
+  "What is the difference between praying as a burden and praying with tahanunim?",
+  "Why must a person view prayer as a personal necessity rather than an obligation imposed on them?",
+  "How does changing one's perspective on tefillah lead to greater kavanah?"
+ ],
+ "quality": "poor",
+ "terms": "tefillah need pray asking hashem person come feel burden change able ask beg berachot brings difficult doesnt hes hold makes needs soon already amidah ben brought changes class comes dont entire gemara gift give good hell help ill kabas life lottery means negemarah number opinions prays rabbi someone starts tahanunim talk times win wonderful words yotzeh accustomed allah amazing amitiragel answered approach approaching aruch aware baze becomes bonus called cant closer coming continue correctly course creator day diavad donated enjoy especially feeling find first frees gloria goes great guide hamid hanonym health hey himself however instead involved israel kavana kavanah keba kebabs khair lab layleen lights lives living long loran mashiach minds mine morning moshe must naluk necessary necessity neck never note obligation opinion opportunity padna people pinkestern praise prayed prayer praying quality read reading real realize reflection requirement rott sak salman serve set severity shaarimba shabbat shalom shemak shemish shukhaa shul shulchan start starting supplication takes tefillot teshubah thanking tiffy time today tremendous type view ways welcome whatever whats works yoke yose zifat",
+ "words": 814,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

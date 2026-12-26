@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6GZ3F0XvyAegHwTWV8DUGF",
+ "title": "Rabbi Ike Hanon – 2 or 3 Matzot at the Seder? | Passover",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Meanings of Lechem Oni",
+   "about": "Gemara explanations of poor man's bread and broken matzah"
+  },
+  {
+   "at": 92,
+   "title": "Debate Over the Number of Matzot",
+   "about": "Rif and the Rambam versus Rashi and Tosafot"
+  },
+  {
+   "at": 140,
+   "title": "Shelemot and Lechem Mishneh",
+   "about": "Whole loaves and adding a broken matzah"
+  },
+  {
+   "at": 187,
+   "title": "The Opinion of the Netziv",
+   "about": "Broken loaves and the exception at the Seder"
+  },
+  {
+   "at": 233,
+   "title": "Shulhan Arukh on Three Matzot",
+   "about": "Why three matzot are used at the Seder"
+  }
+ ],
+ "unsupported": [
+  "contrasting",
+  "insight",
+  "decides",
+  "matter",
+  "number"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the debate over whether to have two or three matzot at the Seder. He analyzes different explanations of lechem oni in the Gemara, contrasting the views of the Rif and the Rambam with Rashi and Tosafot. He also addresses an insight from the Netziv and explains how Shulhan Arukh decides the matter.",
+ "subjects": [
+  "Lechem Oni",
+  "Lechem Mishneh",
+  "Matzot at the Seder",
+  "The Rambam",
+  "The Rif",
+  "Rashi",
+  "Tosafot",
+  "The Netziv",
+  "Shulhan Arukh",
+  "Hamotzi"
+ ],
+ "questions": [
+  "Why does the Gemara describe matzah as lechem oni?",
+  "How many matzot do the Rif and the Rambam say to have at the Seder?",
+  "Why do Rashi and Tosafot say that three matzot are needed?",
+  "How does the Netziv explain the position of the Rif and the Rambam?",
+  "Which view does Shulhan Arukh follow regarding the number of matzot?"
+ ],
+ "quality": "good",
+ "terms": "broken full matzah thats lechem three bread matzot need oni ones theres always answer poor seder rambam tosafot understand cant hamotzi mans never rashi use youre accept accepted according addition amen break considered dont easy eat eats everybody exception fact follow gemara hold interesting lech loaves magidh mishneh person rif rifa second shabbat speak sure take thank therefore time wasnt whats whole word achila add alav allowed already ani another arif baruch based basis berachav board bomb botea boxes brachav call case center check coming common conserves countries counts debate defendant different differently doesnt donim ead eggs enriched eve even every explanation fascinating find first flour focus give gmanah gmaraz good great greek hamauti harbeder hashem high home however ingredients iqmanah jewish kosher laanot lacking leads lechemoni leham literally loaf lobes magid mahloque making man massah matsoi mentioned middle mishnah mitzvah months morning motiq nambam needed netziv nitziv otherwise perfect pidousaah pieces pirousa pirusa plain practice present rabbis reciting refers regular represent saying sede sedev separate shelemot sheonim shileimoth shohanaduch sides stakes standard sugar summarize supposed sweet tegmanah terms though thought tool tosafor tov translate understanding understands universal using versus water ways wheres yishneh yom youll",
+ "words": 943,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

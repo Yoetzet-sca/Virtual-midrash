@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ckv3pmfi9",
+ "title": "Tefillah: The Importance of Preparation for Kavanah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rav Shimshon Pincus and the Rambam on Kavanah",
+   "about": "Shearim BaTefillah, Rambam, standing before the King"
+  },
+  {
+   "at": 47,
+   "title": "Waiting Before Amidah in the Shulhan Arukh",
+   "about": "waiting before prayer, Pesuke Dezimra, dalet amot in Minha"
+  },
+  {
+   "at": 147,
+   "title": "Gemara Berachot and Preparing with Joy",
+   "about": "Gemara Berachot, Rashi, avoiding sadness and anger"
+  },
+  {
+   "at": 243,
+   "title": "Entering the Palace of the King",
+   "about": "Yerushalmi, knocking on the door, closeness to Hashem"
+  },
+  {
+   "at": 350,
+   "title": "Why Concentration in Tefillah is Difficult",
+   "about": "talking to a friend versus talking to oneself"
+  }
+ ],
+ "unsupported": [
+  "teachings",
+  "enables",
+  "cites",
+  "taking",
+  "allows"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the teachings of Rav Shimshon Pincus in Shearim BaTefillah regarding how preparing before tefillah enables a person to have kavanah. He cites the Rambam, the Shulhan Arukh, and the Gemara in Berachot about waiting and focusing before the Amidah. He explains that taking preparation like Pesuke Dezimra and Ashre seriously allows one to enter the palace of the King to pray.",
+ "subjects": [
+  "Rav Shimshon Pincus",
+  "Shearim BaTefillah",
+  "the Rambam on kavanah",
+  "Shulhan Arukh on waiting before tefillah",
+  "Dalet amot before Amidah in Minha",
+  "Pesuke Dezimra",
+  "Gemara in Berachot",
+  "Rashi",
+  "Ashre before Minha"
+ ],
+ "questions": [
+  "Why does the Shulhan Arukh say to wait before praying the Amidah?",
+  "What does the Rambam teach about clearing one's thoughts before tefillah?",
+  "What should a person do if arriving at Minha while the congregation is already in the Amidah?",
+  "How does preparation help a person focus throughout the entire Amidah?",
+  "Why does the Gemara in Berachot prohibit praying out of sadness or laughter?"
+ ],
+ "quality": "good",
+ "terms": "person youre tefillah pray talking able properly kavanah king amidah hashem hes lord rings take concentrate concept himself order palace proper speak theres cant course kings prepare supposed therefore away comes door explains geulat hard hear imagine long need preparation someone standing time without another anyone ashere beforehand berachot berakhah called cannot class close concentration doesnt dont enter essence full gemara good hachanah halakha hours kavana mencha never obviously ourselves part point prays preparing president rabbi rambam room samukh saying screaming seriously sitting someones steps talk telling tells thank thats three wait waiting whats yourself ability absimshen advice almost amot anger anywhere applies areas argument aruch ashre ask back barakot batefilah beginning begins beloved ben besides bezat big bin brings btefilah chazal chazalah clear clearing closeness come comforting dalet david day deeper different difficult donated end enjoyment entered entering entire ever explanation fact filah focus forward foundation friend friends front gabbas give goes guy hak hakadu hakavanah halacha halachot half heard hearing hour however impossible inyan iyan kavanaugh kiryat knocks lack lacks lailu laughter laziness learn least leave life listening lohre lose machshavot make masaket mashaa meakibet mechaven menyan mikola mind minds mitzrayim mitzvah moment morning moves needs neshmat noticed open opens outside people pesuket pincus pinkas praise prayer prepared raji ran rashi rav reaches reason recommended refuaah required run runs sadness salma seem sees sefer shabbach shaim shalama shaleen sharim shema should shul shulchan shulchanan shumshin similar simple skip somek sometimes somewhat sorry start started starts straight studying tall tefila tefilah tehillah thought thoughts tifiva till todays torah vivian walk ways welcome whole whos wonderful words writes yerushalmi yesod youll zimra zochair אלא מיתוח מצווה שמךה",
+ "words": 1269,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

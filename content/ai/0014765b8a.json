@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2292684572",
+ "title": "Seudah Shelisheet on Yom Tov?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Tur and the Rosh on Yom Tov meals",
+   "about": "Tur Siman Taf Kof Kav Tet, Rosh, three meals"
+  },
+  {
+   "at": 56,
+   "title": "The Rambam in Hilkhot Shabbat and Bet Yosef",
+   "about": "Hilkhot Shabbat, wine, two loaves, Bet Yosef interpretation"
+  },
+  {
+   "at": 175,
+   "title": "The Rambam in Hilkhot Yom Tov",
+   "about": "Hilkhot Yom Tov, day routine, morning and afternoon meals"
+  },
+  {
+   "at": 292,
+   "title": "Rosh and Shulhan Arukh on the third meal",
+   "about": "Rosh, Rabbi Yosef Karo, Shulhan Arukh"
+  },
+  {
+   "at": 343,
+   "title": "The man in the desert and the Levush",
+   "about": "Masekhet Shabbat, Moshe, three times hayom, double portion of man, Levush"
+  },
+  {
+   "at": 438,
+   "title": "Halakha lemaaseh on Yom Tov meals",
+   "about": "Shulhan Arukh, two meals, rejoicing on Yom Tov"
+  }
+ ],
+ "unsupported": [
+  "eats",
+  "rulings",
+  "desert"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether a person eats three meals on Yom Tov as one does on Shabbat. He analyzes rulings of the Tur, the Rosh, the Rambam in Hilkhot Shabbat and Hilkhot Yom Tov, and Rabbi Yosef Karo in Bet Yosef and Shulhan Arukh. He also considers an explanation from the Levush regarding joy on the holiday.",
+ "subjects": [
+  "Seudah Shelishit on Yom Tov",
+  "Tur Siman Taf Kof Kav Tet",
+  "The Rosh",
+  "The Rambam",
+  "Rabbi Yosef Karo in Bet Yosef",
+  "Shulhan Arukh",
+  "Masekhet Shabbat",
+  "The Levush",
+  "Double portion of man"
+ ],
+ "questions": [
+  "Does a person eat three meals on Yom Tov like on Shabbat?",
+  "What does the Rambam write in Hilkhot Shabbat and Hilkhot Yom Tov about meals on the holiday?",
+  "How does Rabbi Yosef Karo understand the words of the Rambam in Bet Yosef?",
+  "What reason does the Levush give regarding the third meal on Yom Tov?"
+ ],
+ "quality": "good",
+ "terms": "shabbat meals three yom harambam words writes tob need meal tov day haram today yosef although bam certain clear difficult hilchot man maran position read third tur youll aruch back beit cant dont festive final home karo make morning person provided reading referring should shulchan terms thats youre able afternoon amen bams batei bread certainly double eat end even find fully gemara halachatet halakha hashelishit hashilishit hes holiday holidays hot kabod lamed levush loaves logical masechet might needs night number omrim onig perik portion practice pray rabbi regards rejoice rejoicing return rosh seod seodot seud shalosh sometimes state study telling tells theyre tobim told wine wrote yesh zal according adam adding aleph alok already alternatively amut anyway application apply appropriate arbit argument asha asher avi baruch beforehand beginning ben beyond black bnei byamim called capable careful carefully cites claim class classes come coming commentary conclude concludes confusion conversation convinced counter daf deliberation dera detract developed devilchot didnt discussed dismiss doesnt doresh drink dust earlier eating elishit engaged entire evening everyone exactly excuse explicitly extent extra fact falling family fashion father fell first fkof following food foremost fulfill fulfills gathering good great halacha halachat halachot halfway halls harambams harosh hashem hayav hayayin hayom head honest identical instructed intention interim ironically karot katav kav ken kilter knessiot kof kofi kol laasot lam last leading leekol lemaseh less likboa likewise listen look means mention midrashot minhaq miss mistake mitzvah moment mornings moshe mouth nahaken nature necessary never next oftentimes opinion order ourselves part past pasuk pederk perek persons pesach pesukim place point poor preparation preparing proper rabbeinu rabbis rather rebbe repeat rest result room roshs rubey saif salich second sefer sense sentences seodam seodash separate settles several shahrit shes sheteki shohan shouldnt siddakah siman single sourced sourcing specifically spend stated statement states stating stomach stuffing suggesting suggests sure surprised taf take taking talked tell tet tetzayin thank theme theres threefold times together torah tradition true truth turn uncomfortable understand understanding unequivocal unhealthy vadoni vav vchein vchen verse veta vlipsua vsabbat vsarikh wake wasnt ways white whos without wont word world yamim yehiel yishloshtan yisrael yod yodayim zayin zeudot בדבריו ואינו מוכרח",
+ "words": 1407,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
