@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:b65zpjtnn",
+ "title": "Tefillah: Why We Pray Repeatedly for the Same Request",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Meaning of Vay'etar",
+   "about": "Rav Shimshon Pincus, itur, Yitzhak, Rashi"
+  },
+  {
+   "at": 46,
+   "title": "Praying Again When Not Answered",
+   "about": "Gemara, Kaveh el Hashem, Moshe Rabbenu, 515 prayers"
+  },
+  {
+   "at": 96,
+   "title": "Asking a Friend Compared to Hashem",
+   "about": "asking for a ride, nuisance, tefillah"
+  },
+  {
+   "at": 148,
+   "title": "Hashem's Will to Give",
+   "about": "ratzon, kindness, difference between man and Hashem"
+  },
+  {
+   "at": 218,
+   "title": "Why the Abot Were Akurim",
+   "about": "Abraham, Yitzhak, tefillot of saddikim, avodah"
+  },
+  {
+   "at": 270,
+   "title": "Drawing Closer Through Repeated Prayer",
+   "about": "relationship with Hashem, levels, fulfilling Hashem's will"
+  }
+ ],
+ "unsupported": [
+  "away",
+  "reacts",
+  "responds",
+  "abot",
+  "without",
+  "draw",
+  "compared"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses why Hashem wants people to pray repeatedly for the same request even when a prayer is not answered right away. He explains teachings from Rashi and the Gemara about pressing in tefillah, comparing how a person reacts when asked for a favor repeatedly to how Hashem responds. He also explores why the Abot were without children and how repeated tefillot draw a person closer to Hashem.",
+ "subjects": [
+  "Tefillah from Rav Shimshon Pincus",
+  "Itur and Vay'etar",
+  "Rashi on Yitzhak",
+  "Gemara on praying again",
+  "Kaveh el Hashem",
+  "Moshe Rabbenu and 515 tefillot",
+  "Ratzon of Hashem",
+  "Why the Abot were akurim",
+  "Tefillot of saddikim",
+  "Closeness to Hashem through tefillah"
+ ],
+ "questions": [
+  "Why does Hashem want a person to pray repeatedly for the same thing?",
+  "What does Rashi explain about the word Vay'etar when Yitzhak prayed?",
+  "How does asking Hashem multiple times differ from repeatedly asking a friend for a favor?",
+  "Why were Abraham and Yitzhak akurim according to the Gemara?",
+  "How does repeating tefillah change a person's relationship with Hashem?"
+ ],
+ "quality": "good",
+ "terms": "hashem closer give wants pray youre asking tefillah times answered person praying ask become lashon prayed ride thats theres comes explains find friend hashems means please prayer reach real relationship take tefillot therefore beg begin beloved case city class desires didnt difference even gemara getting hope itur moshe nuisance rabbeinu rabbi sees should sometimes start stop strengthen tell time turn wasnt abraham against akurim alone already amah annoying another appreciate asks avodah avot badly batefilah beauty called cant category cause chazak chazal child children close considered convince convincing couldnt cruel day different doesnt donated dont driving etzem fatihah favor five front given god good haq heart help hirba however hundred hundreds ill imagine immediately interesting inyan isagman job kaveh keep kindness lack lacking laura leave lebecha level levels lillian look magam makes making man mevukash morning moshib need nervous new nothing number ourselves parsuk path people pinkus place point prays pressed push put question rabbis rashi ratzon refuge salam second secondly seems sephardim service shmar shumshin spot stand starting step stops talking teach tells ten third three todays told tremendous twenty twofold tzaddikim understand vayaitar vehiftzir vekaveh vetchanan vyeamet welcome whatever wonderful word yana yet yitzchak yourself",
+ "words": 1064,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
