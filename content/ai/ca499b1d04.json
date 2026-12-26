@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:u2t8fpwgs",
+ "title": "Tefillah: Connecting with Hashem Like Nevuah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Mikveh and Serving Hashem",
+   "about": "mikveh purification and serving Hashem"
+  },
+  {
+   "at": 98,
+   "title": "Nebuah and Disconnecting from Physicality",
+   "about": "Rambam on nebuah and disconnect in tefillah"
+  },
+  {
+   "at": 143,
+   "title": "Focus in the Amidah",
+   "about": "feet together and standing still in tefillah"
+  },
+  {
+   "at": 189,
+   "title": "Shabbat as a Long Amidah",
+   "about": "Shabbat connection to Hashem and stopping the world"
+  },
+  {
+   "at": 235,
+   "title": "Serving Hashem Fully",
+   "about": "learning, mitzvot, and approaching tefillah like nebuah"
+  }
+ ],
+ "unsupported": [
+  "reciting",
+  "understood",
+  "state",
+  "model",
+  "shares",
+  "idea",
+  "lasts",
+  "twenty",
+  "four"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains that serving Hashem and reciting tefillah can be understood through the concept of the mikveh and the state of nebuah. He describes how a navi was disconnected from the physical world, which serves as a model for being fully involved during the Amidah. He also shares the idea that Shabbat is like an Amidah that lasts for twenty-four hours.",
+ "subjects": [
+  "Tefillah and nebuah",
+  "The concept of the mikveh",
+  "Disconnecting from the physical world",
+  "Concentration during the Amidah",
+  "The Rambam on nebuah",
+  "Shabbat compared to a long Amidah",
+  "Serving Hashem"
+ ],
+ "questions": [
+  "How does the concept of the mikveh relate to serving Hashem?",
+  "How does the Rambam describe the state of a navi during nebuah?",
+  "How should a person stand and act during the Amidah?",
+  "In what way is Shabbat compared to a long Amidah?",
+  "How does tefillah resemble nebuah?"
+ ],
+ "quality": "good",
+ "terms": "hashem person tefillah world concept moment prophecy amidah else mikveh rabbis shabbat should speak time whether around comes connection disconnected fully hes nebuah physical serving totally called chacham class completely crazy doesnt enters even exist immersed invested involved look looked megver nabi prays shem someone stand standing supposed teach thats yisrael always antiphila approach batele call chazal come comparable compared concentration connected consisted day describe different disconnect donated dont emulate engulf entire every explain explains feelings feet goes good hair halakha hasuk head hold hours however inyan learning leiludin level lives long matters may meghveh mekvei meshuggah metahir mitzvot morning move mshem navi nibuah nivuah nothing nubuah nullified obviously order outside people physicality pinkus places pray praying purified purifies purify put rabbi rambam received receiving remains service shearim show similar still stop stopped studying tahod talking tamid tamit teacher tells thank theres though tifulons times together total towards traits trance try used walking welcome whatever whenever whole without wonderful zepet zone",
+ "words": 713,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

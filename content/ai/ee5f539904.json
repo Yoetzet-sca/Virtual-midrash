@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6u8W5mx0EqS1srthsxzWBq",
+ "title": "Daily Mishna #32: Berachot 6:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Choosing which fruit to say the berakha on",
+   "about": "several fruits Ha'es most important fruit"
+  },
+  {
+   "at": 51,
+   "title": "Fruits of Eres Yisrael and the Hakhamim",
+   "about": "Mimin Shiva'ah dates apples what a person likes best"
+  },
+  {
+   "at": 104,
+   "title": "Equal fruits and Rosh Hashana night",
+   "about": "apple and date equal plate Rosh Hashana"
+  },
+  {
+   "at": 149,
+   "title": "Hakham Ovadia Yosef and the mequbalim",
+   "about": "date apple Rosh Hashana Hakal Tapuhin Kaddishin Shekhinah"
+  }
+ ],
+ "unsupported": [
+  "share",
+  "haes",
+  "eres"
+ ],
+ "claims": [],
+ "summary": "This class explains a Mishna in Berakhot about a person who has several fruits in front of him that share the berakha of Ha'es. It discusses a disagreement between the first opinion and the Hakhamim on whether to say the berakha on a fruit that Eres Yisrael is blessed with or on what a person likes best. The class also addresses a halakha question on Rosh Hashana night regarding whether to say Ha'es on an apple or a date according to Hakham Ovadia Yosef and the mequbalim.",
+ "subjects": [
+  "Mishna Berakhot 6:4",
+  "Berakha of Ha'es",
+  "Fruits of Eres Yisrael",
+  "Mimin Shiva'ah",
+  "Hakhamim",
+  "Hakham Ovadia Yosef",
+  "Rosh Hashana night",
+  "Hakal Tapuhin Kaddishin"
+ ],
+ "questions": [
+  "Which fruit should a person say the berakha on when several fruits are in front of him?",
+  "What is the disagreement between the first opinion and the Hakhamim in the Mishna?",
+  "Which fruit comes first on Rosh Hashana night, the apple or the date?",
+  "What is the ruling of Hakham Ovadia Yosef regarding the berakha on Rosh Hashana night?",
+  "Why do some mequbalim say the berakha on the apple first?"
+ ],
+ "quality": "good",
+ "terms": "apple beracha front date person fruits fruit haetz mishnah apples becomes dates disagreement example first important israel likes question scenario yisrael automatically blessed choose cover different dvash equally eretz even favorite hachamim halachically hashanah loves mequbalim opinion plate rosh several shemen thats though whatever zet achalach against amongst answer barley best better certain chitaz comes course decided disagree enjoys erez eze figs follow foods gefen given grapes haaday hacham hakal halacha happen hashivut hold item kabbalistic kabbalists kaddishin later mehen mevarech mimin night omrim pomegranates praised refers represents rimod sages saying seem sheirze shekhinah shivaah somebody speaking talk tapuhin technically teena teora term thank thered therefore types udvash unless variety vhachamim wants wheat yosef youd",
+ "words": 555,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

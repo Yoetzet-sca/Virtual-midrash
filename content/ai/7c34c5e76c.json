@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6pkHH4jkGdqKTepeenE1pq",
+ "title": "Rabbi Joseph Dana – Me'ilah 2:5 | Daily Mishna",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hatat, Asham, and me'ilah",
+   "about": "Korban Hatat, Korban Asham, and me'ilah"
+  },
+  {
+   "at": 52,
+   "title": "Shelamim of the community on Shabuot",
+   "about": "two lambs, Shete HaLehem, and Kodashim Kalim"
+  },
+  {
+   "at": 100,
+   "title": "Slaughter and invalidations",
+   "about": "Tebul Yom, Mehusar Kipurim, Lina, Pigul, Notar, and Tameh"
+  },
+  {
+   "at": 147,
+   "title": "Meat permitted to Kohanim and burning on the altar",
+   "about": "Zerikah, Kohanim eating meat, and Bet HaDeshen"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "specifically",
+  "applies",
+  "dedication",
+  "throwing",
+  "violations",
+  "involving",
+  "invalidations",
+  "altar"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana examines Mishna Me'ilah 2:5 concerning Kodshe Kodashim, specifically the Korban Hatat, the Korban Asham, and the Shelamim of the community brought on Shabuot. He reviews how me'ilah applies to these offerings, from their dedication to slaughter and throwing blood on the mizbe'ah. He also addresses when their meat becomes permitted to Kohanim, along with violations involving pigul, notar, and tameh.",
+ "subjects": [
+  "Mishna Me'ilah 2:5",
+  "Kodshe Kodashim",
+  "Korban Hatat",
+  "Korban Asham",
+  "Shelamim of the community",
+  "Two lambs on Shabuot",
+  "Meat permitted to Kohanim",
+  "Pigul, Notar, and Tameh",
+  "Lina and the mizbe'ah",
+  "Bet HaDeshen"
+ ],
+ "questions": [
+  "When does me'ilah apply to a Korban Hatat or Korban Asham?",
+  "What are the Shelamim of the community offered on Shabuot?",
+  "At what point does the meat of Kodshe Kodashim become permitted to Kohanim?",
+  "How do pigul, notar, and tameh relate to these offerings after slaughter?"
+ ],
+ "quality": "good",
+ "terms": "theyre hashem hatat korban subject time community meat shelamim become brought longer meila meilah mezbeach person therefore burned comes consecrated emurin even individual kohanim level mistake moalin obligation property talk violated always animal apply arise aseret asham ashes babasar bahen based becoming beit bet blood brings burning capable caret come completed contact continue dam dedicated deshu discussed disqualified eaten eating either fully god haasham hadashin hamikdash happens higher highest holies holiness kadashim kaddashim kalim karet katcheh kipurim kivseh kocheh kodshah korbanot lambs lechem liable lina loaves made masichet mehusad mezbayach mishnah mitzvah moment mshihuk musaf nankohanim never night nishchatu nisur notar offering offerings onto outside part past permissible permitted pigul point privately problems receive remain remaining shalmesibur shavuot sheteh situation situations six slaughtered soon spot still tameh tful thrown together types unlike veasham vezibheh violating whose yerushalayim yom zedikah zevahim zirikat",
+ "words": 422,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
