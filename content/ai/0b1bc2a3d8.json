@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4R2sDMm85oy6JhDCoQn3lm",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:20 “Time is the Most Precious Thing in Life”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Tarfon and the Mishna",
+   "about": "Rabbi Tarfon, Pirke Abot, Academy of Yavneh, Rabbi Akiba"
+  },
+  {
+   "at": 107,
+   "title": "The Value of Time",
+   "about": "Hayom katser, king's treasury, Moshe on Har Sinai, groom's watch"
+  },
+  {
+   "at": 234,
+   "title": "Effort and Waking Early",
+   "about": "Library example, hapoalim atzelim, Shulhan Arukh, waking early"
+  },
+  {
+   "at": 424,
+   "title": "Opportunities for Misvot and Minyan",
+   "about": "Doing hesed, recording the class, praying with a minyan"
+  },
+  {
+   "at": 519,
+   "title": "Different Types of Reward",
+   "about": "Sakar harbe, financial blessing, health, shiddukhim"
+  },
+  {
+   "at": 612,
+   "title": "Hashem as a Loving Father",
+   "about": "Ba'al habayit dohek, boss versus parent, wanting children to succeed"
+  },
+  {
+   "at": 707,
+   "title": "Review of Rabbi Tarfon's Teaching",
+   "about": "Hayom katser, gold watch, waking like a lion, father's morning class"
+  }
+ ],
+ "unsupported": [
+  "taught",
+  "asks",
+  "shares",
+  "memories",
+  "types"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka reviews the Mishna in Pirke Abot taught by Rabbi Tarfon about the day being short and the work being abundant. He explains that time is precious and that Hashem asks for effort even when people feel lazy. He also shares memories of his father waking up early to learn Torah and discusses how Hashem rewards His children.",
+ "subjects": [
+  "Pirke Abot 2:21",
+  "Rabbi Tarfon",
+  "Moshe on Har Sinai",
+  "Custom of giving a groom a gold watch",
+  "First halakha in Shulhan Arukh",
+  "Laziness and waking up early",
+  "Prayer with a minyan",
+  "Types of reward from Hashem"
+ ],
+ "questions": [
+  "Why is it customary to give a groom a gold watch?",
+  "What does Hashem expect when there is so much Torah to learn?",
+  "Why did Moshe not sleep for forty days on Har Sinai?",
+  "What is the difference between Hashem and a regular boss?",
+  "In what ways can Hashem give reward for misvot?"
+ ],
+ "quality": "good",
+ "terms": "hashem thats wants time theres reward day every give opportunity thank effort good life short sometimes great lazy rabbi work class come dad even gold morning people takes wake children doesnt early hes house important might mishnah part person realize shul torah wanted watch years books came care father first gives hayom health king realized strong succeed abundant accomplish advisors atzelim away become chesed count custom days different dont generally golden katser last learn library lion love loves master mitzvah mitzvot nothing overwhelmed praying precious should simple single sleep strength teacher though today ways akiba always ask beautiful ben berkadi big boss charles coffee company conquer example famous financial five giving groom halacha help hour hours insistent laborers look make minutes moment motivation need nephew paid parent phone poalim prayer realizes reason rewarded rewards second selim started students sure tafon tarfon tell told top treasury understand use waste wealthy world youre zakkai abita able abos academy afon afternoon akibar aleph amount army asked assumes avot avrabi aware beats berachot bird book boom boy break brought busy california cat checkup close cohen coins comes comments consider course cullen cup david deserve difference discuss dominion dust dying easy echut encyclopeded end engage engaged enriched ever everybody family fantastic fathers feel feeling finish finished firm fits followed follows forget fortunate gave gets gift goes gotta greater greatly grew guys hafon hapoalim harbeh harsinai hashems haul hedary higher home hot ill imagine invited item jews kaf kayak keep kept kill knowledge kusami later laziness leader learned learning left legendary less level listen lived looking lose loyal made makes man mashal mast match maximize measured melacha merubah midrash milochaim minute minyan mishna missed mission money moshe nah never nights norman numbers old omer opinion opportunities order ourselves outside overall paddock partake paulim pays pekah pick picking piddock producing prominent put rabi rabia rabita read record regular remember rent respected responsibility sakhar sam sammy sarebi schedule seeing servants shohchananof shokhanaruch shouldnt showing shows sign snow snowing sorry spend stand statement still storehouse strengthen stroke stroking student sudden sun support system tadu taking talfon talking task telling terah times todays tomorrow tough tremendous truck trusted tshul twitter type tzaddik underprivileged used uses vapoalim vast vat waiting wakes walk wealth week weve whatever whats whether whoever wife wisely working worm worried worry yavnia year yet yitgar yochanan yochran youll",
+ "words": 2122,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
