@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3SwcqnyCYuCguhJ4JIx8re",
+ "title": "Rabbi Joseph Dana - Berachot 15a - Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hearing Yourself in Shema and Berachot",
+   "about": "Rav Yosef, Shema, Berkat Hamazon, fulfilling obligations b'de'avad"
+  },
+  {
+   "at": 258,
+   "title": "Thinking a Beracha and the Rambam",
+   "about": "Kaf HaHayim, thinking words, Rambam, Amidah, Kadosh Kadosh Kadosh"
+  },
+  {
+   "at": 466,
+   "title": "Torah Learning and Hasket Ushma",
+   "about": "Hasket Ushma Yisrael, crushing olives, effort, saying words out loud"
+  },
+  {
+   "at": 566,
+   "title": "Precision with the Letters of Shema",
+   "about": "Rebi Yose, Rebi Yehuda, mumbling letters, holding leniently"
+  },
+  {
+   "at": 762,
+   "title": "The Womb, the Grave, and Tehiyat HaMetim",
+   "about": "metaphor of womb and Sheol, kal va-homer, resurrection of the dead"
+  },
+  {
+   "at": 1006,
+   "title": "Ukhtavtam in Mezuzah, Tefillin, and Sotah",
+   "about": "writing commands, complete text, scroll of a Sotah"
+  }
+ ],
+ "unsupported": [
+  "precision",
+  "accepted",
+  "comparison",
+  "text"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana examines whether a person fulfilled an obligation if they did not hear their voice when saying Shema, Berkat Hamazon, or other berachot. He addresses whether thinking counts, the effort needed for Torah learning, and whether reading without exact precision with the letters is accepted. Rabbi Dana also discusses a comparison between the grave and the womb regarding Tehiyat HaMetim, as well as what text is written in Tefillin, a Mezuzah, and the scroll of a Sotah.",
+ "subjects": [
+  "Hearing yourself when saying Shema",
+  "Berkat Hamazon and other berachot B'de'avad",
+  "Thinking a beracha and the Rambam's view",
+  "Hasket Ushma Yisrael and Torah learning",
+  "Reading Shema without being precise with the letters",
+  "The grave, the womb, and Tehiyat HaMetim",
+  "Ukhtavtam in Tefillin and Mezuzot",
+  "The scroll of a Sotah"
+ ],
+ "questions": [
+  "Did a person fulfill their obligation if they read Shema or said a beracha without hearing their voice?",
+  "Does thinking the words of a beracha count as saying it?",
+  "What does the Gemara learn from the phrase Hasket Ushma Yisrael about Torah learning?",
+  "What happens if someone reads Shema without being precise with every letter?",
+  "How does the Gemara compare the womb to the grave regarding Tehiyat HaMetim?",
+  "Must the commandment to write be included when writing Tefillin, a Mezuzah, or the scroll of a Sotah?"
+ ],
+ "quality": "good",
+ "terms": "dont obligation youre didnt hear shema thats yourself torah fulfill should always learning write gemara saying sotah talking words alright comes even mitzvot theres wants whole good grave hold learn written commandment instructions loud means middle people person put whats womb word writing yosef alot big first fulfilled hasket never night nobody private public rav tam thought yisrael allowed back bottom celebration complete enough gotta halakha hes learned lenient line mezuzah paragraphs pasuk rabbi rabbis rebi scroll sheol according acquire attentive biyoseh bring cases child connecting content correct counts course crush everyone goes happens itll kados kadosh kalba listen machloke mezuzot opinion page petecha proof question rain relations skip super take talk thank thinking three time ukhtavtam ushma woman yatsa yehuda yoseh amad asked audible avad beracha biggest billy bitkot biyohudah brought bull chaim city class close command comments connection definitely difference different doesnt earlier every everybody fact following full guy hamazon hatorah heart hilhur homir ill include israel kafah ketiva kole kolot lady last later long machlok mahlokit man matter meant mentions mishnah mitzvah mumbled myself needs obligations obvious omed order oshayah paragraph parashav part pesukim practically precise questions rambam rambams rava read reading rechem remember repeat sex shavuot shehakol shouldnt sperm strict sunday sure tefillin tell theyre udahi unless wasnt water ways weird werent whereas work yatsah year yemara ability addressed afterlife ago agrees aharonim ahavta alav alone ama amen amidah amongst answer anytime anyway aramishnah around asks away bazook bchata bdabod bdeabad bdeavad bedivret beginning beotiyoteha berachot beratah berkat bikata biktav biktoraita bones breakdown brings bris brooklyn brother call cant care case caught cause caused change charles chayat clear clock cohen cohens commenting consistently context continue continues contradiction crying curse curses dameh dchi dead deal death desire dies dikdek diktiv disillow dissolve div divanim divli divre divreha dots drinks effort ela enters enunciate eret esotah etzel everyones exactly example explained explains extract extracting follow friday front fulfills fun funeral game gave general gets glass gone granted haba hachi hahu hako half hameti hametim hamudbet happen hashem hashihahu hayat hazan hearing hedvav hello helps hey himself holds homer homet hoshua hour hurt husband iitmar instruction internalizing isnt itmar jaabligation jack kaba kamed kara kavara kedibur keep keeps kefidin kept ketita ketiv khi kill kilter kiryat kitty knows ladys lakewood land lashi lazy leaning learns leniently letter life lips literally loaleinu loh lord made mahiyah mahloket mahluk mahokan mainyan major make manual masechet may mazor mekat men mention mentioned metaphorical metim mida mine minolam minute mishad mistake mizuzah morning mouthed must mythical name narrow nazan need nesks novel oclock oil olive olives opposite originally passage passes pasukah pasuket pernod phil philo pick pigments play pnei point practical prepare pretty previous push quiet rather reasons recommend reminds rest resurrection rites room sabaot samag satisfied savaot saw sebet second seemed sense shaakol shakol shalem sharp shemaknisimu shiva show silence situations skipped snuff somebody sometimes sorry specific spoke statement stop subject suspected sveqot taftam taking tane technically teh telling tells temeti ten terms third thursday tichayata tihayat took topic tough tsmechem ttua uch uchtav uchtavtam ustav vana vchitav veahavka vlo wanted wedding wife winning winter without women works yall yamaha yaseh yehoshua yehudah yep youd",
+ "words": 3032,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

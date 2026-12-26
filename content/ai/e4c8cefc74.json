@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1FF9x6LDm1WoAqWxeXsycd",
+ "title": "Hobot HaLebabot Episode 24",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 56,
+   "title": "Three Divisions of Action in the Torah",
+   "about": "commandments, prohibitions, and permitted actions"
+  },
+  {
+   "at": 104,
+   "title": "Commandments of the Heart and the Body",
+   "about": "belief, trust, gratitude, learning Torah, and misvot"
+  },
+  {
+   "at": 159,
+   "title": "Prohibitions of Thought and Action",
+   "about": "wrong beliefs, mocking Torah, Shabbat, and kashrut"
+  },
+  {
+   "at": 210,
+   "title": "Permitted Actions and Naval Birshut HaTorah",
+   "about": "necessary bodily needs and excess"
+  },
+  {
+   "at": 324,
+   "title": "Mind and Body in the Aseret HaDibrot",
+   "about": "first and last commandments, goof, and neshama"
+  },
+  {
+   "at": 378,
+   "title": "Engaging the World and Weighing Decisions",
+   "about": "rejecting asceticism, kadosh actions, and conscious living"
+  }
+ ],
+ "unsupported": [
+  "division",
+  "described",
+  "areas",
+  "involve",
+  "citing",
+  "properly",
+  "rather",
+  "divisions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores the division of Torah into commandments, prohibitions, and permitted actions as described in Hobot HaLebabot. He explains how these areas involve both the heart and the body, citing the Aseret HaDibrot as an example. He also examines how to approach permitted activities properly rather than becoming a Naval Birshut HaTorah.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Har Sinai and Moshe Rabbenu",
+  "Commandments of the heart and body",
+  "Prohibitions of thought and action",
+  "Naval Birshut HaTorah",
+  "Aseret HaDibrot",
+  "Engaging the world"
+ ],
+ "questions": [
+  "How does Hobot HaLebabot divide man's actions under the Torah?",
+  "What is the difference between commandments of the heart and commandments of the body?",
+  "What does it mean to become a Naval Birshut HaTorah?",
+  "How do the first and last of the Aseret HaDibrot reflect service of the heart?"
+ ],
+ "quality": "good",
+ "terms": "torah believe body allowed heart need olam mutad commandments hashem life mind prohibitions world borei day eat mutar asking cant categories category dont god take thinking wants action actions become bore broken commandment didnt doesnt engage exist govern investment laws may obviously paradigm relationships word worship youre activity approach aseret azhara begins breaks chavot concept decisions different discussed eating engaged envelope even exists fact first full goof halevavot happen har hatorah hope intellect invested list look make meaningful mocking moshe naval necessary neviim points rabbeinu saying sexual shabbat sinai soul speak sponsored telling thats thought time today trying types tzivoy violated violating yesterday able abuse abusing advantage ahead allows asceticism asur back batob became becomes beezrat belief believing better birshut bookends borders boundaries breakdown bringing brishut called captivity capture care carry celebrate celibate chashatoh checklist children class clothes come conscious consider consideration continues course creates decision devices discusses discussing disgusting divides done drink driven emet emotion emotions end engaging enumerated essentially everyone evil example excess experience fail family famously fantastic fashion finding food forbidden freedom fulfill fulfilling geulah give given giving gluton goes governing gratitude great hadibirot hadibrot hakarato hatoba hes highlight highlighted holiday holy home honor hotan ideas intelligent ive jealous jews kadosh kameim kattan keep keeping knowledge known kosher last lastly learn left levels live lulav made major makes man mans mehen merit month months murder mutahed negating neshama never nisan nonetheless nos number obvious order originally overeat overindulgent particular permissible permission permitted person pesach physically place pleasure pleasures precepts prohibited prohibition push pushing raise reasons redemption relations require revelation robot second secondly separating serve service shake sharon shelter sidarim simple sit sivuy sleep split still suggesting sukkah taken takes taking talks theres thoughts three tonah towards transform trusting type tzedakah understanding unparalleled violent vivhan vkoha vma voi vyazob wear week weighs went weve whatever worshiping writes yeses yivchar zulato",
+ "words": 1506,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

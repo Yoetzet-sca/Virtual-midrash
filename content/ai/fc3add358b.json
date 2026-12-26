@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1D20X31EM9k8LvDU3Iqvhs",
+ "title": "Rabbi Ike Hanon – Pesahim 50b (II) | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rashi on extending Shabbat",
+   "about": "Tosefet Shabbat, mehol al hakodesh, rushing home"
+  },
+  {
+   "at": 60,
+   "title": "Four types of workers on weekdays and Friday",
+   "about": "Zariz veniskar, Zariz venifsad, Shafal veniskar, Shafal venifsad"
+  },
+  {
+   "at": 304,
+   "title": "The women of Mehoza",
+   "about": "Women not working on Friday, reward without intent"
+  },
+  {
+   "at": 396,
+   "title": "Torah and misvot shelo lishma",
+   "about": "Rava, Rav Yehuda, doing misvot not for their own sake"
+  },
+  {
+   "at": 494,
+   "title": "Tosafot on good and bad intentions",
+   "about": "Masekhet Berakhot, lording over others, shul prizes"
+  },
+  {
+   "at": 584,
+   "title": "Income that sees no siman berakha",
+   "about": "A wife renting scales, millstones, Eshet Hayil"
+  }
+ ],
+ "unsupported": [
+  "types",
+  "either",
+  "gain",
+  "lose",
+  "name",
+  "acceptable",
+  "intentions",
+  "sees"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explores Pesahim 50b, beginning with Rashi on extending Shabbat and the four types of workers who either gain reward or lose out based on working during the week and on Friday. He explains the concept of performing misvot shelo lishma, including Rav Yehuda's teaching in the name of Rav and Tosafot on when an ulterior motive is acceptable. He also examines why certain jobs, such as renting scales or working with a millstone, do not bring a siman berakha.",
+ "subjects": [
+  "Pesahim 50b",
+  "Extending Shabbat",
+  "Four types of workers",
+  "Friday work and siman berakha",
+  "Women of Mehoza",
+  "Shelo lishma and lishma",
+  "Teaching of Rav Yehuda in the name of Rav",
+  "Tosafot on ulterior motives",
+  "Income from a wife and millstones",
+  "Eshet Hayil"
+ ],
+ "questions": [
+  "Why should a person avoid doing work on Friday before Shabbat?",
+  "How can a person be rewarded for not working even if they are simply lazy?",
+  "Why does the Gemara say a person should perform misvot even shelo lishma?",
+  "How does Tosafot explain the contradiction between Pesahim and Berakhot regarding shelo lishma?",
+  "Why do certain jobs like renting scales or grinding a millstone fail to see a siman berakha?"
+ ],
+ "quality": "good",
+ "terms": "work thats friday dont rewarded sake shabbat doesnt gets good israel job people somebody sunday week works bad heavens lazy person theres theyre wife day even fridays youre hes mitzvot money saying wont didnt entire gemara loses millstone never next night reason shes show siman topic always around brother changed commentaries contradiction drink explains great makes making meaning mitzvah must reminds saturday scale shabbata should though torah tosafot viniskar wants whos women working wrong yehuda baracha best better big blessing city consider crazy created custom deal deamar declare declared delicate eager ever explain fact famous foreseen gmanah gmara grinding hashem hell idea income independence kindness kodesh lishma made make market mehoza menial mitpazeh needed order pay place purim question rashi rav religious rent rush seems shafel shave shul speedy started state supposed talking type used violate vnifsa werent worked year yeshafel zadiz 50b accordance achar adam add afagav afternoon agartha agatha alacritus allow amarav amarava amaseche amazing america amotsee anticipates anticipating anytime api arif ashi ask asked avda avdan avita away awesome banan barachah barely beard believe benign beracha berakhale bethora bimala bin biracha birakhot bmalash bosin bow bracha break brings briskorov buying called calling cant carrying case cases caught certain chastecha chayil chod christian closed come coming compared compliant concepts correct country daavid dan deha difference different dirty discuss dots early earn embarrassing engage eshet especially every everybody evil example examples exchange explaining extend family fancy first four gadol garments gman government greater grind grow haim halacha hamesapeles hand hands hanena happens hard harishtavereh heiyah heve hogmarah home honor ifsad ill iman important including inherently interesting ishtabahba ishtabu ishto jewish jobs joke kahn kavana keep ketiv khidraav kiss koyo kuley kulta laavdan laka last lazies learn learning leaves leolam lie limited lishmaa lishva look lord love lowly mafnakuta maname manufactures mat matkul meal means mechazah mechol meeting melacha mentioned michola mishum moshif motive nephew neutral nevertheless olam omer oro page pashat pera performing peshat pesukim phenomenal political possibly praise praised prize probably profits punished quoted quoting rabbanan rabbis rameh random rashiach rava real reasons rechaim reconciled rehaya reward rich rotten sahari sakhar saturdays scales second secular selling sells shaloli shalolishma shalot shamaim sheets sheh shelo shema shinchet shook shouldnt sima similar simon social society soft sound sounds spoiled start statements still stock stuck study stuff summer sundays sure tada taking tanu tanura tav teaching tegmaran tell terashi thinking time tosef ulterior umizabna verechaim versa vice vinifzad vinish vlaavid vrachai wait waiting walk walks wanted weight weights whats whole workers yasok yesh yesterday yishma yishto youll younger zarih zaris",
+ "words": 2152,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

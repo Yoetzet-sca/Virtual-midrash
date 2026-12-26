@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2326547909",
+ "title": "Naso: \"The Service of Song\"",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Meaning of Avodat Avodah",
+   "about": "Levim jobs in Perashat Naso and the phrasing avodat avodah"
+  },
+  {
+   "at": 95,
+   "title": "Rashi on Song and Musical Instruments",
+   "about": "Targum Yonatan ben Uziel, guards, Rashi, singing and instruments"
+  },
+  {
+   "at": 194,
+   "title": "Song as a Unifying Element",
+   "about": "melody bringing unison, disparate moments, Hallel, Shirat Hayam"
+  },
+  {
+   "at": 299,
+   "title": "The Torah Described as a Shira",
+   "about": "ketibat Sefer Torah in Masekhet Sanhedrin, Shirat Ha'azinu, songs in Torah"
+  },
+  {
+   "at": 450,
+   "title": "The Ten Commandments Spoken at Once",
+   "about": "Midrash cited by Rashi, single utterance, unified perspective across misvot"
+  }
+ ],
+ "unsupported": [
+  "connects",
+  "pursuit",
+  "element"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the phrase 'avodat avodah' regarding the Levim in Perashat Naso, presenting interpretations from Targum Yonatan ben Uziel and Rashi. He discusses how Rashi connects this service to music and song, and explores why the Torah in Masekhet Sanhedrin is also described as a shira. He connects this idea to the Midrash on the Ten Commandments and the pursuit of a unified perspective in Jewish life.",
+ "subjects": [
+  "Perashat Naso",
+  "Jobs of the Levim",
+  "Avodat Avodah",
+  "Targum Yonatan ben Uziel",
+  "Rashi on musical accompaniment",
+  "Shirat Hayam and Shirat HaBe'er",
+  "Writing a Sefer Torah in Masekhet Sanhedrin",
+  "Ten Commandments spoken at once in the Midrash",
+  "Unified identity in Jewish life"
+ ],
+ "questions": [
+  "What does the redundant phrase 'avodat avodah' mean regarding the Levim in Perashat Naso?",
+  "How does Rashi explain the musical service of the Levim in the Mishkan?",
+  "Why does the Gemara in Masekhet Sanhedrin refer to the Torah as a song?",
+  "Why did Hakadosh Baruch Hu speak all of the Ten Commandments in a single utterance according to the Midrash?",
+  "How does the concept of song help connect the different misvot into a unified perspective?"
+ ],
+ "quality": "good",
+ "terms": "service avodah torah avodat levim song together means understand different lives parashat separate worship description mishkan mitzvah perspective singular aspect certain live needed shira shirat somehow unified unless words accompaniment come coming commandments identity job moment music musical pasuk rashi spoke ten thats aboda another baruch concept described dont easy guards hakadosh hazot initially instruments jew masah melody midrash naso nobody order regards sefer sing theres translate whats able aspects bnai came carrying describe differently direct direction directions disjointed disparate every eyes fashion feel followed forget happening hard harmony heavy hit ill instruction interpretation jobs mitzvot moments name need old ourselves part pesukim place points rabbis read redundant saying seems sentences shirah single situation string sung taking thankful theyre translation truth type understanding understood utensils veata vision weeks years yisrael 612th ability achdut act actions afterwards ago air alluded alternative angling anyone apexes appears appropriate around artificial aruch attest avoda avodav ayam back background ben blood break bring bringing broke bundled called cant capability capable carry celebrating central chirro chukat circumstances clear collection command commands concepts conclude confession conjoined continued counting credence cry days defined defines derive describes descriptions discussed divarim done door effect effectively ele encounter end entered entirety envision envisioning episcopal etad experience explain fall fashioned fashioning find first focus follow follows forming forth fresh fulfillment full fully funny god good haashira haazinu habeer halil hamitzvot hashir hayam head hear help high historical historically honestly hopefully ideas inappropriate inconsistent independent inform informing instead intended interestingly itll ive jarbled jews ketibat ketibu khemetashira kibuda kinorot kitbula kol korbanot lachem last laws leading learn leaves less levims levines life light looking made make masechet mindset misaltayim mor morning narratives needs observe oftentimes ones pay performed person personalities personality perspectives picking played positive potentially properly prophetic pun quality raits rather reaction realize realizing reference referring refers resonance responsibility sacrifice safeguarding sang sanhedrin second several shabbat shemirat shohan shomer should sides significance simple singing slaughtering sometimes songs sorts speak speaking specific specifics spontaneously sprinkling standing statements suggest suggests sure taazinu take targum teach times torahs translates true truly uncertain underlying unifying unison unity used utterance utterances uziel vashi vayim verbal vkinorot vmesaltayim waiting ways weve word wrap write writes wrong yashir yitro yonatan youll youre",
+ "words": 1755,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

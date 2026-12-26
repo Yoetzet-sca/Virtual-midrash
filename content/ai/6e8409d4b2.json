@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:2idtsrs9t",
+ "title": "Tefillah: Physical Focus and Standing Before Hashem",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Standing in Front of Hashem in Tefillah",
+   "about": "the Rambam, Sefer Sha'arim BaTefillah, shofar, and prayer"
+  },
+  {
+   "at": 142,
+   "title": "Continuous Focus versus Broken Focus",
+   "about": "spiritual calculation, continuous prayer, and refiyon"
+  },
+  {
+   "at": 235,
+   "title": "Standing Before a King",
+   "about": "parable of speaking to a king, gestures, and respect"
+  },
+  {
+   "at": 329,
+   "title": "The Rabbi from Kelm and Physical Focus",
+   "about": "story of the rabbi from Kelm and full attention"
+  },
+  {
+   "at": 375,
+   "title": "Focus in Birkat HaMazon and Berakhot",
+   "about": "controlling physical actions during Birkat HaMazon and tefillah"
+  }
+ ],
+ "unsupported": [
+  "unlike",
+  "posture",
+  "concentration",
+  "resembles",
+  "speaking",
+  "versus",
+  "broken"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi teaches from Sefer Sha'arim BaTefillah about standing in front of Hashem during tefillah. He explains that prayer requires physical control and continuous focus, unlike other misvot where posture does not prevent fulfillment of the misva. He also discusses how breaking concentration during prayer or Berakhot resembles turning away while speaking to a king.",
+ "subjects": [
+  "Sefer Sha'arim BaTefillah",
+  "the Rambam",
+  "Tefillah",
+  "Standing before Hashem",
+  "Shofar and Lulab",
+  "Parable of standing before a king",
+  "Rabbi from Kelm",
+  "Birkat HaMazon",
+  "Focus in Berakhot"
+ ],
+ "questions": [
+  "How does tefillah differ from other misvot like hearing the shofar or shaking the lulab?",
+  "Why is continuous focus in prayer stronger than interrupted minutes of prayer?",
+  "What does standing in front of a king teach about behavior during tefillah?",
+  "How should a person control their physical actions while reciting Birkat HaMazon?"
+ ],
+ "quality": "good",
+ "terms": "person hashem tefillah head minute front present standing body focus king ourselves service youre away control hes rabbi talking turned able break central concept doesnt imagine left mitzvah mitzvot part physical plus praying stand thats thoughts tremendous turn work almost amazon attention believe center centered class comes connection dollar done dont droop example eyes focused focusing give grow halachot hand however ill matter minutes moment never noo ones passed pocket proper requires saying second shouldnt side son stronger time whether accomplish action acts actual alaynul alive aliya allah always another anyone army asked author bar becomes beings berachot beteva bidkat big birkat bodies bodys born bowed brought cant coming comparable continuously day different difficult discussing disrespect dollars donated droops duty either equal equals even explains exponential fact feet focuses forget friend fulfilling fulfillment full fully gives good great guy halacha hearing ice important israel itself joke kelm lav learning lie longer makes meakib means mentioned middle minan mind minds morning muscle name nature nopshim pass powerful pray prayer presented prevent prevents properly put rambam reading reality refiyon refocuses remain remained require sees sefer self serve serves serving shaarim shaking shimpink shofar should shoulders show showing sign simple sitting snapping snaps somewhat soul spaces specifics spiritual spoke studying supposed takes talk task tend theres theyll today todays together tomorrow torah tremendously try turning turns understand weakness welcome weve whole wonderful world yourself",
+ "words": 1159,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
