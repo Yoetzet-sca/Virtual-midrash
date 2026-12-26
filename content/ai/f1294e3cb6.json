@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5tryCRO1fu007dQ1XIGj8Y",
+ "title": "Rabbi Ike Hanon – Parashat Kedoshim: One Missvah = Whole Torah? | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hillel and the Convert",
+   "about": "Rabbi Akiba's rule and Hillel teaching the convert on one foot"
+  },
+  {
+   "at": 47,
+   "title": "Ibn Ezra on Ani Hashem",
+   "about": "The full verse, Rashi on Ani Hashem, and Ibn Ezra's explanation"
+  },
+  {
+   "at": 101,
+   "title": "Hashem as a Parent",
+   "about": "A father wanting his children to get along"
+  },
+  {
+   "at": 159,
+   "title": "The Kedushat Levi on Ingratitude",
+   "about": "The well one drinks from and hating unreturned favors"
+  },
+  {
+   "at": 205,
+   "title": "Violating Misvot as Ingratitude",
+   "about": "Hashem's kindness, the 613 misvot, and repaying Hashem"
+  }
+ ],
+ "unsupported": [
+  "tell",
+  "treating",
+  "kindly",
+  "words",
+  "equates",
+  "toward"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explores how Hillel could tell a convert that treating one's fellow kindly encompasses the entire Torah. He explains this idea through Ibn Ezra's comment on the words Ani Hashem, comparing Hashem to a parent who wants children to get along. He also presents an explanation from the Kedushat Levi that equates violating any of the 613 misvot with ingratitude toward Hashem.",
+ "subjects": [
+  "Parashat Kedoshim",
+  "Ve'ahavta Lere'akha Kamokha",
+  "Rabbi Akiba",
+  "Hillel and the convert",
+  "Ibn Ezra",
+  "Rashi on Ani Hashem",
+  "Kedushat Levi",
+  "613 Misvot",
+  "Gratitude and ingratitude"
+ ],
+ "questions": [
+  "How could Hillel tell a convert that not harming a fellow is the whole Torah?",
+  "What does Ibn Ezra explain about the words Ani Hashem at the end of the verse?",
+  "Why does the Gemara say not to throw a stone into a well one drinks from?",
+  "How does the Kedushat Levi explain breaking any misva as an act of ingratitude toward Hashem?"
+ ],
+ "quality": "good",
+ "terms": "dont hashem torah saying thats theres ezra favor friend ibn pasuk repay somebody act along ani appreciate done fellow god hate hillel important listen love statement whole wouldnt absolutely anybody bear breaking comment convert else encompasses famous gave gemara good grudge ingratitude kamocha kiddushat lesson levi make nothing person quote rabbi revenge rule rules story take ultimate understand whats yourself akiva another anytime apply appreciation ask bad based beautiful big bother bothered break children claim comes created dan dash dear details drink encompassing end ends entire exactly exclamation explain explanations famously father fathers favors feet follow foot friends gmarah hafale hashems hata hates helps hillels idea inconsideration inherently kids kom lerecha life likes loti mark meaning middle mitzvot mocha moving often parasha parent picks preditcher psukim punctuation punish rashi rebbe recha rest return reward rock standing suggest teach therefore throw time times tor unbelievable unto vhaftaarecha violate vloti wanted whos world worse",
+ "words": 776,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

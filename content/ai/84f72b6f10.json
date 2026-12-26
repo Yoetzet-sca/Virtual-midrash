@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:vd8cfwx8b",
+ "title": "Tefila: The Power of Total Dependency on Hashem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Cry of the Orphan and Widow",
+   "about": "Shearim BaTefila, pasuk on orphans and widows, double lashon of sa'ok yis'ak"
+  },
+  {
+   "at": 102,
+   "title": "Dependency on Hashem and Powerful Tefila",
+   "about": "total reliance, David HaMelech in Tehillim compared to an infant"
+  },
+  {
+   "at": 149,
+   "title": "Analogy of a Crying Infant",
+   "about": "parents responding to dependent babies versus older children, Hashem responding to dependency"
+  },
+  {
+   "at": 215,
+   "title": "Understanding Hishtadlut and Tefila",
+   "about": "tefila ose mehesa, Mesillat Yesharim on hishtadlut being required but not accomplishing anything"
+  },
+  {
+   "at": 273,
+   "title": "David HaMelech Directing Sorrows Only to Hashem",
+   "about": "Tehillim, Rashi, covering complaints from people, seeking yeshua solely from Hashem"
+  }
+ ],
+ "unsupported": [
+  "prayer",
+  "shearim",
+  "shimshon",
+  "uses",
+  "expression",
+  "relationship",
+  "reliance",
+  "analogy",
+  "infant",
+  "understanding",
+  "directing"
+ ],
+ "claims": [
+  "Rabbi Mizrachi: this person is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Mizrachi discusses teachings on prayer from the sefer Shearim BaTefila by Rav Shimshon Pincus. The class examines why the Torah uses a double expression for the cry of an orphan and widow, the relationship between hishtadlut and prayer, and David HaMelech's complete reliance on Hashem.",
+ "subjects": [
+  "Tefila",
+  "Rav Shimshon Pincus",
+  "Shearim BaTefila",
+  "Yatom ve'almana",
+  "David HaMelech",
+  "Tehillim",
+  "Hishtadlut and Bitahon",
+  "Mesillat Yesharim",
+  "Rashi"
+ ],
+ "questions": [
+  "Why does the Torah use a double expression of crying out regarding an orphan and a widow?",
+  "How does a person's dependency on Hashem affect how their tefila is answered?",
+  "What is the true function of hishtadlut according to the Mesillat Yesharim?",
+  "Why did David HaMelech keep his complaints to himself rather than sharing them with other people?"
+ ],
+ "quality": "poor",
+ "terms": "hashem help baby hes tefillah else person shem david dependent gets mother tells thats explains however less means need old answer call care child come comes concept course covered cry dependency doesnt father feel hamelech hear hishtadlut nowhere show sometimes somewhere speak theres ashon away back bathroom believe calls cries dont double even everyone fully himself hint ill melech middle months needs night nothing obligated powerful rabbi rashi rely save saying screaming someone somewhat sorrows statement talks tefillot tefilot therefore though three ticket turn turning whos writes yitzhak able afflicts already always amelech amo answered answers around aside avida beautiful believes bitachon called cant cares changes chayam choice choleh class classes closed compares complaints completely day didnt difficulties donated done door easily eli enemies enough enyan every exactly extremely fact famous feeds feels figure five four full good goshem guy hagam hain half handle hef hell hishdadlut holy idbarach involved itzachman job kiim kisiti learn lost mabin mazal mechza mesirat mgam mistake mmilyam mnseem moil morning mrorah mukhrach nashem normally nurses obviously older opposite orphan osem package pain pasuk people pesuk pinkas place plea prays question rafael rak rav refuge reliant required rest roll saok seemingly shaarin shahr should showing shows sifar sleeves small son soon soul straight studying sultanah sure take talk tefilah tefilim tehillim theyre time times todays totally tremendous trust twice usually vealmana vivian walk walks welcome whatever widow woke wonderful yah yasharim yatom years yeshua yisrael yourself zero",
+ "words": 1018,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

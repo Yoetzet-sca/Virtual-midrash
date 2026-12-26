@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:2cyvibeh6",
+ "title": "Tefillah: The Concept of Kirah and Calling Out to Hashem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The concept of keri'ah in tefillah",
+   "about": "keri'ah, calling out to Hashem, Tehillim"
+  },
+  {
+   "at": 51,
+   "title": "Focused plea versus screams of pain",
+   "about": "se'aka, ne'aka, focused plea"
+  },
+  {
+   "at": 99,
+   "title": "Talking to Hashem like a friend",
+   "about": "avodat Hashem, talking to Hashem"
+  },
+  {
+   "at": 149,
+   "title": "Standing before Hashem in prayer",
+   "about": "Yirat Shamayim, standing before a king"
+  },
+  {
+   "at": 259,
+   "title": "Fearing heaven as one fears man",
+   "about": "Gemara, deathbed blessing, fear of heaven"
+  }
+ ],
+ "unsupported": [
+  "contrasts",
+  "transforms",
+  "prayer",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the category of tefillah called keri'ah, which is calling out to Hashem in difficult moments. He contrasts this focused plea with screams of pain such as se'aka and ne'aka. He explains how feeling that Hashem stands in front of a person transforms prayer and avodat Hashem.",
+ "subjects": [
+  "Sefer Shearim BaTefillah",
+  "Concept of keri'ah",
+  "Tehillim Batsar li ekra Hashem",
+  "Keri'ah versus se'aka and ne'aka",
+  "Talking to Hashem like a friend",
+  "Yirat Shamayim in tefillah",
+  "Rabbi blessing his students on his deathbed",
+  "Fearing heaven like fearing man",
+  "Siatat Shamayim"
+ ],
+ "questions": [
+  "What is the definition of keri'ah in tefillah?",
+  "How does keri'ah contrast with se'aka and ne'aka?",
+  "Why should a person picture Hashem standing in front of him during prayer?",
+  "What blessing did the rabbi give his students regarding fear of heaven?"
+ ],
+ "quality": "good",
+ "terms": "hashem person front standing tefillah youre fear kiriah difficult knows able anyone avodat comes different feel friend help hes rabbi real tells told understanding always asks batsar called class conversation dont even heaven however hurting kiriyah listening man mentioned pain people picture reach scream service shem should talk tefilot thats though type understand veyoter watching weve ability accomplish acts around ask based batsarli beginning ben bless blessed bora call calling calls came cant category clear clearly concentration concept course create day deathbed deeper differently donated ekra enosh every existence film focus focused foundational gemara good hashanah hashems heard high ikrah jump king learned least level life listens lose lui mishmat misrachat mitbonen mohammed moment morning moshem natural nature neaka necessarily needs new nisva older ourselves oved paisukin past pasuk persons pinkas plea please pray praying proper pure rabbis realistic rosh salman saqqim saying seemingly separate serve shadimba shammayim shmaya shon siatat someone speak specifically starting students sultana talking talks tehilim tephilah theres three time times todays tsaarli tsiaka visit vivian welcome whole whos wish wonderful words yehudi yirat yisharim yon yoter youll yourself",
+ "words": 787,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

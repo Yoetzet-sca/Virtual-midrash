@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7ctRO8KsWjg1ml2P39wz9D",
+ "title": "Mr. Morris A. Sutton – Yom Ha'atzmaut",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Meaning of Yom Ha'asmaut",
+   "about": "celebration of Israel, Jewish strength, Jewish history, destiny"
+  },
+  {
+   "at": 45,
+   "title": "Bar Misva Generations",
+   "about": "having a Bar Misva in Israel, father not able to do so"
+  },
+  {
+   "at": 90,
+   "title": "Gifts and Responsibilities",
+   "about": "blessings from generation to generation, seeing Jerusalem, prayer"
+  },
+  {
+   "at": 135,
+   "title": "Gap Year in Israel",
+   "about": "gap year after high school, loving the land, people, and spirit"
+  },
+  {
+   "at": 180,
+   "title": "Defending and Supporting Israel",
+   "about": "Sephardic committee of AMIT, emotional and spiritual bond, defending the land"
+  },
+  {
+   "at": 226,
+   "title": "Standing United and Teaching Children",
+   "about": "gratitude, unity, teaching children and grandchildren to love Israel"
+  }
+ ],
+ "unsupported": [
+  "misva",
+  "calls",
+  "supporting"
+ ],
+ "claims": [],
+ "summary": "Mr. Morris A. Sutton discusses Yom Ha'asmaut as a celebration of the State of Israel, Jewish history, and Jewish destiny. He speaks about his Bar Misva and gap year in Israel, noting what earlier generations could only pray for. He calls on the Jewish people to stand united, defend the land, and teach their children to love Israel.",
+ "subjects": [
+  "Yom Ha'asmaut",
+  "State of Israel",
+  "Bar Misva in Israel",
+  "Jerusalem in prayer",
+  "Gap year in Israel",
+  "Defending Israel",
+  "Sephardic committee of AMIT",
+  "Responsibility of our generation"
+ ],
+ "questions": [
+  "What does Yom Ha'asmaut celebrate beyond the State of Israel?",
+  "How does our generation differ from earlier generations regarding Jerusalem?",
+  "What responsibility comes with receiving the gift of the State of Israel?",
+  "Why is standing united important for the Jewish people today?"
+ ],
+ "quality": "good",
+ "terms": "israel generation opportunity thank able asks blessings earlier father generations jewish people responsibility speak stand bond celebration given join living love part personal real special state story tonight year years yom access age amen asked back bestow blessed cassidy central cherish cherishing children comes commitment committee committees connection country couple created currently deep deepest deeply defend destination destined dreaming emotional esteem ethical eyes family felt gap gave gift gifts good grandchildren granted gratitude greatest grew haat hakalul head help high history hmm honestly honor hurt jerusalem land left lengthy life lives mau max may mention midst might miracle model moments mother need needs new night often ones order parents pleasant political practical prayed prayer pride protect provide question questions rabbi rabbis reach receive received sammy school seat seems sephardic serve sits spend spirit spiritual still strength strengthen sun surprisingly take teach tell test theme themselves theyre thousands time together try turn united values visit whats york youre",
+ "words": 585,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

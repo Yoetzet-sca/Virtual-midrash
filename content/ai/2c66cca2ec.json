@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ef4uaigv3",
+ "title": "Bitachon: The Difference Between a Tzaddik and a Rasha",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bitahon as a Merit for a Rasha",
+   "about": "trust in Hashem, merit, saving someone who does not deserve it"
+  },
+  {
+   "at": 98,
+   "title": "Different Levels of Bitahon Required",
+   "about": "saddiq as law-abiding, recognizing spiritual danger, rasha"
+  },
+  {
+   "at": 143,
+   "title": "Example of Bitahon for Parnasa",
+   "about": "mashal of sustenance, Hashem feeding all creations, wicked people"
+  },
+  {
+   "at": 289,
+   "title": "Definitions of Bitahon: Hazon Ish and Hobot HaLebabot",
+   "about": "accepting Hashem's will, duties toward Hashem, conditions of trust"
+  },
+  {
+   "at": 383,
+   "title": "Reconciling the Views on Bitahon",
+   "about": "the Vilna Gaon, Hobot HaLebabot, Rav Shimshon Pincus, levels of trust"
+  }
+ ],
+ "unsupported": [
+  "dynamics",
+  "receive",
+  "illustrates",
+  "distinction",
+  "example",
+  "perspectives",
+  "halebabot",
+  "reconciled",
+  "merit",
+  "definitions",
+  "reconciling"
+ ],
+ "claims": [
+  "Rabbi Mizrachi discusses the dynamics of bitahon and why a rasha requires a higher level of trust in Hashem to receive help than a saddiq does. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi discusses the dynamics of bitahon and why a rasha requires a higher level of trust in Hashem to receive help than a saddiq does. He illustrates this distinction using the example of relying on Hashem for parnasa. He also explores different perspectives on bitahon from the Hazon Ish, Hobot HaLebabot, and the Vilna Gaon, explaining how their views can be reconciled.",
+ "subjects": [
+  "Bitahon of a saddiq vs. a rasha",
+  "Trust in Hashem as a merit",
+  "Parnasa and Hashem's mercy",
+  "Hazon Ish on Emuna U'Bitahon",
+  "Hobot HaLebabot",
+  "The Vilna Gaon",
+  "Sefer Sha'arim BeTefilla",
+  "Rav Shimshon Pincus"
+ ],
+ "questions": [
+  "Can a rasha who does not observe the laws still benefit from having bitahon?",
+  "Why is a higher level of bitahon demanded of a rasha than of a saddiq?",
+  "How does the Hazon Ish define what bitahon truly means?",
+  "Must a person fulfill their religious duties to have their trust in Hashem answered?"
+ ],
+ "quality": "poor",
+ "terms": "hashem bitachon level hes able even doesnt person understand good morning recognize speak abiding big citizen danger great however keep law proper saved someone based deserve higher laws may needs obviously thats therefore theres according asha beautiful best bitahon bithachon btakhan class dont duties enough explains fact gives greater halachot hell life means order rabbis rasha read reason required requires sadiq sefer shop sustains tefillah thank though true trusting tzaddik understanding vis whos youre achieve affect against agreement almost already always amongst amount answer baruchu bashem beracha beroav bible bigger bkachon born botech brachot bshem btachon btahon building card care chawadah chayratzon chaz chazon chobot clearly concept conditions continues creations creatures day depending deserves difference donated enunan exactly famous fulfill gets grah hakadosh happy harm hear help high hobo hold idea ill ish israel itself keeping kindness lawd lebitachon lechol less living looking love low lower maav makes masbiya mashal meaning mentioned merachem mercy mistake need onish outcome outlook parnasah part partner people perfectly pinkas place planet point pretty properly question rashaq rav ravot reach reaches recognizes recognizing record refuah rely saddiq sakana satiates saves saying seemingly seems seen send shaarim sheinah shell shempinkus shemshin sheyemalech shot sifr similar since somewhat specific starting still stuff support take taking tap teach team tenai theyre todays track trust trusts tzadik vidakhon viracha vitaon vivian welcome weve whatever wicked wickedness wild wish wonderful word world wouldnt yet zechut",
+ "words": 1111,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
