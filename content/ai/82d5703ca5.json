@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2QJRFVRm5UnlNzWhEzJxKa",
+ "title": "Mr. Sammy Saka – Pirke Abot 3:1 “Know where you come from”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirke Abot 3:1 and Akabiah ben Mahalalel",
+   "about": "Mishna text, three things, humility of Akabiah ben Mahalalel"
+  },
+  {
+   "at": 151,
+   "title": "Where We Came From and Selem Elohim",
+   "about": "Rabbi Ezra Labaton, godly soul, treating people with respect"
+  },
+  {
+   "at": 244,
+   "title": "Where We Are Going and Life Priorities",
+   "about": "Short stay in the world, Friday night dinner table, family"
+  },
+  {
+   "at": 409,
+   "title": "Din and Hesbon: Reckoning and Influence",
+   "about": "Judgment versus reckoning, Mickey Abraham, Charlie Saka, Joe Batesh"
+  },
+  {
+   "at": 604,
+   "title": "Ya'akov Abinu Lo Met and Lasting Influence",
+   "about": "Twelve sons of Ya'akov, Deal synagogue building, multiplying deeds"
+  },
+  {
+   "at": 794,
+   "title": "Remembering the Syrian Community Founders",
+   "about": "Founders Hall, Bensonhurst, Shaare Zion, Magen David Yeshiva"
+  }
+ ],
+ "unsupported": [
+  "giving",
+  "must",
+  "receive",
+  "reflects",
+  "yeshivot",
+  "magen",
+  "hesbon"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka explores the teaching of Akabiah ben Mahalalel in Pirke Abot 3:1 about knowing where one comes from, where one is going, and giving judgment and reckoning before Hashem. He explains that people come from Hashem with a holy soul, must prioritize family and hesed during their years in this world, and receive an accounting for how they influence others. He also reflects on remembering Syrian community founders, yeshivot like Magen David, and building synagogues.",
+ "subjects": [
+  "Pirke Abot 3:1",
+  "Akabiah ben Mahalalel",
+  "Selem Elohim",
+  "Rabbi Ezra Labaton",
+  "Din and Hesbon",
+  "Friday night dinner table",
+  "Mickey Abraham and Charlie Saka",
+  "Joe Batesh and Deal synagogue",
+  "Ya'akov Abinu lo met",
+  "Syrian community of Brooklyn",
+  "Magen David Yeshiva"
+ ],
+ "questions": [
+  "What three things did Akabiah ben Mahalalel say a person should consider?",
+  "How does the teaching to remember where we come from relate to having a soul?",
+  "What distinguishes judgment from reckoning in Pirke Abot?",
+  "Why did the speaker call the Friday night dinner table the best school?",
+  "How did Mickey Abraham influence the speaker's father and the Deal synagogue?"
+ ],
+ "quality": "good",
+ "terms": "remember came thats come people person community time hashem reckoning theres father synagogue thank world cheshbon good make children impact judgment should yaakov abraham give part theyre ben best every joe three went always committee david first founders holy live mag man mickey money need sin sure torah work years yeshiva ago akabiah ashkenazi became blessed built center everybody godly great greatest involved mahalal never responsibility school single soul take whatever akaviyah anywhere back building buy credit dad didnt dont dust elohim grandparents hall hear hillel house important knows life made mishnah new opportunity partners president priority rabbi retail saca schools selem shabbat short shul started today took true wholesale yitzchak youre accomplished actions akabiyah around asset avinu away batesh bet born business buying call charlie chesed childhood comes compassionate consider deal different drop explain family fear fine flatbush forget forgot forth found founded future game gets god goes greater grow help helped hes home hours human humble infinity interest ishtadut knowledge known last later lechayu lives living look maayim mahalel means memory merciful name nobody omer positive property raffles raise ramaz recruited rewind salesman saul saw sell show simple social sons spark stay stop support syrian table talk tape temple third todays treat tribes use visit wanted week wife wisely abdul ability accomplish accomplishment accounting act actual adjmi affect afternoon akab alan alive along amazed amazing amount another anyone apartments appointment area ari assure atah attention auditorium avian bahamutin bar baseball bata bateschi bateshs beautiful beginning bensonhurst bitesh bless board brooklyn brothers brought build buildings cannot cant care chairman charity class close concentration connect contemporary contribute course courtyard daba dads dapp day deen deposits destination determination die dignity din dinner doesnt donor door earn earned eat eli ended era estate even event everlasting everythings example excellence exist existed explained extra ezra fathers finally find flip franco friday friend fundraisers funeral gashad gave getting grandchildren hamikdash happen happening hatzar heard hearts hed high hour hug huge humility hundred husband ill infamous influence inside inspire inspired interests international invite isaac israel jeffrey jerusalem joel joined jungle justification keeps kheshpon khishman kim king kings laban labaton land laugh leader leaders learn leave leaving left lemelo less list lomet lomit long lunch maggots magnified marish mashiach matter meaning members might minds minute mother moving multiplying myself names nehemi next nick night nothing notice ocean others par parents parking parkway pass patash pedec pedeic perfect perhaps place possible preschool prioritizing put raymond real realize religious remembered respect respected respectful retailer revolved rishti sadiq sadiqim saying second shoes side sion sisters sold someone special spiritual start starting stature status staying step success successful sultan summer summertime synagogues talking taoleh tell tenacity title try ulana ultimate unbelievable uncle understand unlimited used using vata vicki vicky vision vitesh wait walk walks wants ways wedding west wherever whos without word words working worms written wrong yassas year yishmael york youll",
+ "words": 2714,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

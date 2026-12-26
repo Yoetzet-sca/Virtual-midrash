@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6j4BSaASewHSvXgFR2kW20",
+ "title": "Rabbi Ike Hanon – Pesahim 41b-42a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Eating the Korban Roasted at Night",
+   "about": "Korban night eating na partially roasted negative commandment"
+  },
+  {
+   "at": 300,
+   "title": "Rabbi Yehuda and Bedek HaBayit",
+   "about": "blemished animals Bedek HaBayit positive and negative commandments"
+  },
+  {
+   "at": 677,
+   "title": "The Word Lemor as a Negative Commandment",
+   "about": "lemor explanation Bar Kappara Rabbi Yehuda"
+  },
+  {
+   "at": 819,
+   "title": "Pouring Out a Baker's Water",
+   "about": "baker water dough incline level ground beraitot"
+  },
+  {
+   "at": 917,
+   "title": "The Halakha of Mayim Shelanu",
+   "about": "Mayim Shelanu Rav Matna story water that slept"
+  },
+  {
+   "at": 1111,
+   "title": "Working Dough and Avoiding Heat",
+   "about": "sun heat bowls cooling hands basting"
+  },
+  {
+   "at": 1207,
+   "title": "Mar Zutra and Rav Asheh",
+   "about": "Mar Zutra Rav Asheh dough worked in heat mutar asur"
+  }
+ ],
+ "unsupported": [
+  "beraitot",
+  "rules"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Gemara regarding eating the Korban at night and the source according to Rabbi Yehuda for a negative commandment inferred from the word lemor. He then examines beraitot about pouring out water with dough from a bakery. Finally, he discusses the halakhot of Mayim Shelanu and rules for working matsa dough.",
+ "subjects": [
+  "Eating the Korban at night",
+  "Partially roasted meat (na)",
+  "Bedek HaBayit and blemished animals",
+  "Rabbi Yehuda on the word lemor",
+  "Water used by a baker",
+  "Mayim Shelanu",
+  "Working matsa dough",
+  "Cooling hands and basting dough",
+  "Rav Asheh and Mar Zutra"
+ ],
+ "questions": [
+  "Why must the Korban be eaten at night rather than during the day?",
+  "How does Rabbi Yehuda learn a negative commandment from the word lemor?",
+  "Where should a baker pour out water that contains dough?",
+  "What is Mayim Shelanu and why must it be used?",
+  "What should a person do if dough was worked in the sun?"
+ ],
+ "quality": "good",
+ "terms": "commandment water eat dont day roasted negative thats donate night positive theres animal unblemished dough pesach lemor torah korban means partially word blemished didnt rabbi saying youre came eating give gemara infer upkeep violate amar bake cant hands hes meaning pour shouldnt still sun thank use whats blemish blemishes chidush fact hametz heat hot need place should taught allowed animals another asheh donated donation done earth even fire fully giving look love money opinion pasuk problem question rav shelanu shes start take working yudah amor become beda bede big called cool different doesnt examples first flour gave good halacha hamet heated kabayit korvan learned liable line matzah mayim mitzvah nah next people persons prohibition putting second sewer slept taking used wanted woman zutra 42a always ask asur avyuda barley based bottom bowl bowls burst call clear clue commentaries comparing contradiction cooked cooling correctly cracking criteria diagonal donating eats either esh exactly gives gmana gmara guys halakha hamikdash hayav however huh incline inferred introduced kavayit keep kosher lanu last left level maim mikana mor morzutra mruh mutar needed never overnight perfect pool presumably rabatna rabbis raw ready rebi remove ribi run saruah seems sell sheh show similar sin slant slaughter stop story stringencies theyre thought together twice unsplit upset value violated violating washing week went whole wont wouldnt youll abayit able accumulate acronym actual afsali ago alef ammar amru answer answers anybody anyway anywhere apparently asay aseh ashrava asked atukul author avad avoid avra back background badevarim baker baking balayla banan barca bashel basin basket bastes bayom bdekabayit becoming bedek bedekabait bedekabayit beit beloved ben beraita bet better bidaita bidi bigger bihudas bilav bilo birayta bnai boatiyadeh braita briefly brush brushes brushing bucket bursting buy care case cases cause certain chachamim chada changes changing check class code cold collecting commonly considered continuing contraction contradictory cook cools core correct corrected couple covenant daah dada dark dava dawit dchitiv delana didashah differently dina discuss donates downhill draw drawn driveway dumya eaten elasali eligible else end enough espanic eve everybody except fascinating fermented fesach fight find finish finished finishes fisha flip focused found freshly gather gemana gets given gizetot gmanah gmarai goes guest habait habasar halachot hametzifying hametzvester hand happens hasda hashecha hashem hayab head hidden hold hooves hour huge idea issues jie kadayit kalut kapara kashia katane keeps keraa kod kol kolam kulah lamed lan lashes lavdafka law learn learns leaving lebar legs leimod lemod lenient leveled light limbs limeid lock long longer machlok madam madron mahu makes making makom malkut marah maror masa mashma mashmah may meant meat mechintinu mechita meets memresh menalan mentioned mevushalaim midrash mikan mishach misheard mishnah monetary monsot month moot morning morte moshe mutarin naa naivety name necessarily needs neemar neimat neymar nidava nisan non none notar nothing noticing notricon offered onto open order otherwise oto outside oved oven page pages papunia para parasha party pasouk pasukh peda percent period permission permitted persian person pesukim phrase physical pictures pitchers point positively previously probably prohibited prohibitions proof psukim quran raise rare real reb rebu regular rid rises rising roshol sali saw scheme selie sense sewers shared shelano shemitsanenet shofkhine shot shows side signs siliyash simplicity sleep sli soak sorry source specifically spoke stated statement stay stomach stove stuck subjective supposed sure taaseh tad takes talking tamim tanah tanula tap teaches term therefore theyll time timmy titania today told top totally town turning udah udas udase unblemish unbleth understand valkirbo van veakhluet vedaita vedek vekalut velasha violates vkazait vrav washes wasnt werent whatever whenever willing womb words wow wrong yehuda yehudah yet zet",
+ "words": 3517,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
