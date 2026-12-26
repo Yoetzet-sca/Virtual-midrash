@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6Udvu0qFKkcbWv60a4e63P",
+ "title": "Rabbi Ike Hanon – Pirkei Avot 1:14 Self Respect is Fundamental | Weekday Gemara",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hillel's Mishna in Pirkei Avot",
+   "about": "Pirkei Avot, Hillel, performing misvot yourself"
+  },
+  {
+   "at": 142,
+   "title": "Self-Worth and the Yetser Hara",
+   "about": "self-confidence, tricks of yetser hara, value of prayer"
+  },
+  {
+   "at": 187,
+   "title": "Hillel in the Bathhouse",
+   "about": "bathhouse misva, idol cleaning, Betselem Elohim"
+  },
+  {
+   "at": 281,
+   "title": "The Netziv and the Envelope to Odessa",
+   "about": "the Netziv, Rabbi Baruch Epstein, writing letters"
+  },
+  {
+   "at": 419,
+   "title": "Self-Respect and Testimony",
+   "about": "Shulhan Arukh, pasul le'edut, eating in public"
+  },
+  {
+   "at": 516,
+   "title": "Two Truths in Each Pocket",
+   "about": "the world was created for me, dust and dirt, self-worth"
+  }
+ ],
+ "unsupported": [
+  "envelope"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Mishna in Pirkei Avot where Hillel teaches, 'If I am not for myself, who will be for me?' He explains that every person must have self-respect and self-worth, knowing that Hashem wants their Torah and prayers. He shares a story of Hillel at the bathhouse and a story about the Netziv regarding self-respect and halakhic testimony in Shulhan Arukh.",
+ "subjects": [
+  "Pirkei Avot 1:14",
+  "Hillel",
+  "Self-respect and self-worth",
+  "Betselem Elohim",
+  "The Netziv",
+  "Rabbi Baruch Epstein",
+  "Disqualification from testimony (pasul le'edut)",
+  "Shulhan Arukh"
+ ],
+ "questions": [
+  "What did Hillel mean by 'If I am not for myself, who will be for me'?",
+  "Why did Hillel consider cleaning his body in a bathhouse to be a misva?",
+  "What did the Netziv teach his nephew about addressing an envelope to Odessa?",
+  "Why is a person without self-respect disqualified from giving testimony in Shulhan Arukh?"
+ ],
+ "quality": "good",
+ "terms": "person torah hashem self myself respect dont hillel thats doesnt people understand valuable mitzvah theres time uncle write cant feel good hes theyre mitzvot odessa saying shouldnt somebody thank wants whats dignity edut else everybody letter made mailman need nobody pasul story yeshiva address anybody bathhouse better cleaning god keep knows learn led letters pasu publicly rabbi should thought trick yetzirah youre yourself amen angry another anyway aruch avodat beautifully believe big book care certain city clean created different eat eats elohim embarrassed entire everybodys exposed expressed famous first fulfill fulfilled halakha helping himself idol idols image important jewish job kneel leedut lehidut liar look matter may means might mind municipality name nitziv pocket pray prayers praying prestigious russia saw sin sit standing started still testimony therefore thinks view wasnt weddings wonder world worth accept accomplish accurate advice akhnaasat alan alevi allowed amongst amount anokhiya answer answers appoint around arrogant ashkenaz asked asking asks author azaken baruch bashuk became become beth bikur birthday bodies body boy brain brother called cannot card change chief chodesh cholim chosh choshe class code come commentary company confidence confident considered deal deeper desecrated dib dick difference dig digress dirt discussing disney div dust eating end enjoying enough epstein especially etzer europe even every exactly example examples explaining extra far fear fight forbid foundation fulfills fun fundamental funny gemara give gives gmana goyim great greatest halakhic hamishpat hara harm hasidic haughty help highly hilal hilel hilela humanity humble idea ili incentive information jew kama kid later laughing law learned learning learns legs less line lying mail main married mealy mili mima mimah mimeans mine mishnah mishpat money morning must natsib natsif natsith nearly needs nephew neshama netzeeve nobodys opened opposite others part pasulah phenomenal pidduch pidkavot place places preached proxy public question questions rabbis real realize recommend religion remain respects salem send service shabbat shaliach shalom share showed shukhan shul shulchan single sister sometimes standards students study studying subash sure take talking taught teach tell telling tells test theyll thinking thousands times told tov trust truth trying turkey uncles undergirds understands urchim vaefed valashan vamen walk wanted wash whole writes writing wrong wrote yesterday young zip",
+ "words": 1904,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

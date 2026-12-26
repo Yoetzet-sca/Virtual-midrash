@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0wgDBPQ59lhljwZiS5Scw0",
+ "title": "Rabbi Ike Hanon – Pesahim 118b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Righteous in Galut",
+   "about": "Resh Lakish, weasels in the foundation, righteous suffering"
+  },
+  {
+   "at": 190,
+   "title": "Tefillah and Hashem's Love",
+   "about": "Ahavti ki yishma, tefillah, daloti, being poor in misvot"
+  },
+  {
+   "at": 284,
+   "title": "Hallelu et Hashem Kol Goyim",
+   "about": "Nations of the world, Hashem's kindness, kal vahomer"
+  },
+  {
+   "at": 427,
+   "title": "Gifts from Egypt and Kush to Mashiach",
+   "about": "Doron to Melech HaMashiach, hosting in Egypt, Kush"
+  },
+  {
+   "at": 755,
+   "title": "Rome and the Rebuke of the Beast",
+   "about": "Esav, brothers, Gavriel, ge'or hayat kaneh"
+  },
+  {
+   "at": 891,
+   "title": "Three Meanings of Kaneh",
+   "about": "Acquire, reeds, quill, Roman persecution of the Jewish people"
+  }
+ ],
+ "unsupported": [
+  "talmudic",
+  "definitions",
+  "directed"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines Gemara Pesahim 118b, explaining passages in Tehillim about tefillah, the suffering of the righteous in Galut, and Hashem's kindness to the nations of the world. He discusses the midrash of the end of days where Egypt and Kush bring gifts to Melech HaMashiach while Rome seeks entry. He also explains three Talmudic definitions of the word kaneh in the rebuke directed at Rome.",
+ "subjects": [
+  "Pesahim 118b",
+  "Tehillim",
+  "Tefillah",
+  "Galut and the righteous",
+  "Melech HaMashiach",
+  "Tribute from Egypt and Kush",
+  "Rome and Esav",
+  "Explanations of kaneh",
+  "Destruction of the Bet HaMikdash"
+ ],
+ "questions": [
+  "Why does Tehillim ask the nations of the world to praise Hashem?",
+  "Why does Melech HaMashiach accept gifts from Egypt and Kush at the end of days?",
+  "Why does Hashem refuse Rome when they approach Melech HaMashiach as brothers?",
+  "What are the three ways the Gemara explains the word kaneh in the rebuke of Rome?"
+ ],
+ "quality": "good",
+ "terms": "hashem thats pasuk rome theyre dont egypt word good people even explaining gifts jewish theres time house still bring explain first foundation goyim kaneh saying thank world egyptians explains galut kane mashiach meaning means nation nations next though times amar another brothers david destroyed didnt enslaved jews kol midrashim three torah acquire bad became comes context gift halil hamikdash hes kindness kush made melech pen poor rebuke rest romans romi sent should written yisrael accept ahavti anyway appreciate beit ben chashmanim children come days different doesnt doron end exactly figure funny gabriel hamashiach hashmanim homer interesting knesset lakish love merits message midrash minute part pig praise reads real save second sins tehilim understanding wicked against amongst ani anu arabs back baruch beast believe bishamon bitachon cant case chachamim chariots city continuation correct course create cush daloti describing doronot eat enemies eno esav explanation father fitting friends gavriel geor goes hadara hakarat halua hatov hayat hide idea instead israel kavahomir kushtaritziadav lanu last line listening lived look make meh mehem mekabel minim mitzvot moshe muslims name negative ones overwhelmed pause persecute persians pray rabbi rava referring related righteous rosh sadikim setting show sick sorry stories take tehillim therefore third top tribute trying used using ways whatever whats whole whos words wow yell yourself 118b accepted actions adin afa africa agree ahava ahova akeret aksad allies along although always amalekadosh amel amir amodazara amra anno arc army arrive attacked attacking attacks avicha avitayu baa babel baraba batim batzma bavel bazooka beatzma beautiful bechaia belong beloved bequomus best bet betamikdash bhiya bikarir bishmael bizman bmitzvot bnaiich books bribiyoseh broad brosh brought bye byohanan came caused centuries chance chapter chashmanyam chayat christian christians chudah closer closure complaining complete confusing consider continued continues converts country cut dal dalaa darash davarach despise dichtiv died dihhti distance door dots dvarim dwells echad edom emat emoor empire enslave enslavement entire especially fact fantastic fat feather feel fingertips finished fish flexible footnote forgive forgiving front fun future general generations getting gimaya given gmaraz god goer governor grow gwoyim hachananay hachikamad hairy hakanim halel half hallel hallelu halulu hamalam hands haolam happened happy hard hashbam hashems hasnt havait havent hayyadikaneh hear helim hides history hiya hmm hooves hosted hosts ilim ill immediately invoking involved ishma ishmael judgment kabel kach kaddosh kalva kalvah kanah kanaseh karebatim kasavur kashmanim kava kekhulda kish kishahalar kishma kofi kola kolgoim kosheken kosher koshik kot kulo lack layer lechaani leelohim lefanecha left lemashiach lemeh length lessons liknoah lines listen live living looked looking lord loves maaseha mahut mahuturami mai making may merecha messiah miad michael middle miracles mishum mitzrayim money muslim naa nasea near negatively nege neighbor nekhtabim never nice nobles october olam opposite ourselves parasha parentheses parenthetically pasouk passage passed passover past pasukim pay payment persecution perspective phone pigs pishe placed places poet poetic pope prayers prosecute psukim puts question quill raa ram rashbam rashvam rav read rebi redemption reeds rescues resh reshla ribbono riberon ribi rishbam rodents samuni savvy sea seems set shaar shaddada shalach shaladam shall shamartai sheken shekol shel shemael shnaiim shoha shoots shosha shouldnt singing sisera skinny skipping slightly somewhere son started story strength stretch stuff suffering suqmin sustains sympathy tabayit talk tanakh taught tavi teach tefillah tell tells thinks thought tilim tishma today ton topic tortured translate tributes try ulam umot unanimous understand understands understood undo undone unlike uri use uses velinaeloshi vizisa vorezva vyakere water weasel weasels week wickedness withheld worry worse yaakov yad yasu yeetayu yerushalayim yet yetayu yilim yirina yishma yishmael yitzrayim yoseh youre zanet zekanim",
+ "words": 2746,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

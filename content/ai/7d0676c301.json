@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5wHmwS4jqDuBsfctOkricC",
+ "title": "Rabbi Ike Hanon – Pirkei Avot 1:1 - Torah From a Mountain | Pirkei Avot",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Halakha of Birkat HaIlanot",
+   "about": "timing of the blessing, Nisan, Iyyar, Kabbalah, Shulhan Arukh, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 94,
+   "title": "Why We Study Pirkei Avot",
+   "about": "preparation for Shabuot, rectifying students of Rabbi Akiva, midot"
+  },
+  {
+   "at": 144,
+   "title": "Moshe Kibbel Torah MiSinai",
+   "about": "question on Sinai giving Torah, Hakham Ovadia Yosef, Har Sinai's humility"
+  },
+  {
+   "at": 238,
+   "title": "The Mountains as the Avot",
+   "about": "Midrash, Harim representing Abraham, Yishak, and Yaakov"
+  },
+  {
+   "at": 329,
+   "title": "Mesora Preceding Har Sinai",
+   "about": "tradition from the Avot, Moshe receiving from the mountains"
+  }
+ ],
+ "unsupported": [
+  "timing",
+  "turns",
+  "states",
+  "rather",
+  "alongside",
+  "insight",
+  "linking",
+  "study",
+  "preceding"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the timing for Birkat HaIlanot according to the Shulhan Arukh, Kabbalah, and Hakham Ovadia Yosef. He then turns to the opening Mishna of Pirkei Avot, addressing why it states that Moshe received the Torah \"from Sinai\" rather than at Sinai or from Hashem. He shares an explanation regarding humility from Hakham Ovadia Yosef alongside his own insight linking Sinai to the Avot.",
+ "subjects": [
+  "Birkat HaIlanot",
+  "Hakham Ovadia Yosef",
+  "Shulhan Arukh",
+  "Pirkei Avot 1:1",
+  "Moshe Rabbenu",
+  "Har Sinai and humility",
+  "Matan Torah",
+  "Students of Rabbi Akiva",
+  "Abraham, Yishak, and Yaakov as mountains"
+ ],
+ "questions": [
+  "Until when may Birkat HaIlanot be recited according to the Shulhan Arukh and Hakham Ovadia Yosef?",
+  "Why is it customary to study Pirkei Avot between Pesah and Shabuot?",
+  "Why does the Mishna say Moshe received the Torah \"from Sinai\" instead of \"at Sinai\"?",
+  "How does the humility of Har Sinai explain Moshe receiving the Torah?",
+  "In what way does the mesora of the Torah extend back before Har Sinai to the Avot?"
+ ],
+ "quality": "good",
+ "terms": "torah moshe sinai thats rabbeinu received according merit kibel long mountain even mountains yaakov aruch come fruits har shavuot yitzhak abraham avot day didnt kabbalah person start allowed avraham back cant gave great humble makes mark midrash mishnah misora month sense suggest theres though tradition youre adam akiva amen anava another berkat buds doesnt explains explanation giving good hailanot hamavad hamavadi harim hashem however humility idea kibbel last late learning matan messinai midah misinai night nisan perhaps pesach posek prakavot prepare quick receive shohan should shulchan started starts sticking students teach technically time today todays trees try wanted work wrong yah years yeshua able ago amazing amm anami aniyah announced announcements answer arrest arrive attribute available avinu away baruch beautiful begun bek ben benefit better bidash birthday brag bring bringing brings brought bsinai budded bumpy called children confronted continues cool credit definitely depends deserve destruction done earth edith everybody exactly explanations fight fired flowers gets getting giants give given gives goes grow hahar halacha hamavadia hamavadiyah harsinai harsteinai hidush history holiday hour huan inyan isaac isakhaniakov katan khamel kibbeh kids kol lachadero lack leap learned live look making man mehashem menhag merited met midot midrashim min misorah morning musad nebiyim need neset nishamot opening original people perished permitted peshach peshat pesukim popular question rabbi raham read reading rebbe rectify refer represents saying share shekhan short show sin situation small starting story sun synagogue tall teaches teaching thank therefore thought tikkun toram trap tvar tzadikim understand unfortunately vaidya wait world worried yad year yisrael young yourself zikenim",
+ "words": 1197,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2304351209",
+ "title": "Tazria-Tahor: Listening",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sara'at and Lashon Hara",
+   "about": "Tazria, Mesora, Behaalotekha, Miriam, Aharon, lashon hara"
+  },
+  {
+   "at": 45,
+   "title": "Covering the Lips and Dwelling Outside the Camp",
+   "about": "covering lips, badad yeshev, isolation outside the camp"
+  },
+  {
+   "at": 91,
+   "title": "The Kohen Speaks and the Mesora Listens",
+   "about": "kohen as subject, mesora listening, interpersonal relationships"
+  },
+  {
+   "at": 199,
+   "title": "Eliyahu and the Soft Sound",
+   "about": "Eliyahu on the mountain, quiet sound, finding Hakadosh Baruch Hu"
+  },
+  {
+   "at": 258,
+   "title": "Rabbi Chaim Shmulevitz at the Seaside",
+   "about": "Mir Yeshiva, ben hazemanim, listening for kol Hashem al hamayim"
+  },
+  {
+   "at": 343,
+   "title": "Closing the Mouth and Opening the Ears",
+   "about": "listening to others, seeking God, lessons from the mesora"
+  }
+ ],
+ "unsupported": [
+  "interaction",
+  "trains"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the instructions for the mesora in Perashat Tazria and Perashat Mesora, connecting the covering of lips and isolation to lashon hara. He explains how the interaction with the kohen trains the mesora to become a listener in interpersonal relationships. He also speaks about listening for Hakadosh Baruch Hu, bringing examples from Eliyahu and a story about Rabbi Chaim Shmulevitz.",
+ "subjects": [
+  "Perashat Tazria and Perashat Mesora",
+  "Sara'at and Lashon Hara",
+  "Miriam and Aharon in Perashat Behaalotekha",
+  "Covering the lips and dwelling outside the camp",
+  "The Kohen and the Mesora",
+  "Listening in interpersonal relationships",
+  "Eliyahu and the soft sound",
+  "Rabbi Chaim Shmulevitz at the seaside",
+  "Kol Hashem al hamayim"
+ ],
+ "questions": [
+  "Why does the Torah instruct the mesora to cover his lips and dwell outside the camp?",
+  "How does the interaction between the kohen and the mesora teach a lesson about listening?",
+  "What did Eliyahu learn on the mountain about experiencing God?",
+  "What was Rabbi Chaim Shmulevitz listening for while looking at the sea?"
+ ],
+ "quality": "good",
+ "terms": "misora torah relationship becomes believe hes listening open saraat tells closed ears furthermore god kohen lips mouths often baruch eliyahu hakadosh hara instead kol lashon mesorah mouth others parashat people person relationships sometimes sound understand wide words yeshiva actions adonai afflicted badad best beyond bring carefully chachamim covered determining engage finding focus himself isolation lesson life listener lives living michutz miriam mitzorah need negative oftentimes point presence rabbi read realize reason searching speaker story students taught thats yeshev absentmindedly addition aharon alternatively although among another appreciate articulate assesses assist attempt back beginnings behaalot ben better brief call camp cant cause chaim clear closing clothing commands concept connect conversations couldnt course cover covering daka days deciding depth describes describing develop disconnect distance doer doings dwell echa effect end enduring every everyday example experience experiencing explain explicitly eyes facet far fill find first forces forcing foremost formulating full futile gap gazing gets gods good great grow growing hair hamaim hanaim hazmanim healthfully healthy heard hears hiding hinting idea immerse important inappropriately indeed inspired instruct integral intently interpersonal interpersonally israel lamachaneh lamahaneh learned leave legacy leprosy lines listen looking looks loosely loud louder mamad mesorahs mir misorah misura moment moments moreover morning moshe motion mountain moving needs negatively never next noise notice object observed opened ourselves outside part passive pasuk paused plague poisonous prescription prescriptions properly punishment puts rab rabbis rashi realizing recently reestablish remedies response ripping safam saw sealed seaside seeking seemingly sensitive sentence sera shave shmulevitz should shut side silenced sin situation situations slanderous slaughtering social society soft speak speaking speaks speech spoke still subject subtly tazriah teaches tell theres thinking though together told trips truly understanding understands unless vacation veal vissivah voice wasnt water waves week whether whos widely world wrong wrongful wrongfully yaateh youll",
+ "words": 1010,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

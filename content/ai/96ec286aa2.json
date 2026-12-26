@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:n5n2cxzdf",
  "title": "Sha'arim b'Tefillah: General Concepts versus Specific Details",
@@ -8,63 +8,64 @@
  "chapters": [
   {
    "at": 0,
-   "title": "General Inspiration and the Structure of Shema",
-   "about": "Sha'arim Batefillah, general concepts, Shema declaration"
+   "title": "Introduction to Sha'arim BaTefillah",
+   "about": "inspiration from general concepts and ideas"
   },
   {
-   "at": 93,
-   "title": "Specific Requests in the Amidah",
-   "about": "Koneh HaKol, specific berakhot, details in tefillah"
+   "at": 45,
+   "title": "General Concepts and Details in Shema",
+   "about": "Hashem Ehad and the 248 limbs"
+  },
+  {
+   "at": 105,
+   "title": "Details in the Amidah",
+   "about": "Koneh Hakol and specific requests"
   },
   {
    "at": 144,
-   "title": "The Mashal of the Apple Seeds",
-   "about": "Parable of planting seeds versus eating them"
-  },
-  {
-   "at": 194,
-   "title": "Zimrah and Breaking Down Inspiration",
-   "about": "Concept of zimrah, applying broad concepts to details"
+   "title": "Mashal of the Apple Seeds",
+   "about": "eating seeds versus growing an orchard"
   },
   {
    "at": 256,
-   "title": "Mizmor Shir and Lasting Inspiration",
-   "about": "Mizmor Shir, expressing inspiration through words"
+   "title": "Mizmor and Shir",
+   "about": "breaking down inspiration into words and actions"
   }
  ],
  "unsupported": [
-  "teachings",
+  "study",
   "broad",
-  "prayer",
-  "prayers",
-  "follow",
-  "proclamations",
-  "requests",
-  "parable",
-  "illustrates",
-  "importance",
-  "channeling",
-  "structure"
+  "must",
+  "someone",
+  "rather",
+  "illustrating",
+  "necessity",
+  "translating",
+  "daily",
+  "movement",
+  "showing",
+  "physical"
  ],
  "claims": [
-  "Rabbi Mizrachi explores teachings from the sefer Sha'arim B'Tefillah regarding broad concepts and specific details in prayer."
+  "Rabbi Mizrachi explores the study of Sefer Sha'arim BaTefillah: Rabbi Mizrachi is not mentioned in the transcript."
  ],
- "summary": "Rabbi Mizrachi explores teachings from the sefer Sha'arim B'Tefillah regarding broad concepts and specific details in prayer. The class examines why prayers such as Shema and the Amidah follow general proclamations with detailed breakdown and requests. A parable of planting apple tree seeds illustrates the importance of channeling broad inspiration into specific actions and words.",
+ "summary": "Rabbi Mizrachi explores the study of Sefer Sha'arim BaTefillah, focusing on how inspiration from broad ideas must be broken down into specific details. The class discusses a mashal of someone eating apple seeds rather than planting them to grow an orchard, illustrating the necessity of translating general concepts into words and daily actions. He examines the movement from mizmor to shir, showing how tefillah connects every physical limb and action to Hashem.",
  "subjects": [
-  "Sha'arim Batefillah",
-  "Shema",
+  "Sefer Sha'arim BaTefillah",
+  "Shema Yisrael",
   "Amidah",
-  "Koneh HaKol",
   "248 limbs",
-  "Apple tree seeds mashal",
+  "Mashal of eating apple seeds",
   "Zimrah",
-  "Mizmor Shir"
+  "Mizmor Shir",
+  "Koneh Hakol"
  ],
  "questions": [
-  "Why does the Shema specify details like serving Hashem with all one's heart and limbs after declaring His oneness?",
-  "Why does the Amidah list individual requests after stating that Hashem owns everything?",
-  "What lesson does the parable of planting apple seeds teach about spiritual inspiration?",
-  "How does the concept of Mizmor Shir relate to turning general concepts into specific words?"
+  "Why does Shema include specific details after stating that Hashem is One?",
+  "Why does the Amidah request specific needs after acknowledging Hashem owns everything?",
+  "Why is general inspiration not enough to sustain a person's connection to Hashem?",
+  "What does the mashal of eating apple seeds teach about inspiration?",
+  "What is the relationship between Mizmor and Shir in tefillah?"
  ],
  "quality": "poor",
  "terms": "hashem concept inspiration general person seeds break talk thats details entire world apple apples comes continue tree connected five need orchard therefore trees understand able almost day discuss eat echad elokeinu every four great grow hakol heart hell however idea israel itll kone limbs living lose mizmor new probably question refuah seven shema shir words zimrah action amidah amount answer apply atachonen ate batefillah brings broken chazal chidush class come concepts controls corners course create daat detail detailed die donated dont drinking drive earth eating eats enough eventually extended feel feels field fool ganea garners geulah good grind ground grows hand hands happen health hear hears heavens home hundred hunger hungry ideas ill imagine important inhabits inspire instead isnt king knowledge kol last life lives lord lunashat mashal means megami money morning moshem needs nothing obviously order owns parnassah people persons plant planting point pronounce puts quiz rabbi receive received remain required sages sakhnemora saying seas sefer serving shaarim shlama shul similar skies smaller sometimes song soul speak still stomach studying subservient take takes talking tefillah tells teshubah thelma thousand three time todays tremendous understands usually waste welcome weve whatever whole within wonderful works years yisrael youll",

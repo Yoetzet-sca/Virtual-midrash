@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:pdrhc6zm8",
+ "title": "Tefillah: Finding Joy and Renewal in Prayer",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Sadness and Joy in a King's Palace",
+   "about": "depression, king's court, Nehemiah, standing before Hashem"
+  },
+  {
+   "at": 138,
+   "title": "Why New Things Bring Joy",
+   "about": "Sheva Berakhot, Kolbo, malachim in Shamayim, seasonal fruit"
+  },
+  {
+   "at": 234,
+   "title": "Every Tefillah Is Different",
+   "about": "tikkun, shelemut for neshama, missed prayer, Shekhina, mekor mayim hayim"
+  },
+  {
+   "at": 374,
+   "title": "Praying with Simha",
+   "about": "essence of prayer, gaining things, meeting Hashem"
+  }
+ ],
+ "unsupported": [
+  "requires",
+  "forbidden",
+  "history",
+  "provides"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi teaches that standing before Hashem in tefillah requires simha, comparing prayer to standing in a king's palace where sadness is forbidden. He explains that new things bring joy, as seen with seasonal fruits and the malachim created in Shamayim, and that no two tefillot in history are ever the same. He explains that standing before the Shekhina brings renewal and provides a different tikkun and shelemut for the neshama each time a person prays.",
+ "subjects": [
+  "Simha in the palace of the king",
+  "Passage from Nehemiah",
+  "Sheva Berakhot",
+  "The Kolbo on malachim in Shamayim",
+  "Berakhah on seasonal fruit",
+  "Hit'haddeshut in tefillah",
+  "Tikkun and shelemut for the neshama",
+  "The Shekhina as mekor mayim hayim"
+ ],
+ "questions": [
+  "Why must a person be happy when standing in a king's palace?",
+  "Why is there always simha in Shamayim according to the Kolbo?",
+  "Why does seeing a seasonal fruit bring joy?",
+  "Why can a missed tefillah never truly be made up or replaced?",
+  "How does standing before the Shekhina bring renewal to prayer?"
+ ],
+ "quality": "good",
+ "terms": "happiness tefillah new hashem youre every person come front time understand around day house pray simcha someone always brings feel happy heart king ourselves thats theres bring course depressed different even fire neshama people should speak talking therefore call cannot class comes difficult doesnt else explains feels gaining hashems kings make mikabel misses must never palace persons power prayer rabbis sad sadness seen sees shechina shekhina shemaim single somethings somewhat soul tell times told try understood whats words work year yourself able acquiring alav another area ashenama ashrech automatically avodah bad beautiful becomes bed ben berachah berachav berachot boundaries bsemcha builds certain chaim character chayim choleh coming continuously count created creation crooked depression despondent devarim difficulties distance donated dry eli elko emecha end enjoy enjoyment ensofiyuto essence ever everybody explain face faithfully find first fix friend fruit fruits gain generally give good greater halacha hardest hasnt hasuk havent hes hitchat idea induce infectious infuse interested invigorate itself job joy knows kolbo lacking lelun lev life lihitorer live long lora madua maim makhnis making makpid malachim masik may meeting mekabel mekor melech mention middot mind missed mityashen morning moshav nafshoy nebuchadnezzar nechemyah nehemiah nepesh nothing old panicha pene peneshechinaf place portion praised president push rabbi raim rav reading reason remembers replaced roa room rule salam saw saying seasonal sefer service serving shaadim shalemut shamayim shelimut shem shema shenton sheva shmat shut sick siman source spring stand starting sure surroundings tefilah tefillot tells terrible thered theyre thickness though three ticun tikkun traits troubled usually vata vayom vekam wants water wedding welcome whos wonderful wrong yesterdays yibbisha yirei zokher",
+ "words": 1082,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

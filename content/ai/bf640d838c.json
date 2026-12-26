@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7LmcSp8A3xH09pJfqSgrrQ",
+ "title": "Rabbi Ike Hanon – Pesahim 36a-36b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Using Bikurim for Matzah",
+   "about": "bikurim first fruits Kohanim Yerushalayim"
+  },
+  {
+   "at": 138,
+   "title": "Comparing Matzah to Maror",
+   "about": "Rabbi Akiva maror lettuce wheat barley"
+  },
+  {
+   "at": 347,
+   "title": "Rabbi Akiva Retracts His Source",
+   "about": "matzot riba bechol moshavotekhem"
+  },
+  {
+   "at": 650,
+   "title": "Comparing Maser Sheni to Bikurim",
+   "about": "Rabbi Eliezer tameh redeeming Maser Sheni"
+  },
+  {
+   "at": 942,
+   "title": "Lechem Oni and Mourning",
+   "about": "aninut Rabbi Shimon simha Rabbi Yosa HaGalili"
+  }
+ ],
+ "unsupported": [
+  "cited",
+  "permitted",
+  "relates"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara in Pesahim regarding whether a person can fulfill the misva of matzah using bikurim or Maser Sheni. He explains the proofs cited by Rabbi Akiva and Rabbi Yosa HaGalili, including the requirement that matzah must be permitted to be eaten anywhere. He also reviews why Rabbi Akiva allows Maser Sheni while excluding bikurim, and how lechem oni relates to aninut.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Matzah from bikurim",
+  "Maser Sheni for matzah",
+  "Rabbi Akiva and Rabbi Yosa HaGalili",
+  "Bechol Moshavotekhem Tokhelu Matzot",
+  "Comparison of matzah and maror",
+  "Redeeming tameh Maser Sheni",
+  "Rabbi Eliezer",
+  "Lechem oni and aninut",
+  "Rabbi Shimon on bikurim"
+ ],
+ "questions": [
+  "Can a person fulfill the obligation of matzah using produce that is bikurim?",
+  "Why did Rabbi Akiva retract his comparison between matzah and maror?",
+  "Why does Rabbi Akiva permit Maser Sheni for matzah while excluding bikurim?",
+  "What does the phrase lechem oni teach according to Rabbi Yosa HaGalili?"
+ ],
+ "quality": "good",
+ "terms": "bikurim matzot cant eat matzah akiva shani thats anywhere maser use maror yerushalayim rabbi youre make barley wheat eaten hes include should gemara page pasuk riba ribi source dont nabi previous proof question becomes different even including lechem oni retracted saying take tameh teaches times able doesnt eliminate eliminates ended exactly fact galili good meaning means mourning rebbe theres allow cannot includes never produce prove taken talking technically thought tuchum yosa agrees allowing allows bring carry case city clear comes confusing connection eliezer eliminating end everybody except fulfill galilees hamikdash hayyub learns lettuce line loophole masa morning moshe multiple rid session since somewhere tamu thank torah true agree always another anyway asks atzot back bchol become bet bikudim bishimon bothered bottom brings commentaries comparison continue didnt doresh ending first galilee grains hadar himself included interesting interim kohen kwanim last learn literally lomar maaseh machloket maso masod masot mentioned minim needs obligation outside person point possibility possible read redeem redeemed retracting rhetorical ribbiyasa riva rule second seven sheenu shenei sheni shimon shini simple species spoiling statement step super tribah turned umaror word yosagalili yoseh abishimon abiyos adam afilu agreeing aita akilah akivas allowed amongst amud anechelim aninut answer appear arami around asur author away bad baitah based basket basu batechem bchom bechol bechom bechomosh beit beko beoni beribyakiva bibi bidaitah bidakta biquidim birayta bkho bother braita bread bringing brothers brought bsibhaq cha chitain clearly clue coming connects count create difference differently dirashah disagree ditanya diverse doreshe egg either elaborate eliminated elimination else eno everywhere exclude explain explicitly farmer feel fifth find flip flipped food form front fruit fruits gets hagalili haggadah haminim hang happy hat hatsot hepodinoto heter hilotuchal hold holds hovato ian iin inclusion instead invoking isnt joy kedusha kerebi khaw khem kiddusha kizirabhi kohanim land learned learning lebikurim lehu level libyasa lighter limited loves maar machloka machuaka made main makes manufactured mar masai masajeniki masay masayah masayoshini masayr maseshini mashuvotichem mashwate masih masisheni masyashini maszer matir matzat matzer metza might mishnah mitzvah moshavadichem moshavatechem moshavot moshivot must name narrator needed neherheret ngmara nikodim oats omar onet opinion option order ovedadhi pan pasukah pasul pechom people pesukim physically piece piquidim piquirim potential powerful process produced proves psukim pukle put quranim rabbanan ran reasons rebishim referring refresher remember repeat repeating requirement requires residences retract rhetorically ribah richards room round rye sacrifice savad seem seems seet seeto sense seora settlements shanii shas shavuot sheen shepodinoto sheyash shiva shivat shmamina shouldnt shows shuvotikhem significant simcha similar simply sorry spelt spoiled starting sticking still stuck stuff suggested tahor taking tamerh taminim tamul tanur themselves theory therefore theyre though three time topic torn triba tried triva tuchul tukhum tulk turn turning types tzukhim umar understand unlike unpack used using vatukhem vchom version vikutim vkamamit votachim wadhem weed went whatever whats whole worked yadeh yako yate yatzu yosah yosef yosha",
+ "words": 2952,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:i3qg8hb9m",
+ "title": "Tefillah: The Boundaries and Warnings of Pgi'ah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Tefillah of Pigiah",
+   "about": "Pigiah tefillah, warning of kol hamarbeh debarim mebi het, circle in the ground"
+  },
+  {
+   "at": 93,
+   "title": "Speaking to Hashem with Respect",
+   "about": "Kavod Shamayim, soldier and general, not speaking to Hashem like a friend"
+  },
+  {
+   "at": 140,
+   "title": "Disclaimer and Not Knowing What Is Good",
+   "about": "Bus traffic, business deals, disclaimer for shiddukh and parnassa"
+  },
+  {
+   "at": 331,
+   "title": "Praying for the Ratzon of Hashem",
+   "about": "Mashiach, hozer beteshuba, addressing Hashem with proper respect"
+  },
+  {
+   "at": 439,
+   "title": "Hashem's Ways Above Our Thoughts",
+   "about": "Navi on Hashem's ways, tzaddikim with Ruah HaKodesh"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "since",
+  "truly",
+  "teshuba"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the category of tefillah known as pigiah, which means continuously praying for one specific thing until one is answered. He explains why a person must be careful not to speak to Hashem like a friend, and why one should include a disclaimer since a person does not know what is truly good for him. He also explains that even when praying for things that are the Ratzon Hashem, such as Mashiach or teshuba, one must address Hashem with proper respect.",
+ "subjects": [
+  "Tefillah of pigiah",
+  "Kol hamarbeh debarim mebi het",
+  "Kavod Shamayim",
+  "Respect when speaking to Hashem",
+  "Disclaimers in prayer",
+  "Praying for a shiddukh",
+  "Praying for parnassa",
+  "Praying for Mashiach",
+  "Hozer beteshuba"
+ ],
+ "questions": [
+  "What does the category of tefillah called pigiah mean?",
+  "Why should a person include a disclaimer when praying for parnassa or a shiddukh?",
+  "How should a person address Hashem when praying for things that are the Ratzon Hashem?",
+  "Why were the Hakhamim upset with the Tanna who drew a circle for rain?"
+ ],
+ "quality": "good",
+ "terms": "hashem pray person sometimes speak tefillah always careful good may praying dont understand even friend general knows scale should whats certain end give hes keep means specific talk best cant day deal door heavens however never parnassav perfect rabbi rabbis realize respect small therefore type weve address bad bus business call category chavrutah choni circle class closeness comes coming concept disclaimer discussing early famous getting great hamaagal lashon mind passion plan prays prevent proper properly removes speaking story sudden thats theres thoughts time tomorrow trouble wants ways wish without abshim across advice agmat answered anyone area army ashraf ask avinu back banging ben better bigger bing btshubah bzad called cannot catch cause cherem chet chuzer close come continue continuously controlling deep detriment devarim different difficulty discuss disrespectful doesnt donated downs earth enter every everyone explained faced far fima find first folded forget gammet gemara gets god golden gotten ground hakodesh heart idea instead israel kavod known kol large lead learn leaving letovatov levels life lives long looking lord lose love maav made malkenu marbedevarim marbeh mashiach message mevakesh mevi mezalzel might minds mishmat missed money morning moshe name navi need needed needs nefesh option perceive personal pigiah pinkas praise prayed prayer president probably put rain rains ratzon realized received remember removed rezat ruach sakmanoah second seen sense sent shahrim shake shaking shamayim shehi shehu shemaya shidduch shiduch shin shouldnt shows sin sins situation soldier someone son speaks spend spiritual spoken starting stuck sultanah supposed sure tag taken talks tamme tanaim teach teaches tefillot tell theyre thinks though times torah tough traffic train tzaddikim used uses using warning welcome whos within wonderful word yam yidbarach yizmin yodeya youre zefer",
+ "words": 1417,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

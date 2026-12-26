@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:33efe82c-7bea-4acf-895a-6525cbe15cee",
+ "title": "Menaḥot 22 - Out of the Woods",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Wood and Fire on the Mizbeach",
+   "about": "communal wood, altar materials, Rabbi Elazar ben Shamua"
+  },
+  {
+   "at": 251,
+   "title": "Aravna and the Threshing Instruments",
+   "about": "David, morigim, threshing sledge, Yeshayahu"
+  },
+  {
+   "at": 452,
+   "title": "Mixtures of Kometz and Korban Mincha",
+   "about": "kometz mixture, flour and oil ratios, Rabbi Yehuda"
+  },
+  {
+   "at": 563,
+   "title": "Blood Mixtures in Masekhet Zebahim",
+   "about": "sacrificial blood, water, wine, dam lo mebatel dam"
+  },
+  {
+   "at": 804,
+   "title": "Sprinkling Blood on Yom Kippur",
+   "about": "par and sair blood, olin, min bemino eno batel"
+  },
+  {
+   "at": 1222,
+   "title": "Raba Explains Oil and Flour Mixtures",
+   "about": "min bemino vedavar aher, flour nullifying oil, Rabbi Yehuda"
+  }
+ ],
+ "unsupported": [
+  "given",
+  "distinct",
+  "connects",
+  "raba",
+  "containing",
+  "similar",
+  "dissimilar",
+  "substances"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines whether wood for the Mizbeach comes from communal funds and whether used items can be offered, analyzing the threshing tools given to David by Aravna. He explains Mishna Menahot on what happens when a kometz gets mixed with other types of korban mincha having distinct flour and oil ratios. Finally, he connects this to a Mishna in Zebahim about blood mixtures and analyzes Raba's explanation of Rabbi Yehuda's view on mixtures containing both similar and dissimilar substances.",
+ "subjects": [
+  "Wood for the Mizbeach from communal funds",
+  "Rabbi Elazar ben Shamua on new materials for the altar",
+  "Aravna and David at the threshing floor",
+  "Morigim and threshing instruments in Yeshayahu",
+  "Mishna Menahot on mixed kometz and korban mincha",
+  "Mishna Zebahim on blood mixed with water or wine",
+  "Blood of the par and sair on Yom Kippur",
+  "Min bemino eno batel",
+  "Olin on the Mizbeach",
+  "Raba on min bemino vedavar aher"
+ ],
+ "questions": [
+  "Does a person have to bring wood from home when bringing an ola?",
+  "Can used wooden tools be burned as wood upon the Mizbeach?",
+  "What happens if a kometz gets mixed with another korban mincha?",
+  "How could the Kohen Gadol mix the blood of the par and sair on Yom Kippur?",
+  "Why does flour nullify oil according to Rabbi Yehuda when mixed together?"
+ ],
+ "quality": "good",
+ "terms": "blood mizbeach thats oil wood min mixed batel nullify theres water example korban bring learn different good even still therefore threshing together used wine bmino case flour gets items olin type yudah burnt long mishnah new rabbi sacrificial take use youre burn communal mincha sprinkling theyre another ask dont fire goat komets look minchat mixture problem regular someone types animal answer bimino brings consider hes kohen kometz made means never nullified ones pasuk rebbe revi three amount board cant color comes comets cow elazar general kippur kosher mino mix nesachim non onto proper question ratio rebi salt sprinkles turbal yom absorb agree altar aravna around batter biminchat cannot come difference doesnt donating fine floor flower fresh house israel kodesh kohanim law log make might minah opinion original oxen property rabbanan ratios regarding sacrifice separate shimon since stuff talking thick valid whole according additional alay along already amar anymore ashminan bed ben beto bishenomino chaff chair community considered das deer discussion elazaba every everybody exact falls flat gadol gallon goes grain happens hare hashem heres holy important instrument instruments irregular item kernels kometh korbanot kula land learns leave lesson liquidy looks makes materials meat midam mishum mita mitoch mixing mizbach morigim mountains nails nullifies ola omed ordinary par particulars pay person previous put rabbis rather reason reb rebiyu remains remove requirement rule sacrificable sair sense separately sheeno shel sled tanakh taste thin though took tools uda word wrong yet yochanan yoke zevachim acceptable adonai akher alav always ama amaa amarava amart amen analogies animals anyone anytime arabe arent asidi asim aspects assume assumed azab baraita barrel baruch bechadeti behemad behuda bet beudah big biminah biminoh bmin bminaa bminah bnai bottom braitha broke brought bshea build cares cases change chaya chumrah cited comparing comparison complex compliant course crush darshu david day decide dedashu deolinhu depends derive detaniah didnt dilute diluted dishtae either else eno enough entire equipment especially excess exercise fact fallen fell finally focus forget funds future gado generally giving god hachanameh hadash halakha hamikdash hapar haruts hashda hatam havertah hebi help helpful hine however humrah identity ill improper indeed independently inside interpretations itll iza kama kamah kasavar kashya keder keraa kesherah kideka kimi knocked knows kodeshim kodva kohenmashiach kol kolban kumsa kurkesa last learning lemorag leolam libation limit limited mai masechel masechet mashiach matter may meaning meant mebatel menachot mentally mesech mess methodology mikanda mikraecha mimimina minchas mixes mizbeah mizbech morag mow need neither nesich newly next nitaarev notes obstacles obvious offer offered offerings oftentimes olay old olim opinions others ounce ounces owned pad padach pasu pasul patel perfectly perhaps pinkish pisula placed please pot practical provided pulls rav red regard retains rubble sabal sacrificeable sage salek samtich saw saying sayir second seems seir seleket serrated shall shammah shammuah shamua sharp shehu shelamim simple site sledge small someones source sprinkle sprinkled stand starter statement stones sufficient supposed tadush taefah talks tanah tanakama tanan teaches teeth tell tenan third thousand thresh threshers time tool true ula umebatelo understood unique unlike upon ushnehem vdavarachir vdilma veamen vedavar velakach velashminan versa vesheeno vice vmino vows weight whats whereas wider words yachol yai yavi yehuda yeshayah yisrael yosef youll",
+ "words": 3656,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
