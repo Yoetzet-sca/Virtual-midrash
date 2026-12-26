@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2331986954",
+ "title": "Does a Mourner Need a \"Shomer\"?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Individuals Requiring Shimur in the Gemara",
+   "about": "hatan, kalah, avel, mazikim, shedim"
+  },
+  {
+   "at": 115,
+   "title": "Applicability of Mazikim and Night vs. Day",
+   "about": "Tosfot, Yam Shel Shelomo, Rif, nighttime distinction"
+  },
+  {
+   "at": 175,
+   "title": "Shulhan Arukh, Rama, and Terumat HaDeshen",
+   "about": "leaving home, Terumat HaDeshen, absence of shomer requirement"
+  },
+  {
+   "at": 307,
+   "title": "Leaving the House for a Need",
+   "about": "going to minyan, sleeping at home, Hokhmat Adam, Rabbi Moshe Feinstein"
+  },
+  {
+   "at": 367,
+   "title": "Magen Avraham and Contemporary Perspectives",
+   "about": "Magen Avraham, Mishna Berura, safety, Rabbi Shlomo Zalman Auerbach"
+  },
+  {
+   "at": 466,
+   "title": "Anecdote of Hakham Baruch and Conclusions",
+   "about": "Hakham Baruch Ben Haim, driving home, practical halakha"
+  }
+ ],
+ "unsupported": [
+  "requires",
+  "protective",
+  "week",
+  "passage",
+  "concerning",
+  "requiring",
+  "absence",
+  "requirement",
+  "commentaries",
+  "perspectives",
+  "strictly",
+  "must",
+  "house",
+  "anecdote"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores whether an avel (mourner) requires a shomer, or protective accompaniment, during the week of mourning. He analyzes the Talmudic passage concerning individuals requiring protection, notes the absence of this requirement in the Shulhan Arukh and Rama, and examines how later commentaries mention it. He also discusses contemporary perspectives on safety, distraction, and whether accompaniment is strictly necessary when an avel must leave the home.",
+ "subjects": [
+  "Avel and Avelut",
+  "Requirement of a shomer",
+  "Gemara Moed Katan",
+  "Mazikim",
+  "Shulhan Arukh and Rama",
+  "Terumat HaDeshen",
+  "Magen Avraham",
+  "Mishna Berura",
+  "Rabbi Moshe Feinstein",
+  "Rabbi Shlomo Zalman Auerbach",
+  "Hakham Baruch Ben Haim"
+ ],
+ "questions": [
+  "Does a mourner need to be accompanied by a shomer during shiva?",
+  "Why does the Gemara list certain individuals as requiring protective accompaniment?",
+  "Why do the Shulhan Arukh and Rama omit the requirement of a shomer for a mourner?",
+  "Under what circumstances may a mourner leave the home for a pressing need?",
+  "Does an avel need an escort if they leave home to sleep or to attend a minyan?"
+ ],
+ "quality": "good",
+ "terms": "need home night even regards shomer gemara theres words leave mention mentioned avel shohan aruch daytime people person thats avelut conversation halakha hatan shemira situation street applicable days distracted doesnt drive explains halacha less matter never number order per protection rashi shimur talmud theyre walking youre abraham according another around back balayla course dangerous focused hand hes katan leniency list longer magin mazikim means necessity poskim rabbi rama reason someone times waved accompanied accompany accompanying across allowed although angles avil beit circumstance commotion day demons dont fact find give hacham hadashen hakan hamekal imagine importantly individuals issue kala kalah knesset living maaseh mazikin mentions might minhag minyan missing mourner mourning needs nighttime others persons practical quite ramah result return ride saif scholar sense seven several shiva since sitting sleep sorech specifically strong thinking time told torah turmat wherewithal whos wouldnt writes years 17th 18th absolutely accept accompaniment adame addition adesh adversely affect age ago already alternatively angle anywhere appears applicability appropriate arbach argued asked avell avelu babari balaila balaylam beratah bet beto beyond birth bumping burad came cant careful carefully cars case century certain chaya chokmat choleh circumstances clear closed closer codifying comes considerations conspicuously contemporary context continues conversations copy crazy critical cross daf dangers dea demonology dimension directions discussed distinguish distractions dmoed early eno entrance explicitly extent far fear feared feinstein finished first focus following forbidden foremost furthermore gave general gersa gimau gipsa good hach hachamim hadesh hakamim hamatlu hamazikin hands harishon hasorech hear heeding help himself holding hulin ideal ignoring immediately important individual intentionality interesting jack kav keep korintarif lack lama lasset late later leads left lenient lie lila lives lohipsid looked losing loss lots maintains marketplace masech masichet matadeshin meha menahem mentioning mepenei mepineham mihu mind mipene mipetach mipineham mishnah mistaken momela moments morning moshe necessary negative nobody occasion often omrim ones open opinion opposed outside overriding pene pick place places point poland poskine potentially precarious preh present pressing problem psychological purpose quote quotes rambai reasoning reasons refer regular remembered respect rif rochum sadigimah safety saiv satan scrupulous search seems severity shavua shedim shel shelomo shemur shin shlomo shomay should shulchan sick significant siman similar simply sirichin snow sore sorts space state staying still story straight strained streets summarize svaradi talk talked talking talks tamit tend terms terumat therell thereof thick third thoroughfare three today todays tosfot trumat turned ukhaz understanding vekala version vulnerable walk wedding wide woman yesh yom yore yoseh zahman zayin zorech",
+ "words": 1767,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

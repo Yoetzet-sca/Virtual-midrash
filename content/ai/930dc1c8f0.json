@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:fvhv249gx",
+ "title": "שבת מלכתא · Class -7",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 19,
+   "title": "Kabbalat Ol Malkhut Shamayim",
+   "about": "Finding and feeling Hashem in every situation"
+  },
+  {
+   "at": 67,
+   "title": "Question on the Pasuk in Vaybarekh David",
+   "about": "The repetition of Lekha Hashem before HaMamlakha"
+  },
+  {
+   "at": 118,
+   "title": "Mashal of a King",
+   "about": "Realizing abilities and gaining royal authority"
+  },
+  {
+   "at": 215,
+   "title": "The Unique Quality of Malkhut",
+   "about": "Malkhut as a separate midda and a crown"
+  }
+ ],
+ "unsupported": [
+  "recited",
+  "vaybarekh",
+  "shares",
+  "mashal",
+  "illustrate",
+  "serves",
+  "independent",
+  "authority",
+  "unique",
+  "quality"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains why the pasuk recited each morning in Vaybarekh David repeats the words 'Lekha Hashem' before 'HaMamlakha.' He shares a mashal of a person becoming king to illustrate that Malkhut both brings Hashem's other middot into reality and serves as an independent midda with its own honor and authority.",
+ "subjects": [
+  "Kabbalat Ol Malkhut Shamayim",
+  "Pasuk in Vaybarekh David",
+  "Lekha Hashem HaMamlakha",
+  "The midda of Malkhut",
+  "Hashem's middot",
+  "Mashal of becoming king",
+  "Gedulla, Gebura, and Tiferet"
+ ],
+ "questions": [
+  "Why does the pasuk in Vaybarekh David repeat the phrase 'Lekha Hashem'?",
+  "How does Malkhut differ from Hashem's other middot?",
+  "How does the parable of a king explain the concept of Malkhut?",
+  "In what way is Malkhut considered a midda in its own right?"
+ ],
+ "quality": "good",
+ "terms": "hashem king malchut thats lecha midah able besides hes theres weve beauty every middot brings concept extra listen reality talking added another back became certain didnt different feel find hashems heart kabbalat life may mind moment new pasuk people person pesuk rabbi repeat speak word abilities anyan baruch becomes bring bringing brought characteristic characteristics come comes completeness crown david day depth discussing doesnt earlier end even example explained explains fact felt fruition geburah gedula gives givora glory goes hamam hamamlachah hands hod holds honor however ill imyan includes inyan jew kohot last level machal mamalakhah mamlacha manifestation manifesting means mention mentioned middots midot moments morning natsakh number ones part power probably question referring regular reh required saying separate shamaim shamayim should situation someone stature still sudden talks themselves though thought tifadet ulah wasnt weight wife wonderful work world הגדולה והגיבורה וההוג והנזח והתפעלת",
+ "words": 652,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
