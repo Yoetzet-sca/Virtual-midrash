@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2olhsMBZU6ERnlxh7JqKz0",
+ "title": "Daily Mishna #2: Berachot 1:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Position for Shema and Bet Shammai",
+   "about": "Bet Shammai on lying down and standing up"
+  },
+  {
+   "at": 51,
+   "title": "The View of Bet Hillel",
+   "about": "saying Shema in any position"
+  },
+  {
+   "at": 96,
+   "title": "Meaning of the Pasuk",
+   "about": "times when people sleep and wake up"
+  },
+  {
+   "at": 141,
+   "title": "Rabbi Tarfon on the Road",
+   "about": "getting off the donkey and facing bandits"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "shares",
+  "story",
+  "road"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berachot 1:3, which discusses what position a person should be in to say Shema. It explains the makhloket between Bet Shammai and Bet Hillel about whether one must lie down and stand up or may say Shema in any position. It also shares the story of Rabbi Tarfon getting off his donkey on the road and what the Sages told him.",
+ "subjects": [
+  "Mishna Berachot 1:3",
+  "Saying Shema",
+  "Bet Shammai",
+  "Bet Hillel",
+  "Position when saying Shema",
+  "Rabbi Tarfon",
+  "Halakha like Bet Hillel"
+ ],
+ "questions": [
+  "What position does Bet Shammai say a person should be in to say Shema?",
+  "How does Bet Hillel understand the words in the pasuk about lying down and getting up?",
+  "What position does Bet Hillel allow when saying Shema?",
+  "Why did the Sages criticize Rabbi Tarfon when he got off his donkey to say Shema?"
+ ],
+ "quality": "good",
+ "terms": "shema beit youre position shammai donkey should time hillel opinion talking danger king lying morning normally order put telling bet continues dont fulfill getting gimel halakha hold isnt killed literal living mishnah myself night people person rather saying shamayi situation stand strict theres told walking yourself abit according adam aleph amar answers arfon argues ask asks baderech baerev bandits beatzmi bed berachot betelel betilel betyelel big bpene continue death decha destination didnt different disagree discuss finish first form guy halistim hazit hour however humra humrah keliyah kol liable lie lied made makhloket man masecha may mishnayot mistake mitzvah neemar omnim pasuk pasukh perek performing putting question riding rule sages shodidim sitting sleep special standing stayed stricter teaching terms thank thats ublech vesikanti vyikreu wake whatever within words wouldnt wrong yatou",
+ "words": 608,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:24LZkyGfWc4SsZTgPDKuOQ",
+ "title": "Daily Mishna #1: Berachot 1:1-2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Shas Mishnayot",
+   "about": "Rabbi Danny, Shas Mishnayot, consistency"
+  },
+  {
+   "at": 98,
+   "title": "Start of Night Shema",
+   "about": "Kohanim eating Terumah, Set HaKochavim"
+  },
+  {
+   "at": 263,
+   "title": "End of Night Shema",
+   "about": "Rabbi Eliezer, Hakhamim, Rabban Gamliel, sons at a party"
+  },
+  {
+   "at": 458,
+   "title": "Making a Fence around the Misva",
+   "about": "Distance from sin, Hasot, limbs of korbanot"
+  },
+  {
+   "at": 507,
+   "title": "Start of Morning Shema",
+   "about": "Distinguishing tehelet and white or green"
+  },
+  {
+   "at": 600,
+   "title": "End of Morning Shema",
+   "about": "Sunrise, three hours of the day, sons of kings"
+  }
+ ],
+ "unsupported": [
+  "making"
+ ],
+ "claims": [],
+ "summary": "Rabbi Danny begins Masekhet Berachot, covering the first two Mishnayot about reading Shema at night and in the morning. He explains the opinions of Rabbi Eliezer, the Hakhamim, and Rabban Gamliel regarding the start and end of night Shema, along with why the Hakhamim made a fence until Hasot. The class also reviews morning Shema, distinguishing colors, and reading until sunrise or three hours into the day.",
+ "subjects": [
+  "Masekhet Berachot",
+  "Reading Shema at night",
+  "Set HaKochavim",
+  "Rabbi Eliezer",
+  "Hasot and Amud HaShahar",
+  "Rabban Gamliel and his sons",
+  "Fence to distance a person from sin",
+  "Morning Shema",
+  "Distinguishing tehelet and white",
+  "Sunrise and three hours into the day"
+ ],
+ "questions": [
+  "When can a person start reading night Shema?",
+  "Why did the Hakhamim say night Shema must be said by Hasot?",
+  "How late into the day may someone read morning Shema according to the Mishna?",
+  "What happens if a person reads Shema after three hours of the day?"
+ ],
+ "quality": "good",
+ "terms": "shema mishnah time night people person day morning didnt mitzvah obligation first every hours midnight point saying continues even fulfill hachamim hes look sleep still theyre three told youre dawn done eat end house six start torah becha berachot blue doesnt ezer hashem keep masechet minutes mishnayot opinion period question rabban read sunset though work years apply arbit asks back biblical cant chatzot daily distinguish dont gamliel happened hatzot hell ill kiryat make mentioned mind rising shas single strict take talk talking technically thats till upshoch wake accomplished ago amud answers anytime around arrives assume away ben bezat colors continue dark difference dinner everyone four gamaliel gemara goes green halakha happen home hour israel kelyat korban korbanot korin kumecha learned level light limbs long lose made missed need order pasuk rabbi rebiyeli recording reward send set short should sleeping somebody sons starting starts sunrise techelet telling term text thank therefore together understands upkumecha watch went weve white within without yotzer ability able accomplishment additional agav alai alam alesh always amin amut answered anywhere argued argues arrive arrived artai aruch ashot ask assuming auf background baderech basic bed bedtime beginning believe berakhot beshoch beshokh bet betilumatan bevetecha bezrat bihari bihoshua bishnah blown boreh brag bshaharit bte burning burnings busy call called cannot celebrating chakter chance chat chelet chovah cma come comes commentaries complete completed completion connected consistency consistent custom daabit danny daylight dealing depth different dishema distance early easy either elaborate eliezer ends ensure enter entire episukim eventually example ezzet fat fats feeling fence finished five forward fourth fruits getting giving haadam haashmura haavera hachemim hakamin haknesset hakochavim halachic halavim halishona hanetzahama happening harder hashahar havent hazak held hesitant hit hoshich info inspired item itll jewish join journey jumps kai karinu kedeh keliacemah keneged kings kirillat knows kochavim kohanim komecha last late later latest lavan learning lecho lechtecha left leharchik leisurely lelavan lie lifestyle listen llevane longer maeem manchas manner means meem member meshachir meshah meshnaah midpoint min minyan mishlak mishnaya mishrei mitzvatan mitzvot moment mostly mourning mshiyakir needed nekhrasim next nibel nowhere omnim overview parallel part party perakim persons pesukim possible pray praying pressure pretty programs proper pushed pushing puts quick rabbis realize reap reb rebele rebellion remember rise risen rush rushing sacred sages sakhar sechet seiyag sense shabbat shachar shafs shahar sheale shechiva shehakohanim shekiah shows sin sisit siyum sof special specifically spending stars started stay studying sudden sun super sure tabam talmidim tamid tarukah tell terumah theres third timely tomorrows totally tough try twice type ubkumecha understand understanding upsh use used uvpshoktecha vachachamim veamen vedibar vegomrah veivarim veshiftacha wait wakes week whatever whats wow yiezer yitbarach yomi yotam youve",
+ "words": 2100,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

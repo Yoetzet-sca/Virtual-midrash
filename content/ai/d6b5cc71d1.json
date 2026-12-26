@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:6ubmsahwb",
  "title": "Tefillah: Why No Prayer Is Ever Wasted",
@@ -8,72 +8,66 @@
  "chapters": [
   {
    "at": 0,
-   "title": "No Prayer Is Ever Wasted",
-   "about": "Shearim BeTefillah, value of tefillah, Maggid of Dubno"
-  },
-  {
-   "at": 46,
-   "title": "The Mashal of the Clothing Store",
-   "about": "garments parable, clothing for growing children"
+   "title": "The Parable of the Clothing Store",
+   "about": "Rabbi Shimshon Pincus, Magid of Dubno, clothing store mashal"
   },
   {
    "at": 95,
-   "title": "Avraham Avinu's Prayers for Sedom",
-   "about": "Midrash, tefillot saved for future generations"
+   "title": "Abraham Abinu and Sedom",
+   "about": "Midrash, Abraham Abinu, Sedom, prayers saved for future generations"
   },
   {
    "at": 186,
-   "title": "The Power of Praying for Others",
-   "about": "prayer answered first, saving tefillot"
+   "title": "How Unanswered Prayers Are Preserved",
+   "about": "praying for the sick, parnasa, praying for others, merit saved"
   },
   {
    "at": 286,
-   "title": "Tears Stored for Moments of Sakana",
-   "about": "unseen danger, jug of tears, heavenly treasury"
+   "title": "The Treasury of Tears",
+   "about": "Tehillim, tears kept by Hashem, sakana, unexpected protection"
   },
   {
-   "at": 398,
-   "title": "Praying with Emuna",
-   "about": "wholehearted prayer, heavenly bank account"
+   "at": 337,
+   "title": "Praying with Complete Emuna",
+   "about": "treasury of tefillot, avoiding despair, praying with real feeling"
   }
  ],
  "unsupported": [
+  "work",
   "preserved",
   "rather",
   "lost",
   "shares",
+  "parable",
   "dubno",
+  "destruction",
   "illustrate",
-  "unexpected",
-  "underscores",
-  "importance",
-  "approaching",
+  "times",
+  "immediate",
+  "results",
+  "seen",
   "complete"
  ],
- "claims": [
-  "\"Rabbi Mizrachi explores teachings on tefillah from Rabbi Shimshon Pincus's sefer, explaining how prayers are preserved rather than lost.\" The name Rabbi Mizrachi does not appear in the transcript."
- ],
- "summary": "Rabbi Mizrachi explores teachings on tefillah from Rabbi Shimshon Pincus's sefer, explaining how prayers are preserved rather than lost. He shares a mashal from the Maggid of Dubno regarding Avraham Avinu and Sedom to illustrate how tefillot and tears can be stored for future generations or unexpected moments of danger. The lesson addresses praying for others and underscores the importance of approaching tefillah with complete emuna.",
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses teachings on tefillah from a work by Rabbi Shimshon Pincus, focusing on how prayers are preserved rather than lost. He shares a parable from the Magid of Dubno about Abraham Abinu and the destruction of Sedom to illustrate how tefillot may be answered in future times. He also addresses the value of praying with emuna even when immediate results are not seen.",
  "subjects": [
-  "Sefer Shearim BeTefillah",
+  "Tefillah",
   "Rabbi Shimshon Pincus",
-  "Maggid of Dubno",
-  "Mashal of the clothing store",
-  "Avraham Avinu praying for Sedom",
-  "Praying for a sick person",
-  "Praying for someone else's needs",
-  "Tears stored in Hashem's jug",
-  "Tefillot saved for moments of sakana",
-  "Praying with emuna"
+  "Magid of Dubno",
+  "Abraham Abinu",
+  "Sedom",
+  "Tehillim",
+  "Emuna",
+  "Parnasa",
+  "Sakana"
  ],
  "questions": [
-  "Is a tefillah ever wasted if it seems to go unanswered?",
-  "Why did Hashem tell Avraham Avinu about the destruction of Sedom if the decree was already sealed?",
-  "What happens when a person prays for someone else who shares the same need?",
-  "How can prayers and tears offered years ago help in an unexpected moment of danger?",
-  "Why is it important to avoid praying half-heartedly even in difficult situations?"
+  "Why did Hashem inform Abraham Abinu about the impending destruction of Sedom?",
+  "What happens to prayers that appear to go unanswered?",
+  "How does the Magid of Dubno's parable of the clothing store explain tefillah?",
+  "In what ways can a prayer assist someone during an unexpected moment of danger in the future?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "tefillah pray hashem man time abraham even fit need person theres ago every however situation someone used answered dont feel future hes saved sometimes store avinu children clothing concept good great moment nation needs number older place point save size taking tefillot tells therefore theyre without wont year young able already ani answer asks besides brings class close course gadol gezerah gives growing half himself itll jug keep keeps kid kids long magid mashal may midrash miduvna next old pasuk piece prayer praying rabbis should sick take takes tears tefilot tell though understand use wasted whatever years youre yourself accept account ahead alayno amorah anymore anyone asher asserting avidu aware bank bar based beautiful berachah better bringing certain changes checking checks clothes connection continues counts currently cut dangerous day desperately destroy discussing donated dry else emunah exactly explain explains explanation feeling filled finally first following friend ganuz garment generations getting give goi goy grown halavai hamchaseh happen hasuk hayoy hearted heartedly held helim help hidden hide hope ill imagine imunah israel itself jan kam known lack later laura learn leaves leilu life listen log looks loved magyid meabraham means mentioned mercy midoubna mina mind moments morning moshem name needed never nishra opens order oseh owner parnassah people persons pieces pinkas power prayed presence pull push rabbi real received regards remember sak sakana saves saving saying seem seemingly sefer serious shabbat shalim shalom shemaim shemshin shrinking side sidon simple sizes sodom speak special stop strength supposed taken talma teach tefillahs tehillim ten thats tiffila tiffy todays treasury true turns tzedon uses vamurah walked wanted welcome weve whats wonderful world wrong yehile yeshua younger",
  "words": 1181,
  "language": "en",
