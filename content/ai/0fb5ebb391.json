@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:19axSDFHIg1AV4y5M6VoJU",
+ "title": "Daily Mishna #48: Berachot 8:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Birkat HaMazon and Leaving One's Place",
+   "about": "Bet Shemaya on going back to the original spot"
+  },
+  {
+   "at": 46,
+   "title": "Saying Where Remembered and Bemezid",
+   "about": "Where remembered and someone who left bemezid"
+  },
+  {
+   "at": 103,
+   "title": "Food Digested in the Stomach",
+   "about": "Hunger and being satiated from the meal"
+  }
+ ],
+ "unsupported": [
+  "bemezid",
+  "long",
+  "leaving"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 8:7 regarding a person who ate and left his place when he forgot Birkat HaMazon. It discusses whether one goes back to his original spot or says Birkat HaMazon where he remembers, including the case of someone who left bemezid. The class also explains how long one can say it before feeling hungry again.",
+ "subjects": [
+  "Mishna Berakhot 8:7",
+  "Birkat HaMazon in the makom",
+  "Bet Shemaya",
+  "Saying Birkat HaMazon where one remembers",
+  "Going back to the original spot",
+  "Case of bemezid",
+  "Food digested in the stomach",
+  "Hunger and being satiated",
+  "Veakhalta Vesabata Uberakhta"
+ ],
+ "questions": [
+  "What should a person do if he forgot to say Birkat HaMazon and left the place where he ate?",
+  "According to Bet Shemaya, does someone go back to his original spot to say Birkat HaMazon?",
+  "Can someone who left his place bemezid say Birkat HaMazon in a new location?",
+  "Until when can someone say Birkat HaMazon after a meal?"
+ ],
+ "quality": "good",
+ "terms": "person place hamazon allowed ate mishnah original back bekat bet forgot meal spot youre amazon bikata bkat case digested food hungry later left mazol mazon point remember satiated theres wants already another anymore argue bachalta bekas betel bkata bmiziz brach brakha brakta cat commentaries compromise concept didnt different doesnt done eats even excuse fact feeling full gets hell hes isnt kittis level location make makom mazan minutes mithat mood new next option praised save shachat sheachal shemaya situation somebody someone specifically starts stomach super talel talk thats vlo vsabbat vshaachaf wasnt wherever",
+ "words": 376,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

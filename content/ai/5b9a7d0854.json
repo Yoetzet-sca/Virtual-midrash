@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3dvEZIxsKw3dkrJg9dd8XF",
+ "title": "Daily Mishna #49: Berachot 8:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "One Cup of Wine After a Meal",
+   "about": "wine before Berkat Hamazon Bet Shammai Bet Hillel"
+  },
+  {
+   "at": 45,
+   "title": "Bet Shammai and Bet Hillel on Berkat Hamazon al Hakos",
+   "about": "Bet Shammai Bet Hillel dessert wine cup"
+  },
+  {
+   "at": 91,
+   "title": "Answering Amen to a Jew or a Kuti",
+   "about": "Kuti Samaritans Amen Abodah Zarah berakha"
+  },
+  {
+   "at": 192,
+   "title": "Hearing the Full Berakha from a Kuti",
+   "about": "Kuti Amen hearing full berakha idols"
+  }
+ ],
+ "unsupported": [
+  "available",
+  "kept",
+  "compared"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berachot 8:8, focusing on whether one cup of wine available after a meal may be drunk beforehand or kept for Birkat HaMazon al hakos according to Bet Shammai and Bet Hillel. It also discusses answering Amen after hearing only the conclusion of a berakha from a Jew compared to a berakha said by a Kuti.",
+ "subjects": [
+  "Mishna Berakhot 8:8",
+  "Bet Shammai and Bet Hillel",
+  "Berkat Hamazon al Hakos",
+  "Wine after a meal",
+  "Answering Amen",
+  "Berakhot of a Kuti",
+  "Hearing part of a Berakha",
+  "Tekiyat Shofar"
+ ],
+ "questions": [
+  "Can a person drink a cup of wine brought after a meal before Birkat HaMazon, or must it be kept for Birkat HaMazon al hakos?",
+  "What do Bet Shammai and Bet Hillel say about having one cup of wine after finishing a meal?",
+  "May someone answer Amen when hearing only the end of a berakha said by a Jew?",
+  "Why does the Mishna require hearing the entire berakha before answering Amen to a Kuti?"
+ ],
+ "quality": "good",
+ "terms": "wine beracha hear amen mishnah people allowed berkat cup didnt hamazon situation done dont hes kuti saying youre answer baruch bet beth glass hakos meal part shammai shofar talking tamazon thats whole addressing answering atah became berachah bitkat blessing blowing brought certain chet commands dessert drink end even forbet found god hashem hillel idol jew jewish katamazon keep kol mazon obligation obviously person point save theres times wait worshipping able abodah abu afterwards ahar always appropriately assumption ata becomes beginning bekat belachan berachot berakha bethelel brkat case considered consume continues dazarah difference different doesnt dove earlier entire eventually example finished following food fulfill fulfilling full hadgirizim hagefen hearing hillels intending izvaroh later likening mahloket masechet means mishubah mitzvot mivarech nervousness niyab onin opinion order perak praiseworthy properly question samaritan saw separate shea shishma since somebody talk taught tekiyat tribe unless veen vicinity went werent whatever worshippers wouldnt yet yonah youd zarah",
+ "words": 723,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

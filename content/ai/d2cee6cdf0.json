@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:49baO1GHBfEqFRSzjpKczj",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 3 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Rambam and the Scale of Judgment",
+   "about": "Rambam, Rosh Hashanah judgment, individual and world scales, increasing misvot"
+  },
+  {
+   "at": 116,
+   "title": "Ashre as the Introduction to Tefila",
+   "about": "Ashre preceding Musaf, Minha, and Selihot as a tefila"
+  },
+  {
+   "at": 169,
+   "title": "Kaddish Titkabal at the End of Selihot",
+   "about": "Kaddish Titkabal, Amidah, asking Hashem to accept prayers"
+  },
+  {
+   "at": 267,
+   "title": "The Purpose of the Alef-Bet Format",
+   "about": "Alphabetical acrostics, Elohenu Shebashamayim, Rahmana, Vidui, all-encompassing requests"
+  }
+ ],
+ "unsupported": [
+  "repentance",
+  "entire",
+  "demonstrates",
+  "structured",
+  "introductory",
+  "titkabal",
+  "arranged",
+  "alef",
+  "acrostic",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explores the Rambam's explanation of judgment during the Days of Repentance and the responsibility of every individual to tilt the scales positively for the entire world through misvot and Selihot. He demonstrates why Selihot is structured as a full tefila rather than just a confession, pointing to the introductory Ashre and the concluding Kaddish Titkabal. He also explains why many Selihot prayers and confessions are arranged in an Alef-Bet alphabetical acrostic.",
+ "subjects": [
+  "The Rambam on judgment and Selihot",
+  "Tilting the scales of judgment",
+  "Ashre as an introduction to Tefila",
+  "Kaddish Titkabal after Selihot",
+  "Selihot as Tefila vs. confession",
+  "Alef-Bet acrostic in Selihot",
+  "Vidui and Ashamnu",
+  "Elohenu Shebashamayim"
+ ],
+ "questions": [
+  "How does the Rambam describe the individual's role in the judgment of the world during the Ten Days?",
+  "What does reciting Ashre at the beginning of Selihot teach us about the service?",
+  "Why is Kaddish Titkabal said at the end of Selihot?",
+  "Why are vidui and various Selihot prayers arranged in an Alef-Bet alphabetical order?"
+ ],
+ "quality": "good",
+ "terms": "format aleph prayer idea tefillah hashem thats amidah first judgment kaddish kadish make saying selichot world ashore day hashanah pasuk pray rosh silly therefore youre aseelman asking bet coming hopefully hot introduce kabbal keep mentioned mind minha need order point realize second sure tid tiffy tifilot accept alphabet ashrei beat brings call concept confession days deen dependent dont end general good help importance individual individuals lord praying prior rambam requests show three tilt use whole written action ahud alice almost always amen amitach answer arbit aserah ashanu ashdodih ask author baghanu begins bencha beritach chazan chit city complete composing context daunting dibhanu dofi easily eloheinu eloteh encompass encompassed encompassing especially even every fact families focusing force forth front full gabbau gazal getting gimbal god goes greater haser highlight hook include increase increasing instance iqalans itself kippur leave lefanecha letter line look maasim makeup melcha mention mentions merit miss mitzvah mitzvot morning moussaf musaf negative nim normally oftentimes ourselves pass people person personally pertinent positive positively prayers preface rahmanah rather reason recordings redemption responsibility scale scales selahot selves sentence shachatam shahadit shalom shamayim shemach sheva shireen shitty shreem significance silichot sin slihot speaks special specifically start started statement tav telling terms theres theyll third time times trying twice upcoming upon used vidui whats whereas word yamim yesterday yidui yom youll",
+ "words": 972,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

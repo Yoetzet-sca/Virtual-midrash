@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:28PWOCb9Yq5d063xHImfY4",
+ "title": "Rabbi Ike Hanon – Pesahim 55b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Clearing dung in a courtyard and stable",
+   "about": "animal dung, courtyard, stable, fourteenth, moed"
+  },
+  {
+   "at": 185,
+   "title": "Answers of Abaye and Raba",
+   "about": "Abaye, Raba, courtyard becoming like a stable"
+  },
+  {
+   "at": 381,
+   "title": "Tirha versus melakha",
+   "about": "tirha, melakha, sweeping, chasing a chicken"
+  },
+  {
+   "at": 433,
+   "title": "Utensils from the house of a craftsman",
+   "about": "craftsman, oman, utensils, kelim, Rav Papa, Rav"
+  },
+  {
+   "at": 581,
+   "title": "Trusting the craftsman",
+   "about": "Rashi, prepaying, trusting the oman"
+  },
+  {
+   "at": 728,
+   "title": "Beraita on bringing items from a craftsman",
+   "about": "pitcher, cup, wool, dyer, oman needing food"
+  },
+  {
+   "at": 924,
+   "title": "Returning to the first answer",
+   "about": "dropping off kelim, fourteenth versus the moed"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "clearing",
+  "fourteenth",
+  "raba",
+  "reconcile",
+  "statements",
+  "items",
+  "masekhet",
+  "returning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon studies Gemara Pesahim 55b regarding clearing dung from a courtyard and stable on the fourteenth and on the moed. He presents the explanations given by Abaye and Raba to reconcile contradictory statements. He also discusses bringing items to and from a craftsman, comparing the Mishna in Pesahim with Masekhet Moed Katan.",
+ "subjects": [
+  "Pesahim 55b",
+  "Clearing dung on the fourteenth",
+  "Sweeping dung on the moed",
+  "Abaye and Raba",
+  "Tirha versus melakha",
+  "Bringing utensils to and from a craftsman",
+  "Masekhet Moed Katan",
+  "Rav Papa and Rav",
+  "Rashi on trusting a craftsman"
+ ],
+ "questions": [
+  "How does the Gemara resolve the contradiction about moving dung in a courtyard?",
+  "What difference exists between the explanations of Abaye and Raba regarding a courtyard that became like a stable?",
+  "May a person bring utensils to or from a craftsman on the fourteenth and during the moed?",
+  "How does trusting a craftsman affect picking up an item before or during the moed?"
+ ],
+ "quality": "good",
+ "terms": "thats dont answer courtyard bring house pick youre allowed 14th hes moed thank trust brush contradiction stable oed remove take cant doesnt katan money side theres work back different even first gave good home meaning mishnah pay saying talking call dung garbage guy holiday kelim leave make need read second sides whats animal difference dump eat else halam last people question sleep somebody believe cool craftsmen done dots drop dropping give goods guys kan melacha mentioned molichin needs next papa pitcher point prepaid problem rav referring saw sell still stolen stuff sure theyre though time tircha tov wait whether wool yom able accumulated another around became becomes brought buy chat chicken cholam contradictory craftsman cup depends erev exactly examples excrement excuse fabric filled gemara gives gwana harry heap hmm holomoyed hulamued involved jeremy kelimi laughter line looks may moet move muqsa needed nothing order phone pile privately proof purpose push rava rejected resort screen sheba sneak somewhat sounds story sweep taking talk times torah totally transacting turns uman use used utensils walked whole worry wrong abayahs abayya abeyas abhay act ahmad amara arbaasad ashi ask asked aval avalot away aziz baauman bag bcholo beginning beraitah best betah betahuman betasavah better braitah bringing broke bshenom butt buying called cash catan chaceal chase chaser chasing cholm cholom cholomoyed clean clothes coming commentaries compare contractors create creative dalit danny day decide didnt differentiate disposal donkey drive duman dye dyer easy eds eggs either enough explain explicitly face factor fell fixed food forgot forth front funny garment gaurfim gets glass gmanach goshen gotta great gufakasha gum hacer hal halachot ham hamino handymen haoman happens haro hatzer hey hide higher himself hold holom holomo holoshomoyed hoshesh hug hulam ill internal issue itself ive kaan karefet kasha kendah killing knows left lenient lines long los lose lost maamino machloket made makers malikin maritain mars means meant messy mibet mibiin mila mitachat miviyim monday mviim nasa nearby necessary new night noten notice number nun obvious offer often oman omans park part paying person pesach pesachim peshat picking pickup place please possibilities possibility presumably purely put quote rashi ravah ravazs raymond raymonds receipt record rejection reliable repeat responded rule runs salvageable saravaz sawd scared school scroll semer serve shamued shevarefet shibahat shirt shoot shout show sir sister sketch sketchy smoothly sometimes soon sorry source started sultan sultons support sweeping takatani technically tell telling terms test tested text texted thanks theyll third thirds thought tidcha tirchan topic towards trustee trusting tsemer turned twice umana unless unsalvageable usually vachikamar versus vhatanya vim vloh wants wasnt welcome went werent west whenever wild woman word working worried yet youll yudalid zabel zever האומן וmewiin כלים מבית",
+ "words": 2929,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

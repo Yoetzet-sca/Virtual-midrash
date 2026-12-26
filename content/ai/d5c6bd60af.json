@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1VNiXARJhNa2VZh2v8NBbe",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 5 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Respect for Tanakh in Selihot",
+   "about": "Pesukim in Selihot and honor for Tanakh"
+  },
+  {
+   "at": 61,
+   "title": "Flow of Pesukim and Rabbi David ben Pekuda's poem",
+   "about": "arrangement of Pesukim and Lema'ankha Elohai"
+  },
+  {
+   "at": 116,
+   "title": "Syrian Minhag and Daniel's Pasuk",
+   "about": "reciting stanzas in Elul and Daniel's plea"
+  },
+  {
+   "at": 163,
+   "title": "Hashem's Name and Bet HaMikdash",
+   "about": "Am Yisrael in Bavel and Hashem's reputation"
+  },
+  {
+   "at": 216,
+   "title": "Chosen nation argument and imagery of Galut",
+   "about": "claims of other nations and suffering in Galut"
+  },
+  {
+   "at": 281,
+   "title": "Showing loyalty to Hashem in the morning",
+   "about": "waking up for Selihot despite sins and Galut"
+  }
+ ],
+ "unsupported": [
+  "sequence",
+  "recited",
+  "text",
+  "included",
+  "alongside",
+  "builds",
+  "highlights",
+  "appeals",
+  "minhag",
+  "argument",
+  "imagery"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton examines the sequence of Pesukim recited in Selihot and explains why Tanakh text is included alongside man-made Tefilot. He analyzes the poem Lema'ankha Elohai by Rabbi David ben Pekuda, which builds upon a Pasuk from Daniel. Rabbi Setton highlights how Am Yisrael appeals to Hashem for the sake of His own Name and shows loyalty by coming to Selihot in the morning despite Galut.",
+ "subjects": [
+  "Selihot",
+  "Pesukim from Tanakh",
+  "Rabbi David ben Pekuda",
+  "Piyut Lema'ankha Elohai",
+  "Daniel",
+  "Syrian community Minhag",
+  "Bet HaMikdash",
+  "Galut",
+  "Am Yisrael"
+ ],
+ "questions": [
+  "Why does the Selihot service include a series of Pesukim from Tanakh alongside man-made Tefilot?",
+  "What is the Syrian community custom for reciting the poem Lema'ankha Elohai during Elul?",
+  "Why did Daniel ask Hashem to forgive and bring Am Yisrael back to Jerusalem for His own Name?",
+  "How does Am Yisrael show loyalty to Hashem despite the troubles of Galut?"
+ ],
+ "quality": "good",
+ "terms": "hashem still dont thats yisrael idea nation therefore daniel day end look continue destroyed pesukim powerful theyre upon bad come coming forgive give god made morning name order poem reject tanakh within words back beit ben bethlehem called care chosen city continues elohai form galut good hes listen loyal make man means oppressed pasuk perfect pesuchim pesuk previous problem reflection relationship return series show siliyot stuff tifilot time accept adam alech already always amongst amount answer appear around arranged based basuk bavail beautiful beauty beg beginning begins bevet bring bshivyam captivity chai charge christians closed closes communities community concepts connection constantly context create credence custom dark david delay desired despite destruction disrespect drowning either elul exile fact familiar fed finally first flow focuses forever gather generally gets hamikdash hamutash hanging hanirdam happening happens happy hear heavens however ideals important insert interesting invested involved itself jerusalem keep lack land large last lecha lemaan lift lost maadcha maancha making mercy mind minute nations natural need nodam note notice opens oppression pekuda pew pisukim piyut point poisonous poorly pray praying proper puroutine quite quoting rabbi raging ready reason rebellion recognize reflects rejected remaining remember requesting respect rest sake sasin saying scattered seam second selahot selichot sequential severosh shehad should showing silihot sin sinned sins situations skin sound spoke stanza stanzas statement success successes suffering sure syrian takes talking talks tatters teams tefillot teshuvah theme theres throughout today travails troubles true turned unity vlaan waking waters whole whose word writes yesterday youll",
+ "words": 914,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

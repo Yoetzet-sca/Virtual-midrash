@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1uSRilcItWZgBjnXbpbv0H",
+ "title": "Rabbi Ike Hanon – Learning from the Ushpizin | Sukkot",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Ushpizin on Sukkot",
+   "about": "question on why Ushpizin are invited on Sukkot"
+  },
+  {
+   "at": 46,
+   "title": "The Sefat Emet on Yamim Noraim and Sukkot",
+   "about": "Sefat Emet, Hallel, cleansing from sin, sitting with nobility"
+  },
+  {
+   "at": 182,
+   "title": "The Vilna Gaon on Naaseh Adam",
+   "about": "the Vilna Gaon, animals contributing qualities, Yehuda ben Tema"
+  },
+  {
+   "at": 273,
+   "title": "Attributes from the Ushpizin",
+   "about": "Higyonei Halakha, Ushpizin contributing attributes to serve Hashem"
+  }
+ ],
+ "unsupported": [
+  "connected",
+  "shares"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses why the Ushpizin are invited specifically on Sukkot and explains an answer from the Sefat Emet connected to the Yamim Noraim. He also shares a teaching from the Vilna Gaon on the creation of man and explains how the Ushpizin contribute attributes to help the Jewish people serve Hashem throughout the year.",
+ "subjects": [
+  "Sukkot",
+  "Ushpizin",
+  "Sefat Emet",
+  "Yamim Noraim",
+  "Teshuva and Kapara",
+  "the Vilna Gaon",
+  "Naaseh Adam",
+  "Yehuda ben Tema",
+  "Higyonei Halakha"
+ ],
+ "questions": [
+  "Why are the Ushpizin invited specifically on Sukkot?",
+  "How does the Sefat Emet explain our readiness to sit with the Ushpizin after the Yamim Noraim?",
+  "Who was Hashem speaking to when He said Naaseh Adam according to the Vilna Gaon?",
+  "What do the Ushpizin contribute to the Jewish people for the coming year?"
+ ],
+ "quality": "good",
+ "terms": "hashem come learn give ushbizim year animals sukkot beautiful day explains idea invite man ready sit thats unfortunately ushbizin abraham amen ashi beginning course dont emet every gives good holiday invites make middle moshe nation nobility pasuk people put raises shalom talking yaakov yitzhak aaron accumulate adam around attribute attributes bin created david gaomi gaon havent heap help holidays leopard lion men mvillana nobleman norayim pesach read rest serve sifat specifically stand tema throughout trash veaz weve yehuda yet yosef able abonot acha achieve afardal aharon allowed amer amim angels animal answer appropriate ari avonot avot based best bold brave bravery came chachamim chesed church cleansed cleanses clear close closed contributed courage creation davidi different distance distant dushbizim eagle else elul evichah experienced favorite feel final finally find gave gazelle gohom gone grow hallel happens hashanah hearts heg hello helped hes high himself holy hospitable house hushbizin ideas inshallah inspire inviting jewish kan kaparaa kimim kippur lassot least lessons lhoshivim light mahud merit message mets midah midas minutes mirsky naaseh namer neshe nidivim nobody nus omer oscar pizin place poor process properties puzzled quality quick quotes rabbi raised reason reference referring reim rishon rosh routines saw sedent seder seen service shibashamayim should single sits sitting sivi six skies special stuck sukkah swift teach tell tells teshuva theres thoughts tiferet time tirit torah urah use ushbizina vegibor vekal vila vilna visit weather works worthy wouldnt yachof yameen yamim yamin yevuda yishuvah yitzchak yom yonah yoraim yuvil",
+ "words": 1050,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

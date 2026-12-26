@@ -1,0 +1,95 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:6c6abe9zr",
+ "title": "Sefek Tumah: Sikhachot, Piraot, Bet Hapras",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 50,
+   "title": "Marking Sefeq Tumah: Sekhakhot and Peraot",
+   "about": "marking trees and rock crevices that form an ohel"
+  },
+  {
+   "at": 168,
+   "title": "Defining Bet HaPras",
+   "about": "plowing over a grave and scattering bones over 100 amot"
+  },
+  {
+   "at": 240,
+   "title": "Shemuel on Bet HaPras and Ohel",
+   "about": "blowing dust while walking and absence of ohel"
+  },
+  {
+   "at": 332,
+   "title": "Plowed Graves Versus Lost Graves",
+   "about": "distinguishing sadeh sheneherash from sadeh she'abad ba keber"
+  },
+  {
+   "at": 427,
+   "title": "The Three Types of Bet HaPras and Sadeh Bokhin",
+   "about": "re-interment fields, dropped limbs, and rabbinic decrees"
+  },
+  {
+   "at": 668,
+   "title": "Identifying Marked Fields Using Trees",
+   "about": "determining whether a marked field was plowed or has a lost grave"
+  },
+  {
+   "at": 917,
+   "title": "Rabbi Yehuda and Rav Pappa on Field Signs",
+   "about": "needing an expert and explaining markings made before plowing"
+  },
+  {
+   "at": 1109,
+   "title": "Ulla's Ruling on Border Trees",
+   "about": "trees planted on public borders and location of plowed graves"
+  }
+ ],
+ "unsupported": [
+  "doubtful",
+  "ritual",
+  "impurity",
+  "require",
+  "overhanging",
+  "crevices",
+  "site",
+  "distinction",
+  "versus",
+  "interment",
+  "presence",
+  "indicate",
+  "imparts",
+  "defining",
+  "identifying",
+  "signs",
+  "ulla",
+  "ruling"
+ ],
+ "claims": [],
+ "summary": "This class examines the categories of doubtful ritual impurity (sefeq tumah) that require marking, focusing on overhanging branches (sekhakhot), rock crevices (peraot), and a plowed or lost grave site (bet hapras). It analyzes the distinction between a field where a grave was lost versus one where a grave was plowed, as well as the reasons for impurity in a re-interment field (sadeh bokhin). The discussion also addresses how markings and the presence of trees indicate whether an area imparts ritual impurity through an ohel.",
+ "subjects": [
+  "Sefeq tumah",
+  "Sekhakhot and peraot",
+  "Bet HaPras",
+  "Sadeh she'abad ba keber",
+  "Sadeh sheneherash ba keber",
+  "Sadeh bokhin",
+  "Tumat ohel",
+  "Rashi"
+ ],
+ "questions": [
+  "What doubtful sources of tumah require marking according to the Gemara?",
+  "What is the difference between a field where a grave was plowed and one where a grave was lost?",
+  "What is a sadeh bokhin, and why is it subject to tumah concerns?",
+  "How can a person walk through certain types of bet hapras without becoming tameh?",
+  "How does the presence of trees indicate why a field was marked?"
+ ],
+ "quality": "good",
+ "terms": "field plowed trees theres grave thats dont mark therefore marked lost rashi walk doesnt marking bet body hes need people sure called even tell tumah worried youre bones gemara hapras whats beta good leaf talking theyre tree area growing necherash never oil outside person place sadeh someone worry avad back blower city line lines obviously places saw sechachot always cloud come guy ilanot ill make mentioned move new plow plus reason saying since take three time able another asks better bury considered didnt dirt exactly fields finger flower guess intern kazai keber kebet knows last limb long lord morning must ohel problem question rabbi rabbis sheavad side somewhere standing start statement thank though throw walking year allowed around away biyadua bkebeb blows border bottom branches buried cant carved case common creates difference end explains fence find finished five flesh front full gets gmaraz god half hapapa happened head hole however inside interesting kabbat less matiba meaning means metame middle might name peraot piece pieces planting point pras property public second seemingly sheabad shem shemuel shmuel speak step stone tahor talk tame tameh telling tells thought touching trust turn type ula use wasnt words world zoom abhi accidentally actual adam adictanity adorah afterwards agree alma almos already amamai amar amara amaraf amos anytime apalokasheh apparently apraz areas arez assume assuming avat azh baawil baetzion bailhanot bakaber bakebeb bakhe bakhebet bant baoeu barley baruch bean become becomes beedua beraitah bidah big bkebet bkever bkeveth blow blowing bodies borders bring buchin burial buries burying bye cabin cabinet cable came camera camp candle canvassadah care carries categorise cause chat clear clearing clearly clout coming contents continues covered create cross crying day decompose designated die difficulty dig digs dima earlier edge either elohena else enough enriya entire enuha evad ever everyones explain explained eyes fact fall feel fell ferkot fine finishing first following follows found four garage gave gemaraeks gibudin gigabyte gimaran give gozed grieve ground guaranteed guys hadesha halakha halakhot hamesach hang haphobatic hapraz help hundred idea ilamat ilan issue itself jiehsham jose kaddisha kamau kambe kan kareh kebe kebeb kebel kevarim kever khabar khan kibbe kizai knowledge land leapfroger learned leaving legitimate leh leolam letsorech level lived look looked maana made makes makhevah makoma makong man mara marketing markings matter matzab matzah may meaama mecharash mecherash mechirash meharash melo menapayach mention mentions mesuyenet metameh metsuyenet mibaray miles mine minute mishnah mom mouths nalalos natural nechadash needs negeras nekhirash nice nidash nobody none note nothing number often oheu old ones opinion opposite option order outcasts papa parties path pesach placed plant playing plough prascio prayer praz prepare private proof proper proud putting questions quickly quite rai rashbakele rather read realizes referred referring refers remains represent rock rush sadeshin sake salad samar scary scatter scattered seal sealant seaman section sees sefeq sefeqot shade sheldrishwitarabim shemekhirash shen sheneherash shmur shonah should shouldnt siena sin size somehow somethings sometimes sorry specific spot stay stops students subfectum suffix sumer suspect tadahut tahrach taking talmin tamayin tamir taught teachers teaches throughout today told tomb top trampled transferring trying tumar tumas tumaven types tzdeh ullah umdina understanding vadai van vat vehicle veholech vekeber velo vet veta vizadeh vsadah vshadeh walks wall war warn went werent weve whether whole wide word work wouldnt yehuda yemar yesh yesterday yet yishbalim yvonne zaken zaku zitzi",
+ "words": 3578,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

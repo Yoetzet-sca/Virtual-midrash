@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4mwvu6zNjJUuac1vmbnywZ",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 4 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Early poems for Selihot in Spain",
+   "about": "Selihot poems Spain Rabbi Yehuda HaLevi"
+  },
+  {
+   "at": 65,
+   "title": "Yonah sleeping on the boat",
+   "about": "Sefer Yonah sleeping call out to Hashem"
+  },
+  {
+   "at": 171,
+   "title": "Waking up and running from sin",
+   "about": "purification time precious running from sin"
+  },
+  {
+   "at": 235,
+   "title": "The Rambam in Hilkhot Teshubah",
+   "about": "Rambam Hilkhot Teshubah waking up action"
+  },
+  {
+   "at": 280,
+   "title": "Calling out like Daniel",
+   "about": "Sefer Daniel Am Yisrael Bet HaMikdash"
+  },
+  {
+   "at": 328,
+   "title": "Rabbenu Nissim Gaon on Viduy",
+   "about": "Rabbenu Nissim Gaon court admitting guilt"
+  },
+  {
+   "at": 393,
+   "title": "Accepting responsibility and Beresheet",
+   "about": "Adam Beresheet teshubah admitting mistakes"
+  }
+ ],
+ "unsupported": [
+  "recited",
+  "near",
+  "urges",
+  "reflect",
+  "nissim",
+  "individuals",
+  "must",
+  "accept",
+  "waking",
+  "accepting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the poem recited near the start of Selihot, which urges people to wake up early and call out to Hashem. He explains how its themes reflect episodes in Sefer Yonah and Beresheet, as well as the words of the Rambam and Rabbenu Nissim Gaon. He explains that individuals must acknowledge their mistakes and accept responsibility before Hashem during Elul.",
+ "subjects": [
+  "Piyut Ben Adam",
+  "Poets of Spain",
+  "Rabbi Yehuda HaLevi",
+  "Sefer Yonah",
+  "Rambam on Hilkhot Teshubah",
+  "Sefer Daniel",
+  "Rabbenu Nissim Gaon",
+  "Adam in Beresheet"
+ ],
+ "questions": [
+  "Why did early poets in Spain compose poems for Selihot?",
+  "How does the story in Sefer Yonah relate to waking up for Selihot?",
+  "What does the Rambam teach about waking people who sleep through life?",
+  "Why does Rabbenu Nissim Gaon say admitting guilt before Hashem is different from human courts?",
+  "What lesson about accepting responsibility comes from Adam in Beresheet?"
+ ],
+ "quality": "good",
+ "terms": "hashem god time wake already responsibility silihot sleeping take call dont early knows poem youre coming hes pray sins thats yonah acknowledge actions adam ben boat come comes day done extra front good help need poets sefer shafat sin therefore theres yourself beautiful beginning calling commit daniel dawn even focusing gave getting happening hard idea interesting malachan meaning month morning name notice order person please poems precious question reminiscent run running spain talks testify tikiat whats whos wrote yisrael aboshet act action admit admits ago another anymore anyone anyway ashrei asking attention author aware away back based bed beforehand beit bereshit beside boats break buda byudah called cant careful chalchot challenging chose clean closes commanded concept confessing continue court crash crying danger darkness days dean destroying difficult discussed drown dual dwells easy elul embarrassed escape especially everybody everythings father find fire focus forgive forgiveness form forth four free general give giving goes greatness guilt guilty hamikdash haod happens hasikadish hass havent hear heavens hello heres himself hint hopefully ill imeinu introductions keep knowing lack lazy least lechadunay levi life link listen lives loalam lonealam lose loyal make mankind mentioned mercy message miefu mind mistakes mitzvah months motivation nation niflaim night often opposite page paragraph parent parim part pasuk paying people piyut poet post private problem project punish purify quote rambam read realize recording references refrain regular request revealed righteous screenshot second send sense sent shul sili silichot simgaon sinned sleep son speak speaking speaks start stories strength strong sure system teshuvah test thank theyre though thousand throughout times today tree truth tzedakah uni vidu vlan walking wanted wants wash wasnt waste wasted woman words world wrong year years yerdam yeshuvah youve",
+ "words": 1116,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
