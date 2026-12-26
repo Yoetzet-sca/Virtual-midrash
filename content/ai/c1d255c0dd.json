@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:rk8mkt6vw",
+ "title": "Tefillah: The Unique Avodah Like Korbanot",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 21,
+   "title": "Tefillah as Avodah Like Korbanot",
+   "about": "tefillah avodah korbanot Bet HaMikdash"
+  },
+  {
+   "at": 72,
+   "title": "Halakhot for Tefillah Preparation",
+   "about": "cleanliness respectable clothing legs together"
+  },
+  {
+   "at": 120,
+   "title": "Desire to Serve in the Bet HaMikdash",
+   "about": "Shebet Levi Kohanim raffles Gemara"
+  },
+  {
+   "at": 221,
+   "title": "Joy of Ketoret and Tefillah",
+   "about": "ketoret simha standing before Hashem"
+  },
+  {
+   "at": 268,
+   "title": "Halakhot of Misvot Versus Avodah",
+   "about": "lulav etrog rules of misvot"
+  },
+  {
+   "at": 367,
+   "title": "The Person as Part of the Korban",
+   "about": "mum kohen lerason simha"
+  }
+ ],
+ "unsupported": [
+  "bodily",
+  "rather",
+  "object",
+  "preparation",
+  "desire",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains that tefillah is an avodah comparable to bringing a korban in the Bet HaMikdash. He discusses halakhot regarding bodily cleanliness, respectable clothing, and standing with legs together during the Amida. He also explains why halakhot of avodah focus on the person himself rather than only on the object of the misva.",
+ "subjects": [
+  "Tefillah as Avodah",
+  "Korbanot in the Bet HaMikdash",
+  "Halakhot of clothing and cleanliness for Tefillah",
+  "Shebet Levi and the Kohanim",
+  "Gemara on raffles for the Avodah",
+  "Bringing the Ketoret",
+  "Halakhot of Lulav and Etrog",
+  "The person as part of the Korban"
+ ],
+ "questions": [
+  "Why is tefillah compared to bringing a korban in the Bet HaMikdash?",
+  "What halakhot apply to a person's clothing and cleanliness before tefillah?",
+  "How did the Kohanim decide who brought parts of the korban or the ketoret?",
+  "How do the halakhot of lulav differ from the halakhot of avodah?",
+  "Why are there halakhot that govern the person who brings a korban or stands in tefillah?"
+ ],
+ "quality": "good",
+ "terms": "hashem mitzvah person korban tefillah hamikdash beit front part find serving avodah mitzvot youre able halachot hes serve bring come people stand bringing clothing comes etc korbanot laws lulav ourselves pray special take trog whos action almost animal aside ask bet chosen concept day example feel gemara halakhot inyan itself joy ketoret kohen led love make means moment movement needs opportunity order possible praying referred should specifically talk tells theres whats acceptable actual amida amidah apply asking bathroom bedtime bent bfna bkhlala bodies broken butcher called came certain chance chilek clean cleanliness comparable completed coveted cut danger decide different dirty doesnt emphasis eno everybody fact feeling fighting fixing following fulfilling gets getting great guy haadam halakot hamekdash happiness happy himself ignatius injured kohanim kurban legs lerat levi levim literally lucky mum need needed ones overwhelming painter parts pesukim placed practice praising pushing putting question race raffle raffles ran realize reminiscent respectable separated serves service shake shebet sheh shem shouldnt simcha since somewhat son speak standing stop surround takes tephiro thats therefore theyre thinks tiffila time together torah tov tremendous understand unique used wanted wasnt ways wearing whatever whether without wonderful worthy yom",
+ "words": 1114,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

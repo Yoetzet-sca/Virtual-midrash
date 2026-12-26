@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:9za7b8xia",
+ "title": "Tefillah Betzibbur: The Power of Praying with a Minyan",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yaakov Avinu and the Zohar on praying alone",
+   "about": "Yaakov Avinu, Esav, Mahanot HaKadoshim, Zohar, yahid, sibur"
+  },
+  {
+   "at": 60,
+   "title": "The malakh and the crown of tefillot",
+   "about": "malakh, garments, crown for Hashem, colors, Rabbi Pincus"
+  },
+  {
+   "at": 108,
+   "title": "Different people praying in a minyan",
+   "about": "broken heart, happiness, osher, oni, learning Torah, teshubah, fast"
+  },
+  {
+   "at": 206,
+   "title": "Poshe'ei Yisrael and the beauty of the tefillot",
+   "about": "ta'anit, poshe'ei Yisrael, black dot in painting, minyan"
+  },
+  {
+   "at": 252,
+   "title": "Taking musar from Yaakov Avinu to pray with a minyan",
+   "about": "Behir HaAvot, Kise HaKavod, minyanim in shul, office, vacation"
+  }
+ ],
+ "unsupported": [
+  "without",
+  "weaves",
+  "contains",
+  "posheei",
+  "reminds",
+  "listeners",
+  "even",
+  "urging",
+  "musar"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the greatness of praying with a minyan, beginning with the Zohar on Yaakov Avinu being afraid because he was alone without a sibur. He explains how a malakh weaves a crown for Hashem out of the tefillot of a sibur, which contains many different colors and types of people, including poshe'ei Yisrael. Rabbi Mizrachi reminds listeners that even Yaakov Avinu would not rely on praying as a yahid, urging everyone to pray with a minyan wherever they are.",
+ "subjects": [
+  "Tefillah besibur",
+  "Yaakov Avinu",
+  "Zohar HaKadosh",
+  "Tefillah of a yahid",
+  "Crown of tefillot",
+  "Rabbi Pincus",
+  "Poshe'ei Yisrael on a ta'anit",
+  "Minyan"
+ ],
+ "questions": [
+  "Why was Yaakov Avinu afraid when he was about to meet Esav?",
+  "How does the Zohar describe the tefillot of a sibur reaching Hashem?",
+  "Why is a ta'anit invalid if it does not include poshe'ei Yisrael?",
+  "What lesson about tefillah besibur comes from Yaakov Avinu?"
+ ],
+ "quality": "good",
+ "terms": "minyan person beautiful tefillah yaakov afraid avinu include people place praying someone yama alone beauty certain different every pray sometimes speak tefillot theres black brings color hes jewish painting power president whether whos yachid another around broken crown dont else feels hashem holy image inyan might minyanim mitoch prays rabbi taanit tafilah take tells together tremendous tzibud zohar advantage always angels available avot baa based bechir behooves big bitzibud block boy brother btzibur business call came camps catch charge chosen city colors comparable connected constantly course create day doesnt dot dots embroidered embroiders entire esav everyones explains fahel falling fast fasted finished garment garments gets gold good greatness group haavot hakadosh hakadoshim happiness havdil heart homes hotel jacob kavod kisei learning live loah lord maav mahanot make makes making malach meet mentioned meod mind miposhai mitzvah morning mountain musad name offices oni oshev pasuk picture piece piggyback pincas pincus places poster rasha reason red refuge rely scene seem seemingly sefer sheen shem shuls single sinners string sue supposed surah takes tefilah tefilot tell teshubah textile thats therefore theyre time times torah type types tzibul tzibur understand uplifting vacation vivian vyira vyitzir wanted welcome whereas white whole within wonderful wont writes yarn yet yisrael",
+ "words": 844,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
