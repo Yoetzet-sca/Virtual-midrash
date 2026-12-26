@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5ClBE3QOwkac7TH5B5eaQU",
+ "title": "Rabbi Ike Hanon – Pesahim 42b (II) | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Zitam HaMitzri: Ingredients and Purpose",
+   "about": "Egyptian beverage, barley or wheat, saffron, digestive uses, and hametz"
+  },
+  {
+   "at": 405,
+   "title": "Dyer's Water and Baker's Dough",
+   "about": "Zoman shel sabaim, amilan shel tabahim, bran water, pot dough"
+  },
+  {
+   "at": 663,
+   "title": "Kolan Shel Sofrim: Scribe's Paste",
+   "about": "Shoemaker glue vs. hair removal cosmetic, Rabbi Hiyya's classification"
+  },
+  {
+   "at": 980,
+   "title": "Edibility, Hametz Nuksha, and Modern Items",
+   "about": "Book glue, spoiled hametz, dye, cologne story, pasta crafts, and Play-Doh"
+  }
+ ],
+ "unsupported": [
+  "medicinal",
+  "egyptian",
+  "beverage",
+  "known",
+  "talmudic",
+  "debate",
+  "halakhic",
+  "status",
+  "pesah",
+  "purpose",
+  "modern"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon analyzes the items listed in the Mishna on Pesahim 42b, explaining the medicinal Egyptian beverage known as zitam HaMitzri as well as non-food products made with grain, such as dyer's water, baker's dough, and scribe's paste. He explores the Talmudic debate over the nature of scribe's glue and discusses the halakhic status of owning inedible or spoiled hametz items like book glue, cologne, and pasta art on Pesah.",
+ "subjects": [
+  "Mishna Pesahim 42b",
+  "Zitam HaMitzri",
+  "Rav Yosef and Rav Papa",
+  "Zoman shel sabaim",
+  "Amilan shel tabahim",
+  "Kolan shel sofrim",
+  "Rabbi Hiyya's classification",
+  "Hametz nuksha",
+  "Bal Yiraeh and Bal Yimmaseh",
+  "Edibility of hametz products"
+ ],
+ "questions": [
+  "What was the Egyptian drink zitam HaMitzri, and why is it considered hametz?",
+  "Why are craft materials like dyer's water or baker's dough subject to the prohibition of owning hametz?",
+  "What is the debate in the Gemara regarding the identity of 'scribe's paste'?",
+  "Do you need to worry about the glue inside books on Pesah if it was made with grain?",
+  "How does a product becoming inedible affect the prohibition against owning hametz on Pesah?"
+ ],
+ "quality": "good",
+ "terms": "thats dont youre barley still edible glue hametz problem mishnah drink explain scribes soak dye girls make use goes good means next rabbi shoemaker sure animal book cosmetic didnt dough even hair made mnemonic poor rav sound used whatever absorb anymore call came doesnt eating pesach place point question removal saying thank three trying water wheat added allowed already aramaic back chametz cologne commentaries different eat first fresh guess mitzri nuksha put remember seen sofrim somewhat spoiled take theyre third totally using vinegar wine based become beer books bran certain change check color come craft dangerous explanation food give grain grind inedible learned leftovers luf marfeh owning part paste people pot shel should somebody summarized theres throw topic understand wealthy word yosef zietoma able add amilan another anyway apparently appetizing baal bad bal bottles bread cant city clog considered constipated craftsman craftsmen cream dai dish donate dries edom either euphemism exactly examples explained explains ferment foam form four funny gemara hamet hes instead interesting katan kids last laxative learning least leh liquid loose makes mentioned mitzir mix mixture moed ones ownership papa person places planning plato pregnant probably produced roast saareh sabaim sacrifice saffron scribe shal sick skin sofreem spoil start tabachin tangent taru taught therefore thought tomah turned walks weed went white womens yibichiyah yireh youve 42b adomi alcohol alone aluf always amaik amar aneim animals anyhow apiyah applied around artwork ask asked automatically ava avoshaya babil backwards baeleh baker bakers ballpark bavel bavil bchayah beaker bed beings berat best better bishatulahoo bismol bnot bottle brand brown bubble buffet called cap changing chivra chivrah chiyah chizra chometz cisane clogged clothing clue coincidentally colan combination comes containers contemporary continuum cooking correctly cosmetics couldnt country criticize criticizing cross cut dair dalet date daughters decorate decorations defend defined defining denatured destroyed determine develops die diet directions dirty discussing discussion divha divhah doses dots drank drinking dyeing dyer dyes edibility effect eishkufe ela end escofei fact factory feel fermented figure find fine fit five following footnote formula found generation gets getting gives giving gmanach gmarah grapes guys habavli halfway hamadi hamid hand hatana hatar hebrew helpful hmm home hometzir house human humans ikah ingredients intended interchange israel item ive kamit kare kareft kdera khmunah kinds kmanah knowledge kolanshel kolansho koloshua koran kutah labah lakah lasagna later lecholeh leftover lehai lehu leolam line liquidy listed looks loosen lose magic maimine making makmit manecha masechet maya meaning mechozan mechoznaa medea meh melchai mentioning mevakim might misheirot mitzuri name necessarily neither nest nice nickname nishin noodles normal obliterated open opposed options oto painter papers pasta pepto peruda perurat plan planned powerful preference producing product professions putting rabbis rather ratzanim raw recall recipe red reduce reem referring refers refshimi regardless regular relatively reminds remove reva rich ripe robert sabayim sakantat samech samechs scene sevah shabbat shall shallow sharu shasta shechad shimi shmenihah shoemakers shoots shouldnt show showing sisaneh situations slushy soaking sofer sofim sold somehow sometimes sorry sounds specifically spring standalone standard stay stays step steps stevie stool story strips struggle stuff subjective substances substitutes suflim super sweeten tafen talking tana tastes tergumah terms time times took torah tradition true turn umanut unripe unscrewed uses usually vdarafeh vhunei violate violation visit vsi wanted wasnt week werent weve whats whether whole woman words working wouldnt wrong years yesterday yimateh yimatzeh yogurt yoratehen yosefs yototab zayin zetoma zeva zomant zulman",
+ "words": 3353,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

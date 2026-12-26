@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:t5r86dmgi",
+ "title": "Tachanun: Praying with Matnat Chinam and Free Gifts",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Treasury of Free Gifts in Shamayim",
+   "about": "matanat hinam, treasury in heaven, chesed"
+  },
+  {
+   "at": 98,
+   "title": "Tahanun as the Key to the Treasury",
+   "about": "techinah, tahanun, asking without credentials"
+  },
+  {
+   "at": 148,
+   "title": "Asking like a Poor Man at the Door",
+   "about": "Shulhan Arukh, poor man, relying on kindness"
+  },
+  {
+   "at": 249,
+   "title": "Claiming Hashem's Kindness over Merits",
+   "about": "mitzvot, good actions, true claim, chesed"
+  },
+  {
+   "at": 344,
+   "title": "Approaching Tefillah Three Times a Day",
+   "about": "chayyuv, shachrit, mincha, arbit, relying on Hashem"
+  },
+  {
+   "at": 396,
+   "title": "Moshe Rabbenu and Matanat Hinam",
+   "about": "Midrash, Moshe Rabbeinu, unrefutable claim, tahanunim"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the tefillah of Tahanun and the concept of asking Hashem for a matanat hinam, a free gift. He discusses how a person can open the treasury of kindness in heaven by not relying on their own merits or misvot. He also explains how Moshe Rabbenu approached Hashem for a free gift and why asking based on Hashem's goodness is a true claim.",
+ "subjects": [
+  "Tefillah of Tahanun",
+  "Matanat Hinam (free gift)",
+  "Treasury in Shamayim",
+  "Shulhan Arukh on asking like a poor man",
+  "Chesed of Hashem",
+  "Moshe Rabbenu asking for Matanat Hinam",
+  "Approaching Shahrit, Minha, and Arbit"
+ ],
+ "questions": [
+  "What is the key to opening the heavenly treasury of free gifts?",
+  "How does the Shulhan Arukh say a person should ask when they pray?",
+  "Why should a person ask Hashem for things without relying on their own merits?",
+  "How did Moshe Rabbenu ask Hashem for a matanat hinam?"
+ ],
+ "quality": "good",
+ "terms": "hashem tefillah hashems person relying come deserve nothing treasury pray theres able chesed good kindness open ask day favor give goodness matanat should speak true answer approach asking chinam claim comes dont free gift great hes key moshe need receive tap times weve wrong youre abundant actions books bounds called class coming discussing door halakha knows lord manner may mentioned midrash mitzvot money ourselves owner power powerful prevent rely required saying seeming simple taana tachanun tells thank thats three truth welcome without world account add against always amount approaches arbit asks bank bar barach barakat based bechinam behind berachot berakha border borders bored boundaries boundary calculations cant chanun charge chayyav chayyuv chazdo chiyub close code concept credentials doesnt donated emmets empty endless enter every everybody everyone exclusively find gate gets ginam gives guest heaven help hinaam home however increase inyan left lhalacha limitations list looking love lying maasim mafteach man matanath meaning merciful merits minchaan morning never number others owe people pesuk pincus points poor prays presents put rab rabbeinu rabbis recognize referring relies rest secret shachrit shamayim shuchananuk special spoke stop supposed tachanunim tachlit tahanun talking tapping teach techinah tefillot therell told tovim try type understand understands unrefutable view vivian vrachum vtuboyit wonderful zikhiyot",
+ "words": 1060,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
