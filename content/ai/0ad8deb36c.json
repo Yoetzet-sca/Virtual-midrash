@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1FAXn9MJ5CkcRLlRD4cyVW",
+ "title": "Mr. Sammy Saka – Pirke Abot 3:10 “The Responsibility to Review”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Pirke Abot 3:10 and Forgetting Torah",
+   "about": "Rabbi Dostai bar Yannai, forgetting learning, review, concentration"
+  },
+  {
+   "at": 100,
+   "title": "The Responsibility to Review",
+   "about": "laziness, retaining knowledge, tennis lessons, practice"
+  },
+  {
+   "at": 249,
+   "title": "Torah Review at SRC and West Deal",
+   "about": "SRC, West Deal Shul, Rabbi David Tawel, repeating Halakha"
+  },
+  {
+   "at": 356,
+   "title": "Preparation in Business and Class",
+   "about": "Hillel video, meticulous edits, class preparation"
+  },
+  {
+   "at": 464,
+   "title": "Putting in the Time: Gemara and Business",
+   "about": "Masekhet Ta'anit, father's advice, 30 days preparation, samples"
+  },
+  {
+   "at": 567,
+   "title": "Quality Time in Marriage and with Children",
+   "about": "marriage, wives, Saturday afternoon, Knicks game with daughter"
+  },
+  {
+   "at": 680,
+   "title": "Ricky Cohen and Bikur Cholim Volunteers",
+   "about": "Ricky Cohen, young kids, bedtime, community service"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "avoid",
+  "necessary",
+  "relates",
+  "account"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses the Mishna in Pirke Abot concerning the responsibility to review Torah learning and avoid forgetting through lack of concentration. He explains how constant review and putting in time are necessary not only for Torah, but also for sports, business preparation, and marriage. He also relates an account from Ricky Cohen about volunteers taking care of their young children before helping the community.",
+ "subjects": [
+  "Pirke Abot 3:10",
+  "Rabbi Dostai bar Yannai",
+  "The responsibility to review Torah learning",
+  "Avoiding forgetfulness caused by laziness",
+  "SRC and rabbinic learning at West Deal Shul",
+  "Rabbi David Tawel",
+  "Gemara in Masekhet Ta'anit on putting in time",
+  "Business preparation and checking samples",
+  "Spending quality time in marriage",
+  "Ricky Cohen and Bikur Cholim volunteers"
+ ],
+ "questions": [
+  "When is a person held responsible for forgetting what they learned in the Torah?",
+  "Why is constant review necessary to retain knowledge in Torah and in business?",
+  "What does the Gemara say about someone who claims to know Torah without putting in the time?",
+  "How does the concept of review apply to marriage and spending time with children?",
+  "What did Ricky Cohen tell volunteers who came to help Bikur Cholim while having young children at home?"
+ ],
+ "quality": "good",
+ "terms": "time review put kids learning theyre dont great people whether believe business didnt quality torah whatever come continue good important love make rabbi thank always amazing building community even example help idea learn responsible soul theres years young class day father give guys hes lessons might night person playing possible product rabbis sure thats today came couple days game goods guilt hillel hour inventory invested look mishnah monday powerful preparation prepare prepared sale samples spend sports story sudden take talk talking tennis told volunteers warehouse wasnt wife afternoon around back bariyanai beautiful big bring children comes constant continued different doesnt dostai easy end every famous first forget forgot gemara god goes hear heard high hours ill invest knowledge later lesson lest life looked man marriage meaning meticulous mistakes name ones perfect phone putting relationship responsibility seconds similar someone sometimes sound src started starts statement success tell telling times try tuesday used video water week whenever youre acceptable advise ago alev ameode another antennas app apply ashore assets away basketball bear bears ben beware bezat bkur box broken bunch care chaye checked cholim close cohen college company concentration connect consciousness considers continues course creative daughter david dedicate deeper definitely diel difficult doubt downstairs dweck edits effort election engage enough events everyone everythings exceedingly extra eyes five follow forgetfulness forgets found four friday giving gods greater ground guard guy hakatuv halakha happens hard hashem heart homework hundred ideas imagine improving institution interesting investing investment invite invited involved juice ken key khilak kidding kiilu kinded lack last laziness lazy league learned learners legitimately less lifestyle listen locked lose loved maaleh made makes masechet media meeting meetings meil men min mind minute minutes mishum money month morning mother must nafsheha need never next nick nuances office omer opportunistic opportunity order others outcome paddock paraphrasing parents payback per perhaps pick picked players pocketbook porn possibly potential practice presentation presentations presented pretty pricing pro probably products proud puts rabbinic rak realized reason reengaging regards reinforcing relationships reminds removed removes repeating retain retaining return reviewed reviewers reviewing reviews ricky room sami sample sarah saturday saying school scripture seen sekh sell selling sends shabbat shiur shiva shopping shul sitting skills sleep sleeping small someones stand stomp stuff succeed successful taanit taking talks tawel teaches ten themselves third thought thursday title todays together topic tore tour transit trying understand unless ushmon using videos west weve wherever whoever whole wives wording work wow wrong yishamelaha",
+ "words": 2206,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
