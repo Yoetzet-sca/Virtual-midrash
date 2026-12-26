@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:prc35nu5k",
+ "title": "Tefillah: Focusing Thoughts and Proper Conduct During Prayer",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Rambam on Thoughts and Connection to Hashem",
+   "about": "Rambam on mind and thought during a misva"
+  },
+  {
+   "at": 101,
+   "title": "Difficulty of Controlling Thoughts in Tefillah",
+   "about": "focusing thoughts during prayer"
+  },
+  {
+   "at": 197,
+   "title": "Rabbi Levi Yitzchak and the Wagon Driver",
+   "about": "story of praying in talet and tefillin while working"
+  },
+  {
+   "at": 246,
+   "title": "Looking Like One Is Praying",
+   "about": "Rabbi Pincus on physical appearance during tefillah"
+  },
+  {
+   "at": 295,
+   "title": "Amida and Birkat HaMazon",
+   "about": "avoiding phones and gesturing during berakhot"
+  },
+  {
+   "at": 343,
+   "title": "Morning Berakhot and Focus",
+   "about": "taking time for berakhot instead of rushing while walking or driving"
+  }
+ ],
+ "unsupported": [
+  "rather",
+  "getting",
+  "applies"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi discusses teachings from the Rambam and Rabbi Pincus regarding thought and connection to Hashem during prayer and misvot. He explains that while controlling thoughts can be difficult, a person should at least look like he is praying rather than using a phone or getting involved in other things. He notes how this applies to the Amida, Birkat HaMazon, and berakhot said in the morning.",
+ "subjects": [
+  "the Rambam",
+  "Rabbi Pincus",
+  "Rabbi Levi Yitzchak of Berditchev",
+  "Tefillah",
+  "Amida",
+  "Birkat HaMazon",
+  "Asher Yasar",
+  "Morning Berakhot"
+ ],
+ "questions": [
+  "What does the Rambam teach about where a person's thoughts are during a misva?",
+  "What did Rabbi Levi Yitzchak of Berditchev say about the wagon driver greasing wheels?",
+  "Why should a person ensure his physical appearance looks like prayer even if his mind wanders?",
+  "What improper conduct can occur during Birkat HaMazon or morning berakhot?"
+ ],
+ "quality": "good",
+ "terms": "hashem hes person moment praying should tefillah lord people thoughts rabbi time appearance connection look times work youre difficult even focus least mind mitzvah obviously rambam shouldnt amidah birkat certain day may middle morning physical place shachar show someone take theres theyre wagon whether world amazon another area around believe ben big brachot busy class connected course dont exact explains focusing fully greasing great greater greatness hamazon himself hope involved merit outside persons point properly respect saying shul sometimes still supposed talking tefillin therefore thinking trying vgamad whatever wheels working yitzchak abelabi able accept accomplish actual allowed always amida amount asher berachah berkat berkota bkata bkota blowing borin business caesar chaim chayam clearly come connect connects control conversation currently disconnected donated driver driving early eat end everyone example explanation fact fledged focused follow full general good greatest halacha halakha happen hard holy home however inyan itself jewish joke known lack learning levi looking lora lulav make mazah mazan means mentioned mibarditchev might mitzvot moshe musaad name necessarily need nefashot nisayon nishmat opposed parts past pesuket phone phones pincus pinkus prayer presence problem pyed quite refua requires rush saw selama sepher shaking shealim shem shen shofar shows side somewhat speak spiritual spoke standing start story studying sva takes taler talet talk tefilah tell telma thank thats themselves thinks though thought torah traveling turned uncommon vgamitak vivian vmiryam wake walking wearing welcome weve whereas wonderful wrong yara yatsar yilun zimra",
+ "words": 1172,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

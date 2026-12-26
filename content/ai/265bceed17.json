@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6yrORrmqwKW7fH1eDY3nhY",
+ "title": "Daily Mishna #30: Berachot 6:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "When to say Ha'etz versus Ha'adama",
+   "about": "branches remaining from year to year"
+  },
+  {
+   "at": 48,
+   "title": "Why a banana is Ha'adama",
+   "about": "banana branches dying after picking"
+  },
+  {
+   "at": 100,
+   "title": "Saying the wrong Berakha on fruits",
+   "about": "fulfilling obligations and speaking truth"
+  },
+  {
+   "at": 151,
+   "title": "Saying Shehakol and the Bartenura",
+   "about": "Shehakol after the fact versus researching the Berakha"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "masekhet",
+  "applies",
+  "takes",
+  "note",
+  "finding",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "This class studies Masekhet Berachot, Perek Vav, Mishna Bet, which explains why Ha'etz applies when a branch remains year to year and why a banana takes Ha'adama. It examines whether a person fulfills their obligation after saying Ha'adama on tree fruits or Ha'etz on ground fruits by mistake. It also discusses saying Shehakol on all foods and explains the Bartenura's note about finding the right Berakha before eating.",
+ "subjects": [
+  "Masekhet Berachot 6:2",
+  "Ha'etz and Ha'adama",
+  "Berakha on a banana",
+  "Saying Ha'adama on tree fruit by mistake",
+  "Saying Ha'etz on ground fruit",
+  "Saying Shehakol on all foods",
+  "The Bartenura",
+  "Asking a rabbi when one does not know the Berakha"
+ ],
+ "questions": [
+  "Why does a banana take the Berakha of Ha'adama even though it grows high up?",
+  "Does a person fulfill their obligation if they say Ha'adama on fruit from a tree by mistake?",
+  "What happens if someone says Ha'etz on an item that grew from the ground?",
+  "Can someone just say Shehakol if they do not know what Berakha to make?"
+ ],
+ "quality": "good",
+ "terms": "branch fruit obligation peri banana boreh doesnt haadama mishnah person fulfilled ground grow pick tree voreh year another beracha fruits item mistake piri point saying shehakol supposed technically becomes call come didnt dont fulfill grew haadamah haetz new perot should spot true truth adama adamah against air answer back barakha bartonura berachav berakha bet brach bread brechot brings came chuvah common connected creates dehovah dies done dying eat edible etz even fact figure finishes following foods forth grows haarets haet hailad halakhic halakhically hayetz huge inverse last lie maseket may often people perecha perek picking place points properly question rabbi rather reality reiterate remain remains removal research scenario shot somebody someone specifically telling thats therefore though told trees try vav veal whatever whose wine words work wrong yatsah yet yotzei",
+ "words": 563,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

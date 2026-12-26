@@ -1,0 +1,89 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0aeEwB3co1ZgcZ01v4Enlg",
+ "title": "Rabbi Ike Hanon – Pesahim 50b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Customs and Money That Sees No Blessing",
+   "about": "Pesahim 50b, customs, Siman Berakha"
+  },
+  {
+   "at": 50,
+   "title": "Sellers of Planks and Jars",
+   "about": "inventory, ayin hara, looking rich"
+  },
+  {
+   "at": 203,
+   "title": "Tagare Simta and Raising Small Cattle",
+   "about": "merchants in the shuk, small cattle, trees"
+  },
+  {
+   "at": 490,
+   "title": "Personal Story in the Shuk",
+   "about": "negotiating price, buying tea, shuk merchants"
+  },
+  {
+   "at": 857,
+   "title": "Four Monies That See No Berakha",
+   "about": "scribes, meturgeman, orphans, overseas shipping"
+  },
+  {
+   "at": 964,
+   "title": "Meturgeman and Custodians of Orphans",
+   "about": "Sekhar Shabbat, consent of orphans"
+  },
+  {
+   "at": 1100,
+   "title": "Overseas Travel and the Rambam",
+   "about": "shipping dangers, Rambam's brother"
+  },
+  {
+   "at": 1149,
+   "title": "Fast of the Anshe Keneset HaGedola",
+   "about": "scribes, twenty-four fasts, Ben Ish Hai"
+  }
+ ],
+ "unsupported": [
+  "passages",
+  "concerning",
+  "funds",
+  "sign",
+  "occupations",
+  "affected",
+  "trading",
+  "traders",
+  "sellers",
+  "keneset",
+  "hagedola"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses passages from Gemara Pesahim 50b concerning businesses and funds that do not see a sign of Berakha. He examines occupations affected by ayin hara, such as selling planks, jars, and trading in the shuk, as well as raising small cattle. He also analyzes why scribes, the meturgeman, custodians of orphans, and overseas traders do not experience blessing in their money.",
+ "subjects": [
+  "Gemara Pesahim 50b",
+  "Ayin hara and inventory",
+  "Tagare Simta and merchants in the shuk",
+  "Raising small cattle",
+  "Four coins that see no Berakha",
+  "Meturgeman and Sekhar Shabbat",
+  "Custodians of orphan funds",
+  "Overseas shipping and the Rambam's brother",
+  "Anshe Keneset HaGedola and scribes",
+  "The Ben Ish Hai on twenty-four fasts"
+ ],
+ "questions": [
+  "Why does selling jars or wooden planks bring ayin hara according to the Gemara?",
+  "What four types of money never see a sign of Berakha?",
+  "Why did the Anshe Keneset HaGedola fast twenty-four fasts regarding scribes?",
+  "Why is payment given to a meturgeman considered problematic?"
+ ],
+ "quality": "good",
+ "terms": "guy dont money people theyre theres hes thats store always shabbat good making youre didnt everybody ayin rich saying selling blessed buying comes cut feel four getting make should taking time whats anyway big deal different even first guys looks take brother buy cant certain example gemara hara necessarily paid person rent shuk trees whatever yelling age another business day exactly form gave graze half israel jars kids look makes might move never price problem rabbis shook somebody told ton wednesday went whole agree allowed america animals away bad bag become candy chiang class consent cost cucumber custom customs eating fasted fence find fruit give inventory job looking main man mao meaning mitzvah next officially orphans overseas probably raise simta small starts still takes talking throw topic understand wealthy week wonder able ago alleyways almost angry ask aspect attention back became ben better bigger boards books brought called came case cash cattle change coins come complex cop custodian cutting died doesnt drying either every everybodys examples explain fasts fests fight fish five food forever forgive free fun funny gives gmanah gmara gona grass great halakhic hold ill junk kippur kotvin legit lost loud loves made means merchandise merchants myself name negotiation nobodys nothing olam oro owning packed paramount pay paying payment place planks put rabbi rambam reason regular remember restaurant sakhar saw scream screaming scribes sees sells sheep shipping shirt shock sketch sometimes sounds split stores supposed tanakh tanur therefore third though three times today tree try type use voice walking weekday weigh whos wood wooden work working abanan abbanan account accounting action advice aftman agdollah agreed agrees amount anbams anshayi answer answers appears apple apropos area around asked assembly assets authoritative authorized ayn bahen bar baracha barakha baruch bat behalf behavlaa behemadakah berahale berakhah bet beyosef biggest bihuenah bill bites blessing boss bound bracha building calm cannot carrying changed charge cheating check checklists checks chinese city claimed claims clear clearest close coming common community complaining construction contractor control correspond couldnt couple creations crowd cucumbers currencies currency cursing dangerous daughter depressed deserve deviate differently disagree discussed discussing dollars door draw draws easiest eat een end enough entire especially except exorbitant experience explains eyes fake family famously feeling feels felt fences fighting filled follow fooled forbid forbidden forgiven fortune fourth fridays general gets girls gmanach god goes goods greatly greed guaranteeing guess hadah hagim halakha hand happen happens harah haraz hard hasanim hashem hashems hashgacha hates hear hearing heaven hebrew hibi hillel himself holy hundreds iguana imam iman immediately import improved inherit inheritance innocent instead interesting invest invested investing investor ischad israeli issue jar jealousy jerusalem jibi judaica justified khenesad kid kippah kosher labor last later learning leave left legal legitimate less levi line list literally lived local lolam long low lucky lumber lump mafia market mech megadale melacha men menorah mentions merzah meshum meturgeman mezuzot microphones middle million min miracle miracles mishnah miturgeman mochil modern moneys must names need needed needs negotiating night nobody nunamudbet observation ocean ohayons ones open openness order others otherwise outside overdoing owned owns page parashah parents park peak peoples period persons perutot pieces pirates piruta pirutot play plinks point portion possibly potential practice prayer praying previous professions profit profiting prohibited protesting proud public puts question quietly rang rashi read real relying rents restaurants retard retire return rip ripped ripping roosevelt ruining sachar sake sakura sales samples sampling saturday saving scale scenario sea secret seem seems sell services shade shady shaltah shekel shekels shirts shlita shortage shoup shown shukh shulgoers sifret sima siman simon since sintai sisters slightly smallest sofer sold somewhat source speaks specifically spending spice splitting spokesperson start started stay stealing stock stop street stricter stuff suitcase sum supply supported swallowed tabbed tagadeh tagare tasting tawabayinche tea teacher teachers terms theyll theyve thought thousands tifilin timan toll tons torah tourists tova track transaction translates traumatic travel used using verajale versa vice volume vracha walk wasnt waste watch wealthiest weeks werent whenever wife woman won wonders wont word words works world worry worth wouldnt wow wraps write writers writing wrong yard years yerushalayim yishchai yom yosho zek",
+ "words": 3807,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2tFu2lefgyfeNVmdk2ckSC",
+ "title": "Hobot HaLebabot Episode 10",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Date and Schedule of Ta'anit Ester",
+   "about": "Ta'anit Ester observance on Thursday, Shabbat restrictions, Purim timing"
+  },
+  {
+   "at": 57,
+   "title": "Attributes of Essence and Physicality",
+   "about": "recap of attributes of essence, introduction to physical and action attributes"
+  },
+  {
+   "at": 107,
+   "title": "Physical Traits and Emotions in the Torah",
+   "about": "body parts, sight, smell, regret, non-literal meaning of divine attributes"
+  },
+  {
+   "at": 207,
+   "title": "Why the Torah Uses Anthropomorphic Terms",
+   "about": "human comprehension, relating to the Divine in human terms, contextual understanding"
+  },
+  {
+   "at": 345,
+   "title": "Literal Interpretation Versus True Understanding",
+   "about": "wise approach versus foolish literalism, anthropomorphism, personal perception of Hashem"
+  }
+ ],
+ "unsupported": [
+  "anthropomorphic",
+  "descriptions",
+  "necessary",
+  "human",
+  "prompting",
+  "listeners",
+  "reflect",
+  "personal",
+  "perception",
+  "shapes",
+  "date",
+  "schedule",
+  "ester",
+  "uses",
+  "interpretation",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "This class examines the second category of attributes in Hobot HaLebabot, which addresses physical traits, actions, and emotions attributed to Hashem in the Torah. It explains that these anthropomorphic descriptions are not literal, but are necessary for human beings to comprehend and relate to Bore Olam. The lesson concludes by prompting listeners to reflect on how their personal perception of Hashem shapes their relationship with the Divine.",
+ "subjects": [
+  "Ta'anit Ester",
+  "Purim",
+  "Hobot HaLebabot",
+  "Attributes of essence",
+  "Physical attributes",
+  "Attributes of action and emotion",
+  "Anthropomorphism in the Torah",
+  "Relating to Bore Olam"
+ ],
+ "questions": [
+  "Why does the Torah attribute physical body parts and human emotions to Hashem?",
+  "How do anthropomorphic descriptions enable people to relate to Bore Olam?",
+  "What is the difference between attributes of essence and attributes of physicality or action in Hobot HaLebabot?",
+  "Why does Hobot HaLebabot consider it foolish to interpret physical descriptions of Hashem literally?",
+  "Why was Ta'anit Ester observed on Thursday instead of its usual calendar date?"
+ ],
+ "quality": "good",
+ "terms": "god attributes understand relate doesnt literally physical terms today torah day fast man angry category emotions fact given hand image taken able baruch body book context describe first giving hakadosh meant read regretted shabbat traits adonai away back capture categories close course discussed essence essentially find give happening important instance limits make means mouth necessity need olam parts peel physicality purim relating saying second text therefore throughout use vayar wise world yesterday 11th 13th ability abudat according action actions adan adar allowed anthropomorphism bet betora bore borei breaks brought call came cannot cant celebrate ceva change chavot coming comprehend continues couple created davash days describes different discuss discusses discussion divine done dont ears egypt else emar end enonodat establish ested eternal even everyone example examples exists experience explain extent eyes fest fool foolish framed gives goy halevavot hashem heart helps hes himself hope idea imply inform informs inside instances issue kashmiim kmoshin layers libo light lords maasim meaningful midot mincha morot motea moved name never none nonetheless paita particular path people pesuchim pet pray prayer prayers pushed reading refer referring regardless regret relationship relative sad saw shehen shemite should significant sit smell smelled speak spoke strong subset sunday supposed taanit tachhen takes talk tell tenuot tested thats themselves theres thought three thursday tiny todays took torahs true trying understands understood upset used usually vasheni vayinachem ways weve whats wisdom write writes wrong year",
+ "words": 1063,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

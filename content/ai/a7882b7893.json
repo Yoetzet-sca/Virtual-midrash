@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2zgw5WNW0urBibpSfVLOoc",
+ "title": "Hobot HaLebabot Episode 9",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 18,
+   "title": "Absolute Oneness and Divine Attributes",
+   "about": "review of absolute oneness and introduction to divine attributes"
+  },
+  {
+   "at": 55,
+   "title": "Attributes of Essence and Action",
+   "about": "distinguishing essence from action and relative traits"
+  },
+  {
+   "at": 100,
+   "title": "The Three Essence Attributes",
+   "about": "God existing, being one, and being eternal"
+  },
+  {
+   "at": 152,
+   "title": "God Transcending Time",
+   "about": "time as a creation without beginning or end for God"
+  },
+  {
+   "at": 202,
+   "title": "Negation and the Limitation of Words",
+   "about": "Aristotle on negative descriptions not limiting God"
+  },
+  {
+   "at": 345,
+   "title": "Thought for the Day",
+   "about": "reflection on living without time constraints"
+  }
+ ],
+ "unsupported": [
+  "differ",
+  "operate",
+  "reflection",
+  "humans"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the teachings of Hobot HaLebabot regarding divine attributes, focusing on the attributes of essence and how they differ from attributes of action. He examines the three attributes of essence—that God exists, that God is one, and that God is eternal—and explains how descriptions of God operate through negation. He concludes with a reflection on how God transcends time and what humans would do if not bound by time.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Attributes of essence and action",
+  "Absolute oneness",
+  "Three attributes of essence",
+  "God transcending time",
+  "Negation in describing God",
+  "Aristotle",
+  "Time as a creation"
+ ],
+ "questions": [
+  "What is the difference between attributes of essence and attributes of action?",
+  "What are the three attributes that describe God's essence in Hobot HaLebabot?",
+  "In what way does God transcend time?",
+  "Why do positive descriptions limit God?",
+  "How does Aristotle explain positive and negative descriptions?"
+ ],
+ "quality": "good",
+ "terms": "god time attributes describe give means sins truth beginning created day end essence eternal great oneness understand exists world aware cannot character discussed gods goes lord meaning meant opposite theres three today transcends vehen able absolute aristotle back baruch bore bound ceiling chalakim days definition describing divine else essentially existent first future hakadosh impossible irrelevant limit limited lshnei make mitchalakot multiple non olam opposed past present relative sense therefore thought trait traits unlimited vshu word writes 10th ach action adarbet always amar amazing amitiot amount aristo ascribe ashit attribute atzmiyot automatically avuarit barach based beginnings begins box breaks breath came catching categories certain changed chavot closer comprehend concept constraint construct continues creation description descriptions descriptors difficult discuss discussing divided doesnt echad endless even ever everyone example existed fact feel gave halevavot hamechayivot hashem hashololot hes hits hope hours imagined important inapplicable inasmuch incredible issue itself jitadeh kaashir kadmon keep kevodo khig leetzem lifetime limitation limiting live manipulated merciful meru min moment nearly need negate negation negative neither nimsa obviously ourselves outside passionate patient phenomenal plural positive possibly predates purim put quoting regardless ridot seems shalosh shuhu space statement supposed tell telling teotna term tethered transformed truthful types understood upoaliyot using value vemidot ver vernacular vhane vocabulary ways whatever whole write yana year years yesterday youre zulatan",
+ "words": 1009,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

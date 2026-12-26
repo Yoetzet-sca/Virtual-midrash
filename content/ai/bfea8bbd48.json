@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4DFQQjnXyian5xSJPnqJo6",
+ "title": "Daily Mishna #31: Berachot 6:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Berakha of Shehakol",
+   "about": "Shehakol, foods not growing from the ground"
+  },
+  {
+   "at": 52,
+   "title": "Vinegar, Unripe Fruit, and Locusts",
+   "about": "hometz, novlot, govay, Yemenite traditions"
+  },
+  {
+   "at": 98,
+   "title": "Rabbi Yehuda and Cursed Items",
+   "about": "milk, cheese, eggs, min kelala, famine"
+  },
+  {
+   "at": 148,
+   "title": "Commentaries on the Wording of the Mishna",
+   "about": "Melechet Shelomo, Tiferet Yisrael, girsaot"
+  }
+ ],
+ "unsupported": [
+  "drop",
+  "trees",
+  "highlights",
+  "mentions",
+  "text"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berachot 6:3, which discusses saying the berakha of Shehakol on foods that do not grow from the ground. It reviews items such as vinegar, milk, cheese, eggs, kosher locusts, and unripe fruits that drop from trees prematurely. The class also highlights Rabbi Yehuda's view regarding cursed items and mentions discussions by Melechet Shelomo and Tiferet Yisrael on the text of the Mishna.",
+ "subjects": [
+  "Mishna Berakhot 6:3",
+  "Berakha of Shehakol",
+  "Davar she'en gidulo min haares",
+  "Novlot (unripe fruit)",
+  "Kosher locusts (govay)",
+  "Rabbi Yehuda",
+  "Min kelala (cursed items)",
+  "Melechet Shelomo and Tiferet Yisrael"
+ ],
+ "questions": [
+  "What berakha is said on foods that do not grow from the ground?",
+  "Which communities preserve a tradition of eating kosher locusts?",
+  "Why does Rabbi Yehuda forbid saying a berakha on unripe fruits and locusts?",
+  "Why do commentators discuss the mention of milk, cheese, and eggs in the Mishna?"
+ ],
+ "quality": "good",
+ "terms": "locusts shehakol mishnah theyre cursed dont fruits items eat point unripe arbe foods kelala kosher novlot rabbi therefore tradition veal vinegar yehuda beracha cheese crops different eggs govai govayi ground grow hashem mesorah milk prematurely terms tree types allowed amen argue ashkenazim base bedeavad belacha berachot blessing bread called came category certain come commentaries communities consume create curse davar destroy disagree discuss drinkable eating else fact falls famine fell finished fit food forms fruit fulfill getting gidulo gimel givsaot goes haaretz hachomets hagovay hanovlot hatshelomo hometz include included isnt item jews later man masechet maximum means melech min mistakenly need needs nowadays obligation omer oppose opposed perek pointed pointing potential previous rachel reason refrain ruling sefaradi sheen somebody still struggle supposed thanking thats three tifeeret type vav vegetables versions whos whose wine word words yehudas yemenite yisrael youre",
+ "words": 510,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

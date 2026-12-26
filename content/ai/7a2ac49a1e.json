@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5X5u4Tn0pi0Wf5k43G9Hqk",
+ "title": "Hobot HaLebabot Episode 11",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Closing the First Chapter of Hobot HaLebabot",
+   "about": "unity of God, obligation to know God"
+  },
+  {
+   "at": 54,
+   "title": "Three Ways of Knowing",
+   "about": "senses, intellect, tradition"
+  },
+  {
+   "at": 146,
+   "title": "Shortcomings of Senses and Intellect",
+   "about": "intellect boundaries, Mesora"
+  },
+  {
+   "at": 191,
+   "title": "Knowing God Through His Actions",
+   "about": "actions of Bore Olam, lifelong journey"
+  },
+  {
+   "at": 289,
+   "title": "Purim, the Rambam, and Saying Thank You",
+   "about": "Megilla, Yesode HaTorah, thanking God"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "shows",
+  "citing",
+  "events"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explains the conclusion of the first chapter of Hobot HaLebabot concerning the obligation to know God. He discusses three ways people know things—senses, intellect, and tradition—and shows how God is known through His actions. Citing the Rambam (Maimonides) in Mishne Torah and the story of Purim, he describes how people experience Bore Olam throughout life's events.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Unity of God",
+  "Senses, intellect, and tradition",
+  "Knowing God through His actions",
+  "Purim and the Megilla",
+  "The Rambam (Maimonides)",
+  "Yesode HaTorah in Mishne Torah"
+ ],
+ "questions": [
+  "What are the three ways people know things according to Hobot HaLebabot?",
+  "Why do the senses and intellect fall short in knowing God?",
+  "How does a person come to know Bore Olam through His actions?",
+  "How does the Purim story demonstrate God acting in the world?",
+  "What does the Rambam write in the opening of Mishne Torah about knowing God?"
+ ],
+ "quality": "good",
+ "terms": "god come theres world actions life olam time today torah tradition borei cannot chavot comes intellect purim baruch better cause experience first hakadosh senses short truly understand writes able acknowledge apparent around chapter coming course day discovery existence exploration fall gods halevavot happened hope jacqueline jewish journey knowledge lifelong limited logical made means mentioned minute opening particular passed people proofs ralph rationale room sameach since somebody sponsored take thank thought touch unity words accept act alevavot allows along although amitit amount attributes bet big bore born brings brought business cant carrying case celebration certainly children class closes committee created culminate didnt discuss discussed dont downs echoes education ela elevavot end ends entire everyone executive exist experimentation faculties falling fundamental fundamentals general governed hafochu hagadah halacha happening hatorah hearing heart hidden history honor idea imperative information initial interact known laasigo later lives logic lost makes mature megillah mental mesira messina mishneh mitzad moment nothing obligation oneness particularly passing pillar politics rambam reasoning reiterates saw sense shavua shirt sight simcha small smell someone speak spent story talking tell terms terzi thanked thinking third three told tov travesty true trust turned understanding universal unless ups upside wasnt ways weeks whether without word worth yachonu years yesodei בִלִבִד הרעיה ומיצד מִאֹסָב מִאֹתָת עליו",
+ "words": 946,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
