@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2Zhg5KJC1gwirw5Pam4Og5",
+ "title": "Daily Mishna #63: Peah 2:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Separating Fields for Peah",
+   "about": "boundaries requiring separate peah designations"
+  },
+  {
+   "at": 56,
+   "title": "Distinction Between Crops and Trees",
+   "about": "why zera'im and trees have different rules for barriers"
+  },
+  {
+   "at": 101,
+   "title": "Fences and Intertwined Branches",
+   "about": "ten tefahim fence and trees with touching branches"
+  }
+ ],
+ "unsupported": [
+  "physical",
+  "boundaries",
+  "divide",
+  "agricultural",
+  "land",
+  "obligation",
+  "contrasts",
+  "annual",
+  "crops",
+  "minor",
+  "barriers",
+  "naturally",
+  "farther",
+  "apart",
+  "clarifies",
+  "divides",
+  "orchard",
+  "unite",
+  "distinction",
+  "intertwined"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 2:3, explaining how physical boundaries divide agricultural land into separate fields for the obligation of leaving Peah. It contrasts annual crops such as grains and beans, which are separated by minor barriers like streams or paths, with trees that naturally grow farther apart. The class also clarifies when a fence divides an orchard and how interwoven branches can unite the trees into a single field.",
+ "subjects": [
+  "Mishna Peah 2:3",
+  "Laws of Peah",
+  "Separation of fields",
+  "Zera'im (annual crops)",
+  "Trees and orchards (ilan)",
+  "Barriers like roads, paths, and streams",
+  "Fence (gader) of ten tefahim",
+  "Interwoven tree branches"
+ ],
+ "questions": [
+  "How does a physical barrier affect the obligation to leave Peah from a field?",
+  "Why do streams and paths separate grain crops but not trees?",
+  "What type of barrier is needed to divide trees into separate fields for Peah?",
+  "What happens if the branches of trees on opposite sides of a fence are touching or interwoven?"
+ ],
+ "quality": "good",
+ "terms": "trees different close usually considered field separation even mishnah separate together branches fence gate mentioned planted thats theyre big certain comes consider doesnt enough every fields happen interwoven make peah single situation stream talking ten theres touching types zerayim agadeh applies beans bet canals cant difference either etc example fists frame gader getting gimel give grains grow halachic hayya high ilan kotesh least leave lilan listed mafsik masekat mishnayot nathkamina order path pea perek person place plants previous roads scenarios seal sections separately separations shaar sides since space spots structure tefachim tree ukimta venu vim work year",
+ "words": 439,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

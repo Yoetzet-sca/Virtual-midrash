@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5HjPAXzC0maMUZUs8gbTh5",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 5 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Spiritual Requests on Shabbat and Holidays",
+   "about": "Requests for Torah, Misvot, and spiritual connection"
+  },
+  {
+   "at": 103,
+   "title": "The Unique Rosh Hashanah Ending",
+   "about": "Ki Ata Elohim Emet, Melech Al Kol Ha'ares, and Yom HaZikaron"
+  },
+  {
+   "at": 170,
+   "title": "The Servant Standing Before the King",
+   "about": "Recognizing Hashem's kingship and rededicating to His service"
+  },
+  {
+   "at": 228,
+   "title": "Celebrating Meals and Forbidding Crying",
+   "about": "Halakha against crying, celebrating coronation, and waiting on forgiveness"
+  }
+ ],
+ "unsupported": [
+  "text",
+  "recited",
+  "prayer",
+  "position",
+  "instructs",
+  "forbids",
+  "standing",
+  "forbidding"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explores the text and meaning of the Rosh Hashanah Tefilla, looking at how the Berakha compares to the text recited on Shabbat and other holidays. He explains that the prayer focuses on Hashem as the true God and King, placing the worshiper in the position of a servant rededicating to His service. Rabbi Setton also discusses why Halakha instructs people to celebrate with meals and forbids crying on Rosh Hashanah.",
+ "subjects": [
+  "Rosh Hashanah",
+  "Tefilla",
+  "Amidah",
+  "Melech Al Kol Ha'ares",
+  "Yom HaZikaron",
+  "Kedusha",
+  "Kingship of Hashem",
+  "Halakha of meals and crying on Rosh Hashanah"
+ ],
+ "questions": [
+  "What do we ask for in the closing paragraph of the holiday and Shabbat Tefilla?",
+  "What unique additions are made to the Berakha on Rosh Hashanah?",
+  "Why does the Rosh Hashanah prayer focus on Hashem's kingship instead of individual needs?",
+  "Why does Halakha forbid crying on Rosh Hashanah and mandate celebratory meals?",
+  "When during the High Holiday season is forgiveness addressed if not on Rosh Hashanah?"
+ ],
+ "quality": "good",
+ "terms": "day hashanah rosh true thats god word asking celebrating good hashem myself servant connect every goodness king kingship need paragraph service torah acknowledge acknowledged acknowledging atah back cant created creator forgiveness haadis hazikaron hearts hes holiday kul life meals meaning melech might mitzvot ourselves people properly redemption rejoice sanctify show spiritual talk therefore whats world yom youre according add additional adonai allow amidah answer around ask baruch beracha bracha bring certain classic clear close come comes connection continuing coronation cry dedicate dedicating delight dont eating edition elohim emet enable ending ends establish explains fifth focused forbidden fulfillment fully give glory gods greatness hakadosh halakha hamelech happening happens happy hard hashems havent high himself holidays humanity identify impossible influence jewish judged judging kaddish kiddusha known later made make makes matters mistakes morning next order part past perspective physical place places please portion praying purify recognize recognizes recording rededicating rededication remove removed request satiated satisfy saw seek sense serve shabbat shabbatot simple since special specific start stay stress sure surprising switch taking tefillah terms theme third throughout today todays trying ultimately unique view week worried worry worship year yesterday yisrael youll",
+ "words": 750,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

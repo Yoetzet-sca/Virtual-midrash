@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:nqvbrxzg8",
+ "title": "Parasha: The Shield of Limud Hatorah",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 48,
+   "title": "Abraham and the Shield of Torah",
+   "about": "Abraham, Midrash, shield, protection, learning Torah"
+  },
+  {
+   "at": 105,
+   "title": "Protection When Leaving the Bet HaMidrash",
+   "about": "Gemara, protection in the world, Mir Yeshiva"
+  },
+  {
+   "at": 197,
+   "title": "A Promise from Rabbi Shmuel Birnbaum",
+   "about": "kollel, berakha, cancer, insistence on a promise"
+  },
+  {
+   "at": 287,
+   "title": "Calling Upon Abaye ve Raba",
+   "about": "crying over Gemara, prayer to Abaye ve Raba, clear scan"
+  },
+  {
+   "at": 334,
+   "title": "Torah as a Hammer: The Maharsha",
+   "about": "ke patish yefoses sela, rock melting, metal exploding"
+  },
+  {
+   "at": 383,
+   "title": "Torah Beyond the Rules of Nature",
+   "about": "above nature, taking Torah seriously, protective shield"
+  }
+ ],
+ "unsupported": [
+  "acts",
+  "descendants",
+  "providing",
+  "recounts",
+  "event",
+  "appealed",
+  "raba",
+  "sick",
+  "calling",
+  "upon"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses how learning Torah acts as a protective shield for Abraham and his descendants, providing protection even when a person leaves the Bet HaMidrash. He recounts an event where Rabbi Shmuel Birnbaum appealed to Abaye ve Raba after promising that a man's sick wife would be well. He also examines a Gemara and the Maharsha explaining how the Torah is above the rules of nature.",
+ "subjects": [
+  "Al Tira Abraham",
+  "Shield of Limud HaTorah",
+  "Protection of Torah learning",
+  "Rabbi Shmuel Birnbaum",
+  "Mir Yeshiva",
+  "Abaye ve Raba",
+  "Ke Patish Yefoses Sela",
+  "The Maharsha",
+  "Torah above nature"
+ ],
+ "questions": [
+  "How does the Midrash explain God's promise to protect Abraham like a shield?",
+  "Does learning Torah protect someone only while learning or also when leaving the Bet HaMidrash?",
+  "What took place when a man insisted that Rabbi Shmuel Birnbaum promise his wife would be okay?",
+  "Why did Rabbi Shmuel Birnbaum turn to Abaye ve Raba in prayer?",
+  "How does the Maharsha explain the Gemara about Torah melting rock and exploding metal?"
+ ],
+ "quality": "good",
+ "terms": "torah rabbi told melt protect dont promise rock gemara metal even explode itll learn learning man yeshiva abraham heard makes power protects shell shmuel tells burn course different doesnt give great hashem ill life melts midrash part person second shield should someone sorry story thats world around back berachah brambam came cancer cant close cry day every exactly forget god guy happen head ive learns limudah mir nature night parashah people please pray rocks rosh rules sat seriously sit sitting stone thank theres theyre went whos wife words abaye able alive arrows asks ataa away babys baruch bat beautiful becomes began beit ben berakhah bianca birnbaum bound burmbam business cela children church comes correct diagnosed doctors eben ended entire ethic europe eventually everybody everyone explodes fear film finally firewomen first follow gemarot gets goes gone good hamidrash hammer happy hes hesitant holds hot house huni inyam kaddosh keep kept known kohlel lashon learned leave leaves left lifts look love lying mahashad mahersha make malkovich mawach melted middle million miri morning named naturally near need needs next nothing ocean opposite oseq ourselves parkway pasuk patish picked posted president pressing promised protected put question rabba rabbis rav read real realize remember sakta saying scan seder shanghai shoot show small somewhat speak special started step still stories sure swear take takes teach tell time tira today took toraa trouble trying used walked wanted war weeks whenever whole wifes woman wonderful word works yefosez yemarach zichut",
+ "words": 1183,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

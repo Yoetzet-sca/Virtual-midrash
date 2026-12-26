@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1BBEwPeoAPdMTwHOj8iNvo",
+ "title": "Rabbi Ike Hanon – From Avraham to Avraham Avinu | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ten Generations in Pirke Avot",
+   "about": "Noah to Abraham, Pirke Avot, ten generations, reward"
+  },
+  {
+   "at": 92,
+   "title": "From Abraham to Avraham Avinu",
+   "about": "Rabbi Chaim Ivalazin, Asara Nisiyonot, ten tests, spiritual DNA"
+  },
+  {
+   "at": 138,
+   "title": "Love of Eretz Yisrael and Kiddush Hashem",
+   "about": "Lech Lecha, Eretz Yisrael, Nimrod, fiery furnace, Kiddush Hashem"
+  },
+  {
+   "at": 229,
+   "title": "Emulating the Accomplishments of Avraham Avinu",
+   "about": "Avot, Imahot, spiritual legacy, learning from Avraham Avinu"
+  }
+ ],
+ "unsupported": [
+  "title",
+  "adds",
+  "following",
+  "bringing",
+  "shows",
+  "overcoming",
+  "placed",
+  "accounts",
+  "seek"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains why Pirke Avot refers to Avraham without the title Avinu in one Mishna and adds Avinu in the following Mishna. Bringing an explanation from Rabbi Chaim Ivalazin, he shows that overcoming the ten tests placed love for Eretz Yisrael and the strength for Kiddush Hashem into the spiritual DNA of the Jewish people. He notes that one should learn from these accounts and seek to emulate the accomplishments of Avraham Avinu.",
+ "subjects": [
+  "Perashat Lech Lecha",
+  "Avraham Avinu",
+  "Pirke Avot",
+  "Ten generations from Noah to Abraham",
+  "Asara Nisiyonot",
+  "Rabbi Chaim Ivalazin",
+  "Love of Eretz Yisrael",
+  "Kiddush Hashem"
+ ],
+ "questions": [
+  "Why does Pirke Avot call Avraham without the title Avinu in one Mishna and with Avinu in the next?",
+  "When did Avraham become Avraham Avinu according to Rabbi Chaim Ivalazin?",
+  "How did the ten tests affect the spiritual DNA of the Jewish people?",
+  "Where does the natural Jewish connection and love for Eretz Yisrael come from?",
+  "Where do Jews find the strength to face death for Kiddush Hashem?"
+ ],
+ "quality": "good",
+ "terms": "abraham avinu hashem ten avraham mishnah spiritual accomplished dna generations israel people put tests went came love nobody read reading thats amazing asked avot born built calls dont emulate everybody example famous father find good himself jew jews learn learning name next nisayon parashiyot rabbi reward should start starting supposed theres throw uses whats world youre abinu able accomplish accomplishments allah along although another appearance asara average avino back become bow called chaim changes chapter character come comes comment connection course cute didolim die difference difficult disappointing drop ecosim end eretz europe even every everybodys explain explains fabric family fifth forefathers function furnace gets giants giving great happen hes idea imahot incorporate inheritance introduces ivalazin jewish journey kiddush kill land last law lech lecha left legacies lives look make meaning means mishnayot morning moser natural necessarily nefesh never nimrod nishamot nisionot nisiyonot nisyonot noah notice nowhere observance often ourselves overcame parasha parashah part patient pick pirke please preceded received redeemed refer religion rosh sadiqim scratch somebody sometimes souls spiritually started still stories strength submit talks test thank though time trials trying unaffiliated understand unfortunately usually vashalom vishnu wasnt week weeks without yaakov yeshiva yisrael yitzhak youll zero",
+ "words": 853,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

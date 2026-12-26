@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:vvlqoc4wc",
+ "title": "The Slyness of the Snake",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Rabbi Yitzhak Arama and the Akedat Yitzhak",
+   "about": "biography in Spain, sermons against church disputations, and derasha method"
+  },
+  {
+   "at": 250,
+   "title": "Hazut Kasha and the Perush of Abarbanel",
+   "about": "critique of philosophy, Yad Abshalom, and Rabbi Meir Arama on Abarbanel"
+  },
+  {
+   "at": 429,
+   "title": "Explaining the Word Af in Beresheet",
+   "about": "the slyness of the Nahash, questions on the word af, Rashi, and Ibn Ezra"
+  },
+  {
+   "at": 584,
+   "title": "The Interrupted Sentence of the Nahash",
+   "about": "Akedat Yitzhak on Hava interrupting mid-sentence and lo mot temutun"
+  },
+  {
+   "at": 753,
+   "title": "Extremism Breeds Extremism",
+   "about": "human psychology, Simhat Torah candy bags, and the cunning trap of the Nahash"
+  },
+  {
+   "at": 971,
+   "title": "Adding to the Torah and Fences",
+   "about": "Beresheet Rabbah, touching the fruit, Derabbanan versus Deoraita, and balance"
+  }
+ ],
+ "unsupported": [
+  "provoked",
+  "background"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani examines the commentary of Rabbi Yitzhak Arama in Akedat Yitzhak on the slyness of the Nahash in Perashat Beresheet. He explains how the Nahash led Hava into an extreme reaction by speaking an incomplete sentence that provoked her to interrupt and add restrictions to the words of Hashem. The class also explores the background of Rabbi Yitzhak Arama and the danger of confusing rabbinic fences with the ikar of the Torah.",
+ "subjects": [
+  "Rabbi Yitzhak Arama and Akedat Yitzhak",
+  "Hazut Kasha and philosophy",
+  "Rabbi Meir Arama and Abarbanel",
+  "The word af in Beresheet",
+  "Rashi and Ibn Ezra on the speech of the Nahash",
+  "Hava interrupting the Nahash",
+  "Extremism breeds extremism",
+  "Midrash in Beresheet Rabbah on touching the tree",
+  "Distinguishing Derabbanan from Deoraita"
+ ],
+ "questions": [
+  "Why does the Torah use the word af in the first statement of the Nahash to Hava?",
+  "How does Rabbi Yitzhak Arama read the sentences spoken by the Nahash and Hava in Beresheet?",
+  "What trap did the Nahash set by causing Hava to add that one may not touch the tree?",
+  "Why must a person distinguish between a fence and the ikar of the Torah?",
+  "Why was Rabbi Meir Arama critical of the Abarbanel?"
+ ],
+ "quality": "good",
+ "terms": "arama extreme rabbi torah nachash eat isha first philosophy yitzhak hes yitzchak sentence word youre book goes theyre akedat approach candy even pasuk thats cant commentary eating time abar allowed another banel conversation fence fine fruits philosophical saying back brings explains extremism god knesset look middle nuanced read tree words around beginning bet breeds comments doesnt elohim ezra himself interrupted interrupts learn means must nahash never parasha problem rabi rashi sees studied touch true understand able add behavior bitzchak bothered broken chazut child daat day die emunah ends etzah give green hagan important incomplete kasha kids laws lengthy make may mid mikol mother part people perushim pesukim reading reason sermons study takes told trapped tremendous understanding wanted wrote abarbanel amar aragon ayat becomes beit bereshit called cannot chacham chava close coming commentators confuse context contrast copied crazy credit critical cunning derasha derashot different difficult distinguish dont eats eben ending engaging especially essentially ever expecting fact faith fall famous fences field full generations gets gives great hopefully human ibn ideas ikar inflammatory interesting interrupt jewish jews joining kahal keep known law learned makes meir mentioned message mipri mitzvah name novel obviously olam opposite person perush piece rather real reliance relying saw sense sephardic shes should shouldnt sick simchat sin slowly sly spain starting studying style sure taken text thank though today together topic touched truth trying tzachak vayomer wasnt weary weeks went whats without zchak abba accustomed action actual address adonai afterwards age ago aitzadat akedah almost ambiguous analyzing anama animals anymore approaches aram areas argues aristotle arm aru arum asheh asher asset assume ate attend author avoid bags balanced barriers bash basis battle becoming beforehand beings belief belong benel betocha better bind binding bits blue books borei born bound boundaries breed bring bumps calls came candies canfanton case certain certainly chachamin chadasadeh chak chapter chidushim christian church churches class come comment commentaries common communities community completely confused confusing connect constantly continue corrupted corrupting course created criticizes critiquing cuff cunningness cut daled dangers darkei darshan days deceptiveness deep defend deoraita derabana devious didnt dies differently dilute diluted direction disagrees discussion done drew earlier educate else elum embedded emet end essay esteem etz etzadat eventually every everyone everyones example excited expelled explained explanation explanations faithful faiths falls fascinating father finish finishes fit fitting five flocked flowing followed forbid forced forget format four fruit funny future gave given giving glean grammatically guess hagemara haisha hakarama hakira hallel hama hanachash happen happened happening hasad hasheh hashem hava hayah hayat hayisha hearing hell historical hooking hooks hoping imagined importantly inclined incorporated influenced influential information inherent inspired intact intellectuals interestingly introduction invested isaac ishaah italy karamo kid knowledge knowledgeable later learning least leather letter link listen listening literally lomot looked made man master matters megilot mentions meshle methodological methodology midrash midrashim mimeinu mind mix months motimutun motivated motivations mutun naples nathan nature necessarily noach nochel normal northern note offering oriented parashat perasha perek perhaps permissive persecution persons pertains petem philosophically pieces place plan playing please point political politics positive possible preach preachers preaching printings prohibit protect psychology pulpit pushed pushing question quickly quoted quoting rabbah rabbis radak react reader realized reasons recording refer reference regular religion remain remained remembered restricting restrictions restrictive result resumed revits ribi rizchak run scathing second sections seemingly sending sends sermon shalom sheasa shema since six slyness small son soon sounds speak speakers speaking spectators spoke stage stand starts states stayed steeped stolen stomach stories story strengthen strengthening student students subtract suffer talks tamim tamir tarragona taught teach tell telling tells theological theology third thought thoughts three throughout throw throwing ties tigeu timotun toch tochilu todays tradition translates trap traveled trees tricking trip try tzachar tzacharama tzchak united valuable value velo verse vichida victim view virus watches ways welcome whatever wherever whole whose wisdom within woman women work world writing yad years yosef youll yourself yourselves zaborei zabulani zamora",
+ "words": 3295,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

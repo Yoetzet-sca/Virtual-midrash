@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3dG3fxd7BpB1pwr3D5wZRf",
+ "title": "Hobot HaLebabot Episode 37",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Faith Versus Trust",
+   "about": "Rabbi Norman Lamm, levels of faith, transition to Bitahon"
+  },
+  {
+   "at": 104,
+   "title": "Defining Bitahon",
+   "about": "Inner peace, confidence in follow-through, fulfilling unspoken needs"
+  },
+  {
+   "at": 219,
+   "title": "Qualities of a Trustworthy Person",
+   "about": "Compassion, desire to do what is best, strength to overcome obstacles"
+  },
+  {
+   "at": 332,
+   "title": "Understanding Needs and Generosity",
+   "about": "Knowing what benefits the person, kindness to others, essential relationship traits"
+  },
+  {
+   "at": 427,
+   "title": "Applying Bitahon to Bore Olam",
+   "about": "Remaining calm in difficulties, trust that Hashem knows best, doing hishtadlut"
+  }
+ ],
+ "unsupported": [
+  "presented",
+  "distinguishing",
+  "required",
+  "strength",
+  "deep",
+  "placing",
+  "versus",
+  "generosity",
+  "applying"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the definition of trust (Bitahon) as presented in Hobot HaLebabot, distinguishing trust from intellectual and emotional faith. He outlines the essential qualities required for a trusting relationship, including empathy, strength, and deep understanding of a person's needs. Finally, he discusses how placing complete trust in Bore Olam provides inner peace during challenging circumstances.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Bitahon vs. Emunah",
+  "Rabbi Norman Lamm on levels of faith",
+  "Definition of trust",
+  "Ingredients of a trusting relationship",
+  "Trust in Bore Olam",
+  "Inner peace during hardship",
+  "Hishtadlut"
+ ],
+ "questions": [
+  "What is the difference between having faith and having trust?",
+  "How does Hobot HaLebabot define Bitahon?",
+  "What qualities make someone worthy of being trusted?",
+  "How can trust in Bore Olam help a person maintain inner peace during difficulties?",
+  "What role does hishtadlut play alongside having Bitahon?"
+ ],
+ "quality": "good",
+ "terms": "trust person trusting olam relationship best fact need bore borei day dont faith necessarily should theres theyre whatever believe bode come confidence even knows may next therefore today writes ask chavot compassion ease empathy essentially exists giving hes hesitation ingredients love talked thank according against allow allows always answer begin believing beneficial building chapter course cower didnt difficult end enough fashion feel follow fulfill generous god good halevavot happening level matter putting question side strong thats ulam understand verbalize whether ability abitachon able act addition ago another appropriate article asking basic becoming began believes benefit better bitachon calm cerebral certain challenge character chovot circumstances classes comes comfortable commemorated commemorating complete confident context continuing conversation cool country defend define definition deserve deserving detail different discusses done emergencies emotional enti enumerated enumerates everyone extenuating famous fifth foundation franco free fulfilling fulfills full fundamental gauge gave generally given great guarantees halivavot handful hazikaron highlighted hishtadlut hold homeland honor hope important inner intellectual interests involved joey key kindness knowledge lamb large lastly layer levels life lives meaning meaningful medinat mind minyan mitzvot months needed needs norman number obstacle obstacles obviously others outlines peace people personal piece point probably protect providing punishment qualities quickly rabbi raquel reason remember remembering resistance reward school served shaar simple situation situations someone sometimes speaking spoken sponsored strive talking thirdly thought told trait traits truth understanding understands wanting wants weak weakness weeks whose willed willing wishes world worship worthy yad yesterday yisrael yom yourself",
+ "words": 1489,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

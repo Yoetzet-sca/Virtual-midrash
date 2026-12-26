@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:du5j9d2a8",
+ "title": "Sar'at on Chol HaMoed",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 47,
+   "title": "Looking at Negaim on the Holiday",
+   "about": "Mishna, Kohen, Rabbi Meir, Hakhamim, lehakel, lehahmir"
+  },
+  {
+   "at": 189,
+   "title": "Musgar and Muklat",
+   "about": "simanim, safek, seven days, leaving the camp"
+  },
+  {
+   "at": 387,
+   "title": "Rava on the Second Week of Safek",
+   "about": "Rava, Kohen, holiday, tahor, tameh"
+  },
+  {
+   "at": 481,
+   "title": "Vesamahta Behagekha and Community",
+   "about": "holiday joy, savta de'alma, wife, tahara process"
+  },
+  {
+   "at": 856,
+   "title": "Confirmed Mitzora and Relations",
+   "about": "muklat, relations with wife, ohel, Har Sinai, Rabbi Yehuda"
+  }
+ ],
+ "unsupported": [
+  "relates",
+  "command",
+  "passages"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses whether a Kohen may look at sara'at on the holiday according to Rabbi Meir and the Hakhamim. He explains the statuses of musgar and muklat, and how declaring someone tameh or tahor relates to the command of vesamahta behagekha. He also examines Gemara passages about whether a confirmed mitzora may be with his wife.",
+ "subjects": [
+  "Sara'at on the holiday",
+  "Kohen looking at negaim",
+  "Rabbi Meir and the Hakhamim",
+  "Musgar and Muklat",
+  "Vesamahta Behagekha",
+  "Savta de'alma",
+  "Tahara process",
+  "Relations with his wife",
+  "Rabbi Yehuda on yeme sefirot"
+ ],
+ "questions": [
+  "May a Kohen look at negaim during the holiday?",
+  "What is the difference between a musgar and a muklat?",
+  "How does declaring someone tameh or tahor impact vesamahta behagekha?",
+  "Is a confirmed mitzora allowed to have relations with his wife?"
+ ],
+ "quality": "good",
+ "terms": "hes look guy youre dont wife days kohen opinion rebbe tameh confirmed seven thats allowed come should guys make process people therefore time whos according community first friends looking mitzorah question saraat still tell whats already back called doesnt however meir musgar rabbi tahor theres camp gemara means ohel talking thank able around came cant hair important meaning opposite sarat saying someone sorry strict tahod wall altar barayta becomes comes coming count even happy hatanya healed held holiday kick leave lenient loses making muchlat muklat musgat outside relations safek simanim skin telling tumah wanted whatever aholo allow always amaraz argument asks become bring chalutot clothing cohen concept counting dealma dibreda different discuss end every everyone explain explaining gmanah god good grow guaranteed ill ishto keep later letaharo level locked longer lose matah mentioned middle minute mitzvah mughlat mukhla mukhlat negaim obviously opinions pasuk patch peace person problem rabi rava raviy rebio refers rest return rip sabta salah sarahs second sent sit sometimes speak spoke start stuff suffix tahara tajor tamay tame teaches tent three timing tzaraat week white word wouldnt yemme yosef yosei abi adifale adifle afek against agrees ahmad alibadirebi alma ama amado amalopligi amatza another answer anymore anyone apparently arad araf arahat argue arguing armishton assued based bchagecha beat bechagecha begin behezgev bekehachah believe believed bemukhlap benichuta besafeq big bimeil bimeir bisafik bmeir bmuklat bmusgar brings bud buddy build byosea cares case center certain cetera chacham chachamim chamelech check cholam city claremont commenting company completely continue course court courtyard debate debrera declare declared dependent determine determined developed dibre didnt difference differences dip downside eczema elah else enough entailed etc etenaim exact exactly fair finished fix fixing free fruits full gain gains game garden give gman goes growing guest guhaeng gvera hachmir haken halakha halutot har hara hard hashanah hashem hatania heals hell helped hey hold holom honeymoon hows hudah imagine indibreda interesting inyas ishom issue jesus job khulam kohenegut korban kulah lahachmir lahakel lashon last learn learning less lhakil lhakmir liberty ligaim ligi line long lower machlok madhah main manabi marzavar meant meem metzorah milter mipun mishnah mishnas missing mission mitzahrat mitzvotah mizkak moez mos muchlatsed mughla muhlat muqalat musad musgad mutar near negating neither nereum never nothing notice odd oed oen omed ones original otherwise outsized part perfect pick place please point potentially proof protect quiet quran rabbis rat rather rathmus raviyosev readily ready reason reasons rebel recorded regular remara remember revy rosh ruin ruinetan rush safe safet safik saraaq savta seemingly sefirot sending sense separate set shabbat shalom shaming shara shatik shavad shes short shouldnt siftah sigma signs sinai someones specifically stahod starts statements status stays steal sucks sud suffolk suit support supports sure suya system taharab taharo tahirah tahol talia talui tameoket tanya taraat tells temporary tenaeh thanks though thought timer times told tomorrow torah touch true trying types tzaraq ualaah umar used veen velo velochazele vsamachta wait walls war watch weeks went whichever wise within wives words worried worth yehudah yemara yet yikra yonim yosebe yoseh youll zamaqta zavar zion בחגיך ושמחת",
+ "words": 2997,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

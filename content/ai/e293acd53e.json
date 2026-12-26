@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2TjeQ78lhYCHIsU5xwxc2C",
+ "title": "Rabbi Ike Hanon – Pesahim 59a-59b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Leaving Offerings on the Mizbe'ah Overnight",
+   "about": "Lina, Mizbe'ah, Tamid, burning next day"
+  },
+  {
+   "at": 103,
+   "title": "Explaining the Mehusar Kippurim After Tamid",
+   "about": "Rav Hisda, Rav Pappa, bird chatat, blood on Mizbe'ah"
+  },
+  {
+   "at": 203,
+   "title": "The Asham and Olah of a Mesora",
+   "about": "eighth day, asham, olah, kapara"
+  },
+  {
+   "at": 719,
+   "title": "Bringing Chatat Before Olah",
+   "about": "order of offerings, bird chatat, animal olah, verses"
+  },
+  {
+   "at": 965,
+   "title": "The Unique Law for the Olah of a Mesora",
+   "about": "Rava, vehe'ela, Rashi, bringing out of order"
+  },
+  {
+   "at": 1109,
+   "title": "Preventing Mistakes by Kohanim on the Mizbe'ah",
+   "about": "Rav Pappa, cold section, burning fats, Kohanim being zaris"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "precedes",
+  "unique"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines Gemara Pesahim 59a-59b regarding a mehusar kippurim who brings offerings after the afternoon Tamid. He discusses the explanations of Rav Hisda and Rav Pappa concerning the chatat, asham, and olah of a mesora. The class also addresses the rule that a chatat precedes an olah and whether Kohanim can be trusted not to burn meat left on the Mizbe'ah overnight.",
+ "subjects": [
+  "Mehusar kippurim on day eight",
+  "Tamid ben ha'arbayim",
+  "Rav Hisda and Rav Pappa",
+  "Offerings of a mesora: chatat, asham, olah",
+  "Prohibition of Lina",
+  "Bringing a chatat before an olah",
+  "Cold section of the Mizbe'ah",
+  "Kohanim acting with alacrity"
+ ],
+ "questions": [
+  "Can an offering be placed on the Mizbe'ah after the afternoon Tamid without burning it?",
+  "How can a mesora bring his offerings if the deadline of the Tamid already passed?",
+  "Why must a chatat be offered before an olah?",
+  "How is the olah of a mesora treated differently from other olot?",
+  "Will a kohen accidentally burn meat on the Mizbe'ah that was supposed to wait until morning?"
+ ],
+ "quality": "good",
+ "terms": "thats day ola theres answer bird hashem bring brought didnt put saying case mizbeach chatat hes blood dont meaning youre animal doesnt even first already back ben deadline burn korban olah question second allowed amar burning come eat eight hatat hold leave answers fire flesh overnight questions burned cant comes guy kapara korbanot left mitzorah order rabbi rapa rav shal tamid according chata cold forgot future goes huge last leaving mitzvah mizbach next offer offering ones papa pesach section talking thought yaaleh allows anyway arvayim asham ashi avina bothered bunch consumed days dimensions end harbaim holds kippurim line means missing need night none offered page pasuk pure seven since tense thank though three tomorrow torah touch use wait waiting work yet actual allah always answered apply ashamo assuming atonement azav bet bible birds bottom break call cause chastah chathat chucking clean cut deeper eighth either every fats feels gave gets gmarah good hamikdash happen hasnt hatataof hell help impure inform interesting issue keep knew kohan kohanim later lina lines look looking make meat mehusar mikveh minute mistake mizbah mizbech needs papas part potentially present previous problem process prohibition provides psukim putting queue reading rishonah shalom sneak sprinkled stuff supposed sure teach theyre third time top treat violation wanted went without word wrote yishmael youll zav accident achieve achieved achieving achilles affected afternoon agendas agree aha akhred akvato alacrity amarav amaravina amr amre anasham answering anybody anytime applies aravah arbayim areas around ashab ashama asher ask asked asking atatiru ati attacks avoid banan barabbah baraka barrage bauer bayim bayit bechatata become becomes becoming behemoth believe benar beyt big biparcha bloodied bnocher bringing brings building built calememar came careful cattle chasdas chasta chat chataot chatar chatataof chattah chattahed chidush chuck coming company concept considered couple court cuts damah deafilu defend definition den desavredi didasha different difficult digging discuss discussing eating ela emphasize eretz eripe eshe everybody exactly except expensive explaining explains falls fancy fast father feel figure fine fingers finish following forced forward founding fully funny gemara getting ghambara give gmana gmaraj great guilt guys gvada gverna hacha hadvayim hafas hainu halacha halakha happened harekvar hasda hasham hashan hashanah hashtah hatay hattar haula hava heel heelah heelat hola hole honor hurt idea illa implies inferior instructions introduced ipuch ishmael kach kadeshim kamishpat kaparaa kaparav karav koanim kodemet kohen korvanot koynim kriv ktiv kua kurban lacking laktureh lead leh limbs listen lolak long mai makes making malak malinah matamulomar matter meakev mechuzar melika menachim mention met midirah milika mind ming miniature misbeck mishkan mitzorahs mizveh morning mudavileh must nail neck neemar nidot niim nisbech nothing nowadays obilt ofa olat olato olot omehu opinion others outside padasha pah partake pashut pasukah people peshat phimaa phrase pictures piecemeal place pour practice prepare prepared prevented principle procedure public quatabon quodim quraniyam rab rakhastau rashi rashom rasna ready reddy referring regular remember remembered revealing rishon rishona rule sakh sakinan savre saw seems sefer sense set shabbat shaker shaman shane sheen shekarev shem shevaniki shil shilamim shlamim sin siri sit sitting size slaughter sneaking somebody special spilled spot sprinkle start started stated stay still stranger stressed stripped struggling stuck surat survived switches taat takalah takes tameh tamichah tamicho tamisha tamit teaches teaching tell terms theyll thinking till timeline times today trust trying ullah unless uses vaikasha vav vava vchitema veatu vhaikaasham vheela violate vizbeach walking wall weeks weird weve whatever whats whereas worked works worry yasham year yinah yochanan yomehu zaris zariz zavah zavar zavot zebana zinhen zirizim אשר לחתת קריב ראשונה",
+ "words": 3609,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

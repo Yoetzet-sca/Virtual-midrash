@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:08OjK1f7NVqzGMXELoqZ0N",
+ "title": "Daily Mishna #61: Peah 2:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Leaving Peah for Each Field",
+   "about": "pasuk sadekha leaving Peah individually"
+  },
+  {
+   "at": 96,
+   "title": "Streams, Canals, Roads, and Paths",
+   "about": "hanahal shelulit private and public roads and paths"
+  },
+  {
+   "at": 188,
+   "title": "Bur, Nir, and Strips of Other Crops",
+   "about": "bur nir and a strip of strawberries in wheat"
+  },
+  {
+   "at": 286,
+   "title": "Unripe Produce Fed to Animals",
+   "about": "machloket Rabbi Meir Hakhamim unripe crop plowing"
+  }
+ ],
+ "unsupported": [
+  "perek",
+  "taking"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Peah Perek 2 Mishna 1, which discusses what separates a field into two separate sections for leaving Peah. It reviews divisions such as a stream, an irrigation canal, private and public roads, permanent paths, strips called bur or nir, and a strip of another crop like strawberries. The class also explains the machloket between Rabbi Meir and the Hakhamim about taking an unripe strip of produce to feed to animals.",
+ "subjects": [
+  "Masekhet Peah Perek 2 Mishna 1",
+  "Leaving Peah for each field individually",
+  "Stream and irrigation canal",
+  "Derekh hayahid and derekh harabim",
+  "Narrow path in summer and rainy seasons",
+  "Bur and nir",
+  "A strip of strawberries in a wheat field",
+  "Machloket between Rabbi Meir and Hakhamim"
+ ],
+ "questions": [
+  "Why must Peah be left individually from each separate field?",
+  "What kinds of roads or paths divide a single field into two sections for Peah?",
+  "How do strips of land like bur or nir affect field separation?",
+  "Does a strip of strawberries running through wheat divide the field?",
+  "What is the machloket between Rabbi Meir and the Hakhamim about unripe produce fed to animals?"
+ ],
+ "quality": "good",
+ "terms": "field considered separate thats path season use break road strip fields hachamim leave middle wants doesnt harvest land different even pea produce sections sides soil youre afterwards beginning cut narrow peah plowed private public separating strawberries unripe wheat animals big bigger bimot bur canal cant certain constant count crops either flipping following give harvesting irrigation meir mishnah nutrients paa pasuk person piece separates separation side start stream summer system take ten though unique unless used vdayach whole abur aleph animal another away becomes brief build called coming condition crop dealing discuss divide divisions dont doresh early eid entire extent fed feed feeds finish fresh future geshamim growing hama hanahal happen harabim harvested hayahid individually item katsir katsiyun kavua learn left likewise liksod lined machloket making massechet matter mavsik mentioned miir moments near need nine nir order perekbet permanent pet piah pieces pipes plant plowing portion proper purpose question rabbi rabbim rainy ribi ripe ripened row run running runs sadecha section seem serving shelulit shouldnt similar since small smaller somebody someone started stays still strawberry sure techale tells terms therefore theres time times took tzadecha uncut year years yet youd",
+ "words": 1053,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

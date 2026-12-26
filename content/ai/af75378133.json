@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:dnep76ph4",
+ "title": "Shabbat Malketa: Collective Identity",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 3,
+   "title": "Mashal of the Table",
+   "about": "boards of wood making a table"
+  },
+  {
+   "at": 52,
+   "title": "Mashal of American Citizenship",
+   "about": "America citizen status attacking a citizen"
+  },
+  {
+   "at": 146,
+   "title": "Yehudim and Hashem as King",
+   "about": "nation Yehudim Yud-Ke-Vav-Ke Dalet"
+  },
+  {
+   "at": 239,
+   "title": "The Letter Dalet, Mirror, and Moon",
+   "about": "Dalet mirror moon reflecting light"
+  },
+  {
+   "at": 332,
+   "title": "Reflecting Hashem's Malchut",
+   "about": "reflecting Hashem Malchut pasuk fear"
+  }
+ ],
+ "unsupported": [
+  "shared",
+  "containing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains how a nation creates a shared status, using the example of American citizenship and how an attack on a citizen affects the whole nation. He describes how Yehudim have Hashem as their king, with the name Yehudi containing Hashem's name and the letter Dalet. He compares this to a mirror and the moon, showing that Yehudim reflect the light and Malchut of Hashem in the world.",
+ "subjects": [
+  "Malchut of Hashem",
+  "Meaning of the name Yehudi",
+  "Letter Dalet",
+  "Mashal of the mirror",
+  "Reflection of the sun by the moon",
+  "Mashal of American citizenship"
+ ],
+ "questions": [
+  "What does the name Yehudi signify and what letters make it up?",
+  "What does the letter Dalet represent in the name Yehudi?",
+  "How is a Yehudi compared to a mirror and the moon?",
+  "Why does attacking a single citizen affect an entire country?"
+ ],
+ "quality": "good",
+ "terms": "people american concept country hashem person someone speak world america called different hashems hurt mirror another hand jewish king sees always come malchut nothing thats theres together yehudi attacking beauty certain class every hes item light live means moon name never part reflect shabbat table tries try alone beautiful better broom comes create dalet dalit else example fear floor good greatness group honor letter life manifest morning nation new personality place president rabbi reflecting reflects represents single status thank therefore theyll theyre title welcome whole wood yehudis youre affecting affects americans amongst applies attack batefina begin besides bigger board boards call chayab chfza citizen city concepts considered cool day donated embarrass entire everyone exactly explain explains face fact five gematria gives glory goes great greater greatest guess happen happens however ideas identity images interesting israel jew kept ketar kingdom lack lava letters levi living mal manifesting mashah mashal mazar meaningless mentioned mentioning meraa need non obviously offensive ourselves pasuk peoples personally pinker pretending purpose rafael rav reflection reuven saying sefer serving shalim shemrish shilma shimon show simply slapping somewhat somewhere spoke starting studying sultana sun take taken takes todays top travel trying type tzavet understand usually vavke vavkei vivian weakest weakness whats whereas wonderful word works wouldnt yaw yehudim yehudin yesterday yudke yudkei zichut",
+ "words": 1113,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:d6pt3gyfs",
  "title": "VID-20261105-WA0003",
@@ -8,56 +8,63 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Introduction to Tefilat HaDerekh",
-   "about": "Tefilat HaDerekh, traveling"
+   "title": "Introduction to Tefillat HaDerekh",
+   "about": "Tefillat HaDerekh and travel"
+  },
+  {
+   "at": 48,
+   "title": "Eliezer and Abraham Abinu",
+   "about": "Midrash regarding Eliezer and Abraham Abinu"
   },
   {
    "at": 95,
    "title": "Reciting in Lashon Rabbim",
-   "about": "Shulhan Arukh, lashon rabbim, Tolikhenu le-shalom"
+   "about": "Shulhan Arukh on phrasing in the plural"
   },
   {
    "at": 143,
-   "title": "Reciting the Berakha While Driving",
-   "about": "driving, Birkat HaGomel"
+   "title": "Timing and Comparison to Birkat HaGomel",
+   "about": "Starting travel and Birkat HaGomel"
   }
  ],
  "unsupported": [
-  "recitation",
   "haderekh",
-  "cited",
-  "prayer",
-  "requests",
-  "traveling",
-  "safely",
-  "returning",
+  "prayers",
+  "associated",
+  "travel",
+  "references",
+  "eliezer",
+  "guidance",
   "reciting",
-  "contrasts",
+  "prayer",
+  "touches",
+  "upon",
+  "timing",
+  "comparison",
   "birkat",
   "hagomel"
  ],
  "claims": [
-  "\"Rabbi Bassoul discusses the recitation of Tefilat HaDerekh in lashon rabbim as cited from the Shulhan Arukh.\": Rabbi Bassoul is not mentioned in the transcript."
+  "Rabbi Bassoul discusses Tefillat HaDerekh and prayers associated with travel. (Rabbi Bassoul is not mentioned in the transcript)"
  ],
- "summary": "Rabbi Bassoul discusses the recitation of Tefilat HaDerekh in lashon rabbim as cited from the Shulhan Arukh. He explains the prayer's requests for traveling safely and returning safely. He also addresses reciting the berakha when driving and contrasts it with Birkat HaGomel.",
+ "summary": "Rabbi Bassoul discusses Tefillat HaDerekh and prayers associated with travel. The lesson examines references to Eliezer and Abraham Abinu, along with guidance from the Shulhan Arukh on reciting the prayer in Lashon Rabbim. The discussion also touches upon the timing of the prayer in comparison to Birkat HaGomel.",
  "subjects": [
-  "Tefilat HaDerekh",
+  "Tefillat HaDerekh",
+  "Eliezer",
+  "Abraham Abinu",
   "Shulhan Arukh",
-  "Reciting in lashon rabbim",
-  "Tolikhenu le-shalom",
-  "Traveling safely",
+  "Lashon Rabbim",
   "Birkat HaGomel"
  ],
  "questions": [
-  "Should Tefilat HaDerekh be recited in lashon rabbim according to the Shulhan Arukh?",
-  "What is the meaning of the phrase Tolikhenu le-shalom in the traveler's prayer?",
-  "When should a person recite the berakha when embarking on a journey?",
-  "How does Tefilat HaDerekh differ from Birkat HaGomel regarding the length of travel?"
+  "Why is Tefillat HaDerekh recited using Lashon Rabbim?",
+  "What lesson regarding prayer on a journey is connected to Eliezer and Abraham Abinu?",
+  "How does the timing of Tefillat HaDerekh compare to Birkat HaGomel?"
  ],
  "quality": "poor",
  "terms": "jest nie mowi sie wiec jak kiedy kiedys powiedziec shalom rynku safety jesli mowie mowimy should szalcha tefillah teraz tolichienu tutaj wziac abraham abrahama abrahami abynu adze ale asnie aze back bardzo bedzie belashon berkada berkatach bez bierakha boat brytanii bus chafzeenu chedyz cheli chiedzi chodzi come czy deirech deryek dier dobrac dostac driving drzew elia eliaezza eliaze eliazeze everytime goumel iom jeszcze jezki jezyku kolejna krena ktos lashon lefana leomra lepiej ludzi ludzmi machlowo madrashu marah mechorach mishan mokre moze mozesz mozna nami naprawde nawet nesherom ola opachach opinia opinii osoba owa owiek owieka perajad plane pomoc powinien powinna prawie problem prostu prowadzic prudowodowego przejecha przyjecha rabbim rabim rachim reza roch roznice source start szczescie tagireenu tefilata tej train trawko uda ugo vydata walki warazano wazny wie wiedzielskiej wielkiej wiesz wrobotaj wtedy wyjasnienic wyjecha wyjrzec wylecia wyna zaczyna zaczynac zaczynasz zaskoczy zeby zesiec zna znaczy znamy zobaczcie zobaczmy zodnaczet",
  "words": 314,
  "language": "pl",
- "made": "2026-12-25",
+ "made": "2026-12-26",
  "by": "deepinfra whisper + gemini-3.8-flash"
 }

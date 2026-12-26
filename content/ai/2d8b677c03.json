@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5qekmcel1GLuXmegVgywkf",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 4 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hashem as King of the Entire World",
+   "about": "Rosh Hashanah Amidah paragraph praying for Hashem to be known as creator"
+  },
+  {
+   "at": 96,
+   "title": "Rosh Hashanah and Kippur",
+   "about": "Universal scope of Rosh Hashanah compared to Kippur"
+  },
+  {
+   "at": 163,
+   "title": "The Request of Rosh Hashanah",
+   "about": "Praying for Hashem to be acknowledged by all beings rather than personal requests"
+  },
+  {
+   "at": 223,
+   "title": "Judgment on the Day of Creation",
+   "about": "Hayom Harat Olam and Hashem judging all human beings"
+  },
+  {
+   "at": 276,
+   "title": "Following Abraham Avinu",
+   "about": "Abraham Avinu in Yeshayahu spreading the name of Hashem to the universe"
+  }
+ ],
+ "unsupported": [
+  "instead",
+  "personal",
+  "needs",
+  "relates",
+  "sought",
+  "entire",
+  "following"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the paragraph in the Rosh Hashanah Amidah that contains the essence of the day, praying for Hashem to reign over the whole world and be known by all creations as their creator. He explains that instead of praying for personal needs on the Day of Judgment, the Jewish people pray that all people will acknowledge Hashem as king. He also relates this focus to Abraham Avinu, who sought to spread the name of Hashem to everyone.",
+ "subjects": [
+  "Rosh Hashanah Amidah",
+  "Hashem as King of the world",
+  "Universal prayer for all creation",
+  "Kippur and Rosh Hashanah",
+  "Day of Judgment",
+  "Ya'aleh Veyabo",
+  "Hayom Harat Olam",
+  "Judging all human beings",
+  "Abraham Avinu",
+  "Book of Yeshayahu"
+ ],
+ "questions": [
+  "What is the main prayer request in the Rosh Hashanah Amidah?",
+  "How does the scope of Rosh Hashanah differ from Kippur?",
+  "Why do the Jewish people pray for all people to acknowledge Hashem on the Day of Judgment?",
+  "How did Abraham Avinu show his love for Hashem?"
+ ],
+ "quality": "good",
+ "terms": "god hashem hashanah king rosh known thats paragraph people acknowledge creator every day dont should world asking creation holiday idea jewish man praying recognize saying theres yourself abraham beings books coming created fascinating fifth generic however judged kingship kippur reigning remember request statement talk three times today understand universal vyabu whatever word yaalei yisrael adonai almost amidah appreciate avinu baayolam barakah beauty better boils book breathes call called charge close contains crux dark death declaring definitely desire doesnt domains effects elements elohi elohim else essence everybody everyone extend focus general good happens harat hayum high holidays hopefully hoping human identified identity interesting introduce israel judge judging judgment kappara keep kingdom kol later leave life love loved made main make makes malach may meant miracles morning musaf must myself name notice number ohavi olam open opposite ourselves paragraphs paul perhaps point prayer recognizing repeating reveal seem shouldnt showed shows side simultaneously someone soon special specific spread started starts support sure takes talking tefillah thank theyre time tomorrow tried type ultimately universe whole worry written yesterday yishayah yisraeli youre zira",
+ "words": 736,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

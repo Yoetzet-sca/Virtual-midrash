@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:978nbxq37",
  "title": "Eved Melech K'Melech: The King as a Servant",
@@ -8,66 +8,67 @@
  "chapters": [
   {
    "at": 0,
-   "title": "The Metaphor of the Shulhan",
-   "about": "pieces of wood forming a table and acquiring a new identity"
+   "title": "Introduction to Perek Dalet and Malhut",
+   "about": "Concepts of royalty and servitude to a king"
+  },
+  {
+   "at": 47,
+   "title": "The Mashal of the Shulhan",
+   "about": "Pieces of wood forming a table with a new identity"
   },
   {
    "at": 92,
-   "title": "Eved Melech K'Melech",
-   "about": "the connotation of eved and Moshe Rabbenu"
+   "title": "Eved Melech KeMelech and True Kingship",
+   "about": "A servant of a king and the king serving his people"
   },
   {
-   "at": 139,
-   "title": "The King as a Giver",
-   "about": "Gemara on a king benefiting the people and not waiving his honor"
+   "at": 184,
+   "title": "A King Forgoing His Honor",
+   "about": "Gemara and Navi on kingship and honor"
   },
   {
    "at": 230,
-   "title": "Total Devotion in Serving Hashem",
-   "about": "mashal of damaged wood and giving oneself fully to Hashem"
+   "title": "Moshe Rabbenu and Serving Hashem",
+   "about": "Giving oneself over completely to Hashem"
   }
  ],
  "unsupported": [
   "principle",
-  "considered",
-  "individual",
   "true",
-  "cannot",
-  "dynamic",
-  "relationship",
-  "highlights",
-  "ultimate",
+  "rather",
+  "individual",
+  "illustrates",
+  "component",
+  "derives",
+  "purpose",
+  "unified",
+  "prime",
+  "example",
   "emphasizing",
   "dedication",
-  "divine",
   "elevates",
-  "metaphor",
-  "giver",
-  "devotion"
+  "perek"
  ],
- "claims": [
-  "Rabbi Mizrachi presents the principle that the servant of a king is considered like a king: Rabbi Mizrachi is not mentioned in the transcript."
- ],
- "summary": "Rabbi Mizrachi presents the principle that the servant of a king is considered like a king, using the mashal of a table formed from individual pieces of wood. He explains how a true king gives completely to his people and cannot waive his honor, comparing this dynamic to the relationship between the nation and the king. He highlights Moshe Rabbenu as the ultimate servant of Hashem, emphasizing how total dedication to divine service elevates a person.",
+ "claims": [],
+ "summary": "The class explores the concept of malhut and the principle that an eved melech is like a king, explaining that a true king gives to his nation rather than taking for himself. Using the mashal of a shulhan formed from individual pieces of wood, the lesson illustrates how each component derives its purpose and beauty from the unified whole. It presents Moshe Rabbenu as the prime example of an eved of Hashem, emphasizing that complete dedication to Hashem elevates the servant.",
  "subjects": [
-  "Eved Melech K'Melech",
-  "Moshe Rabbenu as an Eved of Hashem",
-  "Mashal of the Shulhan",
-  "The role of a king in giving to the nation",
-  "A king waiving his honor",
-  "Gemara on the king serving the nation",
-  "Complete devotion in serving Hashem"
+  "Malhut and the nature of kingship",
+  "Eved melech kemelech",
+  "The mashal of the shulhan",
+  "Moshe Rabbenu as an eved of Hashem",
+  "A king being mochel on his honor",
+  "Total dedication in the service of Hashem"
  ],
  "questions": [
-  "Why is the servant of a king considered to be like a king?",
-  "What does the mashal of a table teach about unity and purpose?",
-  "Why is a king not permitted to forgo his honor?",
-  "How does dedicating oneself completely to Hashem elevate a person?"
+  "In what way is the servant of a king considered like the king himself?",
+  "What does the mashal of the shulhan teach about our connection to Hashem?",
+  "Why is a king halakhically unable to forgo his honor?",
+  "How does Moshe Rabbenu exemplify the concept of being an eved of Hashem?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "king table thank wood concept shulchan eved hashem ourselves people rabbi thats give name nation piece pieces back class doesnt dont explains five gives giving glory hes himself kings last made new night part service theres always beauty become come even find form fully gemara hmm hold honor however intellectual ive level low mochel moshe nothing person put rabbeinu return shabbat someone specific take time today truth understanding weve whereas able actual air aliza allow anymore asa ask avadin awesome based begin belong belongs benefiting blemish boys brings bunch busy bye call certain changes coffee comes complete completely concepts concert connotation create dalit day decides democracy discusses donated end entire event every evid evidence existence figured gave generation good hard hope idea imagine interesting isaiah israel itself jerry kemelech kemellig laid learning least longer looks malchut mashal melech mellig mentioned mevatel might minds minute morning national nations navi needed negative nehene never nice nowadays pagan pedagogical personal picture rabbis reason receives refuel removes rooming rotten royalty ruins rule sabbath servant serves services serving session shape similar slave society somewhat speak speaking starting stature sticking stop story studying supposed takes talk tell texting therefore together tomorrow tonight totally towards turns type unfortunately union vedic wedding weddings welcome whats whole willing wonderful word yabasul youre",
  "words": 994,
  "language": "en",
- "made": "2026-12-25",
+ "made": "2026-12-26",
  "by": "deepinfra whisper + gemini-3.8-flash"
 }

@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2uG2yYV6zaT8AdvDBE3eTB",
+ "title": "Rabbi Ike Hanon – Pesahim 59a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "First Opinion on Afternoon Order",
+   "about": "tamid pesah ketoret menorah pasuk"
+  },
+  {
+   "at": 178,
+   "title": "Second Opinion: Korban Pesah Last",
+   "about": "braita internal service menorah"
+  },
+  {
+   "at": 521,
+   "title": "Morning Tamid and Ketoret",
+   "about": "morning tamid baboker ketoret"
+  },
+  {
+   "at": 666,
+   "title": "Mehusar Kipurim on Erev Pesah",
+   "about": "atonement karet hashlama mikveh"
+  },
+  {
+   "at": 869,
+   "title": "Rabbi Yishmael on Year-Round Cases",
+   "about": "shlamim eating korban year round"
+  },
+  {
+   "at": 1103,
+   "title": "Explaining the Clash of Mitzvot",
+   "about": "chatat bird blood lina mizbeach"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "differing",
+  "rest",
+  "cases",
+  "clash",
+  "mitzvot"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon reviews Gemara Pesahim 59a concerning the order of the afternoon tamid, the korban Pesah, the ketoret, and the candles of the menorah. He explains differing opinions on whether the korban Pesah comes before or after the ketoret and menorah, as well as what service can precede the morning tamid. The class also considers a mehusar kipurim who needs to bring a korban after the afternoon tamid on Erev Pesah or during the rest of the year.",
+ "subjects": [
+  "Pesahim 59a",
+  "Tamid and korban Pesah",
+  "Ketoret and menorah candles",
+  "Morning tamid timing",
+  "Mehusar kipurim",
+  "Erev Pesah",
+  "Mitzvah of hashlama",
+  "Rabbi Yishmael son of Rabbi Yohanan ben Beroka",
+  "Chatat bird and sprinkling blood",
+  "Prohibition of lina on the mizbeach",
+  "Rashi",
+  "The Ramban"
+ ],
+ "questions": [
+  "In what order are the afternoon tamid, korban Pesah, ketoret, and menorah brought according to the Gemara?",
+  "Can any service be offered before the morning tamid?",
+  "What does a mehusar kipurim do if the afternoon tamid was already brought on Erev Pesah?",
+  "Why does the mitzvah of korban Pesah push aside the requirement that the tamid be last?",
+  "How does the Gemara explain allowing a mehusar kipurim to bring an offering after the afternoon tamid year-round?"
+ ],
+ "quality": "good",
+ "terms": "pesach korban thats tamid bring ketoret eat last mitzvah afternoon brought candles ben come mizbeach morning first should pasuk day good hes lighting opinion question time youre meaning shlamim theres uses dont guy night thank baboker boker case even nothing rabbi answer bird lina next allowed already animal blood didnt goes harbayim lacking saying since according always comes done except menorah might nerot order overnight positive put rashi taseh timing violating whole word words based burn cant davar erev explain gemara inside kapara karet kohanim kola korbanot learned lit means mehusar mentioned minora offer offered ota sanctuary second service sin son sudden top violation actual amar another anytime atonement beit coming commandment eighth family give hamikdash idea internal ketorah korvan later lights meerevat never number oto outside person principle read referring somebody still take talking throw usually wants yet yishmael yohanam against aharon akevese ani answers argues ask asked avina barev barokah bayim beat bottom break bringing brings bunch burning chatat consumed cord counts different differently dip discussed dooraitah double eaten echelim ela end exactly exclude explained explains external forgot gives gmarah gosh happen hashlama hatat head kippurim kipurim language leave leaving look mikveh missing namely need needed option oth override overrides page prohibition putting qadet questions ready realizes reb remembers round shal sheni shil sorry sounds sprinkled tamiid theyre thought tomorrow understand vaktiv van vinerot violate wait whats year yerushalayim yisrael youll aaron abam able accomplish acher achieved added adios afilu aint aktirena aleha aleph along amal ambam ambiguous amud anvab appears aquarium arabayim arbaim aruch ased aser ash asham ashi ashidas auto avah avhasta back bad baediv baird banana beach bear bechatat become beerba behemah behetivuat believe bible biroqa bishlamah bracket braita burned called carry chad change chop chorban city cleaning cleans closed closing command confusing connected consider corban correctly couldnt couple court cut dama data delayed delaying dependent dipping dissenting dobain doesnt drop dusk earlier early easy eating echad echata edava edeh eirat elea elev else emma enable enough entire eret eretz erot etakeves evening ever everybodys everyday expense extra falls far feels fixing gets gmanah guess guys haadvayim haboker hadbayim hadbayin hal hapah hapesach happens har harbaim hashelamim hashlem hashlim hashlims hata hell help hevi high hizbech implies impure including inner interesting invalidate ishmael islamim isolate isur jean kadet kama ketoda ketodic ketonet ketore kikushyan kipunim kodem kodemet kodmot kolban koran korbanim kraya kurban laerev laketoret lalun lanerot latest ldavar learn learns leaves lecha len leper less lesser letamid light limited limiting line literally love maaleh maayavor mahloket maidan make makes making marba marbo mearav meat mechusar meerev meerva meh meravad merits messing mezbach mickvah minona mishbeach miss mizbach mizbeah mizpach mizveh nation needs neemar nerodi neroth net new none nuntet obviously ola omer onto opinions otoh outer overall pahmar participate peek people perform performed permitted personal persons picture place poor precede precedes premise preparing psukim punishment pure pushes pushing puts rabbinan rai rambam ramban rapa rav reading reason recall remember review rich samim saraat saw scene seem seh sense services session shacha shachar shalban shalmen shari sheen sheep shekodem shelo shener shethovel sheyesh shlama shnei shows shutting simple slaughter sleep solution speaking spoil sprinkling stay stronger sukses supposed sure taama tahmid tahor tameh tamei tames tamib tamim tamind tanaka tanakamah tanakh teaches technically tema terashah theme thereby theyll third though three tirena today told torah translate true trying ubanav uli ulmeh vaharon ven venerot veochel versus vhiktira vitkash vpesah vtania wanted whatever whether whos wont work wraps yak yesterday yidheh yochanan yohanan yuhar zvech",
+ "words": 3777,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

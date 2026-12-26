@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "sp:7la2231IiAJK5hiIQNUSWB",
  "title": "Hobot HaLebabot Episode 44",
@@ -8,81 +8,68 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Introduction to Bitahon in Hobot HaLebabot",
-   "about": "Hobot HaLebabot, livelihood, Bitachon across life"
+   "title": "Bitahon in Hobot HaLebabot",
+   "about": "Hobot HaLebabot, fourth perek, bitahon, Bore Olam"
   },
   {
    "at": 103,
-   "title": "Accepting Judgment in Good and Bad Times",
-   "about": "Iyob, Masekhet Berachot, recognizing Bore Olam"
+   "title": "Recognizing Bore Olam in Good and Bad Times",
+   "about": "Iyob, Masekhet Berachot, accepting judgment, praise"
   },
   {
    "at": 204,
-   "title": "Inner Calm Versus Constant Distress",
-   "about": "anxiety, reliance on Hashem, hishtadlut"
+   "title": "Calm Versus Anxiety",
+   "about": "calm, reliance on Hashem, anxiety, hishtadlut"
   },
   {
    "at": 253,
-   "title": "Bitahon and the Use of Wealth",
-   "about": "sedaka, sharing berakha, saving and squandering"
+   "title": "Handling Wealth and Money",
+   "about": "sharing wealth, giving to others, hoarding, squandering"
   },
   {
    "at": 303,
-   "title": "Strengthening Interpersonal Relationships",
-   "about": "trusting others, deep connections, positivity"
-  },
-  {
-   "at": 350,
-   "title": "Worry and Seeing the Larger Picture",
-   "about": "perspective, patience, rolling with the punches"
+   "title": "Impact on Relationships and Worry",
+   "about": "relationships, trust, worry, seeing the bigger picture"
   },
   {
    "at": 408,
-   "title": "Self-Assessment on the Scale of Bitahon",
-   "about": "scale of one to ten, evaluating trust in Bore Olam"
+   "title": "Scale of Trust in Bore Olam",
+   "about": "thought for the day, scale from one to ten, trust"
   }
  ],
  "unsupported": [
-  "fosters",
-  "inner",
-  "strengthens",
-  "encourages",
-  "sedaka",
-  "circumstances",
-  "gratitude",
-  "prompting",
-  "listeners",
-  "assess",
-  "strengthening",
-  "seeing",
-  "self",
-  "assessment"
+  "perek",
+  "events",
+  "handle",
+  "asks",
+  "place",
+  "themselves",
+  "handling",
+  "impact"
  ],
- "claims": [
-  "Rabbi Tobias goes through several differences outlined in Hobot HaLebabot between people who trust in Hashem and those who do not. (Rabbi Tobias is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Tobias goes through several differences outlined in Hobot HaLebabot between people who trust in Hashem and those who do not. He explains how bitahon fosters inner calm, strengthens relationships, encourages giving sedaka, and helps one accept both good and bad circumstances with gratitude. He concludes by prompting listeners to assess their own level of bitahon on a scale from one to ten.",
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the fourth perek of Hobot HaLebabot on the topic of bitahon. He explains the differences between a person who trusts in Bore Olam and one who does not, including how each views good and bad events, their levels of calm and worry, and how they handle money. In conclusion, he asks where a person would place themselves on a scale of trust in Bore Olam from one to ten.",
  "subjects": [
   "Hobot HaLebabot",
-  "bitahon",
-  "Bore Olam",
-  "Iyob",
+  "Bitahon in Bore Olam",
+  "Iyob on good and bad",
   "Masekhet Berachot",
-  "hishtadlut",
-  "sedaka",
-  "peace of mind and anxiety"
+  "Calm versus anxiety",
+  "Sharing wealth with others",
+  "Trust in human relationships",
+  "Seeing the bigger picture"
  ],
  "questions": [
-  "What are the primary differences between a person who possesses bitahon and one who lacks it?",
-  "How does bitahon enable a person to accept both favorable and challenging circumstances in life?",
-  "According to Hobot HaLebabot, how does trust in Bore Olam influence an individual's approach to wealth and sedaka?",
-  "Why does having bitahon improve a person's relationships with family and peers?",
-  "How does trust in Hashem alleviate anxiety when unexpected difficulties arise?"
+  "How does a person with bitahon view both good and bad times?",
+  "What causes a person lacking bitahon to feel constant anxiety?",
+  "How does trust in Bore Olam affect how a person handles extra money?",
+  "Why does having bitahon lead to stronger relationships with other people?",
+  "How does recognizing a larger picture reduce worry when things go wrong?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "olam hashem good bad life bode borei trust able bitachon hes relationships times whatever btachon day opposed person theres bhashem bore calm comes continue differences doesnt happening need others people sense anxiety baruch boteach certain dont end gave hakadosh itll look put several wealth around based beracha bithachon conversation create dealing discussing fact find first gives god goes help hope inability knows larger less livelihood making matter moment money number picture recognizing scale seen should situation speak stress stronger successful support talked therefore vehicle worried worry writes yourself 14th 4th ability absolutely accepts accumulate achieve advantage ahead already angry another arenas ask automatically away bed berachot better bigger bitha blessed botach brings btehon cant carefree challenges change chapter chavot chisanon chovot class conditions congratulates connect consider constant continues conversations course dahlen dathman deep deeper destination difference differentiate differently difficulty discuss discusses distress elevavot enemies even every everyone fall families fantastic forth frame franco gemara gets getting give great halevavot halfway happens hashems highlight himself hishdadut hon honor human idea iov itself iyad joey judge judgment kids lack lacks lakach last lastly left level lies lives maseche may meeting minyan months morning move myself name natan naturally navigate next nonetheless obstacles opportunity outlines pages part path pedeck pitfalls pointed positive praise punches pursuant raquel recognize recognizes relationship rely roll save saves sefer share sharing shouldnt shun siddhaqah sometimes spectrum spend spills sponsored spouses squander squanders started step success supporting supposed take takes thank therein thought time today touched towards trickles trusting trusts understand understands unease unfold unfolding use versus vtachon wait walks ways weve whether yesterday yesterdays",
  "words": 1212,
  "language": "en",
- "made": "2026-12-25",
+ "made": "2026-12-26",
  "by": "deepinfra whisper + gemini-3.8-flash"
 }

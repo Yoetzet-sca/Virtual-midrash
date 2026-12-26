@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:rdm5r5rg6",
+ "title": "Moed Katan 6B: Trapping Animals & Fixing Walls",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Trapping Animals and Fixing Walls in the Mishna",
+   "about": "Mishna Moed Katan 6b, Shemitah, orchards, grain fields"
+  },
+  {
+   "at": 94,
+   "title": "Identifying the Ishut and Stories of Mice",
+   "about": "achbarim, ishut, mice story"
+  },
+  {
+   "at": 247,
+   "title": "Proof from Tehillim Regarding the Ishut",
+   "about": "David HaMelech, Tehillim, blind animals"
+  },
+  {
+   "at": 348,
+   "title": "Destroying Ant Colonies",
+   "about": "Rashbag, ant dirt, river, parsa distance"
+  },
+  {
+   "at": 633,
+   "title": "Trapping in the Normal Way Versus a Shinui",
+   "about": "digging holes, hanging traps, metal spit, vibrations"
+  },
+  {
+   "at": 825,
+   "title": "Grain Fields Situated Next to Orchards",
+   "about": "Rabbi Shimon ben Elazar, orchard damage, normal trapping"
+  }
+ ],
+ "unsupported": [
+  "identifying",
+  "foreign",
+  "protected",
+  "manner",
+  "proof"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi reviews the Mishna on Moed Katan 6b about trapping mice and the ishut in fields and orchards. He looks into Gemara discussions on identifying the blind ishut, destroying ant colonies with foreign dirt, and trapping with a shinui. He also explains why a grain field set next to an orchard may be protected in the normal manner.",
+ "subjects": [
+  "Moed Katan 6b",
+  "Ishut and achbarim",
+  "Trapping in an orchard versus a grain field",
+  "Shemitah and fixing walls",
+  "Destroying ant colonies",
+  "Rabbi Shimon ben Gamliel on ant dirt",
+  "David HaMelech and Tehillim on the eshet",
+  "Methods of trapping with a shinui",
+  "Rabbi Shimon ben Elazar on fields near an orchard"
+ ],
+ "questions": [
+  "What kind of creature is the ishut mentioned in the Mishna?",
+  "How does the Gemara suggest getting rid of an ant colony?",
+  "What is the normal way to trap animals compared to doing so with a shinui?",
+  "When does Rabbi Shimon ben Elazar allow trapping in the normal way in a grain field?"
+ ],
+ "quality": "good",
+ "terms": "thank theres dont normal trap thats youre hole take put come allowed even rabbi theyre field holes seems animal animals bridge dirt ishut kill rashi recognize whatever came cant different ground hes river saying wall work another ants dig efficient end greenfield guy look orchard rid should able across always ant bring colony coming destroy destroying elan food grain kdarko lake means message mice next non opinions parsa saw side similar sounds start temes told top trapped walk wont yehuda youve allow apparently back beshinui book business certain chachamim chazag check considered die digs distance eshet exactly exterminate eyes falls far feed feel fix god good green guess hailan hammer hang hear house interesting issue kama less liquid make metal mishnah name nothing obviously old ones pashuk pass people point poison rav reason rope second sede shemitah shiloh snail somewhere spit squash store tanya tell therefore though tractor trees vead video whats whos yahaloch year yet ymara הדמה ומרדה מיטחתה according achbanim afar akhbarim amar amin annes assume attacks away azar bait bametsuda barashalam bazooka begin behuda benel benelazar besides bible big bing bivdah biwuda blind board bordering brought btreabre build call called cameo cannot care chachameen chofet cholam cholamued chute city civil colonies comes comfortable comma command connecting connects consideration crazy create cross current cursing damage darkov david day definitely dekae depth derech didnt difficult digging disappear disintegrate disrespectful doesnt done dying earthquake eat eating either enemies esheh except explained exterminating face fact familiar farms fashion fields fighting file film find finish first floor following forth free fun funny game gamla gate gave gear gemara general gets getting gishra gives goes goods google gop greenfields greensfield grocery groundhogs guma guna guys haavayah hakim halakha halevan hamashmed hamelech hands hey hit hitting hmm inside interested itself kemosh killing kishaimru kubaru late learn lebishnon legend leke levain looked lord losing loss maa maabal makeshift may meant melacha melakhot melt mentioned meru method mewi mid middle minister minute minutes mishaida move mucus nahara nefel nobody odd oed onto opinion opposed opt owned owner pasuk pasukim place poisonous poisons posting president printed problem property pud question questions quickly quite rashbag rashes rashid rat ravishimon read realize reb rechorzeem recorded referring refers regular remember remoodle review rod rofair russia season seem set shabelul shaviyat shell shepherd shinui shinwi shireh shlo shoots sick sides since single situated smell smiling sofia sometimes sorry speak specifically spend stab starting stories sued summer supports sure surface takes talking tape teacher teaches tehaya tehenim tehillim telling tera thatll till times today toilet tole totswote traps tree trumpet truth trying types tyson underneath use used using versus vhu vibrations waiting walked wander wanted war ways weave went wheat wheatfield whereas wins winters wondered wood works writing yamara yep yimar",
+ "words": 2471,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

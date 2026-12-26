@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2lmxL7Ln5OWMhILgEXAPKb",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 3 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Standard Holiday Prayers on Rosh Hashanah",
+   "about": "Mahzor, Arbit, Shaharit, Minha, comparison to Yom Kippur"
+  },
+  {
+   "at": 60,
+   "title": "The Middle Berakha of the Amida",
+   "about": "middle Berakha, HaMelech HaKadosh, connecting Rosh Hashanah and Yom Kippur"
+  },
+  {
+   "at": 129,
+   "title": "Standard Paragraphs and Yom HaZikaron",
+   "about": "chosen people, Hashem's love, remembrance, Yom HaZikaron"
+  },
+  {
+   "at": 236,
+   "title": "Melokh Al Kol HaOlam and Kingship",
+   "about": "reigning over the whole world, kingship of Hashem"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Setton examines the prayers of the Rosh Hashanah Mahzor, contrasting Arbit, Shaharit, and Minha with the prayers on Yom Kippur. He goes through the middle Berakha of the Amida, pointing out the standard holiday paragraphs that mention Yom HaZikaron and Hashem's love. Finally, he looks at the prayer Melokh Al Kol HaOlam and introduces the theme of Hashem's kingship over the whole world.",
+ "subjects": [
+  "Mahzor of Rosh Hashanah",
+  "Arbit, Shaharit, and Minha of Rosh Hashanah",
+  "Differences between Rosh Hashanah and Yom Kippur",
+  "Middle Berakha of the Amida",
+  "HaMelech HaKadosh",
+  "Yom HaZikaron",
+  "Elohenu VeLohe Abotenu Melokh Al Kol HaOlam",
+  "Kingship of Hashem"
+ ],
+ "questions": [
+  "How do the Arbit, Shaharit, and Minha prayers on Rosh Hashanah differ from Yom Kippur?",
+  "What themes are found in the first paragraphs of the middle Berakha on Rosh Hashanah?",
+  "What request is made in the paragraph of Melokh Al Kol HaOlam?",
+  "What idea does Rosh Hashanah introduce through the prayer asking Hashem to reign over the whole world?"
+ ],
+ "quality": "good",
+ "terms": "hashanah rosh hashem paragraph yom day first idea prayers kippur point times beracha bracha gave hakadosh hamelech holiday kol mahzod paragraphs standard thats theres three whole world asking beahava come difference different doesnt eloheinu everybody focus good haolam hazikanon holidays hopefully ill king look loved make middle minha notice order reign remember shabbat shacharit should talking thank veloche word words able actual adding amida amidah apropos arbit arvit back beautiful bechudach beezrat better bmitzvotecha brought chosen close closing connection context continue contrast deal desire desired displays dwelling elitia elkul else end every exactly except exist explaining fairly fifth finally fine finished focuses follow front general getting glory great haaretz halam hanbite hazeh hazikaron heartbeat high honor interesting introduced kadosh kedushinu kingship kul kulo land later leading literally looking love made mahzor mahzur meaning meluch memory mention mentioned mitzrayim mitzvot morning musa nations need new omincha open perhaps prayer probably properly raised reading real remaining remembrance repeated second selichot shachanim shahadit shofar shouldnt specific specifically start starts stuff take tell tevel therefore theyre third time today tomorrow twist understand upon veloheinu viduy whats whos within worship write yesterday yisrael youll youre yushevei zecher zuched",
+ "words": 732,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2evJaeb3ZjQ5M6HhAwZdK5",
+ "title": "Hobot HaLebabot Episode 39",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Trust in Bore Olam and Hishtadlut",
+   "about": "Hobot HaLebabot, bitahon, trust in Bore Olam"
+  },
+  {
+   "at": 50,
+   "title": "The Imperative to Work",
+   "about": "hishtadlut, earning a livelihood, investing in oneself"
+  },
+  {
+   "at": 97,
+   "title": "Reason One: Bore Olam Tests Man",
+   "about": "trials and tribulations, overcoming challenges, growing through tests"
+  },
+  {
+   "at": 209,
+   "title": "Reason Two: Staying Busy",
+   "about": "meeting Bore Olam halfway, risks of having nothing to do"
+  },
+  {
+   "at": 258,
+   "title": "Torah with Derekh Eres",
+   "about": "Pirkei Abot, staying busy and honest, avoiding sin"
+  },
+  {
+   "at": 369,
+   "title": "Balancing Hishtadlut and Bitahon",
+   "about": "marriage of hishtadlut and bitahon, meaningful life"
+  }
+ ],
+ "unsupported": [
+  "quotes",
+  "abot",
+  "eres",
+  "balancing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the Hobot HaLebabot regarding why man has to do his hishtadlut while having bitahon in Bore Olam. He explains two reasons: Bore Olam tests man through challenges so that he can grow into a better human being, and working keeps man busy so he does not do the wrong things. He also quotes a Mishna from Pirkei Abot about Torah with derekh eres.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Bitahon",
+  "Hishtadlut",
+  "Tests and challenges in life",
+  "Earning a livelihood",
+  "Mishna Pirkei Abot",
+  "Torah im derekh eres",
+  "Staying busy to avoid sin"
+ ],
+ "questions": [
+  "Why does man have to do hishtadlut if he trusts in Bore Olam?",
+  "Why does Bore Olam test man through challenges in life?",
+  "Why does having too much free time cause man to do the wrong things?",
+  "How does the Mishna in Pirkei Abot connect Torah and derekh eres?"
+ ],
+ "quality": "good",
+ "terms": "trust work olam borei man life baruch day grow put time better hakadosh hands himself money need youre become busy challenges easy food human needs nothing sky torah wrong chavot end energy fall halevavot hishtadlut imperative involved learning make meaningful ourselves relationship stay testing trees trusting wants beings best come exert give greatest hashem hishtalut hope hopefully learn livelihood lut making meaning meant meet men myself necessary number obstacles overcome peace people provide putting require resources sin situation sure tests thank thats therefore thought today trials tribulations turn whatever writes ability achishtad adam advance ahead alam allows answer answers around asks avot away batel beautiful believe ben bguririt bore bored borel boteach bring btachon btila came cant capable case causes celebrations choices class combination complemented consider continue conversation couch create creates der derech didnt discussing dont downs earn easier efforts else eretz essentially everyone explaining fact family fantastic fashion fell first forcing franco free gives good great grew grows hagadosh halfway hamu happens heerits hishdad honest honor important inevitably ingredients invest ive joey kaddosh keep keeps known knows lamentations last marriage meaningless message minyan mishna mitzvot months multiple naught neglected obviously occasions open opportunity pages part perfect pirkei pithachon position process provided pursuits question raquel reason resolve responsibility saying second set seventh should simply sitting speak spent sponsored spot system table talked test tizkul together truly unconditional understand understands ups version waiting works yad yafet",
+ "words": 1326,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7sJDHyM1bWRCBSoDap3pVc",
+ "title": "Hobot HaLebabot Episode 38",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Observing Yom Ha'asmo'ut and Medinat Yisrael",
+   "about": "Yom Ha'asmo'ut, miracle of Medinat Yisrael, Eretz Yisrael"
+  },
+  {
+   "at": 50,
+   "title": "Hobot HaLebabot on the Qualities of Bore Olam",
+   "about": "Hobot HaLebabot, bitahon, trusting relationship, divine traits"
+  },
+  {
+   "at": 99,
+   "title": "The Creator Knowing What We Need",
+   "about": "creator and creation, confidence, divine knowledge of a person"
+  },
+  {
+   "at": 204,
+   "title": "Verbalizing Bitahon and the Mishna in Abot",
+   "about": "speaking trust out loud, Mishna in Abot, doing God's will"
+  },
+  {
+   "at": 250,
+   "title": "The Reciprocal Dynamic of Trust and Benevolence",
+   "about": "two-way trust, divine gifts, recognizing God's control"
+  },
+  {
+   "at": 361,
+   "title": "Recognizing Miracles and Being Boteah b'Hashem",
+   "about": "hishtadlut, miracles in Israel, reinstating trust in Hashem"
+  }
+ ],
+ "unsupported": [
+  "foundation",
+  "understands",
+  "understand",
+  "themselves",
+  "involves",
+  "commitment",
+  "fulfilling",
+  "divine",
+  "reflections",
+  "haasmout",
+  "observing",
+  "abot",
+  "dynamic"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias goes through teachings from Hobot HaLebabot regarding the foundation of trust in Bore Olam. He explains that because Bore Olam created each person, He understands their needs better than they understand themselves, and that genuine trust involves a reciprocal commitment to fulfilling the divine will. The class concludes with reflections on Yom Ha'asmo'ut, pointing to the existence and miracles of Medinat Yisrael as reasons to place faith in Hashem.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Bitahon",
+  "Bore Olam",
+  "Creator and creation",
+  "Mishna in Abot",
+  "Reciprocal relationship with Hashem",
+  "Verbalizing trust in Hashem",
+  "Yom Ha'asmo'ut",
+  "Medinat Yisrael",
+  "Eretz Yisrael",
+  "Hishtadlut"
+ ],
+ "questions": [
+  "Why does Bore Olam know what is best for an individual better than they know themselves?",
+  "How can speaking one's trust out loud help develop genuine bitahon?",
+  "What does the Mishna in Abot teach about the reciprocal nature of doing God's will?",
+  "How does the existence of Medinat Yisrael serve as a modern testimony to trusting in Hashem?"
+ ],
+ "quality": "good",
+ "terms": "trust olam day knows should baruch hakadosh need bode borei whatever bore relationship better therefore trusting course miracle cant case celebrated come comes confidence created creator else give god greatest happen happening ingredients itself jewish may myself people perhaps recognize yom able absolutely allow allowing anyone atzmaut believe best bestow conclusion continues couple creating even every fact fashion gifts happens hope important knowing last life loud meaning nothing number person point proper put reciprocal remember sameach show thats today turn wants without writes years yesterday yisrael actual ahead alevavot allows another aseh asks back benevolence bhashem bitachon bkavot bodeo boteach bring build catalyst celebrates celebratory characteristics chavot chesed chobot cognizant considering continue conversation creates delineate deserving didnt discussing dont end ensure enumerated eretz everyone existence expect faith fell find first foremost genuine gift given gives guess haas handful hear hish including individual instead israel iyar kadesh kiritonoh lama lastly levavots logical look ltoncha ltonokir make mass maw medinat miracles mishnah mode moment months move needed olams others ourselves particularly passes place position possible putting qualities quote real reason recognized regard reinstate scenarios second seen seven spot state street take tatlut terms testimony thanking thought time times together tonecha traits universe unquote upon vav verbalize watching whether witnessing wonderful yar yiaseh",
+ "words": 1166,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

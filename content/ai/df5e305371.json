@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2333314340",
+ "title": "Standing Up For the Hatan & Kalah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Observing the Community Custom at the Huppah",
+   "about": "standing for hatan and kalah, community norms, al tifrosh min hasibur"
+  },
+  {
+   "at": 104,
+   "title": "Maharikash and Standing for Sheva Berakhot",
+   "about": "Maharikash, Sheva Berakhot, Birkat Kohanim, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 284,
+   "title": "Knesset HaGedola and Hatan Domeh LeMelekh",
+   "about": "Knesset HaGedola, Pirke DeRabbi Eliezer, groom like a king, Rabbi Yisrael Belsky"
+  },
+  {
+   "at": 469,
+   "title": "Standing for People Performing a Misva",
+   "about": "Mordekhai, Maharam of Rothenburg, Masekhet Bikkurim, Kiddushin"
+  },
+  {
+   "at": 637,
+   "title": "Historical Customs and American Gedolim",
+   "about": "Ashkenazic customs, Rabbi Moshe Feinstein, seated huppot"
+  },
+  {
+   "at": 745,
+   "title": "Rabbi Aharon Lichtenstein's Practice at Huppot",
+   "about": "Rabbi Avishai David, Rabbi Aharon Lichtenstein, Rabbi Yehuda Amital, al tifrosh min hasibur"
+  }
+ ],
+ "unsupported": [
+  "evolving",
+  "custom",
+  "principle",
+  "customs",
+  "gedolim"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the evolving custom of wedding guests standing up when the hatan and kalah walk down to the huppah. He explores various halakhic sources and rationales, such as the concept that a groom is like a king and the practice of standing for those performing a misva. He also considers the principle of not separating from the community when deciding whether to stand.",
+ "subjects": [
+  "Standing for hatan and kalah",
+  "Hakham Ovadia Yosef",
+  "Maharikash (Rabbi Yaakov Castro)",
+  "Knesset HaGedola",
+  "Hatan domeh lemelekh",
+  "Standing for Birkat Kohanim",
+  "Masekhet Bikkurim and honoring misva performers",
+  "Rabbi Aharon Lichtenstein",
+  "Al tifrosh min hasibur"
+ ],
+ "questions": [
+  "What halakhic sources discuss standing up during a wedding ceremony and Sheva Berakhot?",
+  "Does the concept of a groom being like a king justify guests standing up for him?",
+  "Why do some halakhic authorities compare standing for the hatan to honoring people bringing Bikkurim?",
+  "How did Rabbi Aharon Lichtenstein handle standing for the hatan and kalah?",
+  "Should a person stand up at a huppah to avoid separating from the congregation?"
+ ],
+ "quality": "good",
+ "terms": "standing rabbi hatan stand mitzvah people berachot kala reason kohanim lamelech berkat even regards should theres domei fact thats time always sheva relevant sitting every kol logic sourcing best book come dont honor knesset last majority mentioned night perform practice respect saw separate stood used writes yisrael yosef belsky chatan chuppah context conversation everyone following hopah kidushin king masechet mentions others part question sit throughout ago appropriate avi back beracha community continue course days doesnt gemara hagedola half hes initial israel lichtenstein means might noticed number quotes reasoning rosh several shes story suggests talking tell theyre together weddings whats whole youll youre aaron already among appears asked assumption avishai based becomes bikurim came cant certain clear congregation david decades decide deciding deliberation different difficult earlier either end extension ezer find first forth fulfilling furthermore goes good haam habin hagidola halevi hed knowledge kushta lama later maharam maharikash malka meaning mention min minhaag mirottenberg mishnah mordechi moved need next notice partial per pirkei precedence present rationale realize reference result rishonim sat seating sense shiirei siman since single sounds specifically suggestion tells though turn vast wanted wasnt week words written years yeshiva yourself accepted accepting accompanied accompany according adiyah aezah aharonim akov alif although altogether america amital another anyway appear approaching arei argue around ashkenazic ashkenazim assisting assume attendance attests authorities avishivat ayyun baale bah became began beginning ben benisti berachah berit beyond biliezer bin biracha bishat bishluchah bkat bmevarchin books bride bring bringing businesses called case castro chacham chaim chance change changed chet chokpo chupot cite cited classes clearly coin comfortably concept conclude contemporary counter daflamid deal dealing decided deliberate derbili determine determining didnt difficulties difficulty direction discussing disproof distance doma domi earliest eavesdropped eele egypt elaborate eli embracing engagement entirely erusin event everybody evidence evin exchange excuse exist familiar famous father fathers fault feinstein final foremost found fruits fulfilled fulfillment fully future gidolai gidolei great greater groom haashkenazim haberachot hacham hadomei haelusin hagedolah haham halacha halachic hamaarav hamudalif handed hang happen harambam haredim hashiva hasibur hatanim hatsibur heard hehatan hezir historically hold hopot huppat idea imagine important importantly inappropriate initially interesting invoking ive kalah kalas kamenetzky karo katan katov kehadah kiddushin knesad kulhu laamot larger leading least lefichach levels light liken likvot listening lived locks long longer looked losing machlok made make making man maran maseche matter membet men messenger messiah mevarachim middle milam mind mischar mixture miyoshif moment money morning moshe motion musa musara myself nahagukin nation needing new ninhu nisuin nobody nobodys nothing obadiah objective obligation observed omer opposed order paamidah parallel past pekeder perek performance perhaps pet place places points poresh powerful presents proper provided purish queen quote quoted quoting rabbis radiance ran rationalize rav realization realized reasons rebili recall recorded remember rethinking revolution ring ritva salonika samech sason saying scales seated second seem seemed seems sends set sets seventh shabbat shamaati shehem shohan shomer shulchan significance significant simcha situated small solidly someone source sources stages start started statement still stop stretch student sufficed taking talked tenuous terms therefore theyd three tifrosh tight tikoneh tikun today torah true trying tsharaga turkey turkish tzukan understanding understood vada vadiah vadya varekhet veeres vehakala video vim vsarich walked warmth wedding went werent wheres whether woman women wondering world wouldnt write wrote yaakov yabiyah yamdu yehud yehudah yerushalayim yesterday yod yotem yotet zohar",
+ "words": 2707,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

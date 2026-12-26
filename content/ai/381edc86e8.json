@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3oNYyzyCzeoH3Bnw2Pqwly",
+ "title": "Daily Mishna #62: Peah 2:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Water Canals and Peah",
+   "about": "amat hamayim, Rabbi Yehuda, canal width"
+  },
+  {
+   "at": 94,
+   "title": "Steep Hilly Land",
+   "about": "plowing steep hills, ox, manual tools"
+  },
+  {
+   "at": 141,
+   "title": "Bur vs. Steep Hills and Observer Perception",
+   "about": "unplowed portion, bur, observer assumption"
+  }
+ ],
+ "unsupported": [
+  "rulings",
+  "perception"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Pea, Perek Bet, Mishna Bet, comparing its rulings with the previous Mishna regarding what separates a field for Peah. It presents the view of Rabbi Yehuda on a water canal and explains when a canal separates two sides of a field. The class also discusses steep hills where an ox cannot plow and why an observer views such land as one field.",
+ "subjects": [
+  "Masekhet Pea 2:2",
+  "Water canal (amat hamayim)",
+  "Rabbi Yehuda",
+  "Separating two sides of a field",
+  "Giving Peah",
+  "Plowing steep hills",
+  "Bur (unplowed section)",
+  "Perception of an observer"
+ ],
+ "questions": [
+  "According to Rabbi Yehuda, when does a water canal separate a field into two sides for Peah?",
+  "What is the Halakha regarding a narrow stream or water canal in a field?",
+  "Does a steep hilly section where an ox cannot plow separate a field?",
+  "Why does an observer view an unplowed steep hill as part of one field?"
+ ],
+ "quality": "good",
+ "terms": "field mishnah considered sides thats canal separate unplowed different previous hills land plow rabbi separating yehuda hell person portion reason side somebody stream tools wide automatically bet cant distinction edge either give harvest last manually matter narrow observer owner pea rather section situation soon steep strip time achat amat animal another assume behind big bottle bur case certain chance concept couldnt doesnt dont enough eventually giving gotten halakha hands happening hasnt hes hilly himself inference irrigation keliib leaving lehi lists mafeket make man manual maseket massechet mayim middle mishna nachal need obvious obviously opinion order peah perak permanently plowing record regular scenario seems sees separates sheena shelulit similar smaller someone stands stuff take talks tanah thank therefore theres theyll tset type umar utensils view walk water whats wont wouldnt yechudah",
+ "words": 671,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
