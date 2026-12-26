@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6wZS3g4s2n61K4eXPJr36x",
+ "title": "Rabbi Joseph Dana – Berachot 19a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Niduy and Herem for Undermining Rabbis",
+   "about": "excommunication, disrespecting rabbis, niduy and herem"
+  },
+  {
+   "at": 203,
+   "title": "Todos of Rome and Korban Pesah",
+   "about": "Todos of Rome, roasted sheep, Shimon ben Shetah"
+  },
+  {
+   "at": 307,
+   "title": "Eating Roasted Meat on Pesah Night",
+   "about": "roasted meat, Syrian custom, Rambam, Maran"
+  },
+  {
+   "at": 642,
+   "title": "The Oven of Akhnai and Purity",
+   "about": "clay oven, sand layers, ritual purity dispute"
+  },
+  {
+   "at": 978,
+   "title": "Signs from Heaven and Lo BaShamayim Hi",
+   "about": "uprooted tree, bat kol, Torah not in heaven"
+  },
+  {
+   "at": 1121,
+   "title": "Sanhedrin Decision and Rejection of Dissent",
+   "about": "burning items, Sanhedrin vote, 71 judges"
+  },
+  {
+   "at": 1638,
+   "title": "Twenty-Four Cases Versus Three in the Mishna",
+   "about": "comparing cases, explicit mentions in Mishna and Beraita"
+  }
+ ],
+ "unsupported": [
+  "face",
+  "rome",
+  "twenty",
+  "four",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explores the Gemara on Berachot 19a examining why someone might face niduy or excommunication for undermining the rabbis. He discusses the case of Todos of Rome teaching people to roast a whole animal on Pesah night, as well as the debate over the oven of Akhnai where signs from heaven were rejected because the Torah is not in heaven. He also explains why one rabbi finds 24 cases in the Mishna while another finds only three.",
+ "subjects": [
+  "Niduy and herem for disrespecting rabbis",
+  "Todos of Rome and Korban Pesah",
+  "Eating roasted meat on Pesah night",
+  "Syrian custom on roasted meat",
+  "Oven of Akhnai and purity",
+  "Torah is not in heaven (Lo BaShamayim Hi)",
+  "Sanhedrin voting system of 71 rabbis",
+  "Cases of excommunication in the Mishna"
+ ],
+ "questions": [
+  "Why did Shimon ben Shetah threaten to excommunicate Todos of Rome?",
+  "What is the Syrian custom regarding eating roasted meat on Pesah night?",
+  "Why did the rabbis reject signs from heaven during the debate over the oven of Akhnai?",
+  "How did the Sanhedrin make a final ruling when rabbis disagreed?",
+  "Why does one view find only three cases of excommunication in the Mishna while another finds 24?"
+ ],
+ "quality": "good",
+ "terms": "thats rabbis dont youre rabbi good include mishnah case power cant clay different gemara looks hashem impure pure whole anymore people pottery rest therefore becomes bringing correct custom even excommunicated happened hes roasted sand sanhedrin theres torah wrong always another bring brought cases certain god line outside oven system together told utensil voted wasnt against animal ben didnt ever exactly excommunication first give korban made meat name pesach problem put should show spots theyre three use become bottom break call come comes community decide else everyone excommunicate game glue halakha hamikdash individual item look nowadays question roast roasting shows snake take undermining wait words allowed answer back beit believe big boil burned change day doesnt earlier earthenware end ended famous flowing front gods great handed hear hell layers list make mention midway niduy night number point purified rain remember romi saying side son stop sure talked tell thank todos view vote whats wouldnt ability ago agree ali alright amen amin away baba based bet bigger body breaking came coming couldnt court defeated deserves deviating dirt disagree disrespects either example father find follow forms found full gave gets goes hachamim hadrim halachas halakhic happens holding ill insides items itll jewish kept kodashim layer level locked looked looking loses love making marantz matter means metziah need nithuni odd opinions patch pieces present reject river rotisserie rulings senate shabbat sheep shetach shimon similar sometimes spoke status story straight strong style talk time tradition truth trying uprooted utensils vessel violating voting wanted weapons wind without youve able abouyam accepted according account additional adel ahnay akhnai akhnayi akiva aliyah allow almost already ami amrinan amundalif animals anyone aphilo appointment armed around asur automatically avicha azad background bad banai beautiful beginning bend betha bim black bleazed blezef bmatnitin bnei boiled bowl braithah breakdown breita brings broke built burn burning camera campara cannot capacity cave caved changes changing charity chased chicken circle circled circling classes clock club coil coils compare compares concluded concluding contributing convinced cook corban couple critical cross days deal decided decides deciding decision degradation degrading demanding dependent detail deterioration determined deviate deviates died dies disrespectful disrespecting divert done dots earth eat elaborates elder element elisha enactment enough eventually every everythings examples exciting explicitly extra eyes ezer ezzah farukh feel figure final finding finds fire focused following forever forgot form forward friend gayla goat government grave greatest ground guilty guy guys hachami hachamimah hachamin hachi hadith hakamin hakanah hakhamim halakhah halakhahs halakhaz halakhi halalir hand hang hanuroh happening hard harem harim hataho heaven heavens heres high hilhig himhij hold holds honey hot house huliot ignore important indicate infuse innards inside insisted insisting intention intermarried invalid investigation kaviya keli khaman kid kill kiln kladboufar known krishna kurban lachnai last lastly later laws leader leaders learned least leel left legal legged lesson life lifetime lines listen listened logic long mahluk malachah mamre man meal meet mentioned mentions message metahel middle might miktas minah mind mix mizrash morning mukfea murder named nebi never new niddui nikolas nothing npr obvious ochedem offer opinion order organs original otherwise page pasukah perfection person peses pests pesukim places playing podos powers practice prayer pretty problematic process proof proper prophecy protecting purity putting qatarri quotations rabbanan rambam ready real reason reasons rebiyah recycle recycling reef regular rejected rejection reserves respond restore rivers road rock roman sabbaths saturday sauce sedem seems sent sewer sey shalach shamayim shammayim shel shell shemayim short shouldnt showed shul sides sign simcha since sitting situation slice slot smoke somebody someone sons speech spot stand standing start started stick still stops street subraita sunday syrian tala talatah talking talui tameh tamikdash tanoi tanusha ted telling tells tena test theyll though throwing tight times toba today topic total trap tree try tuleka turning type umm undermine undermines unless using usually vajah valve van veimecha vemishnatenu version vhaika views violate walls wants warrant watch water went werent whatevers wherever whos win wisdom woman works world worthy years yedid yemara yerushalayim yitzmach younger yourself zaqe zehu zero",
+ "words": 4020,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

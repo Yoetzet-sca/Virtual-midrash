@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1I0r96YsErQIXQWeCNKNeO",
+ "title": "Hobot HaLebabot Episode 30",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tension Between Free Will and God's Control",
+   "about": "Hobot HaLebabot, mind and soul, divine control"
+  },
+  {
+   "at": 111,
+   "title": "Why Free Will Belongs in Hilchot Teshubah",
+   "about": "the Rambam, teshubah, accountability, personal blame"
+  },
+  {
+   "at": 223,
+   "title": "Gan Eden and Knowledge of Good and Evil",
+   "about": "Adam and Hava, choosing between tov and ra"
+  },
+  {
+   "at": 345,
+   "title": "Choosing to Be a Saddik or a Rasha",
+   "about": "Moshe, Yarob'am, character traits, personal choice"
+  },
+  {
+   "at": 510,
+   "title": "Free Will as the Pillar of Torah and Misvot",
+   "about": "Perashat Re'eh, commandments, reward and punishment"
+  },
+  {
+   "at": 623,
+   "title": "Reconciling Free Choice with God's Will",
+   "about": "divine decree, Borei Olam willing man to choose"
+  },
+  {
+   "at": 806,
+   "title": "Ramifications and Consequences of Decisions",
+   "about": "actions, long-term consequences, daily reflection"
+  }
+ ],
+ "unsupported": [
+  "contrasting",
+  "approach",
+  "require",
+  "aligns",
+  "belongs",
+  "reconciling"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias examines the tension between free will and God's control of the world, contrasting the approach of the Hobot HaLebabot with the Rambam (Maimonides) in Hilchot Teshubah. He explains how the Rambam proves from the Torah that every person chooses to be a saddik or a rasha, and why misvot and teshubah require free choice. He also presents the Rambam's explanation of how choosing one's path aligns with what Borei Olam willed for the creation.",
+ "subjects": [
+  "the Rambam (Maimonides)",
+  "Hobot HaLebabot",
+  "Hilchot Teshubah",
+  "free will versus God's control",
+  "teshubah",
+  "Adam and Hava in Gan Eden",
+  "Moshe and Yarob'am",
+  "Perashat Re'eh",
+  "reward and punishment"
+ ],
+ "questions": [
+  "Why does the Rambam place the discussion of free will in Hilchot Teshubah?",
+  "Can an individual choose whether to become righteous like Moshe or evil like Yarob'am?",
+  "Why would the misvot and teshubah be meaningless without free will?",
+  "How can free will exist if God controls everything in heaven and earth?"
+ ],
+ "quality": "good",
+ "terms": "man free god wants decisions therefore gods knowledge choices control world conflict dont make pasuk torah ability day ask borei brings continues every fact first forgiveness knows makes olam person saying teshuvah wanted based chavot choice choose clear conversation earth end evil face fashion fundamental harambam isnt keeping means mind mitzvot pesukim question rasha reeh thank time tzaddik volition writes able adam against asking bam bring city clearly concept consequences decree direction discuss eden eze foolish force gets given good gozer halevavot hand happen heaven hes hilchot himself hope idea ilu immediate kilomar laws living making mans path place places point predetermines presented principle proves ramifications righteous run side sides sins soul story teshubah tovara versus virtue wrong 24th abraham accept act addresses adot advocates afternoon ahead ahsari alav aleph alluded already always angry answer antiskul anuchin anybody argument ate aya ayyom bad basuk bat became began beginning believes blame brought carry cause chacham chad changed character chava choosing chose chot chovot class coin come commandments complete considering contradiction controls created creates creation creature creatures cry deal deals decision destroy difference differentiate dilemma din discussing discussion doesnt downwards elaborates enter entire estimation etzada everyone executing exists false fifth find following follows franco gan gane generous give gives granted gratification great haboreh hachaim hachot hadam hadari hael halach halavavot han hanambam haram haya hayake hayyom hen hence herachah honor however humanity ideas itself jewish joey kilai kol lada lament language large leave lefanecha leftenichem line lives liyot long look loss meaning men merit middle mignon mimeno moment months morning moshe multiple natati nations need needed needs nisan nonetheless note noten null opinion others parashat people peric pillar presenting principles programmed programming proof prove punished punishment quoted rabbam rahman rambam raquel rashaah recognize response result reward rewarded ride sachal saddam sadiq saved seek seen separate serve shaar shichapehu shikatuv should shown shura solve someone sorry speak spectacular sponsored states stop supposed take taken talk tanakh task tension teshuva thats themselves theres though thought times tishubah today told tomorrow took tov toverah traits truth tshuva unapologetic unapologetically understand undeveloped unique unlike upon vavot vchen ven violating vlo void vukhtiv water whereby whether whose wise word work works written year yilchot yirmiyahu yirubam youre",
+ "words": 1759,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
