@@ -1,72 +1,61 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:einrruy3i",
  "title": "Tefilah: Rushing Through Prayer and Overcoming Business Distractions",
- "topic": null,
+ "topic": "Halakha",
  "chapters": [
   {
    "at": 0,
-   "title": "The Nisayon of Rushing Prayer",
-   "about": "feeling rushed in Tefila and watching the clock"
+   "title": "The Test of Rushing Through Tefillah",
+   "about": "feeling rushed in prayer and checking the time"
   },
   {
    "at": 91,
-   "title": "Gemara on Missing Minyan and Bitahon",
-   "about": "Gemara about missing minyan and lack of trust in Hashem"
+   "title": "Missing Minyan and Bitahon",
+   "about": "Gemara on missing prayer for a business meeting"
   },
   {
    "at": 190,
    "title": "Distractions During Birkat HaMazon",
-   "about": "phone calls and telemarketers during Birkat HaMazon"
+   "about": "rushing through blessings for phone calls"
   },
   {
    "at": 288,
-   "title": "The Yetser Hara and Urgency in Prayer",
-   "about": "distractions created during Tefila and defining emergencies"
+   "title": "Distractions and Emergencies",
+   "about": "distractions during prayer and handling emergencies"
   },
   {
    "at": 333,
-   "title": "Hashem as the True Source of Parnasa",
-   "about": "refusing business calls during Tefila and trusting Hashem"
+   "title": "Hashem as the Source of Parnasa",
+   "about": "refusing business calls while speaking to Hashem"
   }
  ],
  "unsupported": [
-  "concerns",
-  "cites",
-  "shown",
+  "rather",
   "cutting",
-  "stresses",
-  "resisting",
-  "emphasizing",
-  "ultimate",
-  "provider",
-  "hara",
-  "urgency",
-  "true"
+  "getting",
+  "work"
  ],
- "claims": [
-  "\"Rabbi Mizrachi addresses the difficulty of rushing through Tefila due to concerns about business meetings and time constraints.\" (Rabbi Mizrachi is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Mizrachi addresses the difficulty of rushing through Tefila due to concerns about business meetings and time constraints. He cites a Gemara regarding the lack of bitahon shown by missing minyan for an optional matter and compares this to cutting prayer short. He stresses resisting phone calls and distractions during Tefila and Birkat HaMazon, emphasizing that Hashem is the ultimate provider of parnasa.",
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi discusses the test of feeling rushed during Tefillah and Birkat HaMazon because of business meetings and phone calls. He speaks about the Gemara regarding trust in Hashem for one's parnasa rather than cutting prayer short. He explains that one should focus on standing before Hashem rather than getting pulled away by work distractions.",
  "subjects": [
-  "Tefila",
-  "Nisayon of rushing prayer",
-  "Gemara on missing minyan",
+  "Tefillah",
   "Bitahon",
+  "Parnasa",
   "Birkat HaMazon",
-  "Phone calls during prayer",
-  "Yetser Hara",
-  "Parnasa"
+  "Attending minyan",
+  "Business distractions in prayer",
+  "Rushing through prayer"
  ],
  "questions": [
-  "Why do people feel pressured to rush through Tefila?",
-  "What does the Gemara say about a person who misses minyan for an optional matter?",
-  "How should a person react when the phone rings during Birkat HaMazon?",
-  "Why is trusting Hashem for one's parnasa central to maintaining focus during prayer?"
+  "Why is rushing through Tefillah considered a test of bitahon?",
+  "What does the Gemara say about someone who misses minyan for an optional matter?",
+  "How should one handle phone calls and business matters during prayer?",
+  "Why does a person face distractions right when starting Birkat HaMazon?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "hashem tefillah person always theres praying dont phone second start take thats buyer emergency gemara hes important meeting should shul talking test youre against amazon areas away business call care come constantly course day difficult end entire even every focus guy happens help katamazon make middle might need needs parnasah place speak stop supposed talk tells time times train words yetzirah able account advantage afraid another answer anyone around asking asks ate attends baashem bank baruch believe believes benkata berkat birkat bita bitachon boss brkata businessman calls came cause chazal checking claimed client comes concept conversation cut definition didnt discuss discussed doesnt early easy element else excuse feel felt fighting finish fool front good guys happen happened haveler head hello himself hurry imagine indian information involved israel kaddosh khan kids lack last leave liberal liptowach losing loss marzon mashiach matter mazan message mid minyan missed money morning motions needed night nisayon normally nowhere number obviously optional ourselves overcome parnassah period piercing point potent pray press pressing problem protected pull quicker quickly rabbi reading real reason recognize requires ring ringing rings rush saying scam sends short show showing shu side sign sitting someone somewhere sorry standing steal sultanah sure taana takes tefiwa telemarketer thank therefore thumbs tremendous tries trivial trust trusted trying turn type upset urgently walk wasted watch welcome wheres wonderful world wrong youll zip",
  "words": 875,
  "language": "en",

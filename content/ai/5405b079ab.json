@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7Kp6qgruQ5ujImMBzdZ9Ly",
+ "title": "Rabbi Albert Setton – Parashat Tzav | Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Parashat Sav and the Kohanim",
+   "about": "Sefer Vayikra, Kohanim, Jewish people"
+  },
+  {
+   "at": 46,
+   "title": "The Miluim service and the Kahal",
+   "about": "perek eight of Parashat Sav, Petah Ohel Moed, presence of the Kahal"
+  },
+  {
+   "at": 147,
+   "title": "Kohanim as emissaries of the people",
+   "about": "source of Kohanim sanctity, emissaries in the Mishkan and Bet HaMikdash"
+  },
+  {
+   "at": 196,
+   "title": "Parashat Shemini and Nadav and Abihu",
+   "about": "eighth day, personal korban, esh zara, serving the Kahal"
+  }
+ ],
+ "unsupported": [
+  "even",
+  "though",
+  "perform",
+  "actions",
+  "died",
+  "instead"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses why the Kahal must be present during the seven days of the Miluim service in Parashat Sav even though they do not perform actions. He explains that the Kohanim serve as emissaries of the Jewish people in the Mishkan and Bet HaMikdash, drawing their sanctity from the people. Connecting this theme to Parashat Shemini, he examines why Nadav and Abihu died when bringing an esh zara for personal desire instead of serving the Kahal.",
+ "subjects": [
+  "Parashat Sav",
+  "Miluim service",
+  "Kohanim as emissaries of the people",
+  "Presence of the Kahal",
+  "Mishkan and Bet HaMikdash",
+  "Parashat Shemini",
+  "Nadav and Abihu",
+  "Esh zara"
+ ],
+ "questions": [
+  "Why was the Kahal commanded to be present during the seven days of the Miluim service?",
+  "From where do the Kohanim draw their sanctity in the Mishkan?",
+  "Why did Hashem reject the esh zara brought by Nadav and Abihu in Parashat Shemini?",
+  "For whom does the Mishkan exist according to Moshe?"
+ ],
+ "quality": "good",
+ "terms": "hashem kohanim people moshe harun parashat tells theme abihu answer bring come comes commanded day days emissaries god kahal last look mishkan service seven shemini thats therefore theyre use whats aida appearing banav beit cant coming continues different dont eidah eighth find first guys hamikdash happening helps jewish killing koanim make message pasuk personal pesukim presence question rest sav second sons story sure talking tell time torah understand week whole within adam adav aharon ami appear aquanim asking ayda aydah aydan body bringing byom children clear close closer commander connect connections consistently continuing contradict core cross dalid dealing desire developed die discussed doesnt draw east eight emphasis end entire exist existence function gained gimel hadsinai hamleche happens hard hazel ida idah idea interesting ish kaidosh kavid kavod kiddushah kills kula kurban line maamad makes mentioned messengers midash miluim moshel moshiach muad muayyid must nadab nadav naharon names need obvious opens padashat padc paddock parasha peep penei petah pinnacle pita place prashat present process punished qahav qohanim quahanim quanim quite qutbanot rather reason reminding respected roles sabbath sacrifices saint sake sanctity scene seem seems sending sephir serve serving sev shabbat shalom shatsav sivashim sorry status still strong synthetic take telling tetzaveh themselves told towards tried true try tsev unique unsanctified varshish vayikra vgoy wahil welcome without wont yet zara",
+ "words": 819,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

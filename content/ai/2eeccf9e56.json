@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0ytBM7rgkOXpWeKJv7uOrD",
+ "title": "Rabbi Ike Hanon – Pesahim 56b-57a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rules for Produce to Qualify as Peah",
+   "about": "okhel nishmar gidulo min haares"
+  },
+  {
+   "at": 150,
+   "title": "Produce That Does Not Qualify",
+   "about": "satis kotsa mushrooms and figs"
+  },
+  {
+   "at": 438,
+   "title": "Turnip Leaves in Yeriho",
+   "about": "makhniso lekiyum pickling turnips and leaves"
+  },
+  {
+   "at": 656,
+   "title": "Beraita on Turnips, Cabbage, and Leeks",
+   "about": "Rabbi Yose and Rabbi Shimon opinions"
+  },
+  {
+   "at": 946,
+   "title": "The Son of Bohayan and His Father",
+   "about": "vegetables given as peah and tevel"
+  }
+ ],
+ "unsupported": [
+  "alongside",
+  "yose",
+  "whose",
+  "intervened"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the rules in the Mishna for what produce can be given as peah. He explores why the people of Yeriho gave peah from turnip leaves and how the Gemara explains their view alongside the views of Rabbi Yose and Rabbi Shimon. He also reviews a story about the son of Bohayan whose father intervened when vegetables were given to the poor as peah.",
+ "subjects": [
+  "Qualifications for peah",
+  "Peah on vegetables",
+  "People of Yeriho",
+  "Turnip leaves and pickling",
+  "Rabbi Yose and Rabbi Shimon",
+  "Story of the son of Bohayan",
+  "Tevel and ma'aser",
+  "Mushrooms and figs in peah laws"
+ ],
+ "questions": [
+  "What qualities must produce have to be given as peah?",
+  "Why did the people of Yeriho give peah from turnip leaves?",
+  "Why are mushrooms and figs not eligible for peah?",
+  "What did the father of the son of Bohayan do when his son gave vegetables as peah?"
+ ],
+ "quality": "good",
+ "terms": "thats dont peah turnips vegetables leaves give theyre cabbage long means people poor time first hes meaning mishnah offer saying krug leeks mentions ripen second didnt doesnt double food grow life name opinion pickle rabbi shelf take thank comes considered even exclude maasir pea theres apply cant come drop edible exactly figs gemara ground leaks leftovers look need ownerless put shimon stingy story three usually whats wild youre addition allowed apparently back braita came explains gather giving guys halacha hold jar line mention mushrooms nishmar number ochil opposed plus problem question quickly somebody son sons straight talking tanakhama turnip woad another ashir barishona bdaitah bohayan byproduct called case certain charity check coming counts couple criticize different digest eat else examples exempt eye footnote fruit gave good grab guess hard harvest harvested idea ill itself karkom keep kotsa kruv last lasts machloket made mentioned monikah mustard never next offense omer opinions paah page part peal plant plants possible prat protected qualifications qualify rabbis rav refrigeration roots rules safflower saffron satis siddhaka siddhaqah sometimes tax tell tevel therefore true truffles whatever word worried wouldnt yoseh 1v1 actual add afle against already amar amarav anonymously answer anyway applies arit asked away banai banan beautiful beraitah bert big bishimon blue books borderline bpea bring bulb buy cabbages call calling causing change chaya collect colorful community concoma confusing convince count cut cuts dad decaying demai dibs dicen digestible easily eaten ehavu either end entrance equals ever example explain explained extra fact family far farmer farmers father field finds floor flowering foil fruits fungus garden gathered gathering generosity gidulo given gmarah god goes google grows guna guy haaretz hardal hasho haynu hayyu heard heskid hifqir hmm holds home imagine indication initially irrelevant isnt kasheh kashin kiflot knew kol lachilana lahim lakhilah lalethet lama late learned leave lefet left lehefker lemembra levy lichmahinu list listened lkiyum loading looked lose loss love maasad maased maaser machine make man maser matter meets mina mine misinterpreted money morikahu mushroom named narrowing natan necessarily needed non normally nothing notim nottinin obligated ochel offered offering okel order otherwise owned owner paala pahaa payah pealayarak perish perishable pick picking pickles pile pink pitriyot please point points power preserve privately produce protecting public pull qualification qualifies qum rabbanam race rebbanan rebbe rebishimon rebiyose sathek satyem savoir saw seems sensitively separated sficha shehu shh shmek shonah short show showing shul sifichim significance simple sir sketch sketching sounds speaking specific spoil spoke standing stash steal still struggling sufikim super taken taking tana tanur tanurah tenu tevil thanks theory thousand times tonight took tosafot totally tre trying turn umachnisol umay understand unharvested vadai vegetable vigidulo vinishmar vkotsa vnishmar vtanakamah wasnt whiteboard whoever whole wide without worse wrong yarak yerichol yerichos yerihah yerihua yoseb yosei yudah yum",
+ "words": 2753,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2MhVtcgzarJvo4h1e8Itul",
+ "title": "Daily Mishna #33: Berachot 6:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Wine before the meal",
+   "about": "Bore Peri Hagefen exemption until Birkat Hamazon"
+  },
+  {
+   "at": 96,
+   "title": "Parperet before and during the meal",
+   "about": "appetizers with bread and foods after bread"
+  },
+  {
+   "at": 191,
+   "title": "Bet Shamai and Bet Hillel on ma'aseh kedera",
+   "about": "parperet Mezonot and levels of hashibut"
+  }
+ ],
+ "unsupported": [
+  "rules",
+  "dispute"
+ ],
+ "claims": [],
+ "summary": "This class analyzes Mishna Berachot 6:5, discussing how saying a berakha on wine before a meal covers wine until Birkat Hamazon. It explores the rules of parperet eaten before and during the meal, including whether it exempts items eaten after one stops eating bread. The explanation concludes with the dispute between Bet Shamai and Bet Hillel regarding parperet, Hamosi, and ma'aseh kedera.",
+ "subjects": [
+  "Mishna Berachot 6:5",
+  "Bore Peri Hagefen",
+  "Birkat Hamazon",
+  "Hamosi",
+  "Parperet",
+  "Mezonot",
+  "Ma'aseh kedera",
+  "Bet Shamai and Bet Hillel",
+  "Hashibut"
+ ],
+ "questions": [
+  "Does Bore Peri Hagefen said on wine before a meal exempt wine consumed before Birkat Hamazon?",
+  "What is parperet, and how does a berakha on it affect other foods in a meal?",
+  "Does saying Mezonot on parperet exempt Hamosi on bread?",
+  "Why does Bet Shamai hold that parperet cannot exempt ma'aseh kedera?"
+ ],
+ "quality": "good",
+ "terms": "meal bread parperet mezonot new beracha exempt level mazon wine beth mishnah berachot berakha doesnt even hamotzi importance person point foods hagefen hayayin hold item lower saying shamai therefore anymore apply barakah berachah berkat continue different dont eat eating exempts finish higher hillel kedera may need peri still stop terms voreh youd youre actual agrees allowed apart appetizer applies around arunu assuming baracha barakot berach besides birkat bkata braach cant concept continues cooked dachar days decides decision depne dips dish eaten ebenachah eggs end every everyone exception fall family finishes fish form formal formally fully glass grain hamazon hands happening hashivut hashov hes hidush items itne keep lighter logic maase maaseh masechet meat mind mishnahei mnu needing never next nowadays omrim parenthetically part parted patalt perek portion poted pretty rach refreshes requires sat shabbat shel similar similarly somebody start started tell thats theres theyre though told tov towards true types vav vorepil washed weve whatever wouldnt yom yourself",
+ "words": 716,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

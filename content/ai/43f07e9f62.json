@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2vWRTRo4IcDZovPiATOWO9",
+ "title": "Daily Mishna #37: Berachot 7:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Zimun for Three People Eating Together",
+   "about": "three people eating together Zimun blessings"
+  },
+  {
+   "at": 50,
+   "title": "Donations Given from Food",
+   "about": "Teruma Gedola Maaser Rishon Maaser Sheni Jerusalem"
+  },
+  {
+   "at": 96,
+   "title": "Demai and Counting in Zimun",
+   "about": "Demai Kohen Levi counting in group of three"
+  },
+  {
+   "at": 143,
+   "title": "Maaser Sheni and the Shamash",
+   "about": "redeeming money for Jerusalem servant eating bread"
+  },
+  {
+   "at": 238,
+   "title": "Eating Less Than a Kazayit",
+   "about": "servant eating less than a kazayit non-Jew"
+  }
+ ],
+ "unsupported": [
+  "eaten",
+  "kazayit",
+  "cases"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 7:1, which discusses doing Zimun when three people eat as one group. It reviews whether someone who ate Demai, Maaser Sheni, or food eaten by a servant can count for Zimun. It also addresses eating less than a kazayit and cases where someone cannot do Zimun with the group.",
+ "subjects": [
+  "Mishna Berakhot 7:1",
+  "Zimun with three people",
+  "Teruma Gedola",
+  "Maaser Rishon",
+  "Maaser Sheni in Jerusalem",
+  "Demai",
+  "Shamash eating a kazayit"
+ ],
+ "questions": [
+  "When can three people who eat together make a Zimun?",
+  "Can someone who ate Demai or Maaser Sheni count for Zimun?",
+  "Does a servant who eats less than a kazayit count in a Zimun?"
+ ],
+ "quality": "good",
+ "terms": "give food second eat jerusalem money levee people tenth year bring didnt first group old person redeem thats together wasnt ate called cant case eating given ill laws maasir mishnah nishon obligated shamash theyre three add allowed amazon certain done fact fully gave heres last levarek made mentioned mirror next original part servant shachamu situation somebody spend various whatever word years zilun achal added amount angler ani anybody assume attack avira back balafa balafot banana become ben bless bmayi bread brief brings broadcast call cannot city come commentaries complicated consumed converted counted cut demai depending detail devarek didullah directly discussing donations doraika eats education elevates eloheilu elohek else firma forms giddullah giving grow grown guy hakadosh hand headed hed held hes include individual individuals introduction isha isnt item jew jewish judaism kazai kebel keeshi khazaih kirmat kohen korean less live maasal maased maaset maaslot maasr magidolaq mahase mahasem mahasin mahasir mahasrishon mahassad manager may mike mishiloh moment moon move nishanoth obes obet obvious obviously opposed order outside paragraph piece plane poor practice previously processed prohibitive protein puti quem ravidah reason remainder remains romagidola saying scenario scenarios sean server sheloshah shemida shemir shik shini shinizlatilumato shiri should since situations statuses supposed taken talking tent terms thilomoto third tilumat tirumah tochavim torah truth tziruman unit use vision week whenever whos whose working yedolah zermonim zimu zimun",
+ "words": 907,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
