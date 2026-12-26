@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2290896170",
+ "title": "Telling the Story of Yesiat Misrayim",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Rambam on Sipur Yesiat Misrayim",
+   "about": "Hilchot Hametz U'Matzah, Zachor, Vehigadta"
+  },
+  {
+   "at": 111,
+   "title": "Contrasting Zachor and Vehigadta",
+   "about": "Sefer HaHinukh, Kiryat Shema, Zekhira"
+  },
+  {
+   "at": 228,
+   "title": "The Explanation of Minhat Hinuch",
+   "about": "Minhat Hinuch, asking oneself, Shulhan Arukh"
+  },
+  {
+   "at": 356,
+   "title": "Three Differences from Rabbi Chaim Soloveitchik",
+   "about": "Emek Beracha, questions and answers, mat-hil bignut"
+  },
+  {
+   "at": 569,
+   "title": "Praise and Hallel in Sipur Yesiat Misrayim",
+   "about": "Rabbi Joseph B. Soloveitchik, Hallel, gratitude"
+  }
+ ],
+ "unsupported": [
+  "verses",
+  "without",
+  "shares",
+  "points",
+  "contrasting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the misva of Sipur Yesiat Misrayim on the Seder night and why the Rambam cites two verses for it. He explains the Minhat Hinuch on whether someone without a child recites the Haggadah, and shares points from Rabbi Chaim Soloveitchik and Rabbi Joseph B. Soloveitchik (the Rav) comparing Sipur with Zekhira.",
+ "subjects": [
+  "the Rambam (Maimonides)",
+  "Sefer HaHinukh",
+  "Minhat Hinuch",
+  "Rabbi Chaim Soloveitchik",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Sipur Yesiat Misrayim",
+  "Zekhirat Yesiat Misrayim",
+  "Shulhan Arukh",
+  "Emek Beracha",
+  "Rabban Gamliel",
+  "Masekhet Berakhot"
+ ],
+ "questions": [
+  "Why does the Rambam cite both Zachor and Vehigadta for telling the story of Yesiat Misrayim?",
+  "Does someone without a child still have to ask questions and recite the Haggadah?",
+  "How does Sipur Yesiat Misrayim contrast with Zekhirat Yesiat Misrayim?",
+  "What three differences did Rabbi Chaim Soloveitchik explain regarding telling the story?",
+  "What fourth element did Rabbi Joseph B. Soloveitchik (the Rav) add regarding the Haggadah and Hallel?"
+ ],
+ "quality": "good",
+ "terms": "mitzvah child pasuk night story tell youre rabbi telling zachor harambam mentioning pesach sipur thats even perform mitzvot ask day difference egypt every mention mentioned number questions dont haggadah mishraim pesukim someone speak vigadta yourself asks first leil masah means mentions mitzrayim performed salvechik speaking understand words wouldnt year 15th answer appreciate back called chaim differences explain finish fourth good hachinuch haram maror part question remember remembering responsibility second sefer shema since single teshubah three truly unique whole writes yislam yisriam yisya yom youll zeh zichirat ain aleph answering anyone asheh bam beginning beracha better chacham cites continues course derech describes different difficult emek father following fulfill gadta head kiriachimah kiryat known left mandate mimisraim mishubah mitzvayim name oli order page parallels performing pesuk praise qualitatively rabbis reading reze sheelah sheneemar should shumah sippur specifically suggests tells terms throughout times took torah tsarim used vab vhigadta whats wise written yeshayah yisateh yisrael yisriyam zayin zechirat zekhira zichron 21st abbanan abitayim across action address adduces aha air allah amsaim anahnu analogy analysis another answers apples applies appreciates approaches arbaa arie around aruch asar askir attention baabur based bayomahu behalf behidur benayta beno berachot beraita best biblical bignut book born brisk bum chamisha character children chinuch citing class cliffhangers combines come commentary context cover deals definition description details didnt distinguishes doesnt dov easier eating effectively else embellish end enumerates everyday exile exodus experience explained explaining family fashion fasuh fathers fechirat final focus footnote force forefathers four fracha fulfillment fullest fundamental fundamentally gadda game gamliel gemara generally getting gimal give god grandson gratitude great guess haat haggadash halel halil hamed hanabam hanambam happened haramba havatoh hayavim hayecha helek hilchot hilux himself hinuch history hodaah hour ideal ideally inshallah inspiring instead instructions introduction ironically ishto israel issue kaf kimo kiriat kishalecha knows kol kosot kov lallah last leal least leave lebincha lefikha lehalel lehodot lesaper lesson longer main make marot masech masechet massa mathil meaning mebimcha medieval members meshes message might milashon minchat minhat miracles mishnah misraim mitsvo mixing mode moment moreover morning must necessary necessitates need needs nights nisan nishdana oftentimes oranges otherwise paragraph pasukim pay perek perhaps pesachin pmitsvat pomeranchik praising primary probably purpose rabban reach read realizing reason reasons reciting reconstruct relevance responder result salavechik security seder separate several shabbat sheelau shel shelo shevach shevah shoalo shoalto shohan siman sits somehow son sourcing spanish special spouse standard start starts states stating stood structures suggestion summarize supplement supplemented supplements supply surprisingly taalailah taame taaseh tafin taken talk talking tanur tarikh teach tetzayin therefore theres third time together told toosah transpired tsai tumasah turn tuvi tzipur uminayin underlie understanding understands understood use vada vayome veaya velvul veodni vid vigadah vigata vimeino vracha weve whenever wife wish wrap wrongfully yataide yay yemei yeshia yesyah yisiyah yisiyat yisri yisui yisyan yitzhah yitziam yodalit yosef zakhirat zakhor zichir",
+ "words": 1897,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

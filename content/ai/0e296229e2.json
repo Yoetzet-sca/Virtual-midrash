@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:6080",
+ "title": "Bava Kama 53",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Falling Forward or Backward into a Pit",
+   "about": "Rav and Shemuel, hevel and havatah"
+  },
+  {
+   "at": 337,
+   "title": "Sound of Digging and Rabbi Natan",
+   "about": "digger, grama, pit owner payment"
+  },
+  {
+   "at": 395,
+   "title": "An Ox Pushing Another Animal into a Pit",
+   "about": "splitting damage between ox and pit"
+  },
+  {
+   "at": 810,
+   "title": "Ox of Pesule HaMukdashim",
+   "about": "Abaye and Ravina, tam and muad"
+  },
+  {
+   "at": 995,
+   "title": "An Ox, a Person, and a Pit",
+   "about": "damage payments, kofer, eved, kelim"
+  },
+  {
+   "at": 1095,
+   "title": "Sources for Carcass Care and Bor",
+   "about": "pesukim, met shelo, bor and shor"
+  }
+ ],
+ "unsupported": [
+  "disputes",
+  "divided",
+  "involving",
+  "property"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines disputes between Rav and Shemuel regarding an animal that falls forward or backward into a pit. He discusses scenarios where an ox pushes another animal into a pit, explaining how payment is divided according to Rabbi Natan and the Rabbanan. He also reviews cases involving damage caused by a person, an ox, or a pit to property such as kelim.",
+ "subjects": [
+  "Rav and Shemuel on pit damage",
+  "Hevel and Havatah",
+  "Grama and Rabbi Natan",
+  "Tam and Muad",
+  "Pesule HaMukdashim",
+  "Damage to Kelim from a Bor",
+  "Kofer and Eved payments",
+  "Rabbi Natan on splitting payments"
+ ],
+ "questions": [
+  "Does a pit owner pay if an animal falls on its back into a pit?",
+  "How is payment divided when an ox pushes another animal into a pit?",
+  "Can an injured party collect payment from one damager if the other party cannot pay?",
+  "Is a pit owner responsible for damage caused to kelim?"
+ ],
+ "quality": "good",
+ "terms": "pit owner thats half quarter animal damages fell damage therefore youre bor pay shor person collect patur chayav amar died nezek quarters rav tell backwards caused digging dont pays responsible rock saying three didnt first hes party cant domain full opinion partner paying ravina should back face killed means muad ptur sound talking air challenge doesnt forward hamet landed private regular shore tam veha according another banging carcass crime even fall foul ground kill mishnah pasuk split still tripped wasnt water abaya achorav aks answer anyway around atan ben better board bottom case chatsi deal difference either ema fact fine grama hell kelim kilim last learned lfanaav lose made mamash meaning noise opinions owners palga place psule redeemed regarding shalom shmuel since sorry sure take theyre time true using wouldnt written yet abaye abba adam airspace ask baal banan bebor benefit binatan bonus cause causes chayavin chulin die digger direct dots error falling fifty flip follow goring hai hakadesh hamukdashim happened ish ker knows korban law learn leinyan less limna line lost make makes matter metamotash middle natan never olam people petur possible put question rabbanan rabbi rabbim rather rava reb ruined scenario sheh shelo support talk tanya taught team thank torah understand utensils veibayt version vzeh went whats whos year yeh yichayav 25th abana abayel abiyahs able achorab afilu age agrees ahanyali aleph allowed already altogether always ama amarav amen amor amre amudbet animals answered anymore arachah ashminah asked asks atans author avad baalah bala bamit bang baratah baraycha bat begin belongs bena benepanah betam bin binah bira bitam bmi boar bottle calculating carcasses care chachamim chance chatzin chatzinezek chatzinezik chayab chayaf chazit choose circulating class come concept contradicting contradictory damaged dashim deamar december decide deep delightly depatur didi different diver drop dug dying eatly ehu enimit equally eti etzah eved excuse fatur fault fetuses figure flipped following four friend fun futae gabay gach gimbal gimel give gored guess habor hachi hamid hamuqtashim hanina happening hashor hatzi havatah hay help hevel hezeka hezekah high himself hoil hold holding howd ibn ika ill inhaled instead irresponsible jielo judge kaka kal karka kashalach kavid kelima keribin khatzi king kofer kofor krab kulan kule kuli labor lachorav lamit landing lauch learning learns lebin lefana lehorav lenyan liashloim libida limud love loved luck madilet mafsid mai manah manus matnit medjah mehav mehay meshalim meshallam mesic met metapal might mimarashach mimish minah minute miscarriage miscarried mishalem misholemi mitigate mmm moment moon muar muat mukdashim mukdashin mum mumukmin muqtashim nafal napi natans nathan nava nebelah neither next nezekin nezik nizak nun nunbet opposed outside panav partners pashoot paton payment payments persons peshitta pesule placed play plays point positive problem prove psulamuk psuleh psuleim push pushed pushing raba rabba rabinatan rashi ravs redeem regardless regards remove revin revinah ribinatan rim rivian rotten ruling scared second sense share shekaleim shekali shemuel shemunah shosh shur shut side sopara splitting spoiled stafnum statement stopped supporting survive switched taamah taamir takhfu tanakama tells terbiratan theyll though thought tiiftad today together tom ton total totally touch tough turn twice ubetam ubor umit value vamedjiel vbor veadam veamen vean veashar velo vemuad vshor wait walked werent whatever without world yamar yata yehilo yesterday yolo zeh zero zesh",
+ "words": 3385,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

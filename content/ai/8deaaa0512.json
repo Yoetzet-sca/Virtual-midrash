@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2291639102",
+ "title": "Why Don't We Make a Berakhah on Sipur Yesiat Misrayim?",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why Is There No Berakhah on Sipur Yesiat Misrayim?",
+   "about": "Pesah Seder, Haggadah, question on berakhot for misvot"
+  },
+  {
+   "at": 98,
+   "title": "Kiddush and Differences Between Sipur and Zekhira",
+   "about": "Rabbi David Abu Dharam, Kiddush, she'elah u-teshubah, Tosafot, lulav"
+  },
+  {
+   "at": 207,
+   "title": "The Rashba's Approach and Talmud Torah",
+   "about": "Rashba, no kitzbah, Talmud Torah, Gemara Menahot, Shulhan Arukh"
+  },
+  {
+   "at": 332,
+   "title": "Proposals from the Meiri and Shibole HaLeket",
+   "about": "Meiri, Arbit, Emet Ve-emunah, women's obligation, Shibole HaLeket, Asher Ge'alanu"
+  },
+  {
+   "at": 494,
+   "title": "The Hatam Sofer and the Tebila of a Convert",
+   "about": "Hatam Sofer, ger, tebila, Asher Ge'alanu recited after Magid"
+  },
+  {
+   "at": 554,
+   "title": "The Maharal: An Internal Experience",
+   "about": "Geburot Hashem, kiyum shebalev, tefilla, the Rambam, experiential freedom"
+  }
+ ],
+ "unsupported": [
+  "presented",
+  "commentators",
+  "geburot",
+  "centered",
+  "zekhira",
+  "proposals"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines why no berakhah is recited over Sipur Yesiat Misrayim on Leil Pesah. He reviews explanations and difficulties presented by rabbinic commentators including Rabbi David Abu Dharam, the Rashba, the Meiri, Shibole HaLeket, and the Hatam Sofer. He concludes with the approach of the Maharal in Geburot Hashem regarding the internal heart-centered experience of freedom.",
+ "subjects": [
+  "Sipur Yesiat Misrayim",
+  "Leil Pesah",
+  "Rabbi David Abu Dharam",
+  "Hakham Ovadia Yosef",
+  "Rashba",
+  "Meiri",
+  "Shibole HaLeket",
+  "Hatam Sofer",
+  "Maharal",
+  "the Rambam"
+ ],
+ "questions": [
+  "Why do we not recite a berakhah on Sipur Yesiat Misrayim on Leil Pesah?",
+  "How does the mention of Yesiat Misrayim in Kiddush relate to the misva of the Haggadah?",
+  "Why is a berakhah recited on Talmud Torah even if it has no kitzbah?",
+  "What explanation does the Hatam Sofer propose based on the berakhah recited by a convert?",
+  "How does the Maharal view Sipur Yesiat Misrayim as an internal experience of the heart?"
+ ],
+ "quality": "good",
+ "terms": "make mitzvah mitzrayim thats beracha dont night youre answer torah perform approach question sipu berachot cant difficult abu berachah berakhah class day didnt first rabbi dharam even experiencing maharal making sipur tell understanding yisrael yisriah approaches beginning berakha david experience following fulfill furthermore haggadah kiddush means mention mentioned migillah morning points read reading saying several text understand words writes youll arbit argument asked beautiful berachan berachanet bnai clever doesnt find four fulfilled kitzbah kitzvah least meiri need pick second sipoy sipuri story studying talmud theres theyre truly tzayim yeshia yitzayam according amidah among another argue argues asher ask back barachah baruch best book called come continued conversation convert differences different difficulty easy eat end every fact famous far feeling finished formulated forth freedom fulfillment fully fundamental gealanu gemara generally good hakadosh halacha haleket hatam jews kiyum last long lulav magid megillah mentioning might miiri mikra mishraim mitzvahim mitzvot number obligated part per performance person pray quantify quickly rashba reason regards result servitude shibole siman sofer speaking speaks supposed take tefillah terms time times tivilah tzayam vadya weve women yasa year years yesterday yisiyah yitzcham yosef zechirat abilities ability achieve adam afterwards akin aleph amen answered answers appear appreciate appreciation approached arduous around aruch assume attempts atzmo away ayisrael barachan barakah beforehand began begin bema berachat berachav beyond bracha breakfast brief btechila btekidush capability catch cause certain certainly chacham chachamim chambad changes child children clear comes command connection continues conversations conversion cup dachkaf daram davchet davzad deal dedicated define defined defining delineated describes develop discussed discussing dishonest divarin done drink earlier easily egypt either eli elisiyah emet emotional entering essay established evening everyones example explanation explanations explicit eyes fair familiar feel final finish five foremost formulating formulation found fulfills full fundamentally funny gave gimmicks government hacham hagadat hahagadah halel hand happened harambam hard hashem havent hayav hazon head hear heart hefseq hemshech highlight hilo himself hish hole honest however hundred idol immerse immersing important initially inspired intense interesting internal italian itself jewish journey kephi keriata kiryat kohol lastly leave leharot leil lengthy lev life lirot lisi lost maaseh major makes man mandate manot maror masechet masechi matter matzah may meaning medieval medinat meggadah memza menachot message middle mimitzrayim min minds mishloch moments mornings mutbet new nidari nisi none obviously occasions ones order others paracha pasuk peaseh performed performing perspective pesach places point practice praise primary problems psychological purim quasi quite quotes rabbeinu rabbit ram rather realize recall recite reported respect sait seder sets setting shaked shalom sheba shebalev sheelah sheelot shema sheomer should shouldnt shulchan siam similar simple since single siyah slowly someone sometimes somewhat sorts sounds spend still study suggest suggested suggests sure taami tachenu talked talking talshelut telling tells ten teshubah thanksgiving themselves third took tosfot tosot transformed tree true trying tushbot utterance vada vailailah valailah veemunah vehodaah ways whatever wine work worshippers wouldnt wrap yam yeroham yisihat yisraim yitet yitzhah yitzrayim yivurot yomam yosei yotet yourself zechadiziyat zeche zechel zechelis zekh",
+ "words": 2179,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

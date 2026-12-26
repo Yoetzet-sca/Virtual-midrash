@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:980e0fdb-e31d-4686-87c3-66888eb69ca5",
+ "title": "Zevaḥim 77 - Burning Hames on the Mizbeah",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Limbs of Hatat Mixed with Ola",
+   "about": "Rabbi Eliezer, Hakhamim, burning as fuel"
+  },
+  {
+   "at": 132,
+   "title": "Source for Burning Items as Fuel",
+   "about": "Vayikra, se'or, debash, re'ah niho'ah"
+  },
+  {
+   "at": 378,
+   "title": "Status of the Kebesh",
+   "about": "ramp, Mizbeah, otam limitation"
+  },
+  {
+   "at": 432,
+   "title": "Rabbi Yehuda's Beraita on Mixed Limbs",
+   "about": "blemished and unblemished ola, alternative dispute"
+  },
+  {
+   "at": 826,
+   "title": "The Derasha of Mum Bam",
+   "about": "blemishes, Vayikra, bahem and bam"
+  },
+  {
+   "at": 1168,
+   "title": "Mishna: Mixtures with Blemished Limbs",
+   "about": "one head offered, ba'ale mumim, Rabbi Eliezer"
+  },
+  {
+   "at": 1339,
+   "title": "Offering Limbs Two by Two",
+   "about": "Rabbi El'azar, Rabbi Yirmeya, pairs of limbs"
+  }
+ ],
+ "unsupported": [
+  "dispute",
+  "scriptural",
+  "traditions",
+  "remaining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines Zebahim 77, beginning with a dispute between Rabbi Eliezer and the Hakhamim regarding limbs of a Korban Hatat mixed with limbs of a Korban Ola. He analyzes scriptural derivations regarding whether prohibited items, such as leaven and honey, may be burned on the Mizbeah as fuel rather than as an offering. He then reviews different traditions on mixtures involving blemished animals and whether remaining limbs may be placed on the altar if part of the mixture was already offered.",
+ "subjects": [
+  "Masekhet Zebahim 77",
+  "Limbs of Korban Hatat mixed with Korban Ola",
+  "Burning on the Mizbeah as fuel versus sacrifice",
+  "Prohibitions of se'or and debash on the Mizbeah",
+  "Status of the kebesh compared to the Mizbeah",
+  "Rabbi Yehuda's beraita on mixed sacrificial limbs",
+  "Derasha of mum bam in Vayikra",
+  "Limbs of unblemished animals mixed with ba'ale mumim",
+  "Offering limbs two by two according to Rabbi El'azar"
+ ],
+ "questions": [
+  "Can meat that is not designated for the altar be burned on the Mizbeah as fuel?",
+  "What scriptural sources govern the burning of leaven and honey on the Mizbeah?",
+  "How does the law treat items placed on the kebesh compared to the altar itself?",
+  "What must be done if limbs of an unblemished offering get mixed with limbs of a blemished animal?",
+  "Under what circumstances does Rabbi Eliezer permit limbs from a mixture to be offered on the Mizbeah two by two?"
+ ],
+ "quality": "good",
+ "terms": "put korban limbs burn mizbeach thats blemished eliezer animal even fuel allowed blemish mixture ramp youre already cannot rabbi according case mixed theyre consider bring mum theres agree animals mishnah bam cant law unblemished devash dont pasuk seor burnt olah permitted rebbe should take wood hatat korbanot learn next ola otam prohibited rather sacrifice therefore till word applies different heads however left opinion regarding talking wait chachamim day fine hes jew last offered rabbis rebi repulsive rest source supposed another arguing eliezers fact fire first kosher limitation machloket make nabi nechoach non part prohibition sacrificed use yerasu answer argument banan beainaihu bieliezet brita burning chataat chathat comes courtyard devas fit invalid kohanim kohen kolban leave lecha lenient longer mizbech mumbam need offering outside pair pure putting rav reach sin soren thinks whats words accepted afilu agrees akiva altar amad amrishnah ask author azad baraita beudah brings cha chatat come completely considered decayed derasha direct distinction doesnt eaten echad ela everybody evrei except explanation follow following good head huna involved itself keraayim kevesh kiva kol learned least leezer leniency lreach means might notar omer papa parts pieces pile place placed possible problems rashi read referring rise saw saying shanaim since small special statement still techila together tomorrow took torah totally type valid version whether whole yachii yikribu yiten youll abeliyah ach act activity admit adonai against agent aitzim akiba akibad allow although altogether ama amaa amar amen ani anirba answers anymore apply assume aval avamidiyah ayin azar baal baaleh back bahem baruch basis basket bea beautiful bediavad beevarin beraita besar bestiality better bible bidukin blemishes blind bmayiskinan breita broken bunch called carrying chachamims chachat challenge chameem chameim chametz chamim chance chapter close coming context cornea corruption currently daf dasha decays delo deloki derabai derivation differently directly disagree disgusting eat ehad either elias eliyaya eliyazel entire evarin every explain eye factor feel flour focus focusing fruits gaveh generally gets give giving god haavar hachathat hametz hamim harineh harobet hatad haytanah healed helps hen honey hot huam ibn ill imalul indeed innards instead items kamizbeach karav key kigon kiilu language laws leaven leg legs lehad lemala leolam limb limit limiting list literally loencheh long look lower machroket made maimed main major man mana masechet matitin matter matzot meat mehem mehen melemala mentioned mentions midrabana mincha minchas mind minimize mistake mumin near nebi neutral never nichoach nirbha nitharabu nola none notice number odd offer olahs omed ones others otherwise perhaps permission permit plain pleasing point possibility problem process proper purely question quotes rabbanan rabbinans rabi rashin realized reason rechamana reject related relatively ribi rising robaya roeh rosh rovea sacrificial second seems seen seod separated serve shavuot shealu shebaayin shel shorter simply smell smoke start status stringent sugar sugary taamed takribu tamim tanah tanya teach teaches temima types used using vadibad vamin vayikra veroe waiting weve whereas whichever wonderful yad yedet yehuda yerdu yermiyah yudah zayin zermi zevachim",
+ "words": 3814,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

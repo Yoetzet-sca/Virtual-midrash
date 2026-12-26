@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2290281344",
+ "title": "\"Grabbing\" the Afikomin",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Keeping Children Awake on Leil Pesah",
+   "about": "Gemara Pesahim, roasted grain and nuts, Rabbi Akiva"
+  },
+  {
+   "at": 99,
+   "title": "Interpretations of Rashi and Rashbam",
+   "about": "Lifting the plate, eating quickly, Rashbam on overfilling"
+  },
+  {
+   "at": 218,
+   "title": "The Rambam and the Hok Yaakov",
+   "about": "Rambam on grabbing hand to hand, Hok Yaakov, afikomin"
+  },
+  {
+   "at": 321,
+   "title": "Objections to the Stealing Custom",
+   "about": "Rabbi Shlomo Zalman Auerbach, Hazon Ish, Rabbi Chaim Kanievsky"
+  },
+  {
+   "at": 444,
+   "title": "Rabbi Chaim Soloveitchik on the Rambam",
+   "about": "Afikomin like Korban Pesah, order of eating matzah"
+  },
+  {
+   "at": 492,
+   "title": "Sephardic Views and Keter Shem Tov",
+   "about": "Rabbi Yitzhak Hazan, Hakham Ovadia Yosef, Rabbi Shem Tob Gaguin"
+  },
+  {
+   "at": 703,
+   "title": "Summary of Approaches",
+   "about": "Rashi, Rashbam, the Rambam, family practices"
+  }
+ ],
+ "unsupported": [
+  "connects",
+  "objections",
+  "keter"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the Gemara in Pesahim regarding grabbing matzah on Leil Pesah so children stay awake. He presents explanations from Rashi, Rashbam, and the Rambam, and discusses how Hok Yaakov connects the Rambam to the practice of stealing the afikomin. Rabbi Harari also reviews statements from rabbis including Rabbi Shlomo Zalman Auerbach, Rabbi Chaim Kanievsky, Hakham Ovadia Yosef, and Rabbi Shem Tob Gaguin regarding whether this practice is appropriate.",
+ "subjects": [
+  "Gemara Pesahim",
+  "Hotfin Matzah",
+  "Rashi and Rashbam",
+  "The Rambam on Leil Pesah",
+  "Hok Yaakov",
+  "Stealing the Afikomin",
+  "Rabbi Shlomo Zalman Auerbach",
+  "Rabbi Chaim Kanievsky",
+  "Rabbi Chaim Soloveitchik",
+  "Hakham Ovadia Yosef",
+  "Keter Shem Tov"
+ ],
+ "questions": [
+  "What does the Gemara mean when it says to grab matzah on Leil Pesah?",
+  "How does the Rambam explain grabbing matzah from hand to hand?",
+  "What does the Hok Yaakov suggest about the origin of children stealing the afikomin?",
+  "Why did rabbis like Rabbi Shlomo Zalman Auerbach and Rabbi Chaim Kanievsky object to calling it stealing the afikomin?",
+  "Did Sephardic communities in Syria and Egypt historically have the practice of stealing the afikomin?"
+ ],
+ "quality": "good",
+ "terms": "children rabbi harambam matzah afikomin eat pesach grab gemara interpretation steal stealing writes even practice rashi words wont family referring youre appropriate different dont engaged means might salvechik theyll yosef based beracha book certain chaim continues conversation fact fall game give good interpretations made mentioned night questions rashbam shem should specifically theres tov written always ashkenazim ask asleep better books call century chok chotfin didnt doesnt done encouraging families find grabbing haggadah hand heard keep kete make never pick picking reason recorded roasted several sleep still stole time used wait whats work yaakov yehavedat activity afi akiva another around aruch assume avadiyah awake away become beraita called came chacham commentary communities cops course dad derech direction eastern eating engage famous felt forefathers gagin grain grandfather grandson halichot hands hazan hold home household huda inappropriate instead interesting involved ish kofchet komin korban leel leil middle minhag mistaken mitzvah mom name natured notion nuts older others ovadia parent parents people perek person plate play possible prague quickly quoted quotes realize records robbers saw second seder sephardic shulchan speed stapler teach themselves theyre third three tinokot true veechad wasnt wine wrap wrong wrote yesterday yitzhak 17th 18th 20th acting addressing adversely afikomim alav aleph already alternatively amar americans among amru amudal amudbet anashim apparently approaches arambam arbach ashkenazi asking avotenu ayinvet baarbara bad balash bam barayta behidur beir beloved beraitah birthed bishvil blames bread brief brings brisk brought business byadenu candy careful cattens certainly change character chibuv chotvin citing clearly comes community conclude contemporaries contemporary conversations cups customs defiled delicacies delicious develop developed directing discussed doubt dream drinking early earth eats echad echot egypt eight encourage end engaging english entertained eve ever everyone exactly excited explained father fathers favor fill first fits following food foods forgot four front fulfill fun gaon general generations genevat gimau great growing haafikomin hadah haet hafifat haifa haki hakol halachically halak halakha halal hamatsah hametz haram harambaam hard hasai hashash hayavin hazon head heara held heseh hide hiding highest hileke holding homes hotfin house idle illegal imagine individual instructing interested interestingly interpreted involvement iosef jack jews joking kabod kanievsky kedrshu keeping kiara kids koftet kosot last layot leader less letinokot level levi ligneva lived longer loyishanu maase magbihine magid making maller masah masechet massah matza meaning meat mechaleq members men mention mentions mergil meshaneh message mibet midst mind miyad morning moroccan morris mouth nashim nature necessary need needed nimuke nobody nonetheless normal normally note notes nothing obligated order ourselves overfill overly page penny perhaps pesachim pious placing pointing positive practiced practices present probably problem promises rab rabbanan rabbit rabi raising rakhai rather reasons recall refers regards regular reischer remarked return sacrificial sam satiated saying schok seen sending sensitivity sepharim sfaradi shabbat sheha shehaya sheilotot shel shelomo shemaati shemali shemtob shi shil shimur shlomo simantaf sipu size someone son sounds sources speak start statements stay suggested suggestion summarize svaradim sweet switch syria taggeara take talking tameh tanur tanya tet thinks till tired today told toledano touched trait treat understood uproot vals veegozim veevshar vkesad vlo vyishalu wallet ways werent wheat whether without women works world write writing wrongful wrongfully yaavor years yehuda yet yishalu yisih yom youll younger zalman",
+ "words": 2186,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

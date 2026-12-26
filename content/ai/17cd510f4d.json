@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:4y3njfduc",
+ "title": "Tefillah: Acquiring the Trade of Prayer",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shaarim Ba Tefillah and Growth in Prayer",
+   "about": "Sefer Shaarim Ba Tefillah, Rav Pincus, levels of prayer"
+  },
+  {
+   "at": 93,
+   "title": "Acquiring the Trade of Prayer",
+   "about": "umanut, Torah knowledge, learning Gemara with Rashi"
+  },
+  {
+   "at": 233,
+   "title": "Standing in Front of Hashem",
+   "about": "Mesillat Yesharim, Hitbonenut, Simat Lev, conversation with Hashem"
+  },
+  {
+   "at": 330,
+   "title": "Hashem's Greatness and Shiflut HaAdam",
+   "about": "greatness of Hashem, Shiflut HaAdam, Amidah"
+  }
+ ],
+ "unsupported": [
+  "gaining",
+  "citing",
+  "prepares",
+  "contrast"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi presents teachings from Sefer Shaarim Ba Tefillah on acquiring the trade of tefillah, comparing growth in prayer to gaining knowledge in Torah. Citing Mesillat Yesharim, he discusses how one prepares for the Amidah by knowing that one stands in front of Hashem, the King of the world. He explains the contrast between the greatness of Hashem and the lowliness of man when having this conversation.",
+ "subjects": [
+  "Shaarim Ba Tefillah",
+  "Rav Pincus",
+  "Umanut HaTefillah",
+  "Torah and Gemara",
+  "Mesillat Yesharim",
+  "Amidah",
+  "Hitbonenut",
+  "Shiflut HaAdam"
+ ],
+ "questions": [
+  "How does a person begin growth in tefillah?",
+  "Why is tefillah compared to a trade?",
+  "What does Mesillat Yesharim say about standing before Hashem?",
+  "How should a person think about the greatness of Hashem and the lowliness of man before the Amidah?"
+ ],
+ "quality": "good",
+ "terms": "person hashem tefillah front standing youre torah work understand world conversation great knowledge learn level needs physical pray trade day difficult dont elevated every first gemara greater growth hes however master prayer proper talking time amass anyone becomes cannot class constantly continue course donald greatness grow imagine king learning number point rashi someone stand tefilah theres times trump yet yisharim yourself able abshimshim acquire always amidah applied applies ask asking attain avodat baal begin beginning ben call certain cesar chacham compare concentration concepts control controls dedicates different distance donated dumanut easily elul enjoyments establish etc even ever existence extremely fact familiar fast feel five friend give giving good grows haadam halakha hand hard hashems hazheh hear hears hehu hergel hidvonenut high higher holy humanut ikar inhabits involved ipincus kiddushah kobeah kone koneh lev levels listening look low lowliness lowly maazin make makes man material may means meshmat mesirat mikveh mind minute misilat misrad mistaken morning moshe nachon nothing obvious olam people pinkas pinkett practical praises proof pure questions rabbis rappuah reaches require required samo saying sechel seconds seems seen sefer shaarim shiflut simat simply simpson sinned sometimes start starts studying taanugei take takes talented talk tamid tells theyre thoughts tosafot truth type umanuta understanding understands universe use vast vivian ways welcome weve wonderful working yasharim yidbarach youll",
+ "words": 961,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

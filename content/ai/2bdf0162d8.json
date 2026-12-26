@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:13e6264d-2618-4653-bc84-a751121533ed",
+ "title": "Zevaḥim 71 - Mixing with the Wrong Cow",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna on Animals Left to Die",
+   "about": "chataot hametot, shor haniskal, and mixtures"
+  },
+  {
+   "at": 107,
+   "title": "Mixtures with Invalid Animals",
+   "about": "avera, grazing until a blemish, and selling"
+  },
+  {
+   "at": 412,
+   "title": "Mixtures with Unconsecrated Animals",
+   "about": "shelamim, cholin temimim, and intentions"
+  },
+  {
+   "at": 538,
+   "title": "Different Sacrificial Offerings Mixed",
+   "about": "olah, shelamim, bechor, and ma'aser"
+  },
+  {
+   "at": 734,
+   "title": "Gemara on Why Bitul Does Not Apply",
+   "about": "afilu, ratios, and significant animals"
+  },
+  {
+   "at": 831,
+   "title": "Comparison with Masekhet Temura",
+   "about": "Rav Ashi, Mizbeah, and prohibited benefit"
+  }
+ ],
+ "unsupported": [
+  "opening",
+  "concerning",
+  "versus",
+  "acquiring",
+  "parallel",
+  "apply",
+  "comparison"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the opening Mishna of the eighth perek of Masekhet Zebahim concerning sacrificial animals mixed with prohibited animals. He explores cases where animals are left to die versus cases where they graze until acquiring a blemish and are sold. He also reviews the Gemara examining why an animal is not batel and comparing this teaching to a parallel Mishna in Temura.",
+ "subjects": [
+  "Masekhet Zebahim 71",
+  "Chataot hametot",
+  "Shor haniskal",
+  "Bitul and batel berob",
+  "Shor she-ne'ebda bo abera",
+  "Korban olah and shelamim mixtures",
+  "Bechor and ma'aser",
+  "Masekhet Temura comparison",
+  "Rav Ashi"
+ ],
+ "questions": [
+  "What happens when a valid korban is mixed with an ox that killed someone?",
+  "How is a mixture handled when consecrated animals are mixed with regular animals?",
+  "Why does bitul not apply to a sanctified animal mixed into a huge herd?",
+  "Why does the Gemara need teachings in both Zebahim and Temura?"
+ ],
+ "quality": "good",
+ "terms": "korban case animal mishnah animals dont mixed thats die even korbanot need prohibited cannot people theres used valid bring killed sell take blemish buy invalid owner person therefore batel first ola theyre afilu cant chatat ones type use designated hell offer proper sacrifice sanctified second shalamim shalimim sin admit another different doesnt eat fine good hashem involved kohen mind offerings original permitted regular remedy shor significant sold someone terefa value wait already answer batele benefit best bitul blemished bunch common consecrated example give graze guy hanizkal hatat kodashim kol list mixture money needs offering olah owned sacrificed shod should since tell till whoever whole witnesses account add admission anymore anyone assume bchor bechor beribo big bought brought bshor cases category chata chulin come died either else expensive gets gives goes hanaa itll katane kill leave left look maaseer maaser make masechet matter means might min mizbeach next nirba niskal nothing originally pay problem rather rest sacrifices sacrificial saying seems shalameen sheep shelamim someones species tamet temura temurah ten though timurah various whose witness word yamutu zevachim able according accounted achat actively adonai alef amen ametat among amount amounts aninhu arebu around asheh ask asks assuming asurin ava aval avodah ayin back bakodashim baruch bbchor bchataot bebino become bedov begin behalf bekama bekol belong bestiality bigger bishishim blank boavera born bother breeding bsheenoh burn came carcass care chada chataot chidush chulim clause consecrate consequences continuation crated crime crimes daf didnt discuss dog done easier eaten echad eighth elses emala examples except explain explains feed figure fill focusing following gave gemadah gemara giver hametot hane hanehu haniskal harobeya hataat hatam havamina hazevachim heirs hes higher highest house idea ill interest isnt itself kadov kanas kibchor kilayim knows kolban kosher kulam kulan lahedjot law legabe leodam liable listen lots made mehacha metot minoh mistake neabda new nice nine nita nobody non offered osurin owe part payment pedek pocket potentially price principle promised purpose question rams rashi ratio rav reason reasons receiver redeem redemption regarding related repeated require result robeya rovea sacrificable section sekilah selling sent sheen shehen shenitarebu shodhan shyistaavu siddichhi similar statement still stoned stringent surba sure taavu talking taneh tasham teaches temimim terefot time together told took totally treat true ubemaaser uchumaser unlike valuable veamen vei veyachilu vhanirba vimachiru vnitarebu whichever yeru yeruad yisurehan youd youll youre zara zimna zona",
+ "words": 2988,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

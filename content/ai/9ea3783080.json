@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:bc07332c-e2e3-465e-8cea-afc4c3d9c40c",
+ "title": "Zevaḥim 72 - Don't Count on It",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shor HaNizkal mixed with Korbanot",
+   "about": "Shor HaNizkal consecrated animals left to die"
+  },
+  {
+   "at": 60,
+   "title": "Differences between Zebahim and Abodah Zarah",
+   "about": "Masekhet Zebahim Masekhet Abodah Zarah Yayin Nesech Hulin"
+  },
+  {
+   "at": 352,
+   "title": "Why bitul berov does not apply",
+   "about": "bitul berov hashuv animals counted by number"
+  },
+  {
+   "at": 612,
+   "title": "Bundles of fenugreek in Masekhet Orla",
+   "about": "tiltan Kile HaKerem Rabbi Meir Hakhamim"
+  },
+  {
+   "at": 788,
+   "title": "The six items of the Hakhamim",
+   "about": "six items Rabbi Akiba Orla Kile HaKerem"
+  },
+  {
+   "at": 974,
+   "title": "Dispute on the wording of Rabbi Meir",
+   "about": "Rabbi Yochanan Rabbi Shimon ben Lakish kol shedarko limanot"
+  },
+  {
+   "at": 1086,
+   "title": "Rav Papa and the litra of dried figs",
+   "about": "Rav Papa litra of dried figs Teruma Derabbanan"
+  }
+ ],
+ "unsupported": [
+  "mixture",
+  "contrasts",
+  "text",
+  "passage",
+  "introduces",
+  "involving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the Mishna in Masekhet Zebahim regarding a Shor HaNizkal that gets mixed up with kosher sacrificial animals. He explores why this mixture is not batel berov, contrasts the text with a similar passage in Masekhet Abodah Zarah, and reviews the dispute between Rabbi Yochanan and Rabbi Shimon ben Lakish regarding items counted by number. He also introduces an explanation by Rav Papa involving a litra of dried figs.",
+ "subjects": [
+  "Shor HaNizkal mixed with Korbanot",
+  "Bitul berov in Kodashim and Hulin",
+  "Yayin Nesech in Masekhet Abodah Zarah",
+  "Kol shedarko limanot versus et shedarko limanot",
+  "Bundles of fenugreek in Kile HaKerem",
+  "Six items listed by the Hakhamim in Masekhet Orla",
+  "Rabbi Yochanan and Rabbi Shimon ben Lakish",
+  "Rav Papa and a litra of dried figs"
+ ],
+ "questions": [
+  "Why does the Mishna teach that a Shor HaNizkal mixed with sacrifices is not batel if Masekhet Abodah Zarah already teaches this rule?",
+  "Why does the principle of bitul berov not apply to animals mixed with Korbanot?",
+  "What is the dispute between Rabbi Yochanan and Rabbi Shimon ben Lakish regarding items that are counted?",
+  "How do the Hakhamim and Rabbi Akiba view items of Orla and Kile HaKerem that get mixed with permitted food?",
+  "How does Rav Papa explain the Mishna according to Rabbi Yochanan?"
+ ],
+ "quality": "good",
+ "terms": "prohibited batel mishnah even thats counted mixed animals fenugreek items usually gets sell significant dont masechet permitted sometimes talking therefore cant different kerim rabbi whole avodah kol means meir need zarah according answer case herd item language theyre wine die important korbanot use zevachim benefit bundles count cows good mekadesh opinion people prohibition theres yochanan apply cannot considered exclusively falls first generally hachamim heres individually kilaa left limanot number nuts orla person question regular tanah tell used youre akiva another anyone author banan become becomes bitul chachamim chashuv dar hediot hejot kileha loaves machloket make might nizkal opinions perfectly pomegranates ravim sacrificial should ten though thousand tiny yayin akish although amen ammar amount apart ask bad badan baker bateal ben berov bidra burn buy call called cases certain certainly chulin comes dera destroy eat eir example expensive follow following general gourd greek hadaoi hakedem hakhamim hanizkal herb however hundred individual kila kilakerem kinds kolbanot kosher list listen lose minute nebi next offer offering ones opposed ordinary papa patel perech reasoning reb rebim referring repulsed revi sacrifice second shedarko shedarkol shel shimon shor shorin since six stuff teach themselves together true valid vegetables version versions volume weight zavachim אומר abayit abimehs achim achloket add adds adonai afilu agrees aim aint already always amar amina amor amoraim amrishna animal anymore avod baal barrels baruch batch batlu beachadu beakiba beet began behanaa berubah beruf besides betha betul big bilvad bochanan bominyan bottle bread brittle brought bunches cabbage chavileh cholim closed common concept consecrated consequences context continues davar dealing deamar deberim definitions delitra depending despite details difference dimeis disagree ditnan doesnt doraita dried drop egozeh either ela eno esech esich especially ever everyone explains fact figs find fine five focus fundamental gavoah give greens group grow grown haitana hakerem hakish hanaa hanemi hashem hashov hataot hava hazara hedjot herbs herds high higher hijot holim holy homemade homemaker huge iskal itll itself karot kesiotu kiba kilach kilayim kileh kodashim koin kolshadarkol korban labatil land languages law laws legally lekilaa lekodashim leolam leorla liable libation limano litra live made majority makes makhloker manoshanino masichet matayim matter meaning meirs mikdash milk mishnahiyot mishnayot mix mosif nakisho name negative nesech never nevertheless niskal nullified nullify object old omrim orayta orlaa others pater phrase place point pot pounds present principle prohibit prohibitions pure quality rather rebimeir refer regard regarding rehash repulsive reshakish rishakish rosh rule sack sacrifices sealed seemingly sense separate seventh shaninu shayu shehayad shehu sheken shell shisha shiva shod shodan shodhan shoran similar smaller someone sor sorry spice stalks standardized stew strong sufficient talks taste taught teaches terrible thinks thought three throw tiltan times tiruma tomorrow tool totally tree type using veiluhen velimoneh vessels vimehachah vines vineyard vishnah vni wants whats wheat whereas word work works yaalu yesh yesterday yisud yizkal youll אומרim",
+ "words": 2933,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

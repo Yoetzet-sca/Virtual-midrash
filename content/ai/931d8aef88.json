@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:rnytg8976",
+ "title": "Chovot Halevavot: The Ten Levels of Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Concluding Sha'ar HaBitahon",
+   "about": "Finishing the book and future study options"
+  },
+  {
+   "at": 47,
+   "title": "The Ten Levels of Bitahon",
+   "about": "Mivtah, mishan, tikva, and mahaseh"
+  },
+  {
+   "at": 140,
+   "title": "Further Levels of Bitahon",
+   "about": "Tohelet, hikui, and semikha"
+  },
+  {
+   "at": 188,
+   "title": "The Hatam Sofer on Continuous Study",
+   "about": "Working on bitahon and words of the Hatam Sofer"
+  },
+  {
+   "at": 236,
+   "title": "Trusting Hashem in Every Situation",
+   "about": "Hashem helping through big and small things in life"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "speaks",
+  "study"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi finishes Sha'ar HaBitahon from Hovot HaLebabot and presents the ten levels of bitahon mentioned at the end of the section. He explains words such as mishan, tikva, and mahaseh, and shares a teaching from the Hatam Sofer about reviewing bitahon constantly. He also speaks on trusting that Hashem is holding our hand in both small and big difficulties.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Ten levels of bitahon",
+  "Mishan and Tikva",
+  "Mahaseh",
+  "Hatam Sofer on Musar",
+  "Trust in Hashem during difficulties"
+ ],
+ "questions": [
+  "What are the ten levels of bitahon found in Hovot HaLebabot?",
+  "How does mahaseh go beyond trusting in a promise?",
+  "What did the Hatam Sofer say happens when a person does not learn for a few days?",
+  "Why must a person constantly work on bitahon?"
+ ],
+ "quality": "good",
+ "terms": "hashem gameria dont next bitachon day learn levels person bittachon even help work bitahon btahon constantly doesnt every knows level promise relying already btachon called chair class continuously days exactly feel feels give giving hatam higher machseh means mishan need relationship remind sefer shaar situation sofed someone tree trust trusting used whatever whats whether abitachon able alecha always amo aninyan another automatic automatically baal batefilah becha bed beezrat beginning ben big bkizlecha book botach brings chat chikui connection course didnt difficulty donated elohaf end ends explanation falls feeling find finish first focus found general good goriyah haim hakeh hameim hand handle happens hara hasiti hayabat helping hes hilchot himself hochalti holding hope interested inyan ishan itachon itself kaveh kavod keep kessel kholeh kids kiilo lack last leans leave lecha left lhashem life line literally lme loosely lord lose mach machase machse makes mazah mentioned meparshim middle mivtach morning musa musad names nesmakti new night options ourselves par pasuk people pops power pray prayer promises proper protected refueling remember saying second seh serfah shaarim shade shape show shows sibro simicha sit small sorry spot stand start support supporting supposed tedx theres three tikva times tochelet todays translate trying type use vashon vavod vivian vote waiting ways wayside weaker welcome weve whatsapp wonderful word works yaaseh yehyeh yisrael youre zayim אלוהם הביטחון מדרגות עשרת",
+ "words": 785,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

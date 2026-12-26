@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:uh6rs5wvt",
+ "title": "Tefillah: Giving Prayer the Right Amount of Time",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Allotting the Proper Time for Tefillah",
+   "about": "Sha'arim BeTefillah, time for prayer, patience"
+  },
+  {
+   "at": 100,
+   "title": "The Tendency to Rush Through Prayer",
+   "about": "Amidah, Hazzan, rushing, skipping parts"
+  },
+  {
+   "at": 156,
+   "title": "Parable of the Rushed Doctor",
+   "about": "doctor parable, expert focus, concentration"
+  },
+  {
+   "at": 271,
+   "title": "Praying Until You Are Finished",
+   "about": "prayer pace, arriving early to shul, calm mindset"
+  },
+  {
+   "at": 376,
+   "title": "Tefillah as Kavod Shamayim",
+   "about": "kavod Shamayim, respect, giving Hashem attention"
+  }
+ ],
+ "unsupported": [
+  "achieve",
+  "dedicating",
+  "sefer",
+  "common",
+  "habit",
+  "service",
+  "parable",
+  "remains",
+  "attentive",
+  "despite",
+  "fundamental",
+  "expression",
+  "tendency"
+ ],
+ "claims": [],
+ "summary": "This class explores how to achieve success in tefillah by dedicating the proper amount of time to prayer, studying Sefer Sha'arim BeTefillah. It addresses the common habit of rushing through the service, using the parable of an expert doctor who remains calm and attentive despite outside pressures. It also explains that giving Hashem one's full time and focus during prayer is a fundamental expression of kavod Shamayim.",
+ "subjects": [
+  "Tefillah",
+  "Sefer Sha'arim BeTefillah",
+  "Pesuke DeZimra",
+  "Shema",
+  "Amidah",
+  "Kedusha",
+  "Alenu LeShabeah",
+  "Ketoret",
+  "Kavod Shamayim",
+  "Parable of the expert doctor"
+ ],
+ "questions": [
+  "What is the secret to achieving success in tefillah?",
+  "How does rushing through prayer affect its quality?",
+  "Why is proper concentration in prayer compared to an expert doctor?",
+  "How long should a person take to pray the Amidah?",
+  "How does giving time to tefillah demonstrate kavod Shamayim?"
+ ],
+ "quality": "good",
+ "terms": "tefillah time give pray person amount come hes theres dont need able busy checking doesnt hashem praying sometimes successful youre doctor done expert kavod long proper room rush starts success talk tell usually waiting amidah attention comes day even ever expect feel meet minutes needs people pressure secret shul sit someone take talking try whats agreed alenu always become big cant class clearly deserves earlier everyone field finishes full hand hazan himself hurts ill imagine make morning outside prayer problem quickly respect running settled should show sign start actual aleno allot already another appointment arm ask asked back beezrat ben beneficial beracha bones border bothering btefilah calm came car care catch catching caught certain chance chazam chiyuf collective coming concentration considered crowded david deal deals didnt different discussing dollars else embarrassing embarrassment end everybody exactly extra fact fast faster feeling feels find finished five focus focused formalities giving good gotta great greater growth gvul haste hazarab hear help high however inyan ketoret kiddushah knows later learning leave leshabayach life look looking looks makes matter matzliach means middle might million mind months moshe mount neba nervous next nice nowadays office order orthopedist ourselves patience pesuket phone phones point posted preparations rabbi rabbis races rav ray recommendation refuge relaxed required requires rite saper sees sends sense set shaarim shabbat shalom shamayim shema shouldnt siman simple simply situation skips slow slowly snappy speak stay studying takeoff tamur teach tefilah tefillot tells tephilah themselves thinking thinks times todays trying understand unfortunately wait waited wants waste welcome went weve wherever wonderful worries wrong yourself zimraa",
+ "words": 1319,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
