@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2320514729",
+ "title": "Yom Yerushalayim: Why is Yerushalayim at Our Weddings?",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hilkhot Abel and Misameah Hatan VeKala",
+   "about": "the Rambam, visiting the sick, consoling mourners, wedding joy"
+  },
+  {
+   "at": 106,
+   "title": "The Five Sounds in Masekhet Berachot",
+   "about": "Gemara Berachot, Sefer Yirmiyahu, Rabbi Yehoshua ben Levi, Matan Torah"
+  },
+  {
+   "at": 302,
+   "title": "Korban Toda and Rebuilding Yerushalayim",
+   "about": "Rabbi Abbahu, ruins of Yerushalayim, Sefer Yirmiyahu"
+  },
+  {
+   "at": 418,
+   "title": "Unity at Sinai and in the Korban Toda",
+   "about": "Ma'amad Har Sinai, Rashi, breads of Toda, sharing with others"
+  },
+  {
+   "at": 538,
+   "title": "Yerushalayim and the Broken Glass at the Huppah",
+   "about": "breaking glass, completeness, Hakhel, Yom Yerushalayim"
+  }
+ ],
+ "unsupported": [
+  "reflects",
+  "recalled",
+  "call",
+  "achieve",
+  "full",
+  "among",
+  "abel",
+  "broken"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the teachings in Masekhet Berachot regarding the misva of bringing joy to a hatan and kala, connecting the reward of five sounds to Matan Torah, the Korban Toda, and the rebuilding of Yerushalayim. He explains how each of these rewards reflects national unity and completeness, showing why Yerushalayim is recalled under the huppah. Finally, he connects these themes to Yom Yerushalayim and the call to achieve full unity among the Jewish people.",
+ "subjects": [
+  "Misva of Misameah Hatan VeKala",
+  "the Rambam in Hilkhot Abel",
+  "Gemara Berachot 6b",
+  "Five sounds in Sefer Yirmiyahu",
+  "Ma'amad Har Sinai and unity",
+  "Korban Toda",
+  "Yerushalayim as a place of unity",
+  "Breaking a glass under the huppah",
+  "Yom Yerushalayim"
+ ],
+ "questions": [
+  "Why does the Gemara connect gladdening a bride and groom to the five sounds of Matan Torah?",
+  "How does the Korban Toda demonstrate the value of unity?",
+  "What rewards does the Gemara promise to someone who brings joy to a hatan and kala?",
+  "Why is the destruction of Yerushalayim recalled at the height of a wedding under the huppah?",
+  "How does the structure of Yerushalayim reflect completeness and unity among the tribes?"
+ ],
+ "quality": "good",
+ "terms": "yerushalayim five thats moment kolot pasuk gemara hatan korban theyre understand unity means todah torah unified bring complete forth forward kol look maamad mitzvah place youll youre end experience feel morning nation people properly rabbis should sounds today together ula vkala word yirmiah adonai based chuppah define describing every existence happiness hopefully kala life matan nature needs others person point sefer shalim statement still talk truth whats yisrael amen another avelim back bride bringing burial certainly chatan cites connection continues defined derasha describes desolate effectuating encamped encourage encouragement exactly explain find finding following glass goes good groom haasinai hachamim har hatorah ill inspire israel judah masechet mehubar mentioned misameh mishameh necessary olam opportunity parashat passed places prerequisite rabbinic rashi read realize represents shehubera sick simcha sinai suggest talked tells terms thankful thinking time transgresses truly try vekol wedding weve words writes yitro zohcheh abundance accompany achdut acting actions additional afterwards alternatively always amar appreciate appropriate arrived ase assist avel avinu away baruch bchamisha began beit beleveehad ben berachot berit better bikur binnick blesses bmakom bnai borei bread breads breaking breaks brings built byoshoa calendar came celebrate central certain cholim clear come comes coming commands commentary common completeness conclude concluding connect connected connectedness connects console custom days depth describe described description deserved destroyed destruction difficult difficulty dignity discourage divided division divrehem dont dovetail easy either elsewhere envisioned erez even everyone everyones experiencing express expressing fact feeling final finances first fit flip focal focus food form gathered gemilut gets gimal gimara give given giving god great guests hakala hakamin hakel hakhnis haman hamet hamikdash haorhim happen happiest harambam hard hasadin hashem hashverosh hasto haverim heart help helping hes hilchot hodu holim homerim hum huppah importance important include indeed individual initially inspiration interestingly invariably involved ishehad jerusalem jewish kabalat kalah keir kidiachol kof kolok korbanot lacking lamed latorah lavot learning led leolam levaker level levi lives living looks lose losing lost lots makom manifestation masech megilandaf mehattan mention mentions midivrehim mikala milah minds misameach missa mourners mourning must mutbet nahim national neglect neglects nekudash next night objective occasions opinion osi oxygen part partake particulars peoples perak pesachim pinnacle plan plethora points positive potential practice priorities progressing prohibitions proper purpose put reading real realizing rebuild rebuilding recent reception referring regards rejoice rejoicing remind result rewarded roshana sacrifice sacrificed sason sefi set sevaot seven shameful shamefully shape share shavatim shavuot shel shemirat showing side signifies simchat similar singular somewhat speak specific specifically split stand stands starts state statements straight suggests supposed surrounds talking talks tapping terrible third though thread toda tomorrow toratenu tov translation tribes true trying turns tzorah umbrella underlying understands understood use vav vava vayifka vayihan vhamitzvot vision visit wait whereas whether whole without world worse wrong yaakov yachtad yachtav years yet yod yodaled yom",
+ "words": 1882,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
