@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6IdowVBiSlpyompKmqaim9",
+ "title": "Daily Mishna #9: Berachot 2:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Engaged in a Misva and Exemption from Shema",
+   "about": "worker, Shema, osek bemisva patur min hamisva"
+  },
+  {
+   "at": 52,
+   "title": "The Exemption for a Hatan",
+   "about": "groom, first night, Motza'e Shabbat, Ketubot"
+  },
+  {
+   "at": 108,
+   "title": "Rabban Gamliel Recites Shema on His Wedding Night",
+   "about": "Rabban Gamliel, students, kingship of Hashem"
+  }
+ ],
+ "unsupported": [
+  "situation",
+  "reciting",
+  "specific",
+  "granted",
+  "relates",
+  "chose",
+  "recite",
+  "wedding",
+  "despite",
+  "recites"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 2:5, exploring the principle of being occupied in a misva and whether a person in that situation is exempt from reciting Shema. It discusses the specific exemption granted to a groom on the first night of his marriage and up until Motza'e Shabbat if the marriage has not yet been consummated. The class also relates the story of Rabban Gamliel, who chose to recite Shema on his wedding night despite having an exemption.",
+ "subjects": [
+  "Mishna Berakhot 2:5",
+  "Osek bemisva patur min hamisva",
+  "Keriat Shema",
+  "Exemption of a hatan",
+  "Consummation of marriage",
+  "Mishna Ketubot",
+  "Rabban Gamliel",
+  "Accepting the kingship of Hashem"
+ ],
+ "questions": [
+  "Is a person who is actively engaged in a misva exempt from reciting Shema?",
+  "Under what conditions is a groom exempt from reciting Shema on the night of his wedding?",
+  "How many nights does a groom's exemption from Shema extend if the marriage is not yet consummated?",
+  "Why did Rabban Gamliel choose to recite Shema on his wedding night despite being exempt?"
+ ],
+ "quality": "good",
+ "terms": "shema mitzvah night first exempt marriage mishnah even occupied didnt engaged mind obligated rabbi though consummate consummating currently dont four fulfill gamliel groom hes holy kilyat kiryat married mitzvot nights obligation opportunity patur saying shabbat somebody still story technically therefore told top tree tuesday wednesday abban able acknowledge act amrulo answered asa assume balayla bin box called came cant capability check closeness commandment continues doesnt focus focused gamaliel generally halakhic haosek happening harishon hashem hatan isnt jewish kediat ketubot kingship last long maaseh matter mikilyat motzai myself people person point principle rabban reads sanctify spoke start students talk talmidav tarud teach terms thats theres uman view whats worker wouldnt youre",
+ "words": 476,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4Cdepsmb5aqT41mh7O3wHN",
+ "title": "Daily Mishna #8: Berachot 2:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Saying Shema on a Tree or Wall",
+   "about": "workers saying Shema while at work in dangerous spots"
+  },
+  {
+   "at": 53,
+   "title": "Kavana for Shema and Amidah",
+   "about": "first Pasuk of Shema, Kabalat Ol Malkhut Shamayim, Amidah focus"
+  },
+  {
+   "at": 100,
+   "title": "Beseeching Hashem and the Ground",
+   "about": "standing before the King and going down to the ground"
+  }
+ ],
+ "unsupported": [
+  "whereas",
+  "speaker",
+  "approach"
+ ],
+ "claims": [],
+ "summary": "This class discusses a Mishna about workers saying Shema while on top of a tree or a stone wall. It explains that only the first Pasuk needs Kavana, whereas Tefilla cannot be prayed in such a dangerous spot. The speaker also notes that going down to the ground to say Shema with full focus is the best approach.",
+ "subjects": [
+  "Mishna Berakhot 2:4",
+  "Saying Shema while at work",
+  "Kavana for the first Pasuk",
+  "Kabalat Ol Malkhut Shamayim",
+  "Praying Amidah while working",
+  "Focus during Tefilla"
+ ],
+ "questions": [
+  "Can workers say Shema while on top of a tree or stone wall?",
+  "Which part of Shema must be said with Kavana?",
+  "Why is a person not allowed to pray the Amidah while on top of a tree?",
+  "What is the best situation for a worker who needs to say Shema?"
+ ],
+ "quality": "good",
+ "terms": "shema theyre amidah focus kavana may top allowed berosh cant mishnah situation tree ability first front fulfill kabalat kavanah nitbach opposed pasuk person rest stone talking wall without worrying acceptance alchuch back beseeching best chidush continues dangerous done entire even falling focused fruit full ground hamayim hashem heavenly ilan ken keriat king korin malach malchut mishnahs need needs obligation obviously picking pray prayer precarious prolonged proper properly real safety saying sentence shamaim short spot standing stay still stonemasonry teaching tefillah though umanin whenever work worker workers yoke",
+ "words": 356,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

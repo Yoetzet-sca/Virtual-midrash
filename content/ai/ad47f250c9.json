@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1WtoCBAqpECfAksAq06FPe",
+ "title": "Rabbi Ike Hanon – Pesahim 45b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Dough Combining and Teku",
+   "about": "mixing bowl, upper floor, inner room, teku"
+  },
+  {
+   "at": 262,
+   "title": "Rambam and Rabbenu Hananel on Bitul",
+   "about": "Rambam, Rabbenu Hananel, bitul, deoraita, derabbanan"
+  },
+  {
+   "at": 415,
+   "title": "Moldy Bread and Tumat Okhlin",
+   "about": "moldy bread, dog food, tumat okhlin, Rabbi Natan"
+  },
+  {
+   "at": 614,
+   "title": "Human Food, Dog Food, and Pet Food",
+   "about": "Mishnah in Tahorot, nifsal me'akhilat keleb, poison, pet food"
+  },
+  {
+   "at": 857,
+   "title": "Flour in a Tanner's Bowl",
+   "about": "mixing bowl of tanners, animal skins, three days before Pesah"
+  }
+ ],
+ "unsupported": [
+  "scattered",
+  "across"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses whether scattered pieces of dough combine across different rooms and floors, examining the Rambam's view on the power of bitul. He then analyzes a beraita on Pesahim 45b regarding moldy bread that an animal can still eat and whether it can contract tumat okhlin. Finally, he explores the law of flour placed in a tanner's bowl with animal skins before Pesah.",
+ "subjects": [
+  "Pesahim 45b",
+  "Combining dough before Pesah",
+  "the Rambam",
+  "Rabbenu Hananel",
+  "Bitul",
+  "Moldy bread",
+  "Nifsal me'akhilat adam",
+  "Nifsal me'akhilat keleb",
+  "Tumat okhlin",
+  "Tanner's bowl and animal hides"
+ ],
+ "questions": [
+  "Does dough in different rooms or floors combine to require removal before Pesah?",
+  "Why is the Rambam lenient in doubtful cases of sweeping dough if bitul was performed?",
+  "Can moldy bread contract tumat okhlin if a dog can still eat it?",
+  "At what point does spoiled food stop being classified as food for Pesah?",
+  "What is the status of flour placed in a tanner's bowl with animal skins before Pesah?"
+ ],
+ "quality": "good",
+ "terms": "food thats theres even become becomes youre put still hametz pesach according dont eat human invalid question back combine doesnt edible first time days hebrew interesting language pieces point take three allowed anymore anyway come contract dead discussion floor flour gemara inedible lenient rambam skins topic always consumption conversation fact keep moldy rabbis saying strict though use word adam amongst amount ask automatically bitul bowl case clearly commentaries controversial deoreita dog fish gmarach hes house immediately kazai level looks make making malachilat might mishnah never people poison problem quantity religious remember saw spread tameh theyre thought tirumah tumah tumat using whatever whole yehuda yesterday already amazing amru animal animals answer asked atan away becoming ben big bin bread bringing burn burned burning called came cant chair chapter clean connected considered criteria cup day designate didnt discretion disgusting dogs dough downgraded eggs eir factor figure fit flower follows foods give ground guy hides hit inner inside invalidate israel kabetzah kalev kelly kemanah less looking malkuth mitzvah mixing nifsal nullify ochalin others outer pet porch prohibition putting questions rabbi rabinatan rat reb rebinatan remove room seems shes should soccer speak spoke started street sweep takes tamih tanakhama thread tie tool traumatized unbelievable upper went within wont world worms wrap yosef abdaneen abdanim ability abraham achilat against agenda ampam analyze anybody appears apply appreciate apropos arabic arevata around artillery ashkenazim asks auditus avim azla bachloket banan based batil beat beaten beating became bekabetza bepesah beraitah bet betooled better binata bind black blood bob bottom bought brew brought btarot btoole cannot cases category certain chametz chemicals chidush class close closer coming comment concludes consumed continuation continuing contracting conversational crazy danny deadlock debate decide define deoraitah depth designated designating destroy dictionary different dilo dirt done dooraita doubt dried dropping dye dyes earlier earth easygoing eaten eating either eliezer elizabeth else end ended enjoy especially europe exact exactly exciting exist explain fall father fill flakes following foot forth freeze god goes gone great grew gun guys haditnan halacha halakha half hamiyuhad hanan happen hashem hatimea hayav heart hide hole hour however huma humans idea ill impure impurity instead isnt itll kama karet kazait keeping keleb kelev keli kerbinatan khalim kill killer killing kiman klal kmara kol kosher lashes later lav law learn learned leather leochil levayr levels life line lines liquid live loaf look lose love maachilat maakhirat machloke made mahana maid makat makes makut marduth margin masechet mat may mazuz meal meaning memhem men mentioned merit mezuz middle mind miracle miraculous mishum missed mitamea mithabit mix modern muzrat namachilakelev name named naturally nebim nebiyoseh necessarily necessary next nice nifsa nifsama nipsal nowadays nullified old onerless opinion opposite option orator orayitah orayta order outcome outside packing permission permitted person pessah pesticide pile place places please popped porches posel post potential power praying prepare probably problematic proof pull puma pure pushed quasi rabbanan rabbanans rabbeinu rabbinic ramad rashi read ready rebim rebina recommend regular related repossess required return revived rule safeq saram scheme second sederabanan sefaradim selling serious set shaliach sharmayim shayamim side sides similar sin since sir sit sitting skin somehow sometime somewhat speaking specific spoil spoken state statement stop stuff sudden sufficient super sure syrian taban taim taken taking talking tama tamah tamit tanakamah tanakh tanners tanura tanurabana tarot technically techo teku tells therefore theyll thinks times toch today topics torah totally touching traffic tremendous true trying type types understand understood violated vnisrepet volume wall wanted wasnt whats whether wife without words worth wouldnt wrong wrote yaakov year yitzhak young yume הקמה לתוך שנתן",
+ "words": 2996,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
