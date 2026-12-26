@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4N0h5mlgf9H0lcADV2bvPS",
+ "title": "Daily Mishna #10: Berachot 2:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Berakhot 2:6 and Rabban Gamliel",
+   "about": "Rabban Gamliel's personal practices and Shema"
+  },
+  {
+   "at": 46,
+   "title": "Bathing During Mourning and the Students' Question",
+   "about": "Wife's passing, washing during avelut, students questioning"
+  },
+  {
+   "at": 92,
+   "title": "Explaining the Exemption of an Istinis",
+   "about": "Bartenura, cold sensitivity, pain avoidance versus pleasure, delicate nature"
+  }
+ ],
+ "unsupported": [
+  "incident",
+  "prohibition",
+  "against",
+  "justification",
+  "interpretations",
+  "status"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 2:6, discussing the incident where Rabban Gamliel bathed on the first night after his wife passed away. It explores his students' question regarding the prohibition against a mourner washing during the seven-day period. The teacher then explains Rabban Gamliel's justification that he was an istinis, reviewing interpretations of this status.",
+ "subjects": [
+  "Masekhet Berakhot 2:6",
+  "Rabban Gamliel",
+  "Laws of an avel",
+  "Prohibition of washing during mourning",
+  "Concept of an istinis",
+  "The Bartenura",
+  "Rehitsa shel taanug"
+ ],
+ "questions": [
+  "Why was Rabban Gamliel permitted to bathe on the first night after his wife passed away?",
+  "What objection did the students raise when they saw Rabban Gamliel bathing?",
+  "How does the Bartenura define the term istinis?",
+  "What is the distinction between bathing for pleasure and bathing to avoid pain?"
+ ],
+ "quality": "good",
+ "terms": "shower gamaliel night cold mishnah somebody wash allowed cant different even first istinist order rabban take avoid away delicate doesnt exempt gamliel hes mitzvah need norm pain particular passed rule saying seven shema situation tenis thats though warm wedding wife aban abban ability according advantage always ani another answered asur aveil avel avelut ban barthinura bathed berachot day days dead didnt else enjoy everybody exemption feel fingers finished following good instance limadhanu lirhotz massachet mention moment mourner mourning nature needed opportunity others perek period personally previous prohibited rabbeinu rabbi rachatz rather reban rechitsa saad shaaveil shel showering slip spoke stand still strict student students super taanug taught teach technically temperature told took unique washed washing wav without word wouldnt",
+ "words": 419,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
