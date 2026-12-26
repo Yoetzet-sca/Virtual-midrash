@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ddrsunyew",
+ "title": "Tefillah: The Difference Between Shira and Zimra",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Terms for Song in Tehillim",
+   "about": "shira zimra shir mizmor in Tehillim"
+  },
+  {
+   "at": 49,
+   "title": "Comparing Shav'ah and Se'akah to Shirah and Zimrah",
+   "about": "verbalization versus non-verbal expression of emotion"
+  },
+  {
+   "at": 145,
+   "title": "Zimrah, Levi'im, and the Sephardic Maqam",
+   "about": "wordless melody conveying emotion and maqamot in tefillah"
+  },
+  {
+   "at": 237,
+   "title": "Moving Between Shir and Mizmor",
+   "about": "combining song and words in Shir Mizmor and Mizmor Shir"
+  }
+ ],
+ "unsupported": [
+  "terms",
+  "wordless",
+  "melodies",
+  "distinction",
+  "crying",
+  "modes",
+  "tradition",
+  "alternates",
+  "moving"
+ ],
+ "claims": [
+  "He also discusses how these two modes of praise connect to the Sephardic tradition of Maqamot and why Tehillim alternates between Shir Mizmor and Mizmor Shir.: the transcript connects only Zimrah (wordless melody) to the Sephardic tradition of Maqamot, not both modes of praise."
+ ],
+ "summary": "Rabbi Mizrachi explores different expressions of praise in Tehillim, focusing on the terms Shir and Zimra (or Mizmor). He compares songs with words and wordless melodies to the distinction between verbal crying out and non-verbal screaming. He also discusses how these two modes of praise connect to the Sephardic tradition of Maqamot and why Tehillim alternates between Shir Mizmor and Mizmor Shir.",
+ "subjects": [
+  "Shirah and Zimrah",
+  "Tehillim",
+  "Shir Mizmor and Mizmor Shir",
+  "Shav'ah and Se'akah",
+  "Levi'im in the Bet HaMikdash",
+  "Maqam in Tefillah",
+  "Wordless song and melody",
+  "Praise of Hashem"
+ ],
+ "questions": [
+  "What is the distinction between Shirah and Zimrah in praising Hashem?",
+  "How does singing words differ from a wordless tune in prayer?",
+  "How do Shirah and Zimrah compare to Shav'ah and Se'akah?",
+  "How does the Sephardic custom of the weekly Maqam connect to the concept of Zimrah?",
+  "Why are the phrases Shir Mizmor and Mizmor Shir found in different orders in Tehillim?"
+ ],
+ "quality": "poor",
+ "terms": "hashem sometimes words music find mizmor shir concept different feelings person zimra hes zimrah deep feel king land put singing song specific tune word called course feeling makams maqam place shirah start times whats beauty close comes connected endless ends feels however longer means mentioned people properly represent represents saren shira similar sing starts state thankful thanking thats time verbalize week weve whereas whos ability able allow alone begins beit berachah bye calls cannot cant cap certain climbs comms concepts connection connotes considered continue day depth difference direction directs discussing dont door else emotions even every explains express extremely finger formulated giving goes good hamikdash happened happy hashabbat humming hysteria hysterical inyan itself jews korah ladder lbne level leviim makam mention moment morning opposite orders past power powerful praise praises praising present professionals rabbi reach refers royalty sadder sakah saratmaqamda saying scale screaming sephardic serious shabbat shavaah shavah shida shire siakah situations slammed someone still tefillah tehillim tephira thank thanks therefore theres thought together torah understand used welcome within without wonderful yom",
+ "words": 777,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
