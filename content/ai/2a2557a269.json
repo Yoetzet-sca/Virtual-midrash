@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3L6PSN0HgM73iZxVhJVI9j",
+ "title": "Mr. Sammy Saka – Pirke Abot 3:3 “Torah at Our Table”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirke Abot 3:3 and the Shekhina",
+   "about": "Mishna text, two people learning Torah, and the Shekhina"
+  },
+  {
+   "at": 185,
+   "title": "Understanding Moshav Lesim and Midrash Shemuel",
+   "about": "scoffers, Amalek, Midrash Shemuel, and scholars communicating"
+  },
+  {
+   "at": 421,
+   "title": "Torah at the Meal Table",
+   "about": "avoiding mocking others, Lunch and Learn, and Friday night"
+  },
+  {
+   "at": 704,
+   "title": "Shekhina and Torah Hayim",
+   "about": "Hashem resting between people, Torah Hayim, and humility"
+  },
+  {
+   "at": 880,
+   "title": "Torah Study by Oneself",
+   "about": "recordings, car rides, and classes everywhere"
+  },
+  {
+   "at": 991,
+   "title": "Yosef's Brothers, Perashat Yitro, and Respect",
+   "about": "speaking peaceably, Perashat Yitro, Gemara, and being together"
+  },
+  {
+   "at": 1133,
+   "title": "Torah Values and Montauro Jerusalem",
+   "about": "children, different schools, Torah values, and Montauro Jerusalem"
+  }
+ ],
+ "unsupported": [
+  "contrasting",
+  "emphasizes",
+  "behavior",
+  "oneself"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses the teaching from Pirke Abot regarding two people who sit together with words of Torah between them, contrasting it with a session of scorners. He examines an explanation from Midrash Shemuel about scholars who do not speak to one another, explaining how Torah should bring peace and respect. He emphasizes speaking words of Torah at the Shabbat meal table and bringing Torah values into everyday behavior.",
+ "subjects": [
+  "Pirke Abot 3:3",
+  "Midrash Shemuel",
+  "Moshav lesim",
+  "Shekhina",
+  "Torah at the Shabbat table",
+  "Perashat Vayesheb and Yosef's brothers",
+  "Perashat Yitro",
+  "Torah Hayim and humility"
+ ],
+ "questions": [
+  "What does Pirke Abot mean by a session of scorners?",
+  "How does Midrash Shemuel explain scholars who do not speak Torah to one another?",
+  "Why is it valuable to speak words of Torah at the Friday night dinner table?",
+  "What reward is given to an individual who studies Torah by himself?"
+ ],
+ "quality": "good",
+ "terms": "torah people theres table theyre thats different even might rabbi talking ideas talk thank words hashem sitting values another opportunity person time today friday night types called feel studying word class community dont good life make respect scorners session shabbat sit someone strong tell together value classes everybody fear important need next shul topic better build cant children communicating day echad find great hours idea interpretation learn learning listen mocks problem rabbis scholars scoffer teach twitter use utilize went whether afternoon amalek arrogance arrogant believe blah books certain come deeper definitely doesnt every feels getting hes likes mock opinion peoples place popular possible put ready reward saturday saying schools share shekhinah shes should sometimes speak start superior telling todays ways week whatever according allah amazing away back belittles big bin book breaking bring bringing burger came continues corner created dinner disagree divine driving education eight english enjoys ethics exactly fish fuel fulfilling god greater grew ground guys happened hat hayim hear heard interpret kinds later learned lev level looked lunch meal minutes mishnah mocking monumental moshe mother name nicely opinions order ourselves persons positivity pray presence purpose putting school scorer section send sharing shekhina shemuel someones specials spoke study tape text though thought throughout times type understand unfortunate unfortunately unified used using werent wife year youre abiy able absorb absorbed access accomplish acknowledge adam adamant advertising ago alav always anyone apartment archibald ashby asked auction available avot bad badad band bar barqa baruch basketball batting bav bdra bed beefing beer behave beloved benihim binaen binhem blessed bram bristles britain brooklyn brought built buy calling car center chabim cheering chinese city clash classmate closely coincidence comes coming commentator communication concentration conclude connect contribute couldnt crazy daaf daph days delicious deposit deserve develop difference direction done drives dweck egypt eisim either else emben enjoy ever everybodys everyone everywhere example exist explains families famous father filo fine fingertips first food forget forth fortunate fortunately found freeing friend friendly fun game gemara general generation give goes gray guy haber hablessim halacha halakhi ham hanana hand hanging haninah hannah harizim harry hashanah hatred hats hearing hebrew help helped herself high hillel himself hit honest hort hows humility image imagine importance instagram instead interruptions invited involved item itself jcc jealousy jerusalem jewish joey kaddosh kassin kiddush kids known late lavinton led lesim letzut line listened listening listens live long look love loves madrasimu mary mashiach may meaning media men midrash million mind miracles mitzvah mitzvahs montauro months morals moshab moshad moshav moshev natal new nice nothing occupies offices omer ones open ordering overflowing owner page parashat part passed peaceably peker performed period personally pesach picard pkei point practice prayers present profusely puts rassim ravet read real reason received recognize refundable related remembrance reminding reserve respectful restaurant rests rewarded rise rosh route safe salem salt saw scarf scarfah scarper scorers seems sees sending sepul shabbats shake shanaim shanaimah shavuut shea shechina shem shenayim sheo sheveo shi shinayin shiyoshmin shiyoshvim shot shriya shunemat shuriyah signing single sites sits smell social solitude somewhere sorry source speaking speaks spending spiritual squander squonor stands star started steaks still studyers styles subject tables takes taking tanah tashava tbeto teaching texts thanked therell three thursday tisha tomorrow topics torao tore translated trash travel treat treating tversky unbelievable uses utilized valuable vayeship verse vetra veyidon victor videos viral visit vort vtorah walking weddings weeks whats wherever wide winning wives world wow wreck written wrote yadah yamsouf yde years yesheh yet yishpen yitro yomi yosef yoshifim youll youve",
+ "words": 3249,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

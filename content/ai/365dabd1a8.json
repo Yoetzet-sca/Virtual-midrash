@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2317004171",
+ "title": "Behukotai: Small Acts to Freedom",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Breaking the Yoke in Egypt",
+   "about": "slavery in Egypt and the pasuk in Parashat Behukotai"
+  },
+  {
+   "at": 45,
+   "title": "Rashi on Motot",
+   "about": "understanding motot as pegs or screws holding the yoke"
+  },
+  {
+   "at": 92,
+   "title": "Freeing Others with Small Actions",
+   "about": "changing perspective and reaching out to others"
+  },
+  {
+   "at": 201,
+   "title": "She'elat Shalom to a Mourner",
+   "about": "the prohibition against greeting an abel"
+  },
+  {
+   "at": 319,
+   "title": "The Value of Small Actions",
+   "about": "smiling, cards, and small gifts bringing freedom"
+  }
+ ],
+ "unsupported": [
+  "actions",
+  "forbids",
+  "even"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the phrase va'eshbor motot ulechem in Parashat Behukotai and Rashi's explanation of motot as the pegs or screws holding a yoke together. He discusses how small actions like smiling, calling, or sending a message can bring personal freedom to people in stressful circumstances. He also discusses why Jewish law forbids greeting a mourner in light of how even a simple greeting can change a person's mindset.",
+ "subjects": [
+  "Parashat Behukotai",
+  "Rashi on motot",
+  "Breaking the yoke",
+  "Freedom from Egypt",
+  "Laws of abelut",
+  "Greeting a mourner",
+  "Small actions and personal freedom"
+ ],
+ "questions": [
+  "What does the word motot mean in the pasuk about breaking the yoke?",
+  "How does Rashi explain the way a yoke was held together?",
+  "How can small actions help someone going through a difficult time?",
+  "Why is greeting a mourner forbidden in Jewish law?"
+ ],
+ "quality": "good",
+ "terms": "freedom need motot peg screw mourner breaking broke god instead perspective yoke youre adjusting altogether break different difficult egypt held life light lives means often pasuk personal rashi side source thats together yokes youll yourself additional allowed bondage bring certain difference enslavement grant greet halacha hello inspiration makes message might mindset new reality silence specific stressful suggests theyre thinking ulechem unfastening word year yisrael ability adjusted already altering alternatively although anew animal approach asked asur avel avelut away bechukotai beginning beyond bnai bnei breathe bringing broadly bsheelat call card change changing circumstances color depicting depression description detail differently dismantle doesnt dom downtrodden downtroddenness earlier egyptians eid elated enslaved entire envision envisioning erase experience extend fact feel field flowers forth free fresh gave general gets gift good granted happened happy hard helped heres holds imagery imagine interesting involved ive jewish larger laws look master mention morning mourning myself nail olam opens origins others ourselves outstretching parashat pegs people phone picture pleasant possibly proverbial pull quick rather realized rebuild relationship reminds resembling routine run saying seeing segues sending seriousness servitude shalom shover sides significance simply situation situations slavery slaves slightly small smile smiling solemn somber sometimes speak special specifically state stuck supposed takes tell telling tendency text theres told took tough transform transforming transitions true understand understanding unfasten used vaeshbor vaishbor vision whatever whole wont words works",
+ "words": 881,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

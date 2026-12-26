@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1JJCLRJzz5v6HAtsZtv6hs",
+ "title": "Rabbi Ike Hanon – Pesahim 43a-43b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Identifying the author of the Mishna",
+   "about": "Rav Nachman Rav Yehuda Rabbi Meir Rabbi Eliezer"
+  },
+  {
+   "at": 199,
+   "title": "A beraita supporting Rav Yehuda",
+   "about": "Kol mahmetzet mixtures Kutah HaBavri lav"
+  },
+  {
+   "at": 567,
+   "title": "Analyzing karet and outside ingredients",
+   "about": "Seor hametz gamur pasuk karet"
+  },
+  {
+   "at": 1043,
+   "title": "Inclusion of women in the prohibition",
+   "about": "word kol women negative commandment"
+  },
+  {
+   "at": 1234,
+   "title": "Obligation of women to eat matsa",
+   "about": "Rabbi Elazar Deoraita positive misva"
+  },
+  {
+   "at": 1332,
+   "title": "Tosafot on women and miracles",
+   "about": "four cups Megilla Hanukkah Sukkah"
+  }
+ ],
+ "unsupported": [
+  "dispute",
+  "follows",
+  "forbidding",
+  "applies",
+  "pesah",
+  "identifying",
+  "inclusion"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the dispute between Rav Nachman and Rav Yehuda regarding whether our Mishna follows Rabbi Meir or Rabbi Eliezer. He examines pesukim forbidding hametz mixtures and hametz nukshah, analyzing where a negative commandment applies and where karet applies. He also explores how women are included in the prohibition of eating hametz and the positive obligation of eating matsa on Pesah.",
+ "subjects": [
+  "Rav Nachman and Rav Yehuda",
+  "Rabbi Meir and Rabbi Eliezer",
+  "Hametz nukshah and tarobet hametz",
+  "Kutah HaBavri and Shekhat HaMadi",
+  "Lav and karet for hametz",
+  "Rabbi Elazar",
+  "Women's obligation in eating matsa",
+  "Tosafot on women and miracles"
+ ],
+ "questions": [
+  "Why does a beraita support Rav Yehuda over Rav Nachman?",
+  "What is the distinction between hametz that spoiled and hametz in a mixture?",
+  "How does the Torah teach that eating a mixture of hametz is a negative commandment without karet?",
+  "Why does the Gemara need an extra source to show that women cannot eat hametz?",
+  "How do we know women are obligated to eat matsa on Pesah?"
+ ],
+ "quality": "good",
+ "terms": "hametz pasuk thats dont eat rav mixture karet included women theres saying doesnt first question eliezer kol look mention commandment matzah negative problem gemara good real third torah use answer different source theyre youre comes even prohibition put spoiled sure yudah back chidush cut didnt include men nachman nukshah positive should still teach word love meir nabi take thought time whats anybody became bigger braithah eating end explicitly help lav mishnah mitzvah obligation outside since whether break bring case considered deoraita eats example excluded hamet hold mentioned rabbi rebbe seems seor separate tie yehuda ahmad anymore azhar barley cheta days dough eir else hes jewish level looking mahmetset makes meaning mentions miracle missing mitzvot mixed name need neutral obligated page rebim rebiy seven sukkot taught therefore though true went womens yogurt actual aim alav allah allow allowed alone amar amor another anyway arguing around ase author avyudah basuk become beraitah bimiir breadcrumbs cant caused chamehs chanukah chomets come correct cups day difference egil esther etc exempt extra form four gets give gmarah goes house key last learn learned line lord lost make matzot means megillah mikol number obvious ones opposite order pasukim pesach point powerful psukim rebimiir ribi role second sheken shows special supports talks teaches thinking three whos wouldnt yeast yezid yichametz absent achachamim achila achol active adding additional adumi agent agree aher ahmed ali almost along amen ammar angle anytime asheh ashi assume atena available avyudahs away baby baitah basukah batholchal batu bbatokhal bebatokhal becomes beer bekum ben better bicaret bidaita bilav bkum bmeir born bright britei call came camera cause chamat chamed chametz chanetz change chapter charles chathat chopped chritah clouds color combination coming commentaries connect cool dalit damar danny davar davdachman decreed delavnameh derav detarovet devar died differentiating direction divar done earth egem either emma enlisted enuhu equated equivalent ever everybody exception exclude factor fair famous fields figure final find five footnote found funny gamur geesh generals glory gmon gmonah gomed grab granted gravy great greek grew haadam haas habavri hachamets haimina hamadi hamas hamata hamesh hametzd hametzified hametzifying hamur har hashem hashtag hayavot head heart heels held helped helps hey hoil homer homet hudeen huh husbands ihachi ill ilmah imatza includes inferior ingredient ingredients initially inside instead interesting iqmala iruvu isha ishmael isho ive kalva kalvahomet kamashmalan kamur karit kavate kera khmadam kin kippur kosher koshiket kutah laka law left lehu less lesser lesson letle liquid listed loh lribiel machloka machmeset machmetset mada made mahmetz mahmetzat mahmetzet mahmetzit mahmoud makhlukah making man mar meh mets midrash might mikra mile minute miracles mistaken mitzri mix mkshay moment money moshe moulomar nashim nebel nechritah needed nefeshahi nero nuscha ochel okel omad oro participate passive pasukh pasukham people period person pin potion preet press prohibitions proof prove psuk putting qadet qana rabbeinu rabu rather read reason rebilias rebiyel reminder rid rule ruvo sagangamur sema seot seventh shechat shenei shivat showing shvamina sinai sins somebody somewhere sotichu specifically spot story straight stronger sukaf sukkah sweet tab tadoveth takes talking tamale tamul tanya taroavet tarovet tell thank theyve tochar tohanes tohelu took top tosafot transgress tried try trying tukhlu turning types understand using usually vachilat vada vehanen verav versa vice vinegar virayta vizetama vnechrita vnekhretah vote vyeshnan wait wanted wants wasnt ways wherever wide without woman work world worry wrong yamim yasu yechol yehudah yesh yeshnan yeshno yesterday yet yezer yom youd youve yubel yudas yudaz אבל בִּנִה נוּשָה",
+ "words": 3736,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

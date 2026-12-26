@@ -1,0 +1,89 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2316341450",
+ "title": "Bikur Holim - Visiting the Sick",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hashem Visiting Abraham Avinu",
+   "about": "Hashem visiting Abraham Avinu after his Berit Mila as the source for Bikur Holim"
+  },
+  {
+   "at": 113,
+   "title": "Walking in Hashem's Ways",
+   "about": "Gemara Masekhet Sota on emulating divine attributes like clothing the naked and visiting the sick"
+  },
+  {
+   "at": 220,
+   "title": "Rabbi Akiva and Practical Care",
+   "about": "Story in Masekhet Nedarim of Rabbi Akiva sweeping the floor for his sick student"
+  },
+  {
+   "at": 352,
+   "title": "Empathy and Praying for the Sick",
+   "about": "Personal memory of Rabbi Prague, the statement of Rav Dimi, and the Ramban on prayer"
+  },
+  {
+   "at": 479,
+   "title": "Timing and Visiting Hours",
+   "about": "Talmudic guidelines on not visiting during the first or last three hours of the day"
+  },
+  {
+   "at": 593,
+   "title": "Modern Halakhic Application and Prayer",
+   "about": "Rulings of Shulhan Arukh and Aharonim on hospital visiting hours and essential components of the misva"
+  }
+ ],
+ "unsupported": [
+  "biblical",
+  "origins",
+  "significance",
+  "laws",
+  "drawing",
+  "passages",
+  "sota",
+  "example",
+  "caring",
+  "rulings",
+  "essential",
+  "duties",
+  "help",
+  "showing",
+  "care",
+  "timing",
+  "modern",
+  "halakhic",
+  "application"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores the biblical origins, spiritual significance, and practical laws of the misva of Bikur Holim. Drawing from passages in Masekhet Sota and Masekhet Nedarim, he discusses the example set by Hashem visiting Abraham Avinu and Rabbi Akiva caring for his student. He highlights the rulings of the Ramban and the Shulhan Arukh regarding the essential duties of providing practical help, showing empathy, and praying for the sick.",
+ "subjects": [
+  "Misva of Bikur Holim",
+  "Walking in the ways of Hashem",
+  "Masekhet Sota",
+  "Masekhet Nedarim",
+  "Rabbi Akiva",
+  "Abraham Avinu",
+  "The Ramban (Nahmanides)",
+  "Shulhan Arukh",
+  "Bet Yosef",
+  "Prayer for the sick",
+  "Visiting hours in Halakha"
+ ],
+ "questions": [
+  "Where in the Torah do the Hakhamim find the basis for the misva of Bikur Holim?",
+  "What practical help did Rabbi Akiva provide when he visited his sick student?",
+  "According to the Ramban, does a visitor fulfill Bikur Holim if they do not pray for the patient?",
+  "Why does the Gemara caution against visiting the sick during the first and last three hours of the day?",
+  "How do the Aharonim apply the Gemara's visiting hour restrictions in modern hospital settings?"
+ ],
+ "quality": "good",
+ "terms": "dont day gemara baruch cholim hours pray three bikur hakadosh mitzvah sick first rabbi visit holim life akiva conversation death didnt floor nachmani perform person ramban should truly words abraham bukoholim class clothing come even last people properly taught thats walk actions amen aruch bkocholim borei came cause heart kadosh masechet mind olam pasuk perhaps sefarim shi talk torah visiting walked adam adonai amar arumim ask avenue back beit best biker bill bkur blood breeze bring busy certain cited cites coming concludes continues days derici doesnt empathetic entire explain following foremost forth fulfill gave gimara good gorem grade halacha hayom heat himself hold important inspiration inspired instead kechom kol line lines looking make maran meaning mevaker middle mivaker morning nachat next nonsense outstretching permit point possible prague rabbis rahamim rather reason remember ruach shohan simple sotah spilling student students taholeh talked thankfully time together ways whatever whats writes yosef youre 10th 9th according addition address afata afatah afmem age alav alif although alunay amud another anyway artika assisting ata attempt avelim avinu aware bakashat based bat bedford bedroom beelonei beginning beings belit berura beseech beyond bkoholim body bookcases box breakfast brief bringing burned buy call called carefully chance chava check choleh chotzi circumstance cleaned clues commands commentary complimenting consuming continuing conversations course curtails daato dalit dchdi dea deathly dedicated derived derives diktiv dimi downtrodden ela elav elohim else empathy encasement engage eno ensues ensuing entered entrance envision especially explicitly expressed fact feeling find fire follow four fulfilled fundamentally gdolei gemaras genuinely gisei gives giving god goes guests haaharonim hachamim halakha halbish haleh halim hama hamidotav havent haya hear heaven home horaa hoto hour human ideal ill ilui importance importantly indeed individual initially innocent insignificant interestingly interpretation involved irrespective ishto jarring kedeh kedesh kept kot kover lamitea learn least lehalech lehi lemaase leolam light liked linda list listen live lived look looked lrachamim majority malbish mamre may means medha memory menachem mercy metim mevakere mevakesh might mila mimic min mivakere moment mop mopped mornings musa mystical nedarim need neglect neither never new ninth nishmat objective old ones opened opens ourselves peak performance performed performs phone physically piko place points poschim prayed prayer praying probably provided proxy punchline purpose purposes rahanim ramah rav ravdimia read recovery referring regards regrets remarked result righteous sadik saif schedule scholars school seem send separately serve shafika shel shelo shinlamidhev shinnah shoot shot shulchan significantly siman simanshin someone son story strength stressed stretch strong sweep sweeping swept telling tells theyre thinking third todays told took transpires try understanding vast vayera veebakesh veod veurhim visited vyachol vyoredea wake wasnt weak went wife within work wouldnt yaas yalbishem yamut yatriya years yechaven yeshivat yesterday yihyeh yore youll yourself zimman",
+ "words": 1722,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

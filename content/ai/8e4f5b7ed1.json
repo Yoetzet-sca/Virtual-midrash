@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3Tkk6nQmeLnrKaj7mNGIc0",
+ "title": "Mr. Sammy Saka – Pirke Abot 3:4 “Elevating our Dining Room Tables”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirke Abot 3:4 and Rabbi Shimon Bar Yochai",
+   "about": "Mishna text, Rabbi Shimon Bar Yochai, dining room tables"
+  },
+  {
+   "at": 98,
+   "title": "Offerings of Dead Idols and Perashat Balak",
+   "about": "Zibhe metim, Perashat Balak, 24,000 people, idolatry"
+  },
+  {
+   "at": 192,
+   "title": "The Significance of Three People and Zimun",
+   "about": "Group of three, Zimun for Birkat HaMazon, minyan of ten"
+  },
+  {
+   "at": 346,
+   "title": "Family Shabbat Meals and Turning Off the TV",
+   "about": "Marriage in 1991, talking on Shabbat, no TV, children at table"
+  },
+  {
+   "at": 599,
+   "title": "The Table in the Bet HaMikdash",
+   "about": "Sanctifying the dining room table like the Bet HaMikdash altar"
+  },
+  {
+   "at": 698,
+   "title": "Perashat Mishpatim and Presenting Torah",
+   "about": "Setting the table beautifully, teaching Torah in an appealing way"
+  },
+  {
+   "at": 800,
+   "title": "Elevating Tables for Rosh Hashanah",
+   "about": "Sharing Torah at holiday meals, Rosh Hashanah books, Sedaka"
+  }
+ ],
+ "unsupported": [
+  "phrase",
+  "form",
+  "must",
+  "feed",
+  "turning",
+  "family"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses the teaching of Rabbi Shimon Bar Yochai in Pirke Abot 3:4 regarding the spiritual level of a dining room table where three people eat together. He connects the phrase about offerings of dead idols to Perashat Balak, explaining that three people form a group for Zimun and must feed the soul alongside the body. He also shares how turning off the TV and sharing Torah with children elevates the table like the Shulhan in the Bet HaMikdash.",
+ "subjects": [
+  "Pirke Abot 3:4",
+  "Rabbi Shimon Bar Yochai",
+  "Perashat Balak and the 24,000",
+  "Zimun for Birkat HaMazon",
+  "Body and soul at meal tables",
+  "Shabbat table without TV",
+  "The Shulhan in the Bet HaMikdash",
+  "Perashat Mishpatim and presenting Torah",
+  "Rosh Hashanah preparation and Sedaka"
+ ],
+ "questions": [
+  "Why does the Mishna compare eating without words of Torah to offerings of dead idols?",
+  "What is the significance of three people eating together at a table?",
+  "How can a family dining room table be made like the Shulhan in the Bet HaMikdash?",
+  "Why does Perashat Mishpatim describe presenting Torah like setting a table?"
+ ],
+ "quality": "good",
+ "terms": "torah people words three make rabbi shabbat table tables important shimon spoke great elevate talking tell thats understand dining dont even idols room went back bar cant children cool dead game hashanah holidays need night rosh share theres time away care connecting continue eventually give good hashem importance long opportunity sacred should take talk unbelievable used yochai always amazing ask ate beginning bigger certain games getting given gives group ideas learn life listen married newspapers omer ourselves pay playoff rabbis school serving shared soul stayed sure talks telling thank together whether year abishamon amazon august beautiful begin beit big bodies charity classes close come community connection constitutes course eat enjoy especially everybody example families flight food friday gathering generation goals hamikdash harder hawaii hearing holiday hours immune items kids learned level lost magifah means mishnah mitzvah never nice nobody number offerings pekat person place raise remember series set shohan shulchan someone special spirituality stopped students taking tassim teach theyre thursday times today toward true week whatever won world years youre zimun 4th 90s abdeh absence achlu afternoon akdash ala alan along already altar although amru another answer anymore anyone anytime arch arrows assault attention aura baab balak barachai barachot battling became bech becoming believe best bethlehem bkata blessed body books borrow brenda bringing came car cave challenged challenging charities charles check chevette chizuk choose class clean combined compared comparison connect connected consuadros continues couple crazy create dallas dating david deep didnt direct discussing disrespect dreams driving early easier eaten eating either elevating elliot elohim else ever every everybodys everyone everyones exhibition expand fantastic fasulya feast filth fine fire first firsthand five flights fourth fulfilled full giving goal grave guys hadith hadshahba hamishpatim hamotzi happiness hard health hear hide high higher hillel himself history holy homer homes honeymoon house however humility idea ill ilu immersed incredible indulge inspire institution invited invoice involved item join kava knew knicks knows laam last left lezevche libraries light lights list look love lugba makes making mansour master mazun meals meitim metin mets mezhubhahe middash midian minutes minyan mishpatim money needed new newspaper nicely nothing numbers omnipresent open ordinances outside paddock parashat parts passage passed paying peace pekab pesut picked picture pinchas pitching placing play playoffs pray prayer present presentation probably put read recite recordings regular represented respect review run running sacrifices sammy sanctified sarah saturday saw saying score season section seeing segula send sense shana sheraton sheva shofar shokhan shoot show shuhad shul significance significant silichot similar simple sit sitting slate small spirit spiritual stakes stands start study studying success summer sunday synergy taxes temple test third though thought tibet tisha title todays told took top tova traditions treating tremendous trip trust try tvs twitter uncle understanding understood unfortunately unless useless usually utilize values var vatikrena vela vessels victor vomit vow walking wasnt watched whats whos wife wish wishing without wont word work wow yankee yankees yeshiva yitzhak zakat zepchei zipcheh",
+ "words": 2481,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

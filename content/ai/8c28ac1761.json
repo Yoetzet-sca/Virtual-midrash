@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2319153875",
+ "title": "Bikur Holim - On Your Own or With Others?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Sheiltot on Bikur Holim",
+   "about": "obligation to visit the sick together with others"
+  },
+  {
+   "at": 119,
+   "title": "Safnat Paneah on Plural Visiting",
+   "about": "Perashat Vayehi and Masekhet Baba Kamma"
+  },
+  {
+   "at": 244,
+   "title": "The View of Yosef Ometz",
+   "about": "reasons to visit a sick person alone"
+  },
+  {
+   "at": 291,
+   "title": "Gilyone HaShas and Igrot Moshe",
+   "about": "group prayer and honor of a Talmid Hakham"
+  },
+  {
+   "at": 400,
+   "title": "Honor and Personal Involvement",
+   "about": "the Rambam on Shabbat and the Hafetz Hayim"
+  },
+  {
+   "at": 520,
+   "title": "Hakham Ovadia Yosef in Hazon Ovadia",
+   "about": "assessing the needs of the sick person"
+  }
+ ],
+ "unsupported": [
+  "alongside",
+  "shares",
+  "depending",
+  "involvement"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether the misva of Bikur Holim should be performed alone or together with others. He discusses the view of the Sheiltot alongside discussions by the Netziv, Safnat Paneah, Yosef Ometz, Gilyone HaShas, and Igrot Moshe. Finally, he shares the approach of Hakham Ovadia Yosef regarding how to visit a sick person depending on the circumstance.",
+ "subjects": [
+  "Misva of Bikur Holim",
+  "Sheiltot",
+  "The Netziv in Ha'amek She'elah",
+  "Safnat Paneah on Perashat Vayehi",
+  "Masekhet Baba Kamma",
+  "Yosef Ometz and Sefer Hasidim",
+  "Rabbi Yosef Engel in Gilyone HaShas",
+  "Rabbi Moshe Feinstein in Igrot Moshe",
+  "The Rambam and the Hafetz Hayim",
+  "Hakham Ovadia Yosef in Hazon Ovadia"
+ ],
+ "questions": [
+  "Should a person visit a sick person alone or with others?",
+  "What allusion in Perashat Vayehi connects Yosef taking his sons to Bikur Holim?",
+  "Why does the book Yosef Ometz argue that one should visit a sick person alone?",
+  "How does Hakham Ovadia Yosef explain when it is best to visit alone or in a group?"
+ ],
+ "quality": "good",
+ "terms": "words together gemara person sheil sick others yosef thats needs should specifically tot youre yourself another book hes people rabbi shouldnt talmud best better cant early even first mitzvah pasuk chaim doesnt foremost hacham hafez later meant might sourcing talking time yisrael accompanied akiva bet chacham cholim hakam harambam himself ideal important itll mention morning never often ometz organizing parashat plural point pray refers regards shabbat sheiltot situation speak suggest suggests talmid tend theres torah yeshiva aleph alone alternatively amen argue assist bava believe bikur bkoholim bkuholim bkurhalim books circumstances come commentary concept couldnt course describes difficult done dont effect find fulfilling furthermore germany good great halakha hashas head honor individual individually kabod kibodo leshayuleh lives masechet means moshe per performed pesukim physical physically radin ravahaygon reason reasoning reminds result safinat sanctity saw seems sheiltah significant solo sons sorts suggesting take talk themselves theyre toth toto understanding weve writes written yelech zehu 17th acceptance act acting actions adonai affect afkoth aharonim ainaf allude almost alternative although animal answered application apply approach appropriate appropriately around ashe assess attributed avicha avilut avoiding back baruch based bayit beginning beit bekasira ben berachot biko bikohaleen birosho bkuhudim blessings breakfast bring build bukur byisrael called came case century certain chaotic choleh chubah circumstance cites class compete composed counter crazy curious daf dafkov days deas decide dedicated defined deflection depressed derasha derashah derech didnt different differently directly dishonoring dweck easiest eastern easy end engage engel ephraim europe explained explains extreme fact father feel feeling feinstein finds fish fits floors following former found founder gave gemarot generations giliyone gimal give gives gone greatest haamek halakhash halakhic halim hard harosh hasidim haylik hazon hear helek hilchot hine holiness honorable honors humility hundred ideally igrot imagine iman imoraim importantly indeed inquire inspiration instead interesting interestingly interpretation join kaf kamah kamand kasira kedoshim kevodo kibod koseb lametet large last latter lawrence learned left lift likewise line live lmaaseh lonely make makes man marriage massechet matter mechayivan mehayivin members menashe merle messenger mopping mornings natan need neeman nidarim nitziva nods nonetheless obligation old omit omits omitz opposed opposite order paaneach paaneh page part passion perhaps peter piety points poskim poskin possible post posthum praiseworthy praying preparation presence proof proper question quick quote quotes rabbeinu rabbis ragutjava rather rav read reasonings reasons referring relate resh rimazim rishonim rosen sacred sadigim safe salt scholar second secondly sefarin sefer sending seriously shamefully sheelav sheelot sheelotu shield shiil singeing size smile somehow sound spirits spite square still story student suggestion summarizing supposed sweeping tachat takes talked talks tamid taught tehiu tells ten tending terms teshubot though three tok understand upcoming upon vadya vadyan valashin vaychid vayechi veamen veolam visited visiting walking wanted wasnt waxman went whatever wise wonders work writing writings wrote years yehuda yel yelchu yilione yitro yoreh zeho",
+ "words": 1929,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
