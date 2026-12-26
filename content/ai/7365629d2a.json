@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ghvieuuaa",
+ "title": "Tefillah: The Power of Short and Focused Prayers",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 15,
+   "title": "Rabbi Eliezer on Long and Short Tefillot",
+   "about": "talmidim, Moshe Rabbeinu, forty days, Miriam, five words"
+  },
+  {
+   "at": 113,
+   "title": "Sword and Bow: The Comparison of Ya'akob Avinu",
+   "about": "Ya'akob Avinu, beharbi ubekashti, Targum, bitzloti ubaoti"
+  },
+  {
+   "at": 164,
+   "title": "One Shot and One Stab: Avner and Kayin",
+   "about": "bow and arrow, deer, Avner, fifth rib, Kayin, Hebel"
+  },
+  {
+   "at": 218,
+   "title": "Menashe Learning from Eliyahu",
+   "about": "boiling pot, Abodah Zarah, Eliyahu mocking nebi'im, Hashem hears"
+  },
+  {
+   "at": 322,
+   "title": "Sending Tefillah Straight to Hashem",
+   "about": "kavana, arrow, address, Menashe, Hashem answering"
+  },
+  {
+   "at": 373,
+   "title": "Two Types of Tefillah",
+   "about": "gadol, Rosh Hashanah, mahzor, ma'arich batefillah, Moshe Rabbeinu"
+  }
+ ],
+ "unsupported": [
+  "passages",
+  "citing",
+  "gives"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses Gemara passages regarding whether prayer should be long or short. He explains the comparison of tefillah to a sword and a bow and arrow, citing Ya'akob Avinu, Moshe Rabbeinu, and Menashe. He describes how kavana gives power to a prayer of a few simple words.",
+ "subjects": [
+  "Rabbi Eliezer and his talmidim",
+  "Moshe Rabbeinu praying for Miriam",
+  "Ya'akob Avinu and beharbi ubekashti",
+  "Targum on bitzloti ubaoti",
+  "Avner and Kayin",
+  "Menashe in the boiling pot",
+  "Eliyahu and the nebiim of Abodah Zarah",
+  "Two types of tefillah",
+  "Kavana and hitting the target in prayer"
+ ],
+ "questions": [
+  "What did Rabbi Eliezer say to students who complained about a Hazan praying too long or too short?",
+  "How did Ya'akob Avinu compare tefillah to a sword and a bow?",
+  "What did Menashe learn from Eliyahu about prayer?",
+  "Why can a prayer of five words be answered by Hashem?"
+ ],
+ "quality": "good",
+ "terms": "tefillah person arrow hashem hes long someone praying told moshe pray rabbeinu bow menashe speak thats trying use gemara good prayed prays sent theres able guy inyan rabbi sword tells went address another answer certain doesnt eliyahu hit kill knew knows maarich nothing obviously shot student time words anavi answers avinu avner avodah bang cain concentrated concentration day didnt end finished five front hand hazan hell however learned mechaven message mind naref need needs next place power referring saying shoots short shorter sleeping special specific stab straight takes target teach tefilot times took torah type using whos zarah abel abodah abu aizid ali already always anala answered arrows beautiful becharbi beliezer bet bileadzah bitzloti boiling brother burning business busy cant care children church come comparison concentrate concept conquered continues couldnt david days dazaras deer die died different done dont doors echad eliezer enough exact exactly explain extra fast feeling fifth find flies focus food formula fun gadol gamal god goes golden hamelech hanala happened hashanah healed hear hears heavens hebel hergesh hits israel kavana keep kelum lands lasof longer longest looked louder maamash maarik maaseh made mahzor make man menasheh met middle miriam mmoshe mocked mocking morning mosheh naana neshama neviim night nights people perfect pot potency potent prayer put puts question rabbenu rabi real rest rib rosh saw scream seasoned send sending set shoot shooter shortest should shouldnt show side sidur sign simple sister situation somewhere specifically spot stabbed started story strength students supposed taking talking talmid talmidim talmud talmudin targum taught teaching tefilah telling therefore translates turned types ubaoti ubekashti understand understanding understood upset wake walked wasnt weve whats wonderful yaakob yaakov yezer yom yotar youre zaraab אשר בחרבי האמורי ובקשתי לקחתי מיד",
+ "words": 1330,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

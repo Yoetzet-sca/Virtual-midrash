@@ -1,0 +1,87 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2CssQ9yuip5BBQwenKkT13",
+ "title": "Rabbi Ike Hanon – Pesahim 37b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Me'isa, Halita, and Hafrashat Hallah",
+   "about": "scalded dough Bet Shammai Bet Hillel"
+  },
+  {
+   "at": 142,
+   "title": "Tannaitic Opinions on Pan vs Oven",
+   "about": "Rabbi Yishmael ben Rabbi Yose Hakhamim"
+  },
+  {
+   "at": 236,
+   "title": "Resolving Apparent Contradictions",
+   "about": "Shemuel Rabbi Yehoshua ben Levi"
+  },
+  {
+   "at": 424,
+   "title": "Challenging Rabbi Yohanan on Pan Baking",
+   "about": "Rabbi Yohanan Resh Lakish ma'aseh ilfas"
+  },
+  {
+   "at": 669,
+   "title": "Rebaking in an Oven and Perashat Behukotai",
+   "about": "Rabbi Yehuda Rava Tokhaha oven requirement"
+  },
+  {
+   "at": 882,
+   "title": "Modern Applications and Kohanim Eating Hallah",
+   "about": "bagels babka the Rambam Hus LaAres"
+  }
+ ],
+ "unsupported": [
+  "known",
+  "misva",
+  "debates",
+  "resh",
+  "cooked",
+  "finishing",
+  "validates",
+  "verse",
+  "note",
+  "consumption",
+  "land",
+  "israel",
+  "hafrashat",
+  "tannaitic",
+  "resolving",
+  "apparent",
+  "contradictions",
+  "modern",
+  "applications"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explores the Gemara on Pesahim 37b analyzing whether scalded or boiled doughs, known as me'isa and halita, meet the halakhic definition of bread for the misva of Hallah. He reviews the debates between Bet Shammai and Bet Hillel, as well as Rabbi Yohanan and Resh Lakish regarding whether items cooked in a pan can be considered bread. The class also discusses whether finishing dough in an oven validates it as bread according to the verse in Perashat Behukotai, concluding with a note on the consumption of Hallah outside the Land of Israel.",
+ "subjects": [
+  "Pesahim 37b",
+  "Me'isa and halita",
+  "Ma'aseh ilfas (dough cooked in a pan)",
+  "Hafrashat Hallah",
+  "Bet Shammai and Bet Hillel",
+  "Rabbi Yohanan and Resh Lakish",
+  "Rabbi Yehuda and the Tanna Kamma",
+  "Perashat Behukotai",
+  "The Rambam on Hallah in Hus LaAres"
+ ],
+ "questions": [
+  "What is the difference between me'isa and halita regarding dough preparation?",
+  "Does dough cooked in a frying pan qualify as bread for the obligation of Hallah?",
+  "How does baking dough in an oven after preparing it in a pan affect its status as bread?",
+  "What verse from Perashat Behukotai is cited to define what is considered bread?",
+  "Why is Hallah burned today rather than given to Kohanim to eat?"
+ ],
+ "quality": "good",
+ "terms": "bet bread oven rabbi thats meisa saying theyre made doesnt exempt obligated pan shammai make dont first hillel yohanan question flour halita halitah should tanakhama whether second whats chala end opinion opinions opposite patur pen theres according cant difference flip gemara meaning sense tanakama whatever yudah back bake baked boil care contradictory exempting father frying give hes hilal khalita lechem name put yochanan agree ben boiled boiling braita chachamim didnt different eat even exempts fas fried gmanah hanan hey holds kohanim kohen ladies line look misa obligate obligates obligating people ribi save took water work yoseh zewa able allowed amar anyway arguing away azoa azor babka bagel bagels baking based bea beit benayu betilel beudah bidaita bitanur bothered braithah bring budah challah chayav defend defended defense definition done dough elfaz eshlakish exact exactly exempted fast firewood halah hayab helps ika initially isa ishmael khalithah lines maase maisa makes makhluket making mas masih meet must myself nabi never number omer ones onto pans pasuk pointing poor rambam read rebbe rebiyah shen shots similar son still talking tanaim taught therefore thick tilel type uda use whoever without works yesterday yishmael yosea youre abu achlokah afya against agrees alav amarava amnila amount another answer anymore aritz ask asked assumption ate aviv bail bakery bbudah bdaitah bechamai become beginning benita beth bethuliel betramay beuda bilfas bilfass biudah bother brought buddha burned byohanan called chalita challenge chalutah charles chemai choppy chuzadis clarity comes confusing considered couple crazy curses cut debut develop dha disagrees earned eating ebi echadzeh elfas eliyahu euda everybody example explains extension ezua far figuring finally flopping forbid forth fully galitah gave gmana gmanach gmonah god goes guys gwana hafreshah hafreya hala halachic halakhic half halithah haluta hamann hame hanam happening havashah havrashah hayad hayav hayavin hayim haynu hayyav heated help hilel himself hold hot ishlakish isnt issue item kadui katani kedah kemachloket khala khutzla kwanim lakish last later learn learns levi liftor light liking longer losa maasea machlok machlokah machloket mans matter matters matzah mechaimin mechaydinu mentioned mesa messiah metive mihat miikara miisa minute mishish mishum need neither nesh next nothing nyu omriyeam order outset outside page parashat paturd pekhukotai perfect pezo pituit place possible potrin potrinu previous problem proper putting questions quote rabi raja rava ray reading reason reasons rebaked rejection rich rishakish rishrakish salvaging savad saw season sees sephardic several shabbat shahala shamay shamayi shasaan shema shemai shemaim shemani shemayim shmael shmuel shot shuftad since sorts sound speak speaking squalded squalding step story stuck sure survival take takes talk tameh tamulomar tanakamah tanakh tanayim tanur tarakaman tarek tarekama tavra teach ten terms theory thinks though tirumah tochacha tomorrow tradition traditions turn unclear vechadzeh vedaita veezua version vetavra vtavrah wait wants ways went weve women word words yehuda yeshua yifas yifat yochalaam yosef youll yourself yudha zeva",
+ "words": 2696,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
