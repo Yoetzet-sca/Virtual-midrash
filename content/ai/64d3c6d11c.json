@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3Da149Wmk27iZ4CszwuYIO",
+ "title": "Rabbi Joseph Dana – Berachot 21b (II) | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Baal Keri in the Mishna",
+   "about": "Baal Keri, Berachot, Tanna Kama, Rabbi Yehuda"
+  },
+  {
+   "at": 354,
+   "title": "Ben Azzai and Rabbi Yehuda on Semukhim",
+   "about": "Ben Azzai, stoning, linked pesukim"
+  },
+  {
+   "at": 453,
+   "title": "Debarim and Linked Pesukim",
+   "about": "Moshe, Debarim, semukhim, Rabbi Yehuda"
+  },
+  {
+   "at": 597,
+   "title": "Anusat Aviv and Mefutat Aviv",
+   "about": "rape, seduction, father's wife, Tanna Kama, Rabbi Yehuda"
+  },
+  {
+   "at": 972,
+   "title": "Learning from the Connected Pesukim",
+   "about": "pesukim in Debarim, paying fifty, Rabbi Yehuda"
+  },
+  {
+   "at": 1428,
+   "title": "Question on Tanna Kama and Conclusion",
+   "about": "Tanna Kama, semukhim, Rabbi Yehuda"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "reciting",
+  "accept"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana examines the Gemara in Berachot regarding whether Rabbi Yehuda expounds on semukhim in Debarim. He explores the opinions of the Tanna Kama and Rabbi Yehuda concerning a Baal Keri reciting Berachot and whether a son may marry a woman his father raped or seduced. The discussion questions why Rabbi Yehuda would accept linked pesukim in one case in Debarim but not for a Baal Keri.",
+ "subjects": [
+  "Baal Keri",
+  "Rabbi Yehuda and Tanna Kama",
+  "Doresh semukhim",
+  "Book of Debarim",
+  "Berachot of Shema",
+  "Birkat HaMazon",
+  "Anusat aviv and mefutat aviv",
+  "Ben Azzai"
+ ],
+ "questions": [
+  "Does Rabbi Yehuda expound on semukhim in Debarim?",
+  "What Berachot may a Baal Keri recite according to Rabbi Yehuda?",
+  "Is a son permitted to marry a woman his father raped or seduced?",
+  "How does the Gemara connect the pesukim regarding rape and marrying a father's wife?"
+ ],
+ "quality": "good",
+ "terms": "woman father thats marry youre torah allowed dont good son wife yehuda doesnt rabbi devarim pasuk man relations connected question point back cannot expound fathers learn married problem raped aviv book day gemara learned according cant hold trying berachot rape shes anusat beudah hes keri look mother pesukim prove saying tanakh three animal baal comes days line marriage period prohibition rabbis seduced shema teach tells whats words yehudah answer call connect correct different doresh eshet even fact girl kamah marrying must never ones pay prohibited talking theyre whole witch wives allow already another asur beno called case clear come deal divorce gets holds money need next opinion prohibits put reb robe should sons stoning sure take thank therefore third tomorrow unless victims wants whos abid abiyah adam allowing azai becomes beehudah beforehand ben clearly comment cough decree didnt disagree eating eliezer exactly example expounds first future generations getting give halakha harsinai havent hekesh holding husband issue kid kiddushin killed lady law learning leave life linked lost means mefutat middle mishnah night oseid papers passuk payer penalty pesuchim pickle pisukim raising rapes ready reason reik rest review rule seduction seed seemingly separate sharing show simuchin simukhin sleep sleeps source states stone stop straight sukim taking tanakamah tanakhama tell telling theres time took used uses ways wide work yet abiyat abused acquire advantage afterwards agree alev allah along amad amarad amarav amen amid amudbe anusakeh anybody apply argument around arrived asked avi avid away baanusat bal balcony balkan balkany bazon beautiful bechad beehudahs beginning bekat belakot beloved benachot berahots better beuda biblical bihuda biloy books bottled brayta break bring brought bsekilah byehudah calling came charlie check children choice choose class coins connecting corner couldnt culture danish daughter death deducing degraded deoraitas detanya dips disagrees divari divinah divorced done doresht dorish dots earlier either emitting ended entire entity evarim ever every expelled factor factors fall fatima fesukim finds fistil flowing focused following fooled footnote forever front galit gama gidaal gimara gizr god guy halachic halakhic hamah hamas hamazonen hands happened happens harasinai harsin hashava hashem hasuk hattest hear held hell heres hesukimah hey high himself history hizayim howie ikach ill ima imah immediately interim ish isha ishet isur jeffreys jump kaf kama kamar kanaa kanath kerim khawat kids kinath kudabal land last later learns level link liptehen live lord love loyica loyikale machloket made main maith make makhluk makhlukah manner market marries megver men mentioned mentions million mishneh mission moshe moshes naivete near new nobody nosei nowadays old omed omission option orderly osel outlying outside package page panakama part pasukh pasuv pays people permissible permitted person persons pesachim pesukhin pet pinpoint pistol pistukhin pisutim place play powell precise proving pure purely purify purposes puzzle raised rationale rav raves received reek regular rejected rejects relationship remember resolve retire retroactively revealed room rules schools seems seminal semuchim semukhin semukim send separation session shata sheakol shiraa shochev shokhev short showed showing shows side simuchim since situation size sluggish small somebody sorceress sorry speech started stay still stole story stuck stuff success sukif suspend sword tanah tanaka tanakham taqarah taught team tebukim teddy terms tesla tesukim thinks thought today top torada traveling try turn turning type types tzami umefutat uncover uncovered understand unmephutet use value venatan victim violated virgin waiting walk wanted wasnt widening within word working world yabara yallah yamidlarov yechim yehudahs yesterday young younger yudah zera zero zom zoukir",
+ "words": 3632,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

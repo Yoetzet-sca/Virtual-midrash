@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:222H2x5sfCMlFeXfByx7As",
+ "title": "Daily Mishna #64: Peah 2:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Exceptions to Gate Separation Between Trees",
+   "about": "Reviewing gate separations and introducing exceptions"
+  },
+  {
+   "at": 47,
+   "title": "Rules for Carob Trees",
+   "about": "Carob trees seeing each other and planting distance"
+  },
+  {
+   "at": 97,
+   "title": "Rabban Gamliel on Olive Trees",
+   "about": "Giving Peah from one section for each direction"
+  },
+  {
+   "at": 144,
+   "title": "Derekh Emunah and the Olive Press",
+   "about": "Rabbi Chaim Kanievsky explaining olive tree sections"
+  },
+  {
+   "at": 236,
+   "title": "Opinion of Rabbi Eliezer ben Rabbi Sadok",
+   "about": "Citywide carob trees and the final Halakha"
+  }
+ ],
+ "unsupported": [
+  "situations",
+  "count",
+  "treated",
+  "reported",
+  "rules"
+ ],
+ "claims": [],
+ "summary": "This class analyzes Mishna Peah 2:4, focusing on situations where trees separated by a gate still count as a single field for Peah. It examines how carob trees that see each other are treated, as well as customs for olive trees separated by direction. The discussion also reviews the explanation of Rabbi Chaim Kanievsky, opinions reported from Rabban Gamliel, and the final Halakha.",
+ "subjects": [
+  "Mishna Peah 2:4",
+  "Carob trees",
+  "Olive trees",
+  "Separation by a gate",
+  "Rabban Gamliel",
+  "Rabbi Eliezer ben Rabbi Sadok",
+  "Derekh Emunah",
+  "Rabbi Chaim Kanievsky",
+  "Halakha"
+ ],
+ "questions": [
+  "When do carob trees separated by a gate still count as one field for Peah?",
+  "How did Rabban Gamliel give Peah for olive trees positioned in different directions?",
+  "Why does Rabbi Chaim Kanievsky explain that olive trees in one section of town unite as one field?",
+  "What position does Rabbi Eliezer ben Rabbi Sadok present regarding carob trees throughout an entire city?"
+ ],
+ "quality": "good",
+ "terms": "trees section give carob even field peah gate north olive town tree considered different long separate big fields theyre comes dont entire every gamaliel interwoven next sadok south thats theres within abangam branches city custom derech east fact fathers home huge lenient liel location mishnah olives ones person reb saw saying side still terms turn west ahat aleph amar answer automatically beautiful beforehand brought carib certain chaim clearly common consider continuously cover direction discussed distance doesnt earlier either eliezer emunah encompasses enough example exceptions factor far gave given giving halakha haruvin hidu impossible include kenievsky lahem likewise lzetim mifanashim name nothing notninn oil paah pea place planted press pressed previous rabban rabbi rambam rather rav ravon rebi ruach rule scenario sections separated separation serve shaar shayu shes since single son spot standing take tall tanaka taught though top totally types unique united uniting used usually vicinity vkol whats whatsoever words works yishnah",
+ "words": 911,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

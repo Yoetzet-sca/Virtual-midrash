@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:qqzrzhnea",
+ "title": "The 40 Year Commitment of Abraham’s Servant",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Studying Rabbi Yitzchak Arama",
+   "about": "consistency across the perush and approach to the perashah"
+  },
+  {
+   "at": 67,
+   "title": "Two Questions on the Opening Pasuk",
+   "about": "Avraham called zaken and blessed with everything"
+  },
+  {
+   "at": 196,
+   "title": "The Flashback Explanation",
+   "about": "interpreting the first nine pesukim as a flashback"
+  },
+  {
+   "at": 347,
+   "title": "Proof from the Words of the Ebed",
+   "about": "the story told to the family of Rivka"
+  },
+  {
+   "at": 452,
+   "title": "The Dedication of Avraham",
+   "about": "responsibility and finding the proper wife for Yitzchak"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "search",
+  "instructions",
+  "speech"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani explores questions raised by Rabbi Yitzchak Arama about the opening pesukim concerning Avraham and the search for a wife for Yitzchak. He discusses how Rabbi Yitzchak Arama views the opening instructions to the ebed as a flashback to when Yitzchak was born. The class details the supports for this approach from the speech to the family of Rivka and the lessons learned from Avraham.",
+ "subjects": [
+  "Rabbi Yitzchak Arama",
+  "Avraham",
+  "Yitzchak",
+  "Rivka",
+  "Ebed of Avraham",
+  "Perashah"
+ ],
+ "questions": [
+  "Why is Avraham described as zaken if that term was already used years before?",
+  "Why does the Torah state that Hashem blessed Avraham with everything when Yitzchak still needed a wife?",
+  "How does Rabbi Yitzchak Arama explain the first nine pesukim as a flashback?",
+  "What proof does the ebed provide when speaking to the family of Rivka?"
+ ],
+ "quality": "good",
+ "terms": "yitzchak avraham abraham wife years rivka story course old find hes important made questions thats ago family finding married swear time zaken age child describes long make needs proper sure answers arama flashback gives makes parasha perashah rabbi son task valuable abrahams arent asks brings come different difficult done eved first follows hashem home life may mentioning pesukim responsibility seriously someone term theyre whole woman already amazing another avot aware backdrop baruch beautiful calling calls certain compelling consistent convince difference dont especially even events evid explicitly fact finds following help ideas immediately land learn lesson live look mainly meod nine none particularly pasuk perush problem promise relevant runs saying sequence series should spouse stressed strong support supports thank theres theyve topic trying tzacharama wanted week word able advance aeved answer appoint approach approaches aram argument arguments asking assume authors aved avid ayved bakol beginning behave berach best birth bless born bring broad building bzhak called came cannot chacham chazak chizuk clearly comes coming commentary commentarys compromise consistency continue day dealt dedication deep derech derich details dilemma divine doesnt ebed either elements end entirety ever expecting explanation fast father fit fitting follow forward found gain give giving goal god gods gravity great happen happened happening hayal hope hundred importance insights instructing instructs interpretations intervention issue jewish job joining keeping later learning leave likely line lived lives lomar main making marrying meaning mentioned met miraculous mother necessary need next normal note opens order parameters parashah path people perfect period person peshat pesuchim philosophy place point possible prior proceeds proofs puts qualifications question raised realizing reason recognize remember ritzchak sarah second seem seems send sense serious severe shes shita show showing simple since situation solve special specific spelled stories strange strength strengthens stronger study successful supposed system take taken taking talking teach telling though throughout thus topics tremendous turn understanding unique upheld using usually vashem view waiting wanting weeks whats whoever wholesome year youre yubi zchak",
+ "words": 1719,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
