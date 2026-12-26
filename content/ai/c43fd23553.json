@@ -1,0 +1,95 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2373724136",
+ "title": "Moed Katan Daf 14",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 49,
+   "title": "Exceptions for Shaving and Laundering on the Moed",
+   "about": "Mishna exemptions for shaving and laundry"
+  },
+  {
+   "at": 304,
+   "title": "The Source and Reason: Lessons from Anshe Mishmar",
+   "about": "Preventing entry into the festival unkempt"
+  },
+  {
+   "at": 682,
+   "title": "Returning from Overseas: Vacation vs. Livelihood",
+   "about": "Traveling shelo bireshut and profit motives"
+  },
+  {
+   "at": 1120,
+   "title": "Haircuts for a Katan and Parallels to Abelut",
+   "about": "Rules for a minor and mourning comparisons"
+  },
+  {
+   "at": 1580,
+   "title": "Abelut on the Festival and Conflicting Misvot",
+   "about": "Simhat Yom Tob overriding individual mourning"
+  },
+  {
+   "at": 1735,
+   "title": "Does Nidui Apply During Hol HaMoed?",
+   "about": "Excommunication rules and Bet Din proceedings on the Moed"
+  },
+  {
+   "at": 2392,
+   "title": "The Status of a Mesora on Hol HaMoed",
+   "about": "Seclusion, purification stages, and offering sacrifices"
+  }
+ ],
+ "unsupported": [
+  "gemara",
+  "masekhet",
+  "exemptions",
+  "permit",
+  "individuals",
+  "traveled",
+  "prohibitions",
+  "halakhic",
+  "parallels",
+  "festival",
+  "impacts",
+  "mesora",
+  "exceptions",
+  "lessons",
+  "anshe",
+  "mishmar",
+  "returning",
+  "livelihood",
+  "haircuts",
+  "conflicting",
+  "misvot",
+  "status"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the Gemara in Masekhet Moed Katan on Daf 14, focusing on the exemptions that permit shaving and laundering on Hol HaMoed. The discussion addresses individuals who traveled overseas, the underlying reasons for the rabbinic prohibitions, and the halakhic parallels between Hol HaMoed and the laws of abelut. Rabbi Soffer also explores how the festival impacts someone in excommunication (nidui) and the purification process of a mesora.",
+ "subjects": [
+  "Moed Katan Daf 14",
+  "Shaving and laundering on Hol HaMoed",
+  "Anshe Mishmar",
+  "Returning from overseas (Medinat HaYam)",
+  "Traveling for basic livelihood versus extra profit",
+  "Haircuts for a katan on the festival",
+  "Laws of abelut compared to Hol HaMoed",
+  "Status of nidui on the festival",
+  "Purification of a mesora on Hol HaMoed"
+ ],
+ "questions": [
+  "Why did the Hakhamim prohibit haircuts and laundering garments on Hol HaMoed?",
+  "Under what circumstances is someone returning from overseas permitted to shave during the festival?",
+  "How do the exceptions for grooming on Hol HaMoed parallel the laws of abelut?",
+  "Does a person placed under excommunication (nidui) remain restricted during a festival?",
+  "Is one permitted to cut the hair of a child (katan) during Hol HaMoed?"
+ ],
+ "quality": "good",
+ "terms": "allowed shave thats hes guy cant case means therefore theyre clothing holiday need dimatorzok youre business katan went abelut made people back comes doesnt ict inference mishnah vacation whatever born correct didnt excommunication guys laws money should talking use allow avelut cholmoyed delay different dont eshut explained fine kid matter moed mutar obligated part proof rabbi reason remember statement still tell theres whats abugate according ahead already anshem apply asher ashi available away bamoed better body brings busy call cholem choose come coming connected days dealing define desire discuss else everybody everyone fall far feels forgiveness give good hair happens hayab hey idea jump list lost machok mahana mishman nidui oed ones opinion others outside person process question restart richie second shalosh shaved shiloh someone source tamer tara tear temporarily thought time towels version walls whos wont word abilut abused achol added age almost along answers anus anybody anymore anyone apologized appeased appointing araitah around arvacha asked assumption asurin ation automatically avel aventity avilut avinut barbers based beasting became bed bee beerudah behuda belt bereshut beuda bible bil birishut brain budah came chacham chachami chachamim chachanim chance charah chayav check chidush cholmo cholmur cholom chose clean cleaning closet clothes coffin considered continue course covid crane cut day deal defin defining depending desirut dies dirty divrei dry edith end enough etzorah even exactly example excommunicated explaining famous figure final find finest format found full ganeshut garment general gets glad gmanah god government hachamin haed hala halakhot halakhotu han hand harvahah harvahar hate high himself hint hit hitiru hittiru hold horma indefinite infer intercommunication isolation issue judge judgment judgments kata kataan katans keep kiriyah kshatza later launder laundering law learn least legamah legamre likes line look love machlok machloket mahlokit make makhlop making man mara matneh meant megalech menudeh mitah mitzvah must muta mutat myself nah nazir needed never news next nobody object obviously online opinions otherwise overseas owns passing pauses pes place prison problem profiting proper prove purpose purposes put putting rabbis read regel rei rule running saying seclusion sefer shape shehittiru shlo shoot shouldnt shul shvera sicket soon sounds spog sponge started starts story study support supposed sure tailor tall tameh test told totally towel trying understand understands understood usually varashu verdict versus wander wanted wash whole without wrong yehuda yehudah yeshua yom yourself אבל הידיים ולא עצמו",
+ "words": 5648,
+ "language": "ru",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3Twr8ZdWvTDB655UNOy2g6",
+ "title": "Rabbi Ike Hanon – Pesahim 45b-46a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Mishna's Contrast: Hamess vs. Tumah",
+   "about": "Questioning the link 'vechen le'inyan tumah' and Rav Yehuda's reading"
+  },
+  {
+   "at": 285,
+   "title": "Abaye's Explanation: Combining for Food Tumah",
+   "about": "Dough joining with other food to reach a kabeisah on Pesah versus the year"
+  },
+  {
+   "at": 578,
+   "title": "Rava's Explanation: Immersion of the Bowl",
+   "about": "Dough as a hasisa preventing valid dipping of the vessel in a mikveh"
+  },
+  {
+   "at": 720,
+   "title": "Rav Pappa's Explanation: Tumah from a Sheress",
+   "about": "Dough blocking or transmitting sheress impurity to the vessel, and commentaries"
+  },
+  {
+   "at": 1053,
+   "title": "Mishna: Basek HaHeresh",
+   "about": "Definitions of 'deaf dough' and assessing leavening through comparable dough"
+  }
+ ],
+ "unsupported": [
+  "distinct",
+  "amoraic",
+  "phrase",
+  "stuck",
+  "kneading",
+  "rules",
+  "pesah",
+  "intersect",
+  "immersion",
+  "shielding",
+  "status",
+  "doubtful",
+  "parallel",
+  "kneaded"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon analyzes the Gemara in Pesahim 45b–46a, focusing on four distinct Amoraic explanations for the phrase 'vechen le'inyan tumah' regarding dough stuck to a kneading bowl. The discussion addresses how the rules of Pesah and tumah intersect, contrasting ownership prohibitions, combining for food impurity, blockages (hasisa) during mikveh immersion, and shielding against sheress contact. The class concludes with the next Mishna on page 46a, exploring the status of 'basek haheresh' (doubtful dough) and its comparison to parallel dough kneaded at the same time.",
+ "subjects": [
+  "Pesahim 45b",
+  "Pesahim 46a",
+  "Hasisa (halakhic blockage)",
+  "Tumah and Tahara",
+  "Tum'at ochalin and kabeisah",
+  "Sheress contact on dough",
+  "Immersion in a mikveh",
+  "Rav Yehuda",
+  "Abaye",
+  "Rava",
+  "Rav Pappa",
+  "Basek haheresh",
+  "Rashi",
+  "Rambam"
+ ],
+ "questions": [
+  "Why does the Mishna link the size of dough on Pesah with subjective care (kefeda) regarding tumah using the phrase 'vechen'?",
+  "How does Abaye explain the connection between dough on Pesah and combining for food tumah?",
+  "According to Rava and Rav Pappa, how does dough on a bowl function as a blockage (hasisa) for immersion or for touching an impure creature (sheress)?",
+  "What is 'basek haheresh,' and how do we determine whether it has become hamess?"
+ ],
+ "quality": "good",
+ "terms": "mishnah thats bowl theres dough pesach doesnt tumah hametz different read blockage means problem whether cant comes explain explains food hes kazai rest saying tell touches whats year become dont explained meaning amount became criteria dependent dipping even gemara impurity kazayit less look part removed since time abaye batsik considered explanation object seems should size sorry vichen youre another automatically ball case creature deaf first four good kabetzah last linyan makes makpid papa purity question rashi remove second stay talking tameh thank theyre touching vchen words amar answer answers back bothered bottom chatzita cheresh combines coming compare contrast dip earthenware end factor fishy gmarah hard hashuv hear important kazait kid liked line looking machloket made metal mikveh person peshat prohibited prohibition rabbi signs smaller tahora third tosafot vechen word yehuda yet abaya add adding aim alav anyway becomes best bichin bigger blocked bringing bull combine combining contact contemporaries death deciding depends dib didnt dipped doe ears effective enough entity exactly explanations fact family footnote gets glass hacheresh idea independent introducing leabaye learned liinyan make matter new next objection outside pure rambam reads remember shed sherez starting statement still subjective tamih though torah transmit trouble tuma ubay understand upon violation wants werent white wont 45b abayah abayya abayyah able according acharina active age akatan aleph alone already amal amara ambaum amen ammar amor amud anam antenna appearance araba argue articulating asked asks asyur attempt atuma atumah avah aval balls batch batek batzek batzekah becoming behai behay bekyuma bepesach bepesah bet bimakom bin bmi bpesach bring buy bye bzek called calling care caused chameetz chashuv chatzitzah cheek chen chomets chotet chotsets chotzetz clear close come commentaries compared compares comparison connection context contract cracked cracks crawlers create creepy curious dada decide definitely depending descend determine dips directly disjointed doh dots doz duke echad een eggs eight either elah else emma enochent etumah explaining fadish figure finish flora flows flukta fortune fourth give gives grasshopper hachadesh half hang hapesach happen harehu harhehu harizya hashavua hashov hatita heard heart heresh hits hmm hold honestly ikah ineffective insect insects inside interesting introduce inyan kabetza kabitsah kajosebo kashiach katana katane katare kavanaugh kazayi kazayin keareva kegon kepeda khametz khotetz kiim klichedes klikeres knew knows laareva laatbuleh lamed law learn leatbulah leave lehaalot leinyan level lines liquid lishnah list listed literally looks maravah matashana matthew meitz memhe mevoad middle might mitztaref mix mixes mura nachtal nagmana name narrow need needed novel null numishna nyantum objective obligated obvious obviously ochalin olive olives omar onikar opinion order outward ownership page pagmana parashat patel pearevah piece place plans prefer president probably prukta pshat questions radar rapa rashes rashid rather ratzim rav rava ravah reading referring regular rejected relationship remains removal removing requirement rodents rothe salih sarcastically save seen shariah sheddits sheen sheh sheikh sheur sheyesh shmonash short sidur simple simply sir somebody somewhere sounds stays sure tahorah take takes tale talk tamen tamer tamet tameth teach tevilah therefore tina together told tongue totally touched towards translated true try trying tumad tumat tumatz ubashad uda understanding utah valued vamru vancy vchenna vechenle ven vichan vkhene vla vnagu vnyano wanted water wow yabets yantumah yesterday yimal yimotashana yishanah yisro yudah zehna",
+ "words": 3186,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

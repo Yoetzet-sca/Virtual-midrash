@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:mib3exfxq",
+ "title": "Tefillah: The Essence of Anavah and Humility",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Anavah as a major point of tefillah",
+   "about": "humbling oneself before Hashem"
+  },
+  {
+   "at": 48,
+   "title": "Moshe Rabbenu and knowing one's strengths",
+   "about": "knowing strengths faults and berakhot"
+  },
+  {
+   "at": 140,
+   "title": "The mashal of the mirror",
+   "about": "reflecting Hashem's hesed and wisdom"
+  },
+  {
+   "at": 232,
+   "title": "Nefesh HaHayim and yesh me'ayin",
+   "about": "Hashem making something from nothing"
+  },
+  {
+   "at": 334,
+   "title": "Reflection of Hashem's shefa",
+   "about": "humility as a prerequisite of tefillah"
+  }
+ ],
+ "unsupported": [
+  "aware"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi speaks about the meaning of anavah and humility as a prerequisite for tefillah. He discusses how Moshe Rabbenu could write that he was the most humble man while being aware of his own strengths. Rabbi Mizrachi explains through a mashal of a mirror and teachings from the Nefesh HaHayim that a person's wisdom, wealth, and strength reflect the hesed and shefa of Hashem.",
+ "subjects": [
+  "Anavah and humility in tefillah",
+  "Moshe Rabbenu as the most humble man",
+  "Knowing one's strengths and faults",
+  "Mashal of the mirror",
+  "Baal Ga'avah versus an anav",
+  "Hesed and berakha from Hashem",
+  "Nefesh HaHayim on yesh me'ayin",
+  "Hashem sustaining the world with shefa"
+ ],
+ "questions": [
+  "What does it truly mean to be an anav?",
+  "How could Moshe Rabbenu write about himself that he was the most humble man?",
+  "Why is it dangerous for a person not to know his strengths?",
+  "What lesson does the mashal of the mirror teach about humility?",
+  "How does the Nefesh HaHayim explain Hashem making the world yesh me'ayin?"
+ ],
+ "quality": "good",
+ "terms": "mirror hashem person world man hes hashems reflection anav humble prophet thats wood created doesnt shefa tefillah thinks beautiful concept create means nothing opposite smart strong wealthy able beracha berachot build chesed different dont essence existing feel good himself house imagine keeps kindness look love metal moment moshe nefesh obviously put question rabbeinu speak standing strengths together understand wealth weve whole wisdom writes admit anava anavah anymore army asked away baal beauty believe berachah bye called cease chaim comes completely course dangerous day didnt etcetera even every exist existence explain explains fault feels fool front gaavah gave given gives gone great hachayim haughty health holiness israel keep knows koach kochot learning light lives looking made major mamsi mashal materials may meayin mentioning mine morning myself nav new none object otherwise ourselves part people picture point poor prerequisite rabbi rabbis realizes reason reflecting reflects refueling shepah shining simple someone sometimes soon strength supposed take talk therefore therell theres though times torah true truth walks weak welcome whats whos wonderful write yesh youre",
+ "words": 888,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
