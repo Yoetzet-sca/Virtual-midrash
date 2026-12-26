@@ -1,0 +1,52 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6BP9RlScvku1eZd4Aap9yg",
+ "title": "Daily Mishna #3: Berachot 1:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Berachot Before and After Shema",
+   "about": "morning and evening Berachot, Shema, Hakhamim"
+  },
+  {
+   "at": 55,
+   "title": "Long and Short Berachot",
+   "about": "aruka, ketzara, the Rambam, Bartenura, Yotzer Or, Ahavat Olam"
+  },
+  {
+   "at": 205,
+   "title": "Keeping the Words of Hakhamim",
+   "about": "Baruch Ata Hashem, laktom, fruit Beracha, not changing"
+  }
+ ],
+ "unsupported": [
+  "makes",
+  "words"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Berachot, Perek Aleph, Mishna Dalet, regarding the Berachot said before and after Shema in the morning and evening. The teacher explains what makes a Beracha long or short based on the Rambam and the Bartenura. The discussion also covers why a person cannot change where Hakhamim decided to begin or end with Baruch Ata Hashem.",
+ "subjects": [
+  "Mishna Berachot 1:4",
+  "Shema",
+  "Berachot of Shema",
+  "the Rambam",
+  "Bartenura",
+  "Beracha Aruka and Beracha Kesara",
+  "Yotzer HaMeorot",
+  "Hashkivenu"
+ ],
+ "questions": [
+  "How many Berachot are said before and after Shema in the morning and the evening?",
+  "What makes a Beracha long or short according to the Rambam and the Bartenura?",
+  "Can a person add or take out Baruch Ata Hashem at the start or conclusion of a Beracha?"
+ ],
+ "quality": "good",
+ "terms": "baruch hashem beracha atah berachot finishes hatah mishnah person ahavat olam shema thats beginning considered yisrael arukah end instituted lachtom morning starts beforehand continues decide decided evening hachamim liberty long veahat yotzer afterwards arent ata baruchat cant change doesnt gaal hameorot leachareha lefaneha means opposed sages shetayim short since start talking though add ahat ahavta aleph amecha amen amor another applies aragim aravim ashed avtanu baluchat bar bashachar bdvaro behochma belakots bet bodeh boreh dalit different dont effect elokeinu ending ends eno enur even ever every example explain first fruit give greatest haashem hachameen hachemim hamaadiv hamaarivaravim haolam hashkivenu hoshech hotem keep ketsarah ketzara ketzarah laad leahareha leave lived maariv make masechet maximum melech metaken mevarech moyisrael next night ohebeta open opening opens order pages paragraph paruch peraja perek piece pilihahat play put rabbis rambam rasha rather repeated rshay sagedolah saying second shailachtom shekhe shiloh shomer shorter shouldnt sidur single specific spot taam take tamo tenura thank time ubaerev ushtayim veatziv veemunah veenachon vekayam vracha vshelo without",
+ "words": 772,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

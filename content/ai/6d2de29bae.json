@@ -1,0 +1,86 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0aEbU0YbKKS9sqssbDIqj2",
+ "title": "Rabbi Ike Hanon – Pesahim 44b-45a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rav Aha's Question to Rav Ashi",
+   "about": "derivation of ta'am ke'ikkar and heter mitzaref le'isur from mishrat"
+  },
+  {
+   "at": 189,
+   "title": "Two Verses Coming as One",
+   "about": "shne ketubim haba'im ke'ehad in Nazir and Hatat"
+  },
+  {
+   "at": 341,
+   "title": "Rules of Hatat Compared to Shelamim",
+   "about": "differences in holiness, eating locations, and time limits between sacrifices"
+  },
+  {
+   "at": 530,
+   "title": "Absorption and Combination in Consecrated Meat",
+   "about": "absorption through heat, point of contact, and heter mitzaref le'isur"
+  },
+  {
+   "at": 941,
+   "title": "Taste Transference Versus Quantity Combination",
+   "about": "whether Hatat meat transfer is an example of taste or combining quantities"
+  },
+  {
+   "at": 1126,
+   "title": "Resolving Rabbi Akiva and the Hakhamim",
+   "about": "why each opinion requires both verses and the final rulings of each"
+  }
+ ],
+ "unsupported": [
+  "principles",
+  "keikkar",
+  "substance",
+  "itself",
+  "form",
+  "hermeneutical",
+  "principle",
+  "shne",
+  "ketubim",
+  "verses",
+  "extend",
+  "contrasts",
+  "derivations",
+  "ashi",
+  "compared",
+  "combination",
+  "consecrated",
+  "versus",
+  "resolving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara in Pesahim 44b–45a examining the principles of ta'am ke'ikkar (taste is treated like the substance itself) and heter mitzaref le'isur (permitted substance combining with prohibited substance to form a kezayit). He explores the hermeneutical principle of shne ketubim haba'im ke'ehad, where two verses teaching the same idea do not extend to the rest of the Torah, using the examples of Nazir and Hatat. The class contrasts the derivations of Rabbi Akiva and the Hakhamim regarding these rules and where they apply.",
+ "subjects": [
+  "Pesahim 44b-45a",
+  "Ta'am Ke'ikkar",
+  "Heter Mitzaref Le'isur",
+  "Shne Ketubim Haba'im Ke'ehad",
+  "Nazir and Mishrat",
+  "Korban Hatat and Shelamim",
+  "Kodshe Kodashim and Kodashim Kalim",
+  "Rabbi Akiva and the Hakhamim",
+  "Pots from Midian"
+ ],
+ "questions": [
+  "Why does the Torah stating a law in two different places indicate an exception rather than a general rule?",
+  "What occurs when meat of a Korban Hatat absorbs into meat of a Shelamim?",
+  "How does a Nazir consuming bread soaked in wine compare to consecrated meat regarding combining permitted and forbidden matter?",
+  "From where do Rabbi Akiva and the Hakhamim derive that taste is considered equivalent to the substance itself?"
+ ],
+ "quality": "good",
+ "terms": "nazir meat learn torah thats hatat kazait whole taste chathat dont prohibition source mishrat half akiva cant combine different eat exception rabbis bread rule need night question rav saying touches wine cases chatat doesnt equal example permitted rabbi use word day hametz holy idea mitzaref piece prohibited steak teach thank whats back case hes heter holds korban lisur point shilamim theres touched youre apply becomes eaten gemara hold hot kazai liisur liquid meaning milk partial pasuk prohibitions punished read shalami sources understand actual allowed another anywhere ask ate called chata come commentaries contact create else end equals even flavor good harabayit ikar interesting kazayit learns lesson liable means midian mundane pieces problem ribi shlamim solid sometimes steaks stringencies tam term therefore theyre though touch twice using vim wouldnt written absorption against amad amre answer asking assume become bottom braithah brush chachamim combining common days denominator depends eating eats everywhere examples explain fact fill filling first follows food gmana habaim halakha happens hashem inside jerusalem juice jumping kaddashim kohen kol korbanot line lost make might mount next none number offered opinion part passing person places pots regular revi saw second sense shalamim shalanim shnei should spread still taam teaches tell temple transfer transference treat trouble unique usually war wed within 44b abim able absolute absorbed absorbs according affect afilo ago agree ahabred ahanan amar amiran anavim answers anybody anyway approximating aqibala areas asheh asher asked asks assembly avya bad baim banana beef beit belaah betig biakiva bin bipsarah biyakiva board books bring byhatat call category cause chataot chatot chattat chatzot chesukim chetat chocolate city class cold comes coming comparable consume contexts curtains cut deflisur dehava devasar didnt discusses discussions echalim ends entirety eric exactly exceptional exceptions excuse ezum fattiness fell flips found gamut gave give given goes grapes groceries habayim hair hakad hakodashim halacha hamikdash hands harabai hashay hashed hata hayachid heat hell hetermits higher hithelmit holies howd hudin hulin ifsada ikad invalid isur itd itzaref kadashim kadeshim kahad kalim keahad keechad kehad kei kesherahim ketuviyin key khazayit kiddusha kiikad kituvin kod kodshei kohanim kosher lag last laws lbi left lehetem less levels life lifnim light lighter lihtobr lines list liten look makes making margin matters meh melamedyin mentioned midianim mifapera mikuman mila mim mischat mishum mitzareflisur mitzref mitzvahedif mixed mixture morimine morning nahave necessarily needs non notice nugget offer offering order ounce outer outside page pages pasul people percolate permeate phenomenal physically plain plot pop precedes processing proportion psukim punish punishing quantities quantity quranim qurban rabbanaan rabbanan rahmanah real reason rest result rules sanctified sarah saref save scorekeeping seven shabbat shalamiim shalamin shalimim shelamim shelat shnektu shneq shoots show shows shtek similar sin sivur six soak soaking somewhere sorry spreads springboard started stop strict stricter stuck stuff supposed sur take takes talking tamki tamul taref taught teaching ted tenths terimit theory theyll three time touching transferring treated tuvim twist tzaref tzuchimah unlike uses vchol veen vehatat velaylayah vnei vshnei wants wash wild willing worry yachol yameen yigah yigav yikdash yiktash yinakilim yohanan",
+ "words": 3365,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

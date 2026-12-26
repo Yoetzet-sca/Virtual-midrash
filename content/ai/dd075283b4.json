@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0KtroS3qlPGFwkUoFtc1yb",
+ "title": "Daily Mishna #4: Berachot 1:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mentioning Yisiat Misrayim at Night",
+   "about": "Shema paragraphs, sisit at night, remembering the exodus"
+  },
+  {
+   "at": 92,
+   "title": "The Nesiyut and the White Beard",
+   "about": "Rabbi ben Azaryah, seventy years old, Nesiyut position"
+  },
+  {
+   "at": 142,
+   "title": "Ben Zoma and the Hakhamim",
+   "about": "The pasuk, kol yeme hayekha, night and day"
+  },
+  {
+   "at": 239,
+   "title": "The Times of Mashiah and the Rambam",
+   "about": "Remembering the early redemption in the era of Mashiah, the Rambam"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "This class examines Mishna Berachot 1:5, which discusses remembering the exodus from Egypt at night through the third paragraph of Shema. It explores the explanation of Ben Zoma regarding all the days of your life, as well as the view of the Hakhamim about the times of Mashiah. It also notes a teaching from the Rambam about the source for this third paragraph.",
+ "subjects": [
+  "Mishna Berachot 1:5",
+  "Third paragraph of Shema",
+  "Remembering Yisiat Misrayim at night",
+  "Sisit at night",
+  "Ben Zoma",
+  "The days of Mashiah",
+  "The Rambam"
+ ],
+ "questions": [
+  "Why do we say the third paragraph of Shema at night if sisit does not apply at night?",
+  "How does Ben Zoma explain the extra word in the pasuk about remembering Egypt?",
+  "What do the Hakhamim learn from the phrase all the days of your life?",
+  "What does the Rambam note about the source used by the Hakhamim?"
+ ],
+ "quality": "good",
+ "terms": "shema mention third pasuk course egypt exodus paragraph thats days night person bin even life mashiach mitzrayim position rabbi redemption should time apply beard ben berachot chapter comes current daytime dont extra first hachamim kol learn learning masechet mishnah mitzvah old part passage perek remember seat teaching though times torah white within word years yemehayecha yitziat zoma addition age ago aleph amari ani appear arguing azal azaliah azaliya azar azeh baledot baleloh baruch bcha beshok biyili came chidush chief climate contains continued day departure derasha different disagreed discussed doesnt earlier early era exactly explained explanation explicit explicitly expound fact familiar famous following getting goes granted hachamin haggadah hakadosh hakamim halakhah halalot haolam happened harih hashem hayamim hayek hidush included infer kintiyuz kirim kiryat knew knowledgeable leman live look main may maz mechayechah meeris mentioned mentioning merited meshna messianic meticulous miracles miraculous mishnahe mishnayot misrayim morning needs nesiyut never nighttime nothing older order ourself panic paragraphs points pre proper question rambam rather receive remembers rises sages saw setecha shana sheneemar shouldnt sissit sleep somebody someone source still story strands studies superfluous talk talking talmud teach technically tell telling tells terms therefore theres thizkor thousands understood upkomecha upshok vayomed year yeme yisraim yom",
+ "words": 776,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

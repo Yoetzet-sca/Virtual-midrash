@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:n2w6uvd5d",
+ "title": "Tefillah: Praying at an Et Ratzon After a Mitzvah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Et Ratzon in Tefillah",
+   "about": "David HaMelech, Tehillim, opportune moments for prayer"
+  },
+  {
+   "at": 99,
+   "title": "Prayer After a Misva",
+   "about": "et ratzon after a misva, Viduy, accepted prayer"
+  },
+  {
+   "at": 152,
+   "title": "Sedaka and Shabbat Candles",
+   "about": "Rabbi Elazar, sedaka before tefillah, Hadlakat Nerot"
+  },
+  {
+   "at": 250,
+   "title": "Praying at the End of Every Misva",
+   "about": "praying for someone else, appeasing Hashem, power of misvot"
+  }
+ ],
+ "unsupported": [
+  "certain",
+  "seen",
+  "elazar",
+  "distributed"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses how certain times in tefillah are an et ratzon where prayers have more power. He explains that finishing a misva creates an opportune moment for prayer, as seen with Rabbi Elazar who distributed sedaka before tefillah, and women who light Shabbat candles. He mentions that a person should find a few seconds to pray at the end of every misva.",
+ "subjects": [
+  "Et Ratzon",
+  "David HaMelech in Tehillim",
+  "Tefillah",
+  "Sedaka before prayer",
+  "Rabbi Elazar",
+  "Hadlakat Nerot of Shabbat",
+  "Praying after a misva"
+ ],
+ "questions": [
+  "Why are some moments of tefillah more powerful than other moments?",
+  "Why do women pray after lighting Shabbat candles?",
+  "What did Rabbi Elazar do before he prayed?",
+  "What should a person do at the end of any misva?"
+ ],
+ "quality": "good",
+ "terms": "mitzvah hashem pray person moment army prayer tefillah tells give house moments normally therefore time women accepted always busy called candles class different end especially every finish makes means mitzvot move open opportune paisuk powerful rabbi ratzon reason shabbat should someone times tzedakah able accessible almost anytime appease arshim ashram ask asks aspect automatically aware azad behim benefit bless bringing cant chazal children come coming common creates david day dealing discussing donated drshu easier else enyan equal escape etratzons even eyes favor find finished finishes finishing foolish found front gave gemara getting gift giluy god good great greatest haav haavot habib hadlakat hagamit hamalach hashems hatamor heard hes household however ill inyan jewish joseph kawach language learn lecha life light lighting lights maased maasrat matashim matzo mechale minyan morning mountains mouth nation nerot people perfect pink places power prayed prayers praying prays prepare preparing rabbis ready refuge request saying search seconds shalim shem siddakha siddhaqah speak specific specifically spoke starting teach teaches tefilah tefillot tehillim thank thats theres theyre though tilumot torah try tyu tzibur unique use used uses uvnasham viduy waste welcome weve whats woman wonderful wouldnt zikr ואני תפילתי",
+ "words": 720,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

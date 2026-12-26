@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2feO1dboOuc3hyc8D6GeM5",
+ "title": "Daily Mishna #6: Berachot 2:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Defining Ben HaPerakim",
+   "about": "identifying intervals between sections in Keriat Shema"
+  },
+  {
+   "at": 45,
+   "title": "Intervals Between the Berakhot and Shema",
+   "about": "transitions in the morning and evening prayers"
+  },
+  {
+   "at": 97,
+   "title": "Rabbi Yehuda on Vayomer and Emet Veyasiv",
+   "about": "dispute over pausing between Vayomer and Emet Veyasiv"
+  },
+  {
+   "at": 193,
+   "title": "The Order of the Paragraphs of Shema",
+   "about": "Rabbi Yehoshua ben Korha on accepting the yoke of heaven"
+  },
+  {
+   "at": 247,
+   "title": "Why Vehaya Im Shamoa Precedes Vayomer",
+   "about": "continuous misvot versus daytime misvot like sisit"
+  }
+ ],
+ "unsupported": [
+  "locations",
+  "prayers",
+  "sections",
+  "concerning",
+  "transition",
+  "treated",
+  "yirmiyahu",
+  "yehoshua",
+  "sequential",
+  "intervals",
+  "precedes"
+ ],
+ "claims": [],
+ "summary": "This class analyzes Mishna Berakhot 2:2, detailing which locations in the morning and evening prayers are defined as being between sections (ben haperakim). It explores the discussion concerning whether the transition between Vayomer and Emet Veyasiv is treated as being between sections, connecting it to a pasuk in Yirmiyahu. It also examines Rabbi Yehoshua ben Korha's explanation for the sequential order of the three paragraphs of Shema.",
+ "subjects": [
+  "Mishna Berakhot 2:2",
+  "Ben haperakim",
+  "Keriat Shema",
+  "Birkhot Keriat Shema",
+  "Rabbi Yehuda",
+  "Rabbi Yehoshua ben Korha",
+  "Yirmiyahu",
+  "Ol Malkhut Shamayim",
+  "Ol Misvot",
+  "Sisit"
+ ],
+ "questions": [
+  "Which points during Keriat Shema and its berakhot are classified as between sections (ben haperakim)?",
+  "Why does Rabbi Yehuda hold that one may not pause between Vayomer and Emet Veyasiv?",
+  "Why does the first paragraph of Shema precede Vehaya Im Shamoa?",
+  "Why is the paragraph of Vayomer placed after Vehaya Im Shamoa?"
+ ],
+ "quality": "good",
+ "terms": "shema ben mishnah person hashem paragraph mitzvot emet shamoah considered third yisrael berachot first order pasuk second start vayomer atah baruch chapters consider continues daytime end haperakim morning need perakim somebody spot spots starts talking thats vehaya vhaya ahavat alav answers aperakim apply bena berakhot break come didnt dont emunah general hayat involved levayomer machut night olam part saying shamaim theyre time torah vayomed veahavta veyatsiv ability accept accepting acknowledging actualize ahavtanu amad ami amoi apetakim applicable applied arabim arbit argue asks avavchem barachah basic bchol beemsah beracha berachah berakhah bet block building byahuda byahudaaomed byoshua chapter comes connects create dealing define detail disagrees discussed doesnt either ela elohechem eloheichem eloheinu else eluhen evening evyomunah exact exactly existence faith finish finishes fulfilling geal gist god goes greet greeted hafta halakha hamaariv hamekha hameorot hapelakim haperapkim happen happened heart heaven kdeh kiliat kilyat korcha laemet last leemet lives long look loyafzik means mshamoah nighttime obligations ohevet opinion paragraphs pausing perak place previous putting question rabbi rather respond seeing shamawa shamo sheyakabel should sissit succeed takes techila technically tell tells thank therefore theres three times ulovdo vayom veaharkach veahya veatziv veemuna veyomer vhayayim vnachon vyatziv whether within word worship worshipping yehuda yekabel yet yirmiah yotser",
+ "words": 794,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
