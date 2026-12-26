@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0tVZCFdOBQNCFpPpZC8Cur",
+ "title": "Rabbi Ike Hanon – Pesahim 54a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Fire and the Creations of Ben Hashemashot",
+   "about": "Havdala fire, Pesahim 54a, Pirke Abot, miraculous creations before Shabbat"
+  },
+  {
+   "at": 235,
+   "title": "Additional Twilight Creations",
+   "about": "Fire, the mule, the ram of Abraham, the Shamir, and tongs"
+  },
+  {
+   "at": 441,
+   "title": "Resolving the Contradiction on Fire",
+   "about": "Our fire on Mosa'e Shabbat versus the fire of Gehinnam"
+  },
+  {
+   "at": 537,
+   "title": "Seven Things Created Before the World",
+   "about": "Torah, Teshuba, Gan Eden, Gehinnam, Kisse HaKabod, Bet HaMikdash, name of Mashiach"
+  },
+  {
+   "at": 865,
+   "title": "The Fire of Gehinnam and the Second Day",
+   "about": "Rabbi Yose, Monday's fire, omission of ki tob in Beresheet"
+  },
+  {
+   "at": 1013,
+   "title": "Adam HaRishon and the Discovery of Fire",
+   "about": "Thought on Ereb Shabbat, rubbing two stones on Mosa'e Shabbat, creating the mule"
+  }
+ ],
+ "unsupported": [
+  "granted",
+  "formed",
+  "items",
+  "twilight",
+  "itself",
+  "reconciling",
+  "additional"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explores the Gemara in Pesahim 54a regarding when fire was created, addressing the contradiction between the fire granted on Mosa'e Shabbat and creations formed during Ben Hashemashot on Friday eve. He reviews the miraculous items made at twilight as well as the seven things created before the world itself. The discussion concludes by reconciling the creation of Gehinnam, the fire taught to Adam HaRishon, and the origin of the mule.",
+ "subjects": [
+  "Pesahim 54a",
+  "Creations of Ben Hashemashot",
+  "Fire of Mosa'e Shabbat",
+  "Seven things created before the world",
+  "Fire and space of Gehinnam",
+  "The Shamir and tongs",
+  "Adam HaRishon producing fire",
+  "Creation of the mule"
+ ],
+ "questions": [
+  "Was fire created on Friday at twilight or on Mosa'e Shabbat?",
+  "What miraculous things were created during Ben Hashemashot?",
+  "Which seven things were created before the creation of the world?",
+  "Why does the Torah not say 'ki tob' on the second day of Creation?",
+  "How did Adam HaRishon produce fire on the first Saturday night?"
+ ],
+ "quality": "good",
+ "terms": "created fire hashem thats friday theres name night saturday world mule even idea make meaning question shabbat thank beginning dont rabbi time anyway didnt gehenna made monday new animals creation david first miracle never people thought torah adam answer came contradiction donkey eden list mashiach miracles moshe second seven together tongs went yenon cant day doesnt gave hashems horse last man must need pasuk put space talking used whats writing abraham always cave considered cut desert eliyahu fact gan good happened harishon heavenly jewish mishnah mold nothing place possible rashi saying set shemesh still tell teshuva though throne tongues true weve able add adding advance another away bachelor based ben books breed call candle cannot circle common community compromise couple crazy dad different done earth easy end etmol eve father five found funny gehenam gehinnam gemara general grafting hamikdash heaven hold humanity israel kavod knows kolel later listed look lord mentioned middle midrash mind minute miraculous mix names next nickname olam omer opening part plan planned planted questioning ran rbiula realm regular saw seduced sell semach shel six stones stood take teaching theyre took try use volume wasnt worm yet yinon 54a according afa afasivat against ago aluch amar amarleh amre announce apropos area around aseretim ashoat ask asked assuming aton avanim avi baby back bashini bearab beast became beed beer behind ber bereshit besides bet betamitash beyond bible bidiyah big biggest bilam bin biurde biya bnai bodies bonuses book born boys brain broken bshabat building called capable changed chidush chosen claiming clearly coincidence come commemorating complicated contradicted cool course create creating daman dark days deal deals deeper dichtiv disappeared discover discussion ditched early edward elohim elsewhere ends enoshadaka erev etmool ever every example except explains extinguished extras fall figure figured finally fits following forever gabbana garden gate gehenan gehinnah gehnam gennam ghanam gift giraffe girl give given gives giving gma gmal gmana gmanah god grafted grammarian grave habit halukhat haman hamelech hand hapeter happen happens happy hashemashot hashot havdala havdalah hebrew humble included inscribe intended interested interesting internet isnt kanani ketav ketov kevan kevish khalel kiaruch kise kitab knife korach lakasha laughed letters lfnei line lines longer looks luchot luck maayin main makedem makom marom marry mazus meal meanings medishon mehen melt mem men merishon met metal midne mikhtav miktav minutes mishle mixing mizmor mondays monkey montes mool morning mosei moses mountain mountains mounted mouth muel mules named nation naturally navi nebuchadnezzar nechamia neemar nibble noah notified nowadays nowhere nudale number obviously occur ones opinion options order original pair pass passuk past pasuch pasukh patehat pause pen person petted pfff phrase piha pihaaditz pihaaton possibility potential praying pretty problem prove psukim ptkavot rabbeinu rabbeinus rabbis rainbow ram rams rather reason rebih referring related remember repent reshit resolve rocks rot rubbed rush sabbath samech seed seen sefer sense setek shall shamala shamir shamiyad shaped sharmashot shema shemole shemosh shenei shimon shlomo shnei similar since sinned smaller soften somebodys son special stay stone stop stories story studying sun sunset swallow sword syrians tablet tablets tafted tafteh tam tamut tanya tarko tashave taught technically ten teshuvah test three tichtiv tiktiv times tiv tkhtiv tov towards translation tuesdays tunisians urchogahenam uses ushmo utchanam vahmar veevi versus veyasa vision visited vkisei vkivro vnashem vyita wait water whatever whole wicked wide word worked working works worry writes years yehi yehuda yenam yesh yeshaya yeshayah yesterday yirmiya yosea yosef yosei youll yunnan zobazo",
+ "words": 3096,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

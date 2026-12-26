@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6OoXcDV2cP1apkcfF6WxTy",
+ "title": "Rabbi Joseph Dana – Berachot 16a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Groom's exemption from Shema",
+   "about": "hatan keriyat shema first night"
+  },
+  {
+   "at": 103,
+   "title": "Travel on the road and mitzvah",
+   "about": "pasuk derekh osek bemitzvah patur"
+  },
+  {
+   "at": 491,
+   "title": "Betula versus almana",
+   "about": "marrying a widow anxiety tirdah"
+  },
+  {
+   "at": 602,
+   "title": "Stages of marriage and anxiety",
+   "about": "kiddushin nisuin ketubah huppah"
+  },
+  {
+   "at": 771,
+   "title": "Kavana and Shulhan Arukh",
+   "about": "focus travel prayer nowadays"
+  },
+  {
+   "at": 1040,
+   "title": "Tirdah of an abel and sunken merchandise",
+   "about": "business shiva tefillin Rabbi Abba bar Zabda"
+  },
+  {
+   "at": 1340,
+   "title": "Tirdah de-mitzvah versus tirdah de-reshut",
+   "about": "mitzvah stress exemption from Shema"
+  }
+ ],
+ "unsupported": [
+  "osek",
+  "differs",
+  "concept",
+  "abel",
+  "remains",
+  "sunken"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana discusses the exemption of a hatan from keriyat shema when marrying a betula compared to marrying an almana. He examines the source for osek bemitzvah patur min hamitzvah and why personal travel differs from travel for a mitzvah. He also explores the concept of tirdah and why an abel remains obligated in mitzvot while a groom is exempt.",
+ "subjects": [
+  "Berachot 16a",
+  "Keriyat Shema",
+  "Hatan",
+  "Betula and almana",
+  "Osek bemitzvah patur min hamitzvah",
+  "Tirdah",
+  "Abel and tefillin",
+  "Rab and Rabbi Abba bar Zabda",
+  "Shulhan Arukh",
+  "Kiddushin and nisuin"
+ ],
+ "questions": [
+  "Why is a groom marrying a betula exempt from Shema while one marrying an almana is obligated?",
+  "How does the Gemara learn that travel for a mitzvah exempts a person from Shema?",
+  "Why is an abel obligated in mitzvot even though he experiences stress?",
+  "What combination of factors must exist for tirdah to exempt someone from Shema?"
+ ],
+ "quality": "good",
+ "terms": "hes thats mitzvah exempt guy youre married dont shema involved obligated marrying shes travel should therefore business focus marriage person theres theyre days first virgin widow anxiety cant marries night patur point question whole whos betula bottom day gemara mitzvot nervous nervousness relations somebody stress together trip almana causing come doesnt fact halakhic learn line nowadays personal persons problem still tefillin three time tirdah whats woman anxious certain connected custom deal difference different even find glory good halakha happens optional part read road room sitting stay traveling type wife yourself ago amar another arbeed automatically avel become becomes berachot betulah case cause combination coming conclusion correct engaged feel god halakhically hatan hotel hows ill kiddushin kirtuba making man marry merchandise obligation opinion pasuk people pray reason reshut ring shiva sudden taking talking tears technically tiradah tzvah went whatever worried wrong afterwards agreement allowed almanah away back betullah big boat brings burden call called circumstances comes comparing daytime decha derech either end engagement eshut exempted exemption exempts exit form front getting goes groom guys happen hayav heres home keriyat ketubah kiriat kupa leisure lost mahloket matter means meh mind mishnah months never nice original papa place plan poor put rabbis relaxation saying seemingly shabbat similar sinks six sorry stage starts status stuff talk tell telling tense thinking third today trying ublech usually wedding weeks without word work year 12th abba action active actual adim adulterous afternoon allah allahi almanac already ammuraleh amurot appropriate aruch assume assumed assumes assumption avail avell avelut avelutis aver azadus baderech barely barzabda based begins behezchat beitullah bekabat belechet believe besides bin bkudesh bothered brooklyn brought btorah burdened burial byisrael calls card cares cases catching caused chesed children choice chupai chuppah class compare context continue covering creates creating daftet davad deceased dereshut deulah deutayah devar didnt die distress divorce dock door driver driving earlier ederech eggshells else enjoyment entity exception exertion expecting extra father finds five flights focused following four friday fully gazing general gets girl give gman gritty guidance haazadis habanana hair halachically happening hareach hashem head heads hear help hildam himself hold honor hormuz house husband imagine improper infinite inherent intentions israel itself jeffreys jesus journey kavan kavana kavanah kediyat kedoshim keep keria kiddash kids kiriyat knows kydushin lama land level life limited long looks lose loud love mad main make makes manah mashma maurice may meetings mention mentioned middle moment money moshe mouth need needs negative nesuin newark nicely nightlife nighttime nisulin nitty normally nothing oblech obligating obligations oclock old onen opposite option osech osik outlook page palet parts passed pasu patul peace pesachim pidur please posts praying prenup previously process proper purposes quo rabbi rav reasons regular relation relative represents round rule sacred sakana sekte self selfish selling sense shetli shoot shot shulchan shut sign slip space speak specifically stages start suin sunk super talit talks tallet tame tanur tariffs teaches tells temporarily thatd though tibda tiza top torah true tshema tylers umbrella understanding unuse vacation versus vuk wasnt watch wednesday whether whose words worked works wouldnt yehud youd youll zion zot",
+ "words": 3521,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
