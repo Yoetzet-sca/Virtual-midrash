@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5GInoZYVSZUwd4Ha8JA5K1",
+ "title": "Rabbi Ike Hanon – Pesahim 48b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Opinions on Three Women Baking Matsot",
+   "about": "Rabban Gamliel, Hakhamim, Rambam, three women, one oven"
+  },
+  {
+   "at": 104,
+   "title": "Rabbi Akiva on Firewood, Ovens, and Women",
+   "about": "Rabbi Akiva, firewood, hot or cold oven, cold water"
+  },
+  {
+   "at": 245,
+   "title": "The Beraita on Kneading, Shaping, and Baking",
+   "about": "Beraita, order of kneading, shaping, and baking, moving with dough"
+  },
+  {
+   "at": 418,
+   "title": "Working the Dough and Pesah Musar",
+   "about": "Working the dough, Yetser Hara, movement, Hamets"
+  },
+  {
+   "at": 510,
+   "title": "Rabbi Akiva and Rabban Gamliel",
+   "about": "Rabbi Akiva questioning Rabban Gamliel, tradition of the Hakhamim"
+  },
+  {
+   "at": 660,
+   "title": "Mishna on Si'ur and Siduk",
+   "about": "Si'ur, siduk, cracks like grasshopper antennae, Rabbi Yehuda"
+  }
+ ],
+ "unsupported": [
+  "known"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Mishna and Beraita on Pesahim 48b concerning three women kneading, shaping, and baking matsot with one oven. He examines the views of Rabban Gamliel, the Hakhamim, and Rabbi Akiva regarding whether dough will become hamets during the process. He also examines the signs of dough beginning to turn into hamets, known as si'ur and siduk.",
+ "subjects": [
+  "Masekhet Pesahim 48b",
+  "Three women baking matsot",
+  "Rabban Gamliel and the Hakhamim",
+  "Rabbi Akiva on ovens and firewood",
+  "the Rambam (Maimonides)",
+  "Working the dough to prevent hamets",
+  "Cold water on dough",
+  "Si'ur and siduk",
+  "Rabbi Yehuda on cracks like grasshopper antennae"
+ ],
+ "questions": [
+  "How do Rabban Gamliel and the Hakhamim view three women working with one oven?",
+  "Why does Rabbi Akiva mention differences in women, firewood, and ovens?",
+  "Can dough become hamets while a person is working on it?",
+  "What does the Beraita teach about the cycle of kneading, shaping, and baking?",
+  "How do Rabbi Yehuda and the Hakhamim describe si'ur and siduk?"
+ ],
+ "quality": "good",
+ "terms": "thats three time dough mishnah saying theyre women hes rabbi water cant long number oven start cold didnt dont even case hametz hot person shes working akiva already baking fast kneading line moving opinion starts worried becoming chametz cracks eat exactly firewood gamliel idea jew lasha literally magic means minutes next nothing put rule seems shaping slow subjective theres third whatever woman assembly average bakes become burn challah circle day done first guy halila hamet longer making needs ovens question rabbis remember seor stage started super take talking teach theory wait worry abangam ahead antenna avrashah bake beraitah chabetz chachamim clock come concerned cycle dry expand finish finishes forward friend gamaliel gamliela gave gemara happens hate hits hotter liel meaning middle needing nowadays people pre rabban rav represents should siduk sitting situation siud siur slowing somebody stagger stop tanah ten touching turns waiting white word yesterday ולא 48b abangamliu abi accomplishes add agavim ahmad akivaa akivas always amli amud answer anymore anyway argue arguing assurance averages backwards bacon baker ball banan bars based bat batches beginning bet birayta break bthanur burns care chachamims chamezifying chimut chodrot circuit clearly cliffhanger commentary committing compare concludes confused connecting continues continuously conversation course crack cracking crazy credit cut damp dancing depends describes different dip diversity doesnt dome dosing doughs eating edge either elaborates emergency especially estimated every evi except face factories factory find finished flat flower forbid front full gets getting girl glass god goes grasshopper grasshoppers great group hair halacha ham hamid hands happen hara hashim havertah heard hit however industrial instead interesting interlocking job jump karef karnech keeps kilal kozman laban leave left look looks machloket mahol make matzah matzo matzot meeting memchayat mentioned meter michaels might minute mishair missing mitzvah moved movement musar mushing mushy must nabi nasi nba neater need neutral newlywed nobody note old opinions order others pabatzek page pass perspective pesach phase phased phases pinchasi point pointed possible presented prevent previous probably process qualifies quality quick quoted rambam reading recording redefine release relies responded revan robert roll rub rubi running safety sat saw second seud shaper shapes sharetzion shatter sheoskoi shiur shouldnt sign sit slowpoke somebodys sourdough speaking specifics speech spooked stagnation stands stationary still subjectivity sure symbolized tanaim tanakhama tanur taught teamed technically thinks though today tov tradition travel unlike unpack use usually vashlishit wasnt web went werent wet weve whats whitening whole wont wood work world wouldnt wow years yehuda yemir yetzir yetzirah yisaref youre zeha zirizu אומר אנשים העצים התנורים שווים",
+ "words": 2203,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:yen6iehts",
+ "title": "Tefilah: Understanding Emunah and Tzaar HaShechinah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Emunah and Sa'ar HaShekhina",
+   "about": "Sefer She'arim BeTefila, emunah, and the concept of Hashem being in pain"
+  },
+  {
+   "at": 102,
+   "title": "Hashem Is Kol Yakhol Kipshuto",
+   "about": "Hashem being able to do anything and lowering Himself into our world"
+  },
+  {
+   "at": 149,
+   "title": "The Shekhina Suffering in Galut",
+   "about": "Hashem suffering with us in pain and its connection to tefila"
+  },
+  {
+   "at": 196,
+   "title": "The Bat Kol on Shabuot Night",
+   "about": "The Shelah, Rav Shlomo Alkabes, Bet Yosef, and the bat kol"
+  },
+  {
+   "at": 292,
+   "title": "The Pain of the Shekhina Today",
+   "about": "Torah learning, the lack of the Bet HaMikdash, and acquiring Sa'ar HaShekhina"
+  }
+ ],
+ "unsupported": [
+  "connects",
+  "cites",
+  "account",
+  "brought",
+  "alkabes",
+  "today"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the concept of Sa'ar HaShekhina and how it connects to emunah in Hashem being kol yakhol. He explains that because Hashem is able to do anything kipshuto, He can lower Himself into this world and suffer with the Jewish people in galut. Rabbi Mizrachi also cites an account brought by the Shelah about a bat kol speaking to the Bet Yosef and Rav Shlomo Alkabes on the night of Shabuot regarding the pain of the Shekhina.",
+ "subjects": [
+  "Emunah in Hashem as Kol Yakhol",
+  "Sa'ar HaShekhina",
+  "Hashem suffering in Galut",
+  "Sefer She'arim BeTefila",
+  "The Shelah HaKadosh",
+  "Rav Shlomo Alkabes",
+  "The Bet Yosef",
+  "Tikkun Leil Shabuot and the Bat Kol",
+  "Pain over the Bet HaMikdash",
+  "Tefila and Emunah"
+ ],
+ "questions": [
+  "How does the belief that Hashem is all-powerful explain Sa'ar HaShekhina?",
+  "Can Hashem suffer together with the Jewish people in galut?",
+  "What message did the bat kol bring to the Bet Yosef and his circle on the night of Shabuot?",
+  "Why is understanding emunah a basic requirement for tefila?"
+ ],
+ "quality": "good",
+ "terms": "hashem able shekhinah pain understand emunah theres day kol person told called certain concept dont hurting properly world hes means night rabbi tefillah yachol acquire answer arizal batkol bet brings came category comes different encompassing even explains feel focusing hashechina heavenly himself jewish learn learning life mentioned mishnayot necessarily never people powerful saar shavuot should sitting sometimes suffer thats therefore tikkun time torah understanding voice whats whole wrote yachov yosef activities alichem allow almost aruch asked bad based bat beauty beit belief bitsaad bothering cant chah chesed chutz come dealings definitely delve destroy difficulty disappear dodi doesnt emonan exactly famous favor fix focus framework front funny galit galut gemara gen good group hakabetz hamikdash happen happiness hashikhinah house hurt hurts imagine imunah involved kabetz kadosh kindness kipshuto knew koles lack laugh letter literally lived lives lower mabshim make mashuch meaning mechazek millions moment morning mouth mud order pains part pincas point question rabbis rav read real realize reason reasons recorded roll saara serving shechina shel shem shiarim shla shlach shlomo shomor shuchan shun simple small somethings sounds speak spoke staple stop story student suffering sufferings suffers sure sustain sweet talk talking tefilah tells theyre thinks though thousandth together transactions understands welcome weve within wonderful writes youre yourself zebr zehah",
+ "words": 938,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5rJBorZpmzp4g4heCqxow2",
+ "title": "Daily Mishna #19: Berachot 4:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tefillot and the Korbanot",
+   "about": "Korban Tamid morning afternoon Hazal"
+  },
+  {
+   "at": 48,
+   "title": "Origins of Arbit and Musaf",
+   "about": "limbs and fats Bet HaMikdash Musaf hovah"
+  },
+  {
+   "at": 97,
+   "title": "Time for Shaharit and Sha'ot Zemaniyot",
+   "about": "Hasot Rabbi Yehuda four hours daylight"
+  },
+  {
+   "at": 144,
+   "title": "Time for Minha and Plag HaMinha",
+   "about": "Ereb sunset Rabbi Yehuda Minha Ketana"
+  },
+  {
+   "at": 193,
+   "title": "Times for Arbit and Musaf",
+   "about": "En Lah Keba night Musaf seven hours poshea"
+  }
+ ],
+ "unsupported": [
+  "offered",
+  "definition",
+  "speaker",
+  "origins"
+ ],
+ "claims": [],
+ "summary": "This class discusses Masekhet Berakhot, Perek 4, Mishna 1, explaining how the daily prayers correspond to the Korbanot offered in the Bet HaMikdash. It reviews the times for praying Shaharit, Minha, and Musaf according to the anonymous opinion and Rabbi Yehuda, along with the definition of Sha'ot Zemaniyot. The speaker also addresses why Arbit has no set time and how it was accepted as a hovah.",
+ "subjects": [
+  "Masekhet Berakhot 4:1",
+  "Tefillot corresponding to Korbanot",
+  "Korban Tamid",
+  "Sha'ot Zemaniyot",
+  "Times for Shaharit",
+  "Times for Minha and Plag HaMinha",
+  "Arbit and burning limbs and fats",
+  "Musaf on Shabbat, Yom Tob, and Rosh Hodesh",
+  "Rabbi Yehuda"
+ ],
+ "questions": [
+  "How do the times of daily prayers correspond to the Korbanot in the Bet HaMikdash?",
+  "Until what time may one pray Shaharit and Minha according to the Mishna?",
+  "What is the definition of an hour according to Sha'ot Zemaniyot?",
+  "Why does the Mishna say that Tefilat HaEreb has no set time?",
+  "Until when during the day can the Musaf prayer be recited?"
+ ],
+ "quality": "good",
+ "terms": "day brought days hours korbanot mishnah time hour youre beit every min morning night afternoon certain hamikdash korban plag prayer rabbi saying sunset times yehuda accepted arbit four haketana haminha laws musaf nowadays obligation shaot single tamid tanakh tefilat zmaniyot according behuda chatzot chodesh connected entire evening fats first hachamim half hamah instituted jewish lakevah limbs massechet minha minhag parallel people pray pushing quarter rosh set shabbat shel should somebody special tefillah thats themselves three tov upon used wasnt within yom abi add additional adit aleph amen anonymous arba argues arguing ariv based beginning ben berachot bihuda bring burn burning comes connect considered continues correspond dalir daylight dealt done earlier earliest erev even eventually finishes general given haarbayim haerev hamikvash happen happened hashachar hava hazal hova hovah inshahot kama kelat ketanah kneged last latest long longer looked masechet midday midpoint minhazes minute minutes mitzvah negligent nighttime normally omer opinion opposed perak perakim perek period periods phrased point posheya possible prayers progressing rabbis remaining remember season seven shachar shacharit sheharit shema shorter sinner starts take tanakhim teach technically tefilot telling temidin tetetilat therefore theres theyre third timidin twelfth unique whenever word yedolah yudah אומר",
+ "words": 859,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

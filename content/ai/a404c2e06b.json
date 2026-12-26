@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5MNMClubLlPzLFZi5IBwnV",
+ "title": "Daily Mishna #22: Berachot 4:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tefillah as Connecting to Hashem",
+   "about": "tefillah as connection, not just an obligation, tahanunim"
+  },
+  {
+   "at": 47,
+   "title": "Rabbi Yehoshua on Tefillah Ketzarah",
+   "about": "makom sakana, dangerous location, shortened prayer"
+  },
+  {
+   "at": 103,
+   "title": "Parashat Ha'ibur and the Bartenura",
+   "about": "Bartenura, parashat ha'ibur, aberot, staying connected to Hashem"
+  }
+ ],
+ "unsupported": [
+  "dalet",
+  "viewing",
+  "taught",
+  "someone",
+  "comments"
+ ],
+ "claims": [],
+ "summary": "This class discusses Masechet Berachot Perek Dalet Mishna Dalet. It covers viewing tefillah as connecting to Hashem rather than just fulfilling an obligation or doing something to get it over with. It also presents the shortened prayer taught by Rabbi Yehoshua for someone in a dangerous location, as well as comments from the Bartenura.",
+ "subjects": [
+  "Masechet Berachot 4:4",
+  "Tefillah as connecting to Hashem",
+  "Tefillah as an obligation",
+  "Tefillah as tahanunim",
+  "Rabbi Yehoshua",
+  "Makom sakana",
+  "Tefillah ketzarah",
+  "Parashat ha'ibur",
+  "Bartenura",
+  "Aberot"
+ ],
+ "questions": [
+  "What does the Mishna say about viewing tefillah as an obligation?",
+  "When does a person pray a tefillah ketzarah according to Rabbi Yehoshua?",
+  "What is the shortened prayer said in a dangerous location?",
+  "How does the Bartenura understand parashat ha'ibur?"
+ ],
+ "quality": "good",
+ "terms": "hashem prayer mishnah people redeem somebodys tefillah connect connected dalar dangerous even haibur hes location looking mess obligation parashat please pray prays remember still times atah atifila avera averot bar baruch behaving berachot bless choice concept connecting considered continues different done dont every following fulfilling goes himself hocavua hova israel ketzarah keva laws lefanecha leftover listens makes makom masechet means moment needs number obligated ones perek points properly rabbi rather received reflect remnant sakana secondly separate shomei short shortened should soduchahem somebody stay tachanonim tahanunim take teach tefilatoa tefilot tenura term thats theyre time torah upon vague watch yehoshua yehuu",
+ "words": 325,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0TLiuOjUhgXtY0juzUXkNd",
+ "title": "Daily Mishna #21: Berachot 4:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Structure of Havinenu",
+   "about": "Abridged Amida, Shebah, Hodaya, Bakasha, Havinenu"
+  },
+  {
+   "at": 49,
+   "title": "Rabban Gamliel and Rabbi Yehoshua",
+   "about": "Opinions on when Havinenu may be said, being preoccupied"
+  },
+  {
+   "at": 109,
+   "title": "Rabbi Akiva's Opinion",
+   "about": "Fluency in prayer, lack of concentration, middle approach"
+  },
+  {
+   "at": 203,
+   "title": "Halakha and Modern Practice",
+   "about": "Halakha like Rabbi Akiva, Kaf HaHayim, Biur Halakha"
+  }
+ ],
+ "unsupported": [
+  "recite",
+  "outlines",
+  "structure",
+  "alongside",
+  "differing",
+  "preoccupation",
+  "fluency",
+  "prayer",
+  "ruling",
+  "recorded",
+  "biur",
+  "concerning",
+  "modern",
+  "practice"
+ ],
+ "claims": [],
+ "summary": "This class analyzes Mishna Berachot 4:3, which discusses whether and when one may recite Havinenu, an abridged version of the Amida. It outlines the structure of Havinenu alongside the differing views of Rabban Gamliel, Rabbi Yehoshua, and Rabbi Akiva regarding preoccupation and fluency in prayer. Finally, it addresses the ruling recorded by the Kaf HaHayim and Biur Halakha concerning whether Havinenu is ever said in modern times.",
+ "subjects": [
+  "Mishna Berachot 4:3",
+  "Havinenu",
+  "Structure of the Amida",
+  "Rabban Gamliel",
+  "Rabbi Yehoshua",
+  "Rabbi Akiva",
+  "Kaf HaHayim",
+  "Biur Halakha",
+  "Concentration in Tefila"
+ ],
+ "questions": [
+  "What is Havinenu and how does it shorten the Amida?",
+  "What are the opinions of Rabban Gamliel, Rabbi Yehoshua, and Rabbi Akiva regarding saying Havinenu?",
+  "How does a person's fluency in the text of the Amida affect whether they may say Havinenu according to Rabbi Akiva?",
+  "Why do later authorities such as the Kaf HaHayim state that Havinenu is not recited nowadays?"
+ ],
+ "quality": "good",
+ "terms": "amidah berachot allowed cant youre mishnah situation text akiva focus god hes knows person regular somebody abridged agree beracha blessings concentrate concentration distracted familiar full halakha hashem havinenu havininu imlav impossible kiva middle opinion preoccupied rabbi rabbis rebiyah saying theres third three times whatsoever able added approach asking avinenu back bakasha baqiva befiv berakhah berakot bhoshua bottom bring briul called cannot chaim circumstances come commentaries compromise consists course daler day different doesnt dont either ends especially espousing esreye even ever every everythings first fluent fully gamliel general gimel give guy halacha havineno hears heretical hodaya hoshua ideas inenu kafa ladder laminim last libya line massechetz means meil mouth never new nowadays omeed oppose opposed original parallel people perek praise psak question rabban replaces ribi room row shemoneese shevah shigura shimon shouldnt single talk talking tefilah tefilato tefilot thanking though time understanding version ways wont",
+ "words": 535,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

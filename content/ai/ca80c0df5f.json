@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:b8fn2szx3",
+ "title": "Sha'arim baTefillah: Chana's Prayer and the Power of Tefillah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Shemuel's Halakhic Answer in the Bet HaMikdash",
+   "about": "Sha'arim BaTefillah, Shemuel, Eli HaKohen, Bet HaMikdash"
+  },
+  {
+   "at": 95,
+   "title": "For This Child I Prayed",
+   "about": "Eli's offer, Shemuel's mother, prayer for a child"
+  },
+  {
+   "at": 185,
+   "title": "The Power of What Comes Through Tefillah",
+   "about": "children soaked in tefillah, blessings versus prayer"
+  },
+  {
+   "at": 232,
+   "title": "The Ramchal on Physical Needs and Prayer",
+   "about": "Ramchal, physical needs, connecting to Hashem before action"
+  },
+  {
+   "at": 325,
+   "title": "Changing the Physical into Spiritual",
+   "about": "Zohar, Mishna Berura, parnasa, food and kedusha"
+  }
+ ],
+ "unsupported": [
+  "insisted",
+  "rather",
+  "receiving",
+  "cites",
+  "show",
+  "attending",
+  "ones",
+  "references",
+  "halakhic"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the power of tefillah using the story of Shemuel and his mother from the Gemara, explaining why she insisted on keeping the child she prayed for rather than receiving a greater one through a blessing. He cites the Ramchal to show how prayer before attending to physical needs connects a person to Hashem and changes physical actions into spiritual ones. He also references the Zohar and Mishna Berura on asking for kedusha when praying for parnasa.",
+ "subjects": [
+  "Sha'arim BaTefillah",
+  "Shemuel and Eli HaKohen",
+  "Shemuel answering a Halakha in the Bet HaMikdash",
+  "The power of Tefillah",
+  "Ramchal",
+  "Physical needs and spiritual actions",
+  "Parnasa and Kedusha",
+  "Mishna Berura and the Zohar"
+ ],
+ "questions": [
+  "Why did Shemuel's mother refuse Eli's offer to bless her with a greater child?",
+  "What makes something that comes through tefillah unique?",
+  "How does the Ramchal explain the role of prayer before engaging in physical actions?",
+  "Why does the Mishna Berura teach that one should pray for kedusha when eating food?"
+ ],
+ "quality": "good",
+ "terms": "physical hashem child person pray shemuel should actions needs boy came come eat every question someone spiritual tefillah thats told world even gemara greater halacha hannah involved level prayed ramchal soaked speak tefillot tefilot time allowed answered asks bread brings brought chana change close comes cried day drink eating eli food front goes hanah isnt kedushah kohen kosher life morning mother navi parnassah rabbi rabbis saying serve shimuel slaughtered special story supposed tells thanks theyre tifilah whos work years young youre ability able ago ali allow although always animal around ask avii barulah becomes bet betta better bigger bless blessing bodies body born bring burden changed changes class cohen connect connected constantly correct course cow create danger delech didnt different drawn eliakohen elite eliyahu else entire ever everybody exact explain explains famously feeling feelings first focus gadol gave give good grateful great halakha hamikdash hanson hayav hes higher holies holy however ill kavod keep leave lose lost made man manage means mikdash mishim mishnah mita moment money nourishes onto ourselves people pesukim physicality piece pinkastri praying promised protects punish quest relationship required saved sefer shaarim shabbat shalom shamayim shekhinah shekinah shil since sleep somewhere soul start starting sustain talking teachers tefilah tephila thank throughout throw tzaddik understand understanding unique upright wanted wasnt welcome wilbur wiser woman wonderful wouldnt writes yet zepar zohar",
+ "words": 929,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

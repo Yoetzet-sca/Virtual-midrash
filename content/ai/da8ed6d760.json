@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2322328802",
+ "title": "Shavuot: \"Your\" Torah",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Missing Calendar Date for Shabuot",
+   "about": "Perashat Emor and counting seven weeks"
+  },
+  {
+   "at": 101,
+   "title": "Finding Oneself Within the Structure",
+   "about": "Personal application of the Torah"
+  },
+  {
+   "at": 201,
+   "title": "Torat Hashem and Utorato",
+   "about": "Rava on Ashre HaIsh in Abodah Zarah"
+  },
+  {
+   "at": 300,
+   "title": "The Alter of Slobodka and Rabbi Yeruham",
+   "about": "Adam Biykar narrative on individuality"
+  },
+  {
+   "at": 459,
+   "title": "Elu Va'Elu and Personal Interpretation",
+   "about": "Bet Shammai and Bet Hillel in Erubin"
+  }
+ ],
+ "unsupported": [
+  "pesah",
+  "citing",
+  "abodah",
+  "emphasizes",
+  "observing",
+  "oneself",
+  "utorato"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses why the holiday of Shabuot does not receive a set calendar date in Perashat Emor, being determined instead by counting seven weeks from Pesah. Citing passages in Masekhet Abodah Zarah, Kiddushin, and Erubin, as well as a story about the Alter of Slobodka and Rabbi Yeruham, he explains that each individual must make the Torah personal. He emphasizes that observing Shabuot means finding one's own voice within the structure so that it becomes one's own Torah.",
+ "subjects": [
+  "Shabuot calendar date in Perashat Emor",
+  "Counting seven weeks from Pesah",
+  "Masekhet Baba Metzia",
+  "Masekhet Abodah Zarah and Masekhet Kiddushin",
+  "Rava on Torat Hashem and Utorato",
+  "Rav Shelomo Wolbe in Kuntres Adam Biykar",
+  "The Alter of Slobodka and Rabbi Yeruham Levovitz",
+  "Bet Shammai and Bet Hillel in Masekhet Erubin",
+  "Elu va'elu dibre Elohim hayim"
+ ],
+ "questions": [
+  "Why does the Torah omit a specific calendar date for Shabuot?",
+  "How does Rava explain the phrase utorato in Ashre Ha'ish?",
+  "What rebuke did the Alter of Slobodka give to Rabbi Yeruham Levovitz?",
+  "How can both Bet Shammai and Bet Hillel speak the words of the living God?"
+ ],
+ "quality": "good",
+ "terms": "torah shavuot youre rabbi holiday life sivan tells thats understand find need students within day describes gemara seven words 6th accept baruch calendar date establish haish hakadosh hes rucham theyre weeks altar count counting decisions dont entirely expression feel hashem individual making masechet might rava shabuot speaks structure tashim time truth uptorato 15th 5th 7th arrive ashrei aspect assume began begin behind beit conversation days depth describing determined different differently doors even every everyday explain first full giving great holidays ill initially instructing interpretation jews known kuntres legend lesson lives mashkiah mitzvot month ourselves personal pesach praiseworthy rebuking relevance relevant saying set somewhat speak specific studying themselves unestablished yeshiva yourself 50th ability able absolute accepted accepting act adam adonai aflamidbet afterwards afyotet alludes always another application applied apply applying approaching asharay ashray avodazara away bava became becomes begs beyond bikar bileh book borei boxed building busy cant careful certainly children chodesh color comes commanded commemorates communal concepts conclude confused continues contrast cossacks course daphnun define defines defining delve demarcated depend depths derasha described description details determine develop difficulty disagree divrei doesnt eavesdropped eirubin elohim elu embrace emor engage europe everythings exact exactly except experience express external families farash feels finding fits following foremost forth fullest fundamental generation generations genuine getting gimel given god good grow hag haomer hashim hayim heard helping hepzoh honest ileil influence informs instead instructed instructions interactions internal interpreting intricate invites israel itself jewish kiddushin kiv leading levav level listened live living lore mahlokot make masichet matan meaning mere metzian mind missing moadim morning movement mubarak must name nassim nation national necessarily needs neighbors night nisan nonetheless odd olam order overpowering parashat parcel part passage passion pasuk people perekav personality perspective peshat philosophical place point practical predetermined presented principles pristine purposefully question quickly quote rabbis rabiruchim rather rav ravah read reading realize recall receive receiving recorded reference refers regalim regards reminds representing responsibility result robots rocham sacred sad scholars screaming second seems sense sensitive separate shamaim shemayin shlomo should shouting sidat simply slobodka slovakia soldiers sorry sounds space speaking spouses stated statement story strange stricture strong student suffice suggest sukkot surface svifinko take taking talks tashem technical telling tenu terrible tet theres thinker thinking thought tishrei today tov true understanding understood unique upcoming vaelu valayla vayikrak volbe walk wasnt week went whereas whose without word world written yachol yehigei yelling yomam yorchim youll",
+ "words": 1742,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

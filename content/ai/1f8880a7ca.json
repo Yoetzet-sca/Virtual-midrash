@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3EPiwdQvPiZ7llROptFde3",
+ "title": "Daily Mishna #20: Berachot 4:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Prayers of Rabbi Nehunia ben HaKana",
+   "about": "Beit Midrash, short tefillah, entering and leaving"
+  },
+  {
+   "at": 50,
+   "title": "Praying that No Harm Comes from Learning",
+   "about": "prayer meaning, Rambam, divine assistance, pesak halakha"
+  },
+  {
+   "at": 101,
+   "title": "Preventing Mockery and Debate Leshem Shamayim",
+   "about": "avoiding mistakes, mocking, keeping debates respectful"
+  },
+  {
+   "at": 147,
+   "title": "The Prayer When Leaving the Beit Midrash",
+   "about": "thanking Hashem, kovea itim laTorah, Shulhan Arukh, Gemara"
+  },
+  {
+   "at": 203,
+   "title": "Obligation and the View of the Arukh HaShulhan",
+   "about": "hoba, Mishne Torah, Arukh HaShulhan, limud zekhut"
+  }
+ ],
+ "unsupported": [
+  "preventing",
+  "mockery"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 4:2, which discusses the short prayers said when entering and leaving the Beit Midrash. It reviews explanations of Rabbi Nehunia ben HaKana's prayer against causing harm through Torah learning, as well as the prayer of thanksgiving for studying Torah. The class also looks at discussions from the Rambam, the Shulhan Arukh, and the Arukh HaShulhan regarding whether people say these prayers.",
+ "subjects": [
+  "Mishna Berakhot 4:2",
+  "Rabbi Nehunia ben HaKana",
+  "Beit Midrash",
+  "the Rambam",
+  "Shulhan Arukh",
+  "Arukh HaShulhan",
+  "Pesak Halakha",
+  "Kovea itim laTorah"
+ ],
+ "questions": [
+  "What prayer did Rabbi Nehunia ben HaKana say when entering the Beit Midrash?",
+  "Why does someone thank Hashem when leaving the Beit Midrash?",
+  "How does the Rambam understand the prayer against causing harm through Torah learning?",
+  "Why might people in study halls not say these prayers nowadays according to the Arukh HaShulhan?"
+ ],
+ "quality": "good",
+ "terms": "beit midrash prayer torah saying should somebody doesnt dont mishnah people study different halacha learning rabbi tefillah give halakha hes leave leaves prayers reason theres whos wrong against aruch ben brings chovah continues destruction done enter entered enters gemara hakana hall make makes nechunia nobody person practice pray rambam rulings stays take terms thank thats wants whats word zechut able akana amar another answer answers anyway appears around asks assistance back bar bartiruna baruch berachot bet bin bottom care cause caused causes colleagues come comes corner dalar day dean debate definitely divine every existence exit fashion forth full fun giving god goes good hakadosh halakhic halls hamishnayot hand hands hangs harm hashem hashulchan hell hoping individual institute involving isnt itim kalacha kovea lahem last learn learns life limud line longer look maran massechet masses means melamed member mention meshna mishneh mistake mistakes mizrash mock nervous nihunyan nowadays obligation others partners perak personal pesach pesak pirush place placing point positive possibly praying proper psa punished purpose question regular result set shamayim shem short shulchan since sits small street studier substance super support sure synagogue talk talking talks tanura teaching tefillot though time tries trying use uses vote walks within",
+ "words": 806,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

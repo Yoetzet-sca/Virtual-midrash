@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:18igf12rAxuZdqKeG8Si92",
+ "title": "Hobot HaLebabot Daily #2",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Three levels of faith",
+   "about": "cognitive, emotional, and functional faith"
+  },
+  {
+   "at": 104,
+   "title": "Faith and actions in Hobot HaLebabot",
+   "about": "obligations of belief, action, and faith behind closed doors"
+  },
+  {
+   "at": 209,
+   "title": "Cognitive and emotional faith in Shema",
+   "about": "intellectual faith and transforming faith into love"
+  },
+  {
+   "at": 265,
+   "title": "Commandment to love HaKadosh Baruch Hu",
+   "about": "loving Borei Olam from the heart"
+  }
+ ],
+ "unsupported": [
+  "connects",
+  "leads",
+  "asking",
+  "actions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias reviews three levels of faith: cognitive faith, emotional faith, and functional faith. He connects these categories to Hobot HaLebabot and the Shema, explaining how intellectual belief leads into emotional love for HaKadosh Baruch Hu. He concludes by asking how a person can be commanded to love Borei Olam when one cannot see or touch Him.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Cognitive faith",
+  "Emotional faith",
+  "Functional faith",
+  "Shema",
+  "Love of HaKadosh Baruch Hu",
+  "Borei Olam"
+ ],
+ "questions": [
+  "What are the three levels of faith?",
+  "How does Hobot HaLebabot explain the shift from cognitive belief to emotional love?",
+  "What does it mean to show faith behind closed doors?",
+  "How can a person be commanded to love Borei Olam?"
+ ],
+ "quality": "good",
+ "terms": "faith god believe love baruch emotional hakadosh level exists intellectual heart act belief cant cognitive move relationship understand calls day discussed means three article believing come command eternal everyone fact first fully functional lamb mind next outside personal progressing rabbi should show speak theres today willing writes adar ahavta alam another begins begs behind bet body borei bring categories cerebrally certain chobot chodesh chovot class closed cognition complete concept continue couple course degree depths different discuss discusses dont doors effective emotionally engraved essentially even exactly extent famous feel frame full grasp great halevavot halivavot hard hashalom hes highest hope initial inside intellectually last levels loving maasim make man meaning money mouth moved moves necessarily norman obligated obligation officially olam pages pasuk people physical progression put question read reciprocity reflected representative second section sense shechiyavnu shema showing singularity tehillim thats todays tomorrow touch tov transform trust type understanding unique utter vachash wanted watching weve wonderful written yesterday",
+ "words": 777,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

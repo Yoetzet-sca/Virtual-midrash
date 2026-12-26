@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:8n5x6wabv",
  "title": "Tefillah: Finding Unique Meaning and Kavanah in Daily Prayer",
@@ -8,67 +8,46 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Nistarot and the Formulation of Prayer",
-   "about": "Sefer Shearim BeTefillah, hidden depths, Anshe Keneset HaGedola"
+   "title": "Nistarot and the Words of the Sidur",
+   "about": "Sefer Shearim BeTefillah, Nistarot, Anshe Keneset HaGedola, Neviim"
   },
   {
    "at": 139,
-   "title": "Depth and Meaning in the Words of Tefillah",
-   "about": "Atah Honen, gematriot, hidden secrets in prayer"
-  },
-  {
-   "at": 185,
-   "title": "The Uniqueness of Every Prayer",
-   "about": "fleeting opportunity, unrepeatable Tefillah, building Kedushah"
+   "title": "The Unique Opportunity of Every Prayer",
+   "about": "Atah Honen, Gematria, unique moment in prayer, Shaharit, Minha, Arbit"
   },
   {
    "at": 277,
-   "title": "Overcoming Routine and Praying with Kavanah",
-   "about": "repetitive feelings, multifaceted words, Kavanah during travel"
-  },
-  {
-   "at": 371,
-   "title": "The Impact of Each Tefillah",
-   "about": "Minha on the highway, building Kedushah, moving mountains"
+   "title": "Finding Kavanah and Praying on the Highway",
+   "about": "Boredom in prayer, building of Kedushah, Minha in traffic, Kavanah"
   }
  ],
  "unsupported": [
-  "challenge",
-  "repetitive",
-  "unrepeatable",
-  "contain",
-  "allow",
-  "entirely",
-  "guidance",
-  "offered",
-  "maintaining",
-  "challenging",
-  "circumstances",
-  "formulation",
-  "overcoming",
-  "routine",
-  "impact"
+  "established",
+  "provides",
+  "stopped"
  ],
- "claims": [
-  "Rabbi Mizrachi addresses the challenge of prayer feeling repetitive and explains how every single Tefillah is an unrepeatable opportunity. (Rabbi Mizrachi is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Mizrachi addresses the challenge of prayer feeling repetitive and explains how every single Tefillah is an unrepeatable opportunity. The class explores how the words of prayer contain deep layers of meaning that allow each service to accomplish something entirely unique. Guidance is offered on maintaining Kavanah even in challenging circumstances, such as being stuck in travel.",
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the hidden depth and secrets of Tefillah established by the Anshe Keneset HaGedola. He explains that each prayer is unique and provides an opportunity that will never come again. He teaches how this understanding helps a person pray with Kavanah every day, even when stopped on the side of a highway.",
  "subjects": [
   "Sefer Shearim BeTefillah",
   "Nistarot in Tefillah",
   "Anshe Keneset HaGedola",
-  "Uniqueness of each Tefillah",
+  "Neviim and the Sidur",
+  "Atah Honen",
+  "Gematria in prayer",
+  "Building of Kedushah",
   "Kavanah in daily prayer",
-  "Building Kedushah through prayer",
-  "Praying Minha while traveling"
+  "Minha on the highway"
  ],
  "questions": [
-  "Why does daily prayer often feel repetitive?",
-  "What makes each individual Tefillah completely unique?",
-  "How can a person maintain Kavanah when rushed or traveling?",
-  "What effect does an individual's prayer have at any given moment?"
+  "Who composed the words found in our Sidur?",
+  "What are the Nistarot hidden in the text of Tefillah?",
+  "Why does each tefillah offer an opportunity that cannot be replaced?",
+  "How can a person find Kavanah when saying the same words every day?",
+  "What can a person accomplish when praying Minha while stuck in traffic?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "tefillah words every pray accomplish different moment person prayer building thats build come day deep depth even ever feel hidden important kavanah never opportunity put read shem sometimes times together world able accomplishing certain class connection course difference dont feelings focus happy highway learn letters look make may meanings message moving nishtarot nothing praying rabbis real realize secrets side simple single start tefillot theres tiffy unique whether accomplished ansheh arbiit atah behind bezat bnai borg bshem btefilah buildings built call called cannot carry catch chose combination combined concept connect copy created cut donated done ela empowering exact example expected fleeting forever galut gemara gematrias good grab granted group haau hagedola hashem heart help hes hif however identical ill interesting israel joke jumble kabana kabbalah kenezet kiddushah knowledge knows koneen layers level levels lips lop lose lost makes man meaning means mention mentioned mincha minha mitzvot mnsalb morning moshat mountains multifaceted mumble need needs neviim next nistarot obviously ones oseem ourselves part past phrases place policed prayed process prophets pull reason refers refua reminding represent sad saying sefer service set shakhrit shearim sidur somewhat specifically starting still stuck suns take teach tefilot tells thank thought time today todays tomorrow traffic traveling tremendous trinkist understanding wasnt welcome weve whats wonderful written yelena",
  "words": 1019,
  "language": "en",
