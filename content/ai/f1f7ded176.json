@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3PtlatLWsMWRAEwg2KooIq",
+ "title": "Daily Mishna #41: Berachot 7:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Making Zimun Together in One Room",
+   "about": "Groups seeing each other while eating in one room"
+  },
+  {
+   "at": 53,
+   "title": "Zimun with Shem Hashem and Blocked Views",
+   "about": "Two groups of five and conditions when blocked"
+  },
+  {
+   "at": 105,
+   "title": "The Berakha on Undiluted Wine",
+   "about": "Diluting strong wine and saying Bore Peri HaEs"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "contrasts",
+  "requires",
+  "bore",
+  "peri",
+  "haes"
+ ],
+ "claims": [],
+ "summary": "This class studies Mishna Berachot 7:5 regarding when people at separate tables in one room are considered one group to make zimun together, including making zimun with Shem Hashem. It also addresses what berakha is said on undiluted wine that was potent and syrupy in the times of the Mishna. The class contrasts the opinion that it requires Bore Peri HaEs with the view of the Hakhamim allowing Bore Peri HaGefen due to edible dishes like koraiti.",
+ "subjects": [
+  "Berachot 7:5",
+  "Zimun in one room",
+  "Seeing each other during meals",
+  "Zimun with Shem Hashem",
+  "Berakha on undiluted wine",
+  "Bore Peri HaGefen",
+  "Bore Peri HaEs",
+  "Koraiti dish with raw wine"
+ ],
+ "questions": [
+  "When are two groups eating in one room able to make zimun together?",
+  "How can two groups of five people make zimun with Shem Hashem?",
+  "What occurs if people eating in the same room cannot see each other?",
+  "Why was undiluted wine considered undrinkable in the times of the Mishna?",
+  "Why do the Hakhamim say one may say Bore Peri HaGefen on raw wine?"
+ ],
+ "quality": "good",
+ "terms": "wine zimun group people theyre eating mishnah able considered room undiluted youre added allowed drink even groups together type bayat boreh different dish gemara hashem latzman mzamenin raw shem spices therefore theres water ability add another away bebayit benachah beracha blocking boref borepi called certain continues count diluted doesnt dont echad edible elo elu enough feet five grape haburot hachamim haetz hagefen hare hashuv home honey hypothetically ingredient ketim koraiti law locations main make making means mentions mstarfin onion opposed part peli person piliyagefen pilyagefen potent rather remain sense separate shehayu shetei sides still strong syrupy tables talk talks terms though times ukhlot undrinkable using velo werent whats wouldnt youd zimlav",
+ "words": 455,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

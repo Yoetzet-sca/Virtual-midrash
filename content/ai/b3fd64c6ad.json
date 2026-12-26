@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6G1vtNSPD6Htvp428XIIbm",
+ "title": "Hobot HaLebabot Episode 14",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 50,
+   "title": "God's Wisdom in the World",
+   "about": "Hobot HaLebabot and markers of wisdom"
+  },
+  {
+   "at": 102,
+   "title": "The Four Elements",
+   "about": "earth wind fire and water"
+  },
+  {
+   "at": 257,
+   "title": "Man as the Pinnacle of Creation",
+   "about": "human intellect and Asher Yasar"
+  },
+  {
+   "at": 375,
+   "title": "The Gift of Torah",
+   "about": "Torah Shebikhtab and Torah Shebe'al Peh"
+  },
+  {
+   "at": 429,
+   "title": "Understanding Birchot HaShahar",
+   "about": "reading in English to understand the words"
+  }
+ ],
+ "unsupported": [
+  "berakha",
+  "listeners"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses three categories from the second chapter of Hobot HaLebabot that reflect the wisdom of Bore Olam: the four elements, the creation of man, and the Torah. He connects these ideas to Birchot HaShahar, including the berakha said on dry land and the words of Asher Yasar. He challenges listeners to read the morning words in English to better understand what they are saying and recognize the majesty of the world.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Bore Olam",
+  "The four elements",
+  "Birchot HaShahar",
+  "Asher Yasar",
+  "Rabbi Aryeh Kaplan",
+  "Torah Shebikhtab and Torah Shebe'al Peh"
+ ],
+ "questions": [
+  "How do the four elements reflect the wisdom and intelligence of Bore Olam?",
+  "What are the two meanings of God fashioning man with wisdom in Asher Yasar?",
+  "How does Rabbi Aryeh Kaplan explain the connection between the neshama and human intellect?",
+  "Why does the Torah serve as a marker of the wisdom of Bore Olam?",
+  "Why does Rabbi Tobias recommend reading Birchot HaShahar in English?"
+ ],
+ "quality": "good",
+ "terms": "wisdom god water world day olam create testament torah ultimate fire man ability borei earth lays recognize today universe bore course created elements gods intellect men read thank understand ago brilliance creation dry eli every hashachar ideas land meaning ocean point seven should single speak speaks talked together weeks writes affects appreciate baruch birchot challenge chavot chesed class come coming couple creator dont double english even force four gift gives glory great greater halevavot harmony hope interesting interplays jacqueline last life mention mentioned nishama overrun perfect process ralph recedes shabbat sponsored take use washes whether wind words years 17th able adarvet advanced advancement allows aria asher ashere association author away back balance beapab beauty behind belakha berachar berchot blew breakfast brings case categories category certainly chaim chapter chat chazak child claim classes comes connect continue crashes creature deeper depth destroy dig discussed discussing doesnt drowning education educative embedded encapsulate entendre escorts essentially everyone fact fascinating fashion fashioned father first flooded flowers fluid focus forces gave general glorified granted haaretz hakadosh hamayim happen happened happens harnessed hasnt haypach helps honor hopefully human identifies imperative importance intelligence intelligent interact kaplan keep kindness knowledge lastly latest lay layers limiting line logistics machine main majesty makes mans markers mass mati means minutes minyan mitzvot mizut moon morning mostly moving multiple next nishmat note nothing obstacles oka opportunity opposing panashat paradigm parent particular particularly peel people perhaps phrase pinnacle places planet planets pole pollinate put rav recognizes recognizing reflection restroom rotates saying scenes sciences second set sets shebaalpeh shebikhtav shore signal sit sits skula solar son sophistication spirit spread stand stops straight student sun system teacher technology temperature terms terzi theres thought thoughts three tides time times tiskele tobias totem ulam ushers using vastness vayakel waking weapons weather whole wise wonderful work yatsad yatzar yet youre yourself",
+ "words": 1268,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

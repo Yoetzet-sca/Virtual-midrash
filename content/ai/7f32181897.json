@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:x67cecsj7",
+ "title": "Shabbat Malketa (Part 2)",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Introduction to Shabbat Malketa",
+   "about": "Rabbi Shimshon Pincus and the inyan of Malkhut"
+  },
+  {
+   "at": 48,
+   "title": "The Hatan Does Not Show Up",
+   "about": "Wedding preparations and the reaction when the hatan is absent"
+  },
+  {
+   "at": 140,
+   "title": "The Hatan Enters and Changes the Hall",
+   "about": "How the hatan transforms the food, flowers, and music"
+  },
+  {
+   "at": 185,
+   "title": "Malkhut Shamayim and Honor of the Hatan",
+   "about": "Rejoicing in honor of the hatan and Malkhut Shamayim"
+  },
+  {
+   "at": 277,
+   "title": "Shekhina Resting and Lekha Hashem HaMamlakha",
+   "about": "The ikar simha of the Shekhina resting in the world"
+  }
+ ],
+ "unsupported": [
+  "sefer",
+  "shimshon",
+  "pincus",
+  "presence",
+  "transforms",
+  "connects",
+  "main",
+  "enters"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the concept of Malkhut based on the sefer Shabbat Malketa by Rabbi Shimshon Pincus. He discusses a mashal of a wedding where the presence of the hatan transforms the food, music, and flowers for the father and guests. He connects this to Malkhut Shamayim, teaching that the main simha is that Hashem rests His Shekhina in the world.",
+ "subjects": [
+  "Shabbat Malketa",
+  "Rabbi Shimshon Pincus",
+  "Inyan of Malkhut",
+  "Wedding mashal",
+  "Seudat Misva",
+  "Middot of Hashem",
+  "Malkhut Shamayim",
+  "Resting of the Shekhina"
+ ],
+ "questions": [
+  "How does a mashal of a wedding explain the middah of Malkhut?",
+  "Why do the food, music, and flowers cause pain if the hatan does not show up?",
+  "What happens when the hatan walks in to the wedding hall?",
+  "What is the ikar simha when Hashem brings the Shekhina into the world?"
+ ],
+ "quality": "good",
+ "terms": "wedding world chatan food hashem malchut thats beautiful bible music come flowers good manifested middot chattan comes doesnt even getting honor ikar imagine makes rabbi shechina shekhinah show theyre beauty besides better brings changes concept day else father feel hall happiness hatan look looking make middah middots morning musician resting shabbat shamaim simcha soft truth able ainsofim anyways appetizing around attending becomes bring brought came cant car causes ceremony child childs class closer coming continues core dancing decor decorates desserts details didnt donated eating ech endless enjoy excited explain finally foolish fruition goes great greatness guy hamamlachah hashan hashems hear hes hires hole however indian inyan ita itself ketav lecha limited looks mal manifest married mashallah mashre mema meryem middav mitzvah mukbao musicians nauseous night order otsma pain party person pinkest play preparations prepared preparing pretty pshimshin put raffaele refuel rejoicing reveal seudat shine sifad sounds speak special squares start starts studying sultanah surroundings takes tastes thank themselves theres three time told top tzimcha uniqueness vnorraa walked welcome whatever whole whos wonderful word yep דרך הגדולה והגיבורה שמתגלה",
+ "words": 749,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
