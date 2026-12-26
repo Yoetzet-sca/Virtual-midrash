@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:9pkre2wuu",
+ "title": "Ramban on Noach: Why a Big Tevah?",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Size of the Teba and the Animals",
+   "about": "Perashat Noah, size of the Teba, animals, miracle"
+  },
+  {
+   "at": 144,
+   "title": "The Ramban on Why the Teba Was Big",
+   "about": "Ramban, Noah, teshubah, Memaet Benes"
+  },
+  {
+   "at": 241,
+   "title": "Rabbi Dessler on Nature",
+   "about": "Rabbi Dessler, nes galuy, natural occurrences"
+  },
+  {
+   "at": 379,
+   "title": "Rabbi Hanina ben Dosa and the Vinegar",
+   "about": "Gemara, Rabbi Hanina ben Dosa, Shabbat candles, oil and vinegar"
+  },
+  {
+   "at": 516,
+   "title": "Nature as a Test from Hashem",
+   "about": "samuy min haayin, seeing the miracle in nature, will of Hashem"
+  }
+ ],
+ "unsupported": [
+  "already",
+  "acts",
+  "citing",
+  "ordinary"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the Ramban on Perashat Noah regarding why Hashem told Noah to build such a big Teba if holding all the animals was already a miracle. He explains that Hashem acts Memaet Benes to hide miracles behind what people call nature. Citing Rabbi Dessler and the Gemara about Rabbi Hanina ben Dosa, he explains that ordinary occurrences are miracles meant to test whether a person can see Hashem.",
+ "subjects": [
+  "Perashat Noah",
+  "the Ramban (Nahmanides)",
+  "Size of the Teba",
+  "Memaet Benes",
+  "Rabbi Dessler",
+  "Rabbi Hanina ben Dosa",
+  "Nature and miracles",
+  "Samuy Min HaAyin"
+ ],
+ "questions": [
+  "Why did Noah have to build such a big Teba if a miracle was needed anyway?",
+  "What does it mean that Hashem is Memaet Benes?",
+  "How does Rabbi Dessler explain the story of Rabbi Hanina ben Dosa and the vinegar?",
+  "What is the difference between nature and an open miracle?"
+ ],
+ "quality": "good",
+ "terms": "miracle hashem natural ground thats nature rabbi should tree vinegar teba teva theres whats ramban weeks able animals large make person world big called concept difference different even flammable gemara growing keep life occurrence oil parashat purpose reason test theyre work always answer anyways ben benes build day doesnt dont dosa elephants grows hanina makes moment nes noah outside pasuk saw seems shabbat small take told types used walk wanted whether writes another beautiful become behind besides birds bring call came candles commonly dumbfounded end etzadat famous fit friday galui gave giant grow guy hidden hold home imagine impossible inyan job lamppost learn level light lit longer means meant minutes next obviously occurrences phone put quite rules runs satellites seed sees story structure talking tebaah tell therefore though understand walking weve youd accustomed advances afternoon amount ask asks assume avadeh avenue away back basale based bashar begins beracha berachah bigger blessing bnef boat breaking brings building busy cell cemetery chazonish choose clear close coming common connect consider considered contrast couple created crying daistal daughter deal decay destler detzler elephant else entire etc evening eventually every everyone example expect explain explains eye facade field find first fits following football foreheads found gets giraffes god good gorillas graves great greatest hair hanhagah happen happened head health held hell hes hide hiding high himself hippopotamuses huge hyde ill insects instance instead interesting internet itself land last lechomet lemaet link lives looks mabu mabug made man mapping memaat memaet memait mentioned might mikol mimaret minayin miracles monday monkeys morning moshe near nesgaluy nest night nisayon noach nobody nothing ocean open outright parashah parkway parnasah past people pesuch phased phones picks picture piece point pretty probably putting reaches realize refer required rhinoceroses roots run samuyi seem seemingly sefer sense sepher shalom shouldnt show sin size smaller someones sometimes somewhat somewhere sound speak started sunday table takes technological tells teshubah testing thank theyll three time together torah train tremendous tries true truly try tuesday use veidlok walked walks wants waves weaves week went werent whole wholl wonderful wondering word yep yomar youre yourself בכל הדרך הניסים שבחורה",
+ "words": 1755,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

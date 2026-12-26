@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:50w6Jf0ScKL1kDl6MmwmU6",
+ "title": "Rabbi Ike Hanon – Pesahim 56b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The people of Yericho and fallen dates",
+   "about": "openings in the fence, dates on Shabbat, Ula and Resh Lakish"
+  },
+  {
+   "at": 100,
+   "title": "Kotzer and the basket in palm branches",
+   "about": "climbing the tree, kotzer, ab melacha, kapot temarim"
+  },
+  {
+   "at": 337,
+   "title": "Machbedot and ben akifin",
+   "about": "upper branches, lower branches, eye level dates"
+  },
+  {
+   "at": 440,
+   "title": "Rava's question of Muqseh",
+   "about": "ben hashemashot, muqseh mahmat isur, attached fruits"
+  },
+  {
+   "at": 686,
+   "title": "Dates fit for ravens",
+   "about": "raising ravens, fruit fit for birds, human consumption"
+  },
+  {
+   "at": 834,
+   "title": "Rabbi Yehuda and nebela on Shabbat",
+   "about": "cow dying on Shabbat, feeding dogs, muqseh"
+  },
+  {
+   "at": 1068,
+   "title": "Upgrading compared to downgrading",
+   "about": "dog food compared to bird food, human menu, muqseh"
+  },
+  {
+   "at": 1214,
+   "title": "The second version of Resh Lakish",
+   "about": "two traditions, lower branches, decrees of the rabbis"
+  }
+ ],
+ "unsupported": [
+  "leads",
+  "compared",
+  "version"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara in Pesahim 56b regarding dates that fell on Shabbat in Yericho. He explains the debate between the rabbis and the people of Yericho about whether taking dates from palm branches leads to climbing and picking off the tree. He also examines Rava's question about Muqseh and whether dates fit for ravens are considered prepared for human consumption.",
+ "subjects": [
+  "Pesahim 56b",
+  "People of Yericho",
+  "Fallen fruits on Shabbat",
+  "Kotzer and Tilisha",
+  "Muqseh and Ben Hashemashot",
+  "Ula and Resh Lakish",
+  "Rava",
+  "Nebela and feeding dogs on Shabbat"
+ ],
+ "questions": [
+  "Why did the rabbis criticize the people of Yericho for letting poor people take dates on Shabbat?",
+  "What was the concern about climbing palm branches to take trapped dates?",
+  "Why did Rava argue that dates fallen from a palm tree on Shabbat are Muqseh?",
+  "Can food fit for ravens be considered prepared for human consumption on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "thats people ones shabbat tree fit top allowed climbing dont youre basket lower might hes human consumption dates eat theres branches even fruits theyre climb rabbis saying ravens cow problem take thinking cant muqseh palm bottom come different pick case dies dogs feed good mind question upper whats birds fruit keep make since talking already attached ben dog fallen fell lakish muqsa muxer picking rabbi according debate end exactly expecting friday look machloket muxet rashi removed tov yerichov yom always came comes eating fall gemara grow hold house issue literally meaning menu name new person prepared rava slaughter thought times youll agrees akifin amazon asur bring brooms call day entire everybody fence first food fresh himself ill itself machbedot means melachot muchan mukseh muxa nobodys opposite packages prohibited ravah resh still though towards traps ula use whole wrong adam alive amar animal answer anyway around based believe biscuit bishamon brought called cancel canceling catch date dead die doesnt downgrade every explains eye gave give growing guess guys high higher hope hoping kosher level makes may melacha michael minds mistake muhan mukhan muqse natural newspaper next night nivela open opinion outside package palms permitted pet point poor possibility possible prohibition raven ready remains rishakish rule saturday save section seems sir sorry sounds sports started strong sunset talk tell three tradition traditions used vchitema wants whatever worried worry yerichah yerichot yesterday york abba abbas access address afternoon ago agree ala alone alot amarai america angles animals anticipates anybody anymore apply asura asuud attack aunt avah available avar avmilacha baskets becomes behuda best betza beudah bishel branch breaches brilliant bshel canceled care category certainly chachamim class climate climbed collect commentaries concern concerned consider considered course cowboys crack criticizing danny days dekel depends desecration desh detach detaches dha didnt died difference differently directly divre divreha dollars doraita dots downgrading empty enamin ends envelope equivalent example faceted fact falling far fascinating feeding feel fifth fighting finding flight fly folded footage forms four friends full gana general gezinah gives gmah grab gwena hakish hakol halakha hang happen happens hashem hashinah hashot hashtag hatzalah hazel hazir hea heart hed held hell heve hoiyo holding holds holiday hopefully hours huda humans idea important inherently interesting issues isur kapot kaput kentucky kept kohavim kol kotser kotzer lachish laha lakishs lamaaseh land laorvim leave leaves leklavim leorvied lerava lesh letting lfisha line listen live loalenu loosh love machloke machpedot made mader mahmat main majnun makhlukah makhluket malacha marim matter matters meat meganomics melecha mentioned michaels minah minhubarot mishnah misreading morning mugbe muhtar muksehot muqseeshu must myself need nevela never ninhu nivella nun ola onset openings opposed order parrot part picked picture piece pinchasi pleasure pluck plucking poems policy potentially prevent print printing probably proof pushed put raise raising raita rakish random read reason reasons referring regarding relevant reliably remember remove require reshrakish residentially respond rest revive ribi rip ripping rish rotlan sake scenarios second sees sell set setting shechita sheet shemei shocked should shouldnt sick skinny somewhere sounded start starts stash stretch stuck sudah sudden sugya summer sure surprised takes talked tanaka telling temarim terms terrible third thousands tilisha time today told tosfa trap trapped trash trees trying turn tzariqa uncles upgrade upgrading upset usable usually utensil vab veterinarian violation wanted wasnt weekday went whenever without world wouldnt yalevi year years yedichal yehosheth yell yelling yerecha yerichal yericho yerichos yitzlosh younger youve yudah yudas",
+ "words": 3940,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

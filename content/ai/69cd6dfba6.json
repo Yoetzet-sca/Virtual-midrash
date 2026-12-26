@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2M7ETQeBxavYOZXatqX59F",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 7 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to El Melech Yoshev",
+   "about": "Yud Gimel Midot, tefilla, say by rote, early composition"
+  },
+  {
+   "at": 107,
+   "title": "Kise HaDin and Kise Rahamim",
+   "about": "Midrash, Rosh Hashanah, Shofar, Parashat Beresheet, mercy"
+  },
+  {
+   "at": 219,
+   "title": "The Rambam and Sins",
+   "about": "Gemara Rosh Hashanah, Rambam in Hilkhot Teshuva, ma'avir rishon"
+  },
+  {
+   "at": 338,
+   "title": "Moshe and Midot Shalosh Esre",
+   "about": "Am Yisrael, Het Ha'Egel, Hashem teaches Moshe, covenant"
+  }
+ ],
+ "unsupported": [
+  "kise",
+  "referencing",
+  "hilkhot",
+  "esre"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the tefilla El Melech Yoshev Al Kise Rahamim, which is said before the Yud Gimel Midot in Selihot. He explains how Hashem judges with mercy rather than strict din, referencing a Midrash on Rosh Hashanah and Parashat Beresheet. He also looks at the Gemara and the Rambam in Hilkhot Teshuva regarding how Hashem forgives sins.",
+ "subjects": [
+  "El Melech Yoshev Al Kise Rahamim",
+  "Yud Gimel Midot",
+  "Kise HaDin and Kise Rahamim",
+  "Rosh Hashanah and Shofar",
+  "Parashat Beresheet Midrash",
+  "Rambam in Hilkhot Teshuva",
+  "Ma'avir rishon rishon",
+  "Moshe and Het Ha'Egel"
+ ],
+ "questions": [
+  "Why do we say El Melech Yoshev Al Kise Rahamim before the Yud Gimel Midot?",
+  "What does the Midrash teach about Kise Rahamim and Kise HaDin?",
+  "How do the Gemara and the Rambam explain Hashem forgiving sins?",
+  "How does the Shofar affect Hashem's judgment on Rosh Hashanah?"
+ ],
+ "quality": "good",
+ "terms": "hashem sins introduction mercy people therefore every first idea midot torah comes dont gives hashanah moshe rishon rosh sin speak thats time attributes century chair day hadin important ishone maavir melech person powerful rachamim similar story strict used world back based becomes bomb called composed din esrei everyone gemara gimel give good grants hamim happens make masechah midat midrash pasuk prayer rather shalosh shofar sitting take taught tefillah teshuvah three tomorrow treaty tzaddik wait wave yoshev yud 10th 11th 5th 6th accept acts actual agassinai ago ahameen alim almost anav around arouses ashkenaz asking avunot bad basal bdoch beginning bereshit blow cannot charity clearly codifies coming community completely conclude considering constantly continues count counting covenant create creations danabam deals destroy didnt doesnt early egel enable end equal evil exactly exist explains finished fitting flesh forgive forgiven forgiveness forgives free gets god gomil great habim hachamim hakub happened hashems hasidut heba hes hishuvah hissed hita hot house humble huritanu ilam immediately importance individual insert judge judging judgment keseir kesey khiraatam kindness kiriat kisei kiseirah kisir large lehim living lmadam lman long longer mechila merits middle midod mil minus mizmur moment morning multiple musaf nation next obviously opportunities opposed parashat pass pasukah pay piyot poem pretty punished put qasir rahamim rarely ready realize reason recitation referring repent rote ruach saad saw seaboard seems selahot selicha sense sephardic shabih shema sheva shevet sibut siddiquot sidurim since single sinning slow somebody special split stands start statement success sure talking talks teaches teruah theyre times try understand upana vayavur victim vyikrada walking wanted wants waves whats whenever whos words worth yehuda yisrael yom yosheva yudgimu",
+ "words": 1050,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

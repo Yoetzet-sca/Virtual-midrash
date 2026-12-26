@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0DUFuCVAmFTL32Pppl2a5N",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 6 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Shevet Yehuda",
+   "about": "Shevet Yehuda, acrostic Shemaya, Yud Gimel Middot of Rahamim"
+  },
+  {
+   "at": 116,
+   "title": "The Lion Roaring in the Forest",
+   "about": "Amos quote, Nebuchadnezzar, Yehuda crying for help"
+  },
+  {
+   "at": 237,
+   "title": "Crying Out to Hashem",
+   "about": "Tehillim quotes, emunah, Am Yisrael compared to a yonah"
+  },
+  {
+   "at": 285,
+   "title": "Remembering the Exiles",
+   "about": "Moshe, Abraham, Berit Ben HaBetarim, Mishkan holiness"
+  }
+ ],
+ "unsupported": [
+  "serves",
+  "lines"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explains the Selihot poem Shevet Yehuda, which serves as an introduction to El Melech Yoshev and the recitation of the Yud Gimel Middot of Rahamim. He discusses how lines in the poem quote from Amos, Tehillim, and the Torah, presenting two interpretations of the lion roaring in the forest. He explains the cry of Am Yisrael in exile asking Hashem for help and redemption.",
+ "subjects": [
+  "Shevet Yehuda poem",
+  "Yud Gimel Middot of Rahamim",
+  "El Melech Yoshev Al Kise Rahamim",
+  "Lion roaring in Amos",
+  "Galut and redemption",
+  "Nebuchadnezzar",
+  "Abraham and Berit Ben HaBetarim",
+  "Sanctity of the Mishkan"
+ ],
+ "questions": [
+  "Who is indicated by the acrostic of the poem Shevet Yehuda?",
+  "What are the two explanations for the lion roaring in the forest?",
+  "Why does the poem focus specifically on Shevet Yehuda rather than the other tribes?",
+  "How does the poem connect Am Yisrael to the sacred status of the Mishkan?"
+ ],
+ "quality": "good",
+ "terms": "hashem help come youre lion yehuda dont roaring trouble forest gods need people thats first hes interpretation pasuk poem redemption shevet stand yisrael alone appear bdoha crying enemies enemy exile make melech mishkan quoting second short stanza able amisail asking bereslulahim bring called chariot compared concept cry day disappearing distance end every fact front gimel give god good half hamim hazan hear heaven introduction jewish kiruvim kisera middot nebuchadnezzar ready recitation reference remember represents rhymes sacred sense shemaya silihot sleeping spoke sure tehillim theyre time ubsad written wrote yeshev yonah yoshev yud abraham according adiyah ago ahamim alihem allowed almost along already amos approach ariyeh aside attack back bayad bdayn beautiful beezat bin bnecha breach btarim certain chay children chimes comes continuation continue couple danger days death deep depressed desert despite different distant doesnt doha doubt drowning eat egypt either emunah ends enter essentially ever everybody exiled fiah focused foreign forward galut gates geh gimumidur giving hand happy hayish hayishaghar hide hurt important interesting internalize introduces introductions jews kiduvim kits krav kuf lamaad land laughing lead letter line lives lohay looking louis mavitigia meat mercy might morning moshe move name named nations necessity nechtam needs never neviim next notice outside paragraph part parts passage piyut please poems poet possible powerful proceed pull qubasan question questioning quotation raham rahamim reciting recordings referred rejoice remained remembered reminding rest saad save sealed seems shaanim sheshev shouldnt show sibur side silichot sit snael somebody spells standing starts stock stranger talking ten throne tifila tifilah today told tradition tribes troubles veyavod vidui vildo vyavur vzad whether whoever words yad yadav yard ychav yebayad yeh yeshua yesterday yezharachah yonatecha yudh zichor",
+ "words": 1035,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4FBPmBQ1VZbkCb2m8e6D8m",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 8 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Berit of the 13 Middot",
+   "about": "Gemara Rosh Hashanah covenant and prayer"
+  },
+  {
+   "at": 104,
+   "title": "Seeing Hashem's Back",
+   "about": "the Rambam Moshe in the rock"
+  },
+  {
+   "at": 197,
+   "title": "Acting with Mercy and Tomer Debora",
+   "about": "forgiving others Rabbi Moshe Cordovero"
+  },
+  {
+   "at": 250,
+   "title": "The Eternal Covenant with Am Yisrael",
+   "about": "Hashem forgiving Am Yisrael"
+  }
+ ],
+ "unsupported": [
+  "prayers",
+  "alongside",
+  "acts",
+  "kindness",
+  "discussed",
+  "cordovero"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the 13 Middot of Rahamim and the Berit in Gemara Rosh Hashanah that prayers with them do not return empty-handed. He explains Moshe seeing Hashem's back from the cliff in the rock, alongside the Rambam's explanation of understanding Hashem's ways ex post facto. He also reviews how Am Yisrael acts with kindness and forgiveness, as discussed in the book Tomer Debora by Rabbi Moshe Cordovero.",
+ "subjects": [
+  "13 Middot of Rahamim",
+  "Gemara Rosh Hashanah",
+  "Berit of the 13 Middot",
+  "Moshe",
+  "Understanding Hashem's ways",
+  "Seeing Hashem's back",
+  "The Rambam",
+  "Tomer Debora",
+  "Rabbi Moshe Cordovero",
+  "Forgiving others"
+ ],
+ "questions": [
+  "What is the Berit made regarding the 13 Middot of Rahamim in Gemara Rosh Hashanah?",
+  "What does it mean that Moshe could see Hashem's back but not His front?",
+  "Why must Am Yisrael behave with mercy and forgiveness toward one another?",
+  "What does Rabbi Moshe Cordovero write in Tomer Debora?"
+ ],
+ "quality": "good",
+ "terms": "hashem attributes mercy yisrael god moshe back idea interact ways always automatically calls covenant gods middot never passes people rahamim respond therefore understand anytime cant cause concept explained forgive front gemara good hashems means mentioned merciful middots midot name necessitates number phrase saying sees tells thats theres time today yud abbaam able according act address amidah amis amisal another answer apply army asks basic become behave behaving behind beings birit bmasheh book briq brit called certain chosen cliff concepts cover covering cries damage day decides definition devura empty end essentially eternal even exactly expectations explain explains explanation face facto farai fast follow follows forgiving fully gamu giml goes hand handed harm haseid hashanah head heres however human idol ill inherent interacts interesting internalizing introduction invoke israel keseidr kodver language last lives masechet meaning mentioning mentions metaphysically mitot morning moshes omnis order pentecostal person places post predict probably rachamim reacting real regardless reject rejecting removes return rock rosh sale seen several shaping show simple sometimes talk talks telling thank theyll though tomer tomorrow treaty true wants whats wont written youll yurikimum",
+ "words": 770,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
