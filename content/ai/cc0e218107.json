@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0nBQDl611LCDldaEmf8sw4",
+ "title": "Hobot HaLebabot Episode 27",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Mind Challenges the Soul on Gratitude",
+   "about": "Dialogue between intellect and soul, owing an eternal debt of gratitude to Bore Olam."
+  },
+  {
+   "at": 107,
+   "title": "The Soul's Struggle with Conditional Thanks",
+   "about": "Soul confesses that thanks are coupled with expectations of future favors."
+  },
+  {
+   "at": 157,
+   "title": "Three Obstacles to Genuine Gratitude",
+   "about": "Ego, ignorance of hidden kindnesses, and feeling entitled to blessings."
+  },
+  {
+   "at": 252,
+   "title": "Remedies for Cultivating True Gratitude",
+   "about": "Attributing good to Bore Olam, letting go of ego, and viewing gifts as unearned hesed."
+  },
+  {
+   "at": 389,
+   "title": "Looking at the Less Fortunate",
+   "about": "Shifting focus to giving rather than demanding more, cultivating humility."
+  }
+ ],
+ "unsupported": [
+  "passage",
+  "depicting",
+  "dialogue",
+  "toward",
+  "outlines",
+  "obstacles",
+  "express",
+  "rather",
+  "pure",
+  "feelings",
+  "entitlement",
+  "remedies",
+  "flaws",
+  "emphasizing",
+  "humility",
+  "struggle",
+  "cultivating"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses a passage in Hobot HaLebabot depicting an internal dialogue between the intellect and the soul regarding gratitude toward Bore Olam. He outlines three obstacles that lead people to express conditional thanks rather than pure gratitude, including ego and feelings of entitlement. He then presents three remedies to overcome these flaws, emphasizing humility, recognizing Hashem as the true source of all benevolence, and looking at those less fortunate.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Rabbenu Bahya",
+  "Dialogue between the mind and soul",
+  "Gratitude to Bore Olam",
+  "Conditional gratitude",
+  "Ego and humility",
+  "Unseen kindness of Hashem",
+  "Looking at the less fortunate"
+ ],
+ "questions": [
+  "Why is human gratitude toward Bore Olam often conditional rather than pure?",
+  "What three obstacles prevent the soul from experiencing genuine gratitude to Hashem?",
+  "Why should one never attribute kindness solely to human intermediaries?",
+  "How does observing those who are less fortunate change a person's perspective on what they deserve?"
+ ],
+ "quality": "good",
+ "terms": "olam god borei mind dont soul day number should deserve always youre ego favor give responds three conflict eternal eyes fashion gratitude internal kindness looking people standing understand ask bore comes conditional continue conversation debt end first gift given giving good owe thank thanking thanks thats try although challenges chesed come coming deserving didnt else every find fortunate getting hes hope increase inside intellect judging last less look may months necessarily next overcome point problem problems recognize service share single sponsored stand thought true truly unaware unconditional unity 18th able achdut ahead allowed almost another anyone anyway around asked asks assume attribute aware back based behind benefit benevolence besides better bezat cant chavot cholamu class consider considering continuation continues course create creates discussed discussion done essence essentially even everyone exists fact faith fleeting forget future genuine genuinely gives great guy halevavot hallelujah hand happen happened happens hashem hashems help highlighting highlights himself honor hoping humbling instead intent intermediary jewish justice keep ketan kindnesses knowing lead least lsimcha made man mans message might moment money morning muadim need never nisan opportunity otherwise owes paid particular pass passes past perhaps person pesach potentially put puts realize reason regardless remember reminders revolves saw seat sent serve set seven sharon simply somewhat sorry speak speaking strength strict sure take task therefore third thoughts time times today told tremendous truth ulam understanding values wealth whatever whether whos wisdom wish wonderful words world",
+ "words": 1248,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

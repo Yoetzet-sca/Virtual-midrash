@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5YYLTOYjfFAWoz8yRv8zjo",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 10 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hashem Hashem and Divine Mercy",
+   "about": "Hashem versus Elohim, miracles, Sefer HaKuzari"
+  },
+  {
+   "at": 57,
+   "title": "El, Rahum, and Hanun",
+   "about": "Avoiding Elohim, compassion, finding grace"
+  },
+  {
+   "at": 107,
+   "title": "Erech Apayim, Rab Hesed, and Emet",
+   "about": "Slow to anger, truth, teshuvah thrown to earth"
+  },
+  {
+   "at": 158,
+   "title": "Notser Hesed and Types of Sin",
+   "about": "Hesed of the Avot, het, avon, and pesha"
+  },
+  {
+   "at": 216,
+   "title": "Davar Shebikdusha and Minyan",
+   "about": "Minyan, responding, saying with Ta'amim when alone"
+  },
+  {
+   "at": 268,
+   "title": "A Berit with Am Yisrael",
+   "about": "Ten people as an Edah, national sins, Selihot"
+  }
+ ],
+ "unsupported": [
+  "gives",
+  "thirteen",
+  "rahamim",
+  "walking",
+  "venakeh",
+  "terms",
+  "names",
+  "erech",
+  "apayim",
+  "types"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton gives a basic translation of the thirteen Middot of Rahamim, walking through the words from Hashem Hashem down to Venakeh. He explains the differences between terms for sins such as het, avon, and pesha, as well as the meaning of names of God. He also discusses why the thirteen Middot are considered a Davar Shebikdusha and said with a minyan representing Am Yisrael.",
+ "subjects": [
+  "Thirteen Middot of Rahamim",
+  "Hashem and Elohim",
+  "Sefer HaKuzari",
+  "Rahum veHanun",
+  "Emet and Teshuvah",
+  "Notser Hesed La'alafim",
+  "Het, Avon, and Pesha",
+  "Venakeh",
+  "Davar Shebikdusha",
+  "Saying Middot with Ta'amim",
+  "Minyan and Am Yisrael"
+ ],
+ "questions": [
+  "What is the difference between the divine names Hashem and Elohim?",
+  "How do het, avon, and pesha differ from one another?",
+  "Why was emet thrown to the ground to allow for teshuvah?",
+  "How should a person say the thirteen Middot if praying without a minyan?",
+  "Why are the thirteen Middot considered a Davar Shebikdusha?"
+ ],
+ "quality": "good",
+ "terms": "hashem youre idea avon elohim god need yesterday concept merciful order people thats word abundance always chesed day different emet even find kindness level meaning means midat minyan rahum similar sins teshuvah therefore yisrael yud ability against arzah avot create difference discussed doesnt good goodness grant hanun individuals involved members mercy midot national nose person praying promised rebellion saying sin sinning ten theres torah truth world according achet acting aida anger answer anytime apply applying arafim asetov asi assembly assume automatically avke avoid away baarza back based basic beings biktushah bishugig brief brit byahid call called capable cave come compassion compassionate consider considered constantly continue created creating davar deeper detached didnt discards discussion dont dushah earth either end erases exactly explain forgiven form generations gimel gimu give graceful halakha harah hashems help helps hence hes himself home human ill individual instead interacts interesting judge judging judgment kachubi kaddish keep keeps kiddushah kuzari laalafim lachic lama lava law letter lifts mahlouk making mark meanings mention mentioned mentioning midah middot midut miracle missed morning moser nation nature nefo new normally nuser opposed others override part pasuk perspective pesha physical physically please pointed powerful project properly punish purposely pusek rahameen reading real realize refers remember reminds represents researching respond rule saw searching sefa shebikdushah shei shem shibik silahot slow somebody spoke start stopped taamim takes temptations tempted thank theyre thinking though thousands three throw times translate translation truthful trying tzadik understand vafesha vafisha vapesha vav vayachayta vayishlech vefesha vhanun vhataa vhataav vnakir ways werent whats whether wine wipes within words yet yishunim youd youll",
+ "words": 851,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
