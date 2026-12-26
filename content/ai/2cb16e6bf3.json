@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:5piujy3dp",
+ "title": "Tefillah: Praying for Others in Need",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Gemara: Painting a Tree to Prompt Tefillah",
+   "about": "Sefer She'arim BeTefillah, painted tree, prayers for fruit"
+  },
+  {
+   "at": 49,
+   "title": "Sara'at and Calling Out Tameh",
+   "about": "announcing tameh, community mercy, tefillah for healing"
+  },
+  {
+   "at": 94,
+   "title": "Praying for People Seen in the Street",
+   "about": "seeing physical ailments, wheelchair, ten-second tefillah"
+  },
+  {
+   "at": 190,
+   "title": "Rabbi Pincus and Constant Tefillah",
+   "about": "hergel, second nature, flashlight on the moon parable"
+  },
+  {
+   "at": 240,
+   "title": "Praying for a Lost Teenager and Caring for Others",
+   "about": "pain of Hashem and parents, small tefillah, Bene Yisrael"
+  }
+ ],
+ "unsupported": [
+  "shearim",
+  "seen",
+  "failing",
+  "passersby",
+  "urges",
+  "themselves",
+  "upon",
+  "prompt"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses teachings from Sefer She'arim BeTefillah by Rabbi Pincus about praying for people seen on the street. He explains the Gemara regarding painting a failing tree and the person with sara'at calling out tameh so passersby will pray for mercy. He urges people to train themselves to say a small tefillah to Hashem all day upon seeing someone with an ailment, someone in a wheelchair, or a lost teenager.",
+ "subjects": [
+  "Sefer She'arim BeTefillah",
+  "Rabbi Pincus",
+  "Painting a tree to prompt tefillah",
+  "Sara'at and calling out tameh",
+  "Praying for people with physical ailments",
+  "A ten-second tefillah",
+  "Hergel as second nature",
+  "Parable of exploring the moon with a flashlight",
+  "Praying for a lost teenager",
+  "Caring for Bene Yisrael"
+ ],
+ "questions": [
+  "Why did people in Gemara times paint a tree that could not bear fruit?",
+  "Why does the Torah require a person with sara'at to announce that he is tameh?",
+  "How should a person react upon seeing someone with an ailment or in a wheelchair?",
+  "What parable did Rabbi Pincus share regarding a person who only prays three times a day?",
+  "Why should one say a small tefillah when seeing a lost teenager?"
+ ],
+ "quality": "good",
+ "terms": "hashem people times time make ourselves pray hes tefillah tree clearly day pain person should small someone talking able ailment around concept connected dont every gemara heal need talk thats told train walk automatically besides caring come constantly easy enough flashlight give healed lost matter money moon notice order paint painting pasuk prayer properly saraat second somewhat tells thank three tremendous used wasnt whos youre actual address always anas asks bad bchim bear belief better bnai btefilah btom busy call calls cant care chayyam chiyub city class color community comparable continues course difficult difficulty doesnt done earth especially explore fact feel financial fixing fruit fruits gemaraa giving good greater group grow happens heard hergel himalas himself hold israel itll jewish keep learn lips living lucky making marah may men mentioned mercy monetary mora morning moshe name natural nature nege new obviously parents part pass physical pincus pinkas place point prays quite rabbi rafaa rafael reason response roy sfer shaanim shem shlama show showing shuls single situation situations somebody soon speak speech starting strain streets suffering take tameh teaches teenager tefilat theres throw torah training trying tzibur visible vivian walking walks welcome wheelchair woman women wonderful working yisrael york",
+ "words": 890,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5FScxMrowLSlMbbIxCicbQ",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:15 “Treating Your Friend With Respect” | Pirkei Abot",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Pirke Abot 2:15 Overview",
+   "about": "Rabbi Eliezer ben Hukunos, students of Rabbi Yohanan ben Zakai, three teachings"
+  },
+  {
+   "at": 141,
+   "title": "Honoring Others and Treating a Wife with Respect",
+   "about": "Honor of a friend, avoiding anger, respecting one's wife, Gemara on wealth"
+  },
+  {
+   "at": 379,
+   "title": "Repent One Day Before Death and Value Family",
+   "about": "Hesed, spending time with children and grandchildren, trips with boys"
+  },
+  {
+   "at": 572,
+   "title": "Asking Forgiveness Immediately",
+   "about": "Yom Kippur, Kol Nidre custom, apologizing for offending or embarrassing someone"
+  },
+  {
+   "at": 667,
+   "title": "Warming by the Fire of the Sages",
+   "about": "Relationships with rabbis, Rabbi Dana, Rabbi Kassin"
+  },
+  {
+   "at": 807,
+   "title": "Separation, Respect, and Parental Rules",
+   "about": "Tough love, respect for teachers and parents, car rules story"
+  }
+ ],
+ "unsupported": [
+  "instructions",
+  "parental"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses Mishna 15 in the second chapter of Pirke Abot, focusing on the teachings of Rabbi Eliezer. He explains the instructions to value a fellow person's honor like one's own, avoid getting angry, spend meaningful time with family, and ask forgiveness without delay. He also examines how to build close relationships with rabbis and children while keeping respect and rules.",
+ "subjects": [
+  "Pirke Abot 2:15",
+  "Rabbi Eliezer ben Hukunos",
+  "Respecting one's wife",
+  "Avoiding anger in marriage",
+  "Spending time with children",
+  "Asking forgiveness before Yom Kippur",
+  "Relationships with rabbis",
+  "Respect and rules in parenting"
+ ],
+ "questions": [
+  "Why does Rabbi Eliezer connect honoring others with avoiding anger?",
+  "How does the Gemara describe the reward for respecting one's wife?",
+  "What does it mean to repent one day before death regarding family and Hesed?",
+  "Why should a person ask forgiveness right away instead of waiting for Yom Kippur?",
+  "How can someone be close to a rabbi or child while still showing respect?"
+ ],
+ "quality": "good",
+ "terms": "person dont day thank thats wife children time another rabbi three wish become easily friend respect treat wait always angered best car close hes repent treated ask feel honor important love talking times took dear forgiveness later life mishnah people relationship saying spent sure talk tell theyre went words yourself angry better come die disagreement gave goes make never permission rules sorry work youre away back brooklyn cant certain course didnt drive everywhere game good hashem kippur left mother need nephew night normal offended office sages school separation should sometimes speak students substitute theres till warm years yom young amazing apologize atlantic becoming ben beware big bite boys build charlie chesed city closeness connected dana definitely dignity doesnt drove elliot families find fire first four god great grow guys hear heart home house impossible kids kshalach leave letter long margie meaning minutes month morning new nicely old others parents point proud quiet rabbis relationships repeat road sammy second sent shelly signed sleep spend spring start statement sting tells yankee yeshiva york youngsters 15th abiyeles able accident accustomed across acts adults afternoon age akisat akrab alaq alatihinach alecha although angeles anteby antiby anymore anywhere arbelez art asking aunts avir avoid baltimore ban becomes begin beginning behalf bless blessings bonding books boston bought building built buor buying bye calmly came camera cannot case cass changes changing chapter charitable charity che chicago chos closest coal coals comes common company concerned connect connecting connection connects consequences continue continuing cough country criticize custom david davids days death denominator detroit dinner disability disrespect disrespectfully distance double driving early elias eliezer embarrassed end enjoy entire even ever every everybody explain explanation family feeling fellow fellows fiducia fiery five flowers follow food fox friday front gachal games getting gigantic give gives glowing gosh grandchildren grocery guy happen happened happens harsh havercha havil hem heres high hiss hisses holy hope however hukunos hurt imbue immediately incredible interpretation intimate investment involved ive joins kalani kamnidra kassin keep khabib kindnesses king knick knicks kosher language last late lead leads learning level listen listening los lose loved making married marrieds may means meet men monday neshikata neshivat nevillea nice nicer nine noachachos noah notice number oclock omer open ourselves outpost overly panic parenting part pass pearl pekar perhaps phones pray pretty prince principle protecting quality quite reach reading recultivated repeating replace return rewards roo rule satan saw scorched scorpion seattle sending serpent shad shelo shouldnt shual shul since slight son sooner speaking spoken stage states staying stores stuff summertime sunday table take tally tamper tan team tehi temperament text thinking threatening today todays together told torah toronto tough training traveling treating trips try uncles understand understanding united vakish values vareim vashnat vot walk walked wanted warming warmness warned ways wealthy whats whether whos without works world worried wrong yehi yohanan youll zahir zakai",
+ "words": 2373,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

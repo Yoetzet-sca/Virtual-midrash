@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4RRssaN4OlfJZdL42H1CyL",
+ "title": "Rabbi Ike Hanon – Pesahim 39b (2) | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Soaking and Scalding Grain",
+   "about": "bran, chickens, boiling water, scalding, Rambam"
+  },
+  {
+   "at": 233,
+   "title": "Bran at the Bathhouse and Chewed Wheat",
+   "about": "bathhouse scrubbing, Rashi, Rosh, saliva on wounds"
+  },
+  {
+   "at": 374,
+   "title": "Cooking After Baking and Gebraks",
+   "about": "birayta, Rav Pappa, matzah balls, Gebraks minhag"
+  },
+  {
+   "at": 737,
+   "title": "Flour Under Continuous Dripping Water",
+   "about": "drip, motion, stagnation, fermentation, 18 minutes"
+  },
+  {
+   "at": 971,
+   "title": "The Dish Called Tika and Egg Matzah",
+   "about": "tika, oil and salt, egg matzah, Rashi, Rambam"
+  }
+ ],
+ "unsupported": [
+  "applying",
+  "background",
+  "surrounding",
+  "evaluates",
+  "affects"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Mishna on page 39b regarding soaking or scalding bran, using bran at a bathhouse, and applying chewed wheat to a wound. He explores whether baked matzah can become hametz when cooked in soup, discussing the background surrounding Gebraks. He also evaluates how continuous dripping water affects flour and analyzes why a food called tika made with oil is permitted.",
+ "subjects": [
+  "Mishna on page 39b",
+  "Soaking versus scalding grain",
+  "Using bran in a bathhouse",
+  "Chewing wheat for wounds",
+  "Gebraks and cooking baked matzah",
+  "Continuous motion from dripping water",
+  "The dish called tika",
+  "Egg matzah made without water",
+  "Rashi and the Rosh",
+  "the Rambam"
+ ],
+ "questions": [
+  "What is the difference between scalding grain in boiling water and cooking it?",
+  "Why does the Mishna prohibit soaking bran before taking it to a bathhouse?",
+  "Can matzah become hametz if it is cooked in soup after being baked?",
+  "How does continuous water dripping on flour affect the fermentation process?",
+  "Why is the dish called tika permitted when made with oil and salt?"
+ ],
+ "quality": "good",
+ "terms": "thats water matzah cant dont theres hametz cook flour youre doesnt allowed baked become cooking put already time hot boiling problem saying take bring chametz grain made make minutes soak soup wheat cooked day didnt dry people start still bake based drip dripping egg first gemara literally long meaning next oil possibility process thank theyre used according body clock come different drop eat even everybody gmarah happen immediately mishnah question rashi raw salt times touching use wet whats whole wouldnt add anybody baking balls bathhouse believe bowl bran chickens concept continued custom eggs every exposed grains idea matzo mention mentioned pile point program read ruined saliva scald scolding scrub scrubbing sounds stops tell theyd tichmada turn whatever anymore anyway aval became becoming better bye case chamezifying clean clear commandant commentaries company concern connection context contradiction deavde dip dish dough dunk enough example exposure favor feed ferment food fresh gmanah good gotten green happening hours juice kosher law lead leaking meal means minhag minute mixed moisture morning motion others page paused permitted person pesach pocket probably questions rambam rest roof rosh scalding scold second shes should shouldnt sound spoil strict stunts subsequent sure sweat talking tika tikah today umilcha unbaked waters weve woman yet yourself 39b ability able accelerates adding against agencies ago agree agrees always amada amar ambal amen america amongst amount another anti apple approaches area ashi ask asks asur avow avshila back ball banan batika begun bible big bind birayta black bmaya bmishcha board boil bottom bowls braai braata bread break brings brittle calls camp cannot care cause chamecifying chamehs chamehsafayim chances changed chew chinese chomet chomets church clauses cleaning cold comes coming comment comments compliant conclusions considered contacts contagious continues cooks correctly create crisp crushed debate decide definitely dera development difference dipped discussion dishwasher dosh doshi drawn dripped drips either elapsed entertaining especially exact exactly exfoliating explain explains explicitly external fact falling father fermentation finally fine flower follow following fool forbidden fried fringe front fruit fuei full funny future gabrachs gamble gebrahs gebraht gebraks gebrauchs give glutinous gmara goes gosh gotta gross guess guys haafui haisha hamet hamets hamursan happens hasidim heating history hmm hold holtin hopefully image imagine interesting israel jews kept khotid khotin kill kitchen learned left length likely liquid lots mach machloke machloket mada makes man manazah manufacture maror matter mibnei might millisecond mitzot modern moment mother moving naa naturally negligible neosporin new nobody nowadays nukshah obviously ointment onto open opinion overnight papa part periodical permission piece planning pockets portion possible possibly potato pound pounding pray pretty prevent processes production products proofs rabbinically rather reaction real reb recall referring regular remember removed reunited rub rwanda salve scalded sell selves separate shall shehen shiloka shorin similar single sit sitting skin sometimes son soon speaking speed squald stagnant stagnate stagnates stagnation straight subsequently super support supposed takes tamursan taught terms third throw tisra told took topic torture true type types uncooked understand unkosher unkoshered uses usually vahamevushal versus walk wanted ways went wheats white wine wont work working world worried wound wounds yelled yosef youll yudah",
+ "words": 3096,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

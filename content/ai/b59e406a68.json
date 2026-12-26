@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1qBn1Wsr466rHMdYrBgXLg",
+ "title": "Mr. Sammy Saka – Mishna 2:1 “What is the Proper Path in Life” | Pirkei Abot",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Introduction to Pirkei Abot Perek 2 Mishna 1",
+   "about": "Rabbi Yehuda HaNasi, proper path in life, misva kala and hamura, three things that prevent sin"
+  },
+  {
+   "at": 190,
+   "title": "The Straight Path and the Rambam",
+   "about": "Yashar El, the Rambam, Abraham Abinu, Sedaka and mishpat, middle path of moderation"
+  },
+  {
+   "at": 327,
+   "title": "Living the Straight Path in Business and Daily Life",
+   "about": "Honesty with customers, gaining esteem from others, Kiddush Hashem, prayer during a meeting in Italy"
+  },
+  {
+   "at": 566,
+   "title": "Care for Small Misvot and Unknown Rewards",
+   "about": "Comparing Kibbud Ab VaEm and Shiluah HaKen, helping people in shul, taking phone calls"
+  },
+  {
+   "at": 849,
+   "title": "Calculating an Avera and Keeping Kosher",
+   "about": "Weighing pleasure of sin against its cost, kashrut, securing a restaurant reservation at Teva"
+  },
+  {
+   "at": 1128,
+   "title": "Remembering What Is Above",
+   "about": "An eye that sees, an ear that hears, recording deeds in a book"
+  },
+  {
+   "at": 1221,
+   "title": "Review of the Three Parts of the Mishna",
+   "about": "Review of the proper path, value of daily misvot, and awareness of Hashem"
+  }
+ ],
+ "unsupported": [
+  "taught",
+  "rather",
+  "damage",
+  "caused",
+  "reminder",
+  "unknown",
+  "keeping"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka explains the first Mishna of the second perek of Pirkei Abot, taught by Rabbi Yehuda HaNasi. He focuses on choosing the straight path of moderation and upright dealings with other people in daily life and business, rather than only during study time. He also explains the importance of small misvot, the calculation of the damage caused by an avera such as failing in kashrut, and the reminder that Hashem sees and hears everything.",
+ "subjects": [
+  "Pirkei Abot 2:1",
+  "Rabbi Yehuda HaNasi",
+  "Derekh Yeshara (the straight path)",
+  "The Rambam on moderation",
+  "Abraham Abinu",
+  "Sedaka and mishpat in Beresheet",
+  "Misva kala and misva hamura",
+  "Kibbud Ab VaEm and Shiluah HaKen",
+  "Kashrut",
+  "Ayin Ro'ah and Ozen Shoma'at"
+ ],
+ "questions": [
+  "What is the proper path in life taught by Rabbi Yehuda HaNasi in Pirkei Abot?",
+  "How does the Rambam define the straight path connected to Abraham Abinu?",
+  "Why must a person treat an easy misva with the same care as a major misva?",
+  "What does Rabbi Yehuda HaNasi teach regarding calculating the loss of an avera?",
+  "What three reminders keep a person from committing an avera?"
+ ],
+ "quality": "good",
+ "terms": "path dont straight hashem people person mitzvah should day thank guy talking call important proper three minutes reward thats value easy family hes might whatever time credit deal help life long mishnah shul take asking calculate derech kosher phone rabbi talk talks yashar yisrael every himself hour leaving sammy saying sees tell world act against another asked back business calls come customers five gave good half kids knows make men middle ourselves reached reservation sin single somebody someone sometimes teva theres took wanted watching work written youre abraham adam ago away begin called careful children choose comes cost dealing decided definitely doesnt dollars esteem fellow finally forget friends gain give great guys happens hearing hours hundred look major mistake mitzvot never next office ones parts pray question rabi rambam remember respect rest second telling told torah week weeks went whats whether wrote yashara yishara according advantage always answer ask averah aware becomes big birthday blessings brings cant community consider continues course crazy days ear earns entire even feel first flip follow getting hakadosh hear idea investment kashrut kiddush knew last married mecha meeting mind mother nambam need needed needs night oclock omer open opposed opposite others ozen pith positive rabbeinu reach real return rhetorical ride righteous righteousness shumat small story taking third thought thursday today trying used whole worth wow yashad yudahanasi abednego abhi able abuse action acts added affect affluent afterwards ain allah amazing answers areas around asah atayade ate attentive available avdulum avera avicha avina avoids barely basis beat beautiful beginning behind believe best betishoot better bezat bird bnai book bothered break breaks bring bringing broke broken brought calculation cannot car care celebrating change changed changing chose close closes comfortable coming compare concern concludes conscience continue continued conversation correct couple cry daam daan dama dealings deeds devarim didnt die different disturb donation downward dynamic dynamics e30 earlier eating eats echom edilel edith elm else embarrassed especially example expect explained explanation extremism eye ezo families famous father feeling felt ferit finished firstly four friday full gathering generally generations given gives giving goes golden haasecha hakin hamura hamurah handled happen hard heard hears heh held hell helping high homes honest house howie huschar ill importance includes including inter israel italy jewish justice kadosh kala kalakeba kameshbaq kavet khadhan khara kill kol kvishoshah labaton labi laid lasso later law learning lecha lemala leosel light listening lmala looked lovaton loved loves maalach made majority makes making marry matansah matchmaking may meal means meant medjvot mehashiv mei member members mexico midday million minah minor minute mistakes moderation money move nebuchadnezzar negrevese nish opened opportunity ourself part party parv parved paso pasuk pay pedec pedek pedic perek performing personal personally picker piddick piss point political possible praying pretty probably problem prove pursuit put puts questions quote rabib reaches ready recorded refers related religion representing reservations respected restaurant restaurants room ruah running rush sao school seem selling sensitivity sent seven shabbat shaman sheen shehiteh shemaat shiluach shoo shot siddhaka sides simple sit situation situations social someones sorry sound speak spent spouses start started study summer sure syndrome tak teach tef ten terech tereh text texted theyre throughout tifer tiff timeout topic treat try typical tzirakamishpat unbelievable upon veheveh veozan vmitzvah vot vote vtimecha ways whose winter wont word working wouldnt wrong yavu years yeshara yet yisimitzvah yizem yomitzvah yudana yurkhed yutet zabi zahir zvort",
+ "words": 3264,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

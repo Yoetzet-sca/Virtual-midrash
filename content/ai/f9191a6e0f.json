@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:22K82mSmIxOux6saiJgyQr",
+ "title": "Rabbi Ike Hanon – Pesahim 38a-38b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Disqualifying Toda and Nazir Loaves for Masa",
+   "about": "Rabbah and Rav Yosef derive why offering loaves cannot be used for masa"
+  },
+  {
+   "at": 138,
+   "title": "Difference Between Rabbah and Rav Yosef",
+   "about": "Practical differences and corroborating Beraitot for both views"
+  },
+  {
+   "at": 328,
+   "title": "Lehem Oni and Matsa Ashira",
+   "about": "Evaluating exclusions based on mourning, lehem oni, and oil measurements"
+  },
+  {
+   "at": 556,
+   "title": "Nob and Gib'on and Eating in All Dwellings",
+   "about": "Resh Lakish on whether Toda breads were permitted outside central sanctuaries"
+  },
+  {
+   "at": 862,
+   "title": "Loaves Made to Sell Versus for Personal Offerings",
+   "about": "The exchange between Ribbi Il'ai, Rabbi Eliezer, and Rabbi Yehoshua"
+  }
+ ],
+ "unsupported": [
+  "used",
+  "masa",
+  "derivations",
+  "alternative",
+  "rule",
+  "seder",
+  "disqualifying",
+  "dwellings",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Gemara in Pesahim discussing why the breads of a Korban Toda and a Nazir cannot be used to fulfill the misva of masa on Pesah. He explores the derivations of Rabbah and Rav Yosef, alternative explanations such as lehem oni and matsa ashira, and the rule of sacrifices during the era of Nob and Gib'on. The discussion concludes with a Beraita addressing whether Toda loaves baked to sell may be repurposed for the seder.",
+ "subjects": [
+  "Halot Toda and rikike Nazir",
+  "Ushmartem et hamasot",
+  "Rabbah and Rav Yosef",
+  "Edibility for seven days versus a day and a night",
+  "Lehem oni according to Rabbi Yose HaGelili and Rabbi Akiba",
+  "Matsa ashira and the quantity of oil",
+  "Nob and Gib'on",
+  "Resh Lakish",
+  "Loaves baked for personal use versus baked to sell",
+  "Rabbi Eliezer and Rabbi Yehoshua"
+ ],
+ "questions": [
+  "Why cannot the loaves of a Korban Toda or a Nazir be used for the misva of masa?",
+  "What is the practical difference between the derivations of Rabbah and Rav Yosef?",
+  "Why aren't Toda loaves disqualified simply for being matsa ashira due to their oil content?",
+  "How does the historical permission to eat offerings during the time of Nob and Gib'on affect the Gemara's reasoning?",
+  "Can a person fulfill the obligation of masa with Toda loaves that were originally baked to sell?"
+ ],
+ "quality": "good",
+ "terms": "matzah thats oil korban matzot use edible anywhere cant different eaten nazir rav time yosef according brought dont loaves mitzvah seven days made mind saying bring day doesnt sell answer bread breads even hes question safeguarded sake should amar amount didnt eliminates learn make might opinion pasuk person youre accompany asked braithah corroborates end hamikdash kurban meaning mishkan night oni pesach ribi thank try accompanied bet change eat eliminate enriched eshlakish fulfill give givon halot history lechem limit limited log lshem psukim rabbah safeguard selling shemura significant since toada understanding whatever whats whether adam akiva allowed altar around azir bama beraitah biyosah call defined difference eli eliezer ends exactly explain explanation flour good himself hoda house ill initially israel korvan korvanot learns machloket makes making matah means meeting moshavot moshe mourning need northern noven novengivon obligation opposed panic persons place point points poor purpose purposes quarter rabbi sells several sheen shivat shmuel simple sinai still taken tanya teaches technically therefore theres theyre though thought toda todah type water went yami yerushalayim yitzchak 10th abba able accept agree agreed ahmad always amadly amalia among amongst anachela ani aninut annie answered answers arent ashi ashida ashram attack attempts atza author avot baaninut back backyard baia bake bamanah bar baruch bayar bchom bechalot behalot beit bekiva belayla believe benazir benov beraita big biyos bmosh bottom bounce bounced brings built byakiva central centralization chalot child cities clear coincidentally commentaries composition considered corban couldnt couple course covenant crackers criteria daah defending deflected desert designated destroyed discussed disqualified divan divided dividing done dough downgrade either eliminated elimination ella else enonen enriching examples expert explained familiar first fits flex flexibility flexible following galilee galili gave gemara given gmada gmarah gmaraj guarded gubbara gwenaa hagalili halacha halakha half hamatzot hamishtameret happiness har hasavot hati hefa hell hello help hilchot hodah hold honey hour inove instead issue jewish kavated kherada korbanat korbanot lachmet lakish lamechet large last law leahimoni learned lech left leham lemata leshivat line lines locations looking lord lyon main mans maror masechet math matsashida matzashida mau measure meet merit minor mishnah mishtameret misphah moshevot motion mudalif must myself nabi naechalot name nechalin new next nezirut nicely noa oath ochelu offering omar onen opinions opposite option options order others ovin pages pancake pasu personal planning plans position presented previous produced producing proof put questions qurbani rabban rabbis rameshna rashi rather reads reason rebbe rebiel rebuilt regular rest reviiti revukha rikike rikikennazia rish riviit roof round sacrifice sacrificed second sense shaalti shamati shas sheenam shemen sheyitze shida shilomo shira shock similar slash small son specially split squalded status story stretch stricter sugmana support sure take tamul tanyaqa teach teina tepukle thanksgiving theory theyll thinking third times tochelu todan told toodah topic torah toran tried true turns types ulkiken understand unsuccessful upgrade urekke urikikin urukike usable usage uses ushmanetim ushmartem ushmartemetamatsot using vada varieties vated vato vegivon vengivon versions wanted wasnt watch ways week werent whole word world written wrote yachol yadztah yamim yatsa yatsah yatstah yeseh yeshua yezid yideho yishtamereh yivon zavachim zeh",
+ "words": 2705,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

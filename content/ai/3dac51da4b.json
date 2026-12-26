@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:2xsj77ed9",
+ "title": "Shaarim BaTefillah: Why Pray Long When Short Prayers Suffice",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Short Prayers and Moshe Rabbenu",
+   "about": "concentrated tefillah, brief prayers, and the prayer of Moshe Rabbenu"
+  },
+  {
+   "at": 113,
+   "title": "The Fragrance of the Aseret HaDibrot",
+   "about": "giving of the Torah, fragrance filling the world, wind, and tehiyat ha-metim"
+  },
+  {
+   "at": 257,
+   "title": "The Purpose of Praying at Length",
+   "about": "standing before Hashem, repetition, and preventing boredom in tefillah"
+  },
+  {
+   "at": 355,
+   "title": "Short Prayers During Danger",
+   "about": "praying on a dangerous road versus taking time to talk to Hashem"
+  }
+ ],
+ "unsupported": [
+  "should",
+  "length",
+  "referencing",
+  "illustrate",
+  "provides",
+  "additional",
+  "outlines",
+  "taking",
+  "remain",
+  "suited",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses why one should pray at length when a short prayer can also be answered, referencing Moshe Rabbenu and the concept of hazara. He explains a teaching about the fragrance and dew of tehiyat ha-metim at the giving of the Aseret HaDibrot on Shabuot to illustrate how Hashem provides room for additional words. He outlines how taking time to talk to Hashem builds a relationship, while short prayers remain suited for situations of danger.",
+ "subjects": [
+  "Moshe Rabbenu",
+  "Kel na refa na la",
+  "Hazara in learning",
+  "Aseret HaDibrot",
+  "Fragrance at Matan Torah",
+  "Dew of tehiyat ha-metim",
+  "Shabuot",
+  "Tefillah on a dangerous road"
+ ],
+ "questions": [
+  "Why did Moshe Rabbenu spend many days and nights in prayer if a brief prayer can succeed?",
+  "How could each statement of the Aseret HaDibrot fill the world with fragrance if the world was full after the first?",
+  "Why should someone take time to pray longer if a few words can be answered?",
+  "When is it appropriate to say a short prayer instead of taking more time?"
+ ],
+ "quality": "good",
+ "terms": "hashem pray tefillah world ability first person time able every room torah words even fragrance full theres dont filled left relationship second speak word day else entire feel five longer means metim moshe new prayer rabbeinu reason shoot sit smell statement take tichiyat youll youre answered arrow body bored came concept days dibur extra fiery fills form fragrant gives however infinite inyan knows kol long make need neshamat never nights question short sometimes talk talking tell thats though times use wind zokhe another answer appropriate arrows aseret ask away bang baruch baruchu beauty blew bodies boring brought building cant chazara class comes coming company concentrate connection danger dangerous develop develops dibut door end enriched feeling feels focus front gave gemara gets give good grasp greater greatness haadam hadibrot hakadosh haolam hashems hazar heal heavens heavier ima jewish kadosh keeps kel knot kulo learning leave lekasher level light maarich made memalaa midrash minutes mipi morning mouth needs neshemot nothing obviously pasuk peoples perfect please potent powerful prayed prayers praying prays preciousness purest purify rabbis refan refreshed rejuvenated remember represented reviewing road saying shavuot situation slowly small sniper someone someones standing starting storehouses strong tefillot thousand tie took true understand understands unfortunately wasnt welcome weve wonderful yatsa",
+ "words": 977,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

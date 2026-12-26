@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7hWxd8uBTIX1UJN7Ii2zMM",
+ "title": "Rabbi Ike Hanon – Pesahim 39a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna: Vegetables for Maror",
+   "about": "Maror species order Hazeret"
+  },
+  {
+   "at": 142,
+   "title": "Conditions and Combining Species",
+   "about": "fresh dry cooked pickled kazayit"
+  },
+  {
+   "at": 193,
+   "title": "Stalks and Demai Produce",
+   "about": "stalks insects demai ma'aser rishon"
+  },
+  {
+   "at": 335,
+   "title": "Gemara Identifies Hazeret and Ulshin",
+   "about": "lettuce endives chicory"
+  },
+  {
+   "at": 432,
+   "title": "Tamcha and the Debate Over Horseradish",
+   "about": "Tamcha Tamachta horseradish Rashi Rav Willig"
+  },
+  {
+   "at": 573,
+   "title": "Grating Horseradish and the Vilna Gaon",
+   "about": "Mishna Berura danger grating Gra fresh"
+  },
+  {
+   "at": 715,
+   "title": "Minhag of Lettuce and Endives",
+   "about": "romaine endives minhag Korekh"
+  },
+  {
+   "at": 819,
+   "title": "Lists of Bar Kappara and Shemuel",
+   "about": "Bar Kappara wild endives Shemuel"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "satisfies",
+  "rules",
+  "debate",
+  "kappara"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Gemara on 39a concerning the vegetables valid for Maror, including Hazeret, Ulshin, and Tamcha. He reviews discussions on romaine lettuce, endives, and whether horseradish satisfies the criteria mentioned by the Hakhamim. The class also reviews the rules for stalks, cooked vegetables, and demai produce.",
+ "subjects": [
+  "Vegetables for Maror",
+  "Hazeret and romaine lettuce",
+  "Ulshin and endives",
+  "Tamcha and horseradish",
+  "Mishna Berura on grating horseradish",
+  "The Vilna Gaon on fresh bitter vegetables",
+  "Using vegetable stalks for Maror",
+  "Cooked and pickled vegetables",
+  "Produce of Demai",
+  "Teachings of Bar Kappara and Shemuel"
+ ],
+ "questions": [
+  "Which vegetables are listed in the Mishna for the misva of Maror?",
+  "Can one combine different vegetables to eat the required kazayit of Maror?",
+  "Why does the Mishna Berura recommend grating horseradish?",
+  "Is a person permitted to fulfill Maror using the stalks of romaine lettuce?",
+  "Can produce designated as demai be used to fulfill the obligation of Maror?"
+ ],
+ "quality": "good",
+ "terms": "thats dont maror thank didnt even lettuce endives mentioned called doesnt theyre different somebody use bitter cooked end first horseradish parsley species tamcha try already criteria either garden hazeret list mishnah obligation take best call chasa chazeret chervil eat field gemara leaves mitzvah need old point rabbi romaine should shouldnt time vegetables wild add allowed another assume asvas cant cherville clear dives exactly good grade green horse idea meaning person put read separate sounds still stuff sure sweet talking tamachta theres three top used whole youre 39a absolutely according almost amara amen art ashkenazim beginning ben biblical bioshe bunch buy bye came carrot celery chazaret come comes coming commentaries country define demai doraita easy exciting family french fresh fulfill gera gets gmarath grape grapes grate help hindvi ill kadosh karpas kazayit known lakish later leafy least line look maaser machlokin make mar marirata matter menhag meritich meritig minhag mishabudah mix mor myrrh necessarily needed nice ones order pick plant problem question rashi rav referring regular remove safari scam scroll second seen shimon shown shred sin stalk stashed taste taught tiruma traditional true tura types vegetable whats wow yeroad yiddish abanaan abar added adding advance afzo agrees always amaaretz amar amount answer apparently appear applies apply archicul areas around assessment asur asvasvitura avad away bab baba banana barakapara became bechazaret benaytoot bigger bite book bring brings buggy bugs calling cases certain charchavina check chicory chidu clean cleaning clearly closer clue color combine commonly conditions cooking correct corroborate counts cut dagan dah definitely dictionary digress drought dry easiest eating echadhu edited else enough eringo everybody example expense explanation extensively familiar farmer fielderingo find fish fits folio footnote forgive four fourth fulfills funny gefilte gentlemen give gmarah gmarat grading grain great greens grind grow grown grows guess gwanath hadhu halacha halakhic hamavalia hanah happened hard harhadina hashemah hazaret helped helps herbaceous history hours huh identify intense interpret iroar isnt israel itll ive jesus judge kabbalistic katan kazai kazait keep kfushin khadkhila khanah knew knock korech leaf learned ler less letuga life likely looked looks lozo madhuar masrat matzah means meant meet mention meredith merirata might minhagbi mishab mission moed moist names number nutrients nygmada oil olshin opposed oraita oraitah oringo ounce palate palm parrot people perennial pesach pickled pink pinned poland pomegranate portuguese poskim potato potentially powder preserved produce pronouncing proved rabbanan rabbinic rabbis radish rain reading real recommend recommends remember research resha restaurant ride ring ringo room rura russia rusty sakhanah salary sap saying scary scoop screen sharp shegina shema shen shmuel shoots shows side similar sindir sir siruma slow sothec spiky spoon staff store street suck sufaradim suffer super taking tamacht tanah tanya technically teruma though tiro tirumat tolerant took torah tough traditionally translate translated translates trees tries tudah ulshin umadhu uneducated upgrade urshin ushin using val variety versus veull vine vinegar vkrisval wanted wasabi wasnt water watling whatever whenever white willig willis words world write years yet yiroar yitzhar yoad zehu",
+ "words": 2634,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
