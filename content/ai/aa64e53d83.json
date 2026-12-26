@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4PcvHSR2AZVAPvBVnktQ1j",
+ "title": "Hobot HaLebabot Daily #4",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Order of the Shema Paragraphs",
+   "about": "Hobot HaLebabot, Shema, Vehaya Im Shamoa, Perashat Shelah, Ol Malkhut Shamayim"
+  },
+  {
+   "at": 144,
+   "title": "Four Levels of Understanding Hashem's Oneness",
+   "about": "Yihud Hashem, superficial belief, tradition, flawed inquiry, true understanding"
+  },
+  {
+   "at": 403,
+   "title": "Reflecting on Hashem's Oneness in Daily Shema",
+   "about": "Sefer Debarim, knowing Hashem in one's heart, kavana in reciting Shema"
+  }
+ ],
+ "unsupported": [
+  "differently",
+  "text",
+  "encouragement",
+  "deeply",
+  "intention",
+  "reciting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias presents a section from Hobot HaLebabot addressing why the paragraphs of Shema are ordered differently than they appear in the Torah. He explores four categories of people described in the text regarding their level of understanding of the oneness of Hashem. The class concludes with an encouragement to reflect deeply on one's intention when reciting the Shema each day.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Shema",
+  "Vehaya Im Shamoa",
+  "Ol Malkhut Shamayim",
+  "Yihud Hashem",
+  "Perashat Shelah",
+  "Sefer Debarim",
+  "Kavanah in Tefillah"
+ ],
+ "questions": [
+  "Why do the paragraphs of Shema in tefillah differ from their order in the Torah?",
+  "Why does the first paragraph of Shema precede Vehaya Im Shamoa?",
+  "What are the four categories of people regarding their understanding of the oneness of Hashem?",
+  "What kind of kavana should a person cultivate when reciting the Shema?"
+ ],
+ "quality": "good",
+ "terms": "hashem shema understand theyre paragraph oneness theyve day first means adonai echad god people supposed truly acknowledge acknowledging category essentially exploration following hearts idea never order research torah understanding wrong acknowledges blind categories chachamim chapter come coming concept continues discovered discovery discussing done dont faith fourth grasp group hes intellectually knows last led level men moment obviously paragraphs passed question read reflection represent second shamoah stage study take terms thank themselves therefore told tried use writes yisrael able acceptance achduto act acted action actions adar ahead alav allows answers appear asher ask asking astray barach begeder begins belev belief believe berur bet beyichud breaks bunch chavot compare conclusions condense correlations course delved describe describes direction discover discuss discussed discussion divarim doesnt dvarim earth eloheinu eloheno embedded embraced emotionally emunah end ends enumerate everyone explanations fact farther final four fully functional gimel goes great haalashon hacha haelohim haktama halavot halev hamoreit harayot hashems hayah hayyim hear heavens hope ideas incorrect introduction invested kavanah kedesh live logic lowest machut made make man manifestation mentioned metziyoto mitzvot mouths moves myself obligation opposed outlines parashat particularly pasuch pasuk path person placed point presented problem put rationale rearranged reasoning reflect regarding regards relationship relative sake saying seeing sense separate set shalem shamaim shavim shelach sheyu smaller speak superficially taking talking talks techilaah tefillah tefillot ten third thought time today tradition truest try twice ultimate understood unity upon vamitat vayan verbalize verbally vtache wants wholeheartedly wonderful wouldnt yavim yeikaber yichud youre אדוני אין בשמיים האלוהים הארץ הוא היום והשבוטה וידעת ועל לבנך מימר מתחד עוד שמיים",
+ "words": 1111,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

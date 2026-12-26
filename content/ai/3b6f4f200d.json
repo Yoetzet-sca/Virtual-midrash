@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:6dd3zaf3e",
+ "title": "Sha'arim baTefillah: The Endless Quality of Hashem's Chesed",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Meaning of Netzach",
+   "about": "Netzach and reward for a misva"
+  },
+  {
+   "at": 146,
+   "title": "Quantity and Quality of Chesed",
+   "about": "depth of Hashem's kindness"
+  },
+  {
+   "at": 195,
+   "title": "Menashe HaMelech",
+   "about": "Hashem answering Menashe HaMelech"
+  },
+  {
+   "at": 244,
+   "title": "Ilu Finu and Chesed in Bread",
+   "about": "Ilu Finu and eating bread"
+  },
+  {
+   "at": 296,
+   "title": "Recharging Through Tefillah",
+   "about": "three tefillot Ahavat Hashem Yirat Hashem"
+  }
+ ],
+ "unsupported": [
+  "text",
+  "finu"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the concept of Netzach through the quantity and quality of Hashem's kindness. He speaks about Menashe HaMelech, the text of Ilu Finu on Shabbat, and the many parts of kindness in a piece of bread. He also discusses how the three tefillot recharge a person to carry Ahavat Hashem and Yirat Hashem through the day.",
+ "subjects": [
+  "Concept of Netzach",
+  "Quantity and quality of Hashem's chesed",
+  "Reward for a misva",
+  "Menashe HaMelech",
+  "Ilu Finu",
+  "Chesed in bread",
+  "Three tefillot",
+  "Ahavat Hashem and Yirat Hashem"
+ ],
+ "questions": [
+  "What does it mean that the chesed of Hashem is le'olam?",
+  "How does the story of Menashe HaMelech show the quality of Hashem's kindness?",
+  "What does Ilu Finu teach about Hashem providing bread?",
+  "Why does a person pray three tefillot during the day?"
+ ],
+ "quality": "good",
+ "terms": "hashem chesed day forever thats kindness tefillah enjoyment new able every hashems means moment greatness pray theres concept fly knows live recharge reward starts throughout different fact hes mitzvah next person quality realize speak supposed thank act aspects becomes bounds bread came certain come contemplate depth dont end endless ends example far great imagine leolam life must piece point promised quantity reach thinking type weak weve wicked abu accept acts ahavat alachat alafim alfei amount animal answered answers aside away back batteries become besides billions bird break built called cant carries carry class connection considered daziraz devoid didnt digest done eat else equal etc even ever facets feeds filled flies flyer focus give god good greatly hamelech hayam hiding ill ilufinum itself kings last lasts lives made malach male meelef menashe meshmat morning mouths netzach news nitzchik number ocean ourselves part parts past president probably reaches read realization receive regenerates sea second served shabbat shirak shows sing song specifically spoken take talking tefillot tefilot thousands three time told tongues trillions ultimatum understand understanding unique wane waves weaker welcome whats whole willing wonderful works world yirat",
+ "words": 977,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

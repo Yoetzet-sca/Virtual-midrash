@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2Olt9dWMuiQM5Vesxzd2hy",
+ "title": "Daily Mishna #28: Berachot 5:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mistakes in the Amida",
+   "about": "Mishna Berachot 5:5; making a mistake in the first Berakha as a bad sign"
+  },
+  {
+   "at": 48,
+   "title": "Mistakes Made by a Hazan",
+   "about": "Hazan as a sheliah; rule of shelucho shel adam kemoto"
+  },
+  {
+   "at": 94,
+   "title": "Rabbi Hanina ben Dosa Praying for the Sick",
+   "about": "Fluency in prayer determining life or death for the sick"
+  },
+  {
+   "at": 157,
+   "title": "Understanding Mitoraf and Application Today",
+   "about": "Bartenura on Yosef HaSadik; Shelah on application to ordinary people"
+  }
+ ],
+ "unsupported": [
+  "implications",
+  "error",
+  "whereas",
+  "affects",
+  "oneself",
+  "ability",
+  "discern",
+  "fluency",
+  "understanding",
+  "application",
+  "today"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berachot 5:5, which discusses the implications of making an error during the Amida. It explains that a mistake in the first Berakha is a bad sign because Hashem does not desire the prayer, whereas an error by a Hazan affects the congregation because an agent is like oneself. It also discusses Rabbi Hanina ben Dosa's ability to discern whether a sick person would live or die based on the fluency of his prayer.",
+ "subjects": [
+  "Mishna Berachot 5:5",
+  "Amida",
+  "Mistakes in Tefillah",
+  "First Berakha",
+  "Hazan",
+  "Sheliah shel adam kemoto",
+  "Rabbi Hanina ben Dosa",
+  "Praying for the sick",
+  "Bartenura",
+  "The Shelah"
+ ],
+ "questions": [
+  "What does it signify if someone makes a mistake in the first Berakha of the Amida?",
+  "Why does an error made by a Hazan serve as a bad sign for the congregation?",
+  "How did Rabbi Hanina ben Dosa know whether a sick person would recover or die?",
+  "Does an ordinary person's stumbling in prayer indicate the fate of a sick individual?"
+ ],
+ "quality": "good",
+ "terms": "person mistake tefillah mishnah somebody die hes live prayer praying rabbi sign talking thats amidah bad continues dosa hanina mistakes yosef adam agent apart appoints beginning behalf ben certain congregation dealing fluent god hazan kemoto make makes making mitoraf mouth people story torn accepted afterwards ahead amida amrita animals anymore anyone appointed assume bar beracha berachot bin blood brothers brought clear cloak comes commentaries comments concept continue course desire discuss discussed doesnt drive end entire everybody first forbid fulfill gemara guy halina hamipalel happen happens hasadik hashem heavens himself holim home individual ketonef later leader line lsholehav made masechet means merited messenger middle mipeneh mishnayot mitpalel must myth nowadays obligation ordinary pasim pasuk perek point pray previous raloh raq recover ribi righteous root rule saw sense shaliyah sheaya shel sheshelucho shouldnt shows sick siman simon since slah stumbling stuttering tarof tell themselves time tinura toref veomer vishnach vtaha wasnt whenever wild words yaakov zehai zikhut",
+ "words": 600,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

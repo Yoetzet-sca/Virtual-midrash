@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6ACozBa8mNBFbgczRT6eK8",
+ "title": "Rabbi Ike Hanon – Pesahim 49b-50a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Six Things About an Am Haaretz",
+   "about": "testimony, custodian of an orphan, charity collection, travel on a path"
+  },
+  {
+   "at": 110,
+   "title": "Returning a Lost Object to an Am Haaretz",
+   "about": "announcing lost objects, Rashi, Tosafot, verse in Iyob"
+  },
+  {
+   "at": 255,
+   "title": "Hametz and Korban Meat",
+   "about": "quantities of kabetza and kazayit, returning to burn"
+  },
+  {
+   "at": 320,
+   "title": "Contradiction with Masekhet Berachot",
+   "about": "zimun, Rabbi Yohanan and Abaye, eating and drinking"
+  },
+  {
+   "at": 568,
+   "title": "Comparing Returning to Tumah or Prohibited Food",
+   "about": "logic of Rabbi Meir, Rabbi Yehuda, opinion of Rabbi Natan"
+  },
+  {
+   "at": 732,
+   "title": "The Pasuk in Zechariah",
+   "about": "sunlight, negaim, oholot, value in this world versus the next world"
+  },
+  {
+   "at": 820,
+   "title": "Rabbi Yosef and the Next World",
+   "about": "upside down world, learning in hand, Papus and Lulianus in Lod"
+  }
+ ],
+ "unsupported": [
+  "dispute",
+  "require",
+  "resolving",
+  "shares",
+  "entering"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara in Pesahim, beginning with six things about an Am Haaretz and whether to return his lost object. He then examines the dispute between Rabbi Meir and Rabbi Yehuda regarding the quantities of hametz and korban meat that require a person to go back, resolving a contradiction with a Mishnah in Berachot. Finally, he shares the Gemara's explanations of a pasuk in Zechariah, including the story of Rabbi Yosef entering the next world.",
+ "subjects": [
+  "Six things about an Am Haaretz",
+  "Returning a lost object of an Am Haaretz",
+  "Quantities of hametz and korban meat",
+  "Rabbi Meir and Rabbi Yehuda",
+  "Contradiction with the Mishnah in Berachot",
+  "Explanations of Abaye and Rabbi Yohanan",
+  "Pasuk in Zechariah",
+  "Rabbi Yosef and the next world",
+  "Papus and Lulianus in Lod"
+ ],
+ "questions": [
+  "What are the six things the Gemara teaches about an Am Haaretz?",
+  "Why do Rabbi Meir and Rabbi Yehuda disagree on the amount of hametz or korban meat that requires a person to turn back?",
+  "How does the Gemara resolve the contradiction between the Mishnah in Pesahim and the Mishnah in Berachot?",
+  "What did Rabbi Yosef see when he temporarily entered the next world?",
+  "Why do Papus and Lulianus have a special place in the next world?"
+ ],
+ "quality": "good",
+ "terms": "thats dont world rabbi theyre next theres back kazayit amount eat opinion question refers somebody story learning lost return eating important mishnah pasuk rabbis saying vsavata interpret killed opinions people person quantity saw should amar books come consistent eggs even first hametz hes kabetzah kazait levi lord name referring returning similar thank trust witness youre abimeir achila allowed appoint ben burn came cant case child city comes consider considered different drinking eir give good government highest holding idea kabetza kill make meaning meir nobody obligation psukim shall son tumah vachata volume whats wrote yehuda yerushalayim abaya abba able accept achicha amaharits amirim arguing ask asked based become benefit beudah bottom brings brother change clear command consciousness contradiction control decided drink family famous flipped gemara goes guys hand happened heaven kabe kipaon korban last learned left level levels light line live logic look mashal means meant meat object objects ones page precious rashi regular remove respectable roman satisfied savar savea second sometimes stand sunlight talking ten testimony theyll third thirsty torah tsa ulam valuable vezo went word words yekarot yohanan yosef yosho zevazev aaf abaye according adam affairs afik against ago agree ahauta aholot akiva ala amaditz amalia amaretz amarit amen amiharetz analyze announce announcement anonymous another answer anymore anyway application argue ashita asks associated assume author bad barakhot beamehaalas becomes believed bemchitzatan bemiir benefits berachot bielazar bimeir bimiir bin bini birachot blood body bread brikatamazon budah cannot cases chachamim charge charity chazalatok chazaratoa colleagues collection coma coming commentaries commentary compare compelling component confessed considers contaminates contradicting contradictory couple custodian daughter dead deal debate defines den depends didnt difficult direction dispose doesnt dots dropped easy edit ein either else emerges emperors empty especially exact exempt explain explains fact falsely father figure food forbid forbidden forgot fortunate gadol garment getting god goyim group guy haba hadar hador halacha halakhot halakhut halash hanakama handed hanur happen haruge hashaker hazit heard hefkir hen high himself holocaust house hurt illustrate illustrates inform interesting interpretation invaluable inverted iqmarah isur jews kabeta kabitzah kama kavetzar kavitsa kazai kazalatope ketumatoa khazait khut laamo later laws leafukh leavu legal lememra lenient libel life lifetime lines listed lmata lod logically lulianus lut machloket machlokit main makes makhrizin marah martyred martyrs masachat meal memorized men menezer merits might minimum miracle mishnayot mistake mizaminin money muchayeket mudalef murder nabi nanshi nebuda need neemuru negaim number nunah ohil olam olive olives onto opposite orphan orphaned overseeing package pages papus parasha parent part passed path pecatamazon physical pick pirachot position practical precedent prepares problem programming prohibited prohibition psaquim questioning questions qumana quote rabbanan rabim rabinathans raiti ran rasha reads reason rebi rebim rebimiyir regularly remains responded rest reveal romans roofs rule saraat satiated satisfying save savoir scheduled secret section shaiyuu shat shetia sick simple situation six solution somethings still straight struggle switch tab tameh tamiz tell temporarily terror testify though threatening throw throws toa together tosafot tradition travel trustworthy truth try tuma tumat turn twelve tzaddik uda unfortunately untruth urim vachila varim vchachamim vedato versa veshamati vice victims vkabetzah vkazait vkazayi vseviah vvyuda walking wallet wants water wears weeks werent whether whole wild wont works worried worry wow yabim yakol yesh yesho yisro yochanan yol yonim yosheh yoshoa yov yudah zechariah zeor zimnin zimun zohar",
+ "words": 2655,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

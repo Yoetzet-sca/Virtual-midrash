@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5XjfLgIMMsZP3eYa9XQIju",
+ "title": "Daily Mishna #27: Berachot 5:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Birkat Kohanim and the three Pesukim",
+   "about": "Hazan calling words to the Kohanim and the Sibur answering Amen"
+  },
+  {
+   "at": 48,
+   "title": "Why a Hazan does not say Amen",
+   "about": "Teruf and the risk of confusion in the order of Pesukim"
+  },
+  {
+   "at": 96,
+   "title": "When the Hazan is the only Kohen",
+   "about": "Raising hands versus returning to Sim Shalom in the Amidah"
+  },
+  {
+   "at": 146,
+   "title": "Shulhan Arukh, Mishna Berura, and Kaf HaHayim",
+   "about": "Rulings on whether a Sheliah Sibur may answer Amen"
+  }
+ ],
+ "unsupported": [
+  "balancing",
+  "concern"
+ ],
+ "claims": [],
+ "summary": "This class explains the Mishna in Berakhot regarding Birkat Kohanim, focusing on whether a Hazan answers Amen to the Pesukim. It discusses whether a Hazan who is the only Kohen in the Bet HaKeneset may raise his hands, balancing the concern of getting confused before Sim Shalom. It also examines rulings from the Shulhan Arukh, Mishna Berura, and Kaf HaHayim.",
+ "subjects": [
+  "Mishna Berakhot 5:4",
+  "Birkat Kohanim",
+  "Hazan answering Amen",
+  "Lo yisa kappav",
+  "Only Kohen in Bet HaKeneset",
+  "Returning to Sim Shalom in the Amidah",
+  "Shulhan Arukh Siman 128",
+  "Mishna Berura",
+  "Kaf HaHayim"
+ ],
+ "questions": [
+  "May a Hazan answer Amen after each Pasuk of Birkat Kohanim?",
+  "What should a Hazan do if he is the only Kohen in the Bet HaKeneset?",
+  "When is a Kohen serving as Hazan allowed to raise his hands?",
+  "What do the Shulhan Arukh and Kaf HaHayim rule about a Sheliah Sibur answering Amen?"
+ ],
+ "quality": "good",
+ "terms": "hes amen kohanim hazan sibur answer kohen mishnah pesukim three word allowed back should theres adonai amidah doesnt number person shalom aruch beracha bet brullah chazan confusion congregation different getting halacha knows mixed nowadays panavalecha pasuk pisukim regular rest risk shaleach shulchan sidur sim talking tefillah therefore ability able achar another anymore arrives away barachot batuah berchad berkath better bkat calls cause certain comments confused confusing continuation continue custom days dont doubt elahu else end especially every finish first flow follow following gohanim hakemeset hakneset hands happen hayim hazam heart hell himself inability issue kafah kapav kavhet kof laanot lecha lemaseh may meshna minhag mitok mitpalel nisa order pisrukim point praying qohanim quick raise rasha rashai realize respond ruling saif second sent shaliyah sham shel sidurim siman starts straight sudden sure talk telling teruf tet thats threw topic type unable unison used vimen vyasev vyichoneka vyishmerecha wasnt whats whos whose without words wouldnt yael yisa yivarchecha yud",
+ "words": 592,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
