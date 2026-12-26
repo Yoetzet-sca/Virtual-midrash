@@ -1,0 +1,51 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0KDbdFsVz5pOWXE0mo8h4M",
+ "title": "Rabbi Joseph Dana – Meilah 2:7 | Daily Mishna",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Lehem HaPanim and Levona on the Shulhan",
+   "about": "twelve loaves Shulhan levona Bet HaMikdash Kedushat Damim"
+  },
+  {
+   "at": 66,
+   "title": "Crust in the Oven and Becoming Bread",
+   "about": "crust in oven tebul yom mehusar kipurim lina"
+  },
+  {
+   "at": 121,
+   "title": "Offering the Levona, Pigul, Notar, and Tameh",
+   "about": "Mizbeah improper thought pigul notar tameh karet"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Dana teaches Masekhet Meilah Perek 2 Mishna 7 regarding the Lehem HaPanim and the levona in the Bet HaMikdash. He details how the bread develops a crust in the oven and becomes fit to be arranged on the Shulhan. He also explains how offering the levona on the Mizbeah connects to meilah, pigul, notar, and eating while tameh.",
+ "subjects": [
+  "Mishna Meilah 2:7",
+  "Lehem HaPanim",
+  "Shulhan",
+  "Levona",
+  "Kedushat Damim",
+  "Tebul Yom and Mehusar Kipurim",
+  "Pigul and Notar",
+  "Karet"
+ ],
+ "questions": [
+  "When does meilah begin to connect to the Lehem HaPanim?",
+  "What changes once the loaf develops a crust in the oven?",
+  "Why does remaining overnight not render the Lehem HaPanim invalid?",
+  "Under what conditions does eating the Lehem HaPanim cause karet?",
+  "Why is meilah removed after the levona is offered on the Mizbeah?"
+ ],
+ "quality": "good",
+ "terms": "panim bread become eating eaten karet lehma meila shabbat lechem level levona offered removed time burned creates day hapanim holiness kohanim lehmah levonah mishnah night offering pigul shulhan baked breads called different disqualified eats every flower following follows friday improper kipurim lechma liable loaves mezbeach mizbah next notar oven person proper situation six stacks status talk therefore theyre thought actual allowed allows along anymore arrange arranged avera bad bahen batanur becomes beit bet bmechusar bomesheh bringing btfulyom capable chuchshar cold connected consecrated crust damim dedicated develops dont eat entire fit gets hakrava hamikdash happened hashem higher hukdash improperly kadashim karam kedushat khoche kodashim kodcheh kohen lebanon lebonah lehitpaseh levels lina loaf masechet mehusar mention moalin monetary obviously overnight perek pigu placed point prep punishment reached regular remain remaining shulchan single situations slaughtered somebody spoonful spoonfuls state supposed takes tame tameh tells tfulyom theres timing took touched tuma violating week wouldnt zion",
+ "words": 579,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

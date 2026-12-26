@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7HXKDiEKfgTTqXgicB9CKE",
+ "title": "Daily Mishna #34: Berachot 6:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shomea Ke'oneh and eating as one unit",
+   "about": "group meal Shomea Ke'oneh Berakha"
+  },
+  {
+   "at": 58,
+   "title": "Yeshiva and Heseba in the Mishna",
+   "about": "leaning Heseba sitting together one unit"
+  },
+  {
+   "at": 118,
+   "title": "Shulhan Arukh and wine during the meal",
+   "about": "Shulhan Arukh sitting nowadays wine middle of meal"
+  },
+  {
+   "at": 175,
+   "title": "Bartenura on wine during and after the meal",
+   "about": "Bartenura focus choking mid-bite wine after meal"
+  },
+  {
+   "at": 235,
+   "title": "The Berakha on mugmar incense",
+   "about": "mugmar sweet fragrance leader Boreh Ase Besamim"
+  }
+ ],
+ "unsupported": [
+  "difference"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 6:6, discussing when one person can say a Berakha for a group eating together under the concept of Shomea Ke'oneh. It addresses the difference between sitting and Heseba in the times of the Mishna, the view of the Shulhan Arukh about sitting at a table nowadays, and why each person says their own Berakha on wine during the meal. The discussion also covers wine brought after the meal and who says the Berakha over mugmar incense.",
+ "subjects": [
+  "Mishna Berakhot 6:6",
+  "Shomea Ke'oneh",
+  "Heseba and sitting together",
+  "Shulhan Arukh on sitting nowadays",
+  "Berakha on wine during a meal",
+  "Bartenura on answering Amen mid-bite",
+  "Wine brought after the meal",
+  "Mugmar and sweet fragrance"
+ ],
+ "questions": [
+  "How does the concept of Shomea Ke'oneh apply when a group shares a meal together?",
+  "What made a group count as one unit through Heseba in the times of the Mishna?",
+  "Why must each person say their own Berakha on wine brought during a meal?",
+  "Who says the Berakha on mugmar incense brought after a meal?"
+ ],
+ "quality": "good",
+ "terms": "person together theyre hes meal unit beracha eating mishnah incense wine brought even everyone group heseba leader middle people sitting theres though amen berachot called dont echad food fulfill hagefen leading mugmar nervous number obligated obligation saying situation beforehand berachah berachav berakhah berakhot bring brings choke comes defines different doesnt every focused lead lean leaned listening mouth nervousness nowadays reason smell thats times whos ability afterwards ameen anoth answer answering anymore arent aruch attempt atzeh bar barachah becomes benachot benefit berakha berkat betocha bite bkat boreh bringing bshna caught certain children completed concept considered crowd eat enough everybody finishes focus fragrance friends give glass gratitude guy hachamim hamazon hamotzi hanahenin happens haseba hashem hesebu honored individual individually intent intention joining katamazon keoneh keshibala kethisen kol laatzmo lahem leads lechulan matter mazon mevarech mevarek mid mini obviously personally picture point poter previous properly question reasons rest sat second shema shomeach should shulchan since sit started still sweet table tables talk talking tenura thank themselves therefore try used vsamim whats whole yayin yechanek yeshiva yeshivat zechut",
+ "words": 844,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

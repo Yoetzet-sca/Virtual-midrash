@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2327059571",
+ "title": "Setting a \"Makom Kavua\" for Tefilah (1)",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Finding a Makom Kavua",
+   "about": "summer and winter synagogues in Baba Batra"
+  },
+  {
+   "at": 51,
+   "title": "Abraham Avinu and a Permanent Place",
+   "about": "Masekhet Berachot, Abraham Avinu, and Pinehas"
+  },
+  {
+   "at": 193,
+   "title": "Reducing Distractions",
+   "about": "explanations from Meiri and Rabbenu Manoah"
+  },
+  {
+   "at": 255,
+   "title": "Tefillah Akin to Sacrifices",
+   "about": "Rabbi Yosef Karo in Shulhan Arukh"
+  },
+  {
+   "at": 305,
+   "title": "Devekut and Permanence",
+   "about": "Maharal in Netibot Olam"
+  },
+  {
+   "at": 409,
+   "title": "Permanent Seat in Synagogue",
+   "about": "opinions of Rosh and Shulhan Arukh"
+  },
+  {
+   "at": 457,
+   "title": "Enhancing Prayer and Connection",
+   "about": "personal reflection and purpose of a Makom Kavua"
+  }
+ ],
+ "unsupported": [
+  "teachings",
+  "applies",
+  "citing",
+  "meant",
+  "reducing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the concept of establishing a Makom Kavua, a permanent place for tefillah in the Bet Knesset, beginning with teachings from Masekhet Berachot and Abraham Avinu. He presents reasons for this idea from the Meiri, Rabbenu Manoah, Rabbi Yosef Karo in Shulhan Arukh, and the Maharal. He also reviews where this applies, citing the Rosh and Shulhan Arukh, and explains that a set seat is meant to enhance tefillah.",
+ "subjects": [
+  "Makom Kavua for tefillah",
+  "Masekhet Berachot",
+  "Abraham Avinu",
+  "Meiri and Rabbenu Manoah on distractions",
+  "Rabbi Yosef Karo in Shulhan Arukh",
+  "Sacrifices and places of tefillah",
+  "Maharal in Netibot Olam on devekut",
+  "Rosh on seats in Bet Knesset",
+  "Enhancing tefillah and kavana"
+ ],
+ "questions": [
+  "Why does the Gemara connect having a permanent place for tefillah to Abraham Avinu?",
+  "How do commentators like the Meiri explain the benefit of having a set seat?",
+  "Why does Rabbi Yosef Karo compare tefillah to sacrifices in relation to a permanent place?",
+  "How does the Maharal connect a set place for tefillah to devekut?",
+  "What should a person do if their permanent seat in the Bet Knesset causes distractions?"
+ ],
+ "quality": "good",
+ "terms": "place permanent prayer makom abraham find fact baruch even hakadosh should appropriate great kiviut means suggests youre ability able avinu days gemara god knesset knis morning next pasuk person physical pray reason regards seat thats today already aruch back beit certain connected enhance feel forth hes home jack looking maharal necessary permanence places praying ruth sense specific stood talmud theres tomorrow writes approach away behind blood changed close concept day describes different distracted example eyes fall focus ill inside kavua kibiat law medieval megillat mind moments new people purpose rabbeinu result seeds shohan siman statement suffice summer supposed synagogues talks tefillah times torah true turns used yemot youll yourself 8th abodah absent absolutely adjusted afgima against ago akin allenhurst alternatively always amitah arises asheamat aside assist attempting attesting attests authentic autobiographically avenue baboker backing barachot basis bateh batra bava beautiful beezro begin beth beyond bishmah boaz book brings brooklyn call called cavoie ceremony chachamim cleave cleaving cling clinging collection come comfortable coming commentators community connect connectedness connecting consistent constant contrast couldnt creaks dalit davek davekut death debate defeating denotes determine determining devarim devekut disagrees discuss distractions dont doubt earlier east ellen eloke elsewhere enemies enough environment establish established everyones excited explain explains faithful father feeling finding finds first found front gemarai generations genuine gerona gods good hachamin hageshamim hakait hamakom hashem hatefilah heart honest idea importance individual instructions interpretations isnt kabua kalacha karo kava kavana kavuah kibiut kiviat kivyachol knesiot knew land landaus last later length lesorech less life likewise litvilato lives long loud macum maintains make mala man manoach maqom maram maran maseche masechet matechet matter mepharshim miiri minalan minds minyan missed mithibot modest moment mother moving naomi need needs neighbor neighborhood neighbors nithibah ohel open opposed others ourselves parents part pass passing pedekea perachot perek perhaps personally perush peuchot pinehas pious please pnechas point posse prayed prayers procedure question rabbi rabbis rainy reading realize reasoning reasonings relationship retrieve roche rosh sacrifice sacrifices sadi saif scrambling searching sedom seeking sefer self set sets setting settle several shaham shelo shenemar shouldnt show showed shulchan significance simanim sitting situated six slaughtering someone sorts sounds spain speaks specifically spirit spiritual sprinkling standing statements strength student substance sunny synagogue talk tehillim telling tells tested themselves theyll theyre throughout thrown tidbath tiktiv truth tzad ubot ulam underlying underneath understand unequivocally unless utility vachol vayaamot vaychaleel weeks whos winter wives woke woman wonderful wont works yachet year years yeshaneu yikva yitzchak yonah yosef yotet youve",
+ "words": 1550,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
