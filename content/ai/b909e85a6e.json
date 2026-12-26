@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2314991123",
+ "title": "Erecting a Tombstone (Hakamat Massevah)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Marking the Burial Place",
+   "about": "Mo'ed Katan, siyun kevarot, Tumah"
+  },
+  {
+   "at": 223,
+   "title": "Kever Rachel and Igrot Moshe",
+   "about": "Ya'akov, Rabbi Moshe Feinstein, Malbim"
+  },
+  {
+   "at": 349,
+   "title": "Three Names in Gesher HaHayim",
+   "about": "Rabbi Yechiel Michal Tukchinski, matzeva, siyun, nefesh"
+  },
+  {
+   "at": 446,
+   "title": "When Someone Asks Not to Have a Matzeva",
+   "about": "the Hida, Hayim She'al, Kaddish"
+  },
+  {
+   "at": 632,
+   "title": "Timing of Erecting the Matzeva",
+   "about": "end of shiva, Mekubalim, Rabbi Yaakov Moshe Hillel"
+  },
+  {
+   "at": 689,
+   "title": "Writing Names on Tombstones",
+   "about": "Anteb, Hebron, Gemara Horayot"
+  }
+ ],
+ "unsupported": [
+  "site",
+  "asks",
+  "concerning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the sources and reasons for erecting a matzeva on a burial site. He discusses whether marking a burial place is from the Torah or midirabbanan, citing Gemara Mo'ed Katan, Rabbi Moshe Feinstein, and Gesher HaHayim. He also reviews what the Hida writes regarding someone who asks not to have a stone, as well as customs concerning writing on the stone.",
+ "subjects": [
+  "Mo'ed Katan Daf 5",
+  "Siyun kevarot and Tumah",
+  "Kutim in Masekhet Niddah",
+  "Rabbi Moshe Feinstein on Kever Rachel",
+  "Gesher HaHayim by Rabbi Yechiel Michal Tukchinski",
+  "The Hida in Hayim She'al",
+  "Saying Kaddish against someone's request",
+  "Timing of setting up a matzeva after Shiva",
+  "Cemeteries of Anteb and Hebron",
+  "Horayot Daf 13"
+ ],
+ "questions": [
+  "What is the source in the Gemara for marking a burial site?",
+  "Why did Ya'akov erect a matzeva for Rachel?",
+  "What should be done if someone asks not to have a tombstone erected?",
+  "When do the Mekubalim say a matzeva should be set up?",
+  "Why did people in Anteb and Hebron refrain from writing names on tombstones?"
+ ],
+ "quality": "good",
+ "terms": "gemara dont place matzeva torah buried people regards tombstone rabbi writes individual pasuk person soul understanding burial certain different mentions nefesh thats tumah written appropriate call eternal even kaddish masechet moshe number siyun three whats yaakov away everyone first hachayim hes knows listen make makom mentioned musa rachel remez supposed theres tombstones trust write yesterday according ago aleph alternatively asking aware called chachamim class day exactly foremost forth great hachida hakevarot kabod kutim lastly mark marking maseva means mekubalim misayenet moed never plaster points put remember second separate several shiva should sourcing talked though understand understands ward weeks words yosef youre 20th abanan address age always amudalif another appropriately ascent baruch based beginning believe briefly bury calls came cemeteries cemetery century certainly circumstances clear come contamination custom death demand described elsewhere end erect erected everybody explained explicit extends feinstein felt fully fundamentally furthermore future gehinam generally gives hakadosh halacha halakha hayim help hillel however important inappropriate interesting jewish katan kavod kevarot kever knowing laatzil makes making malbim mandate maran marker marks matter may melachim midr might min minhagim mishnah mitzvah monument must mystics name nation need needs none order others part past pesukim practice purposes question quotes rabbinic realize relevant sefer sefiah seven shul siman sounds speaking status stay still stones suggest telling times todays told tukchinsky usages wait whether whos word wrote yesher abaye absolutely abstain accidentally additionally addressed adibur adif adversary affect afterwards aholot alluding along although amaran amod answering anteb antib apologizing appellations approached approaching area argues asked asmachta assist assists ayin azulay bahashkava batran bava beit bet biblical bikur bildarici blind block bone book brings bsibur build built burying business careful cause chachme chalas chalek chilak chizkel cites comfortable coming commanded concludes concluding contact contexts contrast conversation converted costs dafhe dafhei dafnun daft dafyot dalid date david davkop days dea dechacham defilement deshechah designations details determining diver early echad elapsed elevates established establishing eulogy example excuse expand expansive explanations far feet final find finds focusing following forget forward full geshe gesher getting gidolin gimal goes good hachamim hagaon hakivura half hamad hamazriel hand harav hard hat hated hatorah hatumah havent hebron helping helps hezkel hida hint historically holam honor horayot hovers igrot interested invariably isnt itself kashay kavhet keep ketubim kev kevurata kivura knis laws leave ledger lesiun less level likewise lines longstanding makot mansur maqom masechen masyichid matters matzevot meha melacha memza mention michal midirabbanan midrabanan mikubalim miles minayim misayin mishnayot misorah moment morning mother mourning mutbet names nature necessary neemanim nevim nidan niftar nitsetava nonetheless north noted noteworthy nothings nunzain obligation omrim ones onset opinion outside page parasha parashat parentheses passing per perek permitted persons pesfe pesuk placing plot plots point practices praiseworthy prayer probably proper questions quick rabbis rahel rashi read reading reality reason reasoning reasons redo references regard remarking reparation request resheh responsibility result road sam saw seem sets shalita sheal shekhalim shelo sheval shouldnt showing shum side significant significantly since situation siun siva sixth small someones sorts sources speak statement stone stringent stumbling suggests summarize sure suspicious synagogue syria taase take talk talking talks tameh tefillah tells ten themselves theyre thinking tishuva toar tomb tosvotemaseche tribe trusted tukchinski types tziyun used uses vav vava vayasev vayichi visit warding wards wasnt week whatever wheres wish without wonder works yechezkel yechiel yerushalayim yomru yore youd zechut",
+ "words": 2550,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

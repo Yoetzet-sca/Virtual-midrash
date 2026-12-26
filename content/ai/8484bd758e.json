@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7F0qbS8ODG80tTKwp9awm7",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:18 “Attitude and Preparation Make a Difference”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Shimon's Teaching in Pirke Abot",
+   "about": "Rabbi Shimon, Shema, prayer, and self-image"
+  },
+  {
+   "at": 95,
+   "title": "Meticulous Timing and the Shema",
+   "about": "times for prayer, Maharal, and pausing daily business"
+  },
+  {
+   "at": 226,
+   "title": "Teaching and Understanding the Shema",
+   "about": "second grade class, oneness of Hashem, rain, and Egypt"
+  },
+  {
+   "at": 425,
+   "title": "Preparation and Attitude for Prayer",
+   "about": "business meeting preparation, arriving early, connecting to Hashem"
+  },
+  {
+   "at": 614,
+   "title": "Prayer as Service of the Heart",
+   "about": "the Rambam, Rosh Hashanah, and Rabbi Labaton"
+  },
+  {
+   "at": 760,
+   "title": "Self-Image and Getting Back on Track",
+   "about": "dieting, wedding food, kosher restaurants, and mistakes"
+  },
+  {
+   "at": 995,
+   "title": "Righteousness and the Rabbinical College",
+   "about": "community charity, Sam Catton books, and Sephardic rabbis"
+  }
+ ],
+ "unsupported": [
+  "paragraphs",
+  "arriving",
+  "early",
+  "diet",
+  "themselves"
+ ],
+ "claims": [],
+ "summary": "Sammy Saka teaches Pirke Abot 2:18, focusing on the teaching of Rabbi Shimon about being meticulous with the Shema and prayer, and not judging yourself to be a wicked person. He discusses the meaning of the paragraphs of the Shema, the importance of arriving early and preparing for prayer, and prayer as service of the heart. He also explains self-image through the example of diet and mistakes, explaining why people should view themselves and the Syrian Sephardic community as righteous.",
+ "subjects": [
+  "Pirke Abot 2:18",
+  "Rabbi Shimon",
+  "Reading the Shema",
+  "Maharal on times of prayer",
+  "Meaning of the Shema paragraphs",
+  "Remembering Egypt every day",
+  "the Rambam on service of the heart",
+  "Preparation and attitude for prayer",
+  "Self-image and mistakes",
+  "Sephardic Rabbinical College"
+ ],
+ "questions": [
+  "Why are set times established for prayer and the Shema during the day?",
+  "What core ideas do the paragraphs of the Shema teach?",
+  "How should a person prepare before going to shul to pray?",
+  "What does Rabbi Shimon mean when he says not to judge yourself as wicked?",
+  "How does a person regain spiritual focus after making a mistake?"
+ ],
+ "quality": "good",
+ "terms": "shema prayer hashem people person thank day should whatever make night ourselves meticulous prepare remember saying talking theres time attitude dont good kids thats community every give great ideas important morning myself need preparation times work chocolate class connect egypt gave graders rabbis reading righteous second theyre wicked world year appreciate banana bandwagon best business cant especially first heart love part rabbi read routine shimon start tell unbelievable understand understanding years back begin better came come comes even event everyone fall giving god greatest helping idea image ive judge left meeting meetings minutes mistake opportunity pray proud rather ready self sephardic shouldnt single sure teaches today todays view yourself abish ago almost asher asking asleep ayom believe big cahn certain close concentration credit crying earlier educators events everybody everywhere example explain extra far feel forget forth half happens hashanah hashems high himself holidays immediately improve joe kindness last later learning livelihood lives look looked lose mercy might mishnah mistakes mitzvot mizrahi monday neshama never next nice office opportunities pounds prays prepared preparing preschool punishment rabbinical rain real regular reminded salt sam service set shabbat show shul sometimes spent sport spot statement stay stop supplication talks teva together tom treat type victor video went without word working write zachorad zahir 85th abisham abishamon able abounding acknowledging afternoon afterward ahmad alchemy allah always amidah amount anger another anxiety anyway appearance appointed asha ask asked asmecha atavet away barbecue barbecues bayomer beal beginning behind beings ben benacha benefit bifne birthday bkviyat blade bless bomb books brav breakfast care careful cause challenges challenging chari charitable charlie chesed classes closeouts cognizant college coming compassionate concentrate consider continues course cream crop dad david deals definitely delicious delve dependent developed didnt difference different dinner doesnt dogs dollars done double doubleheader driving drugstore dsn dweck easier easy eat ella ellie end essential evening ever everyday examples explains explanation family famous fashion father feeling fine finish finishing five focus follows food forego fourth freed french freya friday fries frozen getting given gotta gracious grade grandpa guilty guy hadith haggadah hanun hazan hazeh hear hearts heat help hes heveh hevei hevez highly holiday home hope horse hot hour human ice ill imagine imeesneserim importance impossible instead institution institutions interests invest investment israel jesus kippur kiryat kiva knew knows kriyat late lavan lean learn learned leave less level levels life lingo list living longest looking losing loving low made maharal main makes mark mars meaning means memory merciful middle mindset minute needed needs nobody nothing number oclock oneness ones operations opinion opposite paddock palel parked parking pass patent pay peace perfect perhaps perplexing pesach picture place point poor praise prayers president price probably program psychologist pursuing puts question quietly quintanon rahom rais reach realize reason reboon recognize recruiting relentful rest restaurant results return reward rewarded rise rob rosh roshan running rushing sacka sad sadiq samples satyrs saving saw sayyidim scheduling school senator seven sexual sha shanae share shh shofar shows shre shubbam shule shuttle sick sign simplicity six slaves sleep slots slow slowly someone sorry space speaks spend spiritual spiteful spoke spots starting stomach strengthen students success sudden summertime sundae sundays supposed surrey syrian system tabi take taking talent teach teaching telling ten teshuva tested thinking third thousands three throughout tihir tishilatacha title took topics tournament towards town track train transactions travel try trying tuesday turn tzetecha understood vaftar vehayah vic vignette vision wanted wanting wants watch watching weasel wed wedding weddings week weekend weeks weight weiss werent whole whos willing wintertime wonderful worked yecha yield yimecha yohanan young yudchet zaheer zakkai zone",
+ "words": 2852,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

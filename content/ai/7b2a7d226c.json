@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2urRXrlQrDDiDNQukpXW83",
+ "title": "Rabbi Ike Hanon – Pesahim 42b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Median Beer and Barley Water",
+   "about": "Shekar Hamadi, date beer, barley water, hametz gamur and mixtures"
+  },
+  {
+   "at": 142,
+   "title": "Edomite Vinegar and Wine Quality",
+   "about": "Hometz HaAdomi, adding barley to wine, high quality wine fermentation"
+  },
+  {
+   "at": 287,
+   "title": "Wine of Judea and the Rise of Edom",
+   "about": "Nesachim, wine not fermenting alone, prophecy of Yaakov and Esav"
+  },
+  {
+   "at": 590,
+   "title": "Modern Vineyards in Judea",
+   "about": "Judean agriculture, land cultivation, vineyards near settlements"
+  },
+  {
+   "at": 871,
+   "title": "Vinegar from an Am HaAretz and Ma'aser",
+   "about": "Rabbi Yehuda, vinegar from temed versus real wine, Ma'aser exemption"
+  },
+  {
+   "at": 1043,
+   "title": "Rabbi Yehuda on Temed",
+   "about": "Contradiction in Rabbi Yehuda's view on grape concentrate, seeds and lees"
+  }
+ ],
+ "unsupported": [
+  "contain",
+  "shift",
+  "relates",
+  "rulings",
+  "concerning",
+  "separation",
+  "rise"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Gemara in Pesahim discussing Median beer and vinegar from Edom, both of which contain barley. He describes how the wine of Judea was once of such high quality that it would not turn to vinegar without added barley, and how this shift relates to the destinies of Yaakov and Esav. He also analyzes Rabbi Yehuda's rulings concerning vinegar, grape concentrate called temed, and the separation of Ma'aser from an Am HaAretz.",
+ "subjects": [
+  "Shekar Hamadi (Median beer)",
+  "Hometz HaAdomi (vinegar from Edom)",
+  "Hametz gamur versus hametz mixtures",
+  "Wine of Judea and libations on the Mizbe'ah",
+  "Yaakov and Esav opposing destinies",
+  "Vineyards in modern Judea",
+  "Am HaAretz and Ma'aser obligations",
+  "Temed (grape concentrate) and Rabbi Yehuda"
+ ],
+ "questions": [
+  "Why does Median beer become hametz if beer in the Gemara was generally made from dates?",
+  "Why was barley added to wine to produce vinegar in Judea and Edom?",
+  "How does the title of Edomian vinegar connect to the prophecy about Yaakov and Esav?",
+  "Why was vinegar acquired from an Am HaAretz in Judea initially exempt from Ma'aser?",
+  "How does the Gemara reconcile Rabbi Yehuda's statements regarding temed?"
+ ],
+ "quality": "good",
+ "terms": "vinegar wine barley dont thats call theres water beer jewish quality saying judea put concentrate grape vineyards grapes edom hes people didnt gemara give maasir wouldnt bring come exempt made take temed actual add anyway exactly ferment make obligated sign times turn uda back best came cant comment crazy even fermentation fulfilled good hametz happen high instead jews left makes organizations seeds since sure suspect thank theyre using already arabs around assume buy calling coming contradiction corner cut destroyed different difficult dip doesnt edomian esav everywhere goes idea land maaser meaning mixture next nowadays opposed pasuk person prosperous should somebody status therefore time true try use used vineyard vribi wasnt went wing yaakov yehuda amar answer apparently arab assumption backyard bad barrel blossom bottom bread cause changes cheap cities clearly comes commenting cool dates day decline dibi driving eight enu exact fact fries grow haaretz hamadi hold holds hot interesting irrigation israel law learn leaves line literally making maser might money navi nesachim october ounces planted pour problem product prophecy prosperity punishment question rabbi rashi real refer sad safe shekhar shows situation standoff still summer tangent terms turned uneducated unless value vinegars whatever whats work yehudah youre 7th absolute added adding alonj always amaretz amina amount answers anywhere area areas artificially aside assuming away backup bael bank based became bei beuda biblical bidaita big blessings boaz boiling bottle bringing brother buying buys called catalyst category certain changed chazaka chometz commentaries commentary comments concentrates continuing contribute cooking corners course crater crazier cultivate cultivates cutting dangerous date days declining descended destinies destiny destruction determines domain doorstep downtrodden dressing drink drip eat eating edomites educated elaborates enemy everybody exception expect expense expensive expert explanation fall famous fancy farm fate feel fermented fermenting ferments fields fifth financial finished first footnote found fourth freedom french fulfills fut galilee gamut general gets given god great growing guess haadomi hachometz hadoumi halokeh hamet hamid hand hands happened happening happens hate haya healthy heat helped higher highway hmm home homes hometz hostile house hurt ifka imenu implied incentive judean kept knew knowledge kohanim korbanot laaser laasir lacking last learned lees leg legally lenient less lesson letting levi libations long lose maamaretz maaseh main market masid masir meaningful meant measurement median megillah meh mentioned merchidou michayev midbar middle miraculous mishnah mizbech modern moshe mvneshe nachman name needed negev neighborhood nothing number obligates olden ones opposite originally otan owned pained pains parasha part particular patur pause pick pit place placed plant plants point portion predicted pregnant primarily produce prohibited property prophesied purchase purpose purposely putting qualifiers quantity rabbis ramon random read reason received red referring refers religious reminded resolution rice risen root rule ruth sacrifices salad samaria sandy sarich sarikh sava saw seadeh second seems seorin settlement shared sharonin shes shouldnt show showed side silly singling soaked soil somewhat specifically specified spoiled spoiling spoils stamm standard strict strong stumb success suspected synthetically taas tables taking talk talking tanya telling territory themselves theyve though timid tirumah tithes tochan top town travel tribe trip turns udah unclaimed understandable unfortunately utero valuable veachshav vekoreen versa vice vinter walled wanted waste wasting ways weak week weeks werent west weve whether white whoever wide wingers without wonder worried worry worthless wow yanam yehoshel yesterday יהודה מחמית",
+ "words": 3186,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
