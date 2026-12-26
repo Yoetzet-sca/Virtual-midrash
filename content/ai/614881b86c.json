@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:vdswpbd5k",
+ "title": "Tefillah: Are Our Prayers Ever Wasted?",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction and Opening Dedications",
+   "about": "Tefillah class, dedication, Rav Shimshon Pinkas"
+  },
+  {
+   "at": 47,
+   "title": "Praying Without Seeing the Desired Result",
+   "about": "praying for the sick, Tehillim, thoughts of unanswered prayers"
+  },
+  {
+   "at": 93,
+   "title": "The Purpose of Tefillah and Its Acceptance",
+   "about": "purpose of prayer, Tefillot accepted in Shamayim"
+  },
+  {
+   "at": 141,
+   "title": "The Analogy of Rain and Snow",
+   "about": "rain watering the ground, tears and Tefillah ascending"
+  },
+  {
+   "at": 188,
+   "title": "Every Tefillah Has an Impact",
+   "about": "feeling dejected, prayers never wasted, Berakha and Yeshua"
+  }
+ ],
+ "unsupported": [
+  "intended",
+  "seen",
+  "analogy",
+  "opening",
+  "dedications",
+  "without",
+  "desired",
+  "result",
+  "acceptance",
+  "impact"
+ ],
+ "claims": [
+  "Rabbi Mizrachi discusses the purpose of Tefillah and whether prayers are ever wasted when an intended outcome is not seen: Rabbi Mizrachi is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Mizrachi discusses the purpose of Tefillah and whether prayers are ever wasted when an intended outcome is not seen. The class explains the teaching that all Tefillot are accepted in Shamayim and have an effect, using the analogy of rain and snow that water the earth.",
+ "subjects": [
+  "Tefillah",
+  "Tehillim",
+  "Rav Shimshon Pinkas",
+  "Parnassah",
+  "Shamayim",
+  "Berakha",
+  "Yeshua"
+ ],
+ "questions": [
+  "What is the primary purpose of Tefillah?",
+  "Are prayers ever considered wasted if a requested outcome does not happen?",
+  "How does Tefillah compare to rain and snow watering the earth?",
+  "What happens to the prayers and tears a person offers to Hashem?"
+ ],
+ "quality": "poor",
+ "terms": "sometimes pray feeling person tefillah comes every feel gham goes hes prayers praying shamayim waters back ben grow hashem mgam people rain situation tefillot come difficulty doesnt dont fale ghar ground helping itself place prayer purpose rabbi shem snow somewhere tafila tears unanswered accepted accomplished allows amo another answered away azad bad beautiful begins berakha besides bet brings certain chayim children cholah class classes collected coming considered day dejected didnt donnered drop earth effect else even ever exactly fact father feelings foresham give good happens helene help hilvay hit however inyan kamazak kept laidou land lots maav made magic mark may mayim mentioned millions mission mistake moistens months morning moshe ncham needed never next nishmat noron nowhere number opposite ossof ourselves outcome parnassah passes pinkas prays rather rav realize roots samad saying seed seeds shama shamaim shanaim shar shemaim shilamu should sick single small softening someone someones somewhat starting stronger sultano taaretz therefore theres theyre thousands tifilots time times tipat toch together train tree tremendous treys uninspired upward used vain vivi wasted water welcome werent weve whatever wherever wonderful word work works world yam yashuv yeshua yisrael youre",
+ "words": 627,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
