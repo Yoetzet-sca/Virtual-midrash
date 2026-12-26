@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4ARScPYCTUlysunwsMbL8Y",
+ "title": "Honor HaLebabot Episode 19",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction and Survival of the Jewish People",
+   "about": "dedication, Jewish survival, God's kindness"
+  },
+  {
+   "at": 47,
+   "title": "Hobot HaLebabot on Abundant Necessities",
+   "about": "Hobot HaLebabot, resources, necessary elements for survival"
+  },
+  {
+   "at": 95,
+   "title": "Gifts of Air, Water, and Food",
+   "about": "air, rain, water, food, free gifts from God"
+  },
+  {
+   "at": 161,
+   "title": "Non-Essential Commodities and Expense",
+   "about": "gems, diamonds, gold, silver, supply and demand"
+  },
+  {
+   "at": 213,
+   "title": "A Paradigm Shift in Value",
+   "about": "God's perspective, true importance, expensive versus free"
+  },
+  {
+   "at": 279,
+   "title": "Divine Wisdom in Worldly Resources",
+   "about": "wisdom and kindness of God, price tags versus real value"
+  },
+  {
+   "at": 326,
+   "title": "Exercise in Prioritizing Eight Areas of Life",
+   "about": "ranking friends, family, education, money, health, religion, work, entertainment"
+  }
+ ],
+ "unsupported": [
+  "insight",
+  "exercise",
+  "rank",
+  "areas",
+  "listeners",
+  "personally",
+  "abundant",
+  "expense",
+  "divine"
+ ],
+ "claims": [],
+ "summary": "The teacher examines an insight from Hobot HaLebabot regarding how God provides resources in the world. He also presents an exercise to rank eight areas of life, including family, money, health, and religion, based on what listeners personally think and prioritize.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Survival of the Jewish people",
+  "God's wisdom and kindness",
+  "Abundance of necessities",
+  "Air, water, and food",
+  "Expensive commodities",
+  "Supply and demand",
+  "Prioritizing eight areas of life"
+ ],
+ "questions": [
+  "Why does God provide life's necessities, like air and water, in abundance and for free?",
+  "Why are non-essential items like gold, silver, and diamonds scarce and expensive?",
+  "How does the availability of resources show what is truly important in God's eyes?",
+  "How should a person evaluate and prioritize different areas of life, such as family, money, and religion?"
+ ],
+ "quality": "good",
+ "terms": "important abundance day water world free provides air borei expensive find food money necessary need olam prioritize survival dont end fact flesh gift gods kindness least opposite perhaps put rain today animals around baruch based chavot come continues despite difficult essentially every god great hakadosh hope interpretation iya might order oxygen paradigm people provided resources sharon side sit speak survive torech true wisdom 24th adar agreement ahead alahem alav alevavot apply apropos ask attain attempt bat batya berav bet bode born breath breathe buy calls case charge chovot class commodities commodity complete consider continue created demand diamonds discussed easier eating education eight element elements enken entertainment everybody everyone eyes falls family far fashion fills following friends gadol gems given gives gold grants grass halemvavot hardest hatavavot health hence however impact importance interesting jewish kefi ketan kholashir less lies life living look love lungs major make makes masha mediterranean memory men message mizumman monetized months necessities needs nonetheless observation obviously olams others ourselves ovedina paid part plants population prayer precious price push religion rov rules sea search shammai sheer shift should shows silver single spend sponsored still supply tag take tell terms thank therefore therein thirst thought thriving time timsaem told trees tremendous ubimaat ulam vein vnimasa walk weather weve whether work worlds writes writing yesterday yourself",
+ "words": 940,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

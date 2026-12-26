@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:zhbnc87rc",
+ "title": "Last class",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction and the Concept of Tahanunim",
+   "about": "Sha'arim BaTefillah tahanunim Hashem chesed"
+  },
+  {
+   "at": 54,
+   "title": "Moments of Hilui, Amidah, and Itur",
+   "about": "hilui amidah presence of Hashem regal shel itur"
+  },
+  {
+   "at": 108,
+   "title": "Praying for the Shekhina and for Others",
+   "about": "pain of the Shekhina praying for others"
+  },
+  {
+   "at": 154,
+   "title": "Combining Prayer Types and Concluding the Sefer",
+   "about": "power of tefillah relationship with Hashem concluding book"
+  }
+ ],
+ "unsupported": [
+  "study",
+  "behalf",
+  "combining",
+  "helps"
+ ],
+ "claims": [],
+ "summary": "This class concludes the study of the sefer Sha'arim BaTefillah by reviewing different types of prayer, including tahanunim, hilui, amidah, and itur. It explores the power of praying for the pain of the Shekhina as well as praying on behalf of others who are in a similar situation. The class explains how combining these forms of tefillah strengthens one's relationship with Hashem and helps prayers be answered.",
+ "subjects": [
+  "Sefer Sha'arim BaTefillah",
+  "Rav Shimshon Pincus",
+  "Tahanunim",
+  "Hilui",
+  "Amidah",
+  "Regal shel itur",
+  "Pain of the Shekhina",
+  "Praying for others"
+ ],
+ "questions": [
+  "What does it mean to experience a moment of tahanunim in prayer?",
+  "How does the concept of hilui affect the language used when praying to Hashem?",
+  "Why is standing before Hashem in amidah considered more valuable than having requests answered?",
+  "What is the concept of itur in tefillah?",
+  "Why is praying for someone else in a similar situation an effective way to have prayers answered?"
+ ],
+ "quality": "good",
+ "terms": "hashem pray tefillah person different course moment situation thats asking hashems hes next pain powerful prayer shem tefillot types use ways able answer answered asks book chilui claims class classes concept day fact great itur last mentioned praying shaarim shekhinah should similar times understand understands utilize youre 11th abba accomplished aleinu always amidah amount announce aselemaan awesomeness back becomes beginning believe bring btefilah calls chat chesed come continuing date deep deservant donated else endless even february find finished first form forward good greatest haav health kavanot kindness language learned life longer marbeh merachem might morning new number part past people pinkus power prays presence probably properly push quicker rabbis rachaman rav regal relationship sad seen sefer shechinah shel shemcha simple someone spoke spotify stand starting strengthens studying sukkot tahanonim teach tefilot therefore theyre thinking today todays together tomorrow tools troubles try type valuable welcome whatever wonderful working worth zephid",
+ "words": 597,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

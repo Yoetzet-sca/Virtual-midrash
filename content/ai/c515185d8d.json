@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2328334481",
+ "title": "Does a Hatan Need a \"Shomer\"?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Gemara on People Who Need Protection",
+   "about": "shemira hatan kala choleh Berachot"
+  },
+  {
+   "at": 116,
+   "title": "Reasons for Shemira and Early Sources",
+   "about": "mazikin distraction Gan Eden Pirkei DeRabbi Eliezer"
+  },
+  {
+   "at": 244,
+   "title": "Hatan Domei LeMelech and Public Appearance",
+   "about": "king accompaniment marketplace honor"
+  },
+  {
+   "at": 335,
+   "title": "Timing: Wedding Day vs the Seven Days",
+   "about": "before hupa Shaharit Tahanun Shivaat Yeme HaMishteh"
+  },
+  {
+   "at": 398,
+   "title": "Sephardic Practice and Daily Practicalities",
+   "about": "Hakham Ovadia Yosef work study Livui"
+  }
+ ],
+ "unsupported": [
+  "harm",
+  "compared",
+  "study",
+  "appearance",
+  "daily"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the concept of shemira, or accompaniment, for a hatan and kala on the wedding day and during the week of mishteh. He explores sources in Masekhet Berachot and Pirkei DeRabbi Eliezer, discussing whether the reason is protection from harm or honor because a groom is compared to a king. He also discusses community practice and whether friends should miss work or study to accompany the groom.",
+ "subjects": [
+  "Shemira for a hatan and kala",
+  "Masekhet Berachot",
+  "Pirkei DeRabbi Eliezer",
+  "Rashi on mazikin",
+  "Hatan domei lemelech",
+  "Shulhan Arukh and Beit Yosef",
+  "Hakham Ovadia Yosef",
+  "Shivaat Yeme HaMishteh"
+ ],
+ "questions": [
+  "Why does the Gemara say a groom and bride need accompaniment?",
+  "What is the source for comparing a hatan to a king?",
+  "When does shemira apply, before the hupa or during the week after the wedding?",
+  "What did Hakham Ovadia Yosef say regarding Sephardic practice for shemira?",
+  "Should friends leave work or Torah study to accompany a groom?"
+ ],
+ "quality": "good",
+ "terms": "hatan wedding youre even practice shemira should another day gemara mentioned people person ramah result terms theres time whats certainly domei dont friends good king never perek rabbi theyre aruch ashkenazim busy concept dangerous either idea made shimur shulchan thats yosef accompaniment although angels apply appropriate beautiful beit best careful chuppah custom explained father groom individuals kala lemelech married need night often protection rashi shlomo simple specifically times together version week whos accompanied account always approach arbach asked aspect berachot bet book bride chacham choleh chupot community compliment consider days demons different eden especially everybody everyone exactly ezer friend gan generally getting grooms hatanim haya hes individual interestingly issue knesset later learning list mazikin melech midrash might name necessary necessity new omrim particularly peked per protect ramifications reading reasons referring saturday saying scrupulous seven several sick sourcing speaking stands stopping tetzayim three today understand understanding vekala weddings whatever wife working writes years yesh yet yod yourself 21st abraham accompanying according achal achot actual adam adds aezah affect aleph along already amazing amongst anyway application appropriately area arent around articulated assume asur avel bahalichato balayla baruch bases bashau bashuk basis beliezer ben benayta better biblia biliezer birth boulevards bridesmen bus call canopies canopy careless century certain chapters chupa cites clear close collection come commentary company concerned consistent contemporary context continues conversation conversations counterintuitive course crossing david decision derbidi derbili didnt distracted distractions early eben eikar entourage every explains explanation extent eze family fantastic far figure find first follow followed follows foremost fourth furthermore generations gets gimara groomsmen growing guess hachamin hachupa hakadosh hale hamesukanim hangs happened hard harishon hashemira hatam hattan hattanim hava honor honoring hupa importantly inconsistent indeed interesting ironic iserlish isnt kalah kalaw kivyachol known knows kodem lamelech laseh last leading leave lehalachai life liken likening likewise lines livui lizaher look lord lost magin makpid maras marketplace masech maseche matched mei member mentioning mentions mevatel midrashic mimosae minhag minham minyan misameach mishteh miss misunderstood mitzvah mkumot morning moshe mourner nature needing negatively nice nifzak nobody nobodys normally noted number obbach onto ovadia page passway pasuk pekeder pereked perkei perush physical pirkei places point poskim practicality practically pray praying precarious precedes pregnant probably protecting public purposeful question quoted quotes radal rational rebili refer refers rejoice remember responsibly rif rosh saif samechdal saw scholars sephardic shabbat shahrit shemash shemur shenei shivaat shouldnt side significantly simandalit similar simon situations solitude sounds spend spending statement states stringency suggest suggestions sunday supposed svaradim tahanun take taking talk talking talmede tanah tell tete thank therefore third thoroughfare throughout torah treating trial trying tuesday tzat unfortunately used usually vatelem veeluhen vematnita vkiddushin vulnerable walking walks wants wasting ways wednesday whole widely widespread without woman words work wouldnt yalkut yameha yehidi yehishem yehishim yerushalayim yitzhak youll zaham zahman zaman ziyonah",
+ "words": 1883,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
