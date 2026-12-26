@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5hy1VzJAaoBPz2fr4kHgbu",
+ "title": "Daily Mishna #55: Peah 1:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Peah and Torah Limits",
+   "about": "Peah, field corner, poor, basic minimum, rabbinic enactment"
+  },
+  {
+   "at": 52,
+   "title": "Bikurim",
+   "about": "seven fruits, Eretz Yisrael, Bet HaMikdash, Kohen"
+  },
+  {
+   "at": 98,
+   "title": "Regalim and Gemilut Hasadim",
+   "about": "appearing at Bet HaMikdash, Pesah, Shabuot, Sukkot, kindness, Sedaka"
+  },
+  {
+   "at": 143,
+   "title": "Talmud Torah Limits",
+   "about": "day and night, Yehoshua, basic minimum pesukim"
+  },
+  {
+   "at": 188,
+   "title": "Fruit in This World and Principal in the Next",
+   "about": "tree comparison, reward, Olam Haba, Kibud Ab Va'Em"
+  },
+  {
+   "at": 238,
+   "title": "Bringing Peace and the Value of Torah",
+   "about": "mediating peace, Talmud Torah leading to action"
+  }
+ ],
+ "unsupported": [
+  "fixed",
+  "visiting",
+  "provide",
+  "next"
+ ],
+ "claims": [],
+ "summary": "This class explains Mishna Peah 1:1, looking at mitzvot that have no fixed Torah limit, including Peah, Bikurim, visiting the Bet HaMikdash on the regalim, Gemilut Hasadim, and Talmud Torah. It also examines mitzvot that provide fruit in this world while the principal remains complete in the world to come. The discussion concludes by explaining why the study of Torah is equal to all of these mitzvot.",
+ "subjects": [
+  "Mishna Peah 1:1",
+  "Peah",
+  "Bikurim",
+  "Aliya LaRegel on the regalim",
+  "Gemilut Hasadim",
+  "Limits on Sedaka and Ma'aser",
+  "Talmud Torah",
+  "Kibud Ab Va'Em",
+  "Shalom Ben Adam LaHabero",
+  "Reward in this world and the world to come"
+ ],
+ "questions": [
+  "What is the Torah minimum for leaving Peah for the poor?",
+  "Which fruits are brought as Bikurim to the Bet HaMikdash?",
+  "How does a person fulfill the obligation of visiting the Bet HaMikdash during the three regalim?",
+  "How much may a person spend on Sedaka according to the commentators cited in the class?",
+  "Why does the Mishna state that Talmud Torah is equal to all the other mitzvot listed?"
+ ],
+ "quality": "good",
+ "terms": "torah person world minimum obligation tree basic doesnt fulfill hes leave level mitzvah mitzvot peah take beit bring come fruits gives hamikdash hasadim life peace rabbis three aleph ayon bikurim brings complete day different eat eretz every field fruit fulfills gmilut haba kindness kohen list mishnah night olam ones people regalim sedaqah single stalk study talmud thats theres time wheat yisrael 160th able according act acting adam affect aliyah amongst amount aniyim anyone appear assets avaem away baguf barley ben benefit better bha body boya ceremony certain chobav comes compare completing corner course current dates daytime dealing discussion eats elo engaged enjoy equal etc fact fifth fig figs first foot four gain geminut give goodness grape grapes greater grow hade haggita hapeah happens happiness harmony hasadin havaat havero hekadesh higher holiday honoring hova instill instituted introduction kibud laregel lead learning least lessons limit listing live maaser mail mam masechet massechet mediator mention mentioned mifarashim money morals morning nighttime notice nowadays obligated obviously olives oraita parents pasuk pea perek perform pesach pesukim pisukim pomegranates poor power precious principle prosperity recognize remains reward rewarded seen set seven shalem shalom shavuot should siddakah spend spends start status stays step studying sukkot sweet talking tamut tenth though times tiny types ugmilut valaila vetalmud ways weed whatsoever whole wont words year yehoshua",
+ "words": 839,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7BCzSCms1q62cQmLjKQXfs",
+ "title": "Rabbi Joseph Dana – Berachot 19a II | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Funerals and the Time for Shema",
+   "about": "scheduling funerals morning keriat shema exemptions"
+  },
+  {
+   "at": 258,
+   "title": "The Early Funeral of Rav Yosef",
+   "about": "Rav Yosef Adam hashuv honor of Torah"
+  },
+  {
+   "at": 558,
+   "title": "Saying Shema During a Eulogy",
+   "about": "loeg larash separate room eulogies"
+  },
+  {
+   "at": 702,
+   "title": "Mourners and Opening One's Mouth to the Satan",
+   "about": "Abaye divine justice Yeshayahu Sedom words"
+  },
+  {
+   "at": 1100,
+   "title": "Saying One Pasuk or Perek After Burial",
+   "about": "returning from burial pasuk perek deoraita derabbanan"
+  },
+  {
+   "at": 1464,
+   "title": "Rows Standing Before the Mourners",
+   "about": "rows of people inner row outer row Rabbi Yehuda"
+  }
+ ],
+ "unsupported": [
+  "treated",
+  "accepting",
+  "justice",
+  "warning",
+  "verse",
+  "burial",
+  "status",
+  "facing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explores the Gemara in Berachot regarding scheduling a funeral near the time for Shema and why Rav Yosef was treated as an exception. He examines how attendees at a eulogy say Shema, what words a mourner says in accepting divine justice, and the warning not to open one's mouth to the Satan. He also examines saying even one verse of Shema after burial and the status of different rows facing the mourners.",
+ "subjects": [
+  "Berachot 19a",
+  "Scheduling a funeral near Shema",
+  "Rav Yosef and Adam Hashuv",
+  "Saying Shema during a eulogy",
+  "Lo'eg Larash",
+  "A mourner accepting divine justice",
+  "Not opening one's mouth to the Satan",
+  "Yeshayahu and Sedom",
+  "Reading one pasuk or perek of Shema",
+  "Rows standing before mourners"
+ ],
+ "questions": [
+  "Can a funeral be scheduled early in the morning right before the time of Shema?",
+  "Why did the community bring out Rav Yosef early for his funeral?",
+  "Why did Abaye object to a mourner saying he deserves more punishment?",
+  "How much of Shema should a person say after burial if there is limited time before reaching the mourners?",
+  "Which rows of people greeting the mourners are exempt from Shema?"
+ ],
+ "quality": "good",
+ "terms": "shema funeral youre dont people row theyre thats time make first hashem deserve even front pasuk should rabbi mourner whole cant dead early pray condolences exempt oclock start theres allowed body different dream finish gemara mishnah talk back great guy line person saying shouldnt bad bed day exactly good level mouth open wanted whatever come correct deal didnt end hes honor jewish later meant mourners room second started sudden talking took yosef biblical brought buried coming following gave give guys ill leave look may need saddam satan supposed sure third though whats ability adam ariel around averot away become big born case coffin destroyed eulogies feel giving guilt hours israel kelat keren late long man minister minutes never next part pipes positive prime proper punishment question reason remember seal sedom separate sharon situation still torah totally tough true value ways went whos word words yet abaye able admitting afarva against alright amarim anil another answer arvit becomes beginning ben bihuda bishimon bombs bringing busy called cause contradiction david death derebanan deserving difference done dots efer either everyones exempted finished fit forbid fork gaza god half hamavadahs happened happens home house implied infer interpret ive judge leaders left levi life mafsikin means mentioned messed met million minute mitah morning myths needed nothing obligated obligation opportunity perech perik peturin problem problems proof put putting rabbis rav read real religious roof rule samukh seven shell shemas side sits sleep specifically stop story stuck sunrise thank therefore vibes wild winter within woke worked wow yehuda yeshayah 30am 4am abanan abhanam abide ablaze abraham account afterwards agriculture ahara alif almost already always amar amazing amr amudalith amurales anticipate anymore approach approaching arabs aram arashnada arrive arrives ashirites asmar attend attended automatic automatically avinu avkuhu baim baraitah bashura beat became behadav behesped behind bible biyosef bodys brachav brackets breach breaches bring brings building buildings burned bury call came camera capacity careful carrying catch causes cemetery certain certainly chabakha chapter chayavichema city close coherent compared connected continue continues conversation converse course crazy crying dawn daylight days dealing decide decided denigration deoraita deserves designated die direct direction disrespectful divide doesnt dollar drive earlier east economy effect ehem eight else embarrass encounter entire entity event ever everyone everythings example exception extends eyes face famous far fast fear feeling feet fence fields filled find flight flush forgot friendly fulfill fulfilled full fun general getting gochavim goes gone grab grims growing haawil hachab hadim halachically halakha halakhic halakhically halakhoi hamavadah hameht hamitah hand haneh haomdim haosin happen hashkivanu hashu hashuv hatorah hayamin hayevet head hear hearing heat heavy help helped heres hetailu hey hits holds honey honorable hope humble humility hundred imagine imidzilu important improper inner ish ishmael issues itamit itnei jeffreys joins justified kabul kavod kavru keliat keryat kid kiriath knife kohen korin language larash last latest learn lekelia leolam lights lines listen loeg longer lord lshemah lying mac made mafia mahmeel martha master meamad meaning meaningless mechamat mechilas mekel mercy middle minyan miss missed missing mistakes money month months mortar motziin mourned navigate near nechamat negative nobody normally nose obviously onto opinions opposite oraita osher others outer page panic paragraph parah pasuko patur peace peaceful pen peret perfect perfectly permissible permission piece pittock plan plumbing point poverty powerful prayer presence pressed pretty probably procession punish quick quiet quietly quote rabbanan rabbinical randomly reaction rest retribution ripped ripple rose rough rows sadekhet samuch samukle sanofi schedule seconds section seems set shabbat shalom sham shana shani sheet shemadir shonim shot shoulders showed showing shows sidduk sinned sit sitting situations slice small somebody someones sorry spiritually spoon stand standing stands stars starts stay staying straight stuff sunset support switch tak take takfif tana tanur teaching technically ted tell telling tells thanking themselves theyll thinking thirty thought thousand thousandth three throw tidya till times tremendous tshema type types unless upset urminu used usually vanilla vdomem vechiluf vim vshani waiting walks wants watch wedding weekday weeks wickedness work world wrong yemar yisrael yoshev yoshevin youd youll yourself youve zone",
+ "words": 4226,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

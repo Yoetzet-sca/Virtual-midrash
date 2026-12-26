@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:wr25u64ta",
  "title": "The Hidden Test Of Sedom",
@@ -8,67 +8,59 @@
  "chapters": [
   {
    "at": 2,
-   "title": "The Ramban's View on Nisyonot",
-   "about": "purpose of tests for saddikim"
+   "title": "The Ramban on Nisyonot",
+   "about": "the Ramban, tests, sadik, rasha, reward"
   },
   {
    "at": 58,
-   "title": "Difficulties in the Verses of Sedom",
-   "about": "eredana ve'ereh and divine omniscience"
+   "title": "Difficulty in the Pasuk of Eredana Ve'ereh",
+   "about": "Sedom, pasuk kaf, Borei Olam, eredana ve'ereh"
   },
   {
    "at": 164,
-   "title": "Rabbi Yitzchak Arama on Gemar Din",
-   "about": "testing both the saddik and the rasha"
+   "title": "Rabbi Yitzchak Arama and Gemar Adin",
+   "about": "Rabbi Yitzchak Arama, Gemar Adin, tests before judgment"
   },
   {
    "at": 218,
-   "title": "The Angels as Sedom's Test",
-   "about": "proxy observation and treatment of guests"
+   "title": "The Malachim as a Test for Sedom",
+   "about": "malachim, guests, strangers, testing Sedom"
   },
   {
    "at": 323,
-   "title": "Two Contrasting Tests in the Perasha",
-   "about": "failure of Sedom and Abraham's test"
+   "title": "The Outcome of the Test and Abraham",
+   "about": "Lot, judgment of Sedom, Abraham, sacrificing Yitzchak"
   }
  ],
  "unsupported": [
-  "administered",
-  "prior",
-  "maintains",
-  "hashem",
-  "grant",
-  "visit",
-  "served",
-  "trial",
-  "conduct",
-  "decree",
-  "verses"
+  "occur",
+  "functioned",
+  "executed",
+  "outcome"
  ],
- "claims": [
-  "Rabbi Zaboulani goes through Rabbi Yitzchak Arama's commentary on the divine test administered to the city of Sedom prior to its destruction. (Rabbi Zaboulani is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Zaboulani goes through Rabbi Yitzchak Arama's commentary on the divine test administered to the city of Sedom prior to its destruction. He contrasts this approach with the view of the Ramban, who maintains that Hashem tests only saddikim to grant them reward. The class explains how the visit of the malakhim served as a final trial of Sedom's conduct before the decree of Gemar Din.",
+ "claims": [],
+ "summary": "Rabbi Zaboulani examines the commentary of Rabbi Yitzchak Arama on Perashat Vayera regarding the destruction of Sedom. He contrasts the approach of the Ramban that a nisayon is given only to a sadik with the view of Rabbi Yitzchak Arama that tests occur before Gemar Adin for both the sadik and the rasha. He explains how sending the malachim to Sedom functioned as a test before God executed judgment.",
  "subjects": [
-  "the Ramban on nisyonot",
-  "Rabbi Yitzchak Arama on Sedom",
-  "purpose of tests for a saddik",
-  "testing the wicked before judgment",
-  "eredana ve'ereh",
-  "the concept of Gemar Din",
-  "the mission of the malakhim in Sedom",
-  "comparison of Sedom and the test of Abraham"
+  "Perashat Vayera",
+  "the Ramban (Nahmanides)",
+  "Rabbi Yitzchak Arama",
+  "Sedom",
+  "Nisayon",
+  "Gemar Adin",
+  "Malachim",
+  "Abraham and Yitzchak"
  ],
  "questions": [
-  "Why does the Ramban hold that Hashem only tests righteous people?",
-  "According to Rabbi Yitzchak Arama, why does Hashem test the wicked before judgment?",
-  "How does Rabbi Yitzchak Arama explain the phrase 'eredana ve'ereh' regarding Sedom?",
-  "In what way did the arrival of the angels serve as a test for the people of Sedom?"
+  "According to the Ramban, why does God give a nisayon only to a sadik?",
+  "Why does the pasuk say 'eredana ve'ereh' if Borei Olam already knows everything?",
+  "How does Rabbi Yitzchak Arama explain the concept of Gemar Adin?",
+  "How did the arrival of the malachim constitute a test for Sedom?",
+  "What two tests take place in Perashat Vayera?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "test city god olam judgment borei pasuk people sedom tzaddik abraham arama fail good malachim nisayon person tests yitzchak difficult dont knows parasha parashat place rabbi reward saddam sends thats wicked adin approach coming crying destruction done first gemar gives great guests hes isnt judge judges learn make makes need needs next pass passed pesukim punishment ramban seeing specifically statement taking themselves town treat went whether abuse act acting afterwards angels anymore aramas arise ashe atarishayim back badly beore betterment bin bitzchak blanket bore chaye chidush citizens colors come comes commentary concept continues contrast countdown day deal defend delve deserve destroyed determine difficulty discovered doesnt earns effective either elohim end eredana especially essence essentially even everybody extent fact far fashion flying following found front give given heavy hell ill immediately introductory itself judged kaf laws learning listen look mahut meaning mock nature nisyonot notices number occupy omniscient opportunity otu passes phrase please plus predicated previous proceeds properly prove provide proxy punished rasha rashah reality referring refers regular rewarded righteous rishayim sacrificing sadiq sarat save sedon seems seen sent separately shabbat shall shalom sidom sighed sinners sins son space specific standing stay still story strangers students study supposed terrible tested testing theres theyre theyve thinking thus time together took torah towards tried try tuned tzaddikim tzadik unbearable unique unnecessary used vayera veereh wants week weeks welcome whats whos words yibchaen yisayon yishmao yitzavei yitzhak",
  "words": 944,
  "language": "en",
- "made": "2026-12-25",
+ "made": "2026-12-26",
  "by": "deepinfra whisper + gemini-3.8-flash"
 }

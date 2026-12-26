@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:61fz6UyxAbpmEW9QvoSbnu",
+ "title": "Hobot HaLebabot Episode 35",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Conclusion of the Third Perek",
+   "about": "Hobot HaLebabot, service of Bore Olam"
+  },
+  {
+   "at": 47,
+   "title": "Faculties and Nine Pairs of Traits",
+   "about": "five senses, paired character traits"
+  },
+  {
+   "at": 153,
+   "title": "Free Will and the Senses",
+   "about": "using or abusing faculties, berakhot"
+  },
+  {
+   "at": 201,
+   "title": "Channeling Negative Traits for Good",
+   "about": "brazenness, anger, Rambam, Masekhet Sota"
+  },
+  {
+   "at": 298,
+   "title": "Gebura as Inner Strength",
+   "about": "Yitzchak, Rabbi Jonathan Sacks, restraint"
+  },
+  {
+   "at": 350,
+   "title": "The Role of Boshet and Reflection",
+   "about": "shame, holiness, flipping negative qualities"
+  }
+ ],
+ "unsupported": [
+  "character",
+  "channeled",
+  "drawing",
+  "typically",
+  "constructively",
+  "necessary",
+  "channeling",
+  "reflection"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explores how a person's physical faculties and character traits can be channeled to serve Hashem. Drawing from Hobot HaLebabot, he explains how even traits typically viewed as negative can be used constructively. He focuses particularly on the qualities of Gebura as inner strength and Boshet as a necessary sense of shame.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "The five senses and free will",
+  "Nine paired character traits",
+  "Channeling negative traits for positive service",
+  "Anger in Masekhet Sota and the Rambam",
+  "Gebura and Yitzchak",
+  "Rabbi Jonathan Sacks",
+  "Boshet and the concept of shame"
+ ],
+ "questions": [
+  "How can a person use the five physical senses to grow closer to Hashem?",
+  "In what ways can seemingly negative traits like brazenness or anger be used constructively?",
+  "What is the difference between Koah and Gebura according to Rabbi Jonathan Sacks?",
+  "Why is Boshet, or shame, an essential quality for recognizing holiness and boundaries?"
+ ],
+ "quality": "good",
+ "terms": "use olam strength traits used inner anger borei senses shame wrong ability bore faculties positive should day five gevura negative worship boshet brazenness closer feel focus hope life man otherwise pairs point relationship thank today touch trying using writes able abuse abused amount back certainly chobot chodesh come conversation created difficult discusses end even fact find free given givorah good hashem hes holy identified lead listen look make might need ones particularly people piddick shamed strengthen tail talking terms third trait tremendous type ways world achzariyut across against ahava ahead allow altar anava another anymore ask atzla avodah away azut bad beautiful becoming believe berachot body bravery brazen build bush case causes certain challenge chavot choice choices class coming considered contentment continues course crossed culminates days defaming defined different digress diligence disappoint discussing eat ego engage essentially everyone extinct father fear fight finding first flip focuses focusing follows forefather forth franco gaava gave gemara generosity gevora gift gives globally great halevavot haritzut hate havavot helping highlight hold honor humility iconic imagine immediately important incorrectly information iyar joey kaas killed kilut knife koach laziness levavot lie lines live looking love masechet mercy message mind mine minyan months mora morech mouth move must neck nedivut nine note opposed ourselves particular peace perek person physical play points possible power pride probably proper put quality rabbi rahamim rambam raquel ratzon religion restraint rid role rosh ruthless sachs sake salient sanctified saying second sense serve service sets shouldnt show sight sina smell sotay soul sound spectacular sponsored stand stinginess stronger summarize takes talks taste teelohim tell thats theyre thinking thought tied tikva time timidity token tov translate try ulam understand understanding unfortunately view wanted whats willing wrap yitzchak",
+ "words": 1197,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5N00gjCv961QM6eeXxk3LE",
+ "title": "Hobot HaLebabot Episode 31",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Free will in the Rambam",
+   "about": "Hilchot Teshuvah, saddik and rasha, mitzvot and choices"
+  },
+  {
+   "at": 154,
+   "title": "Rabbi Hanina in Gemara Berachot",
+   "about": "everything in hands of Hashem except Yirat Shamayim"
+  },
+  {
+   "at": 212,
+   "title": "Life context and personal choice",
+   "about": "situations from Borei Olam, personal reactions, business choices"
+  },
+  {
+   "at": 311,
+   "title": "Control of Borei Olam and personal decisions",
+   "about": "navigating situations, worship of Borei Olam, preview of foreknowledge"
+  }
+ ],
+ "unsupported": [
+  "actions",
+  "distinction",
+  "separates",
+  "provided"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias reviews the Rambam in Hilchot Teshuvah regarding free will and how choosing actions fulfills the will of Borei Olam. He examines a teaching from the Gemara in Berachot where Rabbi Hanina explains that everything is in the hands of Hashem except for Yirat Shamayim. He then discusses how this distinction separates the life context provided by Borei Olam from a person's own decisions and reactions.",
+ "subjects": [
+  "the Rambam",
+  "Hilchot Teshuvah",
+  "Free will",
+  "Borei Olam",
+  "Gemara Berachot",
+  "Rabbi Hanina",
+  "Yirat Shamayim",
+  "Saddik and rasha",
+  "Mitzvot and accountability"
+ ],
+ "questions": [
+  "How does the Rambam explain free will and the will of Borei Olam?",
+  "What did Rabbi Hanina say is in the hands of Hashem?",
+  "How can man have free choice if Borei Olam is in control of everything?",
+  "What is the difference between a person's life context and their personal decisions?"
+ ],
+ "quality": "good",
+ "terms": "make borei control free olam decisions thats choices context life man situations except god wants world ability day decision fact gemara hands mitzvot choice choose happen olams possible whether ambam another answer answered based consequences course discusses great hanina hashem hope idea knows made meaning particular put question ramifications react seeming therefore time torah worship yirat 27th abbaam accountable adaf advance against ahead already anyone appropriate around ask awe bet birachot bore born bring bringing business cant challenges character chavot cheat chutz clarify class clear clearly come comes conclude conflict continue conundrum conversation created creating device discuss discussed dont elevavot elohecha else encourage encourages environment ever everyone execute executing explain external faced famously fear fifth first follows four franco fulfilling halachot hand help hes hold honor implement imposed impression incredible instagram internet israel issue jewish joey kiim lama last lest lie liira live look maadonai making mans masachem meimach miirat minyan months mutt nation navigate necessarily nisan obstacles opportunity otherwise parents pasuk people perak period person pesukim pistukim pre predetermined programmed purview putting rabbam rambam raquel rasha reacting relevant reverence saw school scrolling seder shael shamaim shamayim shavua shemaim should spend sponsored steal surfing table talk teshuvah testified thank today tomorrow tov true turned tzaddik understand upon vamara veatai volition warns week within writes wrote yisrael yolcho",
+ "words": 943,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

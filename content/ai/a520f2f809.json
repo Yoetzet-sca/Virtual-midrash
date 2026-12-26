@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3aayOsTUpdQwx7OeXd8PR2",
+ "title": "Daily Mishna #54: Berachot 9:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Blessing on the Bad and the Good",
+   "about": "Baruch Dayan HaEmet and HaTov VeHaMetiv"
+  },
+  {
+   "at": 45,
+   "title": "Loving Hashem with Heart, Soul, and Money",
+   "about": "Yetser HaTov, Yetser HaRa, and martyrdom"
+  },
+  {
+   "at": 246,
+   "title": "Conduct on the Temple Mount",
+   "about": "eastern gate, shoes, shortcuts, and spitting"
+  },
+  {
+   "at": 390,
+   "title": "Blessings in the Bet HaMikdash",
+   "about": "Min HaOlam and belief in Olam HaBa"
+  },
+  {
+   "at": 490,
+   "title": "Greeting a Friend Using the Name of Hashem",
+   "about": "Boaz, Gidon, and Rabbi Natan"
+  }
+ ],
+ "unsupported": [
+  "conduct",
+  "phrasing",
+  "examples",
+  "involving",
+  "loving"
+ ],
+ "claims": [],
+ "summary": "This class explores Mishna Berachot 9:5, focusing on blessing Hashem for both good and bad things with the same joy and recognition. It explains how one demonstrates love and fear of Hashem, including proper conduct on the Temple Mount and the phrasing of blessings in the Bet HaMikdash. It concludes by analyzing why a person may greet a friend using the name of Hashem, citing examples involving Boaz and Gidon.",
+ "subjects": [
+  "Mishna Berachot 9:5",
+  "Baruch Dayan HaEmet and HaTov VeHaMetiv",
+  "Yetser HaTov and Yetser HaRa",
+  "Har HaBayit and Bet HaMikdash",
+  "Olam HaZeh and Olam HaBa",
+  "Boaz and greeting with Hashem's name",
+  "Gidon in Shofetim",
+  "Rabbi Natan on Tehillim"
+ ],
+ "questions": [
+  "How does a person worship Hashem with both the Yetser HaTov and Yetser HaRa?",
+  "What actions are prohibited when entering the Temple Mount?",
+  "Why did the Hahamim change the blessing phrasing to mention both worlds?",
+  "How do we know someone is permitted to greet a friend using the name of Hashem?"
+ ],
+ "quality": "good",
+ "terms": "god person allowed world learn love baruch hashem mishnah boaz hes name pasuk good bad certain hamikdash mitzvah mount people temple use greeting olam order should supposed theres act back beit bring different eat even gidon greet hakadosh happen keep law min shoes thank time told using wants whether worship yetzir additional angel another barakha bechol becomes didnt die disrespectful dont elders friend give gods haolam hatov limud means money need original proof sake soul spitting started take talking thats therefore whatever answered atah away bchol believe berachot bethlehem body book cant committing correct doesnt enters enthusiasm eventually fact feet gate hachamim haemet hametiv happening hara harmony hazan heart hearts heferu himself idol improperly instead joy knew learning learns leolam levavecha life make manner matter measurement measures midah mishna moded mountain myself nation nullified obviously peace praise properly reason recognize resources respect saying shame shoftim shortcut shouldnt situation talk teaching techa terms topic torah turn ube vaed veomer violate wearing whole words worlds worshipping yira youre נפשך ability able acted acting adamet add added adran adultery afundato akdash alamasechet alchuto although amen amidah answering anymore appears approach appropriate asur avak avodah avoid awe barakhot baruchot basic battle bayit become beginning behave behind believed belt bemaklo beminaalo beracha berakhah bet bimood blatant bless blessing bshnei call came channel chonin chotmea clean clear come connected connecting considered continue continuing controls cutting dayan death debt demonstrated desires difficult direction directly disrespect done dust easy echayel elayahad elohe embarrassing emphasize enjoyment enjoyments enter equally established esteem etc evil existed existence explanation facing fear fearing feeling fellow fervor forbid forth freely friends friendship fully gadol gave gemara general gibor gideon giving goes greets haba habah hadaat hakamim halakot happens haraach haram harvesters hatobah hayu hazir healthy heve high hold holies holy homed homet honor human idea ideal ideas idols ill including instance intention irrelevant israel itself jerusalem jewish judaism judge kalbahomid kalva kashem kavanah keneged kika kippur kivom kivou kodashim kodesh kohen laashem laasot learned lecha lecharabayit lewarech libecha lightheaded line loalen longer look lost maamonecha made major making maklo malchuto man maqom may mecha mention mentioned meod meodecha mighty mikdash mind mistake mitzvot mizrahi modelo mother mubarech multiple murder must natan nechamyah negative nehemiah next nobody noticed nullify observance old omer omri opposite parabayit performs permitted persons physical place pleasure possible pray prayers praying problem prohibited proper prosecute prove punishment pursue pursuit put rabbi rather recognition recognizing refrain relationship roshu runs sages satiate satiating save shaar shayu shealraglav shem showing shum sin since sins somebody speak special specifically spot standing stating strengthen subject suggest suggesting supports takanot talks tavuz tayyan teaches tehilim telling tells theft theyre though three toba town transgressing translated true trust type ulam undermine used veahavta veamru walk wasnt wherever word workers yakel yesarecha yikhanesh yiraah yisrael yitzharah yom zaknai zarah אפילו בייצר בכל הוא הרע התוב ויצר נותל",
+ "words": 2162,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

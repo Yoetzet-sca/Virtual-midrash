@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1UDe8NeB2ROvEwyB4V0Udv",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 6 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Focus of the Rosh Hashanah Amidah",
+   "about": "Hazal's view of Rosh Hashanah, prayer, and pledging allegiance to God as king"
+  },
+  {
+   "at": 111,
+   "title": "Changes to the Third Berakha",
+   "about": "Changing HaEl HaKadosh to HaMelech HaKadosh and adding extra paragraphs"
+  },
+  {
+   "at": 176,
+   "title": "Kedusha and God's Kingship",
+   "about": "The link between Kedusha, God being above us, and His role as king and judge"
+  }
+ ],
+ "unsupported": [
+  "oneself",
+  "link"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses how the Rosh Hashanah Amidah focuses on God and accepting Him as king rather than focusing on oneself. He examines the third Berakha, where HaEl HaKadosh is changed to HaMelech HaKadosh and extra paragraphs are added. He explores the link between Kedusha and declaring God as king, showing that God is above us yet involved in judging the world.",
+ "subjects": [
+  "Rosh Hashanah Amidah",
+  "HaEl HaKadosh to HaMelech HaKadosh",
+  "Third Berakha of the Amidah",
+  "Accepting God as king",
+  "Hazal's view of Rosh Hashanah",
+  "Kedusha and kingship",
+  "Extra paragraphs on Rosh Hashanah and Yom Kippur",
+  "God judging the world"
+ ],
+ "questions": [
+  "How did Hazal view the day of Rosh Hashanah through the text of the Amidah?",
+  "Why does the teacher describe Rosh Hashanah as a day about God rather than about oneself?",
+  "What changes and additions are made to the third Berakha on the High Holidays?",
+  "What is the connection between the concept of Kedusha and accepting God as king?"
+ ],
+ "quality": "good",
+ "terms": "god hashanah rosh day hakadosh hes king amidah youre add beracha change hamelech make thats allegiance aware beauty different important paragraphs saying whats world actual automatically believe coming concept connection continue couple days discussing extra fourth gods good hail kiddushah kippur meaning normally past point rather simultaneously stay tefillah therefore three transcended transcendent truly view words yom accepting acting additionally ago already angle answer approach backwards barachah barachot berachav beyond bracha cannot captures changes chat comes command completely connotes continuing dealing declaring define definitely demands deserves directives discuss dont emphasize ended ending essence establish established even except famous fifth first focused follow hael hamidah hamlachat hard hashem hazel high holidays idea instance internal involved judaism judge kedusha keep kiddusha kiddushav kingship last later leader learning led makes mention mind morning necessitates need normal nothing onto part photos plane pledge pledging possible prayer question rabbis rav reach read referring removal saw second sense sent set seven several shows simple since somebody speaking state staying superiority switch take talk tefillot tell text theres third though thousands time today tone top translating word years yesterday",
+ "words": 777,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

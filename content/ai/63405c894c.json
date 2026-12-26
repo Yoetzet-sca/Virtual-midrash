@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1gFSiEiPWD9JRnnHWVsNYE",
+ "title": "Rabbi Ike Hanon – Pesahim 58a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Times for the Tamid and Korban Pesah",
+   "about": "Mishna times for Tamid Shel Ben HaArvayim and Korban Pesah on Ereb Pesah"
+  },
+  {
+   "at": 98,
+   "title": "Ereb Pesah on Friday and Shabbat",
+   "about": "restrictions on cooking the Korban Pesah before or after Shabbat"
+  },
+  {
+   "at": 194,
+   "title": "The Pasuk of Ben HaArvayim",
+   "about": "dividing the six hours of the afternoon into equal parts"
+  },
+  {
+   "at": 394,
+   "title": "Earliest Time for the Tamid",
+   "about": "sun tilting west at six and a half hours"
+  },
+  {
+   "at": 489,
+   "title": "Time for Personal Korbanot",
+   "about": "bringing a korban nedava or neder between the two Tamid offerings"
+  }
+ ],
+ "unsupported": [
+  "ereb",
+  "phrase"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon reviews the Mishna on Pesahim 58a regarding the times for slaughtering and offering the Tamid Shel Ben HaArvayim and Korban Pesah on Ereb Pesah. He discusses how the Gemara explains the phrase ben haarvayim in the pasuk and why the Tamid is slaughtered at eight and a half hours. He also examines why the Tamid is pushed later in the afternoon to allow people to bring voluntary offerings.",
+ "subjects": [
+  "Pesahim 58a",
+  "Tamid Shel Ben HaArvayim",
+  "Korban Pesah",
+  "Ereb Pesah on Friday",
+  "Cooking the Korban Pesah",
+  "Ben HaArvayim",
+  "Hours of the afternoon",
+  "Personal korbanot and voluntary offerings"
+ ],
+ "questions": [
+  "At what time is the Tamid Shel Ben HaArvayim slaughtered and offered on Ereb Pesah?",
+  "Why is the afternoon Tamid moved earlier when Ereb Pesah falls on a Friday?",
+  "What does the pasuk mean when it says ben haarvayim regarding the lambs?",
+  "What is the earliest time the afternoon Tamid can be brought according to the Gemara?",
+  "Why is the afternoon Tamid pushed to eight and a half hours instead of six and a half hours?"
+ ],
+ "quality": "good",
+ "terms": "half hours thats time bring tamid afternoon ben six pesach hour eight day morning theres shabbat slaughter brought shel cook haarvayim korban move nine regular end keves meaning offer pasuk weekday cant cooking earliest falls fell learn leave middle period personal plus push question saturday saying sun sunrise boker came change didasha didnt ere exactly friday instead korbanot late minute mishnah need offered people real sixth start west 14th always amar answer anybody bad brava called doesnt done eat ended eve every extra fall first gemara harbayim hes horizon later length looking make moved nothing order override prove requirement restrictions second sheep slaughtered starts taase tamids till tov wait whether words worry yom 58a actual advayim agree aim aleha aleph allowed along amarava another aravim arvayim ask aviv back bain based basis beginning behol beit bel benavi beshabbat bigger birth biyosho bmechza bokeh bottom break brief bshmone bump call care chatzot chevera clear come comes continue convenience cool couple course crew daily deoraita deoraitah detect directly discussing divide doche echa eda ela ends enough erev eri even evenings everybody exception explains extend famous feel figure figuring fluctuates gap gave give gmanah gmonah good guys haadbayim haalbaim haarbayin halacha halachic halves hamintash happened harbaim hataseba individual interpretation kareb kera khan kodam kohanimen koran korbanat kormonot lamb last learned leeway lemearav lines literally long made maniyot markerah math mati means men midday mishra mitzvah moving nabay nazirs nedava nedir needed new nights nishchat nobody noon nuschetamud offering onwards overseas page pasech pereq practically probably problem process put quick qumana rays reason recap relative remaining reminders seder several shadow shal shall shalots shemesh shini shnei shoban shtesh simple slaughtering slort smack sunset super teaches terms though thousand tilt times tisha torah towards translate traveled true umachah umersah understands veet voluntary wants wasnt wednesday window women wrong year yeshua youre",
+ "words": 1876,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

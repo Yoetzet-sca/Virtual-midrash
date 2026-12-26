@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:l04om6fcm",
  "title": "Halachot of Not Speaking During Tefillah",
@@ -8,70 +8,64 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Speaking During Tefillat Arbit and Barekhu",
-   "about": "Tefillat Arbit, Hazan, Barekhu, assur ledaber"
+   "title": "Prohibition of Speaking During Tefillat Arbit",
+   "about": "Speaking after Barekhu and interruptions during prayer"
   },
   {
    "at": 45,
-   "title": "Teaching of Rabbi Elazar and Eliyahu HaNavi",
-   "about": "Rabbi Elazar, Eliyahu HaNavi zachur latov"
+   "title": "Severity of Interrupting Tefillah",
+   "about": "Rabbinic teachings on the gravity of talking during prayer"
   },
   {
    "at": 90,
-   "title": "Interruptions During Keri'at Shema and Amidah",
-   "about": "Keri'at Shema, berakhot, Amen Yehe Shemeh Rabba, Amidah"
+   "title": "Interruptions During Shema and its Berakhot",
+   "about": "Rules regarding talking between Berakhot and sections of Tefillah"
   },
   {
    "at": 139,
-   "title": "Maintaining Focus During Tefillah",
-   "about": "tefillah, phones during prayer, Amidah"
+   "title": "Focus in Tefillah and Phone Usage",
+   "about": "Avoiding cell phones and maintaining concentration during prayer"
   }
  ],
  "unsupported": [
-  "laws",
-  "against",
+  "particular",
   "tefillat",
   "arbit",
-  "throughout",
-  "prayer",
-  "service",
-  "interruptions",
-  "kaddish",
+  "prohibition",
+  "interrupting",
   "barekhu",
-  "keriat",
+  "amida",
+  "modern",
+  "distractions",
+  "phones",
+  "prayer",
+  "severity",
+  "interruptions",
   "shema",
-  "amidah",
-  "referencing",
-  "involving",
-  "elazar",
-  "eliyahu",
-  "hanavi",
-  "zachur",
-  "latov",
-  "maintaining"
+  "berakhot",
+  "phone",
+  "usage"
  ],
  "claims": [],
- "summary": "Rabbi Bassoul discusses the laws against speaking during Tefillat Arbit and throughout the prayer service. He addresses interruptions during Kaddish, Barekhu, Keri'at Shema, and the Amidah, referencing a teaching involving Rabbi Elazar and Eliyahu HaNavi zachur latov.",
+ "summary": "Rabbi Bassoul discusses the Halakhot of not speaking during Tefillah, with a particular focus on Tefillat Arbit. He reviews the prohibition of interrupting from Barekhu through the Amida and addresses modern distractions such as phones during prayer.",
  "subjects": [
+  "Halakhot of Tefillah",
   "Tefillat Arbit",
-  "Speaking during tefillah",
-  "Kaddish",
   "Barekhu",
-  "Keri'at Shema",
-  "Amidah",
-  "Rabbi Elazar",
-  "Eliyahu HaNavi zachur latov"
+  "Qeri'at Shema and its Berakhot",
+  "Amida",
+  "Prohibition of talking during prayer",
+  "Phones in the Bet HaKeneset"
  ],
  "questions": [
-  "Is one permitted to speak during Tefillat Arbit?",
-  "What are the restrictions on speaking between Kaddish and Barekhu?",
-  "Can one interrupt or speak during Keri'at Shema and its berakhot?",
-  "What story is told about Rabbi Elazar and Eliyahu HaNavi zachur latov?"
+  "Is one permitted to speak during Tefillat Arbit after Barekhu?",
+  "What are the rules regarding speaking between the Berakhot of Qeri'at Shema?",
+  "Why must one avoid checking phones during Tefillah?"
  ],
  "quality": "poor",
  "terms": "אמר לברכ שמספר",
  "words": 279,
  "language": "ar",
- "made": "2026-12-25",
+ "made": "2026-12-26",
  "by": "deepinfra whisper + gemini-3.8-flash"
 }

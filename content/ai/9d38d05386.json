@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5JfuJmKOjP5Mo6AZTHt1nG",
+ "title": "Rabbi Joseph Dana – Berachot 19b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Kevod HaBeriot and Kilayim",
+   "about": "kilayim in shul and honoring people"
+  },
+  {
+   "at": 91,
+   "title": "Hashabat Abedah and Turning Away",
+   "about": "pasuk repetition and exceptions for lost objects"
+  },
+  {
+   "at": 436,
+   "title": "No Wisdom Against Hashem",
+   "about": "honor of a zaken and the pasuk exception"
+  },
+  {
+   "at": 619,
+   "title": "Monetary Matters and Prohibitions",
+   "about": "why monetary cases are not extended to other areas"
+  },
+  {
+   "at": 732,
+   "title": "Nazir and Impurity to the Dead",
+   "about": "pesukim on nazir, relatives, and becoming tame"
+  },
+  {
+   "at": 1078,
+   "title": "Korban Pesah and a Sister's Death",
+   "about": "hearing of a death on Ereb Pesah"
+  },
+  {
+   "at": 1504,
+   "title": "Met Misva and Korban Pesah",
+   "about": "stopping for a met misva and pasuk learning"
+  }
+ ],
+ "unsupported": [
+  "aside",
+  "directly",
+  "demonstrating",
+  "human",
+  "impurity",
+  "death"
+ ],
+ "claims": [],
+ "summary": "Rabbi Joseph Dana examines the concept of Kevod HaBeriot on Berachot 19b. He explores whether honoring people can set aside a misva, analyzing cases such as returning a lost object, an elderly person's honor, and a met misva on the way to Korban Pesah. Rabbi Dana explains why each case comes directly from pesukim or monetary matters rather than demonstrating that human honor supersedes Hashem's commandments.",
+ "subjects": [
+  "Berachot 19b",
+  "Kevod HaBeriot",
+  "Kilayim vebegdoh",
+  "Hashabat Abedah",
+  "Zaken and dignity",
+  "Monetary matters and isurim",
+  "Nazir and impurity",
+  "Korban Pesah",
+  "Met Misva"
+ ],
+ "questions": [
+  "In what situations is someone permitted to turn away from a lost object?",
+  "Can a person's honor override a commandment of Hashem?",
+  "Why can monetary matters not be compared to other prohibitions?",
+  "Does a person on the way to offer Korban Pesah stop to bury a met misva?"
+ ],
+ "quality": "good",
+ "terms": "impure become thats learn mitzvah nazir guy pasuk dont hes youre cant gemara korban deal pesach therefore good kohen people turn allowed exception body face honor law question words back doesnt lost saying thank theres bring different even learned learning money never object overrides telling case correct dead exactly finds hear honoring problem return rule sister straight tell tells word anybody apply certain else everybody example friends mit point should take times use whats wisdom answer away dealing father following give goes guys itself make met need override regular road talking unique elderly find funeral happens look monetary obligation rabbis rich shouldnt situation situations time torah torahs youd another avoids axe besides bottom brings call cannot corban didnt every exceptions extra fact five follow fork found framework gives god grand graveyard hour ill left loss mehem milah page reason returning seemingly sheep side someone specific specifically theyre trying used walking wednesday whatever actively afternoon against amen applies areas around atam beforehand beneath blind brother brought chakalim cohen compare connect days details everyone excuse figure hashem higher himself idea khorban laahoto leimo lem lema line logic made married mention mitzvot next oclock order payamim put quarter rather respect shes sitting somebody son sorry spend standard sugiah sure taking thinking treat veen walk wandering whole within works world worth zakem abelioti abiriyot absolutely according adam address advice afterwards agreeing ain aint alamta allow allowance allowing alone already alright always amoud amudbet approach approached ashi assume attempt attempts avedah avoid aziz banker battle bean becomes becoming benitas benoht beriyot bet bill bilyot bin bris bucks buried bury cases category chaim chameh choose civil closer cohedan come comes command commandment concept context continue continuously convention costing country courage course court covered crown cut dachim day died differently dignity discussed easy either elevated elses emails ere ethical etzala everyones examples extrapolate extrapolating extremely fails fair family familys field fit food forgot formulas friend front full game gave general generally gets getting gimel gods grab great haberiot hachamim hadjah haiki hair hakim halakha halakhot half hamor happened haqqetzad hashavat hashemah hashut hatan haveroh hazit head hears help helping high hihah hilo hokma hold holiday hometown house ideal ignore imagine incurring information ins intricate investment ironically isolate issue item ive kabod kedoshim keem kessah kevod key khashuv khoda kid kiddo kilayim kivaroth knows kodamah kohenga lahzor lake later learns leave leaviv leniently lesser lightly list listed listen lives logical lomaar loopholes lord loses losing mammona mamon man map maraz masajan maseh matters meant melakhto member mentioned merubeh mess message middle minutes mishil mishnayot mohen months morning mother nada necessarily needs neged negemarah nektivu nezirut nice nimud nizia nizir nobody normal objects obligated obvious onen opposed opposite opting original outs overriding owner parashat parent pasouk passed passes passive pasu pasukah pasun paul peoples person pesah piece pieces pisukim pizzol platform play possession problems prohibited prohibitions prototype publicly pure rabbi random read recording refrain regardless relationship repeats repetition reverse russia sage salah scenarios separate shafts shahatnez shani sheet shehayka shell shemuel shoe shoreh show shul similar sisters sit six slaughter slow someones specifics speech start started starting statements states strategy sudya sugyah sugyot supersede surami taashema taasid tahor tame tamer tamud taseh teach teaching test teuna tez tezach themselves theyve third though three throughout throwing tocheh today tomorrow top topic travels tried try twice tzayoni understandable understanding undoes undress unfortunately united upon vebegdoh velamulet veleachotoh vesel vhid video violate violating vitama wants war weve whos wish work worked written wrote yakhol yavo year yisurim yotet youll young yourself yutet zaken zirashah",
+ "words": 4169,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
