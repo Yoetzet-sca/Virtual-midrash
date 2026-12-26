@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2312006909",
+ "title": "Wearing Unique Clothing on Shabbat",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Source for Shabbat Attire in Yeshayahu",
+   "about": "Gemara Shabbat, Yeshayahu, honoring Shabbat, distinct clothing"
+  },
+  {
+   "at": 112,
+   "title": "Reasons for Distinct Clothing: Rashi and Maharal",
+   "about": "Rav Huna, robes, dignity, Kedusha, Perashat Kedoshim"
+  },
+  {
+   "at": 165,
+   "title": "Derivations from Megillat Rut and Kohanim",
+   "about": "Naomi and Rut, Malbim on simla, clothing of the Kohanim at the Mizbeah"
+  },
+  {
+   "at": 343,
+   "title": "The Rambam and Shulhan Arukh on Kavod Shabbat",
+   "about": "Rambam Hilkhot Shabbat, Shulhan Arukh, yishtadel, Igrot Moshe"
+  },
+  {
+   "at": 510,
+   "title": "Shabbat Clothes at Home and Rabbi Soloveitchik",
+   "about": "Personal practice at the meal, story of Rabbi Joseph B. Soloveitchik (the Rav) in Brookline"
+  },
+  {
+   "at": 640,
+   "title": "Maintaining Kavod Shabbat Throughout the Day",
+   "about": "Rabbi Yohanan, mekhabdatai, dressing mindfully outside the knis"
+  }
+ ],
+ "unsupported": [
+  "obligation",
+  "drawing",
+  "teachings",
+  "deeper",
+  "behind",
+  "attire",
+  "verses",
+  "yeshayahu",
+  "applies",
+  "throughout",
+  "sharing",
+  "reflections",
+  "anecdote",
+  "involving",
+  "derivations",
+  "kohanim",
+  "maintaining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the obligation to wear distinct and honorable clothing on Shabbat, drawing on teachings from Masekhet Shabbat, the Rambam, and the Shulhan Arukh. He explains the deeper meaning behind separating weekday attire from Shabbat garments, referencing verses in Yeshayahu and Megillat Rut. He also discusses how this halakha applies throughout the day of Shabbat, sharing personal reflections and an anecdote involving Rabbi Joseph B. Soloveitchik (the Rav).",
+ "subjects": [
+  "Kavod Shabbat in Yeshayahu",
+  "Bigde Shabbat (clothing for Shabbat)",
+  "Gemara Shabbat and Rav Huna",
+  "the Rambam (Maimonides)",
+  "Shulhan Arukh on Shabbat attire",
+  "Rashi and Maharal on Kedusha and clothing",
+  "Megillat Rut and Malbim",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Rabbi Moshe Feinstein on Igrot Moshe"
+ ],
+ "questions": [
+  "Why does Halakha require wearing distinct clothing on Shabbat?",
+  "Does the requirement to wear Shabbat clothing continue at home and after leaving the synagogue?",
+  "What should a person do if they do not have a separate set of clothes for Shabbat?",
+  "What does the Shulhan Arukh mean when it states that one should make an effort to wear nice clothing on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "clothing shabbat should wearing wear youre gemara distinct come dont home used day pasuk statement unique rabbi special thats different explains knis another class honor kavod rav shouldnt walk yishtadel big change dignified even every jacket means mindful person summer whats word yourself appropriate back better certain clear didnt everybody fact honorable hot impress last leading leisurely make makes needs people per praying rashi read rut school separate sibur story street students today took torah words activities add amod aruch beged bet brookline cant circumstances doesnt effectively ending extension father finished forth garment generally give goes harambam hes hol hunah idea importantly inappropriate kedusha known lay least long maimonides malbush meal megillat mentioned min minyan morning moshe naomi need obligatory others place point points pray put reason referring regards regular result set several shil shohan shul simla sit situation speak still study suit supports telling tells times told type walking wash week weekday weekdays without years yod abba able across adonai agadot ago alad albert aleph along alph alternatively amar amen amud anoint anticipating antikof appearance appropriately around attempt attempted attempting avoda away bare baruch based bazook bchananya beautiful beginning beit believe benakash bend beyond biblical bigdeh bijou blisteringly boiling book boston breakfast brought certainly chassidut circumstance cites clean cleaning close commentary commitment community completely continues couldnt course date days dealing decide dedicated defined demeanor describing determinations determine differently dirasha disagrees dismayed distance done earlier easily elsewhere end entire erev example exempt exercise explain extend extent find finds first following food foremost friday fundamental furthermore garments gimal gimbal good grain haarayot habar hachanat halacha halak halakha hamosie handle hanging hat hem herschel het hidusha hilchot hint holiness hour hunan igrot important instructs interprets introspective ironic isnt jews kabod kedushah kedushim keep kiddush kim kisut kitchen knesset kohen lamed law leave lend life likewise lines listen literal live loosely loving lowering mabushcha made maharal maharsha malbim malbushcha man mandate margie masechet master matters mechabdatai mechabedmi mechabet medivre memory mention mepharshim midat minimum minute mistaken mitigating mitzvah mizbeach mordechai mornings mother move must narrows nature navi nekiah nevim next nice nights non normally note notion onlookers optional options outside page parasha parashah parentheses perek personal pesach physical plural prepare prushim pulpit rationale reading realities reality reasoning recently refer reference refers remarked remembered reports respect robe robes rolling ruth sadi saif salem salvechik salvedrick samech sanctity saw saying schafter seem sefi sense serve shelo shemot shilbash shirt siman simlotaich simple since somewhat sorts sound sounds source sourcing standard stanley stopped streets suggests surprised sweat switch switching synagogue table take talit talks tap tefilah tefilot teh tehiyu telsa theres thinking tie time together top try trying tuxedo tziniut umikevod uncomfortable understand upon vacation veamen vechibadito veolam waiting walked wanted wasnt weeks went weve wheres whole willig wore writes written yehem yemenites yeshaiah yie yohanan",
+ "words": 2174,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

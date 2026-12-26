@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1UUiggFXqJxuzgXvbaYp7q",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:17 “Take the High Road\"",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Let Your Fellow's Money Be Dear to You",
+   "about": "Pirke Abot, fellow's money, business respect"
+  },
+  {
+   "at": 95,
+   "title": "Respecting Other Institutions and Products",
+   "about": "school leadership, speaking positively, Hillel"
+  },
+  {
+   "at": 232,
+   "title": "Fundraising and Giving Your Own Money First",
+   "about": "Harry Adjmi, charitable donations, commitment"
+  },
+  {
+   "at": 329,
+   "title": "Torah Study Is Not an Inheritance",
+   "about": "personal effort, toil, national versus individual inheritance"
+  },
+  {
+   "at": 466,
+   "title": "Connecting to Torah and Finding a Teacher",
+   "about": "Rabbi Labaton, classes on values, inspiration"
+  },
+  {
+   "at": 654,
+   "title": "Acting for the Sake of Heaven",
+   "about": "Leshem Shamayim, giving quietly, helping someone in need"
+  },
+  {
+   "at": 893,
+   "title": "Review of the Three Statements",
+   "about": "money, Torah study, love of Hashem"
+  }
+ ],
+ "unsupported": [
+  "chapter",
+  "treating",
+  "acting",
+  "illustrates",
+  "community",
+  "guidance",
+  "labaton"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka examines three statements from Pirke Abot chapter two. He discusses treating another person's money with respect, putting in personal toil to study Torah, and acting quietly for the sake of Heaven. He illustrates these ideas through examples from business, community institutions, fundraising, and personal guidance from Rabbi Labaton.",
+ "subjects": [
+  "Pirke Abot 2:17",
+  "Respecting someone else's money and livelihood",
+  "Torah as an inheritance versus personal toil",
+  "Morasha kehilat Yaakov",
+  "Acting Leshem Shamayim",
+  "Giving donations and helping quietly",
+  "Fundraising and Harry Adjmi",
+  "Rabbi Labaton"
+ ],
+ "questions": [
+  "How should a person treat someone else's business products and livelihood?",
+  "Why is Torah study not considered an automatic inheritance for an individual?",
+  "How should fundraisers show leadership when asking others for money?",
+  "What does it mean for all deeds to be done for the sake of Heaven?",
+  "How can a person choose a teacher to connect to Torah study?"
+ ],
+ "quality": "good",
+ "terms": "money people thats someone torah help theres guy idea thank good put hes important inheritance should talk apply dear give values years another care connected different everybody ideas institution might nation rabbi someones talking try youre always cant elses example famous god high ill level man products school today unbelievable yourself business cannot class didnt dont even first given gods great hashem helping highly love next person raise sake scholar whether whole able actions ask beautiful best connect day educators enjoy feel gave happy hillel honor individual institutions kinds light need needed negative nice peoples pick quiet quietly rabbis science sometimes tell three told wedding ago asked asking betrothed called choose come comes deeds donations educated effort exists extra fantastic father fellows find forget friends generation giving grandfather grow guys hears heaven higher himself hmm individuals inherited inspires interesting investor knew knows learning literally lshem make matter means needs nobody orasha ourselves pledge point president publicly question road role saturday saw sees shamaim shot showing shows side speak spoke statement study take taught teachers tenfold though time types wanted whatever work world yaakov ability action adjmis affairs afternoon ahead alecha allah amazing amen amount answers anxiety apillo art asmecha automatically away back bad barry believe ben big board boards body borashah borrow bright brother buddy bunch bye call came careful cavalry cells certain cessado chairman charitable childbirth commitment communal company congregation constances continue couldnt couple course creation darugun decades delivered discuss doesnt donation done doubt draw drew easily educational either else end entrust every everyones exist expect explanation expounded facts fam family far finally flip focus force free friend front fundraiser fundraisers fundraising goals grand greatness haasecha habib happens hard harry hat hateful havercha head hear home human inspiration inspire interest involved israel ive job justice kass keep ken keshelach kicking kilar knowledgeable lab lada lampunt lashem last leadership learned learnings leave life lights lines livelihood lmon look making mamon married marry master matters may meaning met mind minutes mishnah missions molecules morasham moresha morish murashan myself nephew nephews never nicely night number numbers office old omer opinion opportunities opportunity order orish outside ownership paddock pasouk pass pay personal philanthropist phone place play plugged popping position positive potentially pound prepare pressure probably profiting proud public punch putting raising rap rashi rav ready rejoice related remember repeated respect righteousness sack save saying sca schools second semi serve setting seymour sha shabbat shachar shamsha sharmayim sheana sheena sheet shemaim shemayim ship shock shomayim show shul simple single sink sitting smaller smell sold somebody speaker speaks speech spot statements story students studying sure sweat synagogues taking talked talks telling times toil topic total trouble trove true twitter uninherited value vaughn vince vishnaya wasnt ways whats wife willing word works worldly worlds yachum yehi yep yerushala yet yilasham yohanan yosei youll yuh yuhu zakai zayim",
+ "words": 2420,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
