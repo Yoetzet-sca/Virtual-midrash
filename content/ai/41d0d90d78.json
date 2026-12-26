@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2289639149",
+ "title": "Why Do We Cover The Afikomin?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Covering the Afikoman in Shulhan Arukh",
+   "about": "Shulhan Arukh, middle matsa, afikoman under cloth"
+  },
+  {
+   "at": 99,
+   "title": "Reasons from Tur and Kolbo",
+   "about": "Tur, Kolbo, children asking questions, eating by mistake"
+  },
+  {
+   "at": 203,
+   "title": "Placing Matsa Between Cushions",
+   "about": "Mikra'e Kodesh, Maharshal, Berakhot, derekh shemira"
+  },
+  {
+   "at": 320,
+   "title": "Explanation of Rabbi Chaim Soloveitchik",
+   "about": "Rabbi Chaim Soloveitchik, Korban, heseh hada'at, Meiri"
+  },
+  {
+   "at": 440,
+   "title": "Traditions and Multiple Interpretations",
+   "about": "customs at Leil Seder, forefathers, finding personal meaning"
+  }
+ ],
+ "unsupported": [
+  "mentioned",
+  "setting",
+  "preventing",
+  "early",
+  "multiple"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the practice mentioned in Shulhan Arukh of wrapping the afikoman in a cloth and setting it aside during Leil Seder. He presents several explanations for this practice from the Tur, Kolbo, Maharshal, and Rabbi Chaim Soloveitchik. These reasons include remembering how the Jewish people left Egypt, having children ask questions, and preventing people from eating the matsa too early.",
+ "subjects": [
+  "Shulhan Arukh on Afikoman",
+  "Tur on wrapping belongings",
+  "Kolbo on questions from children",
+  "Accidental eating before the end of the meal",
+  "Maharshal on placing matsa between cushions",
+  "Masekhet Berakhot on Derekh Shemira",
+  "Amude Or on Shemira for Matsa",
+  "Rabbi Chaim Soloveitchik on the Korban",
+  "Meiri cited in Harare Kodesh"
+ ],
+ "questions": [
+  "Why is the afikoman wrapped in a cloth during Leil Seder?",
+  "What reasons does the Kolbo give for putting the afikoman away?",
+  "Why did the Maharshal suggest placing the afikoman between cushions?",
+  "How does Rabbi Chaim Soloveitchik explain the treatment of the afikoman?"
+ ],
+ "quality": "good",
+ "terms": "thats korban matzah pesach youre away put reason aruch different dont eating rabbi reasons regards shulchan someone name need practice writes afi children couldnt cushions eat give kolbo komin leil make mind number result seder shemira should times wrap yosef ask break breaking certain end kodesh least might page people pillows quotes sight speak specifically suggestion suggests theres time today tur watch words wrapped years actual additional afikomin amudeor back became become beit book chaim charge cites cloth come commemorate continue derech didnt earlier effectively fathers find frank front gemara gimal grow hadat half hesei hide knew left masot massa means middle mosi never night objective observed pasuk perspective place point putting questions rationale salvechik siman supposed take told top tuma turn watched whats wont yiru absolutely accidentally according across actions adding afikomim afikumin aleph among animal answer anytime aside asking asu ata ayin bair baking based beautiful belongings ben beracha berachot bet bishogig bnai bringing call called chagiga chenech cherry chut cleaning cohen commemorating commemorative commitment committed concept contaminated court cover covered covering custom dach debate defiled details discuss discussed eaten eats effectuate egypt else engaged explanation fact fear feel fight five flesh forefathers forget forth four generations given gives giving good great halacha harambam harare hes hetev hid hold home hopefully hoping hundreds idea ill indeed inspire interpretations jews kar karo kavdalet kedeh keep kerchief kidvar known korbanot laafikomin lady last lastly leachad leave lekeset leshomro livracha long made magid maharshala mahershala making masam masechet matzot meal mehammesubin meim meiri mikrae mikraeh misubim mitzvah moments morning moshe mother nervous nishmar nobody nobodys notes observe observing order others overseen parting past perform pillow placed placement placing possible practices protected purpose quoted rab real records redo reenact relevant remember rightful rite rites sacrificial saif save saved school seoda seyeder shelo shmura shohan significant simantaf similar speaks started stash stashed statement steadfastly stealing stick stored struggling stumble suggest suggested suggestions sure table taf talk talked talking tamapaa tameh tamir third thought three traditions try tzvi underneath understand understanding used vav vnotninu vyoklo walked wanted watching ways weve whereas worker wouldnt wrapping yachat yerushalayim yisrael zichrono",
+ "words": 1631,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

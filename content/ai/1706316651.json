@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:6i6pw3xzt",
+ "title": "Chovos Halevavos: The Highest Level of Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Purpose of Creation in Sha'ar HaBitahon",
+   "about": "purpose of life, serving Hashem, Olam Hazeh"
+  },
+  {
+   "at": 94,
+   "title": "Connecting to the Neshama",
+   "about": "neshama, spiritual service, hishtadlut"
+  },
+  {
+   "at": 187,
+   "title": "Focusing on Rason Hashem",
+   "about": "Rason Hashem, social pressure, love of Hashem"
+  },
+  {
+   "at": 235,
+   "title": "The Level of the Nebi'im",
+   "about": "Nebi'im, Hasidim, Rabbi Dessler, Kavod of Hashem"
+  },
+  {
+   "at": 327,
+   "title": "Overcoming Peer Pressure Through Bitahon",
+   "about": "bitahon, confidence, social pressures"
+  }
+ ],
+ "unsupported": [
+  "presented",
+  "shaar",
+  "stage",
+  "rather",
+  "pursuing",
+  "gives",
+  "overcoming"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the highest level of bitahon presented in Sha'ar HaBitahon. He explains how a person reaches this stage by recognizing that the purpose of life is serving Hashem rather than pursuing Olam Hazeh. He teaches that having bitahon gives a person confidence to focus on Rason Hashem and withstand social pressure and peer pressure.",
+ "subjects": [
+  "Sha'ar HaBitahon",
+  "Highest level of bitahon",
+  "Purpose of creation",
+  "Olam Hazeh and the world to come",
+  "Hishtadlut",
+  "Rason Hashem",
+  "Peer pressure and social pressure",
+  "Rabbi Dessler"
+ ],
+ "questions": [
+  "What is the highest level of bitahon in Sha'ar HaBitahon?",
+  "What is the true purpose of a person coming into Olam Hazeh?",
+  "How does a person on the highest level of bitahon view physical enjoyments and hishtadlut?",
+  "How can bitahon help someone overcome peer pressure?"
+ ],
+ "quality": "good",
+ "terms": "hashem world person hes people level able care lord supposed thank doesnt pressures wants cares enjoys greatness grows hazer purpose social soul starts theyre thinking times ulam almost another away begins bitachon bitahon bithahon btachon class come confidence connection created enjoy even given glory god grow happy hashems highest hurts less life making matters mind olam ourselves peer physical takes thats alone along always amazed around avot azeh baal baolam baracht become becomes bekhirea belong blessed blinded boteach bothers brings brought business cannot cant certain chobot concept connected correct course day deep desla despise different disgusting dislikes donated dont drawn echair elohim end enjoyable enjoyments especially esteem exists fact family finds flattering fleeting general good great grounded hakhasidim hanabiim hang hanging hazay hear help himself hishtadlut however hummosif hurt idea important interesting intermediaries israel jizvika journey joy kavod kima knows last lasts learn leavot lefanavit live liyot look love lratson lut mask may medication meet men midst mitaveh moes morning mud neshama neviim none offer place power president pressure progress proud rabbi rak raton ratson ratzon reach reached realize realizes recognize remembering revels runs saper saranishtad self serve service shabbat shahr shalom sometimes souls spiritual stuck studying swept taanugim take tehorim temporary therefore theres thinks thoughts time todays touch towards types tzaddikim understand view welcome withstand wodl wonderful working works year youre",
+ "words": 948,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

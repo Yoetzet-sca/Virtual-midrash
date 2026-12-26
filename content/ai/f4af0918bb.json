@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:5q87yr7d4",
  "title": "Tefillah: The Oxygen of the Neshama and Its Priority over Torah",
@@ -8,66 +8,64 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Introduction to Shearim BaTefilah",
-   "about": "Rabbi Shimshon Pincus, dedication, daily prayer dedication"
+   "title": "Daily Time Given to Tefillah",
+   "about": "seder hayom and three daily prayers"
   },
   {
-   "at": 46,
-   "title": "The Time Allocated Daily to Tefillah",
-   "about": "Three daily prayers, learning schedule vs Keriat Shema, commitment"
+   "at": 93,
+   "title": "Tefillah as Oxygen of the Neshama",
+   "about": "vital need of the soul and religious identity"
   },
   {
    "at": 139,
-   "title": "Haye Sha'ah Versus Haye Olam",
-   "about": "Gemara distinction, prayer for worldly needs, Torah study"
+   "title": "Temporary Life and Eternal Life",
+   "about": "praying for parnasa and learning Torah"
+  },
+  {
+   "at": 186,
+   "title": "Why Tefillah Precedes Torah in Time",
+   "about": "spending time praying rather than learning"
   },
   {
    "at": 231,
-   "title": "Analogy of Health and Serving Hashem",
-   "about": "Protecting life, prerequisite for performing misvot, keeping healthy"
+   "title": "Protecting Health to Serve Hashem",
+   "about": "requirement to stay healthy to do misvot"
   },
   {
    "at": 277,
-   "title": "Tefillah as Oxygen and Connection to Hashem",
-   "about": "Oxygen of the soul, connecting with the Creator, sustaining spiritual life"
+   "title": "Tefillah Ties Man to Hashem",
+   "about": "relationship with Hashem and oxygen for the soul"
   }
  ],
  "unsupported": [
-  "shimshon",
-  "work",
-  "shearim",
-  "role",
-  "described",
-  "study",
-  "occupies",
+  "arranged",
+  "spiritually",
+  "guarding",
   "physical",
-  "soul",
-  "allocated",
-  "haye",
-  "versus",
-  "analogy"
+  "body",
+  "perform",
+  "bond",
+  "given",
+  "precedes"
  ],
- "claims": [
-  "\"Rabbi Mizrachi explores teachings from Rabbi Shimshon Pincus's work Shearim BaTefilah regarding the vital role of daily prayer.\": Rabbi Mizrachi is not mentioned in the transcript."
- ],
- "summary": "Rabbi Mizrachi explores teachings from Rabbi Shimshon Pincus's work Shearim BaTefilah regarding the vital role of daily prayer. He examines the relationship between tefillah, described by the Gemara as temporary life, and Torah study, described as eternal life. The lesson explains why prayer occupies so much daily time, comparing it to physical health and the essential oxygen of the soul.",
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi discusses why Hashem arranged daily life so that people spend more time praying than learning Torah. He explains that tefillah is the oxygen of the neshama, keeping a person spiritually alive just as guarding health keeps the physical body alive to perform misvot. He explains that daily prayer creates an essential bond between man and Hashem that allows one to serve Him.",
  "subjects": [
-  "Rabbi Shimshon Pincus",
-  "Shearim BaTefilah",
-  "Tefillah",
-  "Torah study",
-  "Haye Sha'ah and Haye Olam",
-  "Keriat Shema",
-  "Oxygen of the neshama",
-  "Guarding physical health"
+  "Tefillah as oxygen of the neshama",
+  "Three daily prayers",
+  "Kiryat Shema fulfilling Torah learning",
+  "Praying for health and parnasa",
+  "Temporary life and eternal life",
+  "The misva to protect one's life",
+  "Relationship between man and Hashem"
  ],
  "questions": [
-  "Why is tefillah described as the oxygen of the neshama?",
-  "How does the Gemara distinguish between tefillah as haye sha'ah and Torah as haye olam?",
-  "Why does daily routine allocate so much time to prayer if the value of Torah study is greater?",
-  "How does the obligation to preserve physical health serve as a parallel to prayer?"
+  "Why do people spend more time praying each day than learning Torah?",
+  "How can tefillah take precedence over Torah learning if learning has a higher value?",
+  "Why is tefillah considered the oxygen of the neshama?",
+  "How does protecting personal health relate to prayer?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "person tefillah hashem torah time day called learning even every himself however important life mitzvah thats able chaye consider created explains greater healthy neshama oxygen praying prays set spend sure therefore though world actual amount aside automatically ben class concept course eternal fearing god health keep learns lives make name need olam order people relationship religious required schedule serve serving speak spending temporary three weve whats achayim adam against alive allow almost always answer asks begami blowing boroh boy call cannot chayesh chimshin clear connection considered considers creates dagesh daily dead doesnt donated done dont elias else essence essential etc etzem explained far fertu fight following function gemara good greatness guaranteed halacha happiness hashanah hayom hearing hes higher idea judaism keeps kiryat latifila learn level live living lora lord luni maala makdish making masheb matter meaning megillah mekashera mentioned miss mitzvot morning move must never next opposed organ ourselves overlook parnasah part pincus place praise pray prayer prayers precedence present president proof protect purim put read referred rosh salman securing seder service services shaah shaat shadim shaky shama shehan shema shmad shofar simple situation situations spends starting step tak takes tefilah tells thank theyre thought ties tiluya times today todays value vital welcome whereas whether wonderful yahaduto yotzeh youre",
  "words": 809,
  "language": "en",

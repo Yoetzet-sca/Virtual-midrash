@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:76zxyzva7",
  "title": "Tefillah: The Power and Kavanah of Chazarah",
@@ -8,73 +8,61 @@
  "chapters": [
   {
    "at": 0,
-   "title": "A Missing Piece of Understanding",
-   "about": "how missing a single concept impacts learning and tefilla"
+   "title": "Introduction to Shearim BeTefillah",
+   "about": "Rabbi Shimshon Pincus and the importance of key knowledge in prayer"
   },
   {
    "at": 98,
-   "title": "Private Amidah vs. Tefillat HaSibbur",
-   "about": "the strength and power of communal prayer in Hazara"
+   "title": "Quiet Amida versus Hazara",
+   "about": "Private Amida and the strength of tefilla of the sibbur"
   },
   {
    "at": 156,
    "title": "The Vilna Gaon on Hazara",
-   "about": "where tefillot are answered and the protection of Hazara"
-  },
-  {
-   "at": 202,
-   "title": "The Untapped Gem of Hazara",
-   "about": "answering Amen and not wasting the opportunity of Hazara"
+   "about": "Hazara as the place where tefillot are answered"
   },
   {
    "at": 250,
-   "title": "Parable of the Car in First Gear",
-   "about": "underestimating the value and potential of what one possesses"
+   "title": "Mashal of the Ferrari in First Gear",
+   "about": "Underutilizing a powerful gift due to lack of understanding"
   },
   {
    "at": 393,
-   "title": "Focusing During the Repetition",
-   "about": "not speaking, avoiding distractions, and having kavana"
+   "title": "Focus and Kavanah during Hazara",
+   "about": "Listening to the berakhot without checking email or reading a sefer"
   }
  ],
  "unsupported": [
-  "unique",
-  "significance",
-  "hasibbur",
-  "importance",
+  "spiritual",
+  "shearim",
   "contrasts",
-  "individual",
-  "silent",
-  "communal",
-  "repetition",
-  "citing",
-  "stresses",
-  "recognizing",
-  "immense",
+  "parables",
+  "illustrate",
+  "potential",
+  "lost",
+  "encourages",
   "rather",
-  "letting",
-  "untapped",
-  "parable"
+  "versus"
  ],
  "claims": [
-  "Rabbi Mizrachi discusses the unique significance of Tefillat HaSibbur and the importance of having proper kavana during Hazara: Rabbi Mizrachi is not mentioned or identified in the transcript."
+  "Rabbi Mizrachi discusses the spiritual power of Hazara, drawing on Rabbi Shimshon Pincus's sefer Shearim BeTefillah and teachings from the Vilna Gaon. (Rabbi Mizrachi is not mentioned in the transcript)"
  ],
- "summary": "Rabbi Mizrachi discusses the unique significance of Tefillat HaSibbur and the importance of having proper kavana during Hazara. He contrasts the individual silent Amidah with the communal repetition, citing the Vilna Gaon on how prayers are answered through the Hazara. The lesson stresses focusing on the berakhot and recognizing the immense value of this prayer rather than letting it go to waste.",
+ "summary": "Rabbi Mizrachi discusses the spiritual power of Hazara, drawing on Rabbi Shimshon Pincus's sefer Shearim BeTefillah and teachings from the Vilna Gaon. He contrasts the quiet Amida with the tefilla of the sibbur, using parables to illustrate how much potential is lost when prayer lacks understanding and focus. He encourages listeners to focus on the berakhot with proper kavana during Hazara rather than spacing out, checking email, or looking in a sefer.",
  "subjects": [
   "Hazara",
-  "Tefillat HaSibbur",
-  "quiet Amidah",
   "the Vilna Gaon",
-  "kavana during Hazara",
-  "answering Amen",
-  "parable of the sports car",
-  "Sheliah Sibbur"
+  "Rabbi Shimshon Pincus",
+  "Shearim BeTefillah",
+  "Tefilla of the sibbur",
+  "Quiet Amida",
+  "Kavana in tefilla",
+  "Parable of the sports car"
  ],
  "questions": [
-  "Why is Hazara considered more powerful than the silent Amidah?",
-  "How does the Vilna Gaon explain the Gemara about praying again if one was not answered?",
-  "What should a person focus on while the Sheliah Sibbur repeats the Amidah?",
-  "Why is communal prayer compared to an armored truck?"
+  "Why is the Hazara of the Sheliah Sibbur considered so powerful?",
+  "What did the Vilna Gaon teach regarding prayer being answered during Hazara?",
+  "How does private silent prayer compare to the tefilla of the sibbur?",
+  "What should a person focus on during Hazara rather than checking email or reading a sefer?"
  ],
  "quality": "poor",
  "terms": "person car chazara tefillah hour miles word amidah chief dont powerful speak answered bring chatzitsa class hes learn pray sometimes tells theres youre comes course day guy khazarah knowledge may means missing personal rabbi should tell time try able almost answer around cant cars city different dipping friend gemara gets gift gives hashem imagine information item kavanah look never people persons piece power prayer prayers quiet quietly realize sees sefer shouldnt small talking tefillot thats torah tremendous tzibur value walking wow yet africa africans amazing amen aniyata arrange ashat attain audience beautiful berachot berakhah bezat brinks called certain change chatzitza chazal chazaraah chazarah chazarat check come common connection country diamond didnt dip doesnt drives driving email ends energy entire even ever every example extent extremely ferrari first floors focus gathered gawmi gear gem glass good goon great hazara hazaraah hearing himself holding however indians inside itd kavana keeps khalim khazara knew knowing lack lacking lacks learned learning leave life listen malachim man mashal meant message metal mibilna middle mikveh morning needs nothing obviously palel pincus pinkas place plastic possession prayed praying precious president prevent preventing private proper properly put puts rabbim rabbis rabshimshin reason refers regular respect ride rise sat saying separation shaarimba shall shift shimshin shriach single somebody somewhat space start starting starts stick stop strength talent teach tefila teluya thank theyre tifilot times todays together totally touching truck true tzibud understand unfortunately use using village vilna visit walk wasnt wasting water welcome went whatever whats whereas whole without wonderful work writes",

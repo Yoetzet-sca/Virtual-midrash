@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:5125",
+ "title": "Pirkei Avot Perek 5 Mishna 10",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Four Character Traits in the Mishna",
+   "about": "Perek Hei Mishnah Yod, Benonit, Sedom, Am Ha'aretz, Hasid, Rasha"
+  },
+  {
+   "at": 106,
+   "title": "The Intent Behind Mine Is Mine",
+   "about": "Midat Benonit, Midat Sedom, stinginess, sharing, Gemilut Hasadim"
+  },
+  {
+   "at": 259,
+   "title": "David HaMelech as a Hasid",
+   "about": "Tehillim, sharing royal wealth, viewing oneself as poor"
+  },
+  {
+   "at": 362,
+   "title": "Word Order of the Hasid and the Rasha",
+   "about": "order of statements, money, business transaction, Safek"
+  },
+  {
+   "at": 477,
+   "title": "Story of the Ari and Safek Gezel",
+   "about": "the Ari, businessman, Safek Gezel, workers, weaver, Gan Eden"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "considered",
+  "himself",
+  "honestly",
+  "behind",
+  "word"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer discusses Perek Hei Mishnah Yod in Pirkei Avot, analyzing the four character traits concerning what belongs to a person and what belongs to others. He explains why saying what is mine is mine can be considered average or Midat Sedom, and examines why David HaMelech called himself poor and a Hasid. Rabbi Soffer also shares an explanation and a story about the Ari regarding Safek Gezel and dealing honestly in business.",
+ "subjects": [
+  "Pirkei Avot Perek Hei Mishnah Yod",
+  "Arba Midot Ba'adam",
+  "Midat Benonit",
+  "Midat Sedom",
+  "Gemilut Hasadim",
+  "David HaMelech",
+  "Safek Gezel",
+  "The Ari (Arizal)"
+ ],
+ "questions": [
+  "Why does the Mishna offer two opinions for someone who says what is mine is mine and what is yours is yours?",
+  "Why did David HaMelech call himself poor and a Hasid?",
+  "Why does the Rasha begin by saying what is yours is mine while the Hasid begins with what is mine is yours?",
+  "How did the Ari help a businessman resolve a concern of Safek Gezel?"
+ ],
+ "quality": "good",
+ "terms": "mine whats thats dont hasid money sheli person saying therefore doesnt mishnah shalach take benefit else rasha anybody owe theres business everybody hes listen possession share statement tells whatever youre coins david didnt midat pay someone sure took back belong belongs box call destitute explain fine first look looks middle pasuk pious poor problem road sedom shelly should somebody willing ani attention average ben big care character comes course crying day everyone extra focused give gone guy happen happened hashem holding house intent king level make might next nobody order pass piece please point potential rather sadom safik screaming shalak shalih sharing shelach shellach shelley short sign start taking tefillah thank time understand use wealthy woman world yet שלי 10th 5th address adi adonai almost already always amaharis aneni another answer anyone anyway arba ari arizal around asha aspect atanoti avon avot away baadam better biennian blessing bringing calls cant car cares cause causes caution change chapter chasid chassadim chosen clothing come contrast deal derivative derive desk difference different difficult discussing distressed done eden end enonit enough episode err even ever every everybodys everyones exact familiar feeling fisted flip floor focus follows forehead forget forgive forgiven forward four full gan gezel gimilut gives giving gizal gladly god goes gold great guests haaretz hamelech happens hate heard hei hello home however ignoramus issue issues keep knows leaves left machine made making midab middat midot mishna must myself nafshi need nothing notice obviously office oni opinions opposite orit others overpayment overtime owed ownership oznecha paid part pedek people perfect pirkei place potentially pressured problems properly push put rabbi reads realize reincarnation saddam saddiq safek shalishelach shall shamerah shes shevach shipment shri shut side sins sitting situation sonim sorry starts statements still stingy stole storage stories straight strength takes tanah tearing tell telling theft thin threads three tied tight today together touch trait traits transaction treasures treasury tried tries trying type types uniform upset vishelcha vshalach vshalak vshelach walks watch weave weavers weaves welcome went whatsoever wicked wonderful worked workers wouldnt wrong yod young ושלי שלח",
+ "words": 1902,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

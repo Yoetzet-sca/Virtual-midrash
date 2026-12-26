@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:9r9e5favg",
+ "title": "Chovos Halevavos: Levels of Bitachon in Parnasah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Beginning Levels of Trust in Hashem",
+   "about": "trusting Hashem with back against the wall"
+  },
+  {
+   "at": 46,
+   "title": "Dangerous and Difficult Work",
+   "about": "first level of trusting Hashem in parnasah"
+  },
+  {
+   "at": 143,
+   "title": "Healthy Growth and Higher Levels",
+   "about": "growing slowly and working to serve Hashem"
+  },
+  {
+   "at": 190,
+   "title": "Business Ups and Downs",
+   "about": "not getting excited or nervous over deals"
+  },
+  {
+   "at": 258,
+   "title": "Building Trust Slowly",
+   "about": "stepping back from dangerous situations"
+  }
+ ],
+ "unsupported": [
+  "make",
+  "matters",
+  "building"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains levels of bitahon in parnasah. He discusses how a person first trusts Hashem by not doing dangerous work to make a living. He also describes a higher level where a person trusts Hashem in all business matters and does not get excited or nervous over good or bad deals.",
+ "subjects": [
+  "Bitahon in parnasah",
+  "Trust in Hashem",
+  "Dangerous work",
+  "Difficult work",
+  "Healthy growth",
+  "Keeping misvot",
+  "Rason Hashem",
+  "Ups and downs in business"
+ ],
+ "questions": [
+  "Why does a person not need to do dangerous work for parnasah?",
+  "What are the different levels of trust in Hashem when working?",
+  "How should a person react to good deals and bad deals in business?",
+  "Why is slow and healthy growth important in bitahon?"
+ ],
+ "quality": "good",
+ "terms": "hashem person level trust able care different hes order take dangerous even need business first knows levels parnasah reaches work areas doesnt dont growth himself situation theres times asher back big class come deal downs else excited give glory good healthy heavy higher involves means myself nervous point put reason recognize rufu sees show sick speak starts taking thats trusts ups watch weve ability affected against almost always authors bad become berachot best bitachon bittachon bmazal chai chavod chavot children church concept continues convince course crazy created creep crop danger day devine difficult difficulties donated easier example feel feels find fully grow growing grows haravot heard hell help high hope however important imsae israel kavana keep least life light lives lord markets mituch mitzvot morning needs nerves next normal nothing panasah parnassah points problems ratzon recognizes reliant retain send serve should simple slowly sometimes stable steel step steps still taught thank therefore todays top truly try understand vavod wall wants ways welcome whatever wonderful works",
+ "words": 833,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

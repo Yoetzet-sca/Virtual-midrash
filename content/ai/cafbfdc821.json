@@ -1,81 +1,78 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:cwz54bcyn",
  "title": "Tefillah: Growing in Prayer Throughout Life",
  "topic": null,
  "chapters": [
   {
-   "at": 31,
-   "title": "The necessity of growth in life and Torah",
-   "about": "measuring success, learning Midrash and Gemara"
+   "at": 0,
+   "title": "The Expectation of Growth in Life and Learning",
+   "about": "Measuring success, Midrash on Perashat Beresheet, stagnation as failure"
   },
   {
-   "at": 138,
-   "title": "The lack of progress in tefillah",
-   "about": "praying the same way from youth to old age"
+   "at": 92,
+   "title": "Stagnation in Tefillah Versus Torah Study",
+   "about": "Growing in Gemara and Mishna, lack of growth in prayer from youth to old age"
   },
   {
    "at": 233,
-   "title": "The Gemara on the Bet Gadol",
-   "about": "destruction of the Bet HaMikdash, Bet Keneset"
+   "title": "The Bet Keneset as a Place to Grow",
+   "about": "Gemara on the destruction of the Bet HaMikdash, the great house, Beit Keneset"
   },
   {
    "at": 278,
-   "title": "The parable of the ladder",
-   "about": "standing by a ladder to heaven without climbing"
+   "title": "The Parable of the Ladder",
+   "about": "Standing next to the ladder, shaking and speaking versus actually climbing"
   },
   {
-   "at": 354,
-   "title": "Understanding the goals of prayer",
-   "about": "climbing the ladder, growing over a lifetime"
+   "at": 324,
+   "title": "Climbing the Ladder and Setting Goals in Prayer",
+   "about": "Moving beyond merely reading words, reaching higher levels in tefillah"
   }
  ],
  "unsupported": [
-  "recognize",
   "necessity",
   "continuous",
-  "contrasting",
-  "individuals",
-  "often",
-  "stagnate",
-  "intended",
-  "process",
-  "elevation",
-  "deepening",
-  "rather",
+  "advancement",
+  "progress",
+  "static",
+  "decades",
+  "consist",
   "merely",
   "reciting",
-  "drawing",
+  "translating",
+  "requires",
+  "active",
+  "effort",
+  "deepen",
+  "expectation",
+  "stagnation",
+  "versus",
+  "keneset",
   "parable",
-  "emphasizes",
-  "true",
-  "purpose",
-  "make",
-  "real",
-  "progress",
-  "lack"
+  "setting"
  ],
  "claims": [
-  "Rabbi Mizrachi discusses how people recognize the necessity of continuous growth in business and Torah study, contrasting this with how individuals often stagnate in prayer. (Rabbi Mizrachi is not mentioned in the transcript)"
+  "Rabbi Mizrachi addresses the necessity of continuous advancement in tefillah, comparing prayer to progress in business and Torah study. (Rabbi Mizrachi is not mentioned in the transcript)"
  ],
- "summary": "Rabbi Mizrachi discusses how people recognize the necessity of continuous growth in business and Torah study, contrasting this with how individuals often stagnate in prayer. He explains that tefillah is intended to be a process of continuous elevation and deepening one's relationship with Hashem rather than merely reciting words. Drawing on the parable of a ladder reaching heaven, he emphasizes the need to understand the true purpose of prayer in order to make real progress.",
+ "summary": "Rabbi Mizrachi addresses the necessity of continuous advancement in tefillah, comparing prayer to progress in business and Torah study. He explains that tefillah should not remain static over decades or consist merely of reciting and translating words. He describes prayer as a ladder to heaven that requires active effort to climb and deepen one's relationship with Hashem.",
  "subjects": [
   "Tefillah",
-  "Avodat Hashem",
-  "Growth in Torah learning",
+  "Continuous growth in prayer",
+  "Torah study",
+  "Midrash on Perashat Beresheet",
   "Destruction of the Bet HaMikdash",
-  "Bet Gadol in the Gemara",
-  "The parable of the ladder",
-  "Rabbi Pincus",
-  "Advancement in prayer"
+  "Bet Keneset",
+  "Ladder to heaven",
+  "Relationship with Hashem"
  ],
  "questions": [
-  "Why do people often remain at the same level in tefillah for decades?",
-  "How does growth in prayer compare to progress in Torah study and business?",
-  "What is the Gemara's discussion regarding the burning of a bet gadol?",
-  "What lesson is drawn from the parable of the ladder to heaven?"
+  "Why is it problematic to pray the same way throughout one's entire life?",
+  "How does growth in tefillah compare to growth in business or Torah learning?",
+  "What does the metaphor of the ladder teach about the purpose of prayer?",
+  "Is understanding the basic translation of the words sufficient for proper tefillah?"
  ],
  "quality": "poor",
  "terms": "person tefillah grow understand ladder every hashem line place read day first learn midrash prayer words years able guy level pincus pray understanding year beit burnt comes gemara good imagine life need people praying back business cesar class climb considered continued couldnt dont entire even failure fire growing growth hamikdash heaven hes highest house learning mature men mishnah needs next opinion places reading saying should supposed tells thanks time torah trying understands without youre 90s achieve alam always around avodat bayt become began begin begins bereshit beru brings btefiah burns came censored come consider continue decided deeper degraded destroyed different donated endeavor everyone exact father forced forth front gadol gamitach gloria goals god great haav halavai hands headed heavens high himself hmm however important ipincus khazal kidama kinesis latter leruim lie lives longer look machloket made masechet masikhtot may meaning measure minds mismoletoda mora morning mosh nebuchadnezzar never old older omdim onto opened order parashat physical pick prayed prays president probably rabbi reach reason relationship remain rfush school second serious seriously serpent service shabbat shalom shearim shook shul sing sometimes son speak stand standing start started state still stood studying success sure take talking tamar tenth tephilah thats theyre third thousand todays towards twice unfortunately unsuccessful use walked wanted waste wasting welcome whats whos wish wonderful world yesterday zalzel להתגדל מקום",
