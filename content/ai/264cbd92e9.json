@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4sh7AkGplZizagLgMMUJYK",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 2 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Distinguishing Rosh Hashanah and Kippur",
+   "about": "comparing High Holidays with other calendar holidays"
+  },
+  {
+   "at": 48,
+   "title": "Mitzvot and Musaf Berakhot",
+   "about": "shofar, fasting, and the nine berakhot of Rosh Hashanah Musaf"
+  },
+  {
+   "at": 96,
+   "title": "Seder HaAbodah in Musaf",
+   "about": "Kohen Gadol and the Bet HaMikdash service on Kippur"
+  },
+  {
+   "at": 202,
+   "title": "Vitoi and Requests for Forgiveness",
+   "about": "saying Vitoi, thirteen attributes of mercy, and Teshubah"
+  },
+  {
+   "at": 270,
+   "title": "Different Tones in the Sidur",
+   "about": "crying, repentance, and differences between the days"
+  }
+ ],
+ "unsupported": [
+  "despite",
+  "often",
+  "linked",
+  "mention",
+  "specific",
+  "distinguishing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton contrasts Rosh Hashanah and Kippur, explaining how their tefillot and mitzvot set very different tones despite often being linked together. He points out differences in the Musaf berakhot, the mention of the Kohen Gadol and Seder HaAbodah in the Bet HaMikdash, and the specific requests in the sidur. He notes that while Kippur includes fasting, Vitoi, and crying for repentance, Rosh Hashanah focuses on the shofar and does not include those requests.",
+ "subjects": [
+  "Differences between Rosh Hashanah and Kippur",
+  "Mitzva of shofar versus fasting",
+  "Nine berakhot in Rosh Hashanah Musaf",
+  "Seder HaAbodah of the Kohen Gadol",
+  "Service in the Bet HaMikdash",
+  "Saying Vitoi ten times",
+  "Thirteen attributes of mercy",
+  "Poems of the Spanish rabbis"
+ ],
+ "questions": [
+  "How do the mitzvot of Rosh Hashanah and Kippur differ from each other?",
+  "How does the Musaf tefillah on Rosh Hashanah differ from Musaf on Kippur?",
+  "What service of the Kohen Gadol in the Bet HaMikdash is remembered on Kippur?",
+  "How do the requests for repentance and forgiveness on Kippur compare to Rosh Hashanah?"
+ ],
+ "quality": "good",
+ "terms": "hashanah kippur rosh different day holidays musaf theyre theres year add clearly good thats times berachot dont hashem regular sense tefillot whole yom associate calendar call confessing couple crying days even forgiveness gadol haavudah hazara hopefully however kohen lengthy mitzvah mitzvot nothing noticeably poems pretty reason rest seder seems service sidur similar sins tefillah ten three together tone vitoi whereas 11th 12th 13th added another apparently asking ate attributes begin beit berachah besides better big brechot centuries clear comes coming connect definitely difference discussing discussion distinct edition element end erase eventually every exactly exist existed exists extra extremely familiar fasting first focused follows forgive funny give giving glance gods hamikdash happen happening hazan heart high holiday hualokim idea itself kifur kiyatah looks makes means mercy morning multiple musa musafin necessarily need next nine none obvious obviously overlap paragraph please point porn poured prey procedure rabbis read referencing reflected repentance request requesting rightfully sacrifices senses separate setting seven shabbat sharper shema shofar shofat shufar shufat sidhuid sidor silly spanish special spoke standing start successful talk temple teshubah therefore thirdly tomorrow tones torah true upcoming weeks whats whatsoever within worship written yesterday yisrael",
+ "words": 748,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

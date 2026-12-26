@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:kdx2i9n5p",
+ "title": "Shabbat: Mekor HaBracha",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 2,
+   "title": "Shabbat as Mekor HaBerakha",
+   "about": "Mekor HaBerakha, spring in a garden, shefa"
+  },
+  {
+   "at": 95,
+   "title": "Hashem as the True Source",
+   "about": "source of kedusha, gates of Shabbat, conduit"
+  },
+  {
+   "at": 141,
+   "title": "The Meaning of a Name",
+   "about": "Hazal, name of Hashem, differentiating people"
+  },
+  {
+   "at": 232,
+   "title": "Recognizing Hashem Through Shabbat",
+   "about": "makir Hashem, coming close, entering Hashem's palace"
+  }
+ ],
+ "unsupported": [
+  "clarifies",
+  "true",
+  "acts"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains why Shabbat is called Mekor HaBerakha, comparing it to a spring that brings berakha and shefa to the six days of the week. He clarifies that Hashem is the true source of all kedusha, while Shabbat acts as a conduit and gate for Hashem's goodness. He also discusses the teaching of Hazal that Shabbat is a name of Hashem, through which people recognize Hashem and come close to Him.",
+ "subjects": [
+  "Shabbat as Mekor HaBerakha",
+  "Hashem as the true source of berakha",
+  "The spring watering the garden",
+  "Shabbat as a conduit and gate",
+  "The six days of the week",
+  "Shabbat as a name of Hashem",
+  "Hazal on the names of Hashem",
+  "Entering the presence of Hashem"
+ ],
+ "questions": [
+  "In what way is Shabbat considered Mekor HaBerakha?",
+  "If Hashem is the source of everything, what role does Shabbat play in bringing berakha?",
+  "Why do Hazal teach that Shabbat is one of the names of Hashem?",
+  "How does Shabbat help a person recognize Hashem and come close to Him?"
+ ],
+ "quality": "good",
+ "terms": "shabbat hashem name world able hashems lives person comes means recognize source spring theres come day names people shefa ability beracha berachah brings call center class course days different differentiates doesnt enter entire garden life mccord mentioning need sends six thank truth water according allows alone always amo another answer around aspect baruch basis becomes beginning behind berachot better bshem certain chazal close conduit cord cut dave desert differentiate differentiated donated draw efsharut established every exactly explain familiar filled flow fruition gate gates given gives giving gods good goodness greatness greet guy habarachah hakadosh hashivii hes however ifsharut inan israel itself kedushah ketah kiddusha kiddushah kindness kolei live lived looking lshem maav makir mal mccoy meaning mechor megaleh mekor meme mentioned middle mihu mikowach morning nam named necessary next noten nothing order origins others palace pincus presence question reason recognized referred refueling reuven reveals sabbat saying seems sefer shahr shefar should simple someones somethings sounds starting sultana tell thats thered todays top type tza umahu utensil uven vivim week welcome weve whatever whats wonderful word work yom",
+ "words": 735,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
