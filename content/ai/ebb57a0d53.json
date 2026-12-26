@@ -1,0 +1,93 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2314299899",
+ "title": "Placing a Rock on the Tombstone",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sources from Maharash MiNoistat",
+   "about": "cemetery stones grass Maharash MiNoistat kabod"
+  },
+  {
+   "at": 63,
+   "title": "Yosef Ometz and Massechet Horayot",
+   "about": "forgetfulness reading tombstone inscription Horayot"
+  },
+  {
+   "at": 134,
+   "title": "Sourcing in Rivebot Ephraim",
+   "about": "Rabbi Ephraim Greenblatt Rabbi Yosef Binyamin Sarfati Sephardim"
+  },
+  {
+   "at": 196,
+   "title": "Kaf HaHayim and Darke David",
+   "about": "Rabbi Yaakov Hayim Sofer Algeria Morocco Tunisia"
+  },
+  {
+   "at": 256,
+   "title": "Rabbi Yitzhak Barda on stones and niduy",
+   "about": "Yitzhak Yiranen excommunication large boulder Mishnayot"
+  },
+  {
+   "at": 328,
+   "title": "Differences between niduy and placing small stones",
+   "about": "size of stone casket burial plot"
+  },
+  {
+   "at": 379,
+   "title": "Rabbi Salman Musafi and the mystical tradition",
+   "about": "spark of the neshama removing the stone Sitre Sadikim"
+  },
+  {
+   "at": 439,
+   "title": "Setting the stone first or when leaving",
+   "about": "kavod hamet memory Syrian community custom"
+  },
+  {
+   "at": 490,
+   "title": "Interpretations based on Av and Ben and Beresheet",
+   "about": "Even lineage Av and Ben afar ata mortality"
+  }
+ ],
+ "unsupported": [
+  "responsa",
+  "literature",
+  "offered",
+  "action",
+  "remembering",
+  "human",
+  "mortality",
+  "rivebot",
+  "setting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the custom of leaving stones or grass on a tombstone when visiting a cemetery. He reviews sources including Derashot Maharash MiNoistat, Yosef Ometz, Kaf HaHayim, and responsa literature discussing whether Sephardim practiced this custom. He also explains reasons offered for this action, including showing kabod to the deceased and remembering human mortality.",
+ "subjects": [
+  "custom of placing stones on a grave",
+  "Derashot Maharash MiNoistat",
+  "Yosef Ometz",
+  "Massechet Horayot",
+  "Sheelot Uteshubot Rivebot Ephraim",
+  "Kaf HaHayim",
+  "Darke David",
+  "Rabbi Yitzhak Barda",
+  "stones placed during niduy",
+  "Rabbi Salman Musafi"
+ ],
+ "questions": [
+  "Why do people leave stones or grass on a grave when visiting a cemetery?",
+  "What source connects reading a tombstone inscription to forgetfulness?",
+  "Did Sephardic communities in Morocco, Algeria, and Tunisia have a custom of leaving stones on graves?",
+  "How was placing a large stone for someone under niduy different from leaving a small stone today?",
+  "What mystical reason did Rabbi Salman Musafi cite for placing a stone and later removing it?"
+ ],
+ "quality": "good",
+ "terms": "practice rabbi sourcing regards stone put leave thats tombstone writes yosef youre gemara individual people away century dont earliest ephraim sephardic should appropriate book come passed sfaradim show stones 20th alternatively amen bin burial cant custom even find forgetfulness mentions niduy others placed practices speak suggests time understand years youll according africa area aruch ashkenazic bat best called came circumstances clear commentary continue david death deceased derashot described doesnt exactly fact father first foremost found grave great guess hamet hayim hilchot historically individuals interestingly interpretations kabod kafahayim kavod late likewise look lost made maharaj make makes memory mention mentioned mishnayot musafi mystical name northern ometz omitz omrim order person place potential putting read reality reason remove rock rosh sefaradim several shulchan siman somehow suggestion theres theyre traditional turn understanding visit whats world yesh yitzhak 14th 15th actual addition afakoreh afterwards ago aleph alephs algeria algerian almost amami another antwerp anyone approach ashkenazim attention attests austria baer baghdadian barda bed bereshit bet binyamin boulder breakfast bring brother brought buried carry carrying casket cemetery certain certainly chair chambensyon charles citing class combination coming community congregation connotation contending continuing correct dafyot darkeh daughter deal deasiman decades dedicated delineates designate designates designating designation difference different dirt dirty disparage disparaging done earlier eastern end entirely erez esev europe everyone evin example excommunicated familiar familys fathers forget forth frankfurt french friend fulfill gabi gemaraa generations germany gesture gimal give given good grass greenblad gross ground hachayim hakadmonim hakever halekhet hashanah heeded heligimel hes het hetev historical history honor horayot huge hundreds ibn ideas ilyana immediately initially inscription inspire instructed introduction isnt issues itll jews kabbalah kafah kapdalit katan khalifa kitab large last lastly later life lineage literally lived livracha maharash maharil mashe massechet means memphis middle min minoistat mishnah mission mitzot mordecai morning mornings morocco mother negative neshama next nice nicer nun obviously often omic onward opinions overcome overcomes paid pasuk per perhaps pick picking plot plots posgumets primarily prior problems protested purposes question questions quote rabbis rabitzror rachel references referring remind resh rev revot rip rivvot sadiqim saif sarfati seba secondly seems shaal shalita shana sheelot sheelotu shmatasir shouldnt showing sister sit situation sitzayi slaman small sofer son soul source sources spark specifically stay suggest supposed svaradim symbolism taking tehini tell tennessee terms teshubah teshubot thank theyd though throw together told top toshin tradition traditionally tshubot tunisia tzfaradim used wasnt weve whether wonder word words written yaakov yamin yiranein yisrael yoreh zichrono",
+ "words": 1592,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

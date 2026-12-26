@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:m8qket8pu",
+ "title": "Sha'arim baTefillah: The Power of Matnat Chinam",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Moshe Rabbenu sees the treasuries in Shamayim",
+   "about": "Midrash of Moshe Rabbenu, Amele Torah, Gomele Hasadim, Matanat Hinam"
+  },
+  {
+   "at": 102,
+   "title": "Why the treasury of Matanat Hinam is greater",
+   "about": "human limitations versus a free gift from Hashem"
+  },
+  {
+   "at": 250,
+   "title": "A free gift given without calculations",
+   "about": "Hashem giving without strings even when people do not deserve it"
+  }
+ ],
+ "unsupported": [
+  "seeing",
+  "asks",
+  "sees",
+  "given"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses a Midrash about Moshe Rabbenu seeing treasuries in Shamayim, including an endless treasury for Matanat Hinam. He explains why a free gift from Hashem is greater than reward received for toiling in Torah or doing kindness. He explains that praying for Matanat Hinam asks Hashem to give from His goodness without calculations.",
+ "subjects": [
+  "Midrash of Moshe Rabbenu in Shamayim",
+  "Treasuries for Amele Torah and Gomele Hasadim",
+  "Treasury of Matanat Hinam",
+  "Limitations of reward for human work",
+  "The greatness of Hashem as a giver",
+  "Praying for a free gift without calculations"
+ ],
+ "questions": [
+  "What did Moshe Rabbenu see in the treasuries in Shamayim according to the Midrash?",
+  "Why is the treasury of Matanat Hinam greater than the other treasuries?",
+  "How does human limitation affect the reward a person receives?",
+  "Why do people pray to Hashem for a Matanat Hinam?"
+ ],
+ "quality": "good",
+ "terms": "gift hashem give free chinam matanat ben based deserve giving matanad means theres great greater chayim even kindness midrash moshe rabbeinu showed torah asked doesnt dont giver greatest limited miryam people person shlomo sultana told treasure understand whos zero another bigger boundaries course different end endless explains friend ghinam gifts gives good halalu houses however khinam mshem nothing others point rabbi reason receive receiver speak study talking tefillah thank thats toil treasury type weve without worthy youre ability able although always amalet amount around asking beautiful books bshem btefilah calculations character chesed class closed coming concept contingent day decided decides depend dependent depth donated done ends ever every fael following gave ghina goes goodness greatness hamatanad hasadim hearted hes high hinaam hinam huge imagine ketzlo legomlech lelui lemi limit limitation made make makes mazal mekabel morning need negligent pinkas powerful pray quantity reasons refuge reward rewarded sense shaharim shamayim shem shouldnt sifat since sins sometimes spoke starting still stop stops strings sure tamu tells therefore toiling tour traits treasuries understanding vivian wealthy welcome went willing wonderful wont word work world yair zey zichut בדרך הכוח וגיבול חינון לעתם לתת שאין",
+ "words": 1014,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0QJEn2Vf2jOj9eQIjJuzoH",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:12 “Book Smart or Street Smart”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Weighing the sages on a balance scale",
+   "about": "Rabbi Yochanan ben Zakkai, Abba Shaul, scale"
+  },
+  {
+   "at": 92,
+   "title": "Memory of Rabbi Eliezer and creativity of Rabbi Elazar",
+   "about": "encyclopedic knowledge, baker and flour, creative mind"
+  },
+  {
+   "at": 275,
+   "title": "Sinai and Oker Harim in Gemara and business",
+   "about": "memory, uprooter of mountains, sales and development"
+  },
+  {
+   "at": 380,
+   "title": "Special roles in business and sports",
+   "about": "offense and defense, Michael Jordan, collectors and fundraisers"
+  },
+  {
+   "at": 473,
+   "title": "Major decisions and whether majority rules",
+   "about": "majority rule, weighing leaders, committee votes"
+  },
+  {
+   "at": 565,
+   "title": "Consensus on committees and boards",
+   "about": "board leadership, recruiting opposing views, consensus"
+  },
+  {
+   "at": 758,
+   "title": "Rabbi Ezra Labaton and creative Torah insight",
+   "about": "human dignity, Abraham, sedaka and mishpat, Pesukim"
+  }
+ ],
+ "unsupported": [
+  "evaluates",
+  "categories",
+  "judgment",
+  "vote",
+  "weighing",
+  "insight"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka examines the teaching in Pirke Abot where Rabbi Yochanan ben Zakkai evaluates Rabbi Eliezer ben Hukanas and Rabbi Elazar ben Arach. He discusses the Gemara's categories of Sinai and Oker Harim, comparing encyclopedic memory with creative thinking in Torah study, business, and community boards. He also considers whether a great leader's judgment can sometimes outweigh a majority vote.",
+ "subjects": [
+  "Pirke Abot 2",
+  "Rabbi Yochanan ben Zakkai",
+  "Rabbi Eliezer ben Hukanas",
+  "Rabbi Elazar ben Arach",
+  "Abba Shaul",
+  "Sinai and Oker Harim",
+  "Rabbi Ezra Labaton",
+  "Consensus and committee decisions",
+  "Book smart and street smart"
+ ],
+ "questions": [
+  "What is the difference between a Sinai and an Oker Harim?",
+  "Why does the Mishna present two views on who outweighs all the sages?",
+  "Does the majority always rule when making community decisions?",
+  "How do encyclopedic memory and creative thinking complement each other in business?"
+ ],
+ "quality": "good",
+ "terms": "knowledge rabbi great ben people thats important need theres team even mind mishnah rabbis board creative might different eliezer encyclopedic idea outweigh product always business cant consensus discussion hashem person sharp should thank torah understanding values abraham decision dont gave ideas ill israel minds money scale sometimes take understand went yochanan zakkai another arach came committee committees created decisions defense discussed example greatest hes incredible last learned listen made majority make material name oker persons president produce run sages sell shaul sinai someone tell telling types whether years abba asking baker big book bread bring bye cannot certain chacham children collect combination come continue couldnt couple creator defensive dignity discussions diversity doctorates effect elazar elizabeth encyclopedia everybody examples ezra first gemara given harim havadi hukonos hukunus kim kulam lavaton lawyers lead lives looking major mastered months offense office opinion part personalities pistul players price raise remember rule saying second sharpen side smart special styles sure table teams theyre theyve thinker thinking time times took tremendous unavailable voting week wheat work abbas abiy according advice afternoon agree ahmed along amazing among amongst amount anach appreciate araq areas around ashid asked background backwards baked balance balanced based basketball bead belong benefit berhukunos bin booksmart breadth brought call called capacity chachmah chairman checked china choose chose class clearly collectors coming comment community congregation course creation creativity debatable debate debating deep defenders defer definitely designed developing development disagree doctors doesnt done early easy educated eight elazad elazai elazer elias elieh elieze eliezeb emi enough entire especially every exciting expansion expound expounds family fantastic father find fits five flour forwards found fundraisers gather gift give good goods grow halakhic hamidzakai hanan hand hashems havent hayim hear heard help hillel hoping huge hukanas hukim hukonur hukunas image imahim including incredibly inculcate individual individuals instead intellectual involved ishmael ive join jordan justice key kinds knows kohach later lavin leader leaders leadership least level life listed live look looked love loved machria magnitude mahriya market mass masses masters materials meaning meetings memory michael minded mishpat mountains moz muznayim nabi naim nation nba needed needs night none normal nothing nouns occurs old ones opinions osman otherwise paddock past peace pen pesokim pin pippin point points possessed process proof quickly quit rabbinic rakh rare raviyah read realize reason reasoning recommendation recruit reminds respect respected rest revi review righteousness runs salesman sammy saw scholars scope scuddy senai seriously seth shadash shashana ship shooters short shul siddakah sides sigh significantly simple sleep somebody sports start stood streetsmart strong strongly subject sudden supersedes supporting takes talent talked tanakh teach tells though three together told tools try twice type university uprooter uqmanos usually value variety vast vchavshmiya vechaf vrbi ways weather westdale whatever whats whip whos wing word yeshiva yisrael yohanan youll youre zakai",
+ "words": 2302,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

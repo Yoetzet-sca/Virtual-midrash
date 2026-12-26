@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1qHU3Xc9l4yJLsawEy9SpK",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:13 “What is the Path to Follow?”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Pirke Abot 2:13",
+   "about": "Rabbi Yohanan ben Zakkai asks his five students to find the proper path"
+  },
+  {
+   "at": 140,
+   "title": "Ayin Tova: Cultivating a Positive Outlook",
+   "about": "Rabbi Eliezer's opinion on looking at people positively and being happy for others"
+  },
+  {
+   "at": 232,
+   "title": "Haver Tov: True Friends and Shalom Bayit",
+   "about": "Rabbi Yehoshua's opinion on loyalty in friendship and prioritizing one's wife"
+  },
+  {
+   "at": 419,
+   "title": "Shakhen Tov: Being a Good Neighbor",
+   "about": "Rabbi Yose's advice on living peacefully and generously with neighbors"
+  },
+  {
+   "at": 510,
+   "title": "Haro'eh et HaNolad: Foresight and Vision",
+   "about": "Rabbi Shimon's emphasis on planning ahead and considering future outcomes"
+  },
+  {
+   "at": 660,
+   "title": "Lev Tov: The Foundation of Good Character",
+   "about": "Rabbi Elazar ben Arakh's teaching that all positive traits flow from a good heart"
+  }
+ ],
+ "unsupported": [
+  "asks",
+  "determine",
+  "responses",
+  "foresight",
+  "offering",
+  "apply",
+  "virtues",
+  "cultivating",
+  "outlook",
+  "shakhen",
+  "foundation"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka analyzes the teaching in Pirke Abot 2:13, where Rabbi Yohanan ben Zakkai asks his students to determine the proper path in life. He explores each of the five responses—having a good eye, a good friend, a good neighbor, foresight, and a good heart—offering practical examples of how to apply them. Special focus is placed on why Rabbi Yohanan ben Zakkai preferred the answer of a good heart as the source from which all other virtues flow.",
+ "subjects": [
+  "Pirke Abot 2:13",
+  "Rabbi Yohanan ben Zakkai",
+  "Rabbi Eliezer and Ayin Tova",
+  "Rabbi Yehoshua and Haver Tov",
+  "Rabbi Yose and Shakhen Tov",
+  "Rabbi Shimon and Haro'eh et HaNolad",
+  "Rabbi Elazar ben Arakh and Lev Tov",
+  "Shalom Bayit"
+ ],
+ "questions": [
+  "What question did Rabbi Yohanan ben Zakkai pose to his five students in Pirke Abot?",
+  "What does it practically mean to possess a 'good eye' (Ayin Tova)?",
+  "How does being a good friend extend to one's relationship with their spouse?",
+  "Why did Rabbi Yohanan ben Zakkai prefer the answer of having a 'good heart' (Lev Tov) over the other answers?"
+ ],
+ "quality": "good",
+ "terms": "good people thats heart friends person positive neighbor nice rabbi always friend ahead should great look thank theyre best important give real ben dont eye life need omer smile speak today tov try words able around build come comes definitely didnt half idea neighborhood take tell vision world years another books care day easy everybody experience far gave honor ill learn live looking mishnah sammy shalom time times volume wife wives yohanan advice ago apartment appreciate approval arach ayin back blue center character characteristic characteristics count crazy deal deeds door elazar empty encourage encouragement even every example explained eyes famous father fingers flows founders full glass happy hes history house human lev literally long man minutes neighbors new ocean others outcome parking positivity prefer rabi remember room saying second shovel shul soft sometimes speech spoken stayed walk wanted work youre zakkai abba acquaintances act actions adam advance afternoon agoroi alan aman anolad anolat anytime aspire atrabiusa attention attitude avrabi ayan azar bahadam bayit behind beings beit beloved benefit bensonhurst beyond big birth bitzalim bla bles borrow brenda buy called canton car caretaker chaber chavay childhood children chira class cling close coming community consider considerate considered continue control created cup david days derach develop different dinner donate doubt downstairs drinking drive early effective elaza eliezer else elses emotional entire especially ever everyone exist explore ezohi faith families family feel find fine first five flip flow flowers forever forget forward friendly funds gift gifts gimba giving god gold grandparents grass grow guard habib hall hard haroet hashem hashems haver havre hear heard hed help helpful herschel highly hillel home homes hospital houses hundred hurdle image imagine included incorporate insights jersey jewelry joey keavot keys kindergarten known labatton laihim land lazar leave left lend libraries listening living mansell margie may meant memory men middle midrash might mile minute name naturally needs next onto open opens oscar paddock parkway path patient peace peoples phone piff place places planning positively possible probably proper rabia rabiot recommend reinforce repeat rest rests roeit sam sams security seen send sensitive sent separated shachem shell shemono shidvak shimon shnabra short shouldnt shovels since single sitt smiling socialize somebody someone spending spouse stanley start starts students successful suggest supposed sure taken talking tao thanks thatd theory therell theres theyll thinking three throughout tilted together touch tova tovah towards township tried trova true twice unbelievable understand understood upon upstairs used wait wants wheel whenever wish wow yeshua yosei young yourself youve yud zakei",
+ "words": 2104,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

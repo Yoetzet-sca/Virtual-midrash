@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2312741108",
+ "title": "Emor: Repetition",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Repetition in the first pasuk of Emor",
+   "about": "pasuk redundancy, Kohanim, corpses"
+  },
+  {
+   "at": 57,
+   "title": "Rashi and the source for hinukh",
+   "about": "Masekhet Yebamot, elders teaching youngsters, repetition"
+  },
+  {
+   "at": 108,
+   "title": "Rabi Pereda teaching 400 times",
+   "about": "Masekhet Erubim, patient teaching, changing another's life"
+  },
+  {
+   "at": 224,
+   "title": "Admiring the student and Moshe Rabbenu",
+   "about": "Rabbi Chaim Shmuelevitz, Masekhet Nedarim, forty days"
+  },
+  {
+   "at": 272,
+   "title": "Rabbi Akiva and water piercing stone",
+   "about": "Abot DeRabbi Natan, twelve years studying, commitment"
+  },
+  {
+   "at": 337,
+   "title": "Applying patience to educating ourselves",
+   "about": "saying it again, personal growth, not giving up"
+  }
+ ],
+ "unsupported": [
+  "oneself",
+  "involves",
+  "applying"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the repetition of the words emor and ve'amarta in the first pasuk of Parashat Emor, citing Rashi on elders teaching youngsters. He discusses how educating others and oneself involves patience and repetition, looking at stories about Rabi Pereda, Moshe Rabbenu, and Rabbi Akiva. He also reflects on lessons repeated each year by his father and how repeated teachings stay with a person.",
+ "subjects": [
+  "Parashat Emor",
+  "Rashi",
+  "Masekhet Yebamot",
+  "Hinukh",
+  "Masekhet Erubim",
+  "Rabi Pereda",
+  "Rabbi Chaim Shmuelevitz",
+  "Moshe Rabbenu",
+  "Masekhet Nedarim",
+  "Rabbi Akiva",
+  "Abot DeRabbi Natan"
+ ],
+ "questions": [
+  "Why does the first pasuk in Parashat Emor repeat the instruction to tell the Kohanim?",
+  "How does Rashi explain the repetition of emor and amarta?",
+  "What does the story of Rabi Pereda teaching his student 400 times teach about education?",
+  "Why did Moshe Rabbenu need forty days and forty nights to receive the Torah?",
+  "What lesson did Rabbi Akiva learn from seeing water pierce a stone?"
+ ],
+ "quality": "good",
+ "terms": "means truly repeat different educate others tell understand need repetition student teach thats torah another dont gemara grow inspire lesson lessons moshe should tells times cant day first himself kohanim ourselves pasuk rabbi repeated teaching time wrong elders emor fact focus hole itself learn life must needed often pereda perhaps realize told truth understanding understood words aharon akiva change come commitment concepts context differently explaining forget ideas ill immediately instruct instruction kept myself oftentimes ones order part patience patient pierce place process rabi rashi realizing saying steadfast stone themselves thinking water years yeshiva youngsters youre acting acts adaflamet admire adonai alav albert ali already always amarta amartah amartya amor appreciate appropriate arent around aruvil assume avotar away back baruch basis became become begins binathan bipereda bipereida bishu bnei boring breakfast broadly called chachamim chaim cites class clear clearly coming committed concept contact contexts continues corpses couldnt course dachnund days dedicated defile definition denote describes describing development didnt directly divan drop education educator entire even experience familiar father forgetting former four fourth game gidolim give god goes good grasp great growing growth hait hakadosh hakitanim happen haqamim hashalom highest hint hinting hinuch holidays hope important inappropriate initial inspired instead jews joking knowing knowledge law lean leaving left lehazhir level levitz likewise look looking make margie marketplace masechet masechid masechil masyachet matter matters memory midrash mir mitzvah moment moreover morning mornings musa name nedarim needs nidarim nights occurrence old omer overheard overlook paradigm parasha parashat parashot parcel patiently pausing people period personally piercing pointed put quoting rabbeinu rabbis rav realization realized reception redundancy redundant reflecting remember repeats respectfully result returned rings rosh rules salem saw search second seek seemingly seems set shed shmuel shouldnt shy significant sihot someone sometimes somewhat sons source stanley stayed step stepping story straight study taking teacher theyre thinks third throughout true try turn twice unnecessarily upon vamarta vayomer wanted ways wife wont world worship writes year yearly yivamot yourself",
+ "words": 1314,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
