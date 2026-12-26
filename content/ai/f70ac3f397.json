@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:fmay3peyb",
+ "title": "Tefillah: Praying in Any Language and the Gates of Tears",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ra'avad on Women Praying Without a Sibur",
+   "about": "Ra'avad, Lashon HaKodesh, sibur, malakhim"
+  },
+  {
+   "at": 54,
+   "title": "Malakhim, Lashon HaKodesh, and the Shekhina",
+   "about": "languages malakhim understand, Shekhina with sibur"
+  },
+  {
+   "at": 108,
+   "title": "A Sick Person and Praying with Tears",
+   "about": "sick person, Shekhina, Rabbi Pincus, tears"
+  },
+  {
+   "at": 159,
+   "title": "The Gates of Tears",
+   "about": "gates of tears, malakhim, crying to Hashem"
+  },
+  {
+   "at": 205,
+   "title": "King Menashe and Answered Tefillot",
+   "about": "Menashe, Navi, malakhim locking gates, Hashem answering"
+  }
+ ],
+ "unsupported": [
+  "alone",
+  "affects",
+  "reaches",
+  "directly",
+  "tried"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains whether a woman praying alone may pray in languages other than Lashon HaKodesh according to the Ra'avad and Rabbi Pincus. He discusses how the Shekhina being with a sibur or a sick person affects tefillah, and how crying through the gates of tears reaches Hashem directly without malakhim. He also examines how Hashem answered King Menashe in Navi when malakhim tried to lock the gates.",
+ "subjects": [
+  "Ra'avad on praying in other languages",
+  "Malakhim delivering tefillah",
+  "Tefillat haSibur",
+  "Shekhina with a sick person",
+  "Rabbi Pincus on Sha'are Tefillah",
+  "Gates of tears",
+  "King Menashe in Navi",
+  "Lashon HaKodesh in tefillah"
+ ],
+ "questions": [
+  "Why does the Ra'avad discuss whether women praying alone must pray in Lashon HaKodesh?",
+  "Do malakhim understand languages other than Lashon HaKodesh?",
+  "Why can a sick person pray in any language?",
+  "How does praying with tears allow tefillah to go straight to Hashem without malakhim?",
+  "How did Hashem accept the tefillah of King Menashe when malakhim locked the gates?"
+ ],
+ "quality": "good",
+ "terms": "hashem tefillah person pray need language malachim able deliver dont however prays therefore tefilot hakodesh hebrew lashon locked praying shekhinah shes straight tears tzibut understand women ben gates means menashe prayed rabbi tells theyre always answered born called class daim difficult gate gemara himself king languages malakim named navi needs open point save sefer sick spot tamim theres whenever without woman world writes youre abshimshin accept according amongst amur apply asha avad bchol bentoq besides book bring brings cannot certain chayim chole closing come concentration consider considered continues course cries crying customs day deen delivered dimaah distress donated due dug eir elia elyin enter feels following found front give goes good halakha hashon hes hole khuley knows labels laura locking malach masha may minyam miriam morning necessarily never obviously opinion pincus pinkus powerful present private proof raavad reason refuaah relies rests rishonim sakh samah seeing seem shaaret shaarim shear shechina shipping shmat should shrema shul sibur simply since situation situations sky special starting state tefillot thats todays trouble turns tzibur understands vakami visiting vivian wanted ways welcome whats wicked windows wonderful written yisrael zafir",
+ "words": 832,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

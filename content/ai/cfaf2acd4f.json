@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7GdDc1kHuU3Ig4zMChyhGw",
+ "title": "Rabbi Ike Hanon – Keriat Shema at the Seder? | Passover",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Mishna of Rabbi Elazar ben Azarya in Maggid",
+   "about": "Rabbi Elazar ben Azarya, Ben Zoma, Shema, leaving Egypt at night"
+  },
+  {
+   "at": 145,
+   "title": "Daily Remembrance versus Storytelling at the Seder",
+   "about": "two mitzvot, daily remembrance, storytelling at the Seder"
+  },
+  {
+   "at": 283,
+   "title": "Why Rabbi Elazar ben Azarya Appeared Elderly",
+   "about": "Hakham Ovadia Yosef, Rambam, constant Torah study without rest"
+  },
+  {
+   "at": 475,
+   "title": "The Arizal on the Soul of Shemuel Hanabi",
+   "about": "Arizal, reincarnation, Shemuel Hanabi living 52 years"
+  },
+  {
+   "at": 533,
+   "title": "The Rambam's Haggadah and the Meaning for the Seder",
+   "about": "Rambam Haggadah wording, Seder night, remembering Egypt during Shema"
+  }
+ ],
+ "unsupported": [
+  "appears",
+  "deeply",
+  "elevates",
+  "recitation",
+  "versus",
+  "appeared",
+  "soul"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains why the Mishna of Rabbi Elazar ben Azarya from Maggid appears in the Haggadah. He explores explanations from the Rambam, Hakham Ovadia Yosef, and the Arizal regarding Rabbi Elazar ben Azarya becoming like an elderly man of 70. He also explains how engaging deeply in telling the story of leaving Egypt at the Seder elevates the daily recitation of Shema all year.",
+ "subjects": [
+  "Rabbi Elazar ben Azarya",
+  "Ben Zoma",
+  "Maggid in the Haggadah",
+  "Remembering Yetziat Mitzrayim",
+  "Sipur Yetziat Mitzrayim at the Seder",
+  "Reciting Shema day and night",
+  "Hakham Ovadia Yosef on diligent study",
+  "The Arizal on the soul of Shemuel Hanabi",
+  "The Rambam on Haggadah wording"
+ ],
+ "questions": [
+  "Why does the Haggadah include a Mishna about reciting Shema at night?",
+  "Why did Rabbi Elazar ben Azarya say he was like a 70-year-old?",
+  "How does the Rambam explain the aging of Rabbi Elazar ben Azarya?",
+  "What connection does the Arizal make between Rabbi Elazar ben Azarya and Shemuel Hanabi?",
+  "How does telling the story of leaving Egypt at the Seder improve daily remembrance during Shema?"
+ ],
+ "quality": "good",
+ "terms": "mitzvah night old thats mitzrayim remember year answer day learning seder thank theres years question hes ive life mishnah phenomenal saying searching days good kriyachimah never story take time yitzhak ben egypt every havent long looking rebbe shema couldnt couple didnt find first found paragraph pasuk rambam read remembering seconds amar back better call dont haggadah happened last learned left machine mashiach means miracle mishnayot neshama pesach rabbis shemuel single source started still taking telling told understand went white yecha yemecha yitzhah able aged another azariah become benzema biela big body break breaks called chacham comes consistently different eating even experience explains extra hanabi instead magid make masachep may meaning mentions metzrayim mitzvahim mitzvahs morning mysticism next ovadia part perachot place powerful previous probably put reciting remembrance separate sipu sleeping teenager thinking tonight took twice word words world yetiat yitzchia yitzya youve zariah zoma abednego according age agent akiva alive alone already amari amazing answers anticlimactic anyway appointed appreciate arizal asks aspect ate azabah azar azariyat azhar azizah barely based bear bearded beautiful beauty became beer biala bible bnebrak brief bring brings calculators care caused center chayecha chocolate chumash claims class come connection contribution daily daytime described describes die died easy eeretz elazar elderly eliezer elzer end ended engaging etiyah ever everyday example explain expounded fabulous fact finally follows forget fun gave gilgul give gone guys hagadah hair halleluah hamavadya hanavi hang haolamazeh hapirachot hard hashem hashemite hasnt hayamim hear hershey himself hours idea ill include information jamuel kedah keep ketuvim kiyachimah knights known kol kriyach kriyachunah kriyashimah kriyat lahem later lavi laws learn leave leaving limota line lmaan longer look love manazriah masaychit masech maseche masechet masseche math matmeed memory mentioning merit messianic might minus miraculously mitzraya mom nabiya name nasi natural nevi neviim new noticed number often order park pediatrician peracho perahot peraqot piece point pooling prayers psh quality quick quickly quotes rabbi rambams rapid ready realize reason refers reincarnation rested resting reveal ribial ride ridush saggadah sakhim saw scratch searched secret section sedele shammah share shemaah shemuels shot showing sipuri sipuriziana small sorry spend start starting storytelling suggestions super supposed sure tal tarkon tell theyre throw times tisqoris torah totally trying turned tzeticham tzipur vacation vayomer wasnt weve yacha yahshua yalazim yemehayecha yemei yeshiva yet yibi yitzayim yitzhia yitzhiat yom youd youll youre yumecha zabena zabonah zarimah zariya zariyah zeb zichirat zomani",
+ "words": 2058,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2301181535",
+ "title": "Tazria: Facing Upwards",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Word Adam in Perashat Tazria",
+   "about": "Adam versus ish and nefesh, sarat, Netziv, Zohar, adam hashub"
+  },
+  {
+   "at": 53,
+   "title": "Rabbi Nisan Alpert on Moving to Better Oneself",
+   "about": "Limude Nisan, vehuva el hakohen, remedy, positive direction"
+  },
+  {
+   "at": 123,
+   "title": "Rabbi Yisrael Salanter's Traveler Parable",
+   "about": "Mashal of two travelers, right direction, distance from destination"
+  },
+  {
+   "at": 229,
+   "title": "Growth Mindset and Overcoming Despair",
+   "about": "Direction and mindset, musar of Rabbi Nisan Alpert, upward trajectory"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "shares",
+  "parable",
+  "emphasize",
+  "maintaining",
+  "falling",
+  "oneself",
+  "overcoming"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines why Perashat Tazria uses the word adam rather than ish or nefesh when discussing someone afflicted with sarat. Citing the Netziv, the Zohar, and Rabbi Nisan Alpert, he explains that adam describes someone who moves in a positive direction to remedy their situation. He shares a parable from Rabbi Yisrael Salanter to emphasize maintaining a growth mindset rather than falling into despair.",
+ "subjects": [
+  "Perashat Tazria",
+  "The word Adam versus Ish and Nefesh",
+  "Sarat and the Kohen",
+  "The Netziv in Ha'amek Davar",
+  "The Zohar on Adam Hashub",
+  "Rabbi Nisan Alpert and Limude Nisan",
+  "Rabbi Yisrael Salanter and the traveler parable",
+  "Growth mindset versus despair"
+ ],
+ "questions": [
+  "Why does the Torah use the word adam instead of ish or nefesh for a person with sarat?",
+  "How does the Netziv explain the meaning of the word adam in the Zohar?",
+  "What explanation does Rabbi Nisan Alpert provide for why an afflicted person is considered an adam hashub?",
+  "What lesson does Rabbi Yisrael Salanter teach through the parable of the two travelers?"
+ ],
+ "quality": "good",
+ "terms": "adam person direction thats individual torah whos wrong word referring context hes mindset using already course ish miles point around defines destination even moving nefesh significant starting turn turned went afflicted alternatively city days deciding describes despair different distinguished doesnt fact fixed focused good growth himself hundreds ironically left musar need nisan number opposite proper rabbi react sarat situation sometimes stuck though wrongful youre yourself zohar according accordingly affliction aharon alford alpert analyze another answer assess assume assurance away back based better book brought cant capability certain changed circumstance cites closer commentary complete conspicuous constantly davar deal dealing dignified directed doe done double entrapped ever familiar far fell flesh focusing forward give goes haamek halakhot hashub hasnt hoping human ilhakohim immediately important individuals instead john journey known kohanim learn leaving life limude lost lowly man mashal may mifarshim might moment morning moved myself nature nephesh nissen nitziv normally obviously olivracha onset parashat perhaps perspective positive properly pulled purposed purposeful purposefully question rather rav read realities reality realized realizing rectify refers regards remedy reminder reminds road salanter saw seem seems sentence side significance sinner sins situations skin soul spite succumb surprising talking tazriyat tell telling tells themselves theres theyll theyre told torahs tradition trajectory transgressed travel tremendous tzaraat understand understanding understood unfortunately upward uses vehuva whats whereas wonder wording words yet yisrael zichron",
+ "words": 966,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

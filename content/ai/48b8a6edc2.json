@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:263f0bdb-f7ac-404b-bd17-59269ab157b4",
+ "title": "Zevaḥim 92 - Out, Damned Spot!",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Laundering hatat blood on garments",
+   "about": "Vayikra chapter 6 courtyard laundering vessels"
+  },
+  {
+   "at": 252,
+   "title": "Disqualified and valid sacrifices",
+   "about": "valid blood shehita overnight kabbalah"
+  },
+  {
+   "at": 373,
+   "title": "Exclusion of bird offerings",
+   "about": "melika inner and outer animal sacrifices"
+  },
+  {
+   "at": 1040,
+   "title": "Bird blood brought into the sanctuary",
+   "about": "Rabbi Abin neck of bird convulsing service vessel"
+  },
+  {
+   "at": 1454,
+   "title": "Bird blood spilled on the floor",
+   "about": "gathering blood floor service vessel airspace"
+  },
+  {
+   "at": 1814,
+   "title": "Blood moving from garment to garment",
+   "about": "Levi Rabbi Akiva second garment laundering"
+  }
+ ],
+ "unsupported": [
+  "laws",
+  "exclusion"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the laws from Vayikra chapter 6 regarding the blood of a korban hatat that is sprinkled onto a garment. He discusses which sacrifices require laundering in the courtyard, comparing inner and outer animal offerings with bird offerings. He also considers questions about bird blood brought into the sanctuary, blood spilled on the floor, and blood that splatters from one garment to another.",
+ "subjects": [
+  "Vayikra chapter 6",
+  "Blood of a korban hatat",
+  "Laundering in the courtyard",
+  "Inner and outer animal offerings",
+  "Exclusion of bird offerings",
+  "Valid and invalid blood",
+  "Rabbi Abin",
+  "Blood spilled on the floor",
+  "Levi",
+  "Blood transferred between garments",
+  "Rabbi Akiva"
+ ],
+ "questions": [
+  "When does hatat blood sprinkled onto clothing require laundering in the courtyard?",
+  "Why are bird offerings excluded from the requirement to launder clothing?",
+  "What happens if a bird offering with blood in its neck is brought into the sanctuary?",
+  "Can bird blood that poured onto the floor be gathered up and sprinkled on the mizbeah?",
+  "Does a second garment require laundering if hatat blood splatters onto it from a first garment?"
+ ],
+ "quality": "good",
+ "terms": "blood bird thats vessel garment chatat animal inside valid outside word korban goes good neck torah youre zot eat first second courtyard pasuk still eaten therefore directly law birds onto talking answer disqualified dont even include laundering north already exclude invalid need shechita baraita brought launder offerings question require sanctuary went whether airspace limiting mishnah put use convulsed gather laundered place primary rather received shall similarities sprinkled true wash back bring clothing floor hatat itself kohen make mizbeach purpose rabbi service should sprinkle time became become becomes doesnt external fact falls iin invalidated learn makes matter never pesukim regarding since south teach teaches according akiva animals burnt cannot case chathat comes coming cook derive else excluded including kadosh melika needs next offering option saying source take allowed chataot cloth cooking corner derivation different done exclusive flesh gets kabbalah kibus kodesh left long longer main means metal midama might neechalot opinion part pasul point proof read receive sense slaughtered spills taof theres though vessels words yochelena achat although applies apply avin bmakom braita bringing cant clearly common contrast day decide denominators didnt discussion earthenware either entire excluding fine focus follow ground holy important included inclusive inner kemota knowingly later learned lenient limit look mahu makom methodology moed nevertheless ola ones outer penimiyot pick pinimiot pisukim rabi relevant requires sides slaughter somehow sources sprinkles stuff sure taon teachel temple theyre three try unlike washed wrong yizeh הפנימיות חתאות 11th abin able absorbed act activities adam adaraba add adonai afilu afterwards air aleha allah altogether amad amen anei anyone apinimiot around asher ask assumes ava azeh baamine baayah baruch bchassad beged begin behemah besh bishnah body bounces break breita breitah broken buy came cases categories category certainly challenge chalot change chapter characteristics chata chatataof chatatot chelena chutz clothes come compare completely consume contaminates context convulses convulsing couple crazy dam damab deciding definition dependent depends derived deriving difference discuss easily easy echad edge entirely equivalent example examples explain explanations finger fire following fundamental gemara generality goat hakohen halacha halakha hamchate hanach hand hanechalot haofna happen haprimiot hata hatats havalei himself hit hits hold horn however idea ill intention interpret interpreted intervening isnt kadeshim kaush khatart kibbus kill kish knowing known koanim kodeshim kodshe kodshim kohanim korbanat korbanot kosher language least lebeged lechol ledebuye leolam levi limits line list majority meaning meh mesula mibeged midi mima minute mizbach mizbech momentary moved moves moving nafshach nain nasi nefishin nerves nita nitas none normal northern notat notice number obvious offers ohel ohol omar opinions ota otherwise overnight panaitha panimiot particular pass perfectly perhaps perik permitted person pes phrase pinimiyot placement pnimiyot pours primarily primiot properly prove puts qualified quotes rabah rasha rava reaches reading reason rebbe regular rinsed sabbath sacrifices sada sanctified saw scenarios scoured sees shechetan sheken shekita shema shift similar skip someone speech splatters sprayed squirts start starts step supposed tachatat tahor taken takes taking talks tameh tamod taun techa tells teneh third tifa tishachet together took touches translate types understand used uses using vashar vav vayikra vayikrat vchuda veakhila veamen vechad verb vesuk vetzva vkeren wait washing water whatever whereas whole whose wonder wording wouldnt yakol yazeh yehe yeshua yet yikdash yudan yudana zvii בסבו האולה החתת הכו והתניה ולקח ונתן חתת יזה מזבח מידם נתן קנות",
+ "words": 4851,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
