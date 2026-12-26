@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:9y4tq9fvw",
+ "title": "Tefillah: The Role of Anavah and Nefilat Apayim",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Anavah and Nefilah in Tefillah",
+   "about": "nefilah, anavah, introduction to tefillah"
+  },
+  {
+   "at": 45,
+   "title": "Mishle on Ga'avah and Closeness to Hashem",
+   "about": "Mishle, ga'avah, debakut, anavah"
+  },
+  {
+   "at": 150,
+   "title": "The Parable of the Poor Man",
+   "about": "parable, poor man, mercy, anavah as prayer"
+  },
+  {
+   "at": 296,
+   "title": "Understanding Hitbatlut and Looking to Hashem",
+   "about": "hitbatlut, yeshua, Tehillim, eyes to Hashem"
+  }
+ ],
+ "unsupported": [
+  "drawing",
+  "shaare",
+  "shimshon",
+  "parable"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses anavah and lowering in front of Hashem as an introduction to tefillah and as a form of prayer, drawing from teachings in Sefer Sha'are Tefillah by Rabbi Shimshon Pinkas. He explains the pasuk in Mishle regarding how ga'avah separates a person from Hashem, and presents a parable of a poor man standing before someone who can help. Rabbi Mizrachi also explores how showing total hitbatlut and knowing that yeshua comes only from Hashem brings mercy.",
+ "subjects": [
+  "Sefer Sha'are Tefillah",
+  "Rabbi Shimshon Pinkas",
+  "Anavah in tefillah",
+  "Ga'avah and tefillah",
+  "Mishle on kol gebah leb",
+  "Parable of the poor man",
+  "Hitbatlut in prayer",
+  "Tehillim on the eyes of a maidservant"
+ ],
+ "questions": [
+  "How does ga'avah separate a person from Hashem during tefillah?",
+  "Why is anavah considered a form of prayer on its own?",
+  "What lesson does the parable of the poor man teach about coming before Hashem?",
+  "What does it mean to show true anavah when asking Hashem for yeshua?"
+ ],
+ "quality": "good",
+ "terms": "hashem person help tefillah front anava comes come needs someone thats understand doesnt hes man need shows whos humility itself prayer yeshua dont eyes himself important lowers mercy ourselves people sees show speak therefore total world ask aval creator dressed explain feels gaava gaavah give giving haughtiness hurting immediately kol lives myself niful obviously open opposite part pray rabbis rely seeing skin tell understands weve wounds abilities ability amshimshin anav ani another answer anybody anyone aside asking avaq azat big bring cant center central certain chances child class clearly close closeness clothes clothing coming compared completely connection contingent continues control course cry day devakut discussing disgraced disgusting donated else endless entire exact exactly existence fact factor factors falls far father feeling figure first form foundation fully gamma geavah gebirta giba gibal good great greatness guys half hand hashems heartedly hesham hitvatlut however humble hurtings imagine introduction inyan itll kianeh leb lev live living looking lower lowering maakeb maidservant master means mentioning mind minute mirchokah mishle mora morning mouth never next nifilah nimsah nofeu options oshob pesuk picture pinkas poor praises praying prays precedes prerequisite prices proof properly pudding rabbi raise raised rich ripped ruhim sakh sama sefer send sense separates shaarimba shabbat shalom shiekonenu shivha showing small sometimes speaking stands state stick studying super take talk talking targum tattered tefillahs tehillim tells thank theyll tifila time times torebat totally translates tremendously vashchama visible welcome whats willing without wonderful wont word yad youll",
+ "words": 1107,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:23kim7h8p",
+ "title": "Tefillah: Clarifying Life's Priorities Through Prayer",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tefillat HaDerech and Advice from Hashem",
+   "about": "Gemara on Tefillat HaDerech, taking the King, taking advice"
+  },
+  {
+   "at": 60,
+   "title": "A Student in the Mir Yeshiva",
+   "about": "Rav Yeruchim Lebovitz, trip to Warsaw, reasons to travel"
+  },
+  {
+   "at": 167,
+   "title": "Using Tefillah to Find Clarity",
+   "about": "embarrassment in prayer, sports teams, shopping for clothing"
+  },
+  {
+   "at": 320,
+   "title": "Praying for Important Matters",
+   "about": "health, happiness, parnasah, recalibrating priorities"
+  }
+ ],
+ "unsupported": [
+  "acts",
+  "illustrate",
+  "gives",
+  "activities",
+  "shows",
+  "occupy",
+  "central",
+  "place",
+  "compared",
+  "vital"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains how tefillah acts as a time to take advice from Hashem, beginning with the Gemara regarding Tefillat HaDerech. He tells a story about a student of Rav Yeruchim Lebovitz at the Mir Yeshiva to illustrate how prayer gives clarity to a person's focus. He teaches that feeling embarrassed to pray for certain activities shows that they should not occupy a central place in life compared to vital matters like health, happiness, and parnasah.",
+ "subjects": [
+  "Tefillah",
+  "Tefillat HaDerech",
+  "Mir Yeshiva",
+  "Rav Yeruchim Lebovitz",
+  "Taking advice from Hashem",
+  "Parnasah",
+  "Focus in life",
+  "Musar"
+ ],
+ "questions": [
+  "How does Tefillat HaDerech connect to taking advice from Hashem?",
+  "What lesson did the Mir Yeshiva student learn while walking up to Rav Yeruchim Lebovitz's office?",
+  "How does prayer help clarify what should be important in a person's life?",
+  "What does it mean if someone feels embarrassed to ask Hashem for a specific thing?"
+ ],
+ "quality": "good",
+ "terms": "hashem pray tefillah time important need rabbi should leave youre advice life shouldnt doesnt dont gemara good reason sometimes start understand went yeshiva back basketball enough involved moment new person praying put suit take talking team tell travel always belongs care clarity clothing comfortable course decided embarrassed every exact feel getting great harmless hospital learn lives make means message nice prays rabbis realize sets shemah steps story straight thats thought thread till warsaw waste willing win wonderful yourself able advise allow almost around ask away bad bags began belong bkonecha bother bothering bshem busy buy buying cant cares certain church class closely concept day develop didnt different direction discuss donated downstairs exactly excited fabric figure finals find floor focus follow following give gmon goodbye haderech hamelech happiness hashems head health help himself holy however ibe idea ill including intensely item king lashon lebovitz left lohra looking loses luhu mashkiach matter may melech mir mityaetz morning mroshem msekmen musad myself name needed neshma never obviously office ourselves packed par parnasah people perfect point pointing powerful prayer prinkah pyramid rav reasons recalibrate refers refuge road second seemingly sefer sense shaalim shabbat shalom shem simple sins sit speak speaking spending sports stairs starting state stop stopped stores student stuff takes talk tefillat telling tells tephila therefore theres times top true turned use visit vtzeh wasting week welcome wins without words wrong yeruchim",
+ "words": 1145,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

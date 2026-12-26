@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6Tu2PXHbfRSihDbrNCgy8y",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:6 “Teaching Resiliency”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Pirke Abot 2:6 on Learning and Teaching",
+   "about": "the boor, the shy person, and the impatient teacher"
+  },
+  {
+   "at": 185,
+   "title": "Resiliency and the Knicks Game",
+   "about": "attending a basketball game with Charles and seeing resiliency"
+  },
+  {
+   "at": 403,
+   "title": "Patience in the Classroom",
+   "about": "giving the benefit of the doubt and patience with kids"
+  },
+  {
+   "at": 681,
+   "title": "Stepping Up to Be a Leader",
+   "about": "organizing a minyan on vacation in Florida and Las Vegas"
+  },
+  {
+   "at": 779,
+   "title": "Helping Joe Bader with Sedaka Appeals",
+   "about": "stepping up to help Joe Bader collect Sedaka in Westfield"
+  },
+  {
+   "at": 941,
+   "title": "Resiliency and Teaching by Example",
+   "about": "improving one's game and teaching young kids by example"
+  }
+ ],
+ "unsupported": [
+  "mentioned",
+  "boor",
+  "concept",
+  "shares",
+  "sedaka",
+  "illustrate"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses Pirke Abot 2:6, explaining the people mentioned in the Mishna such as the boor, the shy person, and the impatient teacher. He connects the call to be a leader where there is no leader to the concept of resiliency. He shares personal stories from basketball games, organizing a minyan on vacation, and Sedaka appeals to illustrate stepping up to help.",
+ "subjects": [
+  "Pirke Abot 2:6",
+  "Resiliency",
+  "Asking questions to learn",
+  "Patience in teaching children",
+  "Stepping up to be a leader",
+  "Organizing a minyan on vacation",
+  "Joe Bader and Sedaka appeals",
+  "Madison Square Garden basketball game"
+ ],
+ "questions": [
+  "Why can a shy person not learn according to Pirke Abot?",
+  "What does the Mishna say about an impatient teacher?",
+  "What does it mean to strive to be a leader where there is no leader?",
+  "How does the speaker connect resiliency to sports and daily life?"
+ ],
+ "quality": "good",
+ "terms": "person hes game thats cant learn dont ask give willing questions school guy step theres cannot people resiliency thank different help minutes mishnah theyre become best didnt end games improve last make point raise time went young youre back example fearful first ish kids lead leader learning man need put quarter saw son teach teachers use victor wants benefit dad day doesnt doubt finish forget good joe money never night pious sin sports teaching third try video wise always business charles come community connected couples disability eight everybody guys hasid helped high higher ill jeff left less needs next organized patience plugged second shot should stepped stickie sure take taking talking tell tickets wanted whether work able accountable age ago around attention bader ball basketball bothers bought brown busy call calm center champions championship children classroom coach continue course crazy days deep definitely difference dig done embarrassed english enjoy enough everyone exciting famous fan fans force fourth gets gotta grow hallel happened hard hashem held helping hitch incredible inside involved jack john learned leave lemonade life listen look lost loves mike mind miss morning nick nobody pistana place play playoff practice praying quick raising resilient rest sammy scale sell shy six slowly someone stand start tape ten thought three times today tolerable tools top unlearned unless used utilize voice whatever whats whos wisdom woke won years 20s ability acceptable adopt adult afc afternoon against ahmadis almost alvarado amazingly angry another anthony antonio anybodys anyone appeal apply approve aruba asked asking audit away bad baishan ban bars baseball beautiful becoming beginning believable better boar bobby bonded books boys break bringing bury bzat called calling calming came candy car carbots carey carl chance charlies checked classes close column commend common competent cut dannys david deal deja deno denominator denver deposit direct dollars drive dropped drove dsm easily easy education effort elementary elliot elway encourage ended ending enish entered especially even examples expect experience family fast father fifth finally flo florida following food fooled football four front fuck function garden general getting goes granddaughter grandkids great gym hallways happen happy harder headache hebrew hell himself hit hockey holidays honestful honor hosh hours humble impatient important interviewed issue itsta ive jacob jew josh kansas kept key knick knicks laid las later leaders level lineups listening lives long love low made madison makes making master max may meaning means middle midway minute minyan missing myself name new nixon nominee number open orlando overall patient pay peace penetrate penetrating perfect pharmaceutical phone phrasing pick plane points possibly pray pre preoccupied prices probably proud pure putting quarterback quarters rather read ready reason record relationship remember repeat respect restaurants ridiculous ringing rishnah rostoz saka san saturday saying scenario scheme scholar scripturally season seats seconds sent sets shoes shooter shooting shop shouldnt showed shul simply sit situation situations skill small smallest smart somebodys sometimes somewhere sons span special spot square stands starts starves state statement stay still stood stop straight strive sudden synagogue table talk teacher telling tested texted thanks theyll thinking thursday ticket timeshare together told tomorrow took torah tough towns tried truth trying turns uja uncomfortable understand unfortunately upright vacation vegas videos vistana vittash wait walk wantable washes watch wednesday week westfield word works wouldnt yallah yeesh yotish youve zat",
+ "words": 2927,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

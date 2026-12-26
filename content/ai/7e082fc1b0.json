@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:962j4qzam",
+ "title": "Tefillah: The Structure of Shacharit and Aleinu Leshabeach",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 30,
+   "title": "Bekot HaShahar and Korbanot",
+   "about": "praising Hashem for needs, neshama, and Korbanot as food of the world"
+  },
+  {
+   "at": 139,
+   "title": "Mizmorim and Shema",
+   "about": "ladder of praise, Shirat HaYam, Malachim, and accepting Hashem's oneness"
+  },
+  {
+   "at": 241,
+   "title": "The Amidah and Ketoret",
+   "about": "top of the building, taking three steps back, and Ketoret"
+  },
+  {
+   "at": 293,
+   "title": "The Wall of Aleinu LeShabah",
+   "about": "protecting tefillot, Yehoshua bin Nun, Rabbi Yohanan ben Zakkai, and Geonim"
+  }
+ ],
+ "unsupported": [
+  "order",
+  "coming",
+  "moving",
+  "blessings",
+  "leshabah",
+  "instituted",
+  "outside",
+  "cannot",
+  "urges",
+  "rush"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the order of Shacharit as climbing and coming down a building, moving through the morning blessings, Korbanot, Mizmorim, Shema, the Amidah, and Ketoret. He discusses how Aleinu LeShabah was instituted by Yehoshua bin Nun and Rabbi Yohanan ben Zakkai to praise Hashem and build a wall around tefillot so outside forces cannot take them. He urges people not to rush through Aleinu LeShabah but to say it with fear and kavana.",
+ "subjects": [
+  "Structure of Shacharit",
+  "Korbanot as food of the world",
+  "Mizmorim as steps of a ladder",
+  "Shema and Yihud Hashem",
+  "Amidah connection to Hashem",
+  "Ketoret after the Amidah",
+  "Aleinu LeShabah",
+  "Yehoshua bin Nun",
+  "Rabbi Yohanan ben Zakkai",
+  "Teshuvah of the Geonim",
+  "Malachim listening to tefillah"
+ ],
+ "questions": [
+  "Why are Korbanot compared to food that connects the body and the soul?",
+  "How does the progression of morning tefillot resemble a ladder?",
+  "Who instituted the prayer of Aleinu LeShabah?",
+  "How does Aleinu LeShabah protect a person's tefillot?",
+  "What do the Malachim say when Aleinu LeShabah is said?"
+ ],
+ "quality": "good",
+ "terms": "hashem praise world person tefillah building talk korbanot tefillot level bodies malachim back come created end food higher korban neshama next step supposed thats work alenu amidah beautiful body bring certain class connected day didnt entire eshleh even eyes geonim haam hashems heavens hes kavanah kiddushah ladder last levels live lshabach make move nation neshamah ourselves physical praises praising prayer protect read sheba shema similar slowly speak start steps stop take theyre top try whole abi able accept alashabayach aleinu alen alenul alim allelu amen answer aritz around assets avinu become begin beginning bekot bekudshu ben beneficial benefit besides bin bonei bow build builds call came chadash climbing closer clothing concept continue course danger descent different doesnt donated earth eat eating elishabek elokkav encompassing engine eretz every existence extra fear feet first floor forces four gamur generation give given gives god goes good goy great greatness halalim hashabeach hashachar haste hayam heads highest holy however inhabitants injecting itself kedushah kemoto ketoret khusta kiryat kolbanot latid lavo life lifeblood listen liyotsrenu look lord lshabayach lulun malach mashiach metakem metaken middle mizmorim moment morning mountain nafshi needs nothing nun oneness overlooked people pinkus president prevent pronounce protects rabbi rabbis reach refers reflection reverence rikota rishonim rushalayim sechel separate separation shabbat shachar shachrit shambha sheen sheshem shikakhalo shil shilu shippman shirat shoes should shouting shrungshun skips slave soul stand starting steal strength sukkid sustains takmanora talks teacher tefilah tefilot tell teshuvah theres three times todays together torah tremendous understand unfortunately veshabayah wakami wall welcome wisdom wonderful written yehoshua yichud yisrael yohanan zakkai zimrah",
+ "words": 1076,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

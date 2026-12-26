@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6iw2FkQNNeOjwbN5AAcx0N",
+ "title": "Rabbi Ike Hanon – Pesahim 39b-40a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Moisture and Grain",
+   "about": "grain moisture and Hametz"
+  },
+  {
+   "at": 46,
+   "title": "Thickening a Pot with Flour",
+   "about": "Mar Zutra and roasted flour"
+  },
+  {
+   "at": 139,
+   "title": "Scalding Wheat Kernels",
+   "about": "Rabbi Yosef on scalding kernels"
+  },
+  {
+   "at": 335,
+   "title": "Singeing Wheat Stalks",
+   "about": "Abaye and Rava on fruit juice"
+  },
+  {
+   "at": 530,
+   "title": "Soaking Barley",
+   "about": "burst kernels and vinegar"
+  },
+  {
+   "at": 678,
+   "title": "Bursting Criteria and Wine Vapor",
+   "about": "Rav Hisda and Shmuel"
+  },
+  {
+   "at": 787,
+   "title": "The Practice of a Ba'al Nefesh",
+   "about": "soaking wheat and barley"
+  }
+ ],
+ "unsupported": [
+  "debates",
+  "regulations",
+  "physical",
+  "sign"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara regarding moisture and grain that can lead to Hametz. He examines debates between Abaye and Rava about singeing wheat stalks and whether natural moisture in grain is considered fruit juice. He also reviews regulations about soaking barley or wheat and the physical sign of kernels bursting.",
+ "subjects": [
+  "Mar Zutra on roasted flour",
+  "Scalding wheat kernels",
+  "Rabbi Yosef on boiling water",
+  "Singeing stalks of wheat",
+  "Abaye and Rava on fruit juice",
+  "Soaking barley",
+  "Kernels bursting",
+  "Rabbi Yose and soaking in vinegar",
+  "Rav Hisda on wine vapors",
+  "Shmuel ruling in Duda",
+  "Ba'al nefesh avoiding soaking wheat"
+ ],
+ "questions": [
+  "Why should a person avoid thickening a cooked dish with roasted flour?",
+  "What is the dispute between Abaye and Rava regarding singeing two stalks of wheat?",
+  "Does natural moisture from grain count as fruit juice?",
+  "What sign indicates that soaked barley has become Hametz?",
+  "What was Shmuel's practical ruling in Duda regarding kernels that burst?"
+ ],
+ "quality": "good",
+ "terms": "wheat thats burst even dont soak water barley moisture already allowed kernel hametz hes saying flour shmuel time vinegar abaya becoming long point somebody theres upright another become cant considered expands grain hamet line person rava roast should shouldnt whats worse youre amar baked careful come doesnt drip fruit inside kernels means roasted stalk still talking theyre wont absorbed added adding anymore baal barrel boiling called cause cooking different discussion forbidden fresh idea juice last lead literally make making mentioned might nothing opposed pesach problem rabbi soaking sounds squalding stalks sure take thank together top wine word abad add anyway avishnah back bake baking beraitah big bottom bowl brink bursting business certain chada cracks criteria didnt dish downwards either end ended finished gebrach goes grains green ground happened hasnt hell house look makes meaning meperot natural nefesh past people permitted previously put putting race rav ravah reason religious retracting return scold scrupulous sides singe small smaller smooth somehow stuck super thicken thought tilted use worry yet yoseh 40a abayas abaye ability abiyah able absorb achikamar adimayah afui agav agree amad amen amongst argues article assume assuming avad avoid away ball bar barava behomet bepesach beyond bikri bird biyose blanching bolt braithaaabav bread bring btzirei bursted bursts buy cares case causes cereal chametz chamezzifying chashu chastas cholteev chometh chumrah cleaning clear clearly collective colonels combinations comes concerned conscientious consistency contact contained containing contains contract cook cooked daamad daavishnah dechavirta deha describing difference dikula discussing disharideh dream drips duda dush einis elamara else everybody exacting exactly expansion exposure external externally extreme fact faster fermentation five flower fly forgot form four fourth full fully game gets gibraltar golden great grind groove gunaid hai haimut halita hametzafayim hametzing happen hasda hatzva head higher hold holes honey hot humrah impossible initially interesting item juices key kim kol late leave left lehu leniency level limche looking loyal machloket machmeteh madlayu mark matzot meant mem mentioning minute moist mord morukva moses motetin must name narrow nephesh obviously oil omer ones open opinion order osses others pan parch parenthetically part perhaps picture place pleasure possible pot practiced process progress puff puffed purposes qadra quicker quickly rambam ravai reach real rebiyoseh regular reject research rest reversal reverse rice ridiculous rishonim risk roasting ruled rung sachifa salik saliva sarcastically scald second seeing seorien settle shadeh shift shorin side simple singed size smacks sometimes somewhat soon sorry soul sounded staying story stream stringency taking tanya taught terms therefore thicker though times tot translate true truth try trying types underneath upside vapor vapors vatika vekimcha verb vla wait waited wasnt watch week welcome went wet weve whatever whether whole wide without worried wouldnt yatva yosef youve zutra",
+ "words": 2303,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

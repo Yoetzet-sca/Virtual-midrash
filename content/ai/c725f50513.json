@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:hbvgvi5ab",
+ "title": "Tefillah: The Power and Importance of Every Word",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Nefesh HaHayim on the Sidur and Nebu'ah",
+   "about": "Anshe Keneset HaGedolah, Nefesh HaHayim, nebu'ah, words of the sidur"
+  },
+  {
+   "at": 108,
+   "title": "Adam HaRishon and Human Potential",
+   "about": "Adam HaRishon, mi-sof ha'olam ve'ad sofo, Hashem making him small, mashal of strength"
+  },
+  {
+   "at": 204,
+   "title": "Connecting to Hashem in Tefillah",
+   "about": "Lo yegurekha ra, sin falling away, steps from Birkot HaShahar to Amida"
+  },
+  {
+   "at": 299,
+   "title": "Respecting All Parts of Tefillah",
+   "about": "Hazal on tefillah, mezalzel, korban with a mum, Ketoret and Alenu"
+  }
+ ],
+ "unsupported": [
+  "anshe",
+  "keneset",
+  "allowing",
+  "giving",
+  "left",
+  "human",
+  "potential"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses teachings from the Nefesh HaHayim and Rabbi Pincus about how the Anshe Keneset HaGedolah wrote the sidur with nebu'ah. He explains how tefillah connects a person to Hashem like Adam HaRishon before his sin, allowing one to affect the entire world. He speaks about giving kavod to every section of tefillah so it is not left incomplete like a korban with a mum.",
+ "subjects": [
+  "Nefesh HaHayim",
+  "Rabbi Pincus",
+  "Anshe Keneset HaGedolah",
+  "Adam HaRishon",
+  "Mi-sof ha'olam ve'ad sofo",
+  "Birkot HaShahar to the Amida",
+  "Tehillim and David HaMelech",
+  "Mezalzel in tefillah",
+  "Korban with a mum",
+  "Ketoret and Alenu"
+ ],
+ "questions": [
+  "How did the Anshe Keneset HaGedolah compose the sidur?",
+  "In what way did Hashem make Adam HaRishon small after his sin?",
+  "How does tefillah allow a person to affect the entire world?",
+  "Why should a person not say parts like Pesuke DeZimra fast while slowing down for the Amida?",
+  "How is a tefillah missing parts compared to a korban with a mum?"
+ ],
+ "quality": "good",
+ "terms": "tefillah person world give hashem respect important wrote able affect called gemara people proper speak adam became course end explains made missing olam rabbi area complete every goes great however misofa nebuah rabbis should sin small tells whats ability adishon back chaim come cut day deserves entire even far feel follow formula hand ill importance included korban lift limited lost mezalzel muscles never next order part parts pasuk power prays put realize section set shem sidur sofa sometimes specific stands still take thats therefore tremendous try understand vead weights words work across actual alav alinu almost amida amidah another anshekenes anyone arishon arm aspect ate away baruch based becomes bed behooves birkot birkota blasheema break bring car certain chazal chet chosen clearly connects contained created creation david deeper doesnt donor dont door effect eishon etzadah evil exactly explained falls faster fill gave gedolah general giant good guy hachaim hakadosh hamelech happened hashachar hazal heaven height hes highest himself hiniach hundreds imagine immediate includes inhabits input interesting inyan israel kavod ketorat kiryat lajan lam leg less limitation live magic mashal means mentehelim miato miatoh midst miniature mitsunsam moon morning name named nefesh nepesh others pesukedizim pieces pincus pink pinkus placed places point pounds powerful pray presence properly question rab running sefer shaarimba shachar shema sheneimar show showing shul sinned slow smaller sofo sofor spanned spark specifically stages state step strong studying sukeh super talking tefillot tell theres theyre thinks time times todays took used vaad vad veatsofo weak welcome whos wonderful word writes written yado yegurecha zephir zimrah",
+ "words": 1136,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

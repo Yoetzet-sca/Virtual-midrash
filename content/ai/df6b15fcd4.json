@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2jd4UhcIZROH9p2LpduapB",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:10-2:11 \"Unique Facets of Torah Mastery\"",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Five Students of Rabbi Yohanan ben Zakkai",
+   "about": "Mishna 10, praises of the five exceptional students"
+  },
+  {
+   "at": 145,
+   "title": "Rabbi Eliezer ben Hukanas and Remembering Torah",
+   "about": "cemented cistern, loving Torah, memory and value"
+  },
+  {
+   "at": 302,
+   "title": "Rabbi Yoshua ben Hananiah and Motherly Influence",
+   "about": "sterling character, midot, mother bringing him to study hall"
+  },
+  {
+   "at": 519,
+   "title": "The Quality of a Hasid and Chesed",
+   "about": "lifnim mishurat hadin, beyond the letter of the law"
+  },
+  {
+   "at": 615,
+   "title": "Rabbi Shimon ben Netanel and Awe of Hashem",
+   "about": "fear of sin, the Rambam, restraint, concentration in Amida"
+  },
+  {
+   "at": 820,
+   "title": "Rabbi Elazar ben Arakh as an Overflowing Spring",
+   "about": "moving speech, drawing crowds, powerful delivery"
+  },
+  {
+   "at": 896,
+   "title": "Styles of Torah Mastery and Connection",
+   "about": "different strengths, starting youth early, Rabbi Saul Kassin"
+  }
+ ],
+ "unsupported": [
+  "possessed",
+  "shares",
+  "reflections",
+  "shape",
+  "aids",
+  "elevates",
+  "prayer",
+  "influence",
+  "quality",
+  "connection"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses Mishna 10 and 11 in the second perek of Pirke Abot, focusing on the five exceptional students of Rabbi Yohanan ben Zakkai. He explains how each student possessed a unique way of mastering Torah, from flawless memory and sterling character traits to going beyond the letter of the law and fearing sin. He also shares personal reflections on how mothers shape character, how love for Torah aids memory, and how being in awe of Hashem elevates prayer.",
+ "subjects": [
+  "Pirke Abot 2:10-2:11",
+  "Rabbi Yohanan ben Zakkai",
+  "Rabbi Eliezer ben Hukanas",
+  "Rabbi Yoshua ben Hananiah",
+  "Rabbi Shimon ben Netanel",
+  "Rabbi Elazar ben Arakh",
+  "Lifnim Mishurat HaDin",
+  "Midot and Character Traits",
+  "Fear of Sin and Awe of Hashem",
+  "the Rambam",
+  "Chesed and Kindness"
+ ],
+ "questions": [
+  "Why was Rabbi Eliezer ben Hukanas able to retain everything he learned without losing a drop?",
+  "How did the mother of Rabbi Yoshua ben Hananiah help him become a Talmid Hakham?",
+  "What does it mean to be a Hasid and go beyond the letter of the law?",
+  "How does the Rambam explain the fear of sin shown by Rabbi Shimon ben Netanel?",
+  "Why was Rabbi Elazar ben Arakh compared to an overflowing spring?"
+ ],
+ "quality": "good",
+ "terms": "people rabbi thats person ben torah theres different fear beyond great love chesed dont mother certain didnt hes letter character forget hashem hasid students time important kindness kinds loved theyre used able bring example five flowing good help knows law learned level lord never shul sin stronger told took word around awe concentration drop every goes heard helping house large learn next praiseworthy remember speak started types understood ways zakkai afraid amazing arach became called comes coming crowds doesnt draw drives encyclopedia everybody front gave god hear incredible inspiring ive knew personality praying punishment read restraint retained runs second shimon should single son spring sure take talk three unbelievable value video words work yochanan young afternoon age always amidah another anymore ask attracted back born bought brought capacity chassid children classes close come community course court credit done easy eat elazar elias eliezer enjoy enumerates especially ever exceptional first following foods forgot getting giants give grew hanan hananiah hazan highest hundreds king lose loses loves mastered mastery middle mishnah money mothers myself need night number numbers observing old ones ourselves peace personalities praises probably prophet rabi rest saw schools shabbat start staying sterling study styles takes teach thank today tremendous try valued wanted wasnt went westdale yankees years yeshua youre zakai abishamon absorb according affects ahanias ahava ahavad aint akohin allenhurst already amida amount amounts anachim aniyah anybody anytime aquan arah art asher avenue avrabi azab bahaar baseball begging beginning behavior behind benetan benetar bent bezat bill biosiaq blas bless blue boc bore borsur bother boy breakfast build built call cards cedar cemented championships charles cistern class cleaning closed coffee cohen comparing concentrated connected continue contrasting cool couldnt covid crazy crib dad daughter david definitely dent distance dollar dombom doors draws drive early eating echeh elazah eliyaz elizabeth ellie elliot elliott ended energy enjoyed everyone examples explains exposed facebook facet fair fall famous fancy far faster father feared feel fessy fest figure finally flawless foam follow fool foundation funding gabbe gambling gets giyosho glenn gone grandson greatest grow growing grows guy habeach hacheam halakha hall halls hamah hamd hamid hamilkabir hand handedly happiness hard hashiva headache helps highly hillel himself hokonos hold home homes hope hospitals hotel hours however hukonos hukum hukunos humility hundred ill incredibly inspire interesting involved iraq israel john joshua kadin kassam keep kemayan kemayyan key kicked kid kitchen kitchens knicks knowledge labir lachanan laid las laventon lead leaders lef lesson letters libya license lies life light line long looking lost lottery loving lunch machines made maintaining make making man mansour maristrout mary master may meabed memory mess michal midot midrash might million mine mishudu miss mitrashahs mitzvot mohokonos mom morning name nazarowski needs negative neo netanayahu netanel netanyahu new nin ocean older open opening opinion others outside paddock paid pat peoples pesach pet pick pious pittsburgh places plate play point poker porn positive post potential praise pray precious pregnant proper psychopedia pursuit rabbin rabiot ran realized reason refrain represented required responsible restaurants revi richie rosh run sakai salt sammy saturday sbh school scroll secret sends senior sense served set seven shall sharmayim shemon show siakouhan similar six someones speaking spend spent spoke squirrel staff state step still stopped strength strong style success successful sula summer supposed taking talents talking tamifah taught tells ten tested teva theyll though times torn track traits tunes type understand unique valuable vegas visiting voc wait waiting week wesley whats whos whose win winning wins woman worrying worth wow yidav yohanan yolato york yoshua yosua younger zahbi",
+ "words": 3037,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

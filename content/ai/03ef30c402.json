@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0R0HFUrZiD7u24zGKFxJkd",
+ "title": "Rabbi Ike Hanon – Pesahim 39a-39b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Criteria for Maror Species",
+   "about": "sap pale green appearance species"
+  },
+  {
+   "at": 184,
+   "title": "Priority of Hazeret Over More Bitter Types",
+   "about": "Ravina Hazeret lettuce bitterness"
+  },
+  {
+   "at": 330,
+   "title": "Symbolism of Lettuce and Egypt",
+   "about": "soft then hard Egyptian enslavement"
+  },
+  {
+   "at": 587,
+   "title": "Maror Must Be Grown from the Ground",
+   "about": "Torah comparisons fish gall trees"
+  },
+  {
+   "at": 820,
+   "title": "Requirement of Edible Food",
+   "about": "Hasaful poisonous plants ma'aser money"
+  },
+  {
+   "at": 1058,
+   "title": "Maror in One Bed and Kilayim",
+   "about": "planting species together plant bed Kilayim"
+  },
+  {
+   "at": 1293,
+   "title": "Planting Five Seeds in a Bed",
+   "about": "die pattern spacing six tefahim"
+  }
+ ],
+ "unsupported": [
+  "enslavement",
+  "comparisons",
+  "establish",
+  "must",
+  "relation",
+  "laws",
+  "priority",
+  "egypt"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the criteria for vegetables used for Maror on Pesah, focusing on lettuce (Hazeret) and its symbolic connection to the Egyptian enslavement. He explores the Gemara's comparisons between Maror and Matzah to establish that Maror must be an edible, seeded plant grown from the ground. He also discusses the planting of different Maror species in one plant bed in relation to the laws of Kilayim.",
+ "subjects": [
+  "Criteria for Maror",
+  "Hazeret and bitter vegetables",
+  "Symbolism of Hazeret and the Egyptians",
+  "Comparison of Maror to Matzah",
+  "Exclusion of poisonous plants",
+  "Kilayim in a plant bed",
+  "Five seeds in a six-tefah bed"
+ ],
+ "questions": [
+  "What physical signs qualify a vegetable for Maror?",
+  "Why is lettuce used even though it is not very bitter?",
+  "How does the Gemara demonstrate that Maror cannot come from a tree or fish?",
+  "Why are poisonous plants excluded from Maror?",
+  "How can different species of Maror be planted in one plant bed?"
+ ],
+ "quality": "good",
+ "terms": "bitter thats lettuce plant different maror matzah mishnah dont species theyre use means mentioned planted theres tree vegetables look torah vegetable cant end green rabbi saying youre doesnt endives hazeret looking trying type types answers bed criteria emma five make meaning middle need poisonous put take allowed find fish food gemara grown hasa kilayim listed mirorim mitzvah ones sap six subspecies thank another appearance best bitterness comes dumya edible egyptians enough good ground hashem korech leek lord matah pale pesach plural question seeds seems soft space taught together able acceptable already amar animals back based cabbage chachamim chidush cousin die dye even everybodys exactly four funny gall gets hard juice knew list marirata marot maser meant money mustard name obviously options purchase rabbis search second should specific stalk still sure time tradition used wasnt water whatever whole work afmaror allah always amara anyway attempt barley bile brought call chasa chazonish chusbad close considered corroborate dark definitely developed didnt ended explained explains explicitly family far finally first fool found fulfills gave gmanah grows guy halakhically hes hirdof horseradish jews karka khadal kids kill knives kodech korban kulan kuzbar laugh least leave light line longer looks machsifin made makes marah mercy midrash might min minhag minute miracle moshe narrow nizrain page paid pairs person rav ravah reason reject related remez remote sauce shabbat shavuot shisha shmuel side similar somewhat sorry square started super supposed talking tamcha teach technically telling tfachim theyll thought three throw today took ulshin uses went wont word worked yaakov yesh yesterday yohanan zugot 10th abaye abayeth absent according achiri acknowledged actual added adds affect ago ahireem akmar alba alongside amarleh answer answering anybody appropriately area aremes arkabalin aruga arun ashkenaz ashkikhay asked asking assume atamitsuri audium aware baarugaahat backwards barav bark became bechazelet bechazeret become becomes began beginning behadadeh betocha beulshin big bigger bkesev brava bred brief broad brothers buy bzechele called category centered challenge challenged changed chardal chas chassa chazanish chazerah chazeret chazon check checking chitan city clean clearly come coming compared compromise confused connection coriander corner correct couldnt couple course cup daamarav dag dala dehava describing difference discussion double doubting eat either eliezer else endoids enslaving every everybody evidence eye eyes fakim famously felt follows future galin gemini gidule gidulek gilel gives gmanach gmarah gourd grafted grains great greenest haamara hadribi haimaror halakha hamisha hanin happen harbe harder hasrahmana haver hazaratinan hazifu head heard hebrew hed hidu hil hint hirdov hold homerah hot humans huna ian ill imam impossible industry infamously initially inside intermix intertwine ish itll itself ivy jewish kabbalin kabbalistic kabbalistically karti kashe kataleh kayotzeb key khabalin khaki kilaim kilim killahim kills kosh ktiv kufia kufya kulu labayeh last later leak learn learning leaves lecha lechatchilah lembra lenient less letter lezer lighter lines lists literally loa lomar lravaha mahend mahmir maidatich makhsifin maktash manufactured mar marash marley maruar masotu mass mati matzotu may mayor mehader menhag mid midivre mimai mingle minimum minin minzerah mirarim mirirata misha mishum misri misura mitvah mix modern move multiple nachmani nevertheless next nice night nimad nizrein none nourishment oat obligation offense oil omer opinions opposed pada pages panah paradigm passed pasuk pause people perak pity plants prayer probably produced prohibition property psukim questions raav rab rabah rabina rach raim rakmar rambam rashi rava ravahah ravina reads real rebbe rebilei rebizazban red regardless regular rejected remiss require retract retracted ritaa romaine roots rounds rye sadeh saw scientifically seafood searching seemed seraf shade shehi shenikach siraaf siraf sometimes son sounds source spaced spelt start starts statement stop stopped stricter students support sweet sweeten sword symbolically symbolism syrup tachim takes tanad tanina task taste tehillah tells tem ten thermostat thinking though times toadach towards traditionally traditions true turned ubecharich ubutamcha unknown upana upset ushin using vamaa van vchitema vha vines vinin vuushesadeh wait walks ways weather weed weve whats wheat white whos wide willig wine within wood words working yad yaraku yarokya yashayim yelled yeshlo yisur yochiluhu yonatan zeh zemun zerayim ziraim zironin zorin",
+ "words": 3920,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

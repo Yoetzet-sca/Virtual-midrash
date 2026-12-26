@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3Eq7iYD8o4nC6KEbKHCAqf",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:8 \"Moderation\"",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reading Pirke Abot 2:8",
+   "about": "text of the Mishnah, flesh, possessions, study"
+  },
+  {
+   "at": 92,
+   "title": "Moderation in Food and Possessions",
+   "about": "simple food, the Rambam in Hilkhot De'ot, living within one's means"
+  },
+  {
+   "at": 381,
+   "title": "Appreciating One's Wife and Household Help",
+   "about": "wives, maidservants, moderation at home"
+  },
+  {
+   "at": 570,
+   "title": "Bringing Torah to Life",
+   "about": "Torah study, wisdom, annual cycle of Beresheet"
+  },
+  {
+   "at": 766,
+   "title": "Counsel, Understanding, and Charity",
+   "about": "Rabbi Saul Kassin, Hakham Jacob Kassin, advice, sedaka"
+  },
+  {
+   "at": 906,
+   "title": "Acquiring a Good Name and Olam Haba",
+   "about": "good name, personal effort, life of the world to come"
+  }
+ ],
+ "unsupported": [
+  "within",
+  "emphasizes",
+  "building",
+  "impact",
+  "olam"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka explains Pirke Abot 2:8, focusing on the theme of moderation in daily living. He discusses the Mishnah's statements about food, possessions, household help, and study, highlighting the value of living within one's means. He also emphasizes how Torah study, good counsel, charity, and building a good name impact a person's life in this world and the world to come.",
+ "subjects": [
+  "Pirke Abot 2:8",
+  "Moderation",
+  "the Rambam",
+  "Hilkhot De'ot",
+  "Hakham Jacob Kassin",
+  "Rabbi Saul Kassin",
+  "Beresheet",
+  "Torah Hayim",
+  "Sedaka",
+  "Olam Haba"
+ ],
+ "questions": [
+  "Why does Pirke Abot warn that having more possessions brings more worry?",
+  "What does the Rambam say in Hilkhot De'ot about eating in moderation?",
+  "How does listening to counsel help a person build understanding?",
+  "Why is acquiring a good name described as something one acquires for oneself?"
+ ],
+ "quality": "good",
+ "terms": "thats good life torah time study thank best moderation people saying talking today wife come dont give great guy hashem world bring gained giving learned spend wisdom wives afford always back better dear different grandfather house learn less ourselves understanding used work years youre advice allah call comes eat important kana maidservants man minutes nice possible related stealing tell try whatever able birth came charity course day deal every find flesh food gives hayim healthy help hes himself husband ive keep knowledge long make mistakes name need person possessions sheet side simple simplicity stay take talent theyre times tov understand wants week whether worry year yeshiva 75th age appreciate balance bringing business cana cant care catch counsel couple dealing definitely deot easier easy enjoy especially europe example feel greater houses husbands indulge involved lead lifestyle listen love lunch maid makes making marbe means meetings mishnah moday old opposite peace phone preparation probably problem regular seen shalom sit small space speaking statement todays twitter use usually victor video weeks whole witchcraft woman worms worried zoom abadim acquire acquired adding afloat afternoon agah ago agree aim amazing arara aside ask asmode available babed basis bassan bay beach become bed beeh behind ben bensonhurst big bills bradley bre brought buddha busy calling calls canal canalo caption careful cars cases cav cell chameh chance chapter character chayye chochmah chokhmah class classes connect consideration continue cook council cry cut cycle dad dads defranco delicacy demore develop devere disagreements dweck dwight early elchot enriched ethics events everybody everyday experience family fantastic far fathers favorite figure first five florence free gala galley gave gazelle generation god greatest guys haba hadame haim ham haolam happen happened happens hard headaches heard heres hillel hour housekeepers housekeeping however hundreds ill imam independent jack juggle kania kasson key khedames kishafim kukma late lately later lawrence leasmoor leave left lewdness light listened living lor luthers mabah mabbe mabez made madenashim madhbez madhesh maids main malver maseche may media meet michael milan mishnai money months move multiple myself nachasim near needs nehasim next nurse offer open organize ought ourself overspend padmei parkway part pass path pay per perech picked point poor pre prepared pretty quite rabbi rambam read reading realized received relationships remember reputation room sam sammy saul sbh schedule second sedaka sense set shafachot shafakhot share shortly should simplified singing single situations slept social solving someone sometimes speak special spending spends spoke start started starting stick still studied studying sudden summarize summer talk talks tebuna telling theres theyve thievery thousands timona together told top topic tremendous trouble trying veil venice vet winston word words working yaakov yellow youll youngster",
+ "words": 2440,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

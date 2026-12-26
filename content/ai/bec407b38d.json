@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:5aygk3hnj",
  "title": "Tefillah: Understanding Tefilah Oseh Mehatza",
@@ -8,64 +8,57 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Tefillah Accomplishing Half",
-   "about": "the idea that Tefillah does half of what is needed"
+   "title": "Tefillah doing half the job",
+   "about": "Tefillah oseh mehatsa and misunderstanding how it works"
   },
   {
    "at": 47,
-   "title": "Gemara on Wisdom, Wealth, and Children",
-   "about": "combining action with prayer to attain knowledge, livelihood, and family"
+   "title": "Gemara on wisdom, wealth, and children",
+   "about": "Yerba bayeshiva, business honesty, marriage, and prayer"
   },
   {
    "at": 188,
-   "title": "Recognizing Everything Comes From Hashem",
-   "about": "effort as a prerequisite rather than the actual cause of results"
+   "title": "Combining action and prayer",
+   "about": "Da belo da lo sagya and how action couples with Tefillah"
+  },
+  {
+   "at": 285,
+   "title": "Everything comes from Hashem",
+   "about": "Hishtadlut, Yibakesh rahamim, and gifts from Hashem"
   },
   {
    "at": 331,
-   "title": "The Meaning of Nefilah",
-   "about": "falling before Hashem and acknowledging no other support exists"
-  },
-  {
-   "at": 376,
-   "title": "Calling Out in Truth",
-   "about": "complete reliance on Hashem for salvation without alternative options"
+   "title": "Nefilah and calling out in emet",
+   "about": "Falling before Hashem, Karob Hashem lekhol kore'av, and reliance"
   }
  ],
  "unsupported": [
-  "attaining",
-  "effort",
-  "human",
-  "actions",
-  "serve",
-  "conditions",
-  "gifts",
-  "causes",
-  "importance",
-  "recognizing"
+  "action",
+  "conduct",
+  "directly",
+  "reliance",
+  "combining"
  ],
- "claims": [
-  "Rabbi Mizrachi addresses the teaching that Tefillah does half and analyzes a Gemara about attaining wisdom, wealth, and children through effort and prayer. (Rabbi Mizrachi is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Mizrachi addresses the teaching that Tefillah does half and analyzes a Gemara about attaining wisdom, wealth, and children through effort and prayer. He discusses how human actions serve as conditions for divine gifts rather than independent causes of success. He also examines the concept of Nefilah and the importance of turning to Hashem with total dependence.",
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the teaching that Tefillah does half of an action, examining a Gemara about what to do to receive wisdom, wealth, and children. He explains that one must learn Torah and conduct honest business while understanding that everything comes directly from Hashem. He also explains the meaning of falling before Hashem and calling out to Him with total reliance.",
  "subjects": [
-  "Tefillah",
-  "Tefillah oseh mehsa",
-  "Hishtadlut",
-  "Seeking wisdom through study and prayer",
-  "Honesty in business dealings",
-  "Praying for children",
-  "Total reliance on Hashem",
-  "Nefila in Tefillah",
-  "Calling out to Hashem in truth"
+  "Tefillah oseh mehatsa",
+  "Gemara on wisdom, wealth, and children",
+  "Yerba bayeshiva",
+  "Honesty in business",
+  "Da belo da lo sagya",
+  "Hishtadlut and Parnasa",
+  "Yibakesh rahamim",
+  "Nefilah and falling before Hashem",
+  "Karob Hashem lekhol kore'av"
  ],
  "questions": [
-  "What does it mean that Tefillah accomplishes half?",
-  "Why must a person combine physical effort with prayer to attain wisdom, wealth, or children?",
-  "Does human effort produce results on its own, or does everything come from Hashem?",
-  "What mindset is required for Tefillah to be answered according to the verse Karob Hashem lechol koreav?"
+  "What does the Gemara state a person must do to receive wisdom, wealth, or children?",
+  "Why is personal action not enough without prayer according to the Gemara?",
+  "What does the phrase 'da belo da lo sagya' mean regarding Tefillah and action?",
+  "What does it mean to call out to Hashem in emet?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "hashem person tefillah comes gemara give pray good learn wisdom business means should thats wants children half honest job living look people realizes sit tell able ask beemet call dont enough hes may money receive theres together without answers become deal done else falls gives hishtadlut honesty however kids lechol make mistaken need nifu option options pasuk rabbi rely sitting speak take talking telling tells theyre understand understands wealth wealthy wise work yikrau youre accomplish agi another answered asher avodah based belo beloha bkidushah brings bsichurah byad bye cant chidush chokhmah chokmah class clear closed complete completely concept couple course daat das day dealings deals deha dependency dependent didnt different doesnt emet english entirety everywhere exactly example falling feel filad fine first following front gamara goes gold great growth hebrew help heres himself hishadlut hishadut holy honestly ill intention inyan justice karob kenas kiddushah knas knowledge knowledgeable koreav learning learns less level life literally live lord los mala married mechsa mechza mimcha morning mouth must necessarily needs nifilah nothing nowhere obviously oseh osem others parnassah partially pazuk personal pesukim physically piv placed points post prayer puts rachamim rak rather realize recognition refresh sagya salvation seemingly sefir seyyid shaalim shouldnt showing silver similar sits sometimes source spoke spoken steps study studying teach teaches tefilot therefore told totally tremendous tried truth try trying turn understanding utbuna ways welcome weve whatever whos wonderful word words yamaed yerba yeshiva yeshua yibakesh yikrauhu yiten yomarach אדם ויחקם מייעשה",
  "words": 1195,
  "language": "en",
