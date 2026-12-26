@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4fSmwB0KOtt26lSFvLLT93",
+ "title": "Daily Mishna #17: Berachot 3:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Baal Keri in the Middle of Amidah",
+   "about": "Shortening berakhot when remembering one is a Baal Keri"
+  },
+  {
+   "at": 45,
+   "title": "Shema Before Netz at the Mikve",
+   "about": "Dipping before sunrise and trying to get dressed in time"
+  },
+  {
+   "at": 141,
+   "title": "Covering the Body in Water",
+   "about": "Using murky water to cover oneself to say Shema"
+  },
+  {
+   "at": 187,
+   "title": "Bad Smells, Excrement, and Diapers",
+   "about": "Four amot from urine or excrement and dirty diapers"
+  }
+ ],
+ "unsupported": [
+  "status",
+  "pressed"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 3:5, addressing what a Baal Keri should do if he realizes his status in the middle of the Amidah. It explains how to shorten each berakha and how a person dipping in a mikve can say Shema before sunrise when pressed for time. It also discusses rules regarding bad-smelling water, urine, excrement, and baby diapers when saying Shema.",
+ "subjects": [
+  "Mishna Berakhot 3:5",
+  "Baal Keri during the Amidah",
+  "Shortening berakhot",
+  "Shema before netz",
+  "Dipping in a mikve",
+  "Covering in water",
+  "Bad smells and flax water",
+  "Four amot from urine or excrement",
+  "Baby diapers and Halakha"
+ ],
+ "questions": [
+  "What should a person do if he remembers he is a Baal Keri in the middle of the Amidah?",
+  "How does a person shorten the berakhot of the Amidah in that situation?",
+  "How can someone in a mikve say Shema if netz is approaching and time is running out?",
+  "What kind of water is invalid to cover oneself in when saying Shema?",
+  "How far must a person be from urine, excrement, or a dirty diaper to say Shema?"
+ ],
+ "quality": "good",
+ "terms": "hes shema water dressed should amidah person somebody time away body cant dip mishnah allowed amot baal bad beracha cover diaper doesnt four goes himself lower megvah middle mikveh portion rather smell used ability anymore baby covering dipping excrement front hashem honed kediy may miss netz next order possible saying sense spot supposed tefillah therefore theres urine aberlo applies appropriate arise around ata atah baruch batsinullah bechavod become beforehand best big bmaim bmayim bme cannot cleanse close commentaries continues daat deal dealing didnt different diveret done dye ela ends engage even every exacting example fact finish finishes flax forgot gets getting gimel hadaat haim halachically halakhically hamishra haraim haya higher honourable ill imlav individual keri kitty late later leadam least leave letuchan make masechet mayim megven mentioned midway mishnahe missing mitzvav month murky naked near net nets netsahama obviously opportunity part perechot perek perform persons point pray prayer prepare previous problem proper quickly realize remembered remembering room running sees semen separating shatil shorten shouldnt sight single situation skip smelling smelly soak source started starts stay stop sunrise sure talk temporarily theyre torah totally try umed usually velo vikrah visible vnizkadosh walk wants wearing went whatever whos witness wouldnt yafsik yekatsir yitkase yitkaseh",
+ "words": 819,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:9fsng6c49",
+ "title": "Tefillah: Using Pesukim of the Torah as a Prayer",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 14,
+   "title": "The Segula of the Torah in Prayer",
+   "about": "Zohar, words of the Torah, making the heavens"
+  },
+  {
+   "at": 116,
+   "title": "Words of the Torah as the Mekor",
+   "about": "Mekor, berakha, healing, learning Torah"
+  },
+  {
+   "at": 213,
+   "title": "Pesukim for a Pure Heart and Mind",
+   "about": "Mishna Berura, Shelah, Rabbi Moshe Cordovero, Korban Olah"
+  },
+  {
+   "at": 329,
+   "title": "Praying with Pesukim of the Torah",
+   "about": "Using a pasuk as tefillah, repeating pesukim, yeshua"
+  }
+ ],
+ "unsupported": [
+  "contains",
+  "showing",
+  "purify"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains how every word in the Torah is the origin of things in the world and contains their berakha. He brings examples from the Mishna Berura and the Shelah showing how saying a pasuk can purify a person's heart and mind. Rabbi Mizrachi describes how a person can use pesukim from the Torah as tefillah for personal requests.",
+ "subjects": [
+  "Segula of the Torah",
+  "Zohar on Hashem looking into the Torah",
+  "Mekor of berakha in the Torah",
+  "Verapo yerape and healing",
+  "Mishna Berura on Lev tahor bera li Elohim",
+  "Shelah on improper thoughts",
+  "Rabbi Moshe Cordovero and Eliyahu HaNavi",
+  "Esh tamid tukad al hamizbeah and Korban Olah",
+  "Using pesukim as tefillah"
+ ],
+ "questions": [
+  "How did Hashem make the world using the Torah?",
+  "Why does saying a pasuk bring berakha for a person's need?",
+  "What pasuk did Eliyahu HaNavi tell Rabbi Moshe Cordovero to say for improper thoughts?",
+  "How can a person use a pasuk from the Torah as a prayer?"
+ ],
+ "quality": "good",
+ "terms": "person torah pasuk hashem rabbi read should every find thats word words learn tefillah tremendous based etc heavens means mind power therefore thoughts time world able beracha came created day doesnt heart himself looked pesukim point proper pure purity sigula sit source use wants bera brings chadesh create end explains forever form found god hashems heaven holds improper item korban lev light medicine mezbeach mishnah moment moshe nachon olah origin prayer praying request segula sometimes speak tahilim tahod teaches tehillim times wonderful yesod zohar address advice ala aleb allah alma although anava another azbeach bad baruch barura bekenbi beoraita beruach born break bring called chokhmah concept constant creates damages dangerous diamond didnt different discussing dont elohim elokim encompasses esh eshtamit etza example explain extinguished finds fire first five focusing foundation give gives good habit hakadosh happens hard heal healing heard hes hidden hirhure hours ilya inyan israel iztakal jewel kadosh kalach keep kia king kordaviro last leaulam level lips lit literally made man marganita mechaper mekor multiple naasu navi need needs neshama never old others persons phrase piece place pray question rabbis rapheh rapo rav reading reads refers regards renew repeating rhythm ribuibat ruach save saying shall shamayim shavu shem shemaim shlach sigolah since spiritual stands state talking talks tamid tefilah tekbe ten thaba theres three tichbe told tool tukad tukadalam ubarah used vdbar veiled vekelbi video vrapo whatever win within yahira year yehi yeshua yirapheh zaken zakin",
+ "words": 1104,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

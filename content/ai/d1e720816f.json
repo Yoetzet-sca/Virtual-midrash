@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2373724598",
+ "title": "Chagigah Daf 12",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 165,
+   "title": "Ten Things Created on the First Day",
+   "about": "Shamayim, Aretz, Tohu, Bohu, light, darkness, day, night"
+  },
+  {
+   "at": 283,
+   "title": "Tohu, Bohu, and the Hidden Light",
+   "about": "Kav Yarok, stones in the tehom, light for saddikim"
+  },
+  {
+   "at": 696,
+   "title": "Ten Things Hashem Used to Create the World",
+   "about": "Hokhma, Tebuna, Daat, Koah, Gebura, Gaara"
+  },
+  {
+   "at": 1053,
+   "title": "Order of Creation: Shamayim and Aretz",
+   "about": "Bet Shammai, Bet Hillel, Hakhamim, created together"
+  },
+  {
+   "at": 1611,
+   "title": "Foundations of the World",
+   "about": "Amudim, water, mountains, wind, storm, Saddik"
+  },
+  {
+   "at": 1903,
+   "title": "The Seven Levels of Shamayim",
+   "about": "Vilon, Rakiya, Shehakim, Zebul, Maon, Makhon, Arabot"
+  },
+  {
+   "at": 2918,
+   "title": "Arabot and the Boundary of Speech",
+   "about": "Sedek, Mishpat, storehouses of life and peace, permission to speak"
+  }
+ ],
+ "unsupported": [
+  "exists",
+  "boundary",
+  "past",
+  "speak",
+  "hidden",
+  "speech"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer discusses the ten things created on the first day of creation, including Shamayim, Aretz, Tohu, Bohu, and light. He examines the order of creation, what the world stands upon, and the seven levels of Shamayim. He also reviews what exists in each level and the boundary past which one may not speak.",
+ "subjects": [
+  "Ten things created on the first day",
+  "Tohu and Bohu",
+  "The light stored away for the saddikim",
+  "Ten things Hashem used to create the world",
+  "Bet Shammai and Bet Hillel on Shamayim and Aretz",
+  "Pillars supporting the world",
+  "Seven levels of Shamayim",
+  "The level of Arabot and what is found there"
+ ],
+ "questions": [
+  "What ten things were created on the first day of creation?",
+  "Did Hashem create Shamayim first or Aretz first?",
+  "What are the physical foundations that support the world?",
+  "What are the names and roles of the seven levels of Shamayim?",
+  "What exists in the highest level known as Arabot?"
+ ],
+ "quality": "good",
+ "terms": "thats hashem sky world first water therefore pasuk pillars day earth whats word level standing storage dimatorzok fine hes line mountains shamaim theyre area called came created creation darkness look next place ruach second shammai talking tohu told whos bohu bring end foundation long praise rebuke stones telling together words around back bad conversation depths dew dont dot early elohim far future goes green hashim konen meaning mixed morning nachum names need night ones opinion question seven shemaim shes stop talk tell whatever women אומר afraid allah already alright angels another aritz armor asher base beyond boh brought build carrying chamber changes closing contraction courage creating define defining either explain fire footstool forearms give guess harim haruach hashems heads house implementation inner ishgamzo kav knowledge land layer layers life list looking man maon means men opening order osa part passuk pasuf people pillar red reference saara sarah saw saying snow sofa someone source stopped surrounds take tamim theres third time torah type underneath understanding upon waters wind yadi yaroq yet yom zebul zeetzel ומישפת לדבר עושה able abraham access actual add adits aditz adonai agal ahu air alamayim aliyah allowed always amudim anashim answered apparently aravot aretz ascending asot aspect attack attic avne away bari baruch becomes beginning belazars betvunah bilal binah bodies bometi breshach brings bshamayim bshehu bunch byam cant care celestial chair change chatzva chokmah chookmah choshech choshik church circle clearly clouds coals come comes coming continuous contradictorist contradicts correct count counted creations creator crops curtain daily dark davar david dead debaro decided defined defines derive desires dirich discuss discussion doresh dried duh dvar dwelling easy eight eighth ela emanates entire eretz eshtakish even every everybody everyone everythings exactly expanding expansion expansions explains explanation extremely fact fearful fed fell fema find forth four fourth fundament gaara gets getting gilon globe goer good grace haaretz hadadet hail haishon hakim hallelu haman hamdumayim hamido hangout haolam hashemayim hayot hear helps highest hishkim hoppers hot hung hydra ibrid idea ihin ill illocative inside involved ishgamza itchil kadosh kam kerach kifet king kings kirayi knows kol kuhu lah lamidcha last law lawyer learning length light listening literal live lived location looks lowest machon maharsha mahon maim mainyan makes makhun manazah maun mayer milled mishle mishmash monarch moon moves narod nashim neshamot nimu nonsense normally nothing number ocean oceans odds omdim opinions opposed outer pas pasu peace period pesukim placed places planted plays potentially powerful prayed problem put qashu quarry rabbi rabbis rakia rakiya rakiyah rakyat read realize rebuked rebuking record regular remember response resting rets retz review ruah seems sense separate servants set shaati shabbat shake shakes shaking sham sharmayim shearim shebo shehakim sheikh shema shemain shemu shneimar shoe should shouldnt show sing sit sixth skies soon sounds spirit stand starting statement statements still storehouses stormy story strength stretches stuck stuff supposed surrounded surrounding takes tal tehum tells ten tenth thank though thoughts throne tomorrow top translate traveling tukhba turning tzedakah umatsa upper use used valid versa versus vice vilon vilun viuda vshamayim wait wants weak wears welling went wet wheres whole wobbly wondered wood work worlds wrong wrote yaakov yahdab yam yasad years yesad yeshuv yesod yesta yol yotzeha youre yoyada zavun אדם אין בחokmah דחתיב המפ ואחר ויב וסדק כיסא לאחר ממש סדק שרף",
+ "words": 6027,
+ "language": "ru",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

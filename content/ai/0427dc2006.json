@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5LHbJ50FzjVyO04oIl2vl0",
+ "title": "Rabbi Ike Hanon – Pesahim 47a-47b - Devarim | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Ho'il, Lechem HaPanim, and Shete HaLechem",
+   "about": "Rav Hasda, Rabbah, cooking on Yom Tov, Bet HaMikdash"
+  },
+  {
+   "at": 297,
+   "title": "Eight sets of malkut in one act of plowing",
+   "about": "Plowing with ox and donkey, kilayim, Shemitta, Yom Tov"
+  },
+  {
+   "at": 494,
+   "title": "Asking on Rabbah from Kisui HaDam",
+   "about": "Plowing soil for covering blood, Yom Tov liability"
+  },
+  {
+   "at": 834,
+   "title": "Examining rocky ground and crumbling on Yom Tov",
+   "about": "Mikurzalot rocks, grinding, planting in stony soil"
+  },
+  {
+   "at": 1033,
+   "title": "Defending Rabbah with damp soil",
+   "about": "Soil fit for planting but too wet for Kisui HaDam"
+  },
+  {
+   "at": 1174,
+   "title": "Stars and sand in Perasha Debarim",
+   "about": "Moshe Rabbenu, unity, stars and dust of the earth"
+  }
+ ],
+ "unsupported": [
+  "action",
+  "produces",
+  "liability",
+  "remains",
+  "instead",
+  "toward",
+  "evaluating",
+  "concerning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the discussion between Rabbah and Rav Hasda over Ho'il, analyzing a case where one action produces eight sets of malkut. He addresses why liability for plowing on Yom Tov remains instead of applying Ho'il toward Kisui HaDam, evaluating answers regarding rocks and damp soil. Rabbi Hanon ends with a lesson on Perasha Debarim concerning the balance between stars and sand.",
+ "subjects": [
+  "Rabbah and Rav Hasda",
+  "Concept of Ho'il",
+  "Eight sets of malkut for plowing",
+  "Kilayim with animals and vineyard",
+  "Plowing on Yom Tov",
+  "Misva of Kisui HaDam",
+  "Damp soil and grinding rocks",
+  "Moshe Rabbenu and Perasha Debarim",
+  "Comparisons to stars and sand"
+ ],
+ "questions": [
+  "How can one act of plowing lead to eight sets of malkut?",
+  "Why does Rabbah not apply Ho'il to permit plowing for Kisui HaDam on Yom Tov?",
+  "What kind of ground is suitable for planting yet unusable for covering blood?",
+  "Why did Moshe Rabbenu compare the Jewish people to both stars and sand in Debarim?"
+ ],
+ "quality": "good",
+ "terms": "hes thats answer tov question yom allowed dont kisui cant use adam plowing torah soil holiday rocks saying should lashes youre allow bake eight end even gemara lechem planting rabbi sand theres theyre friday need rabbis time whats animals doesnt give hadam himself level look plant questions stars transgressing used area better bird bottom breaking fit gave good hapanim hoil idea messenger order plow pointy put rashi since though together alone asked away beast believe cooking different dirt earth every exactly fighting giving hard haya hold last liable livestock make melachot people rav sent shabbat shechita slaughter take technically word able ask back beach beat chastah come commentaries consecrated deer didnt domesticated dust else everybody falls gets hamikdash help hoyl interesting kilayim korban kosher lachem layer liquidy means message moshe never number quick rabbah seeds sense sins somebody sometimes speaking talking technical top useless violations wild works according always animal another answered answering anyway available balance bar based beasts benefiting best bet blood body burden call called carried case cattle chaya complaining consumption crumble damp dead defended discussed discusses either elbow everywhere explain expressions extra face first five following four fresh fun grain guests guy hashem hell hoyle ideas infamous jump knock kohen lashed leading leads lion lions long looking made meat might mikur mud names nazir nice numerous papa permits problem purpose quote ravahah robert rocky seems seven shalakhleh shavuot shemitah shmuel soft sprinkle stakes star start step stones sunday table thank themselves three tiger today tosafot transgress turning understood using usually versus views wet whole worthless yesterday yoke zalot zoraya 47a abba abbas achdut act adahm afar afuna against aharisha akut aliyah allows amar amazing amudala anachastha answers anti apanim apply article ashi ashish ashit aspect assuming assumption attack attacks azir backhanded baked balul baravhunah baravuna barziriah bathroom bdaitah bear beautiful becomes behalf behemah behemot beit bend betami bettina betzulma beyond biblical bickering big bison biyad blanket bless bothered break broke burdens button buy cares carry categories category cement cemetery chadyad chapter chayah chodesh choresh clear clearly close clumpy commands comment comments compares comparison completely consider considered consistency contact contexts cook cover covered covering cow cows create crumbled crumbling crumbly crumple crumpled day debate defending derabanan devarim difference differentiate differently digging direct discussion donkey dooraita downgrade eat elaborate elah elevator elsewhere ends ever exaggerating fact far fights footnote forbidden forceful forever funny gazelle getting giraffe gmana gmanach gmanah gmarah gmonah goats goes grind grinding gross ground guns hakabar halakha halechem halichem hand handle hang hapadim hasda hashems hayah hayot heard hearsay heavens hoyal hoyil huge huyil increase individuality insignificant itll jesus jewish jews judaism kernels kilach kishore kisori kmanah knocked kochavim kohenan kosh kursalot lack lchotchan least legavoha legislate lehayev less letter life line lines liquid loaves looks loose lost mail malkut malkuth masechipetzah massage maximum meaning melechot memzaeen mentioned messengers milafa mishnah mishnasad mitzvah mixing monmouth multiple name named needed nefesh niyom numbers ochel ochil offensive offered offers ones oraita outs page parasha pasouk pasuk person picked pitting place places planted plasha plowed point pointed positive prepared pretty previous prohibition promised property proxy punished push putting quoted rabahs rabbeinu ravacha ravah ravahs ravhasdal ravuna reason rebuttal rebutting refers replaces residential response reuyot ring road safot salavadi sanctified save saves saw seasons second seed seemingly sefer sends separate set sete sets sheep shekita shete shinui shlamim short show shtayalechem shtihalechem six skim slaughtering small society solid son sorry sounds statement stepping stick succeeded supposed survive survives swarted swore tame taught teach tell terms therefore thicker third thought thursday tigers till times tiny tosfats triggered trying tsunma turn turned type unity unnecessary usable useful vashem vineyard violation wait watered ways wednesday week weekday weeks wheat wheel white whos wipe wiping words work world worst yad yahu year years youd youll",
+ "words": 3771,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,90 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:5ks8wb3fp",
+ "title": "Tefillah: Why Every Prayer is Unique and Powerful",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Uniqueness of Each Prayer",
+   "about": "tefillah, praying repeatedly, Sefer Shearim BeTefilah"
+  },
+  {
+   "at": 51,
+   "title": "Moshe Rabbenu's 515 Prayers",
+   "about": "Perashat Vaethanan, entering Eretz Yisrael, distinct tefillot"
+  },
+  {
+   "at": 103,
+   "title": "Factors That Distinguish Every Tefillah",
+   "about": "behinah hadashah, et ratson, et rogez, intent and setting"
+  },
+  {
+   "at": 154,
+   "title": "The Nefesh HaHayim and the Amidah",
+   "about": "Rabbi Hayim of Volozhin, Anshe Keneset HaGedolah, Siddur"
+  },
+  {
+   "at": 263,
+   "title": "Personal Supplications and Persistence",
+   "about": "Shema Kolenu, personal requests, planting seeds morning and evening"
+  },
+  {
+   "at": 368,
+   "title": "Retaining Fire in Prayer",
+   "about": "Minha and Arbit back to back, avoiding routine in tefillah"
+  }
+ ],
+ "unsupported": [
+  "drawing",
+  "distinct",
+  "offered",
+  "perashat",
+  "anshe",
+  "keneset",
+  "formulated",
+  "encompass",
+  "individual",
+  "circumstances",
+  "emotional",
+  "state",
+  "emphasizes",
+  "maintaining",
+  "renewed",
+  "devotion",
+  "repeating",
+  "services",
+  "factors",
+  "distinguish",
+  "supplications",
+  "persistence",
+  "retaining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains why every tefillah is considered unique and powerful, drawing from the 515 distinct prayers offered by Moshe Rabbenu in Perashat Vaethanan. He presents the teachings of the Nefesh HaHayim regarding how the Anshe Keneset HaGedolah formulated the Amidah to encompass every individual's changing circumstances and emotional state. The class emphasizes maintaining focus and renewed devotion in prayer, even when repeating requests or praying back-to-back services.",
+ "subjects": [
+  "Tefillah",
+  "Moshe Rabbenu's 515 prayers",
+  "Perashat Vaethanan",
+  "Eretz Yisrael",
+  "Nefesh HaHayim",
+  "Anshe Keneset HaGedolah",
+  "Amidah",
+  "Shema Kolenu",
+  "Minha and Arbit"
+ ],
+ "questions": [
+  "Why is every prayer considered unique even when repeating the exact same words?",
+  "What lesson is derived from Moshe Rabbenu praying 515 times to enter Eretz Yisrael?",
+  "What insight does the Nefesh HaHayim share about the Amidah formulated by the Anshe Keneset HaGedolah?",
+  "How can a person maintain focus and enthusiasm when praying Minha and Arbit back to back?"
+ ],
+ "quality": "good",
+ "terms": "different tefillah every pray time person day prayer able classes even praying reis prayed saying sometimes ago based hashem name pincas special thats amidah another dont lives minutes morning unlimited weve youre ask back called continue die explained feel feeling fire five good hard hit mark never ones people place plant powerful prayers prays rabbi rabbis set setting should shouldnt surrounding takes tefilah therefore though times type whats whether words work works yesterday abundance accomplish act adding already amida anchekenes anger anshek answer arbi around aside asking aspect beautiful bechinah belajan best better brings care case certain chaim changes color come concept consideration considered constantly course dad doesnt dometu employing end english enter eretz especially evening exact exactly explain family first friend gedolah great hadashah hagedolah hakhaim hakodesh haneset happiness haze health help holding however hundreds intent jerabenu joke kavanah kolenu language literally looks lose maalot made make marbeba may mencha mentioned mepharshim might moment moshe motions moves nefesh next others package parasha parnasah pesut picture piggia praise president private rabbah rabbeinu rat rather realize reason received requesting roges ruach scenario second seconds seeds seemingly separate shaarim shema sidur single son song speak spoken starting stop take teaches tefillot tefilot ten thanking theres theyve thousands tifilot tip today true types understand using velajan vetchanan wanted wants week weeks welcome went whatever wonderful writes years yisrael zeh",
+ "words": 1078,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
