@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:20N5x6VyPE5sW7AuqUEM7d",
+ "title": "Daily Mishna #50: Berachot 9:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Thanksgiving and Shem u'Malkhut in Berakhot",
+   "about": "obligation to praise Hashem, Hakhamim, Shem u'Malkhut, Rishonim"
+  },
+  {
+   "at": 47,
+   "title": "Blessings on Sites of Communal Miracles",
+   "about": "national miracles, Yam Suf, Yarden, stone of Moshe Rabbenu, Amalek"
+  },
+  {
+   "at": 95,
+   "title": "Personal Miracles and Uprooting Abodah Zarah",
+   "about": "personal miracles, miracles for ancestors, uprooting idol worship in Eretz Yisrael"
+  }
+ ],
+ "unsupported": [
+  "introduces",
+  "ninth",
+  "masekhet",
+  "recited",
+  "upon",
+  "seeing",
+  "national",
+  "occurred",
+  "blessings",
+  "eradicated",
+  "wording",
+  "used",
+  "laares",
+  "sites",
+  "communal"
+ ],
+ "claims": [],
+ "summary": "This class introduces the ninth perek of Masekhet Berakhot, focusing on the obligation to praise Hashem for His goodness and miracles. It discusses the Berakhot recited upon seeing places where national miracles occurred—such as the splitting of the Yam Suf or the stone of Moshe Rabbenu—as well as locations of personal miracles. The class also reviews the blessings recited when encountering places where Abodah Zarah was eradicated, comparing the wording used in Eretz Yisrael to that used in Hus La'ares.",
+ "subjects": [
+  "Mishna Berakhot 9:1",
+  "Berakhot with Shem u'Malkhut",
+  "Blessings for seeing places of miracles",
+  "Miracles of the Yam Suf and the Yarden",
+  "Stone of Moshe Rabbenu during the battle with Amalek",
+  "Blessing for a personal or ancestral miracle",
+  "Uprooting Abodah Zarah in Eretz Yisrael",
+  "Uprooting Abodah Zarah in Hus La'ares",
+  "Bartenura"
+ ],
+ "questions": [
+  "Do the Berakhot described in this perek include Shem u'Malkhut?",
+  "What examples of communal miracles require a blessing upon seeing the site where they occurred?",
+  "What blessing is recited when visiting the site of a personal miracle or one that happened to an ancestor?",
+  "How does the blessing over the eradication of Abodah Zarah differ inside Eretz Yisrael versus in Hus La'ares?"
+ ],
+ "quality": "good",
+ "terms": "sees person place miracle talking uprooted baruch happened hes land worship avodat berachot blessed certain commentators continues done hashem idol jewish made malchut mishnah people points shem splitting spot sure tells went abodah amalek amongst ancestors arden atah azeh bamakom berakhah bhattinura bmakom brechot chutlaret either elokeinu encounter eretz establish example exile father fighting god goodness grandfather hakadosh hakhamim haolam hazeh ibn idle include israel kingship kohavim lines location mainstream majority makhloker makom means melech miracles moments moshe name nowadays obligation opinion order perak perek performed please point practice praise properly rabbeinu recognition sala sat seems sheakar sheasai shemu should somebody somewhere specifically stone talk thank thats time tzirullah umalchut verakhot yamsuf yeho yehoshem yishonim yisrael zarah",
+ "words": 407,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

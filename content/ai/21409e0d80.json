@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5TF0E0eKdaBhaq7FHg4zSW",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 14 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Asking Hashem to Withhold Judgment",
+   "about": "suffering, evil decree, teshuvah, judgment"
+  },
+  {
+   "at": 102,
+   "title": "Dalut Ma'asim and Asking for Charity",
+   "about": "erasing from the book, dalut ma'asim, charity, tefilot"
+  },
+  {
+   "at": 161,
+   "title": "Tents of Tam and the Promise of Torah",
+   "about": "redemption, Yaakov Avinu, exiles, abandoned tents"
+  },
+  {
+   "at": 219,
+   "title": "Unlocking the Torah and the Sanhedrin",
+   "about": "unlocking the seal, understanding secrets, Sanhedrin, Gan HaSahar, Shir HaShirim"
+  },
+  {
+   "at": 281,
+   "title": "Gathering to Yerushalayim and Loyalty to Hashem",
+   "about": "recognizing Hashem, Yerushalayim, captive exiles, hope, loyalty"
+  }
+ ],
+ "unsupported": [
+  "phrases",
+  "asking",
+  "reveal",
+  "requests",
+  "gather",
+  "gathering"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explains phrases from Selichot that ask Hashem to withhold judgment and not erase the Jewish people from the book. He discusses asking Hashem to unlock the sealed Torah, reveal its secrets, and return the Sanhedrin. He also examines requests to gather the exiles to Yerushalayim and redeem the nation because of their loyalty to Hashem.",
+ "subjects": [
+  "Selichot",
+  "Teshuvah and suffering",
+  "Moshe asking not to be erased from the book",
+  "Dalut ma'asim and asking for charity",
+  "Tents of Tam and Yaakov Avinu",
+  "Unlocking the seal of the Torah",
+  "The Sanhedrin as Gan HaSahar",
+  "Shir HaShirim and the Sanhedrin",
+  "Yerushalayim as the fortified city"
+ ],
+ "questions": [
+  "What does it mean when the Selichot ask Hashem not to erase people from the book?",
+  "Why does the text refer to the Sanhedrin as Gan HaSahar?",
+  "What does the text ask regarding the secrets of the Torah?",
+  "How does the text describe the tents of Yaakov Avinu in exile?",
+  "On what basis does the Jewish people ask Hashem for redemption?"
+ ],
+ "quality": "good",
+ "terms": "hashem torah dont recognize sanhedrin book bring come evil please return seal still suffering thats theyre understand already always day decree erase forth learn meaning people should teudah able actions asher away bshurecha came cant chudim command connected dalut destroy enable even forgive gan good hasahar hashirim horeinu judgment look maasim masuk means moon reference referring seems seve shir siddik somewhat supposed take tam tashiv tents teshuvah therefore turn visaron waiting whats withhold word yain yeshuatainu youre abandoned abu aholay aidut alef allow amongst amount anger answer asirei avinu bam based bemafgiah bsaakinu called captured change charity city coming comparatively course covenant cover create cry cup currently daa daukha decha deserve desolate desperate didnt direction doubt earlier end entrances erased ewa exiles forgotten fortified full fully gimel god goes goiim half hand hativa help hes hii hope hopefully idaucha idea impoverished isifrachal israel jewish kamoom kareh lacham land looking looks loyal loyalty machashim make meelecha megeret merciful mishpat mizzikat morim morning moshe mou mshilal mudekha munah musa nagar nations never obviously open opposed pasuk perfect pigiah plea pouring pray prison promise promised properly punish realize rebuke redeem redemption refuse reish relationship remain remember representing sahar saying sealed secrets set shea shemeno shin show sim similar sin speak subside sudekha sudut support tabura talk tatir tav tefilot teh tells tempted testimony thank theres though three throughout tied tikvah tisail toheze tremendous trouble true tune undo unleash unlock upon weakness wine words wrote yaakov yerushalayim yodah",
+ "words": 798,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

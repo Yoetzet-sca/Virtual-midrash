@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2AMDKsudsMyjsk9Spy2a6U",
+ "title": "Daily Mishna #51: Berachot 9:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Events like lightning, thunder, and earthquakes",
+   "about": "shooting stars, meteors, thunder, lightning, hurricanes, Shekoho Ugburato Maleh Olam"
+  },
+  {
+   "at": 53,
+   "title": "Mountains, rivers, and Oseh Ma'aseh Bereshit",
+   "about": "mountains, hills, rivers, deserts, Oseh Ma'aseh Bereshit, Bartenura"
+  },
+  {
+   "at": 106,
+   "title": "Ben Ish Hai and Hakham Ovadia on Shem uMalkhut",
+   "about": "halakha, Yalkut Yosef, Ben Ish Hai, sefekot, Hakham Ovadia Yosef, Shulhan Arukh"
+  },
+  {
+   "at": 157,
+   "title": "Simultaneous lightning and thunder, and Yam HaGadol",
+   "about": "thunder and lightning together, Yam HaGadol, bread and wine comparison"
+  },
+  {
+   "at": 207,
+   "title": "Time intervals and the Great Sea",
+   "about": "why Yam HaGadol is not said nowadays, intervals for mountains and rivers"
+  },
+  {
+   "at": 256,
+   "title": "Saying HaTov VeHaMetiv",
+   "about": "rain during drought, partnerships, birth of a baby boy, inheritance"
+  },
+  {
+   "at": 312,
+   "title": "Saying Dayan HaEmet",
+   "about": "bad news, death of a loved one, financial loss, accepting judgment"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "events"
+ ],
+ "claims": [],
+ "summary": "This class studies Masekhet Berakhot, Perek Tet, Mishna Bet, examining what a person says when experiencing powerful natural events like lightning, thunder, mountains, and oceans. It reviews the views of the Shulhan Arukh, the Ben Ish Hai, and Hakham Ovadia Yosef regarding whether to say the name of Hashem with these berakhot. The class also explains when to say HaTov VeHaMetiv for good news and Dayan HaEmet for bad news.",
+ "subjects": [
+  "Masekhet Berakhot",
+  "Mishna Berakhot 9:2",
+  "Oseh Ma'aseh Bereshit",
+  "Shekoho Ugburato Maleh Olam",
+  "Hakham Ovadia Yosef",
+  "The Ben Ish Hai",
+  "Shulhan Arukh",
+  "Yam HaGadol",
+  "HaTov VeHaMetiv",
+  "Dayan HaEmet"
+ ],
+ "questions": [
+  "What berakha does a person say after seeing lightning or hearing thunder?",
+  "Does a person say the name of Hashem when making a berakha on thunder and lightning?",
+  "Why is the berakha on Yam HaGadol not said nowadays?",
+  "When does a person say HaTov VeHaMetiv rather than another berakha?",
+  "In what situations does a person say Dayan HaEmet?"
+ ],
+ "quality": "good",
+ "terms": "person hashem mishnah berachot talking baruch dont good lightning thunder sees thats experiences great seeing world berakhah certain comes continues creation god hagadol halakha happens hears hes judgment made name place shem though time baby beginning ben beracha berachav berakha blessed bottom boy chama comments creations days deserts fair far fill give happen line maaseh makes masechet might moment mountains news nowadays oseh people powerful rivers sea situations somebody strength therefore true type umalchut unique vehametiv whose work works yishai abed accept amount aruch atav awe bad bar barachav bdashit behuda belief berachai berak bet bfraqim birth bread breath breshite brings brought cant comet commentators course created dayan death doesnt done doubts drought earlier earthquake else entire even every example experiencing falls father financial first foods fulfill fully gemara getees goes haas haemet hakah hakam hametiv han happened happening haroed hashems hashov hatov havadah hayam hazevaot hazikin hills hurricane immediately inheritance inspired interpret intervals judge lake land leprakim literally long looking loss love loved maal maasei major malchut man means men meteor midbarot middle mitoy mother natural obviously ocean order osseh others oto owning parak partnership perek piece poseck rain rains receive recognize recognizing reoe rishonim river saying seas seed sefeqot shooting shulchan simultaneously since someone special specifically spot star start take takes tells tet thief tinura tough tov understand understanding vadya vajah val vemaasei vizman vreshit wanted wants whatever winds wine without yalquit yam yom yosef youre",
+ "words": 941,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6VTfo7f0suWavCIfTpz6Pr",
+ "title": "Rabbi Joseph Dana – Berachot 18b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Loeg Larash and the Spirits in the Cemetery",
+   "about": "Loeg larash, sisit in a graveyard, spirits speaking on Rosh Hashanah"
+  },
+  {
+   "at": 782,
+   "title": "Does the Spirit Story Prove the Dead Know?",
+   "about": "Gemara questioning if spirits know or received news from someone who died"
+  },
+  {
+   "at": 936,
+   "title": "Ze'iri and His Landlady",
+   "about": "Ze'iri searching for his money, hidden under doorpost, Dumah announcing"
+  },
+  {
+   "at": 1239,
+   "title": "Shemuel Seeks His Father Regarding Orphan Money",
+   "about": "Accusations against Shemuel, visiting the cemetery, finding Levi outside"
+  },
+  {
+   "at": 1671,
+   "title": "Shemuel's Father and the Hidden Millstone Money",
+   "about": "Rashi and Tosfot, entry for Levi, money hidden under the millstone"
+  }
+ ],
+ "unsupported": [
+  "conversing",
+  "hidden",
+  "seeking",
+  "upon"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana continues the Gemara in Berachot 18b regarding whether the dead know what is happening in Olam Hazeh. He analyzes Gemara stories about spirits conversing in a cemetery on Rosh Hashanah, Ze'iri asking his dead landlady where his money was hidden, and Shemuel seeking his father to clear his name about an orphan's money. The discussion also touches upon the halakha of loeg larash in a graveyard and the views of Rashi and Tosfot.",
+ "subjects": [
+  "Berachot 18b",
+  "Loeg larash",
+  "Whether the dead know what happens in this world",
+  "Spirits conversing on Rosh Hashanah",
+  "Ze'iri and his landlady",
+  "The angel Dumah",
+  "Shemuel and his father Abba bar Abba",
+  "Levi and the Yeshiva Shel Ma'ala",
+  "Rashi and Tosfot on knowledge of the dead",
+  "Protecting the orphan's money under the millstone"
+ ],
+ "questions": [
+  "Do the dead know what happens among the living in this world?",
+  "Why is it forbidden to display sisit in a graveyard due to loeg larash?",
+  "How did Ze'iri find the money he left with his landlady after she died?",
+  "Why was Levi held back from entering the Yeshiva Shel Ma'ala?",
+  "How did Shemuel's father protect the money left to the orphan?"
+ ],
+ "quality": "good",
+ "terms": "money whats world went dead youre father hes told didnt dont theres theyre shemuel around back doesnt line proof thats buried gemara good man hold people away cant heard whole wife writes cemetery conversation gave hear tell tells come levi olam person talking year yeshiva even fight guy last mother name news passed question rosh second story whose young abba another bring die died fathers friend graveyard hashanah look mat middle need planted reeds tomorrow years already bad big body certain cherries crops fly goes haba happening hazer make seemingly someone wasnt whatever whos allowed bottom came caused curtain hanging happened house landlady learning left negative pain plant problem rashi read saw send shemuels sleep somebody soon therefore time ulam used wheres alright atoms care circle comb coming crying daughter decompose dumah eats end ended fact figure find first forecasting forth grab hid home information jersey knew knows ladies laughing learn level makeup making matters mock named next orphan rabbi rain reading reads refused remember rest saying season shes spirits spot sure take took tosfat tosfo unable watch whyd accusing actively allah alma alone amru amudbet anymore bag bed beginning behind brought chesed cold comes commentaries day days death decomposes early earth eat else everybody exactly famine feel following girl girls give grow guess guys halach haphazard happen happens hashim hazi heavens hekai info kadim killed lady larash leelevi lehu loeg looks lower luck made market matter maurice midah millstone mitzvot nervous neshama number parents pauper plants playing please poor preserves properly protect putting reason running sees sent shammayus shauv shemala shows side sitting son spirit spiritual study thinking torah tosfot trip true trying wait waiting walk wearing winded woman word worlds youll zeiri zuzay aba ability abode abou abrahi abu abundance access accompany achshav active adi against ahla akhla akita alam allow allowing amar amba amr amra amralah angel announce announced answer anybody apply asked asks atta attempt aware azal background backhanded baina baolam bar barring batrala becomes bedraj beet beit ben berakot beyond biafatz birth boi boom bother boy brings broken call cashing charge chava cherry chidush class clear clock coin common communicate communicated communicating community compliment conclusions connections copy couldnt credits criteria crop dad date decrees designated destroyed different differently dilma dir discussed disgusting disintegrate disintegrates displaying distraught dollars doorpost dress duma earned ela embarrassing entrance entrusted entry erev estate eventually every everyone everyones excuse expensive figured financially flew forgot found friends front froze gabay gemaroth gera getting gives god gold gooder gotta grabbed grah grain grains great greg grinded ground grows habak habas hachayim hadith hakivarot halacha halakhic hall hamididan hapargod haqam hash hashems hasho hat hatsen haver havero hazeh hazyeh hearing hears hecha heka helping heres hide highest hinge holding hole horrible huh hurt idea imagine important imzoh included inquire inside inspect insult interaction interim isnt joining joke kalim kareem khashog kicked kindness kneged knocked knowing knowledge lashana late laugh lead learned learner leave leaving leima lesson lie lifetime limpa lines listened listening live living lonishtav lord lose lost love lshanah maailin maala mah maharsha malach masha maveh mavkid mazal meahore means medications mess met metims metzvot midrash mihashub mill mine mishle missing mitivta mocking monitor must narrowing new nickname night nigzah nothing ones opposite original originally orphans otan outside overheard page part passes pasuk pause physical piloni place plina ploni plural point power predicted previous priest primary privy probably proper puralut put quarter radio rains reasons rehaya reply results reward rich righteous rights rikiah rites roundabout row rumors safekeeping salik sarmaveh saved search security seminary sense shalmala shel shemesapherot sheterruhot shilmala shmuel shomala should show showing simple since sisi sissi sketch sleeping social somehow someones somewhere sorry specific spiritually sprouted start started starts stash steal still stop stories straight strategy stuff tab taking talk tangent tashima temple thank theme thief though thought three threw ticket times tons top town travel try turns type umachnizah umachriz unaccessible understand understandings understands understood undignified update upper ushpistet using val value values velan venishma veshama veshelot vezarah vnashut waited wanted wants ways wear werent wherever whistleblower whoever wiki wilson winds wins women work worked wow write wrong yad yaday yade yat yatom yavu yeh yemara yemarasa yesterday yisba yomits youd yudhet yurhet zeili zinger zoh zuzer",
+ "words": 4748,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

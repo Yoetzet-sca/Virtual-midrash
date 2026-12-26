@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:45hiZJIg2BiX1qgCodumr6",
+ "title": "Rabbi Ike Hanon – Pesahim 57a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 45,
+   "title": "Dividing Korbanot Skins",
+   "about": "Korban skins, Bet HaParva, mishmarot, violence among Kohanim"
+  },
+  {
+   "at": 329,
+   "title": "Making the Skins Hekdesh",
+   "about": "Hekdesh to stop theft, gold boards on Har HaBayit stairs"
+  },
+  {
+   "at": 515,
+   "title": "Sycamore Trees of Yericho",
+   "about": "Sycamore trunks, strong-armed thieves, dedicating trees to Shamayim"
+  },
+  {
+   "at": 606,
+   "title": "Families of the Kohen Gadol",
+   "about": "Abba Shaul, house of Boetos, house of Hanin, abuse of power"
+  },
+  {
+   "at": 744,
+   "title": "The Burnt House and House of Katros",
+   "about": "HaBayit HaSaruf in Yerushalayim, stone utensils, tuma, mikveh"
+  },
+  {
+   "at": 887,
+   "title": "House of Yishmael ben Piakhi and Corruption",
+   "about": "Fists and quill, corrupt Kohen Gadol families, Roman era destruction"
+  }
+ ],
+ "unsupported": [
+  "among",
+  "conflicts",
+  "arose",
+  "stop",
+  "parallel",
+  "detailing",
+  "connects"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Gemara in Pesahim regarding how the skins of korbanot were divided among the Kohanim in the Bet HaMikdash and the conflicts that arose over them. He explains how property was made hekdesh to stop strong-armed people from taking it, drawing a parallel to the sycamore trees in Yericho. He also discusses the baraita detailing corrupt families of the Kohen Gadol and connects the house of Katros to the Burnt House in Yerushalayim.",
+ "subjects": [
+  "Gemara Pesahim",
+  "Skins of korbanot",
+  "Bet HaParva",
+  "Mishmarot of Kohanim",
+  "Hekdesh",
+  "Sycamore trees of Yericho",
+  "House of Boetos",
+  "House of Katros",
+  "HaBayit HaSaruf in Yerushalayim",
+  "Stone utensils and tuma"
+ ],
+ "questions": [
+  "How were animal skins from korbanot divided among the Kohanim in the Bet HaMikdash?",
+  "Why did owners declare items hekdesh to stop theft?",
+  "Which families of the Kohen Gadol were rebuked by the Hakhamim for abusing their power?",
+  "Why did the house of Katros use stone utensils in their home in Yerushalayim?"
+ ],
+ "quality": "good",
+ "terms": "people house kohanim thats found kohen take divide skin family made day force gadol time abba ben come different exactly give katros korban means money rabbis romans stealing whole woe amongst beat beating bet burnt city dont families friday korbanot night put stone strong week work armed back bring coming consecrated dividing every feet goes gold hamikdash nobody shaul steal stopped talking theyre utensils went worked wow animal anyway asur baitos beit buried busy called came comes cool couldnt destroy didnt eight end equal equally even explain first food kodesh make notlino oily old owner person question second servants shabbat should six story system taking tam thank theres tough tuma unfortunately use whats adam always amabai amma another around ash bad beautiful believe bone botnit bottom branches brought bzroa church clear coin contract corrupt days difficult ended five fridays good groups guy hanin haparva harabayit hes human immediately initially ive kadashim kalim kids koanim kwanim list makes mekabel mentioned might mishmara mkvah movie nothing offering offerings oili owners piyachi power preserved psychologically quannium read regular rules section show somebody sometimes son staircase sticks stuff sure theyd ton toss touch tree trees tried vegetables violence werent willing within worried worst yericho yishmael yosef young youre abayit abused abusing actual added advice ago agree alamah alatan allah amah amar amazing amdu amikdash amru animals anybody apparently attention baaleem baaleh baali baalim background backyard balishkat bari bars batons beds benefit betamikdash beth bethany bethesda birth blemishes boards body bowls brackets braitha breakfast bringing brings built buying bytos cabbage call cant cereal certain chamber change children cohen colleagues column commentaries communal conclusion connection consecrate consistent construction contracts corruption course courtyard covered custom cutlery danny decide depict destroyed destruction dies differences dinar dipping discusses display distance divided doesnt donate driving dying easier easiest eat either elsewhere established ever everybody evidence example expanded expected expensive explains explanations ezroaot fact fair faith fall far fascinated federalization feel fights figure filled finally fists forefathers fork form forth gather gemara getting girl given gmana god gosh group grow guilt guys gwana hair hairs hamak hands hanim happened happening hara hard hasaruf hashem hassle haverot hayyugid hekdash hekdesh hickdish high holiday holidays hopefully hoping huh ill imagine inconsistencies inscriptions interesting invite israel jail katuros keep keovidinah kept killed klyneem known korot kul lashon later laws leaders leadership least leave leeks left less letters lines listing living location long look looking love lshamayim maah maalatan making man managers mcdash mcveel meaning meat megrothan men mens metal mibet middle mikveh minimize mishmarot mishnah mishum monday morning moshe musan name near necessarily negative never next nice office ohel ola olah omer ones opinion options originally others overlooking oyemibet page parva pay peel pen peoples permanent pig place planted point position pot president prime probably problem property pure quarinean quill quineum quraniyam rabbeinu rabbinic ranking reason rebanan recreation relation relevant remember reminded result robbers room rotation rough ruin ruined run saying scary scene school sell sense shalamiyim shehen shel shikmah shimelach shocked shona shul simchat sin sins skins smack sons sorry sound sounds spoons stairs steps still stoned store streets supposed sycamore taharata taken tameh tamizroah tanah tarata teid tension tenur theme thick thickness thugs ties times toada together took torah touches treasurers trouble true trunks try trying turnip turnips tzibur ulekihuna unpack used usually valuable vayubba vhikdushum vidaita visited walked wanted wasnt watch ways weakened wednesday weekly weve whatever whispers whos woke women womens works wote wrong wrote years yerichah yerichov yerushalayim yesterday yourself zahav zerot",
+ "words": 2894,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

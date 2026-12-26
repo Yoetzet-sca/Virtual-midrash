@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0pIh62ta1FI1gYCpbJ9rOC",
+ "title": "Hobot HaLebabot Episode 28",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Hobot HaLebabot",
+   "about": "Pesah greeting, dedication, conversation between mind and soul"
+  },
+  {
+   "at": 47,
+   "title": "The Soul Speaks to the Mind",
+   "about": "Soul seeking to remove doubt in serving Bore Olam"
+  },
+  {
+   "at": 95,
+   "title": "Pesukim Showing God Controls Everything",
+   "about": "Quotes from Tehillim and Sefer Eicha"
+  },
+  {
+   "at": 203,
+   "title": "Free Will and Choice in the Torah",
+   "about": "Sefer Debarim, choosing life, misvot, berachot and punishments"
+  },
+  {
+   "at": 313,
+   "title": "The Question of Free Will and God's Knowledge",
+   "about": "The core question of whether man has free will"
+  }
+ ],
+ "unsupported": [
+  "studies",
+  "raised",
+  "alongside",
+  "showing",
+  "relates",
+  "knowledge"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias studies Hobot HaLebabot and presents a question raised by the soul to the mind about the service of Bore Olam. He looks at pesukim from Tehillim and Eicha where God controls everything, alongside pesukim in Debarim showing that man chooses between life and death. The class discusses how this conflict relates to the misvot, berachot, and punishments found in the Torah.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Bore Olam",
+  "Free will and God's control",
+  "Tehillim",
+  "Sefer Eicha",
+  "Sefer Debarim",
+  "Misvot",
+  "Reward and punishment"
+ ],
+ "questions": [
+  "What question does the soul ask the mind in Hobot HaLebabot?",
+  "How do pesukim in Tehillim and Eicha show that God controls everything?",
+  "Why does the Torah give misvot if God controls everything?",
+  "If God knows all and controls everything, how does man have free will?"
+ ],
+ "quality": "good",
+ "terms": "god control man able good question soul chag free mind olam predetermined seems service torah bad borei conflict fashion however look pesukim tanakh wants allowed brings choice choose come complete continue conversation creating day deal else famous happen hashem hope idea inside jewish knows meaning months people questions sefer today unity worthy 20th ability absolute actions ahdut ahead answered asks based beezat berachot berur bore chavot choices cholam chooses class clear command commandment commandments completely conflicted continues contradict controls course created creates cure days death devarim digress doesnt dont doubt earth echa embrace even everyone fact far find fully gods halevavot half heavens hes honor imal impediment internal ketan kilalot last least life make men mitzvot move myself next nisan nothing number overcome pasuk pause perek pesach philosophical pick pipes placing point ponder predetermines predetermining problem prove punished punishment rabot release remove responds responsible reward rewarded sameach second sentiment seven sharon shavua should sins sources speak speaking specifically spectacular sponsored standing strengthen system tehillim tell tells tension testifies therefore throughout thus times tizkur told tov turn unconditional understand ushanim wasnt whatever wishes without writes writing yanzeh",
+ "words": 851,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:u7pg4as3j",
+ "title": "Kivrei HaMetim: Marking Graves & Tum'a Sources",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Marking Grave Sites and Sources in the Torah",
+   "about": "Gemara sources, Yehezkel, Halakha leMoshe miSinai"
+  },
+  {
+   "at": 152,
+   "title": "Learning from the Mesora and Stumbling Blocks",
+   "about": "tamai tamai yikra, lifne iver, trees and ohel"
+  },
+  {
+   "at": 314,
+   "title": "Ocean Parkway Cemetery and Kohanim",
+   "about": "trees over Jewish cemetery, cutting branches, Kohanim"
+  },
+  {
+   "at": 374,
+   "title": "Pesukim on Clearing the Path",
+   "about": "panu derech, vehizartem, mishmarti, fences around teruma"
+  },
+  {
+   "at": 666,
+   "title": "Evaluating Actions: Rabbi Yannai and His Student",
+   "about": "ve'sam derech, Shabbat of the regel, asking questions, Rashi and Tosafot"
+  }
+ ],
+ "unsupported": [
+  "passages",
+  "keep",
+  "proposed",
+  "rule"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi reviews Gemara passages that discuss marking off grave sites to keep people away from tum'a. He examines pesukim proposed as sources for this rule and discusses a situation with trees near a Jewish cemetery on Ocean Parkway. He also explains a Gemara about evaluating one's steps through a story of Rabbi Yannai and a student who did not ask questions before a holiday.",
+ "subjects": [
+  "Marking grave sites",
+  "Tum'a and the mesora",
+  "Lifne iver",
+  "Trees near Ocean Parkway cemetery",
+  "Yehezkel",
+  "Kohanim",
+  "Hilkhot Nidda and onah",
+  "Rabbi Yannai and his student",
+  "Classes before a regel",
+  "Rashi and Tosafot on embarrassing a teacher"
+ ],
+ "questions": [
+  "From which pesukim does the Gemara suggest marking graves is derived?",
+  "Why does a mesora have to call out that he is tame?",
+  "What problem did trees create for Kohanim on Ocean Parkway?",
+  "Why did the student of Rabbi Yannai choose not to ask questions during the class before a holiday?"
+ ],
+ "quality": "good",
+ "terms": "hes pasuk thats rabbi people ask saying should thank gemara grave road learned shabbat class didnt learn learning look question concept dont make rashi tamay therefore used evaluates interesting mark marking questions seems separate tells youre always amar around block call calls came come derech disruptive extra live man means middle obviously solo solu student stumbling theres torah watching whats word abu already become brings busy bye called cant cemetery clear cut darich different end exactly fine first good halachot hear holiday mitzvah number panu pray proper saw side standing sure tamer theyre time tumah use vsam watch words wouldnt abba able allowed another anyone approval asking began ben bothered bring bsham calling case certain change comes coming dedeh doesnt ekra even every everyone friends front game give graves guy hagadol hashem holidays ikra issues kahanim knows learns lesson levi listen longer made metzorah morning ocean opinions path pazuk period person place point pursuit rabah read reason regal remember remove salvation samara scale shouldnt sites smachta speak steps story street sudden tame tameh teach teaching tiramah tolstoy toso tosval tree try uziel walking yechezkel yosho zokhe acting actions air aleh alex answer anticipation apple applies arguing ashia asked averah aware away babu back bar barad barrier baruch believe better big bigger biyanae biyanai blind bnei bottom branches bringing byesha byishuatosh camp carrying chance chot classes clay clip consider continue couldnt cross cutting daniel days depth derigla duresh durshim early elohim emar embarrass embarrassed enter enu esau evaluate everybody expecting explain father felt find fixed focus following fun future gaining gate gets god goes gotten grades grandfather grandparents grandson grew guess hahu halakha halakhala halakhot halakot hamayikra hamechashed hasham hat haveli havem hearing hefset hejbon hell hilchot hmm hold however huh hung inyan isnt issue jay jewish jimmy jokes jump kareh ken killing king known kol kolomite koralo large later leh line listening lkhtob loki lose luck making makshaleh maksheh mama mehaqa menhag mention micro mind minute mishmat missinai mitkaptim mitzurah moon moshe move nabi name named near necessarily needed next nice nida noticed old onah ones onsparger open opposed orchotav order orhill page panel papa park parkway pasouf past pasu pasuvli perosh pesukim places play praying prepared pretty private probably prof project public pursue put qadjizim quite rabbina rabbis rabi rashat reading real realizes recording regel rip robert saiz sam samuel saraat school seeing separated server shal shall sham shhayu shirt shnei sidetracked simple sit situation snowbox somekher somewhere son soon special specific specifically speech spot starting stay students suppose supposed sveta taking talked talking talmidah tamar tamen tamid tati taught teachers tell telling texas theyve tifreshun times tirumah title tkere toast told top topic tosmo translation trees trouble trying tuma tumai tumak twice understood unless uzziad vahru vchol veomeret verrohe vhayu view vkadosh walks wants warn wasnt website went whos woman work wow yannay yesha yikrat yom yomah yomarah youll zutra",
+ "words": 2707,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
