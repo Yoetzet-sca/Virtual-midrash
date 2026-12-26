@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0rUnfXSOKNNxyR80EN2hOl",
+ "title": "Daily Mishna #7: Berachot 2:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hearing oneself read Shema",
+   "about": "Tanna Kama hearing or understanding Shema"
+  },
+  {
+   "at": 47,
+   "title": "Pronouncing words like Al Levavecha",
+   "about": "combining letters and being exacting"
+  },
+  {
+   "at": 94,
+   "title": "Commentaries and reading Pesukim out of order",
+   "about": "word meaning and order of Pesukim"
+  }
+ ],
+ "unsupported": [
+  "without",
+  "happens",
+  "handle",
+  "oneself"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berachot 2:3 regarding a person who reads Shema without hearing himself. It discusses whether one fulfills his obligation if he is not exacting when pronouncing words like Al Levavecha. It also covers what happens if Pesukim are read out of order and how to handle a mistake.",
+ "subjects": [
+  "Masekhet Berachot 2:3",
+  "Reading Shema",
+  "Hearing oneself read Shema",
+  "Tanna Kama",
+  "Rabbi Yehuda",
+  "Al Levavecha",
+  "Order of Pesukim in Shema",
+  "Correcting a mistake in a Pasuk"
+ ],
+ "questions": [
+  "Did a person fulfill his obligation if he was not loud enough to hear himself read Shema?",
+  "What happens if a person is not exacting when pronouncing words in Shema?",
+  "Did someone fulfill his obligation if he read Pesukim out of order?",
+  "Where does a person return if he makes a mistake while reading Shema?"
+ ],
+ "quality": "good",
+ "terms": "shema obligation person word fulfill mishnah words fulfilled read biyose didnt order pronounce rabbi should wasnt beginning careful certain changes correctly enough exacting hear levavecha made mistake need opinion pasuk pronounced reading saying theres understand written yatsah yourself anonymous audible back berachot big brought call commentaries connected continues doesnt end every example finishes first gimmo hakorayet halakha hamas heard heishmiya hes himself holds kama lama lamed language leozno letter loud loyatza makes masachet meaning means needs next omed omer perak perfectly pesukim realized reviyo still tanah tanakh technically tells therefore theyre turns understands yasa yatsa yehuda yosef yosei youre",
+ "words": 415,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
