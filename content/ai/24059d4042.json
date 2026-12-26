@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6J8MqI5FFWDSBH9YWAFwIS",
+ "title": "Daily Mishna #18: Berachot 3:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Simultaneous forms of tum'ah",
+   "about": "Zav, Baal Keri, mikveh, Shema"
+  },
+  {
+   "at": 48,
+   "title": "Examples mentioned in the Mishna",
+   "about": "Zav, Nidah, Poletet Shikhbat Zera, Meshameshet"
+  },
+  {
+   "at": 154,
+   "title": "Going to the mikveh for a smaller tum'ah",
+   "about": "minor tum'ah, seven days, tefillah, Torah study"
+  },
+  {
+   "at": 200,
+   "title": "The machloket on tevila",
+   "about": "serikhim tevila, Rabbi Yehuda poter, praying"
+  }
+ ],
+ "unsupported": [
+  "someone",
+  "must",
+  "remove",
+  "remains",
+  "conditions",
+  "examples"
+ ],
+ "claims": [],
+ "summary": "This class examines Masekhet Berakhot, perek gimel, mishna vav, focusing on someone who has both a seven-day tum'ah and a one-day tum'ah. It looks at whether a person must go to the mikveh to remove a smaller tum'ah while a bigger tum'ah remains for a week. The class explores whether one may say Shema, study Torah, and pray without going to the mikveh under these conditions.",
+ "subjects": [
+  "Masekhet Berakhot 3:6",
+  "Tum'ah of a Baal Keri",
+  "A Zav and seven days of tum'ah",
+  "Nidah and Poletet Shikhbat Zera",
+  "Meshameshet",
+  "Dipping in a mikveh",
+  "Saying Shema and tefillah",
+  "Ruling of Rabbi Yehuda"
+ ],
+ "questions": [
+  "What should someone do if they have both a seven-day tum'ah and a one-day tum'ah simultaneously?",
+  "Does a person go to the mikveh if only one type of tum'ah will be removed?",
+  "What is the view of Rabbi Yehuda regarding a Baal Keri who is also a Zav?",
+  "Can an impure person say Shema, study Torah, or pray before going to the mikveh?"
+ ],
+ "quality": "good",
+ "terms": "tumah mishnah rid theres days husband keri rabbi seven shema somebody woman yehuda allowed baal impurity megveh mikveh need point pray theyre time torah type zav zerah became case dip dont form impure impurities megveth meshameshet shes smaller study themselves becomes body cant clean dipping forms full intimacy man megvih mekveh menstruating next nida poletet purity raatanida side takes talk third tumaah unable without according act afterwards alone another baa beehudah berachot big bigger care certain component continue converging creates day didnt different dips discharging discussing disease either emerges even exempt extreme fluid gimel happening hes higher himself holding ida idah illness impossible individual intimate intimately kama kedi keriat lasts laws level linger long machloket make masechet meghver megvah mentioned minor mission morning needs nidah nowadays number omission order perek period person persons polete poter prayer purified question raa rabbis scenario seminal shechvat shehvat shepalta shichbat simultaneously since sirichim stays take talking tanakh tefillah tevila thats though three times tshichvat types unique vav venida wait week wont zera",
+ "words": 786,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

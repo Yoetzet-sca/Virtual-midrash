@@ -1,0 +1,90 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:69Sk9IoP0uM0K2aZA8ZS0j",
+ "title": "Mr. Sammy Saka – Pirke Abot 3:5 “Every Moment in Life is a Treasure”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Pirke Abot 3:5",
+   "about": "Rabbi Hanina ben Hakinai, staying awake, idleness"
+  },
+  {
+   "at": 46,
+   "title": "Staying Awake at Night",
+   "about": "David HaMelech, Tehillim, Shabuot night learning"
+  },
+  {
+   "at": 138,
+   "title": "Rambam on Balancing the Day",
+   "about": "Eight hours of sleep, work, and Torah"
+  },
+  {
+   "at": 187,
+   "title": "Traveling Alone on the Road",
+   "about": "Commuting, trains, ferries, airplane travel"
+  },
+  {
+   "at": 280,
+   "title": "Defining Idleness and Laziness",
+   "about": "Inactive time, Rabbi Miller tapes, early mornings"
+  },
+  {
+   "at": 420,
+   "title": "Every Moment as a Treasure",
+   "about": "Taking stock, Shabbat Shubah, daily schedules"
+  },
+  {
+   "at": 560,
+   "title": "Maximizing Time Like Rabbi Akiva",
+   "about": "Rabbi Akiva's students, airplane commitments"
+  },
+  {
+   "at": 744,
+   "title": "Westdale Bet Midrash and Community Rabbis",
+   "about": "Eighth grade class, Sephardic Rabbinical College"
+  },
+  {
+   "at": 884,
+   "title": "Leaving It on the Field",
+   "about": "Bearing guilt, visiting hospitals, blessings for the year"
+  }
+ ],
+ "unsupported": [
+  "stretches",
+  "drawing",
+  "routines",
+  "importance",
+  "instead",
+  "succumbing",
+  "defining",
+  "akiva"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka examines the Mishna in Pirke Abot 3:5, where Rabbi Hanina ben Hakinai teaches about a person who stays awake at night, travels alone, and turns his heart to idleness. He discusses finding quiet stretches in daily schedules—such as early mornings, commutes, or airplane flights—to study Torah, do community work, or visit people in the hospital. Drawing on examples from David HaMelech, the Rambam, and personal routines, he discusses the importance of being productive with time instead of succumbing to laziness.",
+ "subjects": [
+  "Pirke Abot 3:5",
+  "Rabbi Hanina ben Hakinai",
+  "David HaMelech and Tehillim",
+  "Rambam on sleep, work, and Torah",
+  "Night learning and Shabuot",
+  "Utilizing commutes and travel",
+  "Rabbi Miller cassette tapes",
+  "Sephardic Rabbinical College"
+ ],
+ "questions": [
+  "How does the Mishna in Pirke Abot describe someone who stays awake at night or travels alone?",
+  "What does the Rambam teach regarding dividing time between sleep, work, and Torah?",
+  "How can commutes and flights provide opportune times for Torah study?",
+  "What does the Mishna mean by turning one's heart to idleness?",
+  "What can a person do during quiet moments to draw closer to Hashem?"
+ ],
+ "quality": "good",
+ "terms": "time night thats theyre hes might saying day people should hours morning person every life mishnah take torah community look moment plane rabbi treasure awake good great hashem myself ourselves sleep study whether dont four ill learning leaving productive shabbat telling went whos best book early eight example gave idleness laziness making minutes never remember road students studying talking tell today understand utilize wake work another ben black bless books bring busy class commuting deep definitely didnt even ferry field find forget getting guilt half involved lazy learn listening pitch recordings schedules someone spoke totally travels try year years ago allah alone amazed back bears bin boat bogged came cant classes college come days doesnt drive easy entire especially finding form give giving god guys hanina hareze headphones heart high identify inspired jet kids meaning need old opportune opportunity personally plugged probably quiet saw school self shape shavuot shubah sometimes stays sudden tapes teshubah three times told traveled turns twitter used utilized visit week wood aaron abiyah able advantage afternoon agree almost amount app applicable apt around aseh aseri ashkenazi ashwa asked asking asleep attribute available away balaila balance barahut bchanichai bderich bearing beit belayla benashor better board body born boys build bunch business bustle buy cab called capitalize car cassette certain change children city clear close closer closes clues commissioner commitment commute constituted continue couldnt course created credit daily david dead describing different distinguish divides done downstairs driver egg eighth end energy everybody everyday exact excuses ezra fall far finds first five fodograbenical football fridays front games generally germany ghaa ghai graders grow guess hakinai haler hall hananah hani happened happens happiness happy harabbim harp havent hayye health hearts help hime holidays holy hospital hour however hustle identified identifying ifidi important inactive indeed innocent jichiddi jobs keep keeping king kippur lag lagged learned lech left less letting light literally long looked love lunch make maximize may meaningful mechayet melech mexico midnight midrash midterms millers mind minds minute mishnahe mix monday nabi nothing number oclock odd office oil omer open opening order ounce outlanded outside overseas pabbs paddock padeh pantur parashah participating peace phone picket plan platointy play plugging positive positivity possible precare press private prosperity psychology questions rabbinical rabbis raised rambam rather realizing reflect reflection repentance rewarding robberies saka sasha sat saul scheduled schools sending sephardic shabbats shaping short shul single sit situations skills sleazy sleeping social someday son sorry soul spirit start starts stay staying stock stopped stresses student sunday supposed taken takes talk talked teach teaching tehillim tem tests thanks themselves theres thinking third throughout throw thursday ticking tips todays together tomorrow toussaint train translate travel traveling tremendous trying tuesday turn unbelievable uncle understanding understands unfortunately usually utilizing valuable vam visiting vote vzat watching wednesday westdale westfield whatever whole wide wifi word words yime yimite yom youre zakat",
+ "words": 2433,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

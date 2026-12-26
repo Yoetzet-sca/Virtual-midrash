@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3VeSmdaZ4RrbKevBu4cp8W",
+ "title": "Rabbi Ike Hanon – Pesahim 46b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ho'il and Hallah Ownership",
+   "about": "Rabbi Eliezer, Rabbi Yoshua, tovat hana'ah, ho'il, hatarat nedarim"
+  },
+  {
+   "at": 338,
+   "title": "Cooking on Yom Tov for a Weekday",
+   "about": "Rav Hasda, Rabbah, lashes, DeOrayta, DeRabbanan, guests"
+  },
+  {
+   "at": 529,
+   "title": "Eruv Tavshilin and Cooking for Shabbat",
+   "about": "Rabbah's question to Rav Hasda, hekera reminder, running out of food"
+  },
+  {
+   "at": 864,
+   "title": "Slaughtering a Sick Animal on Yom Tov",
+   "about": "shehita, dying cow, eating a kezayit of roasted meat, hefsed mamon"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "argument",
+  "brings",
+  "rules"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the concept of ho'il in Masekhet Pesahim, beginning with the argument between Rabbi Eliezer and Rabbi Yoshua over dough designated as hallah. He examines whether cooking on Yom Tov for a weekday brings lashes according to Rav Hasda and Rabbah. He also discusses reasons for Eruv Tavshilin and the rules of slaughtering a sick animal on Yom Tov.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Rabbi Eliezer and Rabbi Yoshua",
+  "Tovat hana'ah",
+  "Principle of ho'il",
+  "Hatarat nedarim for hallah",
+  "Cooking on Yom Tov for a weekday",
+  "Rav Hasda and Rabbah",
+  "Eruv Tavshilin",
+  "Okhel nefesh",
+  "Slaughtering a sick animal on Yom Tov"
+ ],
+ "questions": [
+  "Does deciding which Kohen receives hallah count as monetary ownership?",
+  "Why does Rav Hasda hold that cooking on Yom Tov for a weekday incurs lashes?",
+  "How does the concept of ho'il change whether an act on Yom Tov is forbidden DeOrayta or DeRabbanan?",
+  "What explanations does the Gemara give for the institution of Eruv Tavshilin?",
+  "Under what conditions is one permitted to slaughter a sick animal on Yom Tov?"
+ ],
+ "quality": "good",
+ "terms": "holiday allowed thats youre cook dont shabbat eat since food rabbi still theres whole hoil weekday cant even animal challah cooking hes designate dough lashes saying make meaning people tavshilin yeshua day doesnt first hametz kohen loophole rav should slaughter tov back case different eliezer hold level meat ownership rabbis wednesday yom allow bake care come comes coming cooks eruf friday give good holds hoyil idea need nefesh piece problem reminder started theyre though undo use whats agrees asur become blood call certain chastah concept continuing eruv everybody exactly extra force hekera himself ill instead kazayit kill knocks kosher lose makes melacha might money person prohibited reason running somebody terefa today topic treat trying vow amar annul answer attempts becomes benefit chala considered decide didnt dies difference direct doraita eating ebi enamamon entire explanation flame fresh funny given guests halacha halot happen hasta hazait hoyle huil last lchok least letting long made main means melechah mentioned mixed miyom ochil ones oraita order otherwise plan plans possibility possible question rabah rabbah rabbinic rehabilia roasted roasting run saves second seems separated sure therefore thursday time understand work worry worse wouldnt youll 46a abbas ability abiyel able abrahams actual adidi aflehol agree aligeh alma almost amarleh amarlo amnin amono amrin andrew anhoil another answered anyway apply argue arguing asked asking asks attempt available bad baked baker bakery baking balibbo ball basket bege behoil belize belonged betin better bettien biblical big bilo bishlamal bypass calling chachamim challenged chazas choose circumstance circumstances clam cold cooked cool couple course covid cow dag damaret daoraita daytime dear deciding decree defends defense deirabhanan deoraitah deorayta deoreita designates dibi die discussed discussion disrespectful dollars dooraita dorayta dorita doughier draws eaten egg else end enough erubet eruvay especially event excuse explain explanations fail falls feed figure filmi flip flu forbidden fridge function gabbana gama gazru general gets giving gmana god habits hadoraita halah hanaah hapetzah harah hasar hasda hatarat hathara heach heard heb hell honest host hoyles hundreds hungry ian ichal important indicator innovated inshallah interesting invention invited iruv isura items ive joharayta kamif kazai kazait keep kishabat kohanim laamnina later lchol learn leave leaves lechol left leg legal lehi leibowitz lest lines loke look looks machlok mad mainly making malkut mamonah mamonehu marker massech measures mechanism medumar melachot melech mention minute mishnah mishu miss mistaken moment nabah nachas nedarim never next nidaleem nowadays nullify ocha ochel offeh ofien opinion orayta ordinary organs parasha particular pasad pay peel pepsi permitted pesach places possession potential potentially prepare process punctures purpose questioning questions quick rabat rabbanah rabbanan rabi rafasta rain rakhastahu read real reasons rebbe recap recourse regular rely remain requerah require rides rinsing rip roll ruu ryo sabre safe salting saturday save sawar scam sell sen sense separate serves shakhita sharinan shechita sheelah shemayom shield shinin shot shouldnt shua sick sickness side sins slaughtering sleep sli speaking special specific specifically sra starting stole stuck sufeq supposed suvar switch tafshilin tafshimin tafshin takanat take takes talk tameh tavshilim technically tell thank thousand three tomorrow top torah total tovat tovatana transgressing tuachacham tuvata types ummishumer understanding undoable undone unless useful useless uvetta veacha veruf vibaye violate violating visit vyapashal wait wanted wants weeks whatever wheel without word write yakol yashua yeshuas yesterday yezir yisrael yoshua zira",
+ "words": 3236,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
