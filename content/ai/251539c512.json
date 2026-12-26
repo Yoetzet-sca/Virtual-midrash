@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2331182666",
+ "title": "Pausing to Hear Birkat Kohanim When in the Middle of Amidah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Birkat Kohanim While in Amidah",
+   "about": "Amidah, Birkat Kohanim, hefsek, Kedusha"
+  },
+  {
+   "at": 61,
+   "title": "Shomea Ka'one and Kedusha",
+   "about": "Gemara, Rashi, Rabbenu Tam, Kedusha"
+  },
+  {
+   "at": 115,
+   "title": "Shulhan Arukh on Kedusha and Birkat Kohanim",
+   "about": "Shulhan Arukh, minhag, Parashat Naso"
+  },
+  {
+   "at": 181,
+   "title": "Is Birkat Kohanim a Misva for a Yisrael?",
+   "about": "Ritva, Masekhet Sukka, Rambam, Monei HaMisvot"
+  },
+  {
+   "at": 237,
+   "title": "The Opinion of Sefer Haredim",
+   "about": "Sefer Haredim, 613 misvot, helping a Kohen"
+  },
+  {
+   "at": 309,
+   "title": "Rabbi Feinstein and Rabbi Elyashiv",
+   "about": "Rabbi Moshe Feinstein, Rabbi Yosef Shalom Elyashiv"
+  },
+  {
+   "at": 369,
+   "title": "The View of Hakham Ovadia Yosef",
+   "about": "Hakham Ovadia Yosef, Yabia Omer, kavana"
+  }
+ ],
+ "unsupported": [
+  "positions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether someone in the middle of the Amidah should pause to listen to Birkat Kohanim or continue praying. He compares this question to pausing for Kedusha under the principle of Shomea Ka'one according to Rashi, Rabbenu Tam, and the Shulhan Arukh. He then presents different views on whether hearing Birkat Kohanim is a misva for a Yisrael, discussing positions from the Sefer Haredim, Rabbi Moshe Feinstein, Rabbi Yosef Shalom Elyashiv, and Hakham Ovadia Yosef.",
+ "subjects": [
+  "Birkat Kohanim during Amidah",
+  "Shomea Ka'one",
+  "Pausing for Kedusha in Amidah",
+  "Rashi and Rabbenu Tam",
+  "Shulhan Arukh Siman 104",
+  "Ritva in Masekhet Sukka",
+  "Sefer Haredim",
+  "Rabbi Moshe Feinstein",
+  "Rabbi Yosef Shalom Elyashiv",
+  "Hakham Ovadia Yosef on Birkat Kohanim"
+ ],
+ "questions": [
+  "What should someone do if they are in the middle of the Amidah when Birkat Kohanim begins?",
+  "How does the principle of Shomea Ka'one apply to pausing for Kedusha during the Amidah?",
+  "Is listening to Birkat Kohanim considered a misva for a non-Kohen?",
+  "What does Hakham Ovadia Yosef say about pausing during the Amidah for Birkat Kohanim?"
+ ],
+ "quality": "good",
+ "terms": "mitzvah kohanim pause middle amidah sefer youre haredim shomea words kaone listen alternatively kohen yosef berkat means necessary person should tefillah thats approach book cant conversation dealing nakdishach pausing question quiet rabbi rashi situation spectrum stop willing yisrael amida based chacham dont effectively even forbidden fulfill gemara gets hazan however intention kedusha keep kiddusha obligatory order silence theyre aleph allowed argue aruch called certainly choice considered continue decide doesnt end every fact following fulfillment great hakaone hefsek kaoneh kedushah keter kiddushah leave listening long mandatory matter might need others parashat perform period posek praying rabbeinu regards result shomei siman states tam understand whos writes zayin 16th absolute absolutely accepted according adonai aflamet ago aharonim akshay amen amor another answer anyone applicable approaches appropriate argues aseh asked asking assume avteber backward bank baruch beracha bet birkat bitsido bkat bne center century charedim chazan chet circumstances cited comes concludes conduct constitute context contrast daflamid dalet davkaf days debate defla derived determine different dismiss either eliashiv else envision exactly example explicit extremes feinstein found friends fry fulfilled garev gives goes good grandfather groove hacham haflaa hafzik halacha hamasechet hamitzvot hamudbet hananiyam hanaruch hand harambam haredims hasham hatam havsek hearot hefzerk hefzik helping hifseh hipseek hipzach hold honored hoshesh idvar important indeed instruction interruption isnt katkwani kavana kavanah ketir kivodo kofdalid kol koranim kotev lack lahalacha lahem landing last leaves lehalacha libracha literally longer mainstream major majority make makes mandate masechet massechitzuka mavsik may mention mentioning mevhet midst minhag misayya mishnah mitzvot monei morning moshe naso necessity needed needs nice notes noteworthy noticed occasion omichelik omission opinion part pasuk people perek performance persons point points primary principle proper proud psalm quote quotes ramification rav read rechot respect responsibility rishonim ritva safik saif saying second sfat shaliyah shalom shohan shouldnt shulchan sibor side significance significant simply small sofer solved someone somewhat somewhere speak speaking specifically start step still strength sukhah summarize take therefore thereof throw tibikat tifilah time tosfot transfer turn unquote utterance vad vadeh vadiyah vadya vealam veamen view wavad weeks whether write written yabiyo yashif yaya yod zichrono zotan",
+ "words": 1555,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
