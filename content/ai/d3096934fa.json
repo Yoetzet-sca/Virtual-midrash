@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2285419625",
+ "title": "Yahass - Making \"Poor Man's Bread\" (1)",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Matzah as Poor Man's Bread in the Gemara",
+   "about": "Derashot in Masekhet Pesahim and Berakhot, broken bread, Rav Papa"
+  },
+  {
+   "at": 51,
+   "title": "The Timing of Yahas in the Shulhan Arukh",
+   "about": "Breaking matzah early, Shulhan Arukh, Tur, Bet Yosef"
+  },
+  {
+   "at": 100,
+   "title": "Reasons for Early Yahas and the Rambam's View",
+   "about": "Displaying poor man's bread, engaging children, Rambam in Hilkhot Hamets UMatza"
+  },
+  {
+   "at": 209,
+   "title": "Rav Hai Gaon and Ritva on Broken Matzah",
+   "about": "Whether broken bread is mandatory, Rav Hai Gaon, Ramban, Ritva, Ran"
+  },
+  {
+   "at": 325,
+   "title": "Reviewing the Views on When to Break Matzah",
+   "about": "Summary of reasons for performing Yahas before Maggid"
+  },
+  {
+   "at": 388,
+   "title": "Remembering Humble Beginnings on Leil Pesah",
+   "about": "Dichotomy of freedom and servitude, father's story, humility amid success"
+  }
+ ],
+ "unsupported": [
+  "step",
+  "pesah",
+  "talmudic",
+  "principle",
+  "offered",
+  "reflects",
+  "dual",
+  "freedom"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores the step of Yahas at the Pesah Seder and the Talmudic principle designating matzah as poor man's bread. He compares the standard practice of breaking the matzah early in the Seder with the view of the Rambam, detailing explanations offered by the Rishonim and the Shulhan Arukh. He also reflects on the dual themes of freedom and remembering humble beginnings on Leil Pesah.",
+ "subjects": [
+  "Yahas at the Pesah Seder",
+  "Matzah as Lehem Oni",
+  "Masekhet Pesahim and Masekhet Berakhot",
+  "Shulhan Arukh on breaking the matzah",
+  "The Rambam on the timing of breaking matzah",
+  "Rav Hai Gaon and the Ramban",
+  "Ritva and Ran on breaking matzah",
+  "Arousing the questions of children at the Seder",
+  "Balancing freedom with humble beginnings"
+ ],
+ "questions": [
+  "Why is the matzah broken at Yahas rather than right before eating it at Mosi Matza?",
+  "What does the Gemara derive from the Torah's description of matzah as poor man's bread?",
+  "How does the Rambam's ruling regarding when to break the matzah differ from that of the Shulhan Arukh?",
+  "What explanation does the Ritva suggest based on Rav Hai Gaon for breaking the matzah early?",
+  "What spiritual lesson is drawn from keeping broken matzah on the table during the celebration of freedom?"
+ ],
+ "quality": "good",
+ "terms": "matzah broken bread poor seder leil break earlier mans should course harambam moment pesach time youre although breaking complete gemara need rav thats always even man masah words already alternatively berachot berakha children comes definition dont eating full gaon hand humble later look maran maseche matzot necessary papa pesachim reasons recalling speaks street theres use vav yahas yishonim ask aware beginning beginnings berachah berakhah bprusa conversation dav days dichotomy either familiar feel flyers following free haggadah initially inspire interestingly involved kadesh lechem lechemoni loaf make making masechet means mutbet never order people per person practice question reality realize reason reasoning remember ritva shil still successful suggested suggests supposed take tandem tet though three torah urchatz used wasnt writes yahatz able accept accordingly act affliction afkan aflametet agreed aharkach ahaz akhilat alav amar amitila answer appear appropriate aroused aruchin asah atinokot away ayin bam bank barachah baruch based basing beautiful beit beracha brought bshaah calling cant carefully case celebrating commentary constantly continues contrast definitively derasha derashot describe describes designate detail difficult dignified doesnt downtrodden drinking early eat egypt engaged enjoying every exactly explaining explains family father feeling field follow front fully fundamentally gave generally gimal given gives giving goes good grateful gratitude haa haai haaret hadaat hai haigar hakadosh hakol halachah halakha half hametu hands haram harambams hashalom heart hes hesech hilkot himself holidays household hovah however importantly impoverished inappropriate indeed individual interpretation issue jack karpas kav kehalach koftet kolbo kov lalachan lastly leaning leel leov lfanecha life likewise listen living looking maani maanya magit mahlokah maintain maintains mandate manishtana maron maror masech masecheh matav matayin matza may members message met mevarech might min mindset mitzvah modim morning mosi mosileh munachim nachmani name needs netilat nifzak night normally oni opulence pain particularly perikchet place point prior questions quite quoted ramban ran ranks rationale read recalled rejoicing remembered remembering remind reminds rich rise rishonim rosh saif saying seden servitude several seyder shabbat shana shedarko shem shohan siman simple simply sitting slice speak specific specifically split splitting standard standing statement success table taf taking talk talking tell terms third times today together told try tur turned typical uncles understand uniquely upon vava walked washed washing wealth wealthy whatever whats wine wonderful working world written yachas yachat yadahim yadaim yahat yishalu yosef young",
+ "words": 1533,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

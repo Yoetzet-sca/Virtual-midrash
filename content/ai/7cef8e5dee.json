@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4967",
+ "title": "Pirkei Abot Perek 1 minsha 1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Pirkei Abot and Dedication",
+   "about": "Series introduction during the Omer and the commentary Anaf Es Abot"
+  },
+  {
+   "at": 97,
+   "title": "Mishna 1: The Chain of Transmission",
+   "about": "Reading Mishna 1 and tracing the transmission through the Anshe Keneset HaGedolah"
+  },
+  {
+   "at": 194,
+   "title": "Moshe's Humility and Sinai",
+   "about": "Learning humility from Mount Sinai and why Moshe Rabbenu was chosen"
+  },
+  {
+   "at": 382,
+   "title": "The Necessity of Torah Shebe'al Peh",
+   "about": "Forty days on Har Sinai, Oral Torah, and historical transmission to Bayit Sheni"
+  },
+  {
+   "at": 599,
+   "title": "Hevu Metonim BaDin: Patience in Judgment",
+   "about": "Stories demonstrating patience and discernment in resolving court disputes"
+  },
+  {
+   "at": 884,
+   "title": "Teaching Many Students and Making a Fence",
+   "about": "Bet Shammai versus Bet Hillel and the purpose of a seyag laTorah"
+  }
+ ],
+ "unsupported": [
+  "study",
+  "tractate",
+  "emphasizing",
+  "humility",
+  "dedication",
+  "necessity",
+  "patience"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer begins a study of Pirkei Abot by examining the first Mishna of the tractate. He explores the transmission of the Torah Shebe'al Peh from Moshe Rabbenu through the Anshe Keneset HaGedolah, emphasizing Moshe's humility. He then explains the three instructions of the Anshe Keneset HaGedolah regarding judging patiently, teaching many students, and making a fence around the Torah.",
+ "subjects": [
+  "Pirkei Abot 1:1",
+  "Torah Shebe'al Peh transmission",
+  "Moshe Rabbenu",
+  "Humility of Mount Sinai",
+  "Anshe Keneset HaGedolah",
+  "Hevu metonim badin",
+  "Rabbinic court stories",
+  "Ha'amidu talmidim harbeh",
+  "Bet Shammai and Bet Hillel",
+  "Asu seyag laTorah"
+ ],
+ "questions": [
+  "Why does the Mishna state that Moshe received the Torah 'from Sinai' rather than from Hashem?",
+  "Why was Torah Shebe'al Peh given orally rather than fully written down from the start?",
+  "How does a judge practice patience and careful investigation in court cases?",
+  "Why did Bet Hillel advocate teaching Torah to every student?",
+  "What is the significance of making a fence (seyag) around the Torah?"
+ ],
+ "quality": "good",
+ "terms": "torah moshe next back thats coin generation guy hashem humble give money ill mountain rabbi story therefore wine doesnt first idea make mishnah world years around bet brings hes hole keep mitzvot neviim patient people reward didnt dont hagdolah handed hide means received sinai smart talking teach theres time understanding youre able came cellar claiming day fence found front important knesset look midrash need part person small someone sure take three times transmit worker away bobby called chacham comes course days done everybody explanation fact father given goes haughty hillel learn listen merchant minute minutes mitzrayim never notice paro peh please put recording saving should siag sign simple somebody sorry start taught tell whats alone anshayi anybody avot azariah bayit bayt beautiful beginning behaves benefit boss boy built call calls carefully checked chizuk chose come concerned difficult directly else enough explain familiar feel figure gives guess hope hundred interesting jew judgment knowing knows later leolam letter looks lying made marketplace masoret matan mountains must nobodys order outside pasuk pentekei period perush pick picks point proper purpose rabbeinu rabi read reason rewarded saying sends shaliyach share shebekhtav shemai shini since somewhere son speak starts stories talk telling tells thousand took try unshakeness use verbally wallet whatever whole without wonderful words wow yehoshua yeshua yisrael youll yourself achi actual added admits adonai air akov aleph allow allowed along alpeh already always amen anaf anshay anshekh anshikris anyway appointed approximately argument asks asu asus atav available ayyad azab badin bai baitchit barrels baruch battling become besides besinai best betin better beyond bidin biggest bikhtav bkavot book bottom broke build burning bush cant chain character chav checkness children chokhmah chosen close coming conceited conclusions consider consisted continue couple dagdullah daniel declare deeper desert details determine digduk dignified dishon drink elders eli english enjoyed entire esther etzavot even explanations extra extremely ezra favor fell finally flaunt four free function galud gamliel garbage gat gdolah gemara generations gmanah gold gone good goyim haba hadesi hagai hagdola hagedola hakarat halakha hananiah hand hanging hashaba hasinai hasofair hathaway head headed hebrew hevu hevum hidur high highly history home honorable humbly ideas impossible inflated instructions intentionally introduction investigate israel ive job joshua judge judging jumping jumps kedim kibel kibir kneset knew lan lancheh last lasted latorah leave lesson liar link listening literally lives long longer lords loss lost loud louder love lowest lunatic lysa mahlok makes man meaning meet megillah members mentioned metonim metunim miracles misara misarua mishael mishnayot misinai mission mitzvah moneys moved mugmanan musad musiman needs nesich nevertheless new nice nights omer omir ones ourselves passed pat pay perakim picked pirkei pocket ponder poshim possible practically prayer properly prophets protect protecting pushed questions rabban rabia rasha rashi reach receive recommended required requirement responsible rest rummaged sakhar salary sanhedrin sat saw screaming scroll seats seemed sefer sent shady shaliyah shalom shammai sheba shebe shebech shedekhtav sheikh sheikniss shekhinah shem shema shinih shopkeeper shunih side signs situation smallest sometimes speaking spill started starting statements still stole strongest students tadorot tagdolah talmid taloi tav teachers teshuvah thank though thousands throw today together top toward trait traits transcribed translated translation truth turned umisaral understand unkosher upon uzekimim vajah vajayala vashalom verbal wanted wants weeks welcome weve wheres whos widest wish wishes worked write written yag yahshua yayin yechidim yemeha yerida yetziat yetziyach yishon yohana youve zakaynin zekeinian zekhaliyam zichut zikanim אנוכי כאלך פרו",
+ "words": 3112,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

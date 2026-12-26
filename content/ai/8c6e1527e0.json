@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4981",
+ "title": "Pirkei Avot Perek 1 minsha 6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Yehoshua ben Perahiyah and Nittai HaArbeli",
+   "about": "Perek Aleph Mishna Vav, Nasi and Av Bet Din"
+  },
+  {
+   "at": 69,
+   "title": "Yehoshua ben Perahiyah and Yeshu",
+   "about": "Yanai HaMelech, Alexandria, inn, niddui"
+  },
+  {
+   "at": 236,
+   "title": "Ase Lecha Rav",
+   "about": "halakha pesuka from one rabbi, pilpul from multiple rabbis"
+  },
+  {
+   "at": 394,
+   "title": "Kne Lecha Haver",
+   "about": "acquiring friends, giving respect, friendship"
+  },
+  {
+   "at": 456,
+   "title": "Dan Lechaf Zekhut",
+   "about": "judging favorably, midah keneged midah"
+  },
+  {
+   "at": 579,
+   "title": "The Vilna Gaon and Rabbi Yehuda Leib",
+   "about": "debate with Karaites, king of Poland, shoes, blessing"
+  },
+  {
+   "at": 842,
+   "title": "Rabbi Yehuda Asad and the Coin",
+   "about": "Ketav Sofer wedding, Mahasit HaShekel, tefillah"
+  }
+ ],
+ "unsupported": [
+  "versus",
+  "helps",
+  "emphasize",
+  "leib"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the teaching of Yehoshua ben Perahiyah in Pirkei Avot to make for yourself a rabbi, acquire a friend, and judge every person favorably. He discusses learning halakha from one rabbi versus learning logic from multiple rabbis, and how showing respect helps acquire friends. He also shares stories about the Vilna Gaon and Rabbi Yehuda Asad to emphasize judging people favorably.",
+ "subjects": [
+  "Pirkei Avot Perek 1 Mishna 6",
+  "Yehoshua ben Perahiyah and Nittai HaArbeli",
+  "Learning halakha from one rabbi",
+  "Learning sevara and pilpul from multiple rabbis",
+  "Acquiring friends through respect",
+  "Judging every person favorably",
+  "the Vilna Gaon",
+  "Debate between Rabbi Yehuda Leib and the Karaites",
+  "The Ketav Sofer and Rabbi Yehuda Asad",
+  "Story of the missing Mahasit HaShekel coin"
+ ],
+ "questions": [
+  "Why is it recommended to learn practical halakha from one rabbi?",
+  "How does a person acquire a friend according to the Mishna?",
+  "What happened when Rabbi Yehuda Leib debated the Karaites before the king?",
+  "Why did Rabbi Yehuda Asad ask to delay the search for the Mahasit HaShekel coin?"
+ ],
+ "quality": "good",
+ "terms": "rabbi coin person jews shoes thats learn youre ben king please theyre around dont friend mishnah rabbis come hes hour means need story told wait back done found friends guy half make people therefore acquire better care didnt doesnt karaites respect start wedding whats yeshua always call favorably first forgot goes hand happened hashem kings lecha look move name nice palace pocket praying purchase rav real search somebody someone student suspect take time torah yourself allowed angry anyway ase ask bless came choose comes even gaol gets god good judge judging known language laws lech minutes mivilna nasi next nittaya opposite order perahiyah pressing realize received representative shekel speak started starts table teacher tell theres times true understanding used went whatever wheres wife wouldnt yahushua yeshu accept alecha along analyzing another anymore arbeli assume avot basic betin brother brought burning bush chavir coming corner create cut day debate decided doors effort eventually every everybody explain feel find flustered forgiveness front garbage gemara give given gmanah government halacha halakhot hang historical house kill later laughing law leave looking mahasita majesty minute missing money motives nidoi nobodys oto pass passing perachia pirkei place point priest prior properly put rab rare realized sapling saying scenario shabbat shimon should side simple slide staring style successful sure suspected takes taking tells thieves today turns ulterior understood usually wow yanai youll 19th abeddin abim able absolutely abudazara accepting accusations adam adeli adif admits advice afterwards against ahava aleph alexandria amen analysis anybody anytime appease appeased application applying april army asa asad asha asked automatically avila away awe ayat babylonian background ball beautiful becomes beginning behave beit believe best big bin blessed blesses book bucky business called cant careful carry case chachamim chatan chavad chavar chavzichut check chetach choice chosen christians claiming cleaned cloth clue coins comfortable community compare connect connected continuing course courtyard crazy crying cute davar days debates decide derich different dish doll earn educated elohei else embarrass embarrassing empty enough entrance everybodys everywhere exact exactly expensive eyes fake families famous feelings fell finally fine follows forget forth friendship fully gaon gaum gave gbarah gemana general generation gift giving golem greater guest guests haarbeli halachot ham hamelech hamikdash hands hangar happen hard hava haver head heres hint hinted history holding honor hot however huda idea ill important inn interesting invite invited invites israel issue joshua journey jumps karait karaite karaitic karite kedeh kemo kept ketav kiblu kid kiddad killing kinds kne knelecha knows kolha late learning lecharav less lev level lib lie liked limud listed listen literally lived lives lkav lock locked logic looked lshalom mabill machasit mafi mahasei mahatid mahtid makes making married masoret master meal meaning mehim message midah middle might min mine minhag mishten misunderstood monetary morning moshe mubil multiple must named nature near nearby nothing obligated obviously old omer opening opens opinions opportunity original ourselves part pashut passuk peace perachiah perachiyah perachyat perahia perek peric permission persons perspectives pesuka picked pilpul pirusha planted pockets poland polish praise praising prakhiyah pray problem proved pulls pushing puts questions rabbim ran raui read reads reason reasons represent respectable robber root round runs sanya screaming second sent series servants settled shachach shakhachte shall shalom shamash shammayim sharing sharp shehaya shema shemaim shetach shetekne shock show showing sister situation sixth smart sofer somebodys somehow sometimes somewhere sonia special spoken stands staying still stole stopped students sudden supposed suspects svarah system taken talk talking tarkecha tazim teshuva thank though thoughts thousand tommy took tool touch tree trust turn tuyabha ukeme understand unfortunately usurp vahaya vav versed vilna vlood vnitai vvedan vyatsiyek waiter walked walking walks wants water ways whatsoever whenever whoever wise woman women wonderful words works world worst worth wrap wrong yahu years yehoshua yehuda yehudah yehushua yerushua yisrael yivarechotcha youve zikhot",
+ "words": 3089,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
