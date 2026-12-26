@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:gzqf9grxm",
+ "title": "שבת מלכתא · Class 4",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Midrash of Har Sinai",
+   "about": "Sefer Shabbat Malketa, quiet at Har Sinai, birds and Malachim"
+  },
+  {
+   "at": 47,
+   "title": "Hearing the Voice of Hashem",
+   "about": "Clearing the fog of worldly noise to hear Hashem"
+  },
+  {
+   "at": 100,
+   "title": "Resting on Shabbat and En Od Miballado",
+   "about": "Stopping mechanics of the world, recognizing Hashem, meaning of Shabbat"
+  },
+  {
+   "at": 196,
+   "title": "Shabbat as Hashem's Name and Abodah Zarah",
+   "about": "Shabbat as Shemo Shel HaKadosh Baruch Hu, breaking Shabbat as rebellion"
+  }
+ ],
+ "unsupported": [
+  "allows",
+  "exists",
+  "called",
+  "miballado"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses teachings from Sefer Shabbat Malketa, beginning with a Midrash about Har Sinai where all birds, animals, and Malachim were quiet when Hashem gave the Torah. He explains that Shabbat allows a person to stop worldly distractions and see the truth that nothing exists besides Hashem. He concludes by explaining why Shabbat is called the name of Hashem and why breaking Shabbat is considered like serving Abodah Zarah.",
+ "subjects": [
+  "Sefer Shabbat Malketa",
+  "Har Sinai and Matan Torah",
+  "Midrash on Har Sinai",
+  "Aseret HaDibrot",
+  "The voice of Hashem",
+  "Stopping distractions on Shabbat",
+  "En Od Miballado",
+  "Shemo Shel HaKadosh Baruch Hu",
+  "Abodah Zarah and breaking Shabbat"
+ ],
+ "questions": [
+  "Why was everything in the world quiet when Hashem gave the Torah at Har Sinai?",
+  "How does resting on Shabbat help a person recognize Hashem?",
+  "What is the meaning of the word Shabbat?",
+  "Why is Shabbat referred to as the name of Hashem?",
+  "Why is breaking Shabbat considered like serving Abodah Zarah?"
+ ],
+ "quality": "good",
+ "terms": "shabbat hashem world hashems rest theres holiday means name throughout torah comes day every noise rabbi someone thats automatically bird distractions doesnt explains giving glory greatness himself however made makes moment pesach quiet recognize silent speak stop truth voice able against animal aseret avodah away baruch batalut besides blocks book bowing breaking breaks calmness came clarity class commandments commemorating concept connect considered continuing created creator denying end entire even everybody everyone exactly example existence explain fills flu fog follows front gave give god goes good greater hael hakadosh happened har hatibro hear heard hes honor houses israel jewish kedushah keep keeps lord lower lowered malachim malketa man mazal mechanics mevatel midrash mitzrayim morning nobody noises nothing odmi oneness passed people person pinkett point power quieted rebelling refuel relaxation respect rests revelation runs saying seemingly seen served shel shemo shibita shumshin sinai somewhat spoken stops studying talking telling tells ten time today type unclear understanding vbado vehit view vivian walls wanted welcome weve wonderful word work year zarah zefer",
+ "words": 626,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

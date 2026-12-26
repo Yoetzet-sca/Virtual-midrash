@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0HW1jznvhzQDduXu4SJtll",
+ "title": "Rabbi Joseph Dana – Berachot 17b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Meto Mutal Lefanav and Loeg Larash",
+   "about": "Exemption from misvot, eating near a deceased person, loeg larash"
+  },
+  {
+   "at": 329,
+   "title": "Eating Restrictions and Rashi's View",
+   "about": "Prohibitions against wine, meat, and berakhot, Rashi on Birkat HaMazon"
+  },
+  {
+   "at": 951,
+   "title": "Aninut on Shabbat and Rashbag",
+   "about": "Status of an onen on Shabbat, dispute between Tanna Kamma and Rashbag"
+  },
+  {
+   "at": 1359,
+   "title": "Resolving the Contradiction: Rav Pappa and Rav Ashi",
+   "about": "Whether physical presence is required, approaches of Rav Pappa and Rav Ashi"
+  },
+  {
+   "at": 1664,
+   "title": "Proof from Avraham Avinu",
+   "about": "Avraham Avinu burying Sarah, defining responsibility versus physical presence"
+  },
+  {
+   "at": 1858,
+   "title": "Exemption of a Shomer",
+   "about": "Differences between a relative and an unrelated shomer guarding the deceased"
+  }
+ ],
+ "unsupported": [
+  "requires",
+  "mourner",
+  "contrasting",
+  "proof",
+  "restrictions",
+  "conduct",
+  "resolving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana examines the Gemara in Berachot regarding an onen and the exemption from misvot when one's deceased relative has passed away. He analyzes whether this exemption requires the deceased to be physically in front of the mourner, contrasting the explanations of Rav Pappa and Rav Ashi with proof from Avraham Avinu. He also discusses eating restrictions, conduct on Shabbat, and the exemptions that apply to a shomer.",
+ "subjects": [
+  "Meto mutal lefanav",
+  "Loeg larash",
+  "Aninut and exemptions from misvot",
+  "Eating restrictions for an onen",
+  "Rashi on Birkat HaMazon for an onen",
+  "Dispute between Tanna Kamma and Rashbag",
+  "Explanations of Rav Pappa and Rav Ashi",
+  "Avraham Avinu burying Sarah",
+  "Exemptions of a shomer"
+ ],
+ "questions": [
+  "Is an onen exempt from misvot only when physically in the presence of the deceased?",
+  "Why is one forbidden to eat or display misvot directly in front of a deceased body?",
+  "How do the obligations of an onen change on Shabbat compared to a weekday?",
+  "Does a shomer who is guarding a body receive the same exemptions from misvot as a relative?"
+ ],
+ "quality": "good",
+ "terms": "youre body hes front dead obligated allowed mitzvot dont thats even exempt person eat gemara shabbat away mitzvah saying theyre cant different doesnt day room good last patur relative should still according becomes contradiction else put first mishnah theres burial passes rabbi time wife words answer cemetery correct hold house people respect abraham case difference involved make means mentioned night rashi read responsibility shema sure tefillin torah whats whole applies ashi become brought called face focused funeral laws line man metoh moment opinion sarah seemingly sometimes amar amen aninut apply buried bury deal eating everyone friday gets hit home mechitsa onen opinions pasuk place question rashid shouldnt side since somebody sorry tell tells thank times try asuk avelut avinu beginning berachah berachot bmitzvah bottom breitah consistent didnt direct done drink eshomer every exactly goes guy guys implied may meat mocking morning neighbor next nothing opt passed process prohibitions rav reading remember rosh separation shomer showing tanakh though three tuesday turn veen voluntary wasnt watching wednesday whatever wine wow wrong adding against aher alav alone always anymore anywhere aval bak beochel beraitah bet braithah bright care caught communities deduce eats either electric enjoy ever everybody exemption feel focus friend friends getting give gives god great hamet hand happy havero himself israel itself kavod larash law learn learned leave lefanav loeg long luxurious making matter mechitzah mehesa mind mkveh mshamero mutal near necessarily neighbors obligation page papa pauper physical physically point rashbag reads regular relations role sarich sheh shes shomayi someone somewhere stage started state stop sunday taking talk talking tomorrow treat trying turns vim week word wouldnt yet yohanan abu act actively adds afford afterwards airport aleanu allah alright alrighty amara amishnah amud amuedbet amy around arranging ashamed ashbog ashe asher ashish ashramah asks automatically avraq azor baitah bakatam baraha baruch basad basely basis battle bayid bayit beat bebayit bebet becat bed beforehand believe benachah benachan benayah benayu beracha besides best better big bigger bikadamazon bin book boulders braitah break bring brings brother brown burying busy bye calling came catch certain change changed changes charles child choice cognizant cohen comfort coming comment commenting comments community connection continue coordinate cover creator dad daft dameh days dealing dealt death deceased deniraa detail details develop dies dip display distracted dodge dollar drops emar emazor end enemy ens eshoney etc everyones exact exclusive exemptions extra fact fall father fault feeling find finish finished flaunt food forgot funerals gamaliel game gave ghir glove grandpa guarding halakha halakhi hallelujah hamas hamotzi handles handling hands happening happiness hashem head hedef hevra hide hitter hitzah hour however huh idea ill implication imply implying inform involve ishon isnt item jesus joe kabodameh kaddisha kamaa kat kept kesutah kiri kitubah kliyat knapp kvan lead lean least lightheadedness list literally lkobro look maa maaseh mabrouk made mahlok mahloquat main major makhluk manifest marrying mazol meal mechay melchah mens meseb message method meto metumot mevarech mevarechina mezamen middle minute mishem mishnahs mock mood multiple mutalefanaavin mutually myth nah nailed need news notice nowadays obligate ochel oclock okel omer ona onah onim optional order ose oseq outside palm partition passage passover patooed patut peace peaceful persons pesach phrase pitch plans play pop praying preparation preparations previous probably problem prohibited proper prove publicly purpose purvuh puts quarterbacking questions rabban rabbis random rashids rashmagh rashmah rashvag reason recline referred regard regardless released rephrase rest rights road safe saturday second sehu senses sent separate seven sheerah shemutal shimon shomeib show signs sit sitting slice slide soldiers somebodys someones soon space specifically start stone story streamlined sun supposed suspended tahara take taken takes tanaka tatanazah taunt teach tefillah telling term terms text therefore third thought threaten told took train traveling travels tuck type tzawet tzrashi uncomfortable underlying usually various veeno veokhel veonatah veshoteh view views vot vraita walks wants wash washing wear wedding weekdays went whos wind writes writing wrote yayin year yomara yonah youll yudzayin zimun zion",
+ "words": 4904,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

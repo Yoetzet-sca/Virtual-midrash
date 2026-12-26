@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2ReUgdWYFdSQSIfQfPe5qk",
+ "title": "Mr. Sammy Saka – Pirke Abot 3:9 \"The Source of Life\"",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Examining Pirke Abot 3:9",
+   "about": "Mishna, tree, Rabbi Miller, learning Torah"
+  },
+  {
+   "at": 143,
+   "title": "Creation and Torah in Daily Tefilla",
+   "about": "El Baruch, Ahavat Olam, Shema, childbirth"
+  },
+  {
+   "at": 333,
+   "title": "Torah as the Foundation",
+   "about": "creation, science, the Rambam, Mishneh Torah"
+  },
+  {
+   "at": 524,
+   "title": "Looking at What Is on the Inside",
+   "about": "Shemuel, David, Abraham, sedaka and mishpat"
+  },
+  {
+   "at": 712,
+   "title": "Staying Away from Falsehood",
+   "about": "Shaare Zion, Hakham Baruch Ben Haim, Rabbi Raymond Beyda, Mishpatim"
+  },
+  {
+   "at": 868,
+   "title": "Torat Hayim and Having a Good Heart",
+   "about": "Masada, foundation of Torah, bet and lamed"
+  }
+ ],
+ "unsupported": [
+  "beyond",
+  "appearances",
+  "choosing",
+  "honest",
+  "associations",
+  "tefilla"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka examines the Mishna in Pirke Abot regarding someone who interrupts his learning to say how beautiful a tree is. He explains that while a person can come closer to Hashem through creation and science, Torah is the foundation and source of life. He also discusses looking beyond appearances, choosing honest business associations, and living with a good heart.",
+ "subjects": [
+  "Pirke Abot 3:9",
+  "Rabbi Avigdor Miller",
+  "El Baruch and Shema",
+  "Creation and science",
+  "the Rambam",
+  "Mishneh Torah",
+  "Shemuel and David",
+  "Sedaka and mishpat",
+  "Hakham Baruch Ben Haim",
+  "Rabbi Raymond Beyda",
+  "Perashat Mishpatim",
+  "Torat Hayim"
+ ],
+ "questions": [
+  "Why does the Mishna treat someone who pauses his Torah learning to praise a tree so harshly?",
+  "How does the order of the berakhot before Shema show the relationship between creation and Torah?",
+  "Why did Shemuel choose David over the other sons of Yishai?",
+  "What lesson did Rabbi Raymond Beyda teach about staying far away from falsehood?"
+ ],
+ "quality": "good",
+ "terms": "torah foundation forget hashem thats people good involved important rabbi talking time beautiful class creation learning never put theres amazing away creations day life love make run shema source sure world baruch didnt dont give hashems hes look mishnah remember tree used words act body bring children closer come great idea might next ocean opportunity order raymond road science sons stay thank walking went whats whole always aside beda brooklyn bucks cassette cells done everyone far feel felt guy house king lesson live mashed miller outside parkway person potatoes saw saying someone stake start sun sunrise take thanking treat wonderful word wow wrote acts basement beahava benah cant certain chacham charity check childbirth climb command community constantly david different doesnt earth else end eventually every families family famous fish friends giving guidebook guilt half harsh heart hills inside insight israel ive keilo knew knows lamed last laws learn letter lishib long looked masada million need nice old ourselves part realize related reviewing righteous seeing separate shadash shekhet shmohah shouldnt siddhartha soul sounds studying tapes techak three title today todays tov unbelievable use walk watch ways whos wife within work wrong yeshiva youre abba abit able abraham achem acknowledge acknowledging adaptive afternoon afterwards age ahavat alam allah almost amar amazingness amela amos anoint another aram arbi architectural around asher ask asked askil associate avap avim avin babies baby back beaftah bears becomes beginning begins bekatub berachor best bet beth betuva birth books brain brand bunch buses business called came car chanaa charecion chayera chazan childrens clip closeness coach collecting comes coming commandments comments conduct considers conte context couch couple created croatia daughter daughters days deal dealing decades dech deel definitely demanding dinner divine downstairs dressed easy elohim enjoyed entire essence ethics even ever everybody everyday exact expert explained explanation false falsehood fields figures finally find finding first flowers focus forgot form found french fries front gave gemara getting gives god goes goodness gorgeous grandmas grandparents grapes greatness grew guess hack haddes hadnt ham handbook handsome haq hayab hayim hazekah hear help helpers himself holocaust home hope hour household ideas ikar ilan ill immediately initially interrupts items jeffrey justice kayak key khamush khoyon lab lama lathams lay lech left level lies light lights listen listening lives living lobby looks lord lost loved maan maggie making maleh man manashar manyan march marry mary meal means mechadosh medivah mer messiah minutes mishna mishnas mishneh mishpatim mit moh month moon mountain moved name navi near night ninth parasha parents park partners pass passuk pennies perek personal perush pharaoh places plans plowed portal prayer preceded questions racham rambam rav ready realized red religion rest restaurant review reviews rez righteousness room running salmon samhissah sammy second seems sense seven shabbat shalomona shame shams shape sheker shekinah shem shemuel shit should show shulchanan shwaneh siddharthas similar simple sings sir sketch sleep sound spoke standing state steak stop stops strong study stuff summarized summary sunset surface sushantar talks tami tamiyamah tamut tashem taught techa tehach tehrani tem terchak tested third thrown times told tomorrow took torahs track trees try turn umana understand ven ville vshoneh walked walks washington wauken wintertime wolfs woods yaakov yad years yshem zeh",
+ "words": 2734,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

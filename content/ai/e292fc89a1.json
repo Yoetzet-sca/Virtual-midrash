@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:7trupf468",
+ "title": "שבת מלכתא · Class 7",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Concept of Malkhut and the King's Crown",
+   "about": "Sefer Shabbat Malketa, midda of Malkhut, Rambam on a king's keter"
+  },
+  {
+   "at": 91,
+   "title": "Exalted Above and Present Within",
+   "about": "The dual nature of divine royalty, leadership, hesed, mishpat, and emet"
+  },
+  {
+   "at": 185,
+   "title": "Revealing Malkhut Shamayim in the World",
+   "about": "Praying for Hashem's greatness to be shown, the purpose of creation"
+  },
+  {
+   "at": 286,
+   "title": "Recognizing Divine Providence in Daily Life",
+   "about": "Divine assistance, awareness of Hashem's control, complete Malkhut"
+  }
+ ],
+ "unsupported": [
+  "symbolism",
+  "drawing",
+  "sefer",
+  "malketa",
+  "exalted",
+  "creation",
+  "intimately",
+  "human",
+  "mission",
+  "recognize",
+  "providence",
+  "recognizing",
+  "daily"
+ ],
+ "claims": [],
+ "summary": "This class explores the midda of Malkhut and the symbolism of a king wearing a crown, drawing from Sefer Shabbat Malketa. It examines how Hashem is both exalted above creation and intimately present among the people through hesed and emet. The discussion focuses on the human mission to recognize divine providence and manifest Malkhut Shamayim in everyday life.",
+ "subjects": [
+  "The midda of Malkhut",
+  "The symbolism of a king's crown",
+  "The Rambam on a king wearing a keter",
+  "Tefillot for Malkhut Shamayim",
+  "Hashem being exalted and dwelling among the people",
+  "Hesed, mishpat, and emet",
+  "Revealing divine presence in daily life",
+  "Hashgaha and divine assistance in the world"
+ ],
+ "questions": [
+  "What does a king's crown symbolize according to the Rambam and Jewish thought?",
+  "How can Hashem be both elevated above the people and present among them?",
+  "What is the ultimate purpose of praying for Malkhut Shamayim?",
+  "How does Hashem's royalty manifest in everyday life?"
+ ],
+ "quality": "good",
+ "terms": "hashem world hashems malchut people should thats crown concept king speak able brings hes means wants work chesed control dont every kol praying rabbi royalty someone whos among aware become bring charge comes controls everyday explained explaining goed good greatness hand however inyan itself life living mal moment person pray raised regular seen shabbat show shows sometimes understand wear weve whats within abilities abshym adamot ale another anyan automatically avodatenu bchol beauty betoch call called chashuv class come coming complete contradiction country course day emet end endless ends everyone explain explains explanation fashion fruition haam halacha halakha haolam head heads help hem higher involved israel ketel keter kingdom kingship least lecha live lives lmaaseh maavayoh manifest manifests marchut matter melucha mentioned midah middots mirror mishpat mixed morning nalkita need nothing order part peoples pinkas place presence rambam represents required rest revealed saying second seder separate set shamayim shem shmaya shown siatad simply specialness starting tachlit tefillah tefillot tefilot tenu theres together true trying unfortunately vanyan vashalom vemet vezei ways wears webb welcome whole wonderful yearn",
+ "words": 854,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

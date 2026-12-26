@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1UWW5BEOHeblbr3JNvnHqh",
+ "title": "Rabbi Ike Hanon – Pesahim 55b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Removing Animal Dung on the 14th and Hol HaMo'ed",
+   "about": "Resolving a contradiction regarding sweeping dung to the side versus carrying it out to the dump."
+  },
+  {
+   "at": 220,
+   "title": "Dispute Between Abaye and Rava",
+   "about": "Abaye's distinction between the 14th and Hol HaMo'ed versus Rava's explanation of a courtyard that resembles a stable."
+  },
+  {
+   "at": 381,
+   "title": "Bringing Utensils to and from a Craftsman",
+   "about": "Examining the contradiction between Pesahim and Mo'ed Katan regarding taking items to and from an artisan."
+  },
+  {
+   "at": 530,
+   "title": "Resolutions: The 14th vs. Hol HaMo'ed and Trusting the Craftsman",
+   "about": "Rav Papa's testing of students and the two suggested answers for retrieving items from a craftsman."
+  },
+  {
+   "at": 728,
+   "title": "Baraita on Supporting an Artisan in Need",
+   "about": "Rules for paying a craftsman who has no food and retrieving items discreetly if there is fear of loss."
+  },
+  {
+   "at": 924,
+   "title": "Evaluating the Explanations",
+   "about": "Why the Gemara questions the trust distinction and reverts to the difference between the 14th and Hol HaMo'ed."
+  }
+ ],
+ "unsupported": [
+  "passages",
+  "masekhet",
+  "dealing",
+  "labor",
+  "activities",
+  "permitted",
+  "fourteenth",
+  "nisan",
+  "hamoed",
+  "apparent",
+  "resolving",
+  "rulings",
+  "rules",
+  "transporting",
+  "workshop",
+  "dispute",
+  "resolutions",
+  "artisan",
+  "evaluating"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses passages from Masekhet Pesahim dealing with labor and activities permitted on the fourteenth of Nisan and Hol HaMo'ed. The class examines apparent contradictions regarding cleaning animal dung from courtyards and stables, resolving them through the rulings of Abaye and Rava. Rabbi Hanon then analyzes the rules of transporting utensils to and from a craftsman's workshop, comparing Pesahim with Masekhet Mo'ed Katan.",
+ "subjects": [
+  "Pesahim 55b",
+  "Cleaning dung on the 14th vs Hol HaMo'ed",
+  "Tirha on Hol HaMo'ed",
+  "Abaye and Rava",
+  "Transporting utensils to and from a craftsman (bet ha'uman)",
+  "Contradiction between Pesahim and Mo'ed Katan",
+  "Trusting a craftsman (ma'amino)",
+  "Assisting an artisan who has nothing to eat"
+ ],
+ "questions": [
+  "What is the difference between how one may clear animal waste on the fourteenth of Nisan versus Hol HaMo'ed?",
+  "How do Abaye and Rava resolve the contradiction concerning sweeping animal waste in a courtyard?",
+  "Why does one source permit transporting items to a craftsman while another source forbids it?",
+  "Under what circumstances may a person pay a craftsman or retrieve items from his shop on Hol HaMo'ed?"
+ ],
+ "quality": "good",
+ "terms": "thats dont answer courtyard bring house pick youre allowed 14th thank hes moed trust brush contradiction stable oed remove take cant doesnt katan money side theres work back different even first gave good home meaning mishnah pay saying talking call dung garbage guy holiday kelim leave make need read second sides whats animal difference dump eat else halam last people question sleep somebody believe cool craftsmen done dots drop dropping give goods guys kan melacha mentioned molichin needs next papa pitcher point prepaid problem rav referring saw sell still stolen stuff sure theyre though time tircha tov wait whether wool yom able accumulated another around became becomes brought buy chat chicken cholam contradictory craftsman cup depends erev exactly examples excrement excuse fabric filled gemara gives gwana harry heap hmm holomoyed hulamued involved jeremy kelimi laughter line looks may moet move muqsa needed nothing order phone pile privately proof purpose push rava rejected resort screen sheba sneak somewhat sounds story sweep taking talk times torah totally transacting turns uman use used utensils walked whole worry wrong abayahs abayya abeyas abhay act ahmad amara arbaasad ashi ask asked aval avalot away aziz baauman bag bcholo beginning beraitah best betah betahuman betasavah better braitah bringing broke bshenom butt buying called cash catan chaceal chase chaser chasing cholm cholom cholomoyed clean clothes coming commentaries compare contractors create creative dalit danny day decide didnt differentiate disposal donkey drive duman dye dyer easy eds eggs either enough explain explicitly face factor fell fixed food forgot forth front funny garment gaurfim gets glass gmanach goshen gotta great gufakasha gum hacer hal halachot ham hamino handymen haoman happens haro hatzer hey hide higher himself hold holom holomo holoshomoyed hoshesh hug hulam ill internal issue itself ive kaan karefet kasha kendah killing knows left lenient lines long los lose lost maamino machloket made makers malikin maritain mars means meant messy mibet mibiin mila mitachat miviyim monday mviim nasa nearby necessary new night noten notice number nun obvious offer often oman omans park part paying person pesach pesachim peshat picking pickup place please possibilities possibility presumably purely put quote rashi ravah ravazs raymond raymonds receipt record rejection reliable repeat responded rule runs salvageable saravaz sawd scared school scroll semer serve shamued shevarefet shibahat shirt shoot shout show sir sister sketch sketchy smoothly sometimes soon sorry source started sultan sultons support sweeping takatani technically tell telling terms test tested text texted thanks theyll third thirds thought tidcha tirchan topic towards trustee trusting tsemer turned twice umana unless unsalvageable usually vachikamar versus vhatanya vim vloh wants wasnt welcome went werent west whenever wild woman word working worried yet youll yudalid zabel zever האומן וmewiin כלים מבית",
+ "words": 2931,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

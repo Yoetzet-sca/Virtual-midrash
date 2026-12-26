@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:cyzvwdnu7",
+ "title": "שבת מלכתא · Class 6",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Malkhut and the Reflection of the Moon",
+   "about": "malkhut fruition sun moon reflection"
+  },
+  {
+   "at": 95,
+   "title": "David HaMelech and Kelal Yisrael as Conduits",
+   "about": "david hamelech shechina hesed tov"
+  },
+  {
+   "at": 142,
+   "title": "The Moon Becoming Small and its Future State",
+   "about": "ha maor hakatan midrash two kings crown"
+  },
+  {
+   "at": 238,
+   "title": "The Mashal of the Mirror and Transparency",
+   "about": "mirror reflection transparency malkhut shamayim"
+  }
+ ],
+ "unsupported": [
+  "serve",
+  "self",
+  "greater",
+  "clarity",
+  "transparency"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the midda of Malkhut, which brings things into fruition by reflecting light rather than having power of its own. He speaks about how the moon, David HaMelech, and Kelal Yisrael serve as conduits to bring Hashem's honor, tov, and hesed into a dark world. Through the mashal of a mirror, he describes how being clean of self-glory allows Malkhut Shamayim to shine through with greater clarity.",
+ "subjects": [
+  "Midda of Malkhut",
+  "Moon reflecting the sun",
+  "Malkhut Shamayim",
+  "David HaMelech",
+  "Kelal Yisrael as a conduit",
+  "Midrash of two kings and one crown",
+  "Hesed of Hashem",
+  "Mashal of a mirror"
+ ],
+ "questions": [
+  "What does it mean for something to belong to the midda of Malkhut?",
+  "Why does the moon reflect the light of the sun rather than having its own light?",
+  "Why was the moon made small according to the Midrash?",
+  "How does the mashal of a clean mirror explain Malkhut Shamayim shining through a person?"
+ ],
+ "quality": "good",
+ "terms": "malchut moon world reflect sun able hashem inyan light mirror thats theres bring speak time concept means midah shabbat called future gives glory however less reality small smaller state whats yisrael begins bnei chesed comes course creation david discussing doesnt entire essence fruition full hashems image katan learn reflects shem shine specifically transparent wanted ability allows art back become better big cant carries chazdo circles clean cleanly clouds come comparable complained concepts conduit continue created crown currently dark darkness day deep different dome donated else ends example find gadol good goyim greatness grow halebanah hamelech honor imagine interesting item itself kavod khoz kindness kings klal knot layla limited look luminar made make malgoed manifest marbe mashal mature meat middab middav midrash morning nida night nighttime nothing obviously opposite originally penkis perspective play possesses power pure rabbi rather read reflection reis seen shall shamaim shamayim shechina shines showed shows sorts starting story strength take therefore tie tov type understand vidkat ways welcome whole wonderful wont",
+ "words": 831,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

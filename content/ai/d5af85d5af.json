@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:73v2L74b4fvVlj8lAspaRM",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 2 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Ashkenazi Custom for Selihot",
+   "about": "Ashkenazim starting before Rosh Hashanah, ten days"
+  },
+  {
+   "at": 50,
+   "title": "The Rambam and Central Tefillot",
+   "about": "Hilkhot Teshuba, Vayabor, Hashem Melech, Vidui"
+  },
+  {
+   "at": 111,
+   "title": "Piyutim from After the Geonim",
+   "about": "North Africa, Middle East, country specific tefillot"
+  },
+  {
+   "at": 161,
+   "title": "Praying for Redemption from Exile",
+   "about": "Am Yisrael in exile, asking Hashem for forgiveness"
+  },
+  {
+   "at": 290,
+   "title": "Simple Tunes and Kahal Participation",
+   "about": "Catchy tunes, crying out together, Kotel"
+  }
+ ],
+ "unsupported": [
+  "hilkhot",
+  "distinct",
+  "rather",
+  "requests",
+  "allow",
+  "central"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the Ashkenazi custom of reciting Selihot before Rosh Hashanah and mentions the Rambam in Hilkhot Teshuba. He explains how different countries have distinct piyutim focusing on exile, forgiveness, and redemption for Am Yisrael rather than personal requests. Rabbi Setton also explains that simple, catchy tunes allow the kahal to cry out together to Hashem.",
+ "subjects": [
+  "Ashkenazi custom for Selihot",
+  "The Rambam in Hilkhot Teshuba",
+  "Tefillat Vayabor, Hashem Melech, and Vidui",
+  "Piyutim composed after the Geonim",
+  "Differences between North Africa and the Middle East",
+  "Anshe Keneset HaGedolah",
+  "Prayer for redemption from exile",
+  "Am Yisrael as a whole",
+  "Simple tunes for kahal participation",
+  "Selihot at the Kotel"
+ ],
+ "questions": [
+  "Why do Ashkenazim begin reciting Selihot before Rosh Hashanah?",
+  "What does the Rambam write in Hilkhot Teshuba regarding the prime time for Selihot?",
+  "Why do different countries have different piyutim in Selihot?",
+  "Why do the prayers in Selihot focus on exile and redemption rather than personal requests?",
+  "Why are the tunes in Selihot kept simple and catchy?"
+ ],
+ "quality": "good",
+ "terms": "hashem days selichot time hashanah rosh silihot ashkenazim asking coming different idea keep last mind rabbis silly yisrael capable day exile focus forgive four hes israel powerful prior salihot selihot sins start started tefillah theyre throughout tifilo tunes able add afterwards begin communities composed crying developed elul ever everybody extended gethunim good highlight kernel kippur make mention mercy month order part person pick point reaching seems shabbat silichot simple thats therefore theres together week whole youll youre accepting adim african already anbarim anshayi answer anyone areas around ask back became besides better blew bring bzalat catchy caused center chief comes completely complicated composing confessing continue country creating custom differently early eastern edith egypt emotional emotions enable eshidei essential even everybodys evokes exiled experience expression expressions fadim fancy focusing following forgiveness geonim getting giving grant group guide haelokim hagidullah heart highlights history hold hot however hukot icon ill important introduction iraq jew kahal kinesa king kotel land least libya lived living lort mahout main makes maximum melech memories mentioning mentions middle minhags morning morocco new nice night north participating participation personal personally picture piyutim place please powerfully pray prayed praying preparation primarily primary prime problem process reach realize reason reciting recognizing recordings redemption religious resigning rest saturday selahot sense shabbats shofar show sifad siliyahu since slowly sometimes specific spoke still strong success sure svaradim syria talks tefillot ten teshuvah thursday tiffy tifilotas today tomorrow trying tunisia vayavod vidui welfare whos yesterday",
+ "words": 891,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

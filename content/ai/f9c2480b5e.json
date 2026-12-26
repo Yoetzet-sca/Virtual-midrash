@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2ErVTrHQEzYb5IMRMxS8kl",
+ "title": "Hobot HaLebabot Episode 23",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Serving Hashem through fear and ahabah",
+   "about": "fear, reward, punishment, ahabah"
+  },
+  {
+   "at": 62,
+   "title": "The question of using intellect to worship Hashem",
+   "about": "Hobot HaLebabot, intellect, Torah"
+  },
+  {
+   "at": 173,
+   "title": "Physical desires and historical failures without Torah",
+   "about": "Noah, flood, Nimrod, Sefer Shofetim, Pilegesh BeGib'ah"
+  },
+  {
+   "at": 284,
+   "title": "Precepts that intellect would not discover",
+   "about": "tefillah, fast days, kindness, transformation"
+  },
+  {
+   "at": 376,
+   "title": "Differing intellectual capacities among people",
+   "about": "intellect differences, nation, unity"
+  },
+  {
+   "at": 482,
+   "title": "The Torah as a gift for life",
+   "about": "Shabbat, relationships, meaning"
+  }
+ ],
+ "unsupported": [
+  "instead",
+  "drawing",
+  "mitzvot",
+  "differences",
+  "show",
+  "itself",
+  "remarks",
+  "daily",
+  "ahabah",
+  "historical",
+  "failures",
+  "discover",
+  "differing",
+  "among"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses why people need the Torah to serve Hashem instead of relying on intellect. Drawing from Hobot HaLebabot, he explains how physical desires, mitzvot like tefillah, and differences in human intellectual capacity show that intellect by itself would fail. He ends with remarks on the value of Torah and Shabbat in interpersonal relationships and daily life.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Abodah me'ahabah and abodah miyir'ah",
+  "Role of human intellect",
+  "Generation of Noah and the flood",
+  "Sefer Shofetim and Pilegesh BeGib'ah",
+  "Tefillah and fast days",
+  "Intellectual capacity",
+  "Shabbat and interpersonal relationships"
+ ],
+ "questions": [
+  "Why do people need the Torah to worship Hashem if they can use their intellect?",
+  "What does history show about human behavior when Torah is neglected?",
+  "Which mitzvot would human intellect fail to reach on its own?",
+  "Why would differences in human intellectual capacity cause problems in worshipping Hashem?"
+ ],
+ "quality": "good",
+ "terms": "torah prayer service god life without olam look understand man world worship come day left meaning people therefore borei dont hashem intellect path cant devices gives intellectual level theres acknowledge cetam even fail given may need second soul thought vehicle able ahead approach back bode bore cannot capacity category conclusions consider creating different disjointed essentially every fear find first follow following higher hope incomplete jewish khol kholalet knowledge laws month must necessarily number precepts problems question recognize regulations sponsored take time times today understanding unfortunately worshipping wouldnt abudam adultery against agent allow allows always anger answers anticipate arodah asks astute aveh babonatam ballgame basic battle become beezat beginning beings benevolence besorot bgivaah bmosop bodies body boreolam boundaries brains came captivity catalysts categories caused certainly chalukim chance change changes chavot children chodesh circle class coaster commands commit complete conclusion connected consistently couple course creates days deep derach desires determine diametrically didnt difficult disunited document donts dos either embedded emotional end enena eternal eventually everlasting everybodys everyone existence fall fantastic fast feel feelings fell fight filled flood focus forward freedom full gave generosity geulah gift give gods gratitude great grow guidance hamas held help helps hihayarat history home honor human humanity idea imagine inclined intellects intellectually interesting interpersonal intrinsic journey keep ketan kindness kindnesses kmo kocel krat lavavot levels list longer lose low ltenai mach made make makes meahavah mechlokit mentioned merit metsubim min minah mitigate months mpnei multiple murder nation natural needed neglect neglecting nimrod nisan noah opposed otah otherwise overbearing paradigm particular peace pelegesh person personally physical possible praying problem proven punishment pursue reality reasons redemption relate relationship relationships rely reward rishon roller rules run seen sefer selves sensitive serving shabbat shake shar sharon shayigay shibet shikdamme shoftim short should shudder shun siddharim sifet sikhliit simachot simply single society sometimes spiritual spouse starts steal still story superior talked tefillah tension terms tethered thank thats third throughout torahs toriya totally tov tovot trajectory transform true truth tsivuil ultimate unites unity use value vhayara vyemem vyitron wanted week weve whenever whether wisdom wonderful word work wrong yesterday yiraah zeh",
+ "words": 1485,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

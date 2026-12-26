@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:jfxyutyy6",
+ "title": "שבת מלכתא · Class 5",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Malkhut and Yom HaShebii",
+   "about": "Malkhut Kabbalah Shabbat seventh middah"
+  },
+  {
+   "at": 49,
+   "title": "The Mashal of Koah and Poal",
+   "about": "Hesed drive intent reality"
+  },
+  {
+   "at": 144,
+   "title": "Vayebarekh David and Malkhut",
+   "about": "Hashem Mamlakha Gedula Gibura reality"
+  },
+  {
+   "at": 195,
+   "title": "The Mashal of the Mayor and the Law",
+   "about": "city crime mayor king authority"
+  },
+  {
+   "at": 241,
+   "title": "The Shekhina in Galut and Shabbat",
+   "about": "sins limiting Shekhina Shabbat action"
+  }
+ ],
+ "unsupported": [
+  "relates",
+  "difference",
+  "idea",
+  "koah",
+  "poal"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the Kabbalistic concept of Malkhut and how it relates to Shabbat as the seventh day. He explains the difference between having the will or drive to do something and bringing it into reality. He connects this idea to Hashem's Shekhina and the meaning of Shabbat.",
+ "subjects": [
+  "Middat HaMalkhut in Kabbalah",
+  "Shabbat as Yom HaShebii",
+  "Koah and Poal",
+  "Vayebarekh David",
+  "Bringing plans into reality",
+  "The Shekhina in Galut",
+  "Sefer Shabbat Malketa"
+ ],
+ "questions": [
+  "What is the concept of Malkhut in Kabbalah?",
+  "Why is Shabbat connected to the seventh middah of Malkhut?",
+  "What is the difference between Koah and Poal in performing an action?",
+  "How do sins relate to the Shekhina being in Galut?",
+  "How does Malkhut represent bringing thoughts into reality?"
+ ],
+ "quality": "good",
+ "terms": "malchut hashem shabbat theres concept reality person whats called hes bringing means people wants ability chesed every wanted city good law mgam thats always bring cause couldnt day doesnt give himself king money shivii able action becomes ben bothered call certain changed created drive explains galut gedula gesed gibura help imagine involved keep korach lacking lecha make mamlacha midah mind obviously pasuk persons place question rabbi represents shechina sins speak starts stop thoughts world yom abiding ahod alchut almost amo ask back become betuch broader cant chief cholim citizens class come comes concepts connects cracking crime criminals david decided different donated donation done elman eurif eurim excellent excited find fix following forever getting goes great greatest haim hamalchut hamaza happen hash hashaviii hears however implement intent intentions inyan joking kabbalah kabbalistic kedoshah keeps ketav later lawlessness laws limit limited limits lived main makes mal mashal mav mayor meryem midat midot mora morning moshe needs neshmat nezach nian non part parts paul pinker plan police portal position power president pushed rappuah read reason referred representing ridden royalty sefer separate seven seventh shal shalama shalmobin shalom shekhena shekhenaz shemshin sinyan sitting sometimes starting state strays subject sudden sure talking tells therefore thinks ties tifaret tight times tultana types understanding vayibayrach vivian wasnt week welcome werent whatever wonderful yad yisrael yitzhak yomashiv zemah",
+ "words": 998,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2iIx5e8hirHABSFYbq1zUK",
+ "title": "Rabbi Ike Hanon – Pesahim 55a-55b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna on Rabbi Meir's View",
+   "about": "melakha before Arba Asar, finishing on Arba Asar, shoemakers"
+  },
+  {
+   "at": 50,
+   "title": "Three Interpretations in the Gemara",
+   "about": "sorekh hamoed, strictest, lenient, and middle approaches"
+  },
+  {
+   "at": 315,
+   "title": "Attempted Proof from a Belt and Hairnet",
+   "about": "small jobs, hairnet, belt, starting versus finishing"
+  },
+  {
+   "at": 528,
+   "title": "Second Baraita Attempt",
+   "about": "sorekh hamoed text, positive and negative inferences"
+  },
+  {
+   "at": 731,
+   "title": "Third Baraita and Makom Shena'agu",
+   "about": "explicit baraita, makom shena'agu, conclusion of the Gemara"
+  }
+ ],
+ "unsupported": [
+  "raised",
+  "permission",
+  "passages",
+  "evaluate",
+  "alongside",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Mishna on Pesahim 55a regarding Rabbi Meir's view on finishing a melakha on the morning of Arba Asar. He analyzes three interpretations raised in the Gemara about whether this permission depends on the melakha being for the needs of the holiday. The class examines passages brought to evaluate these possibilities alongside the role of minhag.",
+ "subjects": [
+  "Mishna Pesahim 55a",
+  "Rabbi Meir",
+  "Rabbi Yose bar Yehuda",
+  "Melakha on Arba Asar",
+  "Sorekh HaMoed",
+  "Starting versus finishing melakha",
+  "Belt and hairnet examples",
+  "Makom shena'agu and minhag",
+  "Yehuda and Galil"
+ ],
+ "questions": [
+  "What does Rabbi Meir teach about completing a melakha on the morning of Arba Asar?",
+  "Does the permission to complete a melakha depend on whether it is needed for the holiday?",
+  "Why does the Gemara discuss making a small belt or a hairnet?",
+  "How does the custom of a place affect whether melakha is permitted in the morning?"
+ ],
+ "quality": "good",
+ "terms": "even holiday finish 14th start thats need started cant melacha morning small prove allowed didnt dont first mishnah question youre gemara hamoyed starting arba asar finishing hamoed learned lenient ltzorech moed saying theyre thought three yehudah belt hairnet interpretation korban loophole meaning might new people strictest sure third tiny tzorech whats bottom bring clear ibai job jobs king last ltor making makom may meir middle nefesh negative ochel opinion point possibilities probably proved purpose rabbi real rebim remember second since talking tashima whether yitkhiu afilu afternoon already another answer anyway ask attempt aval ben braita come criteria depends doesnt eir exactly examples explain figure finally gave gmarah gomra good hamued heard infer kodem learn letsotach line look lsorech maho means melachot minhag nabi needed needs night number oed pair picked places positive shelo shoemakers shoes sorry tailoring take taught thank therefore theres though threw throwing trying tzera wont 13th adbayin adding addition agu allow amudalif anytime approach asad asur aware bagalil baita bar bat bearba beginning beraitah bibi bigmar bimitir biz breaking brings bro brought build bunch burn chachamim chance chapter charles chatzot chiyob cholam cholom clearer clues coming common compromising conclusively connected couple custom dabi danny davar dependent different dimension done een ein elahu elohu end engage error every exceptions explicitly factor factors filu foreknowledge gam gamrinan general gmar group guna haaved half halim hame haneh help hes hmm iir interpretations itll kamashmala katan khulela kilal kol lahu lawnders learning lelah lesson limit listed love ltsorecha machloket made majorly makhluk malachah manchi manna manual matai matter meant meh melakot melechah mentioned mentions midday migmar miir minhaq minutes mirs mishnas moderate mohed nameh nefes nice nightfall nina nunheh obviously odiyoma ogil omer orally order page part performed place possible potential present prior production proofs questions quote rachamim ratzani read rebimei rebiyoseb romer separate set shana shehi shinaagu shneha shulal sigourney sitting somebody soon sore source still straight strict suit tchul teach teafiu tehillah tell tenan terms topic totally tov true try turning turns type types tzor wait wants weighing weve whoever within word words yad yairs yaluhud yom yosef yudah",
+ "words": 2324,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
