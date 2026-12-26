@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3JaABlpiiLmPapigWrBiGu",
+ "title": "Rabbi Moshe Tobal – Parashat Vayakhel/Pekudei | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Imre Shefer and the Mirrors of the Women",
+   "about": "Rabbi Natan Shapiro, Imre Shefer, Parashat Vayakhel, Marot ha-Tsovaot"
+  },
+  {
+   "at": 105,
+   "title": "The Door of Moshe's Tent",
+   "about": "Petah Ohel Moed, Moshe's tent outside the machaneh, accepting the mirrors"
+  },
+  {
+   "at": 200,
+   "title": "The Question of the Kumaz",
+   "about": "Kumaz, Kan Makum Zima, question of the Imre Shefer"
+  },
+  {
+   "at": 254,
+   "title": "The Semag on Shinui Ma'aseh",
+   "about": "Imre Noam, Semag, laws of stealing, shinui ma'aseh, melting metals"
+  },
+  {
+   "at": 420,
+   "title": "Fashioning the Kiyor Without Shinui",
+   "about": "Be-marot versus mi-marot, mirrors fashioned directly into the kiyor"
+  },
+  {
+   "at": 491,
+   "title": "Meshivat Nefesh and Looking in the Mirror",
+   "about": "Rabbi Yohanan Luria, washing hands and feet, checking clothing, Hikon"
+  }
+ ],
+ "unsupported": [
+  "brought",
+  "metals",
+  "shares",
+  "inspect",
+  "without"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal examines an explanation from the sefer Imre Shefer regarding the mirrors brought by the women for the Mishkan in Parashat Vayakhel. He explains why Moshe was disgusted by the mirrors while accepting the kumaz, citing the Semag on shinui ma'aseh and melting metals. He also shares a teaching from Rabbi Yohanan Luria on why the kiyor was fashioned from mirrors to inspect garments before the Abodah.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "Marot HaTsovaot",
+  "Imre Shefer",
+  "Rashi",
+  "The Kiyor",
+  "Kumaz",
+  "Semag",
+  "Shinui Ma'aseh",
+  "Rabbi Yohanan Luria",
+  "Meshivat Nefesh"
+ ],
+ "questions": [
+  "Where did Rashi learn that Moshe was disgusted by the mirrors brought for the Mishkan?",
+  "Why did Moshe accept the kumaz if he was disgusted by the mirrors?",
+  "What is the difference between 'be-marot ha-tsovaot' and 'mi-marot ha-tsovaot'?",
+  "Why was the kiyor fashioned directly out of mirrors?",
+  "What does the kiyor teach about looking in a mirror before Abodah or tefillah?"
+ ],
+ "quality": "good",
+ "terms": "thats mirrors made marot else brings called mirror moed oil tzovot whatever fashioned hashem kumaz back book born mishkan moshe put rabbi shinui smag 1400s considered cure different great hands make petach prepare rashi table tent wash whats yourself actual avodah disgusted fine halacha hes imre kelim kiyor lady look melted pay rabiakov saying shefer wasnt aron came certain clothing come couldnt daphka disgusting doesnt donated dont door early end every fascinating give greet hikon imr kiar kior knew ladies liquid looking luri machaneh magalha makes marotas means men meshkan mokot money moshes nefesh object ohenoi outside pasuk permitted prayer problem reynoson sefer shaped shapiro sheffer shino should steals talks tell told took use used vimenoa wants wood wrote yochanan 1490s 1500s accepting achalonim acharon adjustment adorning aglai ahead anymore anyone anyways apparently article asher asking aspect away bad beit bishonim built business call cant chat clean clearly clothes coating completely copper cut day days difference discussed doorway drove dummy efer egev either emirate emre enke enticed evaporated exactly feet find finding found garment gave getting given gives gold good gosh grandfather halaga hamikdash hard haseh hate hear horrible however husbands ill inside instituted interesting interrupt isnt kan kano keep keli keys kuma kusi last late learned leg lived lufashim maaseh makum masha meeting melt member menshibat mesh meshivat mifarish minerals mouth must name named naran needs neklat noam nurse obvious opposite ornament ornaments parashat part people period person piece place point poskim prayers prepared presence presents print proof purpose question rabbis rashe rashid rather raymond referred relative return rishon shaddai sheffet shen since smith sorry spanish special stain stand stands start status stealing stole stolen stop straight sure take takes talk talking tefillah themselves therefore theyre time tlal today together torah tshavah tsovaot tzavu usually vayakhela vet vyaas wanted week weeks went werent wheres whole word words world wow years yet yisrael zealous zima",
+ "words": 1588,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
