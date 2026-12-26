@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:3k5qr4nyk",
+ "title": "Halachot of Marking Tumah",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 59,
+   "title": "Marking Tumah and Limbs of the Body",
+   "about": "marking dead bodies and limb count"
+  },
+  {
+   "at": 400,
+   "title": "Doubtful Areas and Placing Markers",
+   "about": "sefekot such as sechachot and marker distances"
+  },
+  {
+   "at": 625,
+   "title": "Kezayit and Decay of Flesh",
+   "about": "why a kezayit is not marked and teruma concerns"
+  },
+  {
+   "at": 1045,
+   "title": "Overhanging Trees and Hospital Tumah",
+   "about": "trees creating roofs and Kohanim entering hospitals"
+  },
+  {
+   "at": 1241,
+   "title": "Giving Birth in a Hospital for a Kohen",
+   "about": "tumah belua and safek sefeka with newborns"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "receive",
+  "doubtful",
+  "overhanging",
+  "trees",
+  "concerns"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the Gemara concerning marking places of tumah, explaining which parts of a dead body receive markers and which do not. He explains why doubtful spots such as overhanging trees are marked and considers how far markers are placed. He also reviews concerns for Kohanim regarding hospitals, flights, and giving birth to a baby boy.",
+ "subjects": [
+  "Marking tumah",
+  "Kezayit of a dead body",
+  "Rov binyan and limbs of the body",
+  "Sechachot and overhanging trees",
+  "Placement of markers",
+  "Burning teruma",
+  "Kohanim in hospitals",
+  "Rabbi Moshe Feinstein",
+  "Giving birth in a hospital",
+  "Safek sefeka regarding a newborn"
+ ],
+ "questions": [
+  "Why is an exact kezayit of flesh from a dead body not marked?",
+  "How far from a grave should a marker be placed?",
+  "Can a Kohen be on an airplane or enter a hospital where a dead body may be present?",
+  "Why is a pregnant woman married to a Kohen permitted to deliver a baby in a hospital?"
+ ],
+ "quality": "good",
+ "terms": "dont thats mark theres question body youre people end hes tameh theyre even saying safek thank rashi whatever bones gemara hospital person shes become interesting might oil tree tumah woman burn doesnt first grave guess less therefore time whats concept exactly make put sure tell birth boy bring come girl kohen leave place places point reason reasons risk should walk year allowed area assume better bone days dead didnt different giving goes guy hospitals kezaid long majority mentioned need seen shouldnt side soon teshuva though years actual add alav always ask becoming binyan burning call called cant class day eat eret feet flesh four give gone good happen hear however kezayit look making man marker metameh morning next part piece problem room size sometimes somewhere sonograms starts talking tirumah try unless worry yisrael afpata already amount another assuming aware became beginning bellevue bigger bill brought building buried bury case causing cemetery certain chai chaser choose clear completely confusing continue cover covering creates effect enough especially ever explain explained fact far finished five flip forever forget game gmanad ground happened ill israel jewish kavod keep kezayt kohanim large leolam light limbs market married meaning men metame minute minutes months myth near nefel net new nice night non obviously order pasuk perfect persons phone plane plus post pregnant quick rabbi read realize realizes roof rov schemes sechachot second sees set shach sifakot sign since situation specifically start starting still stories suffix suit taking theyll thought times top transfer tuma tummy types use walked walking walks wasnt whos within women work works yisrifu abbaal achmet affect afiyah ago ahmed ala allah altar amar amarin america amud analyze answer anymore anyone app askinah asks away awesome ayush baby back ball banan baohel barim barley baruch baydagan becomes bed beipakwa believe belua bet beta beyesha big blessed bodies bohel bottom branch branches break breaks breath brings burnt bye byesha cachat cake came careful carrying cemeteries center chachot chal chances charei check clearly common cool couldnt council couple course coverings cuddle currently date decay decays delech delivering dereh desire died differences difficult dignity doctor dofi done ears either elohim elokim eluhena emet enter enu evaluates eventually everyone excited explains explanation extra feeding femur fineson flight following found fresh full function funny future gave gemra getting gmaraz goim graves gray great green grid haaretz hacha hafsid hahi hair halachicly halakhot half hamesakh happens hasefikot hashaku hashem health hell help hetez hill hmm hold hot house huh husband idea ilan imagine immediately imru inadvertently inside inyant issue issues ive jack kazai kegon kernel kevar kever kezaik khaser khayr khulim kid kishon kizaita kizayat kizayit kizayt knowledge kohach kudashim kulakneska last late learn lefi life line list listen live longer loss lowering machet made marchikim marked may mazara means mechadash medium member mephesh mesach met metanin mid mignon miksad milk minamet minamme minatumah miscarriage mishibarachs missing mitzunzam moesha monoday moses move moving mutab muzbet nachaset necessarily nefesh netthel nighttime nikbar normal nothing nowadays number numbers oar october older ones onto opera organs originally others parentheses parts passes pasukah patience peace pelvic peoples perahot peraot pichu pikuach plans plants possible pras present preserve prevent private program progressively property public push putting questions rabbis ralph real realising realized realizing record recording referring refu remember report reproductive rest resuit ribble robe rogue rot rule run sadiqim saf safeq safeqah salmon salvation sam samara sarafla sausage saw secluded sedek sefeq sefeqot sefeqs sehachot sehakhot seminar settle shaah shalema sharet shed shem shillol shul sifiyat signs sikorean similar simple sit skeleton skull sof someone someones sorfin sound sources speak spine spreading square state stay step stillborn stood structure student suppose supposed swallowed take takes talk tamehmeh tamer taneh teaches teams teffa teherotav tehivim teneh tenura terumah theoretical theoretically thinking thousand threatening three tiramah tiruma tissues told tomorrow torah touched touches tsi tumai tumar tumata type ulahaki unnecessary used uses vatayah veal void water weeks weigh weve whether without wont worried worth wouldnt write writes wrote yesh youll youve zainim zokhet zuma אין אלה חזר מחדש עליו שלא שרפין",
+ "words": 4181,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
