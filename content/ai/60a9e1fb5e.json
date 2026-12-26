@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2293957451",
+ "title": "Pesah: Freedom To....Be A Slave",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Abraham's Question at Berit ben Habetarim",
+   "about": "Abraham asks God how his descendants will inherit the land"
+  },
+  {
+   "at": 113,
+   "title": "Slavery as an Internship for Service",
+   "about": "The silver lining of servitude and learning sensitivity to others"
+  },
+  {
+   "at": 171,
+   "title": "Moshe at the Burning Bush",
+   "about": "Transitioning from avdut to Par'o to serving God on the mountain"
+  },
+  {
+   "at": 278,
+   "title": "Understanding the Child's Question on Abodah",
+   "about": "Why Korban Pesah involves extensive procedures and service"
+  },
+  {
+   "at": 379,
+   "title": "Contradictions on the Night of Pesah",
+   "about": "Maror, missa, and combining festive freedom with servitude"
+  }
+ ],
+ "unsupported": [
+  "service",
+  "show",
+  "blends",
+  "reminders"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explains the connection between the servitude in Misraim and the service of HaKadosh Baruch Hu. He presents that period of slavery as an internship that prepared the nation to worship God and show sensitivity to the downtrodden. He examines why the night of Pesah blends experiences of freedom with reminders of servitude.",
+ "subjects": [
+  "Berit ben Habetarim",
+  "Abraham and the inheritance of Erez Yisrael",
+  "Slavery in Misraim as an internship",
+  "Moshe at the burning bush",
+  "Serving HaKadosh Baruch Hu instead of Par'o",
+  "Korban Pesah and the question about the abodah",
+  "Sensitivity toward the downtrodden",
+  "Maror and missa on the night of Pesah"
+ ],
+ "questions": [
+  "Why did HaKadosh Baruch Hu answer Abraham's inquiry about inheriting Erez Yisrael with a prediction of slavery?",
+  "What did the experience of servitude in Misraim teach the nation about serving HaKadosh Baruch Hu?",
+  "What message did God convey to Moshe at the burning bush about worshipping on the mountain?",
+  "Why does the night of Pesah include both signs of freedom and reminders of slavery?"
+ ],
+ "quality": "good",
+ "terms": "slavery hakadosh baruch abraham night children god worship understand youll avdut avodah developed land people pesach time whats avadim away egypt moshe need never supposed tells thats walk years youre answer back business experience first grandchildren hard imagine knowing look looking means paro question response second servitude slaves theres torah true truly wish words abdut appreciate asked asks avdeh better canaan child contradictory dark descendants details difficulties dont downtrodden encounter erase focus framework free freed freedom hand heres horrible ill inherit internship learn life lining long misraim objective ourselves outsider past plan prepared purpose rather ready saying sense serve shouldnt sign silver strangers surely taavdun take taking told truth walking wont yisrael able adonai ahead already always amazing answering asking attention avadin baruchu behind ben berit bitter burning bush call cant carefully celebrate challenges circumstances citizens come coming connect connectedness contradictions course cultivate cultivated day deal dealing deeper describes description develop ears easy encounters enslaved enter erez eved even exactly fact family feeling festive follow foreign forget forward furthermore future gave give good grandchild grew grow habitarim hailohim hainu hairut happen happened happy har harazeh hazot hebrew herbs history huet hundreds hurry ideas ignore imagining impoverished including inheritance instead intern intricacies involved ironic ironically irony jump key korban lachim later lavish leaning leaving leil lesson line listen lived longer loud maamat made maha maror master matzah meal mess message might mitzrayim mix moment morning mountain mysterious nation national next opposed overwhelming parent parol parov pause pay period person pesukim physical point poor positive procedures properly read realize reflect relationship responds ropes rushed seemingly seems sensitive sensitivity sent settled should simple simply sinai smile smirk sorts speak stop suggest talking taught terms thank therell theyre thought turning unshackling wait walks wants wet whole within wonder word yesiach yet yitziat yourself youve",
+ "words": 1402,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
