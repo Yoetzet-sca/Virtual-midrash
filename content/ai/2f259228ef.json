@@ -1,0 +1,88 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:2djwx78q2",
+ "title": "Tefillah: Overcoming Distractions and Nisyonot",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Nisayon of Leaving Tefillah",
+   "about": "She'arim BaTefillah, Rabbi Shimshon Pincus, tests in tefillah"
+  },
+  {
+   "at": 46,
+   "title": "The Halakha of a Kohen in the Bet HaMikdash",
+   "about": "Rambam, Kohen leaving abodah, onen"
+  },
+  {
+   "at": 92,
+   "title": "Bitahon and Hashem's Control",
+   "about": "bitahon, tefillah, relying on Hashem"
+  },
+  {
+   "at": 139,
+   "title": "The Ultimate Purpose of Daily Pursuits",
+   "about": "parnasah, serving Hashem, remaining in tefillah"
+  },
+  {
+   "at": 285,
+   "title": "Distinguishing Emergencies from Distractions",
+   "about": "phone calls, emergencies, staying focused"
+  },
+  {
+   "at": 377,
+   "title": "Kavod Shamayim and Overcoming Temptations",
+   "about": "siyata dishmiya, kavod Shamayim, silencing phones"
+  }
+ ],
+ "unsupported": [
+  "shimshon",
+  "pincus",
+  "remaining",
+  "immersed",
+  "draws",
+  "comparison",
+  "ruling",
+  "forbidden",
+  "abandon",
+  "highlighting",
+  "role",
+  "relying",
+  "distinguishing",
+  "ordinary",
+  "disruptions",
+  "silencing",
+  "maintain",
+  "ultimate",
+  "daily",
+  "pursuits",
+  "temptations"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains teachings from She'arim BaTefillah by Rabbi Shimshon Pincus on remaining immersed in prayer. He draws a comparison to the Rambam's ruling regarding a Kohen who is forbidden to abandon his service in the Bet HaMikdash, highlighting the role of bitahon in relying on Hashem. He also discusses distinguishing real emergencies from ordinary disruptions and silencing phones to maintain kavod Shamayim.",
+ "subjects": [
+  "She'arim BaTefillah",
+  "Rabbi Shimshon Pincus",
+  "the Rambam",
+  "Kohen in the Bet HaMikdash",
+  "Bitahon during tefillah",
+  "Abodat Hashem",
+  "Kavod Shamayim",
+  "Overcoming distractions in tefillah"
+ ],
+ "questions": [
+  "Why should a person avoid rushing out of tefillah for daily errands?",
+  "What does the Rambam teach about a Kohen leaving the Bet HaMikdash during his service?",
+  "How does bitahon help a person stay focused while praying?",
+  "When is a person permitted to interrupt tefillah for an emergency?",
+  "How can putting one's phone away help overcome distractions during prayer?"
+ ],
+ "quality": "good",
+ "terms": "hashem youre tefillah hes away person praying sometimes theres else phone stop take able make put rabbi serve shows trying allowed city class come day doesnt end even important kohen love needs serving situation stay support supposed talking thats time times try whos wont work ahava always beit break busy call calling care charge comes continue course discussed emergencies explain family focused give good guy hamikdash inyan keep last learn life matter middle moment must need physical point pray pressing rambam realize remove respect rest run service similar somewhere standing tell tests torah traveling walk wants whole world yourself accustom add adhd age amo another anyone apologize appointment around ask asking atadish attention avodah avodam azad bar baruchu become believe beracha better betuch big binkas bitachon block bmariyam bnsaham bnsultana btefilah byad car catch chayav check cholah coming comparable connected continuing controlling controls deeper deshmaya donated dont emergency ends especially every everyone exactly example exist fev flight foolish gadol gadolea god gone great grow haav hagam halakha haram haste hear heara heter himself hmm however hurry ignore ill immediately insurance jumping kadosh kavod kiss lead leaving loa lose mabshim main matters maya mchayam mchayim means meeting menon mentioned meod mind misayon misayun mishan mission missione missionnotes mita moments morning moshah move moving muppetach necessary next nisayon non nothing number obviously oed ohem onen onto ourselves outcome ovedon pace parnasah pass patanasa pentamutu people phones pick place posseq power prayers purpose question questions quicken rabbis reasons reclash ride ringing rings rush second sell shamaim shem shiar shiarim shilamu shins should silent someone someones start staying story stuck studying sued suit tend test thank though todays took tov tremendous twice tzeu vivi vrashadim wait walks welcome weve whatever whether whose wonderful writes yan yana yerui yeter yisrael yosef yosif youll zerbr ziyadah",
+ "words": 1292,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

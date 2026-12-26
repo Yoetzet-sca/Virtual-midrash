@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5Nq8FmEw8uV0aBFIGX7CL4",
+ "title": "Hobot HaLebabot Episode 13",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 23,
+   "title": "Reflecting on God's Creations in Hobot HaLebabot",
+   "about": "Hobot HaLebabot, reflection, creations, God's wisdom"
+  },
+  {
+   "at": 94,
+   "title": "General Knowledge and Torah",
+   "about": "science, math, creator of the universe, Torah"
+  },
+  {
+   "at": 144,
+   "title": "General Knowledge in the Gemara",
+   "about": "Hakhamim, Rosh Hodesh, Tuma and Tahara, anatomy"
+  },
+  {
+   "at": 196,
+   "title": "Medicine, Limbs, and Botany in Halakha",
+   "about": "Pikua'h Nefesh, Masekhet Bechorot, Hullin, Arba Minim"
+  },
+  {
+   "at": 292,
+   "title": "Seeing God Through the World",
+   "about": "God's wisdom, universe, author of the Torah"
+  }
+ ],
+ "unsupported": [
+  "directs",
+  "highlights",
+  "utilized",
+  "fields",
+  "halakhot",
+  "concerning",
+  "pikuah",
+  "arba",
+  "minim",
+  "halakha"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explains how Hobot HaLebabot directs people to examine the wisdom embedded in God's creations through general knowledge, science, and math. He highlights how the Hakhamim in the Gemara utilized fields such as medicine, anatomy, and botany to understand halakhot concerning Rosh Hodesh, Pikua'h Nefesh, and the Arba Minim. He concludes that exploring these subjects helps one see that the author of the Torah and the creator of the universe are one and the same.",
+ "subjects": [
+  "Hobot HaLebabot on reflection",
+  "Wisdom embedded in God's creations",
+  "General studies and Torah",
+  "Masekhet Rosh Hashanah and Rosh Hodesh",
+  "Tuma and Tahara and anatomy",
+  "Pikua'h Nefesh and medicine",
+  "Masekhet Bechorot and 248 limbs",
+  "Masekhet Hullin on inspecting animals",
+  "Arba Minim and botany"
+ ],
+ "questions": [
+  "How does Hobot HaLebabot instruct a person to examine the wisdom in God's creations?",
+  "In what ways did the Hakhamim in the Gemara make use of math, science, and anatomy?",
+  "How did the students in Masekhet Bechorot verify the count of limbs in the human body?",
+  "Why does an understanding of botany relate to the misva of Arba Minim?",
+  "How can studying general knowledge help a person find God in the universe?"
+ ],
+ "quality": "good",
+ "terms": "world understand knowledge god gods torah wisdom general need understanding embedded laws math needed science able day gemara rabbis understood universe appreciate beautiful body come created ive life order sciences today together anatomy animal astrology author chapter chavot class create creations creator deep end enhance enhanced essentially fact hen hope jacqueline mitzvah moon rabbi ralph rosh should sponsored studies task took use verify wanted whether works ability adar alevavot allowed animals answering appreciating aravah arbaminim arguing aside asks available ayun bchorot become began bekhina bet botany brit call certain chachamim challenge chaviva chodesh comes commends complete complicated component concept contradictory creation dead declare degree describe detailed details determination determine didnt difficult discovered discovering discussed disease dissected dot elavav etrog everyone examine examining explore explored exploring extent faith famous figure find first foreigners four given gives goodness grazi great hachamim hadass hashanah help hes honor human imperative importance infinite inspected intricacies issues jewish kemaran khulin limbs literature lulav make making manifest maseche masechet mass maths matter means medicine mehubarot milah mistake mitzvot nation navi nefesh obstacles olam opposed others particular parts people pikuach plants problematic products push put question questions rav ravina reflect reflecting reflection replete required saying second seeing shabbat shemar significant signs simple sophisticated species stand statement students sukkot tahara take terzi tet thank themselves theres thought throughout tol tova truly truth tskule tuma used using veruim victor weeks wonderful yehuda yesterday zayin",
+ "words": 945,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2373754460",
+ "title": "Yevamot Daf 23",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 3,
+   "title": "Ervat Ahoteha and Being Hayav",
+   "about": "pesukim sister hayav"
+  },
+  {
+   "at": 147,
+   "title": "Sister Born from an Anusa",
+   "about": "Raba anusa child sister"
+  },
+  {
+   "at": 300,
+   "title": "Haybe Lavin and Haybe Keritot",
+   "about": "kiddushin haybe lavin senuah"
+  },
+  {
+   "at": 548,
+   "title": "Comparing Haybe Keritot and Shifha",
+   "about": "relatives shifha goya"
+  },
+  {
+   "at": 746,
+   "title": "Sources for Shifha and Goya",
+   "about": "shifha master yihus father"
+  },
+  {
+   "at": 993,
+   "title": "Child of a Goy and Jewish Woman",
+   "about": "grandson fathered by a goy"
+  }
+ ],
+ "unsupported": [
+  "cases",
+  "anusa",
+  "produce",
+  "indicating",
+  "ervat"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the pesukim regarding whether one is hayav for a sister. He reviews which cases, such as an anusa, haybe lavin, haybe keritot, a shifha, or a goya, produce a child called a sister. He also reviews sources indicating that the child of a goya or a shifha follows the mother.",
+ "subjects": [
+  "Ervat ahoteha",
+  "Child of an anusa",
+  "Haybe lavin and kiddushin",
+  "Haybe keritot",
+  "Child of a shifha",
+  "Child of a goya",
+  "Ha'isha viladeha tihye la'adoneha",
+  "Ki tihyena le'ish shte nashim"
+ ],
+ "questions": [
+  "Why is a sister born from haybe lavin or haybe keritot still called a sister?",
+  "From which pasuk do Hakhamim learn that the child of a shifha follows her master?",
+  "How do the Hakhamim show that the child of a goya is not called a father's child?",
+  "Does kiddushin take effect in a marriage involving haybe lavin?"
+ ],
+ "quality": "good",
+ "terms": "daughter thats child sister father son tell pasuk shes girl marry therefore should thank allowed came dont away boy cant ill called love marriage exclude good goya hes need woman abba able fathers keep rape theyre turn wife born children considered even high man mother people person still talking yisrael abad ahotoh already amar back jew learning married sibling slave source telling torah whats works according anybody biyos bncha bye call coming doesnt else end every first generation give hashem hayal include included inside jewish kid kosher lie lord matter might nice obed passed pursuit rather reason separate super time tla use went world year yet 27th ahot allah amal bat ben bench biudah bottom category city comes connection consider converts current disagrees effect excluded excluding extra family fathered feel follow giving god goy guys haavekiri haidei hamon hayav heart hell hey higher house issue khalif kiddushin kiritut last lava learned looking makes means meshimat middle moledet next obligated outside ovedek pasouk password pasum place point problem product put raped regular relatives sebed second seem send sense shabbim shema shepchan shibha shifah shifcha ship shocked sign sinua somebody someone supposed team though tooth true twice used vekkity video videos vincha word yehus yuh abihah abina accept accessible achot achotecha achotihahi ahal ahmala ahmanah ahotoah aim altogether always amina amongst amr amushra another answer anymore anyway arith around assumed atman atys automatically avicha avoid baik basuk bchah beat become behavior behind bekochah believer belong benah benavid benchah best better big bihar bill bin biossever bisha bishon bita bite blesses books breath bridge bshab bshabi bshibcha bshiva btecheset bukharina bump calling catholicism cause center chachamin chad chaffin charlotte chavim chayyan chicago choose chutz coach come conquer control conversation converted course crime curious daughters david day death dechah destroy die different dosa eat ebeda economy eight eisha ela elvat erra excludes expound fabricated fahibah fall falling familiar far farzolatimah felt find five fly free french front fruit fucks future getting glory goes government goyah goyin grandson guy haadoneha haahovah habib haishah half halimah hard harry hashanah hated hates hayat hayyav haze hear hearsts heed herself hishayyad holds hoots hope host hoto however hua husband huva ichtighi impossible improper influence isaac ishut isso issuing isur itll ive jaiver jenny job kachamin kakamei kakda kareh karet karol key kha khabim khalifs khutov kids kipiyana kochavin kokhavi koneh kukhavim labi ladeah land later lavi lavin learn left light lines list lizards locked look loves mahroof make mamzaid maraita master masut meaning meet mello mentioning meonah meshifcha met minah mission mistake money month mothers move must myself nakedness namah name nation nekret never nevertheless new nishayeshul obede obedek obedekofavid obligation obviously ochag old omrit ones ovedeku ovele page pait panel papa parashah paschat pasu path pazud personal pesukim ping plus pong poor positive possibility possible prat preferred private probably process proper proud prove public pulls purpose pursue push puzzle race rapport rashi recording referring regarding regardless regularly relations relationship relationships relative religion report requirement rich road rummish save saying scene scheme school seduced sends separately seven shao shavcha shaviyah shekhar shem shifra shift shikhi shishqais shite shivaat shivaomot shlulahe short shubhat shukim siblings sikib sin sleep sorry soup sources speak staff state stop stopped study sulah sure system systems taameen take tanaaf techa theres thought three tidbal times together told total touch trial tried trying turning type unbelievable union unsurved upita useless vacuity valuable vantachotichah vautagaleh veilab verbal view vnateh vobed voc volatil walks wants warabeh wasnt water weak week window wish women words work wouldnt wound yard yem yer yerusha yeshiva yesterday youll youre youve yudah yudas zaybe",
+ "words": 3536,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

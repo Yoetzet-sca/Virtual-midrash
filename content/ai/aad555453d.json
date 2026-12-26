@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3d4xSbxI2E7EIqSfwBLyq0",
+ "title": "Rabbi Ike Hanon – Pesahim 53a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Customs Regarding Selling Small Animals",
+   "about": "local custom, goats and sheep, Gentile commerce, Masekhet Abodah Zarah"
+  },
+  {
+   "at": 93,
+   "title": "Prohibition of Selling Big Animals",
+   "about": "Shabbat rest for animals, lending vs selling, Mechamer, voice commands"
+  },
+  {
+   "at": 231,
+   "title": "Mechamer, Timers, and Modern Practice",
+   "about": "Rabbi Moshe Feinstein, timers, Shulhan Arukh on commercial custom"
+  },
+  {
+   "at": 381,
+   "title": "Work Animals vs Small Animals",
+   "about": "plowing, threshing, grazing on Shabbat, animal rest"
+  },
+  {
+   "at": 524,
+   "title": "Injured Animals and Horses",
+   "about": "Rabbi Yehuda on broken animals, Ben Betera on horses, riding on Shabbat"
+  },
+  {
+   "at": 626,
+   "title": "Eating Roasted Meat on Pesah Night",
+   "about": "customs of roasted meat, Korban Pesah, shank bone, kodashim bahus, Hakham Ovadia Yosef"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "community",
+  "involved",
+  "concept",
+  "debates",
+  "night",
+  "pesah",
+  "concern",
+  "appearing",
+  "sacrifices",
+  "modern"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Mishnayot in Pesahim concerning community customs, focusing first on the restrictions against selling working animals to Gentiles. He explains the Shabbat prohibitions involved, including an animal's rest and the concept of Mechamer, as well as debates concerning injured animals and horses. Rabbi Hanon then discusses customs regarding eating roasted meat on the night of Pesah and the concern of appearing to eat sacrifices outside Yerushalayim.",
+ "subjects": [
+  "Mishna Pesahim",
+  "Selling animals to Gentiles",
+  "Shebitat behema on Shabbat",
+  "Mechamer",
+  "Rabbi Moshe Feinstein",
+  "Masekhet Abodah Zarah",
+  "Rabbi Yehuda and Ben Betera",
+  "Roasted meat on Pesah night",
+  "Kodashim bahus",
+  "Hakham Ovadia Yosef"
+ ],
+ "questions": [
+  "Why did Hakhamim forbid selling large animals to Gentiles?",
+  "How can a person violate Shabbat through Mechamer using only their voice?",
+  "Why does Ben Betera permit selling a horse to a Gentile?",
+  "Why do some communities forbid eating roasted meat at the Pesah Seder?"
+ ],
+ "quality": "good",
+ "terms": "sell animal cant shabbat allowed animals work custom eat thats youre big dont even theyre injured might problem roasted theres eating meaning melacha fear selling whats goy horse meat never place question small voice anyway doesnt korban lend make people pesach riding sheep timers wouldnt anymore ben case chachamim come cow didnt different discuss gemara gentile gentiles heard lending mechamer mishnah outlawed permitted roast shankbone speaking talking thank whole another ask asked automate believe belongs bestiality brings broken btera celebrate considered cook deal demonstrate deoraita dependent derabanan dirabanaan discusses discussion fast field gezerah gmanah goats goyim grazing halakha happen hes issue jews law leg length looks made matir melachot muzzle new nobody nowadays ones others pesachim possibility potentially realize rest saw show since sometimes still surah tanakh themselves therefore thikmada though torah udah use usually vigmanah working worry wrong wrote able abod accomplishing actions afternoon against agalim ago alexa ambaum amir amongst anu apparently argues aruch ashkenaz ashkenazi assume automated avodah away azara bachut ban banan baru based became belele belong beuda bittara blinking bone boy bshvudah bsus business call called cases certain changing chochabat circumstantial close combination commentaries commentators commercial contemporary contradictions control couldnt course cousins crazy damage damages dazara dealing dealt dera derivative developed difference discussed disgusting dishah double drabbanan driving eaten eats either enable end escobar eventually ever everywhere explain explains explanations fallen family famous far feinstein felt final finally first forgive forward friday friend fully funny gets gift give given gmanab gmon goi good grass guest guy guys halacha halakhot halo hamas hands happened haravu healthy hell horses house humans idea imagine injuries insignificant instructing interesting inventory island itself iyam jacob jersey jewish kaddashim kama khamavadiyah kinds kippur kmara last leaning learned lechot lenient letter life light living look mahmir main makes making makom married masachar masech massechir mata matter mistaken mitzuve moshe muzzled naati necessarily nevertheless nigmara nisione obsolete obvious ochlin opinion outlaw outlawing outside oven pehimto perform permits person places plowing point points post potential practice precedent prohibition pulls rashi real reason recognizes relations relevant rent renting responsible restful ride run sali scheme seder sederim seems self shalemin shank shenagul shivitad should shulchan shvurin similar skip slaughter somewhat spoiler start started stated steeped steps strict strong stuff sure syrians table take talk telling thought trying understand understanding ushfurin using usiyachin wait walk wall weekday whether wool works worse years yerushalayim yoke yom zarah",
+ "words": 2110,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

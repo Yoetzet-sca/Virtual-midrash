@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:f45a5291-e693-4d73-8f95-5959d21b4d9e",
+ "title": "Menaḥot 57 - Double Sided Barbequing",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Passive leavening and cooking on Shabbat",
+   "about": "seor on dough and turning meat on coals"
+  },
+  {
+   "at": 296,
+   "title": "Ma'achal Ben-Durusai",
+   "about": "cooking on one side and turning over"
+  },
+  {
+   "at": 416,
+   "title": "Combining spots to the volume of a fig",
+   "about": "drilling holes on Shabbat and cooked spots"
+  },
+  {
+   "at": 638,
+   "title": "Hametz prohibitions for a Korban Minha",
+   "about": "pasuk analysis, kometz, and flour taken outside"
+  },
+  {
+   "at": 981,
+   "title": "Minhat Nesahim and Lehem HaPanim",
+   "about": "fruit juice, water, and leavening"
+  },
+  {
+   "at": 1297,
+   "title": "Whether dry measures become holy",
+   "about": "liquid measures, dry measures, and Shete HaLehem"
+  },
+  {
+   "at": 1802,
+   "title": "Burning offerings outside the courtyard",
+   "about": "leftovers eaten by Kohanim and outside burning"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Hidary explores the prohibition of leavening a Korban Minha passively and compares it to cooking on Shabbat. He analyzes which offerings cannot be made hametz, including Minhat Nesahim and Lehem HaPanim, and examines whether dry measures become holy. He also explains the prohibition against burning offerings or their accompaniments outside the Bet HaMikdash.",
+ "subjects": [
+  "Cooking on Shabbat",
+  "Ma'achal Ben-Durusai",
+  "Korban Minha and hametz",
+  "Minhat Nesahim",
+  "Lehem HaPanim",
+  "Dry measures and liquid measures",
+  "Shete HaLehem on Shabuot",
+  "Burning outside the Bet HaMikdash"
+ ],
+ "questions": [
+  "Why is someone liable for cooking meat on Shabbat only if it is turned over?",
+  "Does the prohibition against making an offering hametz apply to Lehem HaPanim and Minhat Nesahim?",
+  "Can dry measuring vessels make flour holy inside the Bet HaMikdash?",
+  "What is the rule for burning holy food outside the Bet HaMikdash if none of the bread is burned on the fire?"
+ ],
+ "quality": "good",
+ "terms": "liable hametz thats cooked become even outside burnt part measures dry lechem rabbi shabbat put sanctified side make take hapanim need therefore holy mincha hole youre already mizbeach prohibition comes didnt korban oil spot use consecrated dont inside made making though according amount baked cooking courtyard eat flour liquid pasuk since yonatan applies dough fig flower invalid measure meat rest should together top turn becomes burn case doesnt measuring place ribi small water whole yohanan add answer ben bisa bring brought considered eaten edible otam proof question teach theres word wouldnt yet yisaron akiva cant chayav goes hamesh included kneading kohanim loaves might minchat point rav rava rebi sides someone students supposed talking vessel amad apply ask away building bulk cup durusai else fine fully galili hamikdash hashem include juice kol left means nesachim none offer saying second sense sheep spots still theyre three turned used useful week went agree agrees altar animal argue asks became becoming bet big biyosah called combine comets exclude fire first fruit ishmael key knead kneaded kodesh kolban leather leave leftover levonah look machmiz makes matter measured mishnah mizbach never normal nothing obviously offered ones parts passive patur placed sacred seor shall student temple time torah valid vessels words youd abiyosei actively akibad allowed although amar analyze anointed another anyway bishmael bread burning causes chal chameetz chaze coals come coming compare concentrated consecrate consistent cook definition derivation different dirussi earlier ela entire entirely excluded fact flat flip gets gotten hagalidi hamet hes holes isa item itself join kadesh kemal ketoret komeh komets laala learn lock meaning mentioned midat middle minayin minhad minimum mishkan nevertheless next omed otherwise people perfectly present prohibited prove rather ravashe ravina rebbe refers regarding respond seems separated shakish shehu significant size spread starter steak sufficient support taken teaches technically tells terms third tiny took tooth totally touches true type types understand vchayil wait whats whereas yochanan abid able accompanied accompanies accompaniment achar adar adding adonai afana afterwards against air akiba akribu aleha aleph along ame ameh amen ames analogy anymore apple appropriate around asat ashet asking back baking baraita baruch basahs based batch bayez beisadon beit belong besides bevel beyoseh bionatan bishnai biyakiva blind bnai bochanan byayakiva byisaron call calls cannot cause certain challenge change chatat chathat chaya chayla chimut chol close combines comet context cooks cups cut deal dehol deolam depends derive designated disagree disproof done drills dwelling eating echad echida either elsewhere enough essence eventually every example except excluding explains eye ezizel fermented fit focus follow frying future gabek gavei gemara guy hakribu halacha halechem haleichem half hames hamitz hand hasheh hava hayad hechidameh heres hiniach hot however hshet ifa important indeed inference instead interpret ipsi isad isaron items kaamad kadesha kadeshet katab kegonde kemaase kemaaseh kevan kevandi koban kodech kodeshim kohen kolamincha koran koranim korvan laishim later lav law laws learned least leaven leavened leaving leekigon leftovers lemale lemay liked lili limiting liya logic lravina maachal machloket mapanim marcheshet marheshet masakhet matzot may meant meantime measurement mechevaala meeleha megabela meilem mekom men menakhat message mezbech mikomot minachot minchad mishum mix mixing mizbakh mizbech moshe motad motar mushala must name named nami nasham natan near nechasim nechassim needs nit normally notice offering omer onto opinion opinions opposite optional order pan panim papa paraita parallel parchment passively pasukah pasul perot perotem person pesach peshitah phrase physically places poured previous problem process produce prohibitions puts putting rachamana ramadi ratio ravah raw receptacle referring regular remainder room rule sali sanctify school section segeleli sent seod separate setting shav shavik shavuot shel shelash sheshat shetakribu shete shhteha shrebi shteh shteha shtehalechem shulchan siruf sit somewhere source specify standing stands statement statements status stop supports sure surely sword system tabernacle table tafnun takribu tamodomad tan taught teaching teafena tell tenena tenths told turning tzah umano urshera uses ushteha vas vealach veamen vechi vemayim venitchamesa veshamanaleh viashab view volume vrayta wanted wasnt watching wave waved yavesh yaveshi yesh yonatans yosea yosegiel yosek yoshia zayin",
+ "words": 5075,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

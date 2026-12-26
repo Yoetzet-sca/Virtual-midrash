@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1Gond2pn5uJpBsxRaTMvOC",
+ "title": "Daily Mishna #35: Berachot 6:7",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "When Bread Is Secondary in a Meal",
+   "about": "HaMosi, ikar, tafel, gardener eating sweet fruits"
+  },
+  {
+   "at": 71,
+   "title": "Eating Bread to Swallow Salted Fish",
+   "about": "salted fish, bread secondary, pat, Halakha le-ma'aseh"
+  },
+  {
+   "at": 132,
+   "title": "The Rule of Ikar and Tefela",
+   "about": "general rule, berakha on ikar, exempting tefela"
+  }
+ ],
+ "unsupported": [
+  "make",
+  "solely",
+  "making",
+  "swallow"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 6:7 and an exception where the berakha of HaMosi does not make bread the main component of a meal. It discusses a person who eats bread solely to consume salted fish to balance sweet fruits eaten all day. It also covers the general rule that making a berakha on an ikar exempts a secondary item that is tafel.",
+ "subjects": [
+  "Mishna Berakhot 6:7",
+  "Berakha of HaMosi",
+  "Ikar and tafel",
+  "Bread becoming tafel",
+  "Eating sweet fruits",
+  "Salted fish",
+  "Exempting items in a meal",
+  "Halakha le-ma'aseh"
+ ],
+ "questions": [
+  "When can bread become secondary to another item in a meal?",
+  "Why would someone eat bread alongside salted fish after eating sweet fruits?",
+  "What is the general rule for making a berakha on an ikar and a tefela?"
+ ],
+ "quality": "good",
+ "terms": "mishnah salty component meal main becomes bread fish fruits rule secondary somebody balance day eat else hes ikar person point sweet ate decides example general item needs part piece salted tells automatically berachah berachav beyond cant complicated consumed context continues eaten eating eats even exception exempts fields fruit gardener generally gets halakha hamleti hamutsi idea itll kafel kol laws maaseh order packed pot previous protea saying scope served shehu should sick situations spoke stuffed sweetest sweetness tafel talking tefela tefelah telling thats theyre tough try trying unable unless vyemo watching whos youre zakela",
+ "words": 394,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

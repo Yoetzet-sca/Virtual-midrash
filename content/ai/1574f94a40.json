@@ -1,0 +1,56 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:58ktjUnfqM1sAp6ffF9m7U",
+ "title": "Rabbi Joseph Dana – Meilah 2:8 | Daily Mishna",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Four Steps of the Minha Offering",
+   "about": "Korban Minha, Bet HaMikdash, kemisah, Mizbeah"
+  },
+  {
+   "at": 117,
+   "title": "Consecration and Unfitness of the Minha",
+   "about": "Meilah, Tbul Yom, Mehosar Kippurim, Lina"
+  },
+  {
+   "at": 171,
+   "title": "Pigul, Notar, and the Remainder for Kohanim",
+   "about": "Pigul, Notar, Tameh, Kohanim eating, Bet HaDeshen"
+  }
+ ],
+ "unsupported": [
+  "render",
+  "unfit",
+  "consecration",
+  "unfitness"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explains Masekhet Meilah Perek Bet, Mishna Het, regarding the four steps of offering a Korban Minha in the Bet HaMikdash. He discusses when Meilah begins to apply to the flour and oil, and what can render the offering unfit. He also covers when the laws of Pigul, Notar, and Tameh apply to the remainder eaten by the Kohanim.",
+ "subjects": [
+  "Masekhet Meilah 2:8",
+  "Korban Minha",
+  "Four steps of the Minha offering",
+  "Kemisah and Hak-Tarah",
+  "Laws of Meilah",
+  "Pigul and Notar",
+  "Lina and Tameh",
+  "Bet HaDeshen"
+ ],
+ "questions": [
+  "What are the four steps in the avodah of a Korban Minha?",
+  "When does Meilah begin to apply to the flour and oil of a Minha?",
+  "What conditions can make a Minha offering unfit before the burning of the komets?",
+  "Under what circumstances do the laws of Pigul, Notar, and Tameh apply to the Minha?",
+  "When does Meilah cease to apply to the remainder eaten by the Kohanim and to the ashes?"
+ ],
+ "quality": "good",
+ "terms": "mizbeach person meila menha ashes blood done offered komets remainder violation bet burned burning connected eaten hashem kohanim kohen minha mishnah oil past proper therefore time adam allowed animal ate become bring comments flour flower four fully hes komet korban notar number offering offerings permitted pigul place play process property subject thats utensil abodot acceptance add animals anymore applies apply avera avodah bahein bakeli becomes becoming beit benefits bett brought capable catching completed consecrated consumes courtyard damim dedicates deshud different disqualified doesnt draw earlier eat eats every fistful forth full gould hadashin hadeshen hadeshon hak hakomets hamikdash hand happened happens hayabina het holy huk improperly itself kabalat karab karet kemitzah kiddushat kippurim kleh klesharet kotcheh kuhen lab lastly laws levonat lina longer maila massechet matan mehusal menachot menhah mesbeach mind minhah mishun mitzvah mizbech moalin mshi nightfall normally offer onto outside penalties perek places placing qomets remained remains rest saying scoops second service sharet shehitah shehitav similar situation someone started steps still supposed take takes taking talk tameh tarah tfulyom thank theres throwing touch use violated vtameh yerushalayim zedikat",
+ "words": 652,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
