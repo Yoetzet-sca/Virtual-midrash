@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6Fw5n8cQ7Sq6RtTzqvh3KW",
+ "title": "Rabbi Albert Setton – Parashat Va'etchanan | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introducing Ahavat Hashem",
+   "about": "A new Misva in the Perasha; heart, speech, tefillin, and mezuza"
+  },
+  {
+   "at": 55,
+   "title": "Thought, Speech, and Action",
+   "about": "Action-oriented people and spiritually focused people"
+  },
+  {
+   "at": 101,
+   "title": "Fulfilling the Misva on Every Level",
+   "about": "Working on what is not natural; bringing the Misva to fruition"
+  }
+ ],
+ "unsupported": [
+  "loving",
+  "emphasizes",
+  "person",
+  "must",
+  "whichever"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the Misva of Ahavat Hashem introduced in Perashat Vaethanan. He explains how Moshe Rabbenu describes loving Hashem on three levels: thought, speech, and action. He emphasizes that a person must work on whichever aspect is not natural to fulfill this Misva properly.",
+ "subjects": [
+  "Perashat Vaethanan",
+  "Misvat Ahavat Hashem",
+  "Moshe Rabbenu",
+  "Love of Hashem in the heart",
+  "Thought, speech, and action",
+  "Misvat Tefillin",
+  "Misvat Mezuza"
+ ],
+ "questions": [
+  "What new Misva is introduced in Perashat Vaethanan?",
+  "On which three levels does Moshe Rabbenu teach that Ahavat Hashem must be activated?",
+  "Which actions does Moshe Rabbenu connect to loving Hashem?",
+  "Why must a person work on the parts of Ahavat Hashem that do not feel natural?"
+ ],
+ "quality": "good",
+ "terms": "mitzvah hashem may moshe actions ahavat comes comfortable need people tells thats three action hearts introduced levels love natural often rabinu reminding speech talks torah ability able activated alev alternatively amen appear aspect avat avicha become besat bring coming connect connection deed depths different doesnt emotion every feeling firstly following fruition fulfill fullest god good grow hashim heart human idea important interesting internal jew lastly laws less level making maximum meaning mezuzah mitvah needs new operation order parashah point possible practice properly rabbeinu realm religious souls speak specifically spiritual struggle take taking talk tefillin theres thought thoughts times type use wants ways weeks words work",
+ "words": 390,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,51 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4Ovv83hA0nONWnZQ8tmR7T",
+ "title": "Daily Mishna #53: Berachot 9:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Dangers of Entering a New City",
+   "about": "calling out to Hashem, traveler, city guards, danger"
+  },
+  {
+   "at": 45,
+   "title": "Two Prayers: Entering and Leaving",
+   "about": "mitpalel shetayim, entering, leaving, beshalom"
+  },
+  {
+   "at": 93,
+   "title": "Ben Azai and Saying Four Prayers",
+   "about": "Ben Azai, thanking God for the past, praying for the future"
+  }
+ ],
+ "unsupported": [
+  "speaker"
+ ],
+ "claims": [],
+ "summary": "This class discusses Masekhet Berachot, Perek 9, Mishna 4, which explains calling out to Hashem in prayer when entering a new city. The speaker describes how dangerous it was for a traveler entering and leaving an unfamiliar place in those days. It details the opinion that one prays two prayers, as well as the view of Ben Azai that one prays four prayers.",
+ "subjects": [
+  "Masekhet Berachot",
+  "Mishna Berachot 9:4",
+  "Tefillah",
+  "Entering a new city",
+  "Ben Azai",
+  "Two prayers for travel",
+  "Four prayers of Ben Azai",
+  "Thanking God for the past"
+ ],
+ "questions": [
+  "Why was entering a new city dangerous in the times of the Mishna?",
+  "How many prayers does the first Tanna say a person should pray when entering and leaving a city?",
+  "Why does Ben Azai say that a traveler should pray four prayers instead of two?"
+ ],
+ "quality": "good",
+ "terms": "city god mishnah hes should enters person azai ben leaving new pray prayers talk tefilot theres according assistance dangerous entering four hashem help issue leave leaves make past prayer prays sure thank went ability against ahat allegations anichnas anybody appreciate appropriate arba around authorities bad bchnisato berachot beshalom bziyato call come coming command continues cry dalev days dead didnt disagreement divine enter exits false familiar first future gave given grab guards happen lkerach look masechet mitpalel money need order people per perek place please point problem protecting reading safe scenario shetayim shouldnt situation somebody surroundings sustaining take tanah tefillah tet thanks thats transition traveler turn upwards vahat village wasnt whenever אומר",
+ "words": 414,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

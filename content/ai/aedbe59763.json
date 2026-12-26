@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:17EBhwFlo170QJstS01rn1",
+ "title": "Rabbi Ike Hanon – Pesahim 55b-56a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Jewish Community in Yericho",
+   "about": "Yericho Sefer Melachim and Sefer Shemuel"
+  },
+  {
+   "at": 108,
+   "title": "Three Practices Not Protested by the Hakhamim",
+   "about": "grafting palm trees Shema and Korban HaOmer"
+  },
+  {
+   "at": 348,
+   "title": "Three Practices Protested by the Hakhamim",
+   "about": "branches of Hekdesh Shabbat fruit and Peah on vegetables"
+  },
+  {
+   "at": 545,
+   "title": "Three Things of Chizkiah the Rabbis Agreed With",
+   "about": "funeral of Ahaz the copper snake and the book of medicine"
+  },
+  {
+   "at": 696,
+   "title": "Three Things of Chizkiah the Rabbis Disagreed With",
+   "about": "doors of the Bet HaMikdash the Gihon spring and Nisan"
+  }
+ ],
+ "unsupported": [
+  "behind",
+  "destroying"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains a Mishna discussing six practices of the Jewish community in Yericho, noting which ones the Hakhamim protested and which ones they did not stop. He examines the reasons behind customs such as grafting palm trees on the 14th of Nisan, harvesting before the Omer, using consecrated branches, and leaving Peah on vegetables. He also reviews six things done by Chizkiah HaMelech, including destroying the copper snake and adding a leap month in Nisan, and whether the rabbis agreed with him.",
+ "subjects": [
+  "Practices in Yericho",
+  "Grafting palm trees on the 14th of Nisan",
+  "Harvesting before the Korban HaOmer",
+  "Pruning branches of Hekdesh trees",
+  "Leaving Peah on vegetables",
+  "Chizkiah HaMelech and his father Ahaz",
+  "Grinding the copper snake of Moshe Rabbenu",
+  "Hiding the book of medicine",
+  "Stripping doors of the Bet HaMikdash for Sanherib",
+  "Adding a leap month in Nisan"
+ ],
+ "questions": [
+  "Why did the Hakhamim refrain from protesting when the people of Yericho grafted palm trees on the 14th of Nisan?",
+  "What was the problem with designating Peah on vegetables?",
+  "Why did Chizkiah HaMelech destroy the copper snake made by Moshe Rabbenu?",
+  "What medical book did Shlomo HaMelech write, and why did Chizkiah HaMelech hide it?",
+  "Why did the rabbis disagree with Chizkiah HaMelech adding a leap month in Nisan?"
+ ],
+ "quality": "good",
+ "terms": "three allowed rabbis thats wrong youre didnt agreed 14th dont jewish people six trees vegetables cut doesnt ones time agree branches eat even explains first issue king made might nisan omer pile put rashi shabbat should theyre use ahaz beard chatzot everybody father food fruit good half hashem korban last new palm pesach prune second take thought apply bed benefit chachamim chizkiah decide decided dragged erev exactly fact felt forefathers gemara grow hamelech hamikdash healing interesting jews leap maasir markivin mix paah peah produce proves ready started theres though told valley worshipping yerichah adad adam add agrees allow another answer anyway apparently arab away back beards bearing bet big body book bringing calendar cant carried chadash chapter city comes consider console davar david day dependent different discuss eating either exempt face fathers financial firewood gamziyot godula grown growth happened harvest haved hekdesh hes hodulo instead later line lived loss matirin matter meaning medicine miracle mishnah moche month moshe need next nobody outside personal planted plants poor rabbeinu rebuild righta righteous ropes sadhariv seem sefer sell seven shel shlomo snake society spring supposed took tov tree tribute vashloshah wait water werent whats wicked worry worse wrote year years yerichol yerushalayim yet yom 16th aaron abidash able according adar adars addressing allows amon area around asah ashoshahodula assume asur bad badam banan basis becomes becoming beit best beth beti better bnisan bottom bring build built buried called came carob category chakarim cholom close clothes come coming commentaries commentary community conquered consecrated considered copper corpse couldnt customs dara date deal decision deductible degrading dekalim demanded depended derebanan desert died discussed donated done doors douloh dulo easiest eaten echo eftar eloho else elushimichu enough entered entire eretz every example except explain famous favorite fell field finally find fixed floor funeral gezerah gezira gihon give gmanah gmarah gochina gold gotten graft grain great grind ground haavid hadash haelyon halakhic haomer haomir happen haudouloh hayom hekdash hektesh hetesh hey hezquia hid histalut hodesh honest hope iber idolatry implies intention kalim kapara keeps khaliv kid kilayim kishit kol koran korbanot kotsrin larkiv lay learning leave left life lifnea list listened living loho make making maseche means medical megihon melacha melachim mihubi minhag mishna mixing mocheh money mouth nelacha night nisans nobodys non nothing nothings obligated oed omit page panel part pay pedek person petzal pick plan plant plugged possible posterity potential practices probably proper protest protested prunings rabbanan rabbi reads related relevance relied representatives residents rest rightas rips rope rosh san sancheleid sancheri satam saw saying seems sees sends sensitive series settlements shalom shave shaves shema shemaa shemuel shoot short sick siege simple since slide smash soldiers somewhere sounds spark species spies starts stay steeped still stop stopped stories stream strictest stripped stuff suspects suviya sycamores taking talking tangent taught tavar tax technically tell tells tevel tevil textbook thank themselves therefore till times today together touch tradition try tumatmet turns untied using usually vchaduvin vgodshin vinotinin vkorkhine vshikmin week weve willing wont wood word work wrap yashan yehu yericho yerichov yerikov yisrael yisur בשבת הנשרים ואוכלים מתחת",
+ "words": 2343,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
