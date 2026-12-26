@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4R0YB5AnkzuqrD6esKYdlw",
+ "title": "Rabbi Ike Hanon – Emor: The Lengths We Go To Be Sensitive | Weekday Gemara",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Megadef and the Holding Cell",
+   "about": "Megadef Moshe Rabbenu Hashem holding cell Chilul Hashem"
+  },
+  {
+   "at": 50,
+   "title": "Two People Locked Up",
+   "about": "Rashi wood gatherer on Shabbat Rabbi Frand two jails"
+  },
+  {
+   "at": 96,
+   "title": "Sensitivity of the Torah",
+   "about": "awaiting judgment scaring a person sensitivity to feelings"
+  }
+ ],
+ "unsupported": [
+  "asked",
+  "protects",
+  "fear",
+  "showing",
+  "great"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the story of the Megadef who cursed Hashem and was put into a holding cell while Moshe Rabbenu asked Hashem what to do. He explains why Rashi notes that this person was not locked up together with the person who gathered wood on Shabbat. Through an idea from Rabbi Frand, he explains that the Torah protects the feelings of a person awaiting judgment from fear, showing great sensitivity.",
+ "subjects": [
+  "Megadef (blasphemer)",
+  "Gatherer of wood on Shabbat",
+  "Moshe Rabbenu",
+  "Rashi",
+  "Rabbi Frand",
+  "Sensitivity of the Torah",
+  "Chilul Hashem"
+ ],
+ "questions": [
+  "Why was the Megadef put into a holding cell?",
+  "Why were the Megadef and the wood gatherer of Shabbat not locked up in the same jail?",
+  "What difference was there between the judgments of the Megadef and the wood gatherer?",
+  "What does the story of the Megadef show about sensitivity to feelings?"
+ ],
+ "quality": "good",
+ "terms": "didnt hashem guy killed death person put considered cursed kill lock moshe yet burned cell end even feelings getting heard holding interim killing knew locked megadeth mikoshes penalty people row shabbat somebody stories theres together torah worry asks awaiting away beautiful biggest blasphemer chachamim chilul chulul consulted curses cursing determined difference dont etzim everybody friend fundamental gathered gets given hachemim happened idea interesting involved jail jails judgment justice law low lowest megadif michalel mikoshesh oppression parasha peoples purge puts rabbeinu rabbi rashi read scare seems sensitive sensitivity shetzim sit stolen sure tells terrible themselves thinking though time torturous type wasnt whos wood yetzim",
+ "words": 508,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:wc8pkq85g",
+ "title": "The 3rd car",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Subservience and Humility in Prayer",
+   "about": "prayer of total humility, Esther, Moshe Rabbenu"
+  },
+  {
+   "at": 158,
+   "title": "The Halakhot of Sedaka as a Model for Tefillah",
+   "about": "Rambam on providing an ani's lack versus making him wealthy"
+  },
+  {
+   "at": 258,
+   "title": "Approaching Hashem as an Ani",
+   "about": "praying from a place of need, motorot, extra wealth"
+  },
+  {
+   "at": 351,
+   "title": "David HaMelech and Ya'abes",
+   "about": "David HaMelech in Tehillim, prayer of Ya'abes in the Gemara"
+  },
+  {
+   "at": 451,
+   "title": "Praying for True Necessities",
+   "about": "matters of necessity versus a third car, gaining Hashem's response"
+  }
+ ],
+ "unsupported": [
+  "proper",
+  "formulated",
+  "requests",
+  "emphasizes",
+  "position",
+  "subservience",
+  "genuine",
+  "rather",
+  "unnecessary",
+  "humility",
+  "model",
+  "true",
+  "necessities"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the proper mindset for tefillah by comparing a person's prayers to the halakhot of giving sedaka to an ani according to the Rambam. He explains why David HaMelech described himself as an ani in Tehillim and examines how Ya'abes formulated his requests to Hashem. The lesson emphasizes approaching tefillah from a position of total subservience and genuine need rather than asking for unnecessary extras.",
+ "subjects": [
+  "tefillah",
+  "the Rambam",
+  "halakhot of sedaka",
+  "matanot aniyim",
+  "David HaMelech",
+  "Sefer Tehillim",
+  "prayer of Ya'abes",
+  "asking for needs versus motorot"
+ ],
+ "questions": [
+  "How do the halakhot of giving sedaka to an ani illustrate the way Hashem responds to tefillah?",
+  "Why does David HaMelech repeatedly refer to himself as an ani in Sefer Tehillim?",
+  "What did Ya'abes ask for in his prayer, and why was his request granted?",
+  "What is the difference between praying for genuine needs and praying for motorot?"
+ ],
+ "quality": "good",
+ "terms": "hashem ani tefillah youre person give hes lacking pray type front need understand called come doesnt explains needs someone torah totally always place praying rabbi sometimes wealth answer asked bless category class david feel fill good haman hamelech help himself however learn make pasuk persons rambam should understands wealthy whatever almost anit approach area back ben buy chayyav dont esther fell gave gemara goes halachot implement king legs married means minds motorot needy prayer prays pulled shalom situation speak subservient supposed tepila theres theyre tremendous whos yaabetz able added against ahashverosh allowed aniyim answered ashir asking baikra bayi begged begin believe belittles besides best borders brings buying call calling car children clothe clothing comes commanded commands completely concept cried day days death decree derech described details directly doings donated ebion else emergency enemies englishman eved even every evil extra extras feed fight find focuses follows food forget friends gifts given gives giving glove grave haabirat halakha hand happiness hara health home horse humble immediately jews keeps killed laura learning lechayav lefne lelokei lesson life literally loks look machniyat major masha matanaw matanot matter megillah minded money morning moshe name napal natural navi needed new nifu nipul nogeah nowhere obviously overcome parnasah people point points probably purim raat rabbeinu realize recognizes remove required riding running samo sefer severity shouldnt sick simple somewhat special spoke stan starting surely talmidim talzah tefilot tehillim tells thats themselves therefore third tiffy today turn tzedakah understood unique use used using utensils vekoeb vet wall welcome whats whole wide wife woman wonderful yeshuas yetzir yilashon yisrael yitzhak",
+ "words": 1256,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
