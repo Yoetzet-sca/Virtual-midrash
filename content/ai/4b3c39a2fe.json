@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2322884435",
+ "title": "Yom Yerushalayim-Shavuot: Unity",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Batei Knesiot of Babel and Har Sinai",
+   "about": "Masekhet Megillah, Har Tabor and Har Karmel, Matan Torah"
+  },
+  {
+   "at": 111,
+   "title": "Maharsha on Bet HaMikdash and Yerushalayim",
+   "about": "Tehillim, David HaMelech, expansion of the Bet HaMikdash"
+  },
+  {
+   "at": 215,
+   "title": "The Ben Ish Hai on Spiritual Expansion",
+   "about": "Ben Yehoyada, spiritual essence, Yaakov Avinu, folded land"
+  },
+  {
+   "at": 335,
+   "title": "Ahdut at Har Sinai",
+   "about": "ke'ish ehad beleb ehad, Ten Commandments, unity in Torah"
+  },
+  {
+   "at": 462,
+   "title": "Yerushalayim and the Unity of Am Yisrael",
+   "about": "Batei Knesiot, Makom HaMikdash, ahdut, fulfillment of misvot"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "megillah",
+  "stating",
+  "relates",
+  "reflect"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores a teaching from Masekhet Megillah stating that synagogues and study halls outside of Israel will be established in Eretz Yisrael in the future. Citing the Maharsha and the Ben Ish Hai, he discusses how this relates to Har Sinai, the Bet HaMikdash, and spiritual expansion. He explains that both Yom Yerushalayim and Shabuot reflect the call for ahdut and unity among Am Yisrael.",
+ "subjects": [
+  "Masekhet Megillah",
+  "Yom Yerushalayim and Shabuot",
+  "Ma'amad Har Sinai",
+  "Har Tabor and Har Karmel",
+  "Batei Knesiot and Batei Midrashot",
+  "Maharsha on Tehillim",
+  "the Ben Ish Hai",
+  "Yaakov Avinu and Eretz Kenaan",
+  "Ahdut and unity of Am Yisrael"
+ ],
+ "questions": [
+  "What does the Gemara mean when it says synagogues outside of Israel will be established in Eretz Yisrael?",
+  "How did Har Tabor and Har Karmel participate in Matan Torah?",
+  "How does the Ben Ish Hai explain the future expansion of Yerushalayim and the Bet HaMikdash?",
+  "Why does the Midrash describe Eretz Yisrael being folded under Yaakov Avinu?",
+  "What message of unity links Ma'amad Har Sinai and Yerushalayim?"
+ ],
+ "quality": "good",
+ "terms": "batei yerushalayim torah yisrael different gemara har maamad sinai eretz essence israel understand expand find future speak erez means midrashot outside people place baruch ben knesiot knessiot mikdash mountains oneness receive reference saying speaking spiritual theres uprooted adonai cites giving hakadosh hamikdash jerusalem make mind mitzvot mountain nation nature ourselves pasuk physically rabbis regards size sometimes tabor themselves time truly understanding writes yishai ahdut bateh baveil bet brought call came certain commentary constantly core couldnt david doesnt dont east engaged even existence folded forth good hamelech heres identity involved karmel land maharsha makom mention midrash moment nelech ocean physical priests represents sense shouldnt somehow specifically spiritually statements study suggests synagogues theyll thinking together unified unity yaakov youll 2nd 4th able accompany actions adhere afterwards aleha although altogether amazing among another appears appreciate approaches approaching appropriate arguments asher aspect assumed atah attention avenue avinu batek bavil bears beautiful beautifully beit big body bridging bring carmel celebrate certainly chibur circumstances clear closest collected colors come commandments committed common communities complete congregated consolidated context course delude denominations deodam describe described description developed directions disjointed disparate divine encamped entire envision established etenena excited exclaim exile exist expanded expanding expansion expression eyes face fact familiar feel feels finding first folding foremost fruitful fulfill full furthermore gap generally geography gets give given goes grand great grow haares haasinai halls hansham happened havarot head hear homes imagine instead interpretation ishe kanaan kedusha keeps kehilot kiddusha language last left leve licha light likewise literally lives look looking lying maharsham march marker masechim matan medrashot mentioned message miggillan mistake mithrashot mitrashot mitzvah morning mystical observe oftentimes parkway perceive performed performers persistent peshat pesukim places presence present prism properly put quickly rashi realized realizing reason rebuke reception remember remind respect roads running sake searching seeking sefer sets shabuot shalem shavuot shochiv should signify sit smile speech stand statement stripes sure tehidim tells ten thats theyre thought toward trying turn ultimately uprooting vayi walking warn week words yadah yehoi yirmiya yom youre",
+ "words": 1506,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

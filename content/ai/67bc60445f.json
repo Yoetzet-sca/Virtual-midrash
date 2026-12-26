@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:280UVWrgfsymAAlHe4XVvE",
+ "title": "Daily Mishna #24: Berachot 5:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Seriousness and Focus in Tefilla",
+   "about": "Kavana, serious mindset, approaching God in prayer"
+  },
+  {
+   "at": 58,
+   "title": "Preparation of the Hasidim Harishonim",
+   "about": "early pious men waiting an hour before prayer"
+  },
+  {
+   "at": 104,
+   "title": "Responding to a King During the Amida",
+   "about": "prohibition against responding to a king, Bartenura distinction"
+  },
+  {
+   "at": 152,
+   "title": "Encountering a Snake During Prayer",
+   "about": "snake coiled at the heel, exceptions for danger"
+  }
+ ],
+ "unsupported": [
+  "mental",
+  "required",
+  "early",
+  "prior",
+  "contrasting",
+  "recitation",
+  "greeted",
+  "harishonim",
+  "responding",
+  "encountering",
+  "prayer"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 5:1, focusing on the seriousness and mental preparation required before standing in Tefilla. It discusses how the early pious men cleared their minds prior to praying, contrasting Amida with the recitation of Shema. It also reviews whether one may interrupt the Amida when greeted by a king or when confronted by a snake.",
+ "subjects": [
+  "Mishna Berakhot 5:1",
+  "Kavana in Tefilla",
+  "Hasidim Harishonim",
+  "Amida compared to Shema",
+  "Interrupting the Amida",
+  "Greeting a king during Tefilla",
+  "Dangerous snakes during prayer",
+  "Saving a life during Amida"
+ ],
+ "questions": [
+  "What state of mind is required before beginning Tefilla?",
+  "How did the Hasidim Harishonim prepare themselves before praying?",
+  "Is a person permitted to respond if a king greets them during the Amida?",
+  "What is the difference between a Jewish king and an idol-worshipping king regarding interrupting prayer?",
+  "Can a person stop their Amida if a snake coils around their heel?"
+ ],
+ "quality": "good",
+ "terms": "king mishnah snake allowed answer hes mind order amidah serious shema take earlier even god melech person thats youre away cant clear comes continues different discussion dont focus front hours individual interrupt jewish manner obviously pray rather somebody standing state talking tefillah time walk wouldnt accepts aleph answering apilu approach approaches approaching aqiboh ask bar baruch berachot biting byehudah coiled controls course curled danger dav deadly dealing declaration direct distractions doesnt drosh fearful forbid friends frustration generations good hagadosh hakadosh halishonim hamalachim harm harmed hashem hasidim heel hell hour idol joking kama kamelach kavana kharuch kings kochavim koveh lamaqom law life machloket machut make malche masechet moment nechash ones ovet panuch pause people perek pious points prayed praying preparation private prohibited recognizing rid room save sense serves settle shamaim shuel siq start stop sudden sure talk tanakh tefilot theres times treated type tzirura unless upon vafilu view vishlamo wants whos worshipping yeshivanu yeshivenu yisrael",
+ "words": 559,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2323638668",
+ "title": "Birkot Ha-Torah When Awake All Night",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Staying Up on Shabuot and Birkot HaTorah",
+   "about": "Shabuot night, Birkot HaTorah, morning question"
+  },
+  {
+   "at": 112,
+   "title": "The Rosh in Masekhet Berachot",
+   "about": "Rosh, night following day, sleep and berakhot"
+  },
+  {
+   "at": 215,
+   "title": "Shulhan Arukh, Magen Abraham, and Peri Hadash",
+   "about": "Shulhan Arukh interpretations, Magen Abraham, Peri Hadash"
+  },
+  {
+   "at": 317,
+   "title": "Mishna Berura and Safek Berakhot Lehakil",
+   "about": "Mishna Berura, Hafetz Hayim, safek berakhot lehakil"
+  },
+  {
+   "at": 383,
+   "title": "Sephardic Practice in Kaf HaHayim and Yabi'a Omer",
+   "about": "Kaf HaHayim, Hakham Ovadia Yosef, alot hashahar"
+  }
+ ],
+ "unsupported": [
+  "brings",
+  "custom",
+  "alongside"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether someone who stays awake all night studying Torah on Shabuot says Birkot HaTorah in the morning. He examines the words of the Rosh, the Shulhan Arukh, the Magen Abraham, and the Peri Hadash about whether sleep or the new day brings the obligation to say the berakhot. He explains the custom of Ashkenazim following the Mishna Berura alongside the practice of Sephardim based on the Kaf HaHayim and Hakham Ovadia Yosef.",
+ "subjects": [
+  "Birkot HaTorah on Shabuot morning",
+  "Staying awake all night studying Torah",
+  "Rosh in Masekhet Berachot",
+  "Shulhan Arukh and Tur on sleep and Torah berakhot",
+  "Magen Abraham and Peri Hadash",
+  "Mishna Berura and the Hafetz Hayim",
+  "Principle of safek berakhot lehakil",
+  "Kaf HaHayim and Hakham Ovadia Yosef",
+  "Alot hashahar and daybreak"
+ ],
+ "questions": [
+  "Does a person who stays awake all night studying Torah say Birkot HaTorah in the morning?",
+  "What did the Rosh write about studying Torah at night and Birkot HaTorah?",
+  "How do the Magen Abraham and the Peri Hadash understand the Shulhan Arukh?",
+  "Why does the Mishna Berura suggest finding someone who slept to make the berakhot?",
+  "What is the Sephardic practice recorded in Kaf HaHayim and Yabi'a Omer?"
+ ],
+ "quality": "good",
+ "terms": "night sleep hatorah morning berachot make berkot words didnt went birkot thats aruch day person theres torah writes course regards shulchan youre dispute dont need reading shavuot siman whether great next practice rosh shohan abraham aluch anyone even fact good hadash hayim least magin mishnah new peri saif sets should situation specifically stay time turn upon woke wrote years alotashachar alternatively amen amongst asher ashkenazim barachot bekot beracha bet birakhot bkot bra clear conversation dawned daybreak deal debate different else every followed halacha interpretation irrespective israel issue itself katan lahakil making matter middle might obligated obligates open overnight people question rabbeinu raises remember resident safek saying separate sephardi simple staying studied svaradim truth understanding unless yod yosef achar adesion adim adonai advanced against alph already alright another anytime apply arise around ashkenazi ashkenazic attention awake back baharvano balailah baruch bechol beginning begins ben beolam berakot berkat berura better biblically big birakha bnesha book brab brachot called case caught celebrating chacham chalekeh chips circumstance cited come congregation contention continues days deoraitah describe disagrees discovered dishar disproofs doesnt dumya eastern exactly extra fall find first float flow following follows friends full game gets gimau goes goy hachamim hafez halachic halailah hamazon hambadya hatura hayon hear heard heres hizkiyad honest hundreds imlamad important inshallah intensive interesting interpret interpreting issues jewry kafa kafahayim kafav kafhet kavu kol kozman lahalaka land leave leaves lenient levarech lhakil likewise line looking made maintain maintained maintains mandated masechet meaning medieval mem memza memzaim memzain mentioned mentions mesak minhag mishra morris necessary needed never nonetheless obligation olech omer ora orachayim order others ovad past perek picking poschim poskim post principle proofs purpose purposes questions rabbi rabbis realize reason repeat result rose roshs sabal sarich scrambling seems sephardic sephardim serious set sfaradi shabbos shachar shelo shouldnt siddur sidur silva simanyot similar since smile someone son speaking standard started status stayed story studies study sufficient summarize sun supposed svaradishir talked tefillah tell therefore theyre though thought throughout throws together tora tur tzvar ultimately uncertain understood usafek vav vchin veen vhaarivna wake ways weve whole widespread wouldnt yaakov yabiyah yahiel yashen yeshiva yeshivot yesterday yishan yisrael yom zayin zeman",
+ "words": 1556,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

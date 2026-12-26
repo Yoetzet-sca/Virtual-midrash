@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4oCO2LxW9gRp7uQyj40bEw",
+ "title": "Rabbi Ike Hanon – Pesahim 49a-49b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Eating at a Seudat HaReshut",
+   "about": "Talmid Hakham eating many meals family neglecting learning"
+  },
+  {
+   "at": 251,
+   "title": "Insults for Eating in Taverns",
+   "about": "Bar Machim Tanure Bar Miraked Bekubeh insults"
+  },
+  {
+   "at": 454,
+   "title": "Marrying the Daughter of a Talmid Hakham",
+   "about": "selling everything marrying grapevines bush children education"
+  },
+  {
+   "at": 738,
+   "title": "Order of Families to Marry Into",
+   "about": "Gedole HaDor Gabbai Sedaka teachers Am HaAres"
+  },
+  {
+   "at": 931,
+   "title": "An Am HaAres Eating Meat",
+   "about": "permission to eat meat studying Torah elevating mammals"
+  }
+ ],
+ "unsupported": [
+  "instead",
+  "role",
+  "human"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon reviews Gemara Pesahim 49a and 49b, focusing on what happens when a Talmid Hakham eats too many meals outside the home and neglects his Torah study and family. He explains the advice in the Gemara about marrying the daughter of a Talmid Hakham instead of the daughter of an Am HaAres. He also discusses the Gemara on whether an Am HaAres may eat meat and the role of Torah in elevating human beings above animals.",
+ "subjects": [
+  "Pesahim 49a",
+  "Pesahim 49b",
+  "Seudat HaReshut",
+  "Talmid Hakham",
+  "Am HaAres",
+  "Rashi",
+  "Ribbi Hanina ben Dosa",
+  "Marriage to the daughter of a Talmid Hakham",
+  "Gabbai Sedaka",
+  "Eating meat and Torah study"
+ ],
+ "questions": [
+  "What happens when a Talmid Hakham eats meals all over the place?",
+  "What names do people call someone who spends his time eating in taverns?",
+  "Why does the Gemara advise a person to marry the daughter of a Talmid Hakham?",
+  "In what order should a man look for a wife if he cannot find the daughter of a Talmid Hakham?",
+  "Why does the Gemara say that an Am HaAres is not allowed to eat meat?"
+ ],
+ "quality": "good",
+ "terms": "thats hes torah theres good chacham daughter always dont eat kosher people person animals marry name should somebody wife youre bar ends idea oven saying thank bad cant harsh kids make son tamim better comes daughters eating end family find god learning lifestyle meat money purpose scholar anybody back bat call children didnt different exactly explains forbid give gmarah guy hashem language learn never pay rabbi rabbis ribi sell supposed talking taxes time working able akiva allowed animal around birds bread chance charity dancer difference doesnt fathers food fulfilling grapevines guys hador house lesson likes made making mammals meaning nobody observing pursue school steal study takes teachers tell whats youd advice amaharetz amar anyway applies believe born bush came collectors come commentaries community consequence consequences define destroying dies disgraces eats exiled fact families far feel figure funny gadol girls gives grandchildren grapes great halacha halachot hamid hard ignorant issue knows leaders literally look machim maintain mammal man meal means men met mitzvot mix mixing neighbor next ovens plate poor process public raise raised rashi real regular remember route saw scholarship shouldnt sleep smoke steaks sudat tamit tavern theyre town translate try trying use warmer ways weeks whether world wow 49a acceptable accountant accustomed adas adet adets aditz ador affiliating ago ahmadat aleph almost amaad amadits amaret amaretz amarit amarits amea ameaaretz amen amharith amin amma answers apart apply appreciate approach argue arur ashkar asked asleep ate aviv away azim backfiring banan banav barged bars based bashing batgaba became behemah behind beknesa bekubeh bend berries best beto bidaita bidder bin bivehhasneh blood bottom brings bshem burn burning busy called careful category chachamim chain chesed chimneys choose class clear collector coming commercialized common commoners compared conflicts connecting considered constructive cot course criticisms crouches curses dad dancing davar day dead decha decision default defends discerning discuss discussion disgusting dosa dots drink drinking drop dumb dying edit education elevate elevating eloi embarrassed embarrasses embezzle engages enough entertaining entitle environment even every everybody example exiling explain expression extra fall falls famous fancy fascinating father first flavors focused fold folds follow forget forgive forgot forgotten formula fulfill fun gabay gave gdoleh gemara gemaras generation generations gidole giving gluttonous gluttony gmanos gmon goes gole golel golev gorem grades grafting greatest greffed grew guaranteed haaretz hachamim hachem hameha hamim hamit hanina happen happening harashut harsher hates hayyot head heads heart helpful helps hiding higher highest himself home honest hopefully household huamad humanity hurry income infer insects instincts insults interpret invehagifen involved jacket jew jobs joes judaism kaur kinds kmana kodema kotski lakish last late lavish learned leave legitimate less letting licker licking listen listening living logical lomasa loves low lowest machich machloket machuk maharib maintaining market marriages mashal matzah maud meals meant memtet miracle miraculously miraked mitzvah mixed musad musar necessarily need negative neglecting neighbors nobodys nominate non nosy notem nothing nowadays offended onot opened order orphaned outside overcame overindulgent overworked pamanut parasha parnassah part pass pasuk paths permitted pick piece pinche place pleasant plug poetic point points pole praise prep production publicly pursuit rahul range ranges rapa rava reading reason reflecting refrigerator religion removal remove restaurant restaurants review rish rodents rung running sakana savoring savors scholars schulz sdaka seem sense share sharp sheeknesiyot sheket shekita shem shes shokhevim shown siddhaqah similarly simply sing single singles sinner sleeps sof song sons sorry spend spiritually start status stories story strong studying super sure surprisingly tacham talmud tamidech tamideh tamidei tanure tanureh taz tenurah terrible theory thorn tmi together top total totem towards trader travels true trusted trustworthy twice twigs ubunei ulvanav understand uneducated used uses usually vab vines wants wealth weddings whatever whole whos widow widowed wisdom wives wonder word work worse wrong yisab yisabatama youll young yourself youve בעות ומחלכות ומחלר ושם עליו רבו רבות שמיים",
+ "words": 3052,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

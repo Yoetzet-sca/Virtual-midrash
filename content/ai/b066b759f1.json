@@ -1,0 +1,51 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1kF8Zv2VixkDoDnQh8rC8P",
+ "title": "Hobot HaLebabot Daily #3",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Love for Bore Olam in Hobot HaLebabot",
+   "about": "intellectual and emotional faith in Shema"
+  },
+  {
+   "at": 96,
+   "title": "Educating Children and Loving Hashem",
+   "about": "bringing others into the circle and values"
+  },
+  {
+   "at": 250,
+   "title": "Thinking and Talking About Hashem",
+   "about": "conversation, heart, and three levels of faith"
+  }
+ ],
+ "unsupported": [
+  "words",
+  "involves",
+  "making"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias explains the teachings of Hobot HaLebabot on how to love Bore Olam through the words of Shema. He explains that love for Hashem involves thinking about Him constantly, making Him the topic of conversation, and bringing others into the circle through educating children.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Shema",
+  "VeAhabta",
+  "Love for Hashem",
+  "Educating children",
+  "Bore Olam"
+ ],
+ "questions": [
+  "How does Shema guide someone to love Bore Olam?",
+  "Why is educating a child an expression of love for Hashem?",
+  "What three things show love for HaKadosh Baruch Hu?"
+ ],
+ "quality": "good",
+ "terms": "love people always faith come shema hashem heart should show baruch cant hakadosh son child first important infatuated mind circle constantly conversation day essentially saying showing stop talk talking time topic action bring comes continues dont educate else fact give hes intellectual knowledge mouth moved need number olam paragraph perhaps realm relationship rest second somebody someone telling thats theyre thinking understand values wasnt world able adarbet ahavta alev answer asking asks avot back bahem beginning believe bode body bore bother bringing chavot cognitive coming continue creating different discussing done educating education embedded emotional everybody everyone example exists explain express follows forever functional gear given giving god goes great happens high home hope impressed incredible infatuation last lays lday leschano lev level levels lord loved manifestation mitzvot moment money move moves mubia needs next part passuk pasuk prime progression put question recognition regilut remember remind representative requires residing saved simply stage started tamid teach testament thank thought three today tomorrow tongue top torah touch understanding value ways without wonderful wouldnt writes yesterday yourself zikron",
+ "words": 986,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
