@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:pjx5md55e",
+ "title": "Tefila: Praying with the Names of Hashem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 20,
+   "title": "Praying with the Names of Hashem",
+   "about": "bitahon of saddik and rasha, tefilah, midot"
+  },
+  {
+   "at": 67,
+   "title": "The Teshuba of King Menashe",
+   "about": "Menashe, Malachim, idol in the Bet HaMikdash, kabbalah"
+  },
+  {
+   "at": 210,
+   "title": "Berakhot of Gedolim and Saddikim",
+   "about": "saddik gozer ve-Hashem mekayem, names for refuah and parnasa"
+  },
+  {
+   "at": 312,
+   "title": "Directing Tefilah to the Proper Name",
+   "about": "perfection of tefilah, miracles, yeshua"
+  }
+ ],
+ "unsupported": [
+  "receive",
+  "despite",
+  "opposition",
+  "asks",
+  "particular"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the concept of tefila and praying with specific names of Hashem to receive divine kindness and bring down shefa. He examines the teshuba of King Menashe, who prayed with a unique name of Hashem to be saved despite the opposition of the Malachim. He also explains why one asks saddikim for berakhot, noting that saddikim know how to direct prayers to particular names of Hashem for needs such as refuah and parnasa.",
+ "subjects": [
+  "Tefilah with the names of Hashem",
+  "Bitahon of a saddik and a rasha",
+  "King Menashe",
+  "Teshuba and the Malachim",
+  "Idol in the Bet HaMikdash",
+  "Kabbalah from Menashe's father",
+  "Saddik gozer ve-Hashem mekayem",
+  "Berakhot of gedolim",
+  "Directing tefilah for refuah and parnasa"
+ ],
+ "questions": [
+  "Why did the Malachim object to Hashem accepting King Menashe?",
+  "What kabbalah did King Menashe receive from his father regarding tefilah?",
+  "What makes a berakha from a saddik different from an ordinary prayer?",
+  "How do saddikim direct tefilah for specific needs like refuah or parnasa?"
+ ],
+ "quality": "good",
+ "terms": "hashem concept level person able name pray speak tefillah tap weve course different hashems menashe mentioned thats tzaddik even fuah malachim man need order prayer specific understand whats accept beauty bitachon came certain charge chesed difference dont exactly great kindness knew needs parnasai place praying prays rabbis recognize rely requires saved take teshubah theres unique youre accepted achieve adashat against always another answer answering areas avelashah aware away baal banin bar baruch beginning berachot berakha beta better bhashem bitachonah boteach boundaries bringing brings called category choseh claim day deep deeper depth didnt direct discussing doesnt elokecha empty end etc exact explain explained explanations eyes father fill form gedolim given god gosh gozer greatness hakadosh handed high himself hmm however idle inyan kabbalah king kings kiriah knows lack learning lightly makes mashals meaning means mekayim menan menasheh mentioning mercy mida midah middah midot midrash miracle names never nobody nothing outright perfecting perfection perfects power prayed proper put question rabbi real refuah relied room sadiq save scary shabbat shalom shefa shehu shem simple situation someones sometimes somewhere special specifically splendor spoke spoken staunchly supposed takes tapped teshuba teshuvah throw tifflot tifila tifuol toba told torah trouble type tzaddikim tzadikim understands use veshabtaad vsomech waves ways whatever whereas whoever wicked without wonderful word words wrong yeshua",
+ "words": 857,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

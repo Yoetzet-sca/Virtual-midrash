@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2309546720",
+ "title": "Halav Yisrael (1)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna Abodah Zarah and Mishum I'aruveh",
+   "about": "Masekhet Abodah Zarah, surveillance, non-kosher milk, mixture"
+  },
+  {
+   "at": 111,
+   "title": "Shulhan Arukh and OUD",
+   "about": "Shulhan Arukh Yoreh De'ah 115, minhag, OUD products"
+  },
+  {
+   "at": 167,
+   "title": "Definition of Davar Shebeminyan",
+   "about": "Masekhet Eduyot, Masekhet Beisah, gezerot and takanot"
+  },
+  {
+   "at": 295,
+   "title": "Radvaz and Peri Hadash",
+   "about": "Radvaz, Peri Hadash, Amsterdam, absence of non-kosher milk"
+  },
+  {
+   "at": 471,
+   "title": "Hatam Sofer and the Hida",
+   "about": "Hatam Sofer, Rishonim, Shi'ure Berakha, Turkey, Israel, Baghdad"
+  },
+  {
+   "at": 519,
+   "title": "Arukh HaShulhan and the Creamer Story",
+   "about": "Arukh HaShulhan, hidden reasons of Hakhamim, melted animal brains"
+  },
+  {
+   "at": 699,
+   "title": "Review and Looking Ahead",
+   "about": "review of views, question of purchasing OUD"
+  }
+ ],
+ "unsupported": [
+  "ruling",
+  "dependent",
+  "definition",
+  "ahead"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the halakha of Halav Yisrael, beginning with the Mishna in Masekhet Abodah Zarah and the ruling in Shulhan Arukh. He discusses whether this rabbinic establishment is a davar shebeminyan that cannot be annulled or a law dependent on the fear of non-kosher milk being mixed in. He presents the views of the Radvaz, Peri Hadash, Hatam Sofer, the Hida, and Arukh HaShulhan regarding drinking milk without Jewish surveillance.",
+ "subjects": [
+  "Halav Yisrael",
+  "Masekhet Abodah Zarah",
+  "Shulhan Arukh",
+  "Davar shebeminyan",
+  "Radvaz",
+  "Peri Hadash",
+  "Hatam Sofer",
+  "The Hida",
+  "Arukh HaShulhan",
+  "OUD products"
+ ],
+ "questions": [
+  "Why did the Hakhamim forbid milk milked by a non-Jew without Jewish surveillance?",
+  "What is a davar shebeminyan, and under what conditions can it be annulled?",
+  "Why did the Radvaz and Peri Hadash permit drinking milk without surveillance in certain cities?",
+  "What was the approach of the Hatam Sofer and the Hida regarding Halav Yisrael?",
+  "What story does the Arukh HaShulhan share about a merchant mixing animal brains into creamer?"
+ ],
+ "quality": "good",
+ "terms": "milk halav yisrael jew non kosher gemara davar forth reason shebiminyan thats aruch fear great halacha mishnah surveillance together rabbis reality understanding vav always even explains halakha longer need practice rabbi relevant several theres writes binding brought buying chachamim clear clearly dont either hadash living might mixture place purchase shohan siman situation states take though absolute animals another buy case city consume creamer development doesnt early established first hot hundred irrespective kovtet later mishum order permitted rabbinic regards shebeminyan shehalavo should stringent suspicion therefore understand whats without words years youre ago aleph alternatively amen annul apply approach assembly assuming baghdad based beit beverage brains called camels cant certain class classes comfortable cows davash dea devar different drinking easier establishments every exists expensive feel foremost friends generation gezerot grand greater harrowing hashulchan hatam iaruveh important impossible initial isnt kof leave likewise masechet means minyan mix morning mornings never oud per perhaps peri piri point prevalent produced provided question radvaz rationale reasoning restrictions result roehu saif set shulchan significantly suspicious takanot telling time truly types vchen view vivian whether wisdom word wrote yore להלכה 19th 20th abbanan able absolutely accepted accepting accessibility admit adonai afterwards age aisle akum amounts amsterdam ani applicable appreciate approaches arent arguments arises arose arucha ashkenazic ask assume assumed asur authority avodah back background banan baruch base basic basing basis bat bchizkiyadi bearing became beginning beloriat ben beracha bet betin biminyan bioker bizeh bminyan bottom bought bring brings business call came century certification chachanim cheaper circumstance circumstances coffee coin come concept concepts consistent consistently constant context contextually continues conversation count counted course custom daled david day deals deasiman debeir dedicated descending describes details determined determining develop differentiate din disilva drinks dvar dwack earlier easily easy eating eduyot effectively egyptian elef enactments entirely epstein essence establish establishes establishment eternally ever example except exclaim exclaiming expand explained eye eyes fashion fearful feels food forbidden found franco full gamken gedola gemarot generations gezerah give giving hagpashut haisedek hakelal hakum halachic hamin hamud han hand hanizharim haole hashash heilek hidden himself hizkiyad however humra iaruve ihlufe importantly indeed individual instead intellect ira israel israeli jewish jews katan kelal knowledge kochavim kohavim kov ksat lamid larger late law leaves lenient leolam liknot line live look loving maintain majority making maran marked marketplace masati massechet meet meha mehalav melt mem memory mentions merchant michael midr midra minhag mishnayot mishra moment mordechi multifaceted mutar nahagdi nearby necessary needs nimsa number observation opened oved part pause perak perichadash permissibility persists poamsterdam points posek potential practically prescriptions presentation preservative pretty principle produce production products prohibited proofs purchasing quote quotes rabbinically rad rashba rashi realizing reasons regular relevance remark remarking restriction rishonim rita saish sake sam sarah saying scholars scrupulous seemed seems selling sensitive sephardic sham sharon shehu shelo shiureh shouldnt side silva similar sivan small smart smarter sofe sofer sometimes sounds sourcing speak speaking special specifics spoke stands stated stating status step still story stricture switch tahor takana tale talmud tameh tell tells terms terrible tet tetvav thank theyll theyre thick times today todays told tradition transfer turkey type unbinded used vantage vaz ved veen voted vyisrael waba wed weighed went whereas widespread yahidim yechiel yoreh yoter zandav zarandaf zayin zeke zimra ziv zulat במקום בעיר ברכה דוד החידה הלכה ודאי ולעניין חיים יוסף כובדת להחמיר להקל לכל מנהג סימן עזולה פשוט קטן רבי שיורי שלא",
+ "words": 2010,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

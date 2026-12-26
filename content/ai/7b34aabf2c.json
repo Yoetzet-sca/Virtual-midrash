@@ -1,84 +1,71 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:cmr92wufi",
  "title": "Tefillah and Tehillim: The Power of David HaMelech's Words",
- "topic": "Nebiim and Ketubim",
+ "topic": null,
  "chapters": [
   {
    "at": 0,
-   "title": "Maximizing the Power of Tefillah",
-   "about": "approaching prayer wisely, types of tefillot, power"
-  },
-  {
-   "at": 47,
-   "title": "Prayers Established by the Avot",
-   "about": "Abraham Avinu, Yitzhak, Yaakov, prayer times"
+   "title": "Drawing on the Avot in Tefillah",
+   "about": "Abraham Avinu, Yitzhak, Yaakov, Shaharit, Minha, Arbit"
   },
   {
    "at": 94,
-   "title": "The Power of the Words in the Sidur",
-   "about": "Anshe Keneset HaGedolah, 120 elders, Neviim"
-  },
-  {
-   "at": 140,
-   "title": "Mashal of the Wall and the Dynamite",
-   "about": "parable of breaking a wall, fixed prayer impact"
+   "title": "The Power of Fixed Tefillah",
+   "about": "Anshe Keneset HaGedola, elders, mashal of dynamite"
   },
   {
    "at": 189,
-   "title": "Breaking Down Barriers Before Hashem",
-   "about": "Tefillot Kebu'ot, knocking down separating walls"
-  },
-  {
-   "at": 242,
-   "title": "David HaMelech and the Heart of the King",
-   "about": "Tehillim, David HaMelech, Rambam quote, trials"
+   "title": "David HaMelech and Tehillim",
+   "about": "David HaMelech, Tehillim, the Rambam"
   },
   {
    "at": 295,
-   "title": "The Habit of Daily Tehillim",
-   "about": "regular recitation, daily protection, spiritual tool"
+   "title": "The Habit and Protection of Daily Tehillim",
+   "about": "daily recitation, spiritual protection, consistency"
   }
  ],
  "unsupported": [
-  "spiritual",
-  "recitation",
-  "incorporated",
-  "human",
-  "struggle",
-  "quoting",
+  "elevated",
+  "tapping",
+  "established",
+  "liturgy",
+  "composed",
+  "anshe",
+  "keneset",
+  "special",
+  "reciting",
+  "reflects",
   "encourages",
   "daily",
   "habit",
-  "access",
-  "continuous",
-  "maximizing",
-  "established",
-  "barriers"
+  "provide",
+  "constant",
+  "spiritual",
+  "strength",
+  "drawing",
+  "fixed"
  ],
- "claims": [
-  "Rabbi Mizrachi discusses the spiritual power of Tefillah and the recitation of Tehillim: Rabbi Mizrachi is not mentioned in the transcript."
- ],
- "summary": "Rabbi Mizrachi discusses the spiritual power of Tefillah and the recitation of Tehillim. He explains how David HaMelech incorporated every human struggle into Tehillim, quoting the Rambam regarding the heart of the king and the Jewish people. He encourages making the daily recitation of Tehillim a habit to access continuous protection.",
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses how prayer is elevated when tapping into the times established by the Avot and the liturgy composed by the Anshe Keneset HaGedola. He examines the special power of reciting David HaMelech's Tehillim, noting the Rambam's teaching on how the king's heart reflects all of the Jewish people. He encourages making Tehillim a daily habit to provide constant spiritual strength and protection.",
  "subjects": [
   "Tefillah",
-  "Tehillim",
+  "Abraham Avinu, Yitzhak, and Yaakov",
+  "Shaharit, Minha, and Arbit",
+  "Anshe Keneset HaGedola",
   "David HaMelech",
   "the Rambam",
-  "Abraham Avinu",
-  "Yitzhak",
-  "Yaakov",
-  "Anshe Keneset HaGedolah"
+  "Recitation of Tehillim"
  ],
  "questions": [
-  "Why does reciting Tehillim carry such unique spiritual power?",
-  "How does the Rambam describe the connection between the heart of the king and the Jewish people?",
-  "What mashal explains the impact of the fixed prayers established by the rabbis?",
-  "How does making a daily habit of reading Tehillim protect a person?"
+  "Who established the times for Shaharit, Minha, and Arbit?",
+  "Why are the fixed prayers composed by the Anshe Keneset HaGedola so powerful?",
+  "What does the Rambam teach about the heart of the king and the Jewish people?",
+  "What spiritual benefit does a person gain by reciting Tehillim regularly?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "person tehillim words day tefillah every power praying reads course himself people powerful abraham david different knock read use wall avinu ball concept dont even finished great made prays rabbi reading set should single tefillot tefilot throw time written wrote yaakov amelech arbit bomb came come difficulties gedolah generations hamelech hard heart hes however instituted large makes mincha morning older pray protect rambam standing times yitzchak yitzhak ability able accustomed acquires afternoon against always area astronomical atom available avot befall began beneficial bowl brings church class comes concepts dynamite elders entire explodes fall find finishing forefathers generation gives goes good greater hashem helim hilim imagine important inyan jewish kibuot kings koach kol later less lev libo limited long make mashal may means measure mentioned metal month never neviim night number obviously ones pocket powers prayer pretty properly quantify rabbis ragil realize regularly rule separate shachrit shakhrit shehamelech sidur situation smart speak speaks starting stick structure take tap tefilah thank thats threw tool trials tribulations types uncheckness understood unfortunately unshekhanes using walls weapon week welcome went wonderful wool word work working yisrael youd youre yourself",
  "words": 909,
  "language": "en",

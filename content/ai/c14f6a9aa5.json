@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2309956574",
+ "title": "Halav Yisrael (2)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Halav Yisrael and Kosher Certifications",
+   "about": "Masekhet Abodah Zarah Shulhan Arukh OU"
+  },
+  {
+   "at": 114,
+   "title": "Davar Shebiminyan: Peri Hadash and Hatam Sofer",
+   "about": "Peri Hadash Radbaz Hatam Sofer binding prohibition"
+  },
+  {
+   "at": 220,
+   "title": "Hazon Ish and Governmental Agencies",
+   "about": "FDA fines Hazon Ish Rabbi Moshe Sternbuch"
+  },
+  {
+   "at": 332,
+   "title": "Rabbi Moshe Feinstein on FDA and Clear Knowledge",
+   "about": "Rabbi Moshe Feinstein Igrot Moshe yedi'ah berura"
+  },
+  {
+   "at": 511,
+   "title": "Helkat Yaakov and Arguments Against Leniency",
+   "about": "Helkat Yaakov Arukh HaShulhan Switzerland milk story"
+  },
+  {
+   "at": 631,
+   "title": "Hakham Ovadia Yosef and Dairy in Brazil",
+   "about": "Hakham Ovadia Yosef Rabbi Yitzhak Yosef Safra brothers"
+  },
+  {
+   "at": 749,
+   "title": "Discussions in Halab on Milk and Camels",
+   "about": "Vayelaket Yosef Rabbi Yosef Setehon camel milk sahlab"
+  },
+  {
+   "at": 929,
+   "title": "Hakham Jacob Kassin and Conclusions",
+   "about": "Hakham Jacob Kassin Halab minhag OU certification"
+  }
+ ],
+ "unsupported": [
+  "made",
+  "tied",
+  "opposing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines why kashrut organizations permit dairy products made without Jewish surveillance of milking. He explains whether Halav Yisrael is an eternally binding Davar Shebiminyan or tied to fear of non-kosher milk, detailing the view of Rabbi Moshe Feinstein regarding governmental agencies like the FDA. He also presents opposing views from Helkat Yaakov and Hakham Ovadia Yosef, as well as halakhic discussions in Halab and America.",
+ "subjects": [
+  "Halav Yisrael",
+  "Halav akum",
+  "Rabbi Moshe Feinstein",
+  "Hakham Ovadia Yosef",
+  "Hakham Jacob Kassin",
+  "Shulhan Arukh",
+  "Peri Hadash",
+  "Hazon Ish",
+  "Helkat Yaakov",
+  "Davar Shebiminyan"
+ ],
+ "questions": [
+  "Why do kashrut agencies like the OU certify dairy products without Jewish surveillance?",
+  "How did Rabbi Moshe Feinstein view governmental agency regulations like the FDA?",
+  "Is the prohibition of Halav akum considered an eternally binding Davar Shebiminyan?",
+  "Why did Hakham Ovadia Yosef refuse to eat dairy during his visit to Brazil?",
+  "What did rabbis in Halab decide regarding milk when camels were in the area?"
+ ],
+ "quality": "good",
+ "terms": "halav non jew milk rabbi yisrael even kosher surveillance matter moshe binding forth akum fear feinstein brought course hadash shebiminyan stringent yosef clear davar discussed governmental mentioned prohibition rely dont organizations whats without words writes assume book mixing others rabbinic reason regards theres time together wrote 20th america century certain day didnt eternally fact gemara issue jews knowledge maintained mishnah need peri produced reasons several sold stated today youre agencies although assuming berura fda first himself israel leniency meaning might milking piri question radvaz reasoning set setehon thats theyre understand age alternatively back camels certify class contextually dea doesnt drink drinking early explained full irrespective lenient likewise longer make meal nonetheless number order place safra sensitive should significant siman terms though times traveled understanding yitzhak yore actual advised aleph amen applies approach appropriate area aruch asked bank based biminyan called chief consume continued dairy davash david disagreed enactment end enough exactly expensive explicitly find foremost furthermore hacham halab halacha halachav halachic halakha happen hatam hazon hazonish however indeed items itself kashrut lamed later mamash milked mix mixture needs observing outside ovadia package packaged people per perhaps pesach poskim posseh practice purchase purchasing quoted rabbis reality roehu seeing served shehalavo shohan shouldnt sofer sometimes story switzerland therefore todays told turned vadya vivian whether yaakov years yediah yidia yish 1800s account achav adduce admitted aher aleppo already always amash among amsterdam ancient animal animals annulled another applicable apply argentina argument arking aruh attested authorities authorizes available avodah avodazara banan basing believe bin biyosef bminyan bought brazil breich briefly bring brings brothers buying cant carrying case celebration certainly certainty certification certifies children chilkat circumstance cited cites cities city clearly codified complete consider consistent consumed consuming context contrast conversation copied coronation cow cream dabach dadar dadash dalid davashah debate dedicated deliberated details difficult disagree disputed drabanan drank dweck east eat ebrach edmon effect effectively either ejo eliyahu ensuring entirely envision equality example extent fashion father fearing financial fines fineson food foods forcefully former forward franco fresh fundamentalist fundamentally generally getting gezerah gimal give gives giving glot god grandson great greatest haam hahamvad hamitzhak hand hard hardline hashohan hebeminyan hebron helek helped hes hidden humnah humra hundred hundreds iaruveh ice igrot ikar imagine iman immediately importantly isnt isur isurda jacob jury kassin keep kimusim kiriah kiriia kiriyam knowing known kochavim koftet large lassion lastly late lebate lehalachal lehumra lemaaseh licensing life literally living lore losing loving lower maase machmir makes makpid mani masechet massechet means meat medieval memory menhag mention mentions midra minyan mixed moment mordechai mordechi mornings morris motion mouth mur mysterious name namid never next nisan nisur nobody notes notwithstanding observant observation observed onset organization osev ovede packaging penalties perichadash permitted person pesak point pointed posek poskine possible pregnancy preserved pressing producers product products prohibit prohibited prohibitions proofs purchased put puts questions quotes rabbanan rabbinically rashba rashi rationale real regular relevant relied remembered repeated respect rishon rishonim rita ruine safras sahlab salman salvechik sam sarabat saw secret sellers serve serving sharon shaul sheelot sheelotu shehalavu sheheba shohanaruch side significantly situation someone sons speaking specifically states stating step sternbuch still straits stringently strong stronger strongly students suggests summarize surrounding sutton swiss tafnem tahalab takana take taking talmud tavshin teach teamim tells terrible thank threats throughout tishubot tradition tushbot underlay understood vailaket vav veen vehemently veltz villages vyisrael waba watch woman women wont writing yiranein yisuri youll yourself zarah zeke",
+ "words": 2727,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

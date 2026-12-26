@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:9i2h4axdx",
  "title": "Tefillah: How to Focus and Understand Your Prayers",
@@ -8,59 +8,65 @@
  "chapters": [
   {
    "at": 0,
-   "title": "The Difficulty of Focusing During Tefillah",
-   "about": "wandering thoughts during the Amidah, seeking focus in prayer"
+   "title": "Struggling with Focus in the Amidah",
+   "about": "Rav Shimshon Pincus, concentration, mind wandering"
   },
   {
    "at": 95,
-   "title": "The Ramchal: Prayer Without Understanding",
-   "about": "reciting without comprehension as a heavy load, lack of joy"
+   "title": "The Ramchal on Praying Without Understanding",
+   "about": "the Ramchal, heavy burden, lack of joy in tefillah"
   },
   {
    "at": 189,
-   "title": "Understanding the Structure and Words of Prayer",
-   "about": "overview of sections of tefillah, learning the specific meaning of the words"
+   "title": "General Structure and Specific Details of Tefillah",
+   "about": "Pesuke Dezimra, Keriat Shema, Amidah, understanding words"
   },
   {
    "at": 285,
-   "title": "Experiencing the Sweetness of Tefillah",
-   "about": "setting aside daily time to study prayers, connecting with Hashem"
+   "title": "Finding Sweetness and Joy in Prayer",
+   "about": "studying tefillah daily, enjoyment, connecting to Hashem"
   }
  ],
  "unsupported": [
-  "shimshon",
   "shearim",
+  "shimshon",
+  "struggle",
+  "concentration",
+  "citing",
+  "reciting",
   "without",
-  "comprehension",
-  "overarching",
+  "joyless",
+  "comprehending",
+  "enables",
+  "true",
+  "highlights",
+  "importance",
   "structure",
   "specific",
-  "enables",
-  "taking",
-  "study",
-  "text",
-  "transform",
-  "sweet"
+  "struggling",
+  "finding"
  ],
  "claims": [
-  "\"Rabbi Mizrachi presents teachings from Rav Shimshon Pincus's She'arim BaTefillah and the Ramchal regarding why praying without comprehension feels like a heavy burden.\" Rabbi Mizrachi is not mentioned in the transcript."
+  "Rabbi Mizrachi discusses teachings from She'arim BaTefillah by Rav Shimshon Pincus regarding why people struggle with concentration during prayer. (Rabbi Mizrachi is not mentioned in the transcript)"
  ],
- "summary": "Rabbi Mizrachi presents teachings from Rav Shimshon Pincus's She'arim BaTefillah and the Ramchal regarding why praying without comprehension feels like a heavy burden. The class explains how understanding both the overarching structure of tefillah and the meaning of its specific words enables proper focus. Taking time outside of prayer to study the text helps transform tefillah into an enjoyable experience and a sweet connection to Hashem.",
+ "summary": "Rabbi Mizrachi discusses teachings from She'arim BaTefillah by Rav Shimshon Pincus regarding why people struggle with concentration during prayer. Citing the Ramchal, the lesson explains that reciting words without understanding feels like a joyless burden, whereas comprehending the prayers enables true focus. He highlights the importance of learning both the general structure and the specific words of tefillah outside of prayer to experience its sweetness and connect to Hashem.",
  "subjects": [
-  "Rav Shimshon Pincus",
   "She'arim BaTefillah",
-  "The Ramchal",
-  "Kavanah in Tefillah",
-  "Amidah",
+  "Rav Shimshon Pincus",
+  "the Ramchal",
+  "Kavana in Tefillah",
+  "Mind wandering in the Amidah",
   "Pesuke Dezimra",
-  "Keri'at Shema",
-  "Understanding the words of prayer"
+  "Keriat Shema",
+  "Ketoret and Shir Shel Yom",
+  "Understanding the words of tefillah"
  ],
  "questions": [
-  "Why is it so common for a person's mind to wander during the Amidah?",
-  "What does the Ramchal say about reciting words without understanding what they mean?",
-  "How does understanding the structure and words of tefillah improve concentration?",
-  "What should a person do outside of prayer time to make tefillah more meaningful and enjoyable?"
+  "Why is it common for a person's mind to wander during the Amidah?",
+  "What did the Ramchal say about doing an action or reciting words without understanding?",
+  "Why can people easily concentrate on work or hobbies but struggle during tefillah?",
+  "What general and detailed knowledge is required to truly understand tefillah?",
+  "How can preparing outside of prayer transform tefillah into an enjoyable experience?"
  ],
  "quality": "poor",
  "terms": "tefillah person able focus understanding hes understand time people shem take thank amidah dont enjoyment general mind praying properly reading saying understands words besides brings day end enjoy enjoyable every help means part point pray prayer proper ramchal reason should somewhat spend sweetness thats therefore whether accomplishing aleinu almost always answer anubal army ashera away baakob baam back backs beauty beginning believe beloch better burden business calls cant class clear concentrate concentrating connect danger dawid detail different difficult doctor donated emda even everyone excitement experience experienced experiences facets feel feeling god goes good hard hasaiqin hashem head heavy hell home house hunt imrah includes intertwined involved israel joy kavanaugh kaved ketoret kiriyat lack later learning leshabeach life lives load long make man masa matam middle morning moshem needs never number opposed ourselves outside parts pesuket pincus pinkas pleasure prat quest question rabbi rav read represents searching segula shahrim shelyom shema shin shir soon speaking start starting starts success successfully supposed tefilah tephila theres thoughts todays torah torture travel udun uncommon unfortunately using vacation wander welcome whats wonderful work world worry zephah zero zion",

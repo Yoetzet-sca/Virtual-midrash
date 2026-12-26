@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2309526671",
+ "title": "Emor: The Journey & The Destination",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sfirat HaOmer in Perashat Emor",
+   "about": "festivals, Pesah, Shabuot, counting weeks versus days"
+  },
+  {
+   "at": 58,
+   "title": "Dispute Between Bahag and Tosafot",
+   "about": "Masekhet Menahot, Rav Hai Gaon, missing a count"
+  },
+  {
+   "at": 158,
+   "title": "Hillel and Shammai on Shabbat Preparation",
+   "about": "Masekhet Beisah, Rabbi Jonathan Sacks, living for Shabbat versus day by day"
+  },
+  {
+   "at": 340,
+   "title": "Limud Torah and Yediat HaTorah",
+   "about": "process versus knowledge, study struggle, Rabbi Salanter"
+  },
+  {
+   "at": 406,
+   "title": "Tefilla and the Daily Journey",
+   "about": "avoda, feeling connected, taking life day by day"
+  },
+  {
+   "at": 510,
+   "title": "Halakha and Agada",
+   "about": "action versus philosophy, practical steps and the bigger picture"
+  },
+  {
+   "at": 579,
+   "title": "Uniting Journey and Destination",
+   "about": "agricultural focus, receiving the Torah, Shabuot preparation"
+  }
+ ],
+ "unsupported": [
+  "distinction",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the misva of Sfirat HaOmer in Perashat Emor, contrasting the description of seven complete weeks with the counting of individual days. He connects this distinction to the approaches of Hillel and Shammai in Masekhet Beisah, as well as to Torah study, tefilla, and Halakha versus Agada. He explains how Jewish living incorporates both the daily journey and the final destination.",
+ "subjects": [
+  "Perashat Emor",
+  "Sfirat HaOmer",
+  "Masekhet Menahot",
+  "Bahag and Ba'ale HaTosafot",
+  "Rav Hai Gaon",
+  "Masekhet Beisah",
+  "Hillel and Shammai",
+  "Rabbi Jonathan Sacks",
+  "Limud Torah and Yediat HaTorah",
+  "Halakha and Agada",
+  "Shabbat preparation"
+ ],
+ "questions": [
+  "What is the dispute between Bahag and Tosafot regarding missing a day of Sfirat HaOmer?",
+  "How did Hillel and Shammai differ in how they prepared for Shabbat?",
+  "What is the difference between Limud Torah and Yediat HaTorah?",
+  "How do the journey and the destination connect in tefilla?",
+  "Why does Jewish life require both Halakha and Agada?"
+ ],
+ "quality": "good",
+ "terms": "day torah every different moment yom appreciate time complete thats weeks live seven shabbat alternatively counting hamishim hand sheva baruch count independent shammai tisbiru understanding dont focus food gemara jews journey life means mitzvah shabbatot single study week words agadah appreciating beracha beyond days focusing goal halacha halakha look looking missed mitzvot next package pasuk process rabbi separate shavuot should singularly tells theres though timimot understand youre achieving approaches avodah away bahag class conclusion context continue destination eat end engagement everyday focused hakadosh incomplete mentions night part perspective pesach segments struggle supposed taking talmud tell terms throughout tosfot used afterwards agricultural animal approach become better classes comes connectedness constant contrast effectively emor ending entire essis even existence fact fashion father feeling focuses full hatorah hear hillel hopefully humbly judaism kodesh lichvot limut lived lives living lose maintained meal memory might mishim miss morning omer parashat question rav reception remember second side sight specifically subsequent success take taken tefillah tehiena temimot tension types units use ways whats whole without able absolutely achieve act adonai alav albert alef alluded already altogether always amen among amud anashim angle another answer appreciations appropriate arduous arguments ate avoda baalei backward ball basis beraita besa bet bigger bijou book brain breakfast call called cant certain certainly chachamim chachanim championship chat claude coming commitment concept connect connection consistently conversation course current daily dedicated define describes descriptions development difference differently disagreed discussed dispute distinguished doesnt engage enriched enters envision envisioned exactly example examples experience extent familiar family famous famously feed festivals final finally find finding finished fledged forward fulfilled fundamentally gaon generation geonim god gold good great growing hachamim hag hai haigon hanunayi haomedan haomer hard hasamech hashalom hatisbiru hatosfot hilal hilel homash hope ill immersion impress incorporated individually inspires joey jonathan knowledge language lchvot learned learning likewise limud listen literally lord lost love machlok maintain make mandate margie masechet massechid matters melumada menachot mention mepharshim messages minds missing moadim mode monday mornings nonetheless norman observe olivracha ones open original others passage people per performance performing perhaps person pesukim philosophical picture pistol players pointed points poskim potential potentially praying preceded preparation prepare preparing put read reality realize realizing regards remembering remind sachs sake salanter salem save saying sentence separately set seventh sfirah sfirat shabatot shabbatotimimotiyena shouldnt sol sometimes somewhat standing stands stanley step stock studied submit suggest sunday svirat takes tandem taomir terminology text thank tihiena tisperu today together toiling track tried truly try tuesday type unayom understandings upon vantage vav vision walk walking wasnt wednesday weve win work world worship yediat yediata yidiata zichron",
+ "words": 2031,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

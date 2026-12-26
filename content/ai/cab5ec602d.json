@@ -1,0 +1,96 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "joey-soffer:tag:soundcloud,2010:tracks/2373676361",
+ "title": "Megillah Daf 21",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 4,
+   "title": "Actions Performed by Day and Night",
+   "about": "Mishna, korbanot, Mizbe'ah, day and night"
+  },
+  {
+   "at": 648,
+   "title": "Additions to the List of Day Actions",
+   "about": "Lehem HaPanim, levona on the Shulhan, Pesah"
+  },
+  {
+   "at": 902,
+   "title": "Reading Megillah Standing or Sitting",
+   "about": "Mishna, standing, sitting, berakha, number of olim"
+  },
+  {
+   "at": 1238,
+   "title": "Standing for Torah Reading and Learning",
+   "about": "Moshe Rabbenu, standing, sitting, Torah"
+  },
+  {
+   "at": 1584,
+   "title": "Multiple Readers for Megillah and Torah",
+   "about": "Megillah, Baal Koreh, metargem, hearing two voices"
+  },
+  {
+   "at": 1800,
+   "title": "The Berakha on Megillah and Torah",
+   "about": "Berakha before and after, olim, ten pesukim"
+  },
+  {
+   "at": 2181,
+   "title": "Which Oleh Receives the Fourth Pasuk",
+   "about": "Menorah wicks, first or second or third oleh, Shekhina"
+  },
+  {
+   "at": 2421,
+   "title": "Torah Reading for Rosh Hodesh",
+   "about": "Four olim, Shabbat pesukim, Rosh Hodesh paragraphs"
+  },
+  {
+   "at": 3034,
+   "title": "Splitting Short Torah Portions",
+   "about": "Masekhet Taanit, Rav and Shemuel, repeating a pasuk"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "performed",
+  "distribution",
+  "olim",
+  "shemuel",
+  "handle",
+  "short",
+  "passages",
+  "additions",
+  "receives",
+  "fourth",
+  "portions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the Mishna concerning actions performed during the day and night, including korbanot, waving, and sprinkling blood on the Mizbe'ah. He discusses reading the Megillah standing or sitting, the number of people reading Megillah or Torah simultaneously, and the berakha made before and after. He also explores the number of pesukim read in Bet HaKeneset, the distribution of olim on Rosh Hodesh, and how Rav and Shemuel handle splitting short Torah passages.",
+ "subjects": [
+  "Mishna Megillah on actions done by day",
+  "Korbanot on the Mizbe'ah",
+  "Reading Megillah standing or sitting",
+  "One reader versus multiple readers",
+  "Berakha before and after Megillah",
+  "Ten pesukim in Bet HaKeneset",
+  "Number of olim on Shabbat and Yom Tob",
+  "Splitting pesukim for Rosh Hodesh reading",
+  "Debate between Rav and Shemuel on splitting a pasuk",
+  "Moshe Rabbenu learning Torah"
+ ],
+ "questions": [
+  "Can Megillah be read while sitting or must a person stand?",
+  "Why can multiple people read Megillah at once while only one person reads from the Torah?",
+  "How many pesukim must be read during the public Torah reading?",
+  "How are the pesukim distributed among four olim on Rosh Hodesh?",
+  "What did Rav and Shemuel say about stopping or repeating in the middle of a pasuk?"
+ ],
+ "quality": "good",
+ "terms": "thats paragraph yom day read reading left shabbat torah youre first theres done fine guy time five itself means therefore whats allowed new pasuk people standing three dimatorzok dont end hashem make middle night point problem rav second split word answer barakah bereshit chaviva connection laila less need ones put question repeat talking telling theyre berachah cant didnt four good hashanah hear ion ive kodesh learn list makes man megillah menorah mishnah next north number old person psukeim public reader reason rosh set sitting south still stop switched true waving according apparently asher attention baal beginning berakha bible call come ditnan east echad either even figure give half house ilmaleh kapara kippur kurban law levonor look made meaning midzahah minhag mondays morning needs omer opposed paying place ready remember sent seven shin shinayim shofar shukim side sometimes start supposed swarming talked teacher tell thursdays towards tuya understand used vayom whole whos wicks yosef zehah able achilat action afternoon afterwards aliyot amare amodi among amut anadur anafa animal anyway anyways asa asked asking back banum baratah based bazif bchad bebet beneshit besides better biafou big bilohon bird blood blow bottom branches bread breakdown bringing bshnah bunch cannot center changed chodesh choice chosh clearly close cloud cohen coming commandment comments correct course cut data days delayed detani difference dinenu doesnt doubted downside early easily easy eight elif eloha empuchatin enough entire entrance every exactly examples excited exhaustive explanation eye facing feheri fix following front gave getting giant gives giving guys habib habiba hakanameh hakineset hakippurim hakraba hanania hanina happened haravet harbeh hard harishon hasha hashabbat hashim hechi height hen hes het hot however huh idea igrot israel issue kachat kashukula kevening khamisah kibanda kid kids kiraah kitzira knock kodeh korban kurei last learned least lechem letters levi lie likah lilac lilacah lim line lists literally local looks love loves maai maamad madre making mala malay masechet matkili matter measara megilat mehad mehanach mem men meshubach mess might mikilah minha minute mishpat mistakes mitargem mizbeah mizbech mnemonic multiples must mutah naavit name natan natoah nebiim nfshimi nightmares nikre nishonot notice nowadays often oleh openly opinion otherwise outer overtook pachom palashah paragraphs parasha parashah pasukh pause pesachim pesukim pick pointing promise psiqui psukim quickly qurban qusqim rabban rabbi random rashiach rebi remove removing repeating require respectively rez ribbenu samach sat saying send shachat shafukim shahat shechita shemih shlamim shloshah should similar simultaneously skill slide sorry splitting sprinkling starting stayed studying sukeem sukim sundays sunrise sunset svarah synchronized takana take tani taught teach teaching technically tefil text thank theyve thinking third thursday together toh told tomorrow tonight tosfot tov translating tre try trying turn twice ughtering usifira vadana vayirakiyah vehad visiting voice werent west weve whered words works write yasu yatud yatzud yish yisra yosher zivchechem בשבת החלל הנכנס הפנים ולא וסמח יושב ימים עמד תכתיב",
+ "words": 6471,
+ "language": "ru",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
