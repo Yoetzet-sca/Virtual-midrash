@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5Dh2ZdlueU2V1JHC63QP1Y",
+ "title": "Rabbi Ike Hanon – Pesahim 45a-45b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna on Dough in a Kneading Bowl",
+   "about": "cracks in a bowl, kazayit, mikveh blockage"
+  },
+  {
+   "at": 283,
+   "title": "Lenient and Strict Readings",
+   "about": "water holding places, bottom and top of the bowl"
+  },
+  {
+   "at": 770,
+   "title": "Handling Contradictory Teachings and Ravuna",
+   "about": "two anonymous teachings, erasing the lenient source"
+  },
+  {
+   "at": 912,
+   "title": "Rav Yosef, Moldy Bread, and Stools",
+   "about": "Rabbi Shimon ben Elazar, turning bread into furniture, batel"
+  },
+  {
+   "at": 1301,
+   "title": "Abaye and the Three Zones of the Bowl",
+   "about": "water zone, middle kneading place, top part"
+  }
+ ],
+ "unsupported": [
+  "proposes",
+  "handling"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Gemara on Pesahim 45a-45b about dough stuck in the cracks of a kneading bowl before Pesah and when dipping in a mikveh. He analyzes lenient and strict readings of the Mishna, examining views from Rav Yehuda in the name of Shemuel, Ravuna, Rav Yosef, and Abaye. He also discusses whether moldy bread can become null when used as a stool and how Abaye proposes three zones in the bowl.",
+ "subjects": [
+  "Mishna Pesahim 45a",
+  "Dough in cracks of a kneading bowl",
+  "Dipping in a mikveh and blockage",
+  "Threshold of a kazayit for owning Hametz",
+  "Rav Yehuda in the name of Shemuel",
+  "Rav Yosef and Rabbi Shimon ben Elazar",
+  "Moldy bread used as a stool",
+  "Abaye and three zones in a bowl"
+ ],
+ "questions": [
+  "What happens if dough remains stuck inside the cracks of a kneading bowl before Pesah?",
+  "When does dough on a bowl act as a blockage when dipping in a mikveh?",
+  "Does the prohibition of owning Hametz apply to an amount less than a kazayit?",
+  "Can moldy bread become null if a person decides to sit on it like furniture?",
+  "How does Abaye explain the rules by pointing to three zones in a kneading bowl?"
+ ],
+ "quality": "good",
+ "terms": "bowl thats less kazait even water place bottom top kazayit lenient doesnt reading theres youre problem dont holds part saying strict take dough hold opinion keep reinforcement blockage eat hametz hes mishnah need still ownership ben bread comes different eating furniture kazai might taught transgress use back case erase make meaning moldy prohibition put question super thank batel break care come end first loaf middle never read sourdough supports amount bidaita cant either elazad gemara hell kneading leave mikveh null opinions rabbi rav remove tanya thought threshold whats zone zones amar answer big clear contradiction contradictory cracks didnt doughs elazar find idea infer integral integrity kazaya level long makes needs next ravuna removed rip second seor should structural structure support sure talking theyre three totally yosef abaye add addressed allowed approach base based batra becomes believe bidaitah bigger braitha bull calls cause certain chatzitsah commentaries conceptually corrupted crack creative cup day dipping discussion disgusting edible far fear feel ferment fill fit flour gets goes good hard implied important inedible kalishnah knew likely literally machloket maidi main matter means mishabeshta needing nisha nobody orally owning passed patel piece point probably punished qualification rashi readings requirement seem seems sense shemuel shimon side sit sometimes spoiled sticker stool stuck tables tanah tanaim tea though time times torah turn turned turning useful wad wants whatever whole wouldnt yehuda youd במקום 10th 45a abayas abayeh abayes abishim abishimon abishwam able according action adding afagav afield ahadadeh ahmad akazait alma already alright ammar amurim animal animals anonymous answers anybody anymore apart apparently arag arguing aside asked asuyin ate attribute avar away ball bar baraytas batil batla became becoming bekazait bepachot beraitas best biblical biblically bidai bishimon blanking block bnai bold bolt bowls breads brilliant burn butler call called camera cannot cassette chametz chamezify chatsitah chatzitah chatzitzah chidush chocolate chodzetz choses chunk coming comparable comparison complicated consensus considered couple criteria crumbs davyosef davyoslav deadlock deal decide destroy difference difficult dip discuss discussed dita doorayta eaten eats ela elaborate enochosetz ever evidence exactly exist explain fact factory fair fall favor felt food four friday fun funny gem general giant gmarah governor grammar great gross hapache happen harsh hatita hidden holding hunan inedibility inside interesting interpret irrelevant itll jose kalishna kalishnakama kama kamah karet kasavar kashiya kazahit kazaik kazayid keeping kezaita kmara knead known labatil lashanu lchazek leabaye leak learn lechazek legitimate legitimately lehazek leniency leniently lessen lhaqzik line listening lived lomakom look machlok machloke madras making makom mala mash meant medverim meeting mekila mention mevatel midaamar mikazait mikazayit mixed mold multiple name necessarily new nya olives omer ones opposite oraita original others pachi pachot page partial patil people perfectly person pesach pesha peshach pidek planning possibility potentially pound prohibited puts qualifications quantitatively quantity qumara quotes rabbis ravunas reached reb reconcile represent result rid rise samekjota satum scroll searching set sheain shebam shmuel silverware since size solve solved somebody somehow sorry sounds south spoiling started statement strengthen strictest strictly stringency structurally surmina takes tala tanaehi tanakh tanakhama tanayim taratza terms therefore tie toad together translates tree true turns type tzeh understand understanding understands unedibility unhappy used usually vedayta veenoover vekazait veover ver vesna vidaytah waste whether willy without wonkas wont worked world worth written yaman yeast yira zeitge אפילו לחזק עשוי שאין",
+ "words": 4216,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
