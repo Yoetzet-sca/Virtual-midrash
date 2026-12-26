@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:01TRQGu99UKXVR23PFesYq",
+ "title": "Rabbi Ike Hanon – Pesahim 54b-55a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Doubts Concerning Fast Days and the Calendar",
+   "about": "safek, calendar, Yom Kippur vs Tish'a BeAb"
+  },
+  {
+   "at": 91,
+   "title": "Pregnant and Nursing Women Fasting",
+   "about": "Darash Raba, medical questions, Hakham Ovadia Yosef"
+  },
+  {
+   "at": 529,
+   "title": "Tish'a BeAb Compared to a Public Fast",
+   "about": "Rabbi Yohanan, Ben Hashemashot, Melakha, Neilah, twenty-four Berakhot"
+  },
+  {
+   "at": 816,
+   "title": "Series of Rain Fasts and Twilight",
+   "about": "Rav Pappa, first and later series of fasts, eating at night"
+  },
+  {
+   "at": 1149,
+   "title": "Comparing Prohibitions and Leniencies",
+   "about": "safek, bathing restrictions, teaching leniencies"
+  }
+ ],
+ "unsupported": [
+  "halakhot",
+  "beab",
+  "communal",
+  "modern",
+  "guidance",
+  "services",
+  "calendar",
+  "compared"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon analyzes the Gemara in Pesahim comparing the halakhot of Tish'a BeAb, Yom Kippur, and communal fast days. He examines the obligation of pregnant and nursing women to fast and discusses modern questions regarding medical guidance. He also explores differences between fast days regarding work, twilight, prayer services, and bathing.",
+ "subjects": [
+  "Pesahim 54b-55a",
+  "Fasting for pregnant and nursing women",
+  "Comparing Tish'a BeAb and Yom Kippur",
+  "Public fast days (Ta'anit Sibbur)",
+  "Hakham Ovadia Yosef",
+  "Work (Melakha) on Tish'a BeAb",
+  "Eating during Ben Hashemashot",
+  "Neilah and twenty-four Berakhot",
+  "Bathing (Rehisa) on fast days"
+ ],
+ "questions": [
+  "Are pregnant and nursing women required to fast on Tish'a BeAb and Yom Kippur?",
+  "What did Hakham Ovadia Yosef rule regarding fasting within two years after giving birth?",
+  "How does a doubt about the calendar differ between Yom Kippur and Tish'a BeAb?",
+  "In what ways does Tish'a BeAb differ from a communal rain fast?",
+  "What are the differences in halakha regarding bathing and work between various fast days?"
+ ],
+ "quality": "good",
+ "terms": "fast tisha bav public saying first day dont kippur three yom thats thank women rabbi theres days even last nursing better doctor year youre series stricter talking work allowed cant coming fasting regarding theyre true answer baby ben doesnt doubt eat hashem later lenient meaning meant people permitted rabbis years yohanan amar cause dependent difference doctors eating fest hes night ones pregnancy pregnant preterm rapa should water whatever working asur bathing custom didnt different dusk every everybody labor lines maternal medical mishnah question research risk sure tell thought twilight tzibur ways asar ashot believe body born care end equal exactly except fasts fests four general good healthily high look melacha month neilah nightfall nothing place pray problem rather reason regard regards rest safek seven shabbat somebody still strict telling told unreasonable whether whole word abit ago almost already amru anyway ask back bathe bavliyom beginning birth bless breaks called causes certain certainly couple crazy dangerous dehydration died discusses drink ela explain feel figure finger fist food funny gemara gets government halacha hashot healthy hebet killing knowingly kule leniency less looking machloka made main make may monday nailah new obligation pai person plus point preceding quoted rain recent seems shout six somgedalia stop sudden talk tani thousand times tishabab today towards trend trying unions use wait wasnt weak werent whats woman worried 19th 24th abanshi able absolute accept activity add agrees akogufo allah amidah amount another anybody appointed argument around arrogant asara asked assad aster ate attraction avoid azhar bad baruch based basura behave bekhen believability benefits berachot biohanan black bnashmashot break breaking brechitza btamoz bteveh butchered call case category century chodesh church city closer comparisons complete completely complicated complications concerning conduct contractions contradict contrast contrasted copy correct cup curious customs damaging danger darash dark daughter december declare definitely delicate devout dhamad dictum dip discussing early eight elaka elamay eli else enda ended eno enoch enumerate equally establishing evidence exercise explanation face fall familiar fan festivities find flip following forbid forth friend friends gamliel gave gedalia getting give gives gmara god goes gondalia gotten grapes great guess hacham hakipur hakipurim half hamavadiahs hamavadiyah hanan hands hapapa happen happened happening hara harunot hashemashot hashi head heading health hear higher hold hour hours hurt idea ill include intended ishut issues josiris kaharonot kamaita kamar karishonot katane keep keshemru khad knew known komutar kvi lakewood language late latest laws lazad leading leaning leben legs leniencies line listen listened literally lmelachah local long loophole lost love mais man mark maseche masechetani massechah master matter means medicine melachah merzequillu mesad messiah metiveh metri middle minor minute minutes mishmeder moame morning mutar nabi naila name nebuchadnezzar never nevertheless nice nobody nobodys october offend operating opposed optional page particular paste perachat percent physical playing port post potentially prayer prayers preparation prohibition prone purpose putting raising rates ravah read reasonable recording refer referring relative rely restrictor retracted returning robert rosh row rush second section seen semi sex shemashot shemuel shes shilo shonots shoot side sits situations skinny smack small sometimes somgidaya son source starts state strenuous stuck successfully swami taanit tamid tane tanina tanya taught teach term tester themselves thursday time tiny tishon tony topical tournaments track traffic tried truth tshabaoth tshiva turn twice untrue used vaav versus vlatiksheler wash wassura watermelon wed week white whose wide wouldnt writings yadiyarcha yesterday yishabba yoma yomki",
+ "words": 3498,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

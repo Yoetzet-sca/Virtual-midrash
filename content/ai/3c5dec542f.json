@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6mKCfV23P2NrERk3GohehE",
+ "title": "Daily Mishna #42: Berachot 8:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 4,
+   "title": "Differences Between Bet Shammai and Bet Hillel",
+   "about": "order of Berachot at Kiddush"
+  },
+  {
+   "at": 53,
+   "title": "Daytime Kiddush and Evening Kiddush",
+   "about": "number of Berachot and Pesukim"
+  },
+  {
+   "at": 107,
+   "title": "The Opinion of Bet Hillel",
+   "about": "wine before Mekadesh HaShabbat"
+  },
+  {
+   "at": 153,
+   "title": "Reasoning of Bet Shammai and Bet Hillel",
+   "about": "arrival of Shabbat and role of wine"
+  },
+  {
+   "at": 202,
+   "title": "Tadir Veshe'eno Tadir",
+   "about": "Tosfot Yom Tov and frequency of Berachot"
+  }
+ ],
+ "unsupported": [
+  "idea",
+  "evening"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berachot 8:1 regarding the differences between Bet Shammai and Bet Hillel during a seudah. It discusses whether to say the Beracha on wine or Mekadesh HaShabbat first during Kiddush. The class presents the reasoning of each opinion, including the idea of tadir veshe'eno tadir, tadir kodem brought by Tosfot Yom Tov.",
+ "subjects": [
+  "Mishna Berachot 8:1",
+  "Bet Shammai and Bet Hillel",
+  "Order of Kiddush",
+  "Mekadesh HaShabbat",
+  "Beracha on wine",
+  "Daytime Kiddush",
+  "Tadir veshe'eno tadir, tadir kodem",
+  "Tosfot Yom Tov"
+ ],
+ "questions": [
+  "What is the difference between Bet Shammai and Bet Hillel regarding Kiddush?",
+  "Why does Bet Shammai say to mention the day before the wine?",
+  "What is the reasoning behind Bet Hillel putting the Beracha on wine first?",
+  "How does tadir veshe'eno tadir apply to Kiddush according to Tosfot Yom Tov?",
+  "How many Berachot are said at daytime Kiddush on Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "kiddush first shabbat wine day should beit recognize thats shammai beracha boreh common hagefen hashabbat hillel meal mevarech nowadays sanctity terms afterwards berachot daytime differences grape juice mekadesh tadir talking therefore beth bethlehem bring comes cup disagrees gefen gemara hayayin hayom laws mekadesha obviously opinion order person pesukim point reason week works abanan allowance another approach arrive arrives bar barthalura bchamayu beacharkach beforehand beginning behind bet bethelel blessed boref borek borif bread brings brought bshamay certain circumstances come coming concept consumed core definitely devariim different dont elo example follow fulfills geben gippin given glass goes granted hes kach kodem logic mekadash mekhadesh menhag mere midr minhag mishnah nighttime obligation omrim pedi peracha perech picks pil piliyay piri pisukim pitya praise praises quotes reasons recognizing reference saying second seudah shamai start starts svara talk technically time times tosfot tov tsenurab vahad voreh vsheenot whats yag yagephet yom",
+ "words": 696,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
