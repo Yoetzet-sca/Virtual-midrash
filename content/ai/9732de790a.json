@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4990",
+ "title": "Pirkei Avot Perek 1 minsha 17",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shimon ben Gamliel on Silence",
+   "about": "Mishna 17, Shimon ben Gamliel, silence as remedy"
+  },
+  {
+   "at": 113,
+   "title": "The Value of Silence and Action",
+   "about": "doing misvot, value of words versus silence"
+  },
+  {
+   "at": 268,
+   "title": "The Rabbi and the Bank Manager",
+   "about": "misva of staying quiet, visit to a gvir, helping an almana"
+  },
+  {
+   "at": 599,
+   "title": "Proper Behavior and Action",
+   "about": "respecting people, actions over learning alone"
+  },
+  {
+   "at": 747,
+   "title": "Learning in the Womb and Doing Misvot",
+   "about": "fetus taught Torah, coming into the world to do misvot"
+  },
+  {
+   "at": 843,
+   "title": "Talking Too Much and the Serpent",
+   "about": "adding words, danger of talking too much"
+  }
+ ],
+ "unsupported": [
+  "rule",
+  "shares",
+  "help",
+  "widow",
+  "orphans",
+  "serpent"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer discusses Mishna 17 of Pirkei Avot Perek 1, taught by Shimon the son of Rabban Gamliel. He explains the value of silence, the rule that action matters more than learning alone, and the danger of talking too much. He also shares a story of a rabbi who visited a bank manager to help a widow and her orphans.",
+ "subjects": [
+  "Pirkei Avot 1:17",
+  "Shimon ben Gamliel",
+  "Silence as a remedy",
+  "Action versus learning alone",
+  "Insults and staying silent",
+  "Story of the rabbi and the bank manager",
+  "Paying the mortgage of an almana",
+  "Torah taught in the womb"
+ ],
+ "questions": [
+  "Why did Shimon ben Gamliel praise silence as the best remedy for the body?",
+  "How should a person react when someone degrades or insults him?",
+  "Why did a rabbi visit a wealthy bank manager without asking for money right away?",
+  "Why is action considered more important than learning Torah alone?",
+  "What danger comes from speaking too much?"
+ ],
+ "quality": "good",
+ "terms": "rabbi hes guy come learn mitzvah torah came listen better dont youre person tell idea learned need saying sometimes story thank time visit love mishnah thats theres womb back cant didnt doesnt even house mouth people wasted world away bank fulfill keep learning mitzvot rabbis shimon silence talking theyre anyway behave chapter forget found good manager matter never next someone tells able already anybody ben closed comes course day derech door entire eretz fulfilling gabbai gamliel hear ill inside kadma knows learns level life made money moving nahash nice pushing should speak stay town tree turned upside whoa youve actions almanah always amazing among another around ask beautiful beginning behind big bite book bother bring called chops close coffee coming crazy curious debt degrading driving dumb eat especially famous fill forgive fulfilled gabbais gives great guys gvir haki happened hinting ikar ive kids knew leave leaving long maaseh make man mind minutes mortgage nobody obviously orchard order pay plants pocket prior rabban referencing showing silent sit somebody son speaks still take talk telling therefore told tongue type ubar understand walks week werent whats whole whos word worth 17th abagamiel abel absolutely achieve adam add adding adiv ador air allowed almana alone answer anymore anyone avot bad based become behavior berachah besides best bible bino bites blown body btshubah build bunch care careful certain chakam character chava check chose chozrim class clearly clue compare conceived constraints continue created dangerous deciding dibu die doors drosh ears ejus ela ends enlightenment enough ereshit eventually every everybody evicting eviction exaggerate excellence expect explain extreme face fadal fan father favor fetus final find fine first flustered follows friends fruit gadol gave gemara generation getting gevir gmanah goes gone grew gvera hacking hair halakhot hands hara hashem havent heard hears hello hick hit hold husband ikat imagine important information interesting invites itself judaism judge kak kavdostav klet knock knowing known laguf lashon last laurels left lesson lie lights lip listened lives loan longer looks lost maaseen makes malach mana market marriage masculine matzati means medicine mezit midrash miscarried mishnahiyot morning mothers move moved musa name nasi new nodding notice obvious omer onto opens opinions otherwise ourselves overdo overindulge owner paid part passed pato per pick pilpul pinnacle pirkei please potentially power privy probably problem properly pushes put question questions quiet quote rashvag reached read rebellion receiving recommend recording refined reform religious remedy respect reward rules sachar sadaqah sent session shamish shes shilya show shtika simicha sin sitting slam smart somewhere speaking standing starting statement stop street strive sun surah sure taamen talks taught tea throwing times today toh tongues took totally touch trees true turns tzedakah umatzata use visiting vkabir voice wakani walk wanted wasnt waste watching welcome whatever whoo without wondering worse wow yagata youll young yudzayin yutomin zealous zikhot",
+ "words": 2910,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

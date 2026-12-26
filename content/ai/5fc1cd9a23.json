@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:5070",
+ "title": "Pirkei Avot Perek 3 mishna 9",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Hanina ben Dosa and the Mishna",
+   "about": "Pirkei Avot, Rabbi Hanina ben Dosa, carobs"
+  },
+  {
+   "at": 174,
+   "title": "Miracles of the Oven and the Vinegar",
+   "about": "bread miracle, vinegar for Shabbat candles"
+  },
+  {
+   "at": 282,
+   "title": "Rain and the Serpent Stories",
+   "about": "prayer for rain, Kohen Gadol, serpent and sin"
+  },
+  {
+   "at": 427,
+   "title": "Fear of Heaven Preceding Knowledge",
+   "about": "Reshit Chokhmah, Yirat Shamayim, Nefesh HaChayim, silo"
+  },
+  {
+   "at": 658,
+   "title": "Actions Greater Than Knowledge",
+   "about": "Rashbatz, learning in order to do, Korban Pesah"
+  },
+  {
+   "at": 806,
+   "title": "The Parable of the Sifter",
+   "about": "sifter and oil, keeping Torah, Yirat Shamayim"
+  }
+ ],
+ "unsupported": [
+  "illustrating",
+  "trust",
+  "enable",
+  "endure",
+  "parable"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the teaching of Rabbi Hanina ben Dosa in Pirkei Avot regarding fear of sin, actions, and knowledge. He shares Gemara stories illustrating the piety of Rabbi Hanina ben Dosa and his trust in Hashem. He then explains how fear of Shamayim and the intention to do Misvot enable a person's Torah knowledge to endure.",
+ "subjects": [
+  "Pirkei Avot Perek 3 Mishna 9",
+  "Rabbi Hanina ben Dosa",
+  "Miracles of bread and vinegar",
+  "Prayer for rain and the Kohen Gadol",
+  "Serpent story and sin causing death",
+  "Nefesh HaChayim on Yirat Shamayim",
+  "Silo parable for holding Torah",
+  "Rashbatz on learning in order to do",
+  "Korban Pesah in Perashat Bo",
+  "Parable of the sifter and oil"
+ ],
+ "questions": [
+  "Why did Rabbi Hanina ben Dosa say that fear of sin must come before knowledge?",
+  "How did vinegar stay lit in the Shabbat candles of Rabbi Hanina ben Dosa's daughter?",
+  "How does the Nefesh HaChayim explain the connection between fear of Heaven and Torah?",
+  "How can a person's actions be greater than their knowledge?",
+  "What lesson did Rabbi Hanina ben Dosa teach with the serpent?"
+ ],
+ "quality": "good",
+ "terms": "thats torah knowledge mishnah hanina hashem person learning went need serpent able hes oil people rabbi shamaim theres yirat actions enough intention law rain should silo anyone bread credit greater guy inside last miracles sure vinegar big chokmato coming fear full keep learn maasim nothing order pour spatula story therefore time wife youre amount behind boys brings call chokhmah come day didnt dont door embarrassed every everybody fill first give goes good grain halina hole house ill keeping kol light make meets mitzvot nabi needs neighbor nisan obviously open rebiyah room saying shabbat shes sifter table take tell turned walks whose woe word world yom 10th ahanina another asur barrels better bites boom bring build candles chokhmato comes complete continue crops davar days die doesnt dosa entire famous field friday fun gadol gemara gets getting gmon grow hachayim hakippurim haninas harvest heart heaven idea inadvertently jug kids knowing kohen korban level linked listen love maasav making midrash miracle mitkayem mitzvah neighbors number oven part pasuk pesach pious puts quotes road shamayim share show sin smoke son stories talking tazza teach tefilah tells tons tovim town traveling understand utensil whats whole wine without worried 14th achet acquiring act adonai afraid afternoon afternoons ahava aleichem allam allow along already amura antidote anyway ask asks aspect attacking attain avot bake baked baking basis bat beautiful bebidrash becomes bed beginning beit ben best bezat bigger bin bini biting bnei bono bowl building builds bunch burning burnt calls candle cant care caribs carry category causes causing chanias chapter character cheto children chimney chochma chochmah colon comfortable commanded commensurate container couldnt couple daily daughter dead definitely dendosa died dies different difficult done dough dry dying ear ebi ela else even exactly example expand expect explain explanation extremely families father faucet feed fields filled fire flavor flour food foot forget four front fulfill game garbage giant gimel girl gives goal goat grocer hakippur half hamad haolam haphazardly happen happened happy havdalat hello hold home honey hope hopefully huil imagine impossible instances instead interesting irat kayyemet kept khamad knew knocks known knows kodemet kodesh lasted later learnt least less levels limited lit loving lying man master material matter means measure measurement merit metkayemet mim mimit minds mirubi mirubim mit mitok muddy mvin nefesh night ninth notice occurred omer opens otzar overflowing parashat pay peke peric pita poor pouring power prays precedes precursor problem proof proper pshat pulls put rashbats rather realized reap receiving reshit ribi rishit runs season second series session shall shalom shammai sheep shemaim shol shoulders shvil size small soaked someone soon stages start starts stay step still stop stops storage straw sustenance talk tefilato telling teth themselves third throw throws tie times todays told transmit travelers try trying turn turns umbrella universe upset used vajah valajan voice waiting wants water ways week weekly welcome whatever wheat wheres whos winter wise wonderful work works worse worthless wrap yair yerat yidat yilat yiraah yirah yisrael yourself",
+ "words": 2462,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

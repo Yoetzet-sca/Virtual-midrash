@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:wbypbyi2q",
+ "title": "Chovot Halevavot: Trusting Hashem for Future Parnasah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Hasid's Question in Hovot HaLevavot",
+   "about": "God asking for things before their time and tafkid"
+  },
+  {
+   "at": 103,
+   "title": "Asking for Parnasah for the Future",
+   "about": "parnasah for children and food and motorot"
+  },
+  {
+   "at": 198,
+   "title": "Financial Security and Trust in Hashem",
+   "about": "saving money building assets and losing sight of Hashem"
+  },
+  {
+   "at": 249,
+   "title": "Parnasah for Each Changing Tafkid",
+   "about": "learning Torah children and Hashem sending parnasah"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "asks",
+  "gives",
+  "arrives",
+  "encourages"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi shares a teaching from Hovot HaLevavot about a hasid who asked whether Hashem asks someone to do something years before the time comes. He explains that just as Hashem gives a person a tafkid for the present, Hashem sends parnasah when that time arrives. Rabbi Mizrachi discusses how the financial world teaches financial security and encourages trusting Hashem for every situation.",
+ "subjects": [
+  "Hovot HaLevavot",
+  "Bittahon",
+  "Parnasah",
+  "Tafkid",
+  "Financial security",
+  "Motorot",
+  "Learning Torah",
+  "Misvot"
+ ],
+ "questions": [
+  "Why should a person not ask Hashem for parnasah for many years into the future?",
+  "What does Hovot HaLevavot teach about a person's tafkid at each moment?",
+  "How does the atmosphere of financial security affect a person's trust in Hashem?",
+  "How does Hashem send parnasah as a person's life and misvot change?"
+ ],
+ "quality": "good",
+ "terms": "hashem time even ask dont job parnasah day moment give need point purpose send tafkid change different every financial future god live new talking years youre around become bring care chayyav children comes course doesnt end food forward front hasid hes ill make months next parent parnassah people person possible reach security should situation speak specific taking therefore theres wants yet action affects agree alone always answered arabot asked asking aspect assets atmosphere big bittachon build call called came cant certain chammot chance changes chassid child class clear come contradictory current deal dependent doresh embarrassed eno extras feel financially fulfilled full good group guaranteed guarantees guess haboreh haim hayav help high human keeping known learn learning level life lives lose man married may mikem mitzvot money morning motorot musad name nasser necessarily needed needs opening order padre panasah panasar paradox parnasar parnassar part patnasah ravotu real realize request requires save secure seeking shari shavotu shavu sight sit someone sometimes still support take taodam teaches tell thats tikufah tomorrow torah try type understands welcome whatever whether wife wonderful world youll yourself zaev zandermitraff",
+ "words": 905,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

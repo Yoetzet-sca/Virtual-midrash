@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2287425710",
+ "title": "VaYikra: Noticing Life's \"Salt\" Moments",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Finding Relatability in Perashat Vayikra",
+   "about": "Korbanot, modern disconnect, Sefer Vayikra"
+  },
+  {
+   "at": 50,
+   "title": "The Covenant of Salt and the Midrash",
+   "about": "Berit Melah, Rashi, upper and lower waters"
+  },
+  {
+   "at": 212,
+   "title": "Upper and Lower Water Moments",
+   "about": "spiritual settings versus mundane life and relationships"
+  },
+  {
+   "at": 310,
+   "title": "Korbanot as Elevating the Mundane",
+   "about": "elevating wealth and physical possessions to Kedusha"
+  },
+  {
+   "at": 413,
+   "title": "The First Question in Masekhet Shabbat",
+   "about": "Masekhet Shabbat 31a, Nasata VeNatata Be'emuna"
+  },
+  {
+   "at": 488,
+   "title": "Elevating the Gray Areas of Life",
+   "about": "finding Kedusha in ordinary choices, conclusion"
+  }
+ ],
+ "unsupported": [
+  "relevance",
+  "laws",
+  "modern",
+  "commandment",
+  "connecting",
+  "concerning",
+  "mundane",
+  "routines",
+  "ethical",
+  "interactions",
+  "person",
+  "elevating",
+  "areas"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores the relevance of Perashat Vayikra and the laws of Korbanot to modern daily life. He examines the commandment to include salt with every sacrifice, connecting it to the Midrash cited by Rashi concerning the upper and lower waters from creation. Rabbi Harari explains that mundane daily routines and ethical interactions represent the lower waters that a person is tasked with elevating to Kedusha.",
+ "subjects": [
+  "Perashat Vayikra",
+  "Korbanot",
+  "Berit Melah",
+  "Rashi",
+  "Mayim Elyonim and Mayim Tahtonim",
+  "Nisukh HaMayim on Sukkot",
+  "Masekhet Shabbat 31a",
+  "Nasata VeNatata Be'emuna",
+  "Finding Kedusha in everyday life"
+ ],
+ "questions": [
+  "Why does the Torah mandate that salt accompany all Korbanot?",
+  "What is the deeper message behind the Midrash about the upper and lower waters?",
+  "How can modern readers find personal relevance in the sacrificial laws of Sefer Vayikra?",
+  "Why is honesty in business the first question asked by the heavenly tribunal according to Masekhet Shabbat?",
+  "How can everyday interactions outside of prayer and study be elevated to Kedusha?"
+ ],
+ "quality": "good",
+ "terms": "thats god moment midrash salt torah find moments vayikra waters first korbanot lower parashat speaks water baruch even rashi sacrifices animals every hakadosh lives mayim pact question second tachtonim together upper youre brought circumstances connectedness day distant dont involved people questions read sanctity situations speak speaking whats words act animal appears black bring business creation critical difficult distanced easy four head imagine kedushah korban mitzvot mizbeach number pasuk rise someone take takhtonim tells white world appear ask asked beemunah berit bringing call cites conversations covenantal doesnt essence fact fourth glance gray initially irrelevant kiddusha leave living maim main make may meel melach mezbeach mind mode nasata nisuch opportunity property raise relatability relatable response result sacrifice seems sefe sefer sometimes story study studying sukkot theres theyre truth vnatata wealth wherein within yonim acting activity ago aleph altar amen anxiety apply around aside aspect assume attention authentic azamayi back barbecue bereshi bereshit best borei brief buy certain chachamim chance circumstance citing class close closest come commands commercial concept connection consistently context continue continues cook covenant cried curiously daflamid days deal dealing death decisions dedicate deeper define deh depicting description deserve designate devoid dictated difficulties difficulty directly domains echa emunah engaged engagement entire etimei existence explicit eyes fair family fathom feel filled filling finding focusing follows fortunate forward fry gemaran general genuine gods good hamaim hamayim happen hard hashem heavens home honestly honesty hows ill imagined income inexplicable inherent interacting introduces involvement jerk kedusha knee known korvanot learning least legacy leolam less libate libated libation life listen long look looked looking lose mandate mandates markers masechet mass matter matters means meat melah members misunderstood morning myself need needed nothing notices occasion office often oftentimes olam others outside parashot patience paying performing perhaps piriah place pray praying pretty probably promise promises put quotes rabbis rakia rank realities reality realizations rear records redemption referring refers regards relationship relevant represented respect return sacrificed sacrificing seem sefev sense separated shabbat sheesh shemot significant situation six slaughtering spark specifically spheres spoke spouse stay strenuous studied suggest supermarket supposed tahtonim takriv tefillah tell temper theyd third time times today treat treating tribunal turn understand veamen vehicle vrivyah weeks whereas word work wrap writes wrongfully years yeshua youll yourself",
+ "words": 1716,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

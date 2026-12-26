@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:5069",
+ "title": "Pirkei Avot Perek 3 mishna 15",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Pirkei Avot 3:15",
+   "about": "Mishna text everything foreseen and permission granted"
+  },
+  {
+   "at": 45,
+   "title": "Divine Foreknowledge and Free Choice",
+   "about": "free will Hashem outside of time choosing good or bad"
+  },
+  {
+   "at": 364,
+   "title": "Strict Justice and Mercy",
+   "about": "Midat HaDin Midat HaRahamim balance in creation"
+  },
+  {
+   "at": 460,
+   "title": "Adam HaRishon and Divine Mercy",
+   "about": "eating from the tree thousand years David HaMelech"
+  },
+  {
+   "at": 613,
+   "title": "Parable of the King Paying the Fine",
+   "about": "Rav Hesed veEmet paying for sins in this world"
+  },
+  {
+   "at": 816,
+   "title": "Sedaka and Overcoming the Yetser Hara",
+   "about": "Rambam giving to many people beating the yetser hara"
+  },
+  {
+   "at": 884,
+   "title": "The Hida on Judgment in Olam Haba",
+   "about": "righteous and wicked majority of actions in the next world"
+  }
+ ],
+ "unsupported": [
+  "foreseen",
+  "coexistence",
+  "foreknowledge",
+  "combination",
+  "evaluation",
+  "deeds",
+  "justice",
+  "parable",
+  "overcoming"
+ ],
+ "claims": [],
+ "summary": "This class covers Pirkei Avot Perek 3, Mishna 15, which discusses how everything is foreseen by Hashem while permission is granted to human beings. The lesson examines the coexistence of divine foreknowledge and free will, the combination of strict judgment with mercy, and the evaluation of a person based on the majority of their deeds.",
+ "subjects": [
+  "Pirkei Avot Perek 3 Mishna 15",
+  "Hakol Safui Veharashut Netuna",
+  "Free will and divine foreknowledge",
+  "Angel Layla and Gemara Nidda",
+  "The Rambam on free choice",
+  "Midat HaDin and Midat HaRahamim",
+  "Adam HaRishon and David HaMelech",
+  "Parable of the king paying his friend's fine",
+  "The Rambam on giving Sedaka",
+  "The Hida on judgment in Olam Haba"
+ ],
+ "questions": [
+  "How can human beings have free will if Hashem already knows the future?",
+  "What does the Gemara in Nidda say about what is determined before a person is born?",
+  "Why did Adam HaRishon live for 930 years instead of dying on the day he ate from the tree?",
+  "How do the divine attributes of strict justice and mercy work together?",
+  "Why does the Rambam recommend giving a small amount of Sedaka to many people rather than a large lump sum to one person?"
+ ],
+ "quality": "good",
+ "terms": "hashem chesed guy person time thats money doesnt hes rav day emet king therefore world knows thousand whats first people cant hakol happen life midat mishnah thank youre actions away didnt dont give judged judgment should side years adam choice collect come days given haba hundred inside make mitzvah olam onto option order pasuk pay permission put sadiq supposed take tells times able avonot based beat brings choose die din dollars eat end every explanation free gets goes half impossible judges last live living look means mercy name netuna nobody outcome path rab saw scales sends son strict takes tilt torah trying yetzirah yitzhara adonai almost answer ate bag biyom call chose couldnt crazy create david decide decisions drop elohim emit ended even example famous fine forced future gave getting glass god good granted guilty guys hamaaseh hamelech happened hasnt house interpreted itzadah jail judge lived lives majority mashal matei matek merciful midrash night nine ourselves outside penalty period persons properly pushing puts question quite rambam rasha rather ready reward rid righteousness runs sees sidkut sin sins smart statement talking teshuvah theyre together totally train tzafui understand unrighteous use veemet whos word wrong year yet yourself 15th 30th absolutely accept account accustomed adin advance ago aholcha aint already amazing angel ani another answers anybody anyone arachamim around ashir ask asot attach avanot averot avot bags bangs beautiful begin beginning behaving better bideh bigger break breaks breshit bring broken brought bshamayim bummed called case chacham chapter charge chavavadjah chidat childbirth circular clape closes comes commanded continues contradictory control controlling counting court courthouse created credit death decided dejected depressed deserve different difficult dogma dollar dot dut easier easily egg enforced enough entire episode eretz event ever everybody exactly except exile explain explanations extensively eyes fact fantastic favor favorable favorably feet fertilized floor follows forcing frame friend front gavel gemara gibor gimel gimun gives gmanah goyim gozer grapple halash hameen haolam happens hara haram harashut harishon haroshana harshly hashems headaches hed hello help himself hour human ilfa ill improper incorporated instead intended intention joy judging jumping kaparat ketiv kid klape knew lambams lape lapeh layla lefirov listen loalenu logic loved loves maaseh majnun mala mara masech matter may melamed mentioned mentions middle middot mimenu minute mitzvot morning mot movie nadin necessarily needs negative neviim next nidah nidon nimshal officers open opens opposite options packing particular partner past paths pays pedek penalize peoples personal pirkei places placing podcast positive possibly power problems profound progressions puff punish rabbah rahamim rahamin reads realize receipt regarding release result righteous rishayim room run running saddiq safoy screaming seen sent sentence series seven shamayim shammai shammayim short show shows siddhaqah simple someone start still stories story strong sudden suit suitcase table tadvav talks tamut tell telling teshuva third thirty though throw throws tie tilting timeless tip tipesh today tomorrow tonight treasury types tzafuy tzafuyi ubetov unable understanding using vavke veharashut veharishut veharkol wakes wants wasnt weak weakling wealthy welcome whatever whole window wish without woke wonderful work works wrap written wrote yagmi yagmidoth yetzir yisrael yitzhadad youll yud yudke zichut",
+ "words": 2639,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

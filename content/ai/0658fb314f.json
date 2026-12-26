@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2286673391",
+ "title": "Eating 2 Kazayits of Massah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Holding the massot and lehem mishneh on Pesah",
+   "about": "three massot, lehem oni, lehem mishneh"
+  },
+  {
+   "at": 67,
+   "title": "Saying Hamosi and Al Akhilat Massah",
+   "about": "Shulhan Arukh, Mishna Berura, dropping bottom massah"
+  },
+  {
+   "at": 115,
+   "title": "Eating two kazayitot according to Rosh",
+   "about": "two kazayitot, Shulhan Arukh, Rosh"
+  },
+  {
+   "at": 162,
+   "title": "Opinions of Rashi, Rashbam, and Tosfot",
+   "about": "Rashi, Rashbam, Tosfot, Ri"
+  },
+  {
+   "at": 356,
+   "title": "Opinion of Ra'avya and Rabbenu Hananel",
+   "about": "Ra'avya, Rabbenu Hananel, which massah receives which berakha"
+  },
+  {
+   "at": 424,
+   "title": "Perisha's explanation for eating two kazayitot",
+   "about": "Perisha on Tur, satisfying different opinions, humra"
+  },
+  {
+   "at": 527,
+   "title": "Practical guidance for eating the kazayitot",
+   "about": "humra, household distribution, eating safely"
+  }
+ ],
+ "unsupported": [
+  "practice",
+  "mentioned",
+  "commentators",
+  "receives",
+  "serves",
+  "satisfy",
+  "pesah",
+  "guidance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the practice mentioned in Shulhan Arukh of eating two kazayit measurements of massah at the Seder. He explores different opinions in the Gemara, Rashi, Tosfot, and other commentators about which massah receives the berakha of Hamosi and which receives Al Akhilat Massah. He also explains why eating from both the top and middle massot serves as a humra to satisfy these different views.",
+ "subjects": [
+  "Shulhan Arukh",
+  "Mishna Berura",
+  "Rosh",
+  "Rashi and Rashbam",
+  "Tosfot and Ri",
+  "Ra'avya and Rabbenu Hananel",
+  "Perisha on Tur",
+  "Lehem Mishneh on Pesah",
+  "Eating two kazayitot of massah"
+ ],
+ "questions": [
+  "Why does Shulhan Arukh say to eat a kazayit from both the top and middle massah?",
+  "Which massah receives the berakha of Hamosi versus Al Akhilat Massah?",
+  "What should a person do if they cannot finish two kazayitot of massah?",
+  "How should the leader distribute pieces from the top and middle massot to family members?"
+ ],
+ "quality": "good",
+ "terms": "matzah broken kazayit youre make matzot mitzvah aruch complete hamotzi achilat top approach holding middle thats berakhav eating halakha lechem order according double eat kazais making mishneh picking portion shohan specifically account alachilat approaches hand rashi regards three trying words berachot berakhah bottom dont full masah masot mazah opinions pesach poskim reason should shulchan take theres time together akhilat berakhot clear either everyone first kazayits made massah matter mindset motsi need ones pesachim pick put rosh shabbat sounds still taking understand whole afterwards although amount another assume back beracha berachah berachav bread cant certain commentary concept conclude continues daph dipping discussed erev exactly fact final follow following fourth front fulfill fundamentally gemara hands lech leil logic massech meaning means measurement mishnah oni operation point presented putting quote raavya rabbeinu requisite result salt several shohanaruch supplement theyre tob tosfot tosvot yadaim yom achdut achilad add ahat alnitila amen amudauf ani anitila appropriate around asked assumption avivarecha ayin based basing beginning bekatanihenin berachava berakha berrach bet birachot bprusa break breaking bring came case certainly circumstances come continued daf dafkof dangerous darko days describes detzayin different difficult dispute disputes doesnt done dropped eaten else envision etc every explained familiar father fell find finish forcing foreign foremost forget funny give god good grandson grew haberachot halacha hamishneh hamosi hananel hard havent head himself hold household humra important impossible incapable injecting instead ironically kaseder katan kazaids kazait kazaits kazayitot kazayt kazedashen kov kovtet lametet lamite last leaning learned least lechemishneh lefi left lehah likewise listened maaseed mahlochot mahmir main makes man mans masa masav maseich measure members merge mikol minachan mivina morning mosi mosim mouth name necessitate necham never new night nobody nobodys nonetheless normative often opinion opposed ourselves page past per performing perisha poor poskhin possible presentation probably purposes quoted quotes quoting rabbenu rare rashbam reality reminded rendering repeat return rites rohsa room roshs safik saif saying seder seeing seem sense separated settled shehin shel sick siman since sizable sizes smile split stands step steps stomachs straightforward stringent stuffing suggests summarize swallow table taf tells terms tet thank thatll therefore times torah toswat tur turn unique unity vav viikach vri wants wash whats without wrap write yet yicham yikaha yitoliad youve zion",
+ "words": 1963,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

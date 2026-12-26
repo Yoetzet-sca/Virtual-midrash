@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:4984",
+ "title": "Pirkei Avot Perek 1 minsha 12",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Mishna Yud Bet and Three Converts",
+   "about": "Hillel, Shammai, and three stories of converts"
+  },
+  {
+   "at": 393,
+   "title": "Students of Aharon",
+   "about": "Alsheikh, copying Aharon, attainable goals"
+  },
+  {
+   "at": 466,
+   "title": "How Aharon Made Peace",
+   "about": "Aharon making peace between friends, husband and wife"
+  },
+  {
+   "at": 513,
+   "title": "Loving Peace and Chasing Peace",
+   "about": "Ohev Shalom and Rodef Shalom differences"
+  },
+  {
+   "at": 575,
+   "title": "Peace for a Husband and Wife",
+   "about": "A rabbi making peace between a husband and wife"
+  },
+  {
+   "at": 740,
+   "title": "Loving People and Bringing Them to Torah",
+   "about": "Ohev et haberiyot, smiling at quiet people"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "gemara",
+  "parties",
+  "greeting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer discusses the teaching of Hillel in Pirkei Avot to be like the students of Aharon, loving peace, chasing after peace, and loving people. He shares Gemara stories of three converts who came before Shammai and Hillel, as well as how Aharon brought peace between fighting parties. Rabbi Soffer also explains how greeting quiet or downtrodden people with a smile can bring people closer to Torah.",
+ "subjects": [
+  "Pirkei Avot 1:12",
+  "Hillel and Shammai",
+  "Three converts",
+  "Torah Shebiktav and Torah Sheba'al Peh",
+  "Students of Aharon",
+  "Ohev Shalom and Rodef Shalom",
+  "Shalom Bayit",
+  "Ohev et HaBeriot"
+ ],
+ "questions": [
+  "How did Hillel respond differently than Shammai to people seeking to convert?",
+  "What is the difference between loving peace and chasing after peace?",
+  "How did Aharon bring peace between people who were fighting?",
+  "How can showing love and greeting quiet people bring them closer to Torah?"
+ ],
+ "quality": "good",
+ "terms": "guy thats people torah shalom dont hillel doesnt love come hes shammai comes convert needs talking youre aleph everybody kohen peace spit whats even hashem make person rabbi theres bet gadol rodef sure talk tells wow already condition face first top anybody away bring else loves need next nice nobody should sitting somebody stories story therefore went aaron always back enough famous friend gimel give great hate husbands imagine learn ohev points reference show sit teaching today told waiting aharon around attainable called converts day death eventually eye good goy hello house keep leg look matter means mekarev mishnah near obviously realized respect seem shebiktav smile start starts used whatever wife able allowed anyway area ask asks attention baracha bed bimiir cant coming connection crazy dalit didnt different downtrodden end ended fall friday friends fuming garments giving god goes guys hand happens hashov heard hears high hila hurting ill israel kabod khamat kids knows late learned level listen long looks lost majnun makes meet ones pasuk problem pushes rabbis rasha respected rest run saw seek sees shabbat shema shoot sits sometimes standing started students teach tell test thank three together tomorrow torahs trying understand waits wear whenever wives woman yesterday yet yourself 12th aarons abinyan abiriot acceptance accepted adims afraid afternoon ago ailment allowing allows alsheikh amat anger announcement another anyone apeh apparently ashechina avot babies baby bad banim became becoming begadim believe berkat besides better big bless blessed blood boy brings brought build bump burned calmness came candles chases chat chaye chayin chesed children chose close closer closing comfortable community confession conversation copy corner corregador couldnt course crying cubs cut dare dark david deirashot dera deserves deserving dhavrah diet difference difficult dinner early eat eden either elsewhere emet entire examples explanation ezzat fact far feel feels fellow fighting fights find focus follows forever forget form found friendship front gan gbarah generalities generations gersedek gets girls giyas gman gmana gone gorgeous haas haberiot hakodesh hakohen happened happening haran haren harun hashems hashivut hates hazit head heal hear hearing heart hilal hillelomer home homework hot ignore important impossible improve incantation incantations inside issue kanfei karev kavod kibblumahim kiddush kish known kol koranim korbanot kula last latorah leader learning leaves left letter line live made making marketplace matthew meamidah melech mercy met middot middoth mighty mind months morning mugmana name nature neighbors non offer offers ohebet ohef ohevet ohif olam omer oral others ourselves overboard overheard pacific pain paschut passed pay paying peaceful pentecost period pidkei pih please plenty point pointing praiseworthy push pushed pushing question quiet quietly quran raoi reach reads realize recognize reechah relied remedy rid rodev ruach ruin saddiq saneh second sedek seeing session shah shalharon sheba shebalker shebichtav shebikhtav shibaal shivuah shove shuram sketching smiles someone somewhere starving statement states stayed stick strict strictness strive strove studied study talks talmidav tasmih teachers themselves theyll theyre third though throws thud time timid took trait translates transmission trust trusted umkarvan upon upset vayivkuotok vhazar walking walks wasted welcome whos wiling winter wonderful working written yahadu yiddush yisrail yud yumat",
+ "words": 3006,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

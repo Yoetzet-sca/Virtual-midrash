@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:b4rm4ueqs",
+ "title": "Chovot Halevavot: Overcoming False Associations in Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction and Dedications",
+   "about": "Hobot HaLebabot, Sha'ar HaBitahon, class dedications"
+  },
+  {
+   "at": 47,
+   "title": "Associating Effects with Immediate Causes",
+   "about": "association, hammer and nail, business deals, parnasa"
+  },
+  {
+   "at": 94,
+   "title": "Parable of the King and Lashes",
+   "about": "chain of command, malkut, misdirected blame"
+  },
+  {
+   "at": 190,
+   "title": "Hashem as the Primary Cause",
+   "about": "distant causes, power of Hashem, true origin of events"
+  },
+  {
+   "at": 237,
+   "title": "Slipping on Ice and Rason Hashem",
+   "about": "tripping, ice, cement, Rason Hashem, seeing the real cause"
+  },
+  {
+   "at": 333,
+   "title": "Medicine and Healing",
+   "about": "sickness, taking medicine, recognizing Rason Hashem"
+  }
+ ],
+ "unsupported": [
+  "habitahon",
+  "weaken",
+  "tend",
+  "immediate",
+  "physical",
+  "factor",
+  "behind",
+  "outcome",
+  "discussed",
+  "dealings",
+  "relying",
+  "illness",
+  "dedications",
+  "parable",
+  "primary",
+  "healing"
+ ],
+ "claims": [],
+ "summary": "This class explores teachings from Hobot HaLebabot on Sha'ar HaBitahon regarding how false associations weaken a person's Bitahon. It explains that while people tend to view the most immediate physical factor as the cause, Hashem is the true cause behind every outcome. Examples discussed include business dealings, slipping on ice, and relying on medicine during illness.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Bitahon",
+  "False association of cause and effect",
+  "Parable of the king and lashes",
+  "Hashem as the ultimate cause",
+  "Rason Hashem",
+  "Parnasa"
+ ],
+ "questions": [
+  "Why does associating events with their closest causes weaken a person's Bitahon?",
+  "What lesson does the parable of the king and the lashes teach about cause and effect?",
+  "How should one view everyday occurrences like slipping on ice or taking medicine from the perspective of Bitahon?",
+  "Who is the true cause behind business success and parnasa?"
+ ],
+ "quality": "good",
+ "terms": "cause thats hashem effect person association power called causes ourselves caused every giving guy ice king make theres whos ben bitachon closest day etc experiencing fall fellow hes lashes people therefore train trip better bittachon business causing chobot class closer command deal detective difficulty effects example god grow hitting hurt last life malkuth medicine obviously persons please powerful punish real sale second secretary seems someone sometimes sticking sure time times told understand usually work world youre against ailment although always amo another aqab arabot associate attain atzon away back barajam baruch begs believe beracha blame call cant cement chain charge chief cholah concrete continues course decided deeper doesnt donated end experience farther feel feeling five fix getting give gives good government hagimah hammer happen however hurting imagine item jail kedosh knocks lack leachess lechobot leggurme lesbian less levavot logic looks lose made making man mercy miriam money morning moshe motion nail neshmat next ora padnassah parnasah pole police problem punished puts ratsun reason relate remember result ruhuah sees sefer shaad shabbat shair shalom share shloma shot sickness situation six slip slipped starting starts step suffer suffering superior supposed take tarhan terms thank thinking todays top totem true tzak tzema vavot vigami walking wanted wants welcome went wim wonderful yicholet yisrael",
+ "words": 898,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

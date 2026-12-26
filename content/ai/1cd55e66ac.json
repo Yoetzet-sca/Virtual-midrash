@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:5071",
+ "title": "Pirkei Avot Perek 3 mishna 1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Text of Pirkei Avot 3:1",
+   "about": "Akavya ben Mahalalel, spoiled drop, dirt and worms, King of kings"
+  },
+  {
+   "at": 101,
+   "title": "Akavya ben Mahalalel in Eduyot",
+   "about": "Refusing Av Bet Din appointment, truth, and instruction to his son"
+  },
+  {
+   "at": 261,
+   "title": "Countering the Yetser Hara and Haughtiness",
+   "about": "Son of the King versus spoiled drop and grave"
+  },
+  {
+   "at": 421,
+   "title": "Understanding Din and Heshbon",
+   "about": "Yom HaDin, posthumous accounting, Torah impact, Sifre Metim"
+  },
+  {
+   "at": 631,
+   "title": "Facing Judgment in Olam HaEmet",
+   "about": "Life playback, personal admission, embarrassment of Yosef and his brothers"
+  }
+ ],
+ "unsupported": [
+  "yetser",
+  "hara",
+  "feels",
+  "warns",
+  "against",
+  "haughtiness",
+  "precedes",
+  "evaluates",
+  "text",
+  "countering",
+  "facing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer examines the opening mishna of the third chapter of Pirkei Avot, taught by Akavya ben Mahalalel. He explores how the mishna answers the yetser hara when a person feels low and warns against haughtiness. He also explains why din precedes heshbon and how a person evaluates their life in front of Hashem in Olam HaEmet.",
+ "subjects": [
+  "Pirkei Avot 3:1",
+  "Akavya ben Mahalalel",
+  "Eduyot",
+  "Yetser hara",
+  "Olam HaEmet",
+  "Din and heshbon",
+  "Rosh Hashanah and Sifre Metim",
+  "Yosef and his brothers"
+ ],
+ "questions": [
+  "Why did Akavya ben Mahalalel refuse to retract his rulings to become Av Bet Din?",
+  "How does the first mishna of the third perek of Pirkei Avot counteract the yetser hara?",
+  "Why does din come before heshbon in the words of the mishna?",
+  "Why is the book of the dead opened on Rosh Hashanah if those individuals have already passed away?",
+  "What does it mean that a person will deliver their own judgment in front of Hashem?"
+ ],
+ "quality": "good",
+ "terms": "youre thats mishnah son judgment stand world king lord nothing therefore theres torah death dont hashem accounting book father first judged part three came dead front heard look people person rabbis retract somebody spoiled time whats admit akavya already avot back bata books done judge left life metim mitzvot nishama open ourselves pirkei read second sefere sin sketching taught theyre tremendous work able answer appoint away beautiful ben called cant cheshbon clearly come coming dare deen didnt din doesnt embarrassing even favorites follow gets give good ground half happened hashbon hashuv holding honor imagine kavya kings meayin name piece positive push recordings repercussions ruling shamaim sketch someone start still talking tells third told tradition understand using words yahweh yom abedin abidin actions adam adin aeduyot aleph annually another appears around asiyah ask atah ataolek atid attack badly bameti baruch batau bedin bedside behave belfne beneficial benonim better bight black bmehal body bring brings brothers call careful carefully carry cause cemetery chacham chamber chapter comes continues correct couldnt counteract couple course credited dad daughter day decompose deny different dirt disagreed donated drop easily eden egg elevation else embarrassed emit end explanations face famous fantastic fathers fertilized file find fishbone flip follows form furthermore gan gist glory guy guys haaimet habib hadin haemet hakadosh happens hashanah hasharet hatshamayim haughty havah hayim head hello help hes himself hofshi hook hordi hour huh igmana ill improper improve individual insights ish keep kidding lately learn learned learning lifetime likes liquid listened listening literally litet looking maain made mahalal majority make malachi masichtet masichtot mayin medina mentality miataatid mitipa money months move must near negative next nibhalu normally notice number olam omer opinion opposite original outside overruled paddock parts passes past period persons place play plural point portion powerful praise prefer previously profound purview pushing rashaah rather reads recorder recording reflect repeats retracted return rosh roshana run saddiq salukha saying seems session shamayim should side sifre sitting someones sometimes soul specifically statements step stood stop street students talk tamid tanah tax tell thank thought tipish today true trying ulam ulan unim upon vhishbun video wanted wasnt week welcome white working worms written wrote xyz yeshiva yid yitzhah yitzharat yosef youll youve",
+ "words": 1871,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

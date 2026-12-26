@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2288471111",
+ "title": "Sav: A Fresh New Day",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "A Father's Message to Students",
+   "about": "Rabbi Harari's father addressing students about his illness"
+  },
+  {
+   "at": 94,
+   "title": "The Misva of Terumat HaDeshen",
+   "about": "cleaning ashes off the Mizbeah each day"
+  },
+  {
+   "at": 147,
+   "title": "Rabbi Samson Raphael Hirsch on Not Carrying Ashes",
+   "about": "waking up anew without yesterday's burdens"
+  },
+  {
+   "at": 217,
+   "title": "Rashi on Approaching Torah Afresh",
+   "about": "the word hayom in Perashat Vaethanan"
+  },
+  {
+   "at": 327,
+   "title": "Focusing on Today's Korbanot",
+   "about": "living in the present moment to overcome challenges"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "speaking",
+  "letting",
+  "message",
+  "approaching"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari shares a memory of his father speaking to students about not wanting people to treat him differently or feel bad for him during an illness. He explains the misva of Terumat HaDeshen at the beginning of Perashat Sav, citing Rabbi Samson Raphael Hirsch on not letting yesterday's ashes burden today's service. He also discusses the word \"hayom\" cited by Rashi in Perashat Vaethanan about experiencing Torah afresh every day.",
+ "subjects": [
+  "Perashat Sav",
+  "Terumat HaDeshen",
+  "Rabbi Samson Raphael Hirsch",
+  "Perashat Vaethanan",
+  "Rashi",
+  "Cleaning the Mizbeah",
+  "Korbanot in the Bet HaMikdash",
+  "Overcoming personal challenges"
+ ],
+ "questions": [
+  "What lesson does Rabbi Samson Raphael Hirsch derive from the misva of Terumat HaDeshen?",
+  "How did Rabbi Harari's father choose to approach his illness when addressing students?",
+  "What does Rashi explain about the word \"hayom\" in Perashat Vaethanan?",
+  "Why were the Kohanim instructed to clear yesterday's ashes off the Mizbeah every day?"
+ ],
+ "quality": "good",
+ "terms": "every lesson torah day should new challenge life opportunity overcome theres yesterday already eyes members morning myself parashat shouldnt students thats afresh ashes burden circumstance family fresh ive living mitzvah others rabbi spoke step today todays waking address allowing alternatively amen anew anyone appreciate around assuming bad baggage baruch called cancer certain circumstances cleaned deshen difficulties difficulty feeling grade happened hayom hazit instead kohanim memory mishkan moment never occurrences onset open people places point pulled remember repeatedly saying simple single teaches terumat thinking time tzav understand wake walking words years yesterdays 12th across activities adeshin adonai affect afterwards alav apart area arent assume awaken away beforehand behind beinecha beit boys burdens carrying center central challenges cites clean cleanliness clearly come commands commending commentary community continue daily days defeat denying diagnosed differently difficult dirasha direction doesnt dont draw easily effective encounter end entire envisioning everyday everyone experience father feel fight flapposh focus forth furthermore girls good hachamim hadesh hakadosh hamikdash hanan happen hashalom heard heart heres hiding hirsch hopefully illness imparted impromptu inspired involved journey keep kehadashim knew korbanot korvanot later least leodam lines looking main make making matters memorable mentions middle mikdash minutes mitzvot mizbeach mizdeh mother nebuch next occurrence opened overburdened overwhelm passed perhaps person placed play points positive preparing present previous pull pulls rashi rav reality realize recent recorded repeated role sacrifices scheme seen sense service set sick sickness significant situation situations specifically stating subtle take taught tells terumata times torn transformative traverse treat truth try turn turned twice underlying vayet vayetchanan video vivid vividly walk wasnt weeks whats whos without woke worship writes yeshiva yiddish",
+ "words": 1097,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

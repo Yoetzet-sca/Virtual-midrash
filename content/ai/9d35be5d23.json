@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:45cbefda-f6ac-4712-bbf5-284d86ebf780",
+ "title": "Zevaḥim 58 - Middle Ground",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shehita on the Mizbeach",
+   "about": "Shehita of Kodshe Kodashim and locations of the Mizbeach"
+  },
+  {
+   "at": 305,
+   "title": "Ground Underneath the Mizbeach",
+   "about": "Rabbi Zera on shehita under the Mizbeach and solid earth"
+  },
+  {
+   "at": 564,
+   "title": "Olot and Shelamim on the Mizbeach",
+   "about": "Pasuk for earthen altar and rules for Olot and Shelamim"
+  },
+  {
+   "at": 1045,
+   "title": "Coals for the Ketoret",
+   "about": "Mishnah in Tamid on fig wood pyre for ketoret"
+  },
+  {
+   "at": 1588,
+   "title": "Measuring Four Amot for the Pyre",
+   "about": "Hechal door measurements and moving four amot north"
+  },
+  {
+   "at": 2028,
+   "title": "Rabbi Yehuda on the Middle of the Azara",
+   "about": "Mizbeach in the middle and excluding yesod and sobeb"
+  }
+ ],
+ "unsupported": [
+  "measuring"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines whether one can do shehita of Kodshe Kodashim on the Mizbeach itself and whether that area has the status of the north. He discusses the opinions on whether the Mizbeach was placed in the north, in the south, or in the middle of the Azara. He also details how the Gemara explains the location of the fire used for ketoret coals.",
+ "subjects": [
+  "Shehita of Kodshe Kodashim on the Mizbeach",
+  "Location of the Mizbeach in the Azara",
+  "Rabbi Yose and Rabbi Yose berabbi Yehuda",
+  "Rabbi Yehuda on the Mizbeach in the middle",
+  "Wood of fig trees for ketoret coals",
+  "Levona of the Lechem HaPanim",
+  "Entrances of the Hechal and Ulam",
+  "Masekhet Tamid"
+ ],
+ "questions": [
+  "Can one perform shehita of Kodshe Kodashim on top of the Mizbeach?",
+  "Where in the Azara did Rabbi Yose hold the Mizbeach stood?",
+  "Why was the pyre for ketoret coals placed four amot from the southwest corner?",
+  "How do the sizes of the Hechal and Ulam doors affect where the pyre stood?"
+ ],
+ "quality": "good",
+ "terms": "mizbeach north thats amot south rabbi side entire half mishnah rebi means move coals area good inside mizbech need opening put biyoseh hechal outside pasuk therefore base four shalamim yoseh corner make shechita theres thinks cant fact fire ground middle whole burn ledge top western according even ola talking tradition youre anywhere floor opinion slaughter ulam yochanan another edge frankincense front ketoret name olot rather rav smaller underneath wood yehuda zera amat around bring build doesnt hes itself kippur learn mizbakh order part saying space still theyre within yom yosef answer based blood cannot considered day different entrance entranceway exactly explicitly fig hashem ketodet midline northern precisely question rebiyo rebiyoseh shabbat should six sounds southwest special statement take taken thought trees tunnel use abi allowed always arches aseh calls close every fine happens heard holiness kenegdan lift meaning might next place reasoning rebiyose second sobev source status westernmost whether wouldnt yesod already altar amar assume azara bakarka biyose bowls brought dig done dont doorway either explaining extra first five found hapanim heres important independent keilu kodashim kodesh kodshe kodshim kosher leaves line math may mizbacha must ochanan oseh parallel possible principle proof prove reason rebbe sacrifices shalim shelamim slaughtered solid tell ten totally towards uda whats words works yosei youd yudah adah agabe altogether ama amah argues ashes asking attached author away back barahava beomed bifnim bigger biyochanan bounds brebi building burning burnt center centered chaseo closer come completely corresponding couple daily discussion eight ela enough exact explain foundation full gehalim generally hai hanan holier horn hot however including indeed inn inner knows kod kohanim kol kolban korban later learns lechem leftover levonah location logic long mai main makes material matter maximum minus moed moving near northward oseb pan perfectly picture pile platform plus pour problem quoted reference require room seah seems seim sense shalami shechatan shim significance siman since size someone somewhere son specifically talk teaches technically till true used walk wasnt week west wide work yehudah yerech yoseb yourself abiyah achamidifti adabarava adamata add adonai against agree agreed airspace alba although amad amart amen amma animal arba archaeological argument arrange arrest asher ashkach ask asseh assuming avama bachutz badarom baele bainan bainyan bakarkaot bakutz bar baraita baruch basafon basement basre basudeh bat bazicheh begin behuda ben beoseh ber beth beudah bezerra big bioseh biosekh body burned calculated chad challenged challenges chamber chamesh chinamen cited cites closest comes commandments count counting course courtyard cubits dak dao definitely degamre depend depends derive detema dirt disagreement disagrees discuss ditnan dotted earth earthen easier east easy ebreitah elimination end ends entirely equal established excluding exclusively explained faces facing far figure fill fires follows fragrances fully furthermore furthest gavna gemara generations gufah gufeh hachiname hakadashim halaf hamane hamikdash happened hashim hashiraim hear help high holding holy ile ilem ilu imagine incense include infer integral interestingly investigating ital kamashmalan kee kerebi key kidusha kifin kiilu koche kodeshim kodosh kodsheh koles last law least leave leelav legs lenient leolam less level levona lifne lina linaten lines literally loaves looked lots maama made magically mahu mainihu masechet mashuch meadama meama meat meata mechilot mechubar mentioned meteh mile milifne minakeren mishirayim mishmed mitzbech mizbach mizbeachu mizpach modeh modei musa needs nefak never nice nicely nishchatu nitar obvious ohel olah opinions opposite oral otherwise pad pasu pasul perfect peric permit permitted pesafon pesula pesulot petach physically placed placement plenty point possibility prepared preparing process prompted proves push putting pyre quality quarters quoting rabina ramp reach reads rebiyos rebiyosef rebiyoses rebiyu referring regarding remove removed reported respond rest roman sacrificed safon sair sanctuary sebedeh section select separate sere several sharing shechitah shechitav sheh shekita shelechem shemoneh shene shil shirayim simana single sir siricha sites sixth slaughtering small sobeb soon southern southmost spices spot sprinkle sprinkled square stam stand stayed steps subject sufficient support sure takes tam tamid tanah tanya teach teacher telling tera third though three time times together transfer transferred transferring try tunnels twice ubeem umay understand upon usually valid vaseh vchi veama veamen vechitav veidach veleka venokma veod vessels vha vhatanya wanted went weve whenever whereas wonder working yivenu yosod zabachtah",
+ "words": 5795,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

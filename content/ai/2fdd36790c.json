@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:uxmct3hph",
+ "title": "Chovot HaLevavot: The Illusion of Wealth and Peace of Mind",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Taking Collateral and Menuchat Hanefesh",
+   "about": "collateral, loans, peace of mind"
+  },
+  {
+   "at": 45,
+   "title": "The Claim of Needing Money Upfront",
+   "about": "claims to Hashem, worries about loss and theft"
+  },
+  {
+   "at": 142,
+   "title": "Asking for a Number to Learn in Kolel",
+   "about": "conversation about wealth needed to learn"
+  },
+  {
+   "at": 235,
+   "title": "Wealth as a Deterrent",
+   "about": "never having enough, money becoming an obstacle"
+  },
+  {
+   "at": 282,
+   "title": "Marbe Nehasim Marbe De'agah",
+   "about": "headaches of money, serving Hashem first"
+  }
+ ],
+ "unsupported": [
+  "theft",
+  "often",
+  "creating",
+  "growth",
+  "emphasizes",
+  "regardless",
+  "provides"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the claim that having money upfront would bring menuchat hanefesh and allow someone to serve Hashem and learn. He explains from Chovot HaLevavot that having more wealth brings worries about theft and investments, often creating a deterrent to spiritual growth. He emphasizes that one should serve Hashem regardless of how much wealth Hashem provides.",
+ "subjects": [
+  "Chovot HaLevavot",
+  "Sha'ar HaBitahon",
+  "Menuchat Hanefesh",
+  "Collateral",
+  "Marbe Nehasim Marbe De'agah",
+  "Learning in Kolel",
+  "Trust in Hashem"
+ ],
+ "questions": [
+  "Does having money guaranteed upfront actually provide peace of mind?",
+  "Why does having more wealth often make it harder to learn Torah and serve Hashem?",
+  "Why did Chazal teach that having more possessions brings more worry?",
+  "Should someone wait to reach a certain amount of wealth before committing to learn Torah?"
+ ],
+ "quality": "good",
+ "terms": "money hashem able number involved told youll collateral serve true even give learn made serving someone time busy claim collect doesnt dont front gave hell higher ill love making need nefesh obviously therefore waste youre always amount bank ben besides bitaron calm cant chaval church class come comes debt enough gives headaches holy investments keep later line live make marbe never probably reason religious remain seconds sends sit sitting spirit thats whatever whats worries wouldnt youd account adam allows almost already anip another answer ask avod barakha become belief beracha biggest bless brings buckle care certain chabot changed chavod chazal children compass contingent continue continues correctly course crook dagah day deterrent different dollars donated either end everyone father feel fifth foundation fourth friend gami god good grandchildren guarantee guaranteed guy haavod hatzlacha head hes honest hook however hundreds invest isnt itd itself knows kolel laura leaving less lie lives living look looking lost makes management matter memashqen menuchat millions minukhat minukhata mishmat mishnah moral morning moshe moving navot nechasim owed path payment people point points possession prayer problems properly purposes question rabbi return saper sense separate shahr shehari shook should starting still stolen striving strong sure taana taanah take taking talking tell telling tells theres thinks third times truth turn tzak tzerma use vero waiting welcome without wonderful work world worrying yerui yet zinyan",
+ "words": 1040,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

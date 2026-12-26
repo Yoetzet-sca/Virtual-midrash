@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2286044603",
+ "title": "Yahass - Making \"Poor Man's Bread\" (2)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Gemara Berachot: Lechem Oni and Shabbat Loaves",
+   "about": "Rav Papa, broken matsa, poor man's bread, double portion of man"
+  },
+  {
+   "at": 51,
+   "title": "Lechem Mishneh on Yom Tob",
+   "about": "Rif and Tosafot on whether Yom Tob needs two loaves like Shabbat"
+  },
+  {
+   "at": 100,
+   "title": "The Rambam and Rif: Two Masot at the Seder",
+   "about": "Hilchot Hamess U'Masah, taking two masot and breaking one"
+  },
+  {
+   "at": 217,
+   "title": "The Vilna Gaon and Ma'aseh Rav",
+   "about": "Practicing with two masot, lechem oni as poor man's bread"
+  },
+  {
+   "at": 267,
+   "title": "The Rosh and Tosafot: Three Masot",
+   "about": "Minhag HaOlam, breaking one matsa while keeping two whole masot"
+  },
+  {
+   "at": 316,
+   "title": "Ruling of the Shulhan Arukh",
+   "about": "Siman 473, proof from Gemara Berachot, current Sephardic practice"
+  }
+ ],
+ "unsupported": [
+  "number",
+  "rules",
+  "remain",
+  "ruling"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the number of masot used on Leil Seder to fulfill both lechem oni and lechem mishneh. He compares the view of the Rif, the Rambam, and the Vilna Gaon, who use two masot, with the view of the Rosh and Tosafot, who use three masot. He explains how the Shulhan Arukh rules to have three masot so that two complete masot remain after one is broken.",
+ "subjects": [
+  "Lechem Oni",
+  "Lechem Mishneh on Yom Tob",
+  "Masot at the Seder",
+  "The Rambam",
+  "Rif",
+  "The Vilna Gaon",
+  "Rosh",
+  "Tosafot",
+  "Shulhan Arukh",
+  "Masekhet Berachot",
+  "Masekhet Pesahim",
+  "Ma'aseh Rav"
+ ],
+ "questions": [
+  "Why does the Gemara in Berachot connect the broken bread of Pesah with lechem mishneh on Shabbat?",
+  "How many masot did the Rambam and the Rif use at the Seder?",
+  "Why did the Vilna Gaon use only two masot on Leil Seder?",
+  "How does having three masot satisfy both lechem mishneh and lechem oni according to the Rosh and Tosafot?",
+  "How does the Shulhan Arukh rule regarding the number of masot on Leil Seder?"
+ ],
+ "quality": "good",
+ "terms": "bread masot complete youre breaking make rif shabbat gemara lechem loaves poor thats broken dont haram harambam matzot order pesach siman tafayim tob yom bam certain conversation davkov fact full gimal mans masechet mishneh pesachim practice should still three tosfot whats break double half hamotzi leil loaf man point portion reasoning rosh seder support talking time today yesterday although aruch basing beracha berachot brings continues course every fell follow following fulfill fulfills gaon hamudalif homes hopefully leel maintain mentioned moment need ones oni person result separate statement states take talk tetzayin tomorrow traditional turn according accordingly affliction agrees already always amar ani ashkenazic aside ask bab back barachah based beforehand berachan berachav berakhah better betuch birachav book bpesach brachot breads bring case cholek commemorate commemoration connect connection context costs dalet dalit derashav didnt different disagrees discuss discussed done elliots eno especially even everybody exactly fall first foremost generally gimab gmar good hakol hala halakha hamed hamudvet haolam hapapa hilchot himself holidays imagine impoverished individual instead issue kavte kavya kikarot kisha kov lahalachah lamed lametet lead lechemoni legs line looks maasei maintained maintains making masich massech massechah masyakhet matzah maudim meal means mentions met mevarecha minhag mivilna morning morris mozi mutbet mvilman needs next opinion peat people pera perekhet perekiyod perform perusa possek practices proof questioning rav read records remember return saif saying seah sense sephardic shalama shemaniach sheteh shohan shouldnt shulchan side speaking specifically standard statements strand suggestion svaradim table tell tells themselves though thought tobiim told torah tosvot truth tumasa tzad umepenema understand understanding used usually vav velokeach view vildna wont writes yachatz yalif yamim yet yodayin yodchet youll youve zayin אחד ארץ המוסילה ומניח ורח חמנה לתוך מהen פרוס שלם",
+ "words": 1209,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

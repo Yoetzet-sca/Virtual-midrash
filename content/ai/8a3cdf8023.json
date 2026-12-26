@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:74115f41-d365-4794-8ced-9a1f394e2e2e",
+ "title": "Zevaḥim 61 - Eternal Flame",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Eating Offerings When the Mizbeah Is Dismantled",
+   "about": "Kadashim Kalim, broken Mizbeah, Rabbi Ishmael"
+  },
+  {
+   "at": 127,
+   "title": "The Mishkan on the Move",
+   "about": "traveling Mishkan, Zabin, Mesorahim, reconciling baraitot"
+  },
+  {
+   "at": 520,
+   "title": "Altars of Stone and Copper",
+   "about": "Mizbeah at Shilo, Nob, Gibon, stone altars"
+  },
+  {
+   "at": 620,
+   "title": "The Heavenly Fire",
+   "about": "heavenly fire, Moshe, King Shelomo, sparks"
+  },
+  {
+   "at": 850,
+   "title": "Size of the Mizbeah in the Second Bet HaMikdash",
+   "about": "adding four amot, Mishna Midot, heavenly fire"
+  },
+  {
+   "at": 1000,
+   "title": "Wine Libations and the Mizbeah",
+   "about": "wine channels, pouring on top, underground pipes"
+  },
+  {
+   "at": 1180,
+   "title": "Maximum Size of the Mizbeah",
+   "about": "King David, Ezra, Anshei Keneset HaGedolah"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Hidary discusses rules from Masekhet Zebahim about eating sacrificial meat when the Mishkan travels or when the Mizbeah is dismantled. He explains traditions regarding the altars at Shilo, Nob, and Gibon, and how the heavenly fire remained from the time of Moshe until King Shelomo. He also reviews why the builders of the second Bet HaMikdash added four amot to the size of the Mizbeah.",
+ "subjects": [
+  "Eating Kadashim Kalim when the Mizbeah is dismantled",
+  "Traditions of Babel and Eretz Yisrael",
+  "The traveling Mishkan and camps of Zabin and Mesorahim",
+  "Altars of stone at Shilo, Nob, and Gibon",
+  "The heavenly fire from the time of Moshe to King Shelomo",
+  "The copper Mizbeah filled with stones",
+  "Adding four amot to the Mizbeah in the second Bet HaMikdash",
+  "Wine libations and pipes inside the Mizbeah"
+ ],
+ "questions": [
+  "Can Kadashim Kalim be eaten if the Mizbeah is taken down or broken?",
+  "What kind of Mizbeah stood at Shilo according to different Tannaim?",
+  "How did the heavenly fire endure from the days of Moshe until King Shelomo?",
+  "Why was the Mizbeah made larger in the second Bet HaMikdash despite a smaller population?",
+  "How were wine libations poured on the Mizbeah in the first and second Bet HaMikdash?"
+ ],
+ "quality": "good",
+ "terms": "mizbeach fire time hamikdash mishkan place king thats came made bet built didnt eat shilomo put even first kalim mizbech second therefore avanim baraita kodashim david kadashim moshe nechoshet should top walls yet altar baveil different long new pasuk rabbi shiloh stone talking youre amot beit dont ishmael korbanot mizbacha moed move needed ohel people size space stones theres upon altars base big build dismantled fact full good make means outside places rava reason remained shilo smaller still true within yisrael able according added already amad amar another around atan back bar baraytot bin breitah consume doesnt drinking eating erected following givon hashem heaven kod libations meaning meat mikdash mizbach opinion original originally permanent pipe power proper set shalom shel side situations sometimes statement take telling though tunnel various yeshua adding always amount anshei arav baraitos bases ben brings broken called camp cannot channel channels come confines contradiction courtyard cubits daf day destroyed difference dirt disassembled eaten echad entirely eretz everlasting explain filled four hagedolah hamishkan hashim hear hole kedashim knesset kodshim korban kotchei land leave letter leviyim making masechet maximum middle min nachman name need next nishtaleka nov omer otherwise point pour prophecy prove quoted rabbanan rather ravine reconcile show slaughtered solid south stringent structure stuff sufficient sufficiently supposed surely taken taking teach thought three times told totally tradition traveling went width wine words yishchak abayas adama add adonai afar against agreement alav alba aleph allowed although amen amre anamiz answer answers anymore apart apparently applies approach arba arches area aron assuming avihu avina avuna babylonians baruch bavail baveel bdaytot beach beams become beforehand bekol beraita betimikdash betta better bigger bishon bnai bnei breitot bring brought building burn burning burnt camps cant carried case cavities changed chidush cited cloud compare comparing comparison consecrated consecration consider considered constructed continuous continuously copper couldnt curtains damaged dark devarim dialectical died differently dikhti dim disagree discussion dismantle drain dwell ebreita eli enough entire eret eskiz essentially eventually everybodys evil exact exactly exile existed extended ezel ezra figured filling finally fly foolish form forth found front functioning furniture gama gamma gave glory goes ground guest hadaron hagola hakam halachot halul halviyim hamarav hand hanechoshet happy hatam hava haya heavenly heavy help helping holes holiness hollow hosifu house however huda humaleh huna idiv iidi important incinerate indeed information insult interesting interpretation ira israel israelite itself journeys judea kahal kapala kashya kelim kemin ker kera kingdom kingdoms knew known kodshe kohanim lassafak learn learned lebatala left lenient leolam less level levite look love low lower mait mayhis measurement measurements mechonotav memorized memory menashe mentions meshadera mesorah mesorahim methodologies midot midotav mincha minds miracles mishra mistake mizbachot mizbah modomad moving nadav nasa nato ndivim necessary nechosheteach needs nesich never nevertheless northern nullified offerings olamim opinions outsides paamim partition pass pasul pazin periods permitted pisha population portable possible poured powerful preferable prepare present pretty previous priority procedure prohibited putting question quickly quoting rabbis rav ravin ravina reach ready realized rebuild rebuilt reconciliation reconciling recorded refer regard regular relevant rest ribo rules runs sacrifice sacrifices sacrificial samech sand saw sea seem segedulach send sent shalomah shalomo shalosh shani shano shea sheamidu sheh shehigiu shekhet shemot shershilo sheyifarku shibiba shoftim sholomo shouldnt sides sof someone sons source southern sparks speak special split stand stay stopped structures sudden sure tabavel tanyar teaches teichams tenan theyre third together took torah towards transmitted travel travels ttanya tunnels turned twice type ubet uchshalu ulachar underestimate underground underneath understanding understood used using vealba veamen veechad vela vgivon vnasa wanted wasnt west western whats whenever whereas wise without wood word work writing yaakov yain yehuda yirmiya yosef zav zavin zevachim",
+ "words": 3140,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
