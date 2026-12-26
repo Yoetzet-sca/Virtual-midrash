@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3IpyxSIqQfZzTckJE8MNA6",
+ "title": "Rabbi Ike Hanon – Pesahim 39b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Planting Maror Species in an Arugah",
+   "about": "Kelayim, vegetables, seeds, and Rav's statement"
+  },
+  {
+   "at": 210,
+   "title": "Hardening of the Stalk and Cabbage Spacing",
+   "about": "Hazeret, kruv, Bet Rova, and the Hazon Ish"
+  },
+  {
+   "at": 354,
+   "title": "Rab Hisda on Moist and Dry Maror",
+   "about": "Leaves versus the stalk, dry leaves becoming like dirt"
+  },
+  {
+   "at": 445,
+   "title": "Beraita of Rabbi Meir and Hakhamim",
+   "about": "Dry, moist, wilted, pickled, and cooked Maror"
+  },
+  {
+   "at": 653,
+   "title": "Maaser Sheni for Maror",
+   "about": "Rabbi Akiba, Rabbi Yose HaGalili, and Rabba"
+  },
+  {
+   "at": 932,
+   "title": "The Rambam on Maror Species and Stalks",
+   "about": "Rambam, moist leaves, dry stalk, and wilted produce"
+  }
+ ],
+ "unsupported": [
+  "beraitot",
+  "yose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Gemara in Pesahim regarding planting Maror species in a single plant bed and the spacing needed if stalks harden. He discusses whether one fulfills the misva of Maror with dry leaves or stems, looking at the views of Rab Hisda, the Beraitot, and the Rambam. He also explores whether Maaser Sheni may fulfill the obligation of Maror according to Rabbi Akiba and Rabbi Yose HaGalili.",
+ "subjects": [
+  "Masekhet Pesahim 39b",
+  "Species of Maror",
+  "Planting in an Arugah",
+  "Masekhet Kelayim",
+  "Rab Hisda on Dry Stems and Leaves",
+  "Rabbi Meir and Hakhamim on Wilted Maror",
+  "Maaser Sheni in Yerushalayim",
+  "Rabbi Akiba and Rabbi Yose HaGalili",
+  "The Rambam on Maror"
+ ],
+ "questions": [
+  "Can different species of Maror be planted in a single plant bed?",
+  "Does the permission to fulfill Maror with dry produce apply to leaves or to the stem?",
+  "Can a person fulfill the obligation of Maror with Maaser Sheni in Yerushalayim?",
+  "What does the Rambam write regarding wilted or dry Maror?"
+ ],
+ "quality": "good",
+ "terms": "dry thats use plant leaves cant maror doesnt dont theyre space fulfill give species thought mishnah moist obligation seeds taste even matzah saying stem vegetables question bed might rabbi thank whats wilted akiva end hard lettuce redeemed dirt first good lord stalk talking ask ben best cabbage five harden hes line literally mentioned rambam second yerushalayim agree already another becomes beraitah cooked didnt dries every gemara gets hazeret kamush lachin lists look need part preserved problem rav read rebi since stock teach tell theres wanted whether yoseb according allowed amar amot answer anybody anymore area avar back beginning bet bimeir brought chachamim chidush come coming commentary definitely die discussion either endives flavor galili great hagalili haninah happens hasda hashem hidush ill imam instituted interpret kamash kazayi kruv less list long machloket malan man maro mention nafiq next nutrients point produce rabbis reads rebiyosah redeem regarding ribi rova rule separate shani six slow soft sometimes sounds take talk tastes telling tfakhim time top totally treat true trying wet wine word yet yirakot yoseh youre afford agreeing akelach alibad alimperusha allowing amazing amina amru anyway apply asked asks ate attempt available aval baarugahat backing bahen bahin banan bar barugahat based become beth bethany bibii bigger bima bimeirs bios bir birayta birthday bissadok bitter brittle bye called camush cannot chachayim chas chasa chasta chazah chazanish chazeret clear college combined comment commentators concern contributing cooks crunchy cycle daatach day days defines develops dimai dirabhanan ditema divreri done dots droopy eat eating egyptians eir elach eliezer else entertained everybody exactly experts explained explaining fact fadish family fifth firmness flowers following follows food four gaines gmara gmon god grass ground guess gwena hakelayim halacha halakha hamaa hamikdash hane hang hanira hardens hashtag hasta hazanish hear hekdesh hell heres hey hoil hold holds hudila idea implies imply interesting introduce jewish juiced julie kameh kapara karen katani kavush keeps kelach kelaf kelech kemushin kept kevushin khmushin kill kimushin knew known lakshot lava lchin lengthy leniency lenient lesson listing logical looks loses love mador magi mahmur make makes marav marhivin marijuana masech maseh maser matters matures mau may meant meir men mentions mercy method mibaya middle miklal mishum mistabra mitzvah moisture money myself name nobody nothing nutrient often olshin opinion opposite oraitah orajta orayta order paper people permission person phrased pickled place planted planting possibilities raab rabbanah rabbinic reading reason rebbeinah rebim recall redone regular remember research resha responds restricted rubi salka sanctified seems session sessioning shall shape shehukshah shimita shmuel shriveled similar single soaked son sounded source specific specifically spend square statement stays stems stewed stronger style substitute suck sucks suggested super symbol taba takes taking tameh tanakama tanura targumaa tash taught thick though three today tonk torah tsaade tzvikhaleh ulshin using versus vmaror vsofa ways wear whatever whole wilting wise withered without wonder worry yabashin yavesh yevashin yibashin yotin yotzin yvishin zorim בהן כמושין שיוצעים",
+ "words": 2822,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

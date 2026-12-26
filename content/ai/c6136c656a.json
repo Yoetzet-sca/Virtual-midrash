@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3ydalwDswcs5YfNWX9SBBG",
+ "title": "Mr. Sammy Saka – Pirke Abot 2:9 “No Taking Credit”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Yohanan ben Zakkai in Pirke Abot",
+   "about": "Introduction to the Mishna teaching not to take personal credit for learning Torah"
+  },
+  {
+   "at": 140,
+   "title": "Humility Through Learning",
+   "about": "Realizing how vast the Bet Midrash is and how little one knows"
+  },
+  {
+   "at": 234,
+   "title": "The Humility of Hakham Ovadia Yosef",
+   "about": "Hakham Ovadia Yosef teaching masses on Saturday night and never claiming credit"
+  },
+  {
+   "at": 370,
+   "title": "Talmid Hakham and Moshe Rabbenu",
+   "about": "Viewing oneself as a student and understanding why Moshe Rabbenu was uniquely humble"
+  },
+  {
+   "at": 509,
+   "title": "Applying the Lesson to Hesed and Community",
+   "about": "Community events, SBH, and recognizing that helping others is our life's purpose"
+  },
+  {
+   "at": 691,
+   "title": "Sharing Talents and Wealth",
+   "about": "Using personal gifts and resources to help others rather than seeking credit"
+  }
+ ],
+ "unsupported": [
+  "instructs",
+  "illustrates",
+  "true",
+  "leads",
+  "humility",
+  "citing",
+  "prime",
+  "individuals",
+  "recognized",
+  "extends",
+  "principle",
+  "acts",
+  "reminding",
+  "rather",
+  "claim",
+  "glory"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka explores the teaching of Rabbi Yohanan ben Zakkai in Pirke Abot, which instructs that one who has learned much Torah should not take credit, because that is what one was created to do. He illustrates how true learning leads to humility, citing Hakham Ovadia Yosef and Moshe Rabbenu as prime examples of individuals who recognized that everything comes from Hashem. He extends this principle to community work and acts of hesed, reminding listeners to share their blessings and talents rather than claim personal glory.",
+ "subjects": [
+  "Pirke Abot 2:9",
+  "Rabbi Yohanan ben Zakkai",
+  "Hakham Ovadia Yosef",
+  "Moshe Rabbenu",
+  "Humility and not taking credit",
+  "Definition of a Talmid Hakham",
+  "Hesed and community service",
+  "SBH (Sephardic Bikur Holim)"
+ ],
+ "questions": [
+  "Why does Rabbi Yohanan ben Zakkai instruct someone who learned much Torah not to take credit?",
+  "Why is a Torah scholar termed a 'Talmid Hakham'?",
+  "Why was Moshe Rabbenu the humblest person on earth?",
+  "How should a person view their accomplishments in community service and hesed?"
+ ],
+ "quality": "good",
+ "terms": "credit torah people hashem take thats created person theres books learn moshe never community learned thank day idea good great night teach yourself class effort give help himself humble rabbi saturday share student thousands amount ben dont face greatest hundreds others put saw saying should students synagogue world zakkai accomplished always anyone born came chacham create earth event hes job knew realized realizes small studied talent theyre used wants yohanan accomplish ashkenaz back beautiful bet blessed book bring call chesed considers end funeral hour humblest important incredible israel kindness learns main matter midrash panim pidek sbh shabbat shammai simple someone statement study successful taking talking time today took tova understand videos weeks work yochanan abi accomplishes accomplishing acquires across adam adama ago ahlan already amazing ambiance another apply appreciate around art asked asmecha avadi backerman believe blessing bzat case chach chamovat chasid check classes close cohen comes completed continue couldnt couple course cross daughters didnt dinner educated elizabeth enough entire ever every everythings example friend front gail gala gave gear generation generations gets giving god goes grains guy habih hacham hadbeh hahamavadya half hallel hard hashems heads heart helping hilel hillel history hours involved jerusalem kanih key khakam kibel kira knowing knowledge knowledgeable knows lachach lamarata lchach learner lesson level library life listen listening long machines madrash man masses matters mccollum meaning men merit mihilel mines minutes mishamai mishnah mizrash mobile motei motsat muz myself nasmaha nice nicole nights noah nobody norma north nosat number organizations ourself pack packed picking place popular possible proud rabbeinu rabbis rabi rav read real realises realize reason remember represent room sanctuary search seat second secret seen sephardic sephardics show singh smaller speeches spread start starts studies studying svh tahazid tahazik talmid talmud tameed tamid tamir tapes tata technology telling ten themselves thinks thou three traits transitioned use useful uses valuable walks watch wealth week went weve whatever wise wish word words wrote yachanan yachlan year yisaf yosef youngest zat zoom",
+ "words": 1699,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

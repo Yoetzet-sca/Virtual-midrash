@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2311338797",
+ "title": "Sheheheyanu on Tefilin?",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Questions About Sheheheyanu on Tefillin",
+   "about": "questions from community members, bar misva, tefillin"
+  },
+  {
+   "at": 51,
+   "title": "Tosefta and the Rambam",
+   "about": "Tosefta, Mishne Torah, Sheheheyanu on sisit and tefillin"
+  },
+  {
+   "at": 165,
+   "title": "Gemara in Menahot and Korban Minha",
+   "about": "Korban Minha, Rashi, Tosafot"
+  },
+  {
+   "at": 288,
+   "title": "The Tur and Sisit as Clothing",
+   "about": "Tur, Beit Yosef, clothing vs tefillin"
+  },
+  {
+   "at": 456,
+   "title": "Disagreements Among Poskim and the Hafetz Hayim",
+   "about": "Beur Halakha, Rama, kisui hadam"
+  },
+  {
+   "at": 562,
+   "title": "Hakham Ovadia Yosef and Community Minhag",
+   "about": "Hakham Ovadia Yosef, wedding talit, minhag"
+  }
+ ],
+ "unsupported": [
+  "blessings",
+  "rulings",
+  "community"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether one says the berakha of Sheheheyanu when putting on tefillin for the first time or purchasing a new pair. He reviews sources from the Tosefta, the Rambam, the Gemara in Menahot, the Tur, and the Shulhan Arukh regarding blessings over mitzvot and new acquisitions. He also explains the difference between a talit and tefillin, as well as rulings of Hakham Ovadia Yosef and other poskim.",
+ "subjects": [
+  "Sheheheyanu on tefillin",
+  "Tosefta on sisit and tefillin",
+  "the Rambam in Mishne Torah",
+  "Masekhet Menahot and Rashi",
+  "Tur and Shulhan Arukh",
+  "the Hafetz Hayim in Beur Halakha",
+  "Rama on kisui hadam",
+  "Hakham Ovadia Yosef",
+  "Sheheheyanu on a new talit"
+ ],
+ "questions": [
+  "Does someone say Sheheheyanu when wearing tefillin for the first time?",
+  "Why do people say Sheheheyanu over a new talit but not over tefillin?",
+  "What does the Rambam write regarding Sheheheyanu on purchased mitzvot?",
+  "What advice did the Hafetz Hayim offer for putting on tefillin for the first time?",
+  "Does a bar misva boy say Sheheheyanu when putting on tefillin?"
+ ],
+ "quality": "good",
+ "terms": "new mitzvah tefillin time first make writes gemara sissit thats dont clothing shechiano siman asked disagrees point rabbi shechiyanu talet theres wearing absolutely aruch bar harambam hilchot putting reason saying sheh shehiyanu talit tur yano yosef beracha bet doesnt even following hab happens initial korban mincha performance person ramah shechianu shulchan sourcing tifilin told tosef year youll youre already berachav brings chaim find great hakabu hes himself however jack kafhet likewise line maseich means menachot mezuzah others purchase question rabitz rashi referring regards shechayanu shofar similar sons statement tefilin telling tosefta wear words abraham accepted ago agrees although always amazing anah another anyone authoritative aval ayin berakhah berakhav boy bringing brought case chadasha clear comes continues course daf day different emanu ever everybody explain explicitly foremost good halacha helik household important kaf kegon kohen kol kshu laatzmo lezeman listen lulav made maintain maran mention mentioned mevarech mind minhag mitzvot neither olat omer otherwise paam paschut people per performing points respect sacrifice seseed shehim son story suit talking tells teshubot theyre though today torah vchen week whos wore worse write yoreda yoredea youve zeman 15th aakov absolute abu accepts according acquired acquisition acronym adduce afterwards agree ain akin albert alea aleph aligning allegedly alpha amen among amud andaf anyones anywhere approach aramaic ashkenazim asiyah azar back baradim baruch basis beit ben berach berachot beraitah berkat beseseed best beul beur bijou bishat bishu blood book bottom bought breakfast bride buying byitzhak called camp carefully century certainly chopah class codifier commentator commit concept conclude connected considered context conversation covered dalet days dedicated deduction describe details detaniyad difference difficult directed directly disagree discuss dispute distinction distinguish done drawing ela elsewhere enah entirely eskaf every excuse explains fact familiar fashion feeling filchot follow follows forth found fresh germaiza german gimal give goes groups habdachat hachayim hachida hadam hadash hadashim hador haim hakham hakisui halakha halevi hands hang hanukkah haose haoseh harimot harishon harishona havetz haya haze heamudbet heard hitzuka holding home hope ill imagine immediately indeed individual instructed interpret interpretation interpreting introduction irrespective isnt issue jacks jesses karo katanhe keli kenyan kisui knis knowledge kofmem kohanim laalacha lad lahalacha lamedalep lamid last law laze lead learn learned leaves left lehitaatef leinu lenient lima lishonim machazik machloket magin majority makes mala malas malvush man manichan maram margie masech matter mehanikim memory memtet mentions mesuia mevarecha mevarek mezeman might mikdash miraculous mishishoshet mishmar mishmarot mishnah mishneh mislead mitatef mizeman mkramigila moment month morning mornings mothers necessarily need needs neirot never nice nobody notion often omed open opposed opposite ora otchet otu ourselves page pair pairs palachi parashat parents peer perek peri periodical posek poskim poskin poskine possek practice presence present prevalent principle production proof purchased purposefully put puts quoted quotes rabbis rama rather read reading realize realized recitation reference reikala relevant result return rightfully rokeach rokeh rosh sabal sacrificing saif salem seem seen sefahrim sefer set several sfat shabbat shailot sheach sheachiyanu sheahayanu shech shecheyano sheein sheelotu shehianu shehina shehiyano shifts shirt shohan shouldnt side simanshina simple situation slaughter slaughtering source spanish special standing stanley statements states stevie strong suggestion suggests summarize support supporting supports sure sutton svot tabayit talmud tamid taz tedira tell tephilin tet therefore throughout throw tight together tohosefta tosfot tradition umakriv umezuza ummaake uncertain understand understood use used utensils utfilin vadya vav vayomer vcholeet vehigiyanu veki velula vena vesuka view virushalayim vnerchanuka walid wanted weeks whereas whether whole widespread wouldnt wrote yahavedat yanu yearly yedid yitzhak yod yonu young zichol zimanyod",
+ "words": 2342,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

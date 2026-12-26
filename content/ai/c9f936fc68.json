@@ -1,0 +1,88 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:djk98wqhp",
+ "title": "Tefillah: Hashem as Our Personal Doctor",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Two Approaches to Prayer",
+   "about": "Tefillah as approaching the King versus Tefillah as Hishtadlut"
+  },
+  {
+   "at": 47,
+   "title": "Hashem as the Personal Doctor",
+   "about": "Praying without complex calculations like going to a doctor"
+  },
+  {
+   "at": 101,
+   "title": "The Availability of the Ultimate Specialist",
+   "about": "Hashem is immediately accessible unlike top human doctors"
+  },
+  {
+   "at": 174,
+   "title": "Healing for Free (Rofe Hinam)",
+   "about": "Why the Gemara specifies that Hashem provides healing without cost"
+  },
+  {
+   "at": 273,
+   "title": "Pausing Torah Study for Tehillim",
+   "about": "Treating prayer like an essential emergency call"
+  },
+  {
+   "at": 321,
+   "title": "Tefillah as Natural Human Effort",
+   "about": "Why receiving what one prays for is considered natural, not a miracle"
+  }
+ ],
+ "unsupported": [
+  "functions",
+  "form",
+  "accessible",
+  "provides",
+  "care",
+  "complex",
+  "described",
+  "treated",
+  "endeavor",
+  "rather",
+  "interrupt",
+  "study",
+  "recite",
+  "tehillim",
+  "approaches",
+  "ultimate",
+  "rofe",
+  "pausing",
+  "human",
+  "effort"
+ ],
+ "claims": [
+  "Rabbi Mizrachi explains how Tefillah functions as a form of Hishtadlut, comparing Hashem to an accessible personal doctor who provides care without complex calculations. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi explains how Tefillah functions as a form of Hishtadlut, comparing Hashem to an accessible personal doctor who provides care without complex calculations. He explores why Hashem is described as healing for free and why prayer is treated as a natural endeavor rather than a miracle. He also examines why people interrupt Torah study to pray and recite Tehillim for the sick.",
+ "subjects": [
+  "Tefillah",
+  "Hishtadlut",
+  "Hashem as a doctor",
+  "Rofe Hinam",
+  "Ani Hashem Rofe'ekha",
+  "Talmud Torah and Tehillim",
+  "Prayer as Teba",
+  "Rav Shimshon Pincus"
+ ],
+ "questions": [
+  "How does praying to Hashem resemble visiting a personal doctor?",
+  "Why does the Gemara specifically emphasize that Hashem heals for free?",
+  "Why is Torah study set aside to recite Tehillim for an ill person?",
+  "Why is an answered prayer considered natural rather than a miracle?"
+ ],
+ "quality": "poor",
+ "terms": "hashem tefillah doctor person simple considered gives pray praying type whats bechinam calculations concept speak big elohim god great heals hes hishadlut however item learning miracle need personal prayer tell theres torah ways work able ambulance answers ask asks call chashbonot class come comes day deep doctors doesnt done dont free future gemara give hell help inyan learn medicine obviously past rabbis receive received receives refuah regular rofekhinam someone talmud tefilah tells thats therefore theyre time types universe usually world wrong youve ability act always amo ani answer appointment areas aside asking aspect available bchol bechinots bensalma besides better bigger booked boss bring busy calling charge chayim check chesed children complicated course deepest deserve difference different discussing end entire etc even every excuse explains fields follows friend good hands helim helps hinam hishtadlut hishtadut history immediately involved kenegad khulah king kulam leilu levels lined lives makes master means melech mendoanir mevatel misham mitzvot money morning moshe murderer natural needed needs nest normal order outcome parnasah pass pasuk path pay paying payment people persons phone pick pinkus place plan please power powerful practice prays proper question rabbi rav reach reason refua relate relates relating research rofech rofeecha run seem shadlut shar shearim shemshin sick similar sinful sir sit sitting situation sometimes specialist specialists specific speech starting stop sultanah take tevah thank todays top towards tremendous trending tries turn turns vakam welcome weve wisdom within without wonderful worth yesod yisrael youll youre zero zichuyot zifar",
+ "words": 1147,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

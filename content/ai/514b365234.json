@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:jr9mbdfms",
+ "title": "Shaarim b'Tefillah: The Meaning of Refuah Cholei Amo Yisrael",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Tefillah as Avodah",
+   "about": "serving Hashem standing before Him concentration"
+  },
+  {
+   "at": 95,
+   "title": "Tefillah as Hishtadlut",
+   "about": "putting in effort asking Hashem for needs outcome"
+  },
+  {
+   "at": 200,
+   "title": "Approaching Hashem as King and Father",
+   "about": "rules of government prayers answered tefillah"
+  },
+  {
+   "at": 247,
+   "title": "Refuah for Amo Yisrael in the Amida",
+   "about": "Amida pasuk Ki Ani Hashem Rofe'ekha Oter Yisrael Betif'ara"
+  },
+  {
+   "at": 304,
+   "title": "The Exact Text of the Sidur",
+   "about": "Anshe Keneset HaGedola Bet HaMikdash precise wording of tefillot"
+  },
+  {
+   "at": 355,
+   "title": "Two Aspects of Refuah",
+   "about": "miraculous healing personal doctor specialist"
+  }
+ ],
+ "unsupported": [
+  "specifies",
+  "power",
+  "acting",
+  "approaching"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the concept of tefillah as avodah and hishtadlut, describing how a person prays to Hashem as King and as Father. He examines the text of the Amida, asking why the berakha specifies healing for Amo Yisrael when all people need refuah. He discusses two aspects of healing, including Hashem placing the power to heal within a person and Hashem acting as our personal doctor.",
+ "subjects": [
+  "Tefillah as avodah",
+  "Tefillah as hishtadlut",
+  "Hashem as King and Father",
+  "Ki Ani Hashem Rofe'ekha",
+  "Birkhot HaShahar",
+  "Oter Yisrael Betif'ara",
+  "Anshe Keneset HaGedola",
+  "The text of the Sidur",
+  "Refuah for Amo Yisrael"
+ ],
+ "questions": [
+  "How is tefillah considered both avodah and hishtadlut?",
+  "What is the difference between approaching Hashem as King and approaching Him as Father?",
+  "Why does the Amida specify Amo Yisrael in the prayer for refuah?",
+  "What does the pasuk Ki Ani Hashem Rofe'ekha teach about Hashem?"
+ ],
+ "quality": "good",
+ "terms": "hashem theres doctor hes speak concept yisrael give person thats therefore heal number tefillah able king pray work world natural obviously whether word answer ask besides best body cant different every fact father front heals help however itself order personal praying should simple standing torah understand amo another call called certain change class cold concepts day deeper else example goes good healer hell hishtadlut meaning miracle miraculous needs put question rabbi rabbis refua rofei saying second serving sidur similar single sometimes text use whatever whole ability amida amoy ani ara asking aspect avoda avodah basar based bayit bchol beauty beings beit ben beracha betif bible boss brikot cardiologist children chole choleh cholei cholim cholin come comes concentration considered continues crowns deep details difference directly disease donated dont elim esoteric even exact exactly explaining explains explanation fields fix following gedola glory god government guys hamikdash hamo happiness har hashachar healed healing health heart hefilah hmm holim home hurting inyan irofeh jews kabbalistic large larger lebamchem lepne letter lived longer lut make master means medicine mehalech mention merofeecha miseralfi mitzad money morning moshe nasa need never olea oter ourselves outcome oved parts pasuk people perfect persons physical pinker places prayer precision president procedure product professional pshim puts reasons recognize refers refuah refuge response responses rests rifuah rofechol rofecholim rofek rofi ropech rules salma seen separate service shalim shalom shekenes shem shemat simply sorry specialist specific specifically spectrum starting stays take takes talking task teach tefiwa tell thank themselves though throne time todays tremendous tricky truly try trying type types tzivi ulobdoo unique universe vivian wealthy welcome weve whats willing within wonderful wont written wrote yan year yin yishtad yofiqoleamo youre zut אני השם רופאיך",
+ "words": 1268,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
