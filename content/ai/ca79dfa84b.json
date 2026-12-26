@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2303640146",
+ "title": "Bar Misvah & Counting the Omer",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bar Misva During the Omer",
+   "about": "hinukh and counting before turning thirteen"
+  },
+  {
+   "at": 61,
+   "title": "Bahag and Tosfot on Missing a Day",
+   "about": "Shulhan Arukh and whether counting is one misva"
+  },
+  {
+   "at": 169,
+   "title": "Minhat Hinukh on the Debate",
+   "about": "independent misva versus one package"
+  },
+  {
+   "at": 265,
+   "title": "Parallels from the Gemara",
+   "about": "Rosh Hashana Yebamot and Berakhot"
+  },
+  {
+   "at": 388,
+   "title": "Hakham Ovadia Yosef and Birke Yosef",
+   "about": "Peri HaAres and safek berakhot lehakel"
+  },
+  {
+   "at": 503,
+   "title": "Counting as Successive Misvot",
+   "about": "explaining Bahag through successive days"
+  },
+  {
+   "at": 622,
+   "title": "Rabbi Eliashiv and Differing Opinions",
+   "about": "counting going forward and uncertainty"
+  }
+ ],
+ "unsupported": [
+  "thirteen",
+  "done",
+  "connects",
+  "parallels",
+  "differing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether a boy who turns thirteen during the Omer may count each subsequent day with a Berakha. He compares the approaches of Bahag and Tosfot regarding whether the Omer is one single Misva or separate misvot. The discussion reviews various sources, including Hakham Ovadia Yosef and Rabbi Yosef Shalom Eliashiv, on whether counting done as a child connects to counting as an adult.",
+ "subjects": [
+  "Bar Misva during the Omer",
+  "Sefirat HaOmer",
+  "Bahag and Tosfot on missing a count",
+  "Shulhan Arukh on counting with a Berakha",
+  "Minhat Hinukh on independent misvot",
+  "Gemara Rosh Hashana and eating masa",
+  "Gemara Yebamot on peru urbu",
+  "Hakham Ovadia Yosef",
+  "Birke Yosef and Peri HaAres",
+  "Rabbi Yosef Shalom Eliashiv"
+ ],
+ "questions": [
+  "Can a boy who becomes Bar Misva during the Omer continue counting with a Berakha?",
+  "Why does Bahag maintain that a person who misses a day cannot continue counting with a Berakha?",
+  "How does the dispute between Bahag and Tosfot affect a child who reaches adulthood during the Omer?",
+  "What comparisons does the Gemara offer regarding misvot performed before reaching complete obligation?",
+  "What view did Hakham Ovadia Yosef express about a newly Bar Misva boy making a Berakha on the Omer?"
+ ],
+ "quality": "good",
+ "terms": "mitzvah count counting bahag day omer child question thats beracha children according bar cant continue days yosef hes rabbi regards situation chacham following gemara independent matter mitzvot night should youre approach berakhah halacha maintains make siman still theres tosvot berachah berakha book certain chinuch counted different every last longer making need obligation separate single adult asked baruch berachot chambensyon contemporary countings didnt dispute first forgot forward fulfill goes initial irony likewise matzah may men mentioned non page perform point poskim rosh segments state suggests uncertain whats account accounted aleph answer armor aruch assuming becomes ben berachon boys called comes concept contrast conversation course dependent determine difficulty disagrees dont either end entirely eshoteh everybody explain friend gadol give hand haomed head instruction isnt issue jewish kafchet katmazon machlok maintain minchat miss missed missing morning needs old others parents performance peri pesach posek quotes rabbinic rabbinically reason reasons safik second sense simple subsequent successive sure take talking throughout together tosfot tremendous understanding vadya wait whether words years yochanan yon ziona abashaul able absolutely accept accounting addition addressing adonai adulthood adults advance advances advancing adyai afkaf air almer alternatively amen amudbet andach another answers approaches appropriate appropriately arises ashkenazic aspect assumes ate avadya back backward barakha baruchah bashau bashaul bearing became become beforehand begin begins believes berke bet better biblically birpe birthday bisrael boy briefly bringing cannot careful cares case chachamim chambens chavuta chet circumstance classes cleared clearly cognitively coincidence colleague coming commentary compartments confused confusion continuing convert counter cured date deolam details difference direction disconnected doesnt doubt earlier eating eli eliashiv eliyahu else embrace encouraged encouraging even everyone extent fact father fault fights finkels fits follows fulfillment fullest fundamental gimal gimara gimarat giving gladdened good grant great ground grows haaret haaretz hachida hachinuch hahalacha halakhot hard hate havent haylek hazon hebrew helek helik help hilchot holes iceberg idea ill imal impact impaired implies influences initially instead interesting ive jew katan laakel lahalaka lahalakha lamedvav large lead left lehumra lehumrah lenient lhakil life link literally litsion logic long look ludicrous machloka mahloket mahluket makes makeup man maran masech masechet masechid masichet matters means meant medicine meir mid min mind minhat mishulchano misunderstood misvad mitzah mizrahi moadim namidav neighbor next nights nitrapah nobody noteworthy obligated often omechel opinion orachayim order orlitz package parts patum performed performing person peru pesachim petet plenty plus poke porat poseh previous previously probably procreating purposes push questions quote quoted rabbanan rabbis ramification realities realize records remember repeat repeated research reshrakish respect rishonim roshanan saddened safeq saif samech satisfy saw saying seems sefer sefirat segment sevarah shalom shel shin shinvav shohan short shoteh shove shulchan significant similar someone someones speak stance standing stands step stringent style success suggest tachpetet taken taking talk talked tapping tav teaching terrible theyre thinking three time times tip tob today tonight took top torah tos total touch traditional treat truth turn turns umar unfortunately unique unless unquote upon vacuum vadiyah vav veamen wasnt ways weigh weighs weve whatever whole whos without womens wont world worthwhile written wrote yabi yabiyah year yeshiva yeshivat yeshivot yichrono yivamot yod yohanan yom young zeman",
+ "words": 2306,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

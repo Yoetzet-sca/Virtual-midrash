@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:fda5e3ed-eb80-410d-87bb-58c5b3b3ca37",
+ "title": "Zevaḥim 97 - A Matter of Taste",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Merika and Shetifa on Holidays",
+   "about": "Rabbi Tarfon and scouring pots on a festival"
+  },
+  {
+   "at": 120,
+   "title": "Defining Merika and Shetifa",
+   "about": "Scouring inside and rinsing outside with cold water"
+  },
+  {
+   "at": 456,
+   "title": "Purging Pots with Other Offerings",
+   "about": "Removing taste using a shelamim offering"
+  },
+  {
+   "at": 631,
+   "title": "Hot Water, Cold Water, and Hag'ala",
+   "about": "Views of Rabbi Yehuda HaNasi and the Hakhamim"
+  },
+  {
+   "at": 878,
+   "title": "The Rambam on Koshering Pots",
+   "about": "Using boiling water followed by cold water"
+  },
+  {
+   "at": 941,
+   "title": "Mixtures of Kodashim and Hulin",
+   "about": "Taste and stringencies in pot mixtures"
+  },
+  {
+   "at": 1607,
+   "title": "Invalid Meat Touching Valid Meat",
+   "about": "Absorption through touch and cutting off the contact area"
+  },
+  {
+   "at": 1737,
+   "title": "Positive and Negative Commandments",
+   "about": "Aseh doche lo ta'aseh and sacrificial meat"
+  }
+ ],
+ "unsupported": [
+  "gemara",
+  "ones"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the Gemara on Masekhet Zebahim daf 97, focusing on merika and shetifa for pots used to cook sacrifices. He discusses the views of Rabbi Tarfon and the Hakhamim, as well as whether these actions require hot or cold water and how the Rambam explains koshering pots. He also examines cases where holy food mixes with hulin or where invalid offerings touch valid ones.",
+ "subjects": [
+  "Masekhet Zebahim daf 97",
+  "Merika and shetifa",
+  "Rabbi Tarfon and the Hakhamim",
+  "Hag'ala in hot water",
+  "The Rambam on koshering pots",
+  "Mixtures of Kodashim and Hulin",
+  "Noten ta'am in sacrificial meat",
+  "Contact between valid and invalid offerings",
+  "Aseh doche lo ta'aseh in the Mikdash"
+ ],
+ "questions": [
+  "When must a person perform merika and shetifa on a pot used for sacrifices during a festival?",
+  "What is the difference between merika, shetifa, and hag'ala?",
+  "How does the Rambam apply the procedure of sacrificial vessels to koshering pots today?",
+  "What happens when holy food is cooked together with hulin in a pot?",
+  "How much of a valid sacrifice becomes unfit if an invalid piece touches it?"
+ ],
+ "quality": "good",
+ "terms": "day shetifa kodashim korban eat theres taste thats dont next youre invalid kosher pot ase holiday even kalim touches days case cold law meat kodesh notar according cholin different kodeshim means medika medikah need pesach sacrificial still use cook morning part rabbi valid water eating food hot laws should time whole becomes entire nullify pasuk seven therefore words another chatat cooked first korbanot merika midika mixture scour stringent ushtifa cup else end enough follow give learn make mishnah night non rather rinsing rule scouring second shalamim together apply cases doesnt flesh hagalah home however item kodshim koshering medikan might piece pigul prohibition put shutaf status taase theyre thought touched understand answer bone cant cut every explain holy indeed mind misvat mixed outside prohibited rest rinse shall special talking tarfon teach type wafer word actions altogether ask baboker back banan beginning bones chamim chulin combine exactly general hagala halacha inside kodshe last later leave lenient less lotaaseh makes marrow mikdash morak override overrides place point pots previous rabbanan rebi regular sacrifice saying shimon shouldnt sliver stay stringencies talfon teaches three transfer true used using whatever absorb absorbed absorbs achdeboi add afilu amen amount barameh baregel basic bchamin become benotentam besheno bhen bipsara bmagah boil boker break breaking bsonen combination comes commandment cooking derivation doche echelin edible een fact figure fine fit flavor furthermore gaala gets hatat immediately kachamorin kalin kohanim kol kolban kolbanot learned long machloket majority matter melika midikan mino mitzvah must never offering poslin powerful process purging rambam rebbe remains require rub sense shiriga shittifa since source sponge stringency take takos tell telling tenor teonin times today told touching unfit uvanita ven verbs wait whats wouldnt yachol yerushalayim yikdash 15th abayin absorption achilah addition afternoon against agree allowed alright although amarla amina among anasi anymore applies area around asau aseh author aval avu baita bar basukah becoming beforehand berakik better bihudanasi bishelobala bishop bitar biyuda bmino bnaseah boiling certainly chachamim challenged challenges change chathat chidush chol cholim choose combo comparing complete considered consume contact contagious continue course courtyard daalimei daf damar debatal defined deh depends devarim difference difficult dirt disagree disagrees dividele done dynasty easier eaten echad either emala ena enant equating explained explanation explicitly fachamim festival fundamentally fung gamada gavarav gemadot getting gidim gives good halfon hashea hashem hava holin holiness homin hooves horns hulin huu implied imply including independent independently insert iqras itself jerusalem jew juices juxtaposed kaddashim kalacha kamina katub kera kodche kodeshe kodosh kohen koin laarav lakamina lechulan length levatu level limrika line literally liver longer lotase made magilan maikama main male masachet matkif matters meaning medicancy mentioned mentions merikah midrash milk min mincha mirika missing mizfat nachman name natan negative neither nin nisan notat noten nullified numi ohalecha omrim ones opinion order original overlap overlapping overnight pans parts pass pasukah pasul pick pieces pigol positive presumably problem psa rabbis rakik rav rava ravad reaches read reason reasoning rebis reeribi reference remain remove required resha residue restrictions rid roast rubbing sacrifices sadi saw sedicha sefer separate seriously set seventh shapud shechita shehya shelobala shetifah shilamim shna sin sinews skala skinny slice small someone sonen sounded sources spot staff standards start step steps sticky strict strong subcategories sukkot sure surprising taam taamad taaseh tahara talfons tamodomal tells temple tents though till tiniest tov travel treated treating treats tunin turn twice types udana ufanita understands ushtifat usually utu vchi vechuleh vedayta veen veeribi verb versus vha vhalachtal vyitana wanted went weve whereas wherever wine within wonder wont work yikadash yom youve zayin zeman zevachim",
+ "words": 4784,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

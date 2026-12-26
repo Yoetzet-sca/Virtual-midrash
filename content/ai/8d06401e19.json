@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:25244b99-f26c-4b56-b13c-08f8c64cdf74",
+ "title": "Zevaḥim 95 - Seven Detergents",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Laundering Garments Outside the Courtyard",
+   "about": "garment hatat blood tumah"
+  },
+  {
+   "at": 120,
+   "title": "Earthenware and Metal Vessels",
+   "about": "breaking keli cheresh scouring metal"
+  },
+  {
+   "at": 525,
+   "title": "The Robe of the Kohen Gadol",
+   "about": "me'il law against tearing three fingerbreadths"
+  },
+  {
+   "at": 762,
+   "title": "The Seven Cleansing Agents",
+   "about": "sammanim meraglayim saliva mikdash"
+  },
+  {
+   "at": 1002,
+   "title": "Scouring and Rinsing for Sacrificial Cooking",
+   "about": "merika ushetifa kodashim kalim"
+  },
+  {
+   "at": 1168,
+   "title": "Cooking in Airspace Without Absorption",
+   "about": "bishul belo belia metal oven"
+  }
+ ],
+ "unsupported": [
+  "procedures",
+  "taken",
+  "method",
+  "sacrificial"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the procedures in Masekhet Zebahim for laundering garments and cleansing vessels that received blood from a korban hatat if they were taken outside the Bet HaMikdash courtyard and became tame. He discusses the requirement to use seven cleansing agents, including the method used to permit bringing urine into the Mikdash courtyard by mixing it with saliva. He also examines whether scouring and rinsing are required when a korban is cooked in the airspace of an oven without direct absorption into its walls.",
+ "subjects": [
+  "Korban hatat blood on garments",
+  "Bringing tame items into the Bet HaMikdash courtyard",
+  "Earthenware and metal vessels",
+  "The robe of the Kohen Gadol",
+  "Seven substances for laundering",
+  "Bringing meraglayim into the Mikdash",
+  "Tasteless saliva",
+  "Scouring and rinsing",
+  "Cooking without absorption",
+  "Metal oven in the Bet HaMikdash"
+ ],
+ "questions": [
+  "How can a tame garment with blood of a korban hatat be brought back into the courtyard to be laundered?",
+  "Why can the robe of the Kohen Gadol not be torn to remove its tumah?",
+  "How did they bring all seven laundering substances into the Mikdash when urine is normally excluded?",
+  "Does cooking a korban in an oven require scouring and rinsing if the meat never touches the walls?"
+ ],
+ "quality": "good",
+ "terms": "courtyard bring vessel garment temple thats even tameh cooked launder make use youre law pot still cant oven answer break kosher metal mix problem tear outside tumah anymore blood hole since therefore usable back case cook dont inside longer small take three absorbed cleanse kohen korban seven taste time together 3x3 item laundering leave meat order put question thick torah urine wont chatat doesnt however ill kodashim mishnah next onto scour talking times water allowed avu bar became become bigger breaking bringing called clay cleansed cooking dam days detergent earthenware else enough gadol goes hatat heres hot itself kalim keli mikdash mitzvah require rinse robe saliva separately significant teaches touching walls absorbing already apply beged bilo bilua broken cloth considered detergents didnt different gets important instead koshering laundered learned leaves made matter means middle mikveh mincha must nachman need notar pasuk patch poured rav regarding rub soft solution strips tahod tearing theres touch used wash whatever absorb absorbs agents airspace alone amad asks becomes big bigdeh bishul brought clean dangle dangling deh discuss ela entire every first fulfill fulfilling garments good half hammer handkerchief hold kadosh kedeh kili koshered laim language leak learn liquids long maaporet making medag medaglaim meraglaim mixed offering olives overarching part piece pieces pure purpose rabah rags rami ravina ravuna regular rip shel shimon shiyer slowly someone source sufficient tahor tamay tame tamer tanakh triggers using wears went whether whole words wouldnt yet aba absorption according addition adonai agav agree air although always ama amar amen amikdash another arshelosh ask asking avar avihin ayiruy barchama baruch bchol benayta bepachot bet bika bishelosh bishu bmakom boil boiling bother bottle bread breaths brings cannot challenge chaskis cheresh chibur chusla cleansing coals come completely complicated compromise copper corner cut damar deals deolam deoraitah derive designated destroying dip dipping dirabhanan directly dirt done double dough drips earth easily eaten echad effective either eshtakish essential exactly example expand fact fall falls far father fine finger floor form gaim gemadal getting haach hachamana haeres happens hashiveh havent hebiran hes holding holy hunah ideally impure impurity indeed independently iniv intact items joint kalaayim kama kamar kamibayalan kamibayelan kapid keahad keloom kerim kesidran khus kilis kolbanot korbanot koro lakilaim leaky leaving left leprous less level lishon loasa loses mai makes makhnisin mark maseche masechet matechet matkifla meal meaning medaglayim meil mekhniso mend mentioned metaglym midirabhanahu might mikili mirika mishum mixture naabid name necessarily new nida niknas nimav nitmaa non normally notad nothing nukaboh number offer offerings olden omer override overrides paamim particularly parts perhaps permitted pesukim plant pohato point pour practical prohibited proper pull purposes questions quite rab rabba rabbi ravhunah reason receive receives remains respectful rest revi ripped root sammanim scoured seem seems separate sew shalosh shanu sheavir sheen sheet shelo shenaymad shenitma shevat shevatan should sides similar simple sirichin size solve somehow space specific spit sprinkled statement stick stop strong stuck substances supposed sure susceptible suspended taashema tamah tanusha tasteless technical tenan teonin teya thai third though throw tiny took torahs torn true turn types umarot umechabeso undo ushtifa valchama various veamen vechad velav velo vetanya vhatanan vishobro vizrakadatach vmakom vniknas vshabro wall washed washing wasnt weve without woke work yasa yikareya",
+ "words": 3785,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

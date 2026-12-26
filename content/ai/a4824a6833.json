@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:guvkm2mp3",
+ "title": "Se'arim baTefillah: Why We Praise Hashem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why Praise Hashem",
+   "about": "Rav Pinkus and the hiyyub to praise Hashem"
+  },
+  {
+   "at": 48,
+   "title": "Reward in Olam Hazeh and Olam Haba",
+   "about": "misvot and receiving reward"
+  },
+  {
+   "at": 94,
+   "title": "Serving Hashem for Emet",
+   "about": "servants and Misrayim"
+  },
+  {
+   "at": 141,
+   "title": "Misvot and Parnasa",
+   "about": "doing what is right because Hashem commanded"
+  },
+  {
+   "at": 191,
+   "title": "Giving Praise and Thanks",
+   "about": "thanking Hashem for everything"
+  },
+  {
+   "at": 236,
+   "title": "Continual Praise as a Requirement",
+   "about": "understanding the ikkar of praising Hashem"
+  }
+ ],
+ "unsupported": [
+  "people",
+  "performed",
+  "incumbent",
+  "parnasa",
+  "giving",
+  "continual"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses Rav Pinkus's question regarding why people are required to sing and praise Hashem. He explains that misvot are not performed for reward in Olam Hazeh or Olam Haba, but because doing what is emet is what Hashem commanded. He teaches that praising Hashem and thanking Him is a fundamental hiyyub incumbent upon a person because Hashem created us and freed us from Misrayim.",
+ "subjects": [
+  "Root of the hiyyub to praise Hashem",
+  "Rav Pinkus",
+  "Serving Hashem not to receive reward",
+  "Olam Hazeh and Olam Haba",
+  "Doing what is emet",
+  "Hashem creating mankind",
+  "Leaving Misrayim",
+  "Parnasa benefits of misvot",
+  "Giving thanks to Hashem"
+ ],
+ "questions": [
+  "Why are people required to sing and praise Hashem?",
+  "Why should a person do misvot if not for reward in Olam Hazeh or Olam Haba?",
+  "How does Hashem creating us and freeing us from Misrayim create a hiyyub to praise Him?",
+  "What are the reasons a person might refrain from praising Hashem?"
+ ],
+ "quality": "good",
+ "terms": "hashem praise mitzvot thats benefit person whats mitzvah receive dont serve torah chiyuv created doesnt emet even praising reason requirement speak thank understand able area based course grow hazai however keep mentioning olam rather sigulah sing someone therefore ulam abadim avot baa benefits berachah bestowing bore bring calls certain chayyav chiyub chiyuf come comes commanded continuously day egyptians either emits enough entire every exactly explains find freed fringe full fundamental gayab good goodness haba hazer hear ikar job learning levels look may millions misham mishnah mitzrayim morning mouths ocean options ourselves outlook owe owns patnasah per persons pinkus pirkei ponder pranking pray proper rabh realize refrains required reward rewards root servants shim shouldnt sir somethings sometimes thanking thousands tihukah time times train tremendous true truly ulama upon wants weve whether whole wonderful wouldnt youre",
+ "words": 725,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

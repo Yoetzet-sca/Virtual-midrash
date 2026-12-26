@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:xmmjcjkhn",
+ "title": "Tefillah: Praising Hashem as the Ultimate Form of Prayer",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Gemara of Rabbi Hiyya and Rain",
+   "about": "Gemara drought Amidah praise"
+  },
+  {
+   "at": 92,
+   "title": "Hashem as a Shadow in Nefesh HaHayim",
+   "about": "Hashem Tzilcha shadow closeness"
+  },
+  {
+   "at": 184,
+   "title": "The Vilna Gaon on Hasot and Bitahon",
+   "about": "Vilna Gaon tree shade trust"
+  },
+  {
+   "at": 291,
+   "title": "Praising Hashem as Prayer",
+   "about": "praise Tefillah chesed ve'emet"
+  },
+  {
+   "at": 352,
+   "title": "Connecting to Hashem for Refua",
+   "about": "Morid HaGeshem Rofe Holim healing"
+  }
+ ],
+ "unsupported": [
+  "recited",
+  "shares",
+  "grants"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains a Gemara where rain began after a Hazan recited praises in the Amidah without asking for rain. He shares teachings from the Nefesh HaHayim and the Vilna Gaon on how standing in Hashem's shade automatically grants berakhot such as refua and parnasa. He discusses why praising Hashem and recognizing His greatness serves as a powerful prayer in times of need.",
+ "subjects": [
+  "Shearim BeTefilla",
+  "Praising Hashem in Tefillah",
+  "Rabbi Hiyya praying for rain",
+  "Hashem Tzilcha Al Yad Yeminecha",
+  "Nefesh HaHayim",
+  "The Vilna Gaon on bitahon and hasot",
+  "Standing in the shade of Hashem",
+  "Morid HaGeshem in the Amidah",
+  "Rofe Holim"
+ ],
+ "questions": [
+  "Why was rain answered when the Hazan was only praising Hashem rather than making a request?",
+  "How does the Midrash in the Nefesh HaHayim explain the pasuk comparing Hashem to a shadow?",
+  "What distinction does the Vilna Gaon make between bitahon and hasot?",
+  "How does standing in the shade of Hashem result in refua and parnasa?",
+  "Why is praising Hashem considered a form of prayer?"
+ ],
+ "quality": "good",
+ "terms": "hashem person praising thats automatically close shade shadow comes concept prayer trust sometimes hashems hes promise rabbi tefillah tree words ask come didnt gemara gives lachasot need put thank therefore tov ability able asking bashem become began ben better bitachon blow brings chesed cholim example explanation give goes good hageshem himself inyan man morid move moves praise praised praises pray promises question rain recognize rofei sad seem smile someone speak stands stepping thanking time vilna wasnt whats wind adam amidah amo answered area asks avrina back bam bat becoming believe berachot berakhot betuch bithachon blessed bvillner bzal call certain chaai chiyah chodim chole choseh class classes closeness closer connected connects counted day deep difference distance distances drought emet emit essence etzem explain explained explains expressions facial feeling find first following form gaon goodness great greatest hachaim haim hand happiness hasot hazan healed healing heals health help interesting itself jose karov kaviachol lachsot learn learning left looking looks mabshim machine makes mentions metziut mibetoch midrash mirror mishmat mlyaf mlyam morning moshe movie nagaon near nefesh nice organized ourselves parnasah passage pasuk penkis people persons pesekim powerful prayers prays rabbis rebbe recognition recognizing refua refuaah request requesting ring rofi saying secret seemingly sefer serves shalama shape shear shearim shem shin sick similar simple sings situation soon speaks standing started starting supposed talks teaches tefilah tefillot tehilim telling tells three times today todays trees tremendous truth tsalm tzilcha veemet virtues vivian welcome without wonder wonderful world yad yeminecha yet yisrael yourself",
+ "words": 1063,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

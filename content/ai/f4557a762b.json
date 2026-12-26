@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2305350443",
+ "title": "Kedoshim: Growth Through Community",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Command of Kedoshim Tehiyu",
+   "about": "Perashat Kedoshim, whole assembly, Rashi, Goufei Torah"
+  },
+  {
+   "at": 112,
+   "title": "Sefat Emet on Achieving Kedusha",
+   "about": "Sefat Emet, growing together with others, kol adat"
+  },
+  {
+   "at": 183,
+   "title": "The Hasidic Tale of Ten Men",
+   "about": "Hasidic tale, ten men, Minha, Arbit, tefillah, Davar Shebikdusha"
+  },
+  {
+   "at": 296,
+   "title": "The Rambam on Talmud Torah",
+   "about": "the Rambam, Hilkhot Talmud Torah, dialogue, instruction"
+  },
+  {
+   "at": 359,
+   "title": "Kedusha Through the Sibur",
+   "about": "Kehillah, sibur, congregation, communal growth"
+  }
+ ],
+ "unsupported": [
+  "start",
+  "requirement",
+  "shares",
+  "gathering",
+  "minha",
+  "rather",
+  "references",
+  "comes",
+  "solitary"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the command of Kedoshim Tehiyu at the start of Perashat Kedoshim, explaining how Rashi and the Sefat Emet understand the requirement to speak to the whole assembly. He shares a Hasidic tale of ten men gathering for Minha and Arbit to explain that individuals achieve Kedusha together with the sibur rather than by separating. He also references the Rambam on Talmud Torah to explain that spiritual growth comes through conversation and instruction with others rather than solitary study.",
+ "subjects": [
+  "Perashat Kedoshim",
+  "Kedoshim Tehiyu",
+  "Rashi",
+  "Goufei Torah",
+  "Sefat Emet",
+  "Hasidic tale of ten men",
+  "Minha and Arbit",
+  "Davar Shebikdusha",
+  "the Rambam (Maimonides)",
+  "Hilkhot Talmud Torah",
+  "Sibur and Kehillah"
+ ],
+ "questions": [
+  "Why was the command of Kedoshim Tehiyu spoken to the whole assembly?",
+  "How does the Sefat Emet explain achieving holiness together with other people?",
+  "What happened when a man separated from the ten men to pray with kavanah?",
+  "How does the Rambam describe the communal nature of Talmud Torah?",
+  "Can an individual grow spiritually by removing himself from the congregation?"
+ ],
+ "quality": "good",
+ "terms": "others yourself always congregation grow kedoshim kiddushah together torah bnei myself parashat yisrael achieve chachamim dont growth holiness specifically adat assume beginning command hasidic kiddushim kol level mandate men need order part rashi sanctity statement talmud tehiyu vinikdashhti words work youve able amen arbit assembly attempt baruch become betuch combine deficient dependent effectively everyone family first fundamentals greater hakadosh holy ill inchan individual instead kadosh lines lost means might mitzvot necessitates oftentimes ourselves read referring remove separate should suggests tale tells theres understand upon vivian walk whole wrongfully youre according achieved action added adonai alludes answer appreciate approached basis bat beat behakil believe bodies bottom bouncing breakfast call came carefully certain check children class commentators communal community concept connect conversation corner counterclaim course daber daily davar dedicate dedicated delude depth derashah describe description dialogue distractions drum dweck echot elaborate elevated emet emetes emit energy engagement explains extended extent eyes find found franco fray full fundamentally give good goufei great greatest growing hakel harambam hasid heard higher himself hint hus immerse immersed independent independently influences insight inspiration instruction intensive involvement israel join kavanah kedusha kehillah key kiddusha kodesh leolam limud line lives looked loving majority make memory midst milamed mind mitzvah momentum morning mornings moshe nation needed neemra negative neglected neglecting never night nine noticed obligation onset opinion opportunity opposite people picking point possible practical punchline purposed quite rabbi reading reality realize removed removing represents responsibilities result rise rita room sad sam sanctified sarah sefat self separated separating sharon shebikdusha showing sibur side sifat significant small sometimes sorry speak spiritual spread stand stated study taught teaches tefillah tehiu telling ten thatll thats theyre thinking thought throughout tihyu time truly tzvat waba wanted women writes wrong zeke אותם ולימדתם ושיננתם לבנך",
+ "words": 1058,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

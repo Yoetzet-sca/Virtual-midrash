@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:mtbsqpxgv",
+ "title": "Emunah and Tefillah: Believing Hashem Can Solve Any Problem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "What is the misva of emunah?",
+   "about": "emunah, Hashem creating the world, ability to fix any problem"
+  },
+  {
+   "at": 143,
+   "title": "Story of the sick man hearing about a doctor",
+   "about": "hospital, doctor in New York, hope and bitterness in tefillah"
+  },
+  {
+   "at": 283,
+   "title": "Meeting the doctor outside a taxi",
+   "about": "hailing a cab, meeting Dr. Smith, feeling overjoyed"
+  },
+  {
+   "at": 333,
+   "title": "Happiness in tefillah and Amida",
+   "about": "standing before Hashem, simha, knowing Hashem can help"
+  }
+ ],
+ "unsupported": [
+  "shares",
+  "story",
+  "fill"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the misva of emunah as believing that Hashem has the ability to fix any problem and do anything in the world. He shares a story of a sick man who meets the one doctor who can help him right outside a taxi in New York. Rabbi Mizrachi teaches that when someone stands before Hashem in tefillah, knowing Hashem can help should fill a person with happiness.",
+ "subjects": [
+  "Misva of emunah",
+  "Ability of Hashem to fix any problem",
+  "Tefillah with simha",
+  "Standing before Hashem",
+  "Amida",
+  "Story of the doctor in New York"
+ ],
+ "questions": [
+  "What is the misva of emunah?",
+  "Can Hashem fix any problem in a person's life?",
+  "Why should a person feel happiness during tefillah?",
+  "What should a person have in mind when praying the Amida?"
+ ],
+ "quality": "good",
+ "terms": "hashem help person world hes theres situation answer doctor emunah front problem believe course difficult doesnt hospital ability certain comes created day even happiness imagine looking means problems someone standing tefillah therefore understanding bring cab cannot chance come concept depressed grasp greatness guy hope matter minds new somewhat take tells thank thats york youre able already amount ask bitter came convention create cure exactly find fix gets good happy hed idea man mitzvah nice overjoyed part persons pray should smith times told understand whats abilities agree amidah apicotis arise around back become big blind bodies border borderlining buddy care charge city class corner creator deaf different dont door else emonah etc ever exact excuse feel fellow forth found full future given gives hand hears heart hell helpful home however hundreds hurting israel kama lab lack least left life listen lives look manhattan mar marli meeting might moment morning msver naturally necessarily need obvious opening ourselves outside overcome packing people pour praises present pretty pulls put question reaction reason report runs saddened schmooze second seems sees shamans shell showing shul sick sickness simcha simple simply small sometimes somewhere speak start starts sticks stop street stupid suits supposed talking taxi tell tephi touch tried walk walking walks welcome whether whizzing whos wish wonderful wow",
+ "words": 1232,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:6tkw4a2cb",
+ "title": "Tefillah: How to Attain True Simchah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Commanding emotions in the Torah",
+   "about": "commandments to love, fear, and be happy"
+  },
+  {
+   "at": 96,
+   "title": "Malachim and the source of the neshama",
+   "about": "simha in Shamaim and how averot cloud the neshama"
+  },
+  {
+   "at": 188,
+   "title": "The Rambam and thinking about Hashem",
+   "about": "how tefillah brings love, fear, and true simha"
+  }
+ ],
+ "unsupported": [
+  "often",
+  "outside",
+  "citing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi addresses how the Torah commands emotions such as love, fear, and simha, which often feel outside a person's control. He explains that the neshama comes from Shamaim, where malachim sing in happiness, and that sadness comes when averot disconnect the neshama from its source. Citing the Rambam, he describes how thinking about Hashem and His greatness during tefillah allows the true happiness of the neshama to shine through.",
+ "subjects": [
+  "Simha in tefillah",
+  "Commandments involving emotion",
+  "Love and fear of Hashem",
+  "Malachim singing in Shamaim",
+  "The neshama and its source",
+  "Averot clouding the neshama",
+  "The Rambam on thinking about Hashem"
+ ],
+ "questions": [
+  "How can the Torah command a person to feel love, fear, or happiness?",
+  "Why are the malachim described as always singing to Hashem?",
+  "What causes a person to experience sadness according to the class?",
+  "How does thinking about the greatness of Hashem during tefillah help a person attain simha?"
+ ],
+ "quality": "good",
+ "terms": "hashem neshama happiness love person happy scared youre always find question simcha torah able brings comes convince fear life malachim persons tefillah certain class closer come commands dont emotions explains form hearts place pray purest put steak talk thats therefore thinking true within achieve actions ahabah anywhere applies ask attain averot back begin besides bmaasav bruava bsemcha cant capability cloud command commandment complete concept connected control day despondent different difficult disconnect dog dogs donated easily either else especially everywhere experience explain face feel feelings forsing good greatness hard hes interesting job left live look loves malachi mentioned mepharshim midbonen mitzvot morning myself never niflain nothing original ourselves physical prayer president properly push rabbis rambam reason refer regards revert sadness saying scary seemingly shamaim shine simple singing smile someone source speak speaking status supposed talking thank theres theyre thinks thoughts todays truly unclouded understand unhappiness vgidolin welcome weve whenever wisdom wonderful world yidah",
+ "words": 650,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
