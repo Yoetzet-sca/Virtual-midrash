@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3LGkwOX0AlkJ8vaes6xbwH",
+ "title": "Rabbi Ike Hanon – Pesahim 40b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Adding Flour and Vinegar to a Dish",
+   "about": "flour vinegar cooking pot hametz"
+  },
+  {
+   "at": 96,
+   "title": "Kledishon and Raw Spices on Shabbat",
+   "about": "kledishon raw spices heat fire Shabbat"
+  },
+  {
+   "at": 234,
+   "title": "Rabbi Yehuda on Vinegar and Brine",
+   "about": "klishani spices Rabbi Yehuda vinegar brine"
+  },
+  {
+   "at": 432,
+   "title": "Vinegar and Soaking Grain",
+   "about": "kernels grain shrinking vinegar proof"
+  },
+  {
+   "at": 577,
+   "title": "Reheating Chicken and Spices on Shabbat",
+   "about": "caterer raw spices sesame seeds reheating"
+  },
+  {
+   "at": 932,
+   "title": "Stay Away From a Vineyard",
+   "about": "fence guardrail nazir vineyard hametz"
+  },
+  {
+   "at": 1031,
+   "title": "Roasted Flour and the Resh Galuta",
+   "about": "roasted flour bakers Resh Galuta Ravah"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the debate on Pesahim 40b about adding flour and vinegar to a hot dish on Pesah. He explains how food in a kledishon and a klishani cooks spices on Shabbat according to Rabbi Yehuda. He also reviews adding roasted flour to dishes in the house of the Resh Galuta.",
+ "subjects": [
+  "Pesahim 40b",
+  "Adding flour and vinegar",
+  "Cooking on Shabbat",
+  "Kledishon and klishani",
+  "Adding raw spices",
+  "Rabbi Yehuda on brine and vinegar",
+  "Nazir and a vineyard",
+  "Roasted flour on Pesah",
+  "House of the Resh Galuta"
+ ],
+ "questions": [
+  "Can raw spices be added to a hot dish on Shabbat once it is removed from the fire?",
+  "What is the difference between a kledishon and a klishani?",
+  "How does vinegar affect the cooking process of a dish?",
+  "Why did the rabbis tell a nazir to stay away from a vineyard?",
+  "Can roasted flour be placed into a cooked dish on Pesah?"
+ ],
+ "quality": "good",
+ "terms": "vinegar put even cooking fire thats flour still dish dont cant spices hot allowed cook raw add food heat pot shabbat cooked take theyre though youre chicken cliche come first friday ravah already become bowl night process salt soup theres utensil brine eat opinion putting boiling case chametz doesnt fish itll level looking question roasted saying added ago allow anymore hametz hes himself kledishon leave left never oven page people place problem salty second slow speed understand used vineyard whatever whats allowing anyway away becoming certain chemical close comes difference different directly either exactly exposed faster grains halacha house klishani last leniency machloket make meaning means might mixed nabi nazir omlim places rabbi reheat seeds sell separate servants sesame shrink takeout talking tell torah transfer trying ula went yesh yudah accelerates adding around asks baked bothered called calls chemically cooks create day debate didnt disagreeing drink every except gemara goes grain grapes hand hasar holds idea issue juice kernels kledi klidishon learning lech long must notenet often opposite parsley permitted platter point power powerful rav rebihuda rebiyose remove resh shon sighur since soak speeds sprinkle starts story sure taking tanaim teach walls water week wine wouldnt yosseh לתוך able accelerate actual aita allows almost amal amoraim amount amrinan announcement another answer anybody anywhere approaches arent asked assumes assumption assur ath avdeh bakers bebuda bechaziseh bedukta bet beudah bidaitah biudah body borderline brisk burst buy call came cannot capabilities care caterer caterers cause chachamim chamez chastah chemicals chemistry chometh chopped cold concentrated contact cooled covered creates criticizing cut dead depend deshare deshichich differently diluted discussed dochan drawer drop eating else encounter end error everybody explains expose far fence find fine flower foods fresh fully galuta garnishes gave general gmana gmonah gotten governors guardrail guess gufa hai hair halakha hamet handle hang happen hard heard heats hechot heted hey hmm hunoten ika instead ishon judas kalutas karma keeps kelly kemach kidraa klee klesheni klid klisheni kol laws lean learned leavening line look maam machela main makes margin mashal mashkiach memory miota mishum molly native natural nezira nimshal omer opposed original pad pan papeh parasha pen pesach plate plates possibility potter pour preserve previous proof property puts questioned rakhastah rebi receptacle refrigeration regardless regular reheated remember removed requires retain reviya room sarahs sauce saw scallions secondary serve serving set shmainan shouldnt shrinks shul slows somebody sometimes sounds spice start started stays stop stops strict sunset super tempted tent terms tevalien thank theyll third thought tight tomorrow took top totally touched turns tzitter udah udahi ullah umar use vachakath vegetables versions wanted warming wasnt weaken weakened wedding weeks wet wins without wont word worried worry yehudah yeshomnim yiklid yisho yitemeth yosefs yoseh youd אבל הכערה התמחוי נותן",
+ "words": 3147,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

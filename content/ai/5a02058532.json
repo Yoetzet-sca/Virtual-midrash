@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1J6OmI4oaIGwvZJjDhcz3R",
+ "title": "Rabbi Ike Hanon – Pesahim 42a-42b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna: Elu Ovrin and Hametz Mixtures",
+   "about": "Kutah HaBavli, Median beer, Edomite vinegar, and transgressing Bal Yera'eh"
+  },
+  {
+   "at": 283,
+   "title": "Hametz Nuksha and Cosmetics",
+   "about": "Dyes, baker's paste, scribe's paste, women's cosmetics, and warnings without karet"
+  },
+  {
+   "at": 531,
+   "title": "Health Effects of Kutah HaBavli",
+   "about": "Clogging the heart, blinding the eyes, and weakening the body"
+  },
+  {
+   "at": 673,
+   "title": "Foods That Harm Posture and Eyesight",
+   "about": "Coarse bread, new beer, and raw vegetables"
+  },
+  {
+   "at": 831,
+   "title": "Foods Beneficial for Posture and Eyesight",
+   "about": "Refined bread, fatty meat, aged wine, and foods good for the entire body"
+  }
+ ],
+ "unsupported": [
+  "chapter",
+  "masekhet",
+  "containing",
+  "edomite",
+  "alongside",
+  "artisan",
+  "physical",
+  "attributed",
+  "foods",
+  "positively",
+  "affect",
+  "bodily",
+  "eyesight",
+  "digestion",
+  "harm",
+  "beneficial"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon begins the third chapter of Masekhet Pesahim, examining mixtures containing Hametz such as Kutah HaBavli, Median beer, and Edomite vinegar, alongside Hametz nuksha found in artisan materials and cosmetics. He explains the negative physical effects attributed to Kutah HaBavli, including how it clogs the heart, blinds the eyes, and weakens the body. He also discusses the Gemara's list of foods that negatively or positively affect bodily posture, eyesight, and digestion.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Kutah HaBavli",
+  "Shekhar HaMadi",
+  "Homes HaEdomi",
+  "Hametz nuksha",
+  "Bal Yera'eh and Bal Yimmase",
+  "Health effects of foods",
+  "Pat kibar and pat nekiya"
+ ],
+ "questions": [
+  "What items are listed in the Mishna as mixtures containing Hametz?",
+  "What prohibition is transgressed by owning Hametz mixtures according to the Mishna?",
+  "What negative health effects does the Gemara attribute to Kutah HaBavli?",
+  "Which foods does the Gemara say harm posture and vision, and which foods improve them?"
+ ],
+ "quality": "good",
+ "terms": "thats hametz theres dont eat meat bread beer healthy barley body gemara goat good makes saying three eating fatty never question vinegar cheese considered even exactly eyes wine cosmetics flour list love might moldy part put rashi refined still today transgress veal womens actual another anybody best chachamim chamez clogs explain explains guess habavli heart kutach kutah look make making milk mold old ovrin pat persons salt solid theyre time vegetables waste wheat white wonder wood anyway ate automatically bad birth called certain comeback commandment delicious different elu fat first gave grain grapes karet level live mixture negative next opposed owning people person pesach processed raan shel sin sounds status take talk understand use weakens whatever whats whole yashan yogurt zoman 42a 500th aged amongst ashi baby basar better blinds breadcrumbs call comes cows criteria cup date decrease derived doesnt eats eddie edible edom end entire examples eye fermented friday fully ginger gives guy hamadi hard health increase lehai lines liquid listed living long manhag material means minhag mishnah mortal new night oil ones powerful problem prohibition read reasons regular relevant seems shechad shekhar should side similar sour terefa though times touched unhealthy unrefined value vision word wouldnt wound wow year zetom 10th abavli abbanan according achsheve age agree alcoholic allowed amadi amen american amilad anemic animal anywhere apparently arteries asking atik atike away awesome azhara babylonian bachiin back bakers banan bar basad based bathroom bazhara benjamin binding bleach blind blood book bottom bright brought browse bunch business buying cabalistic cadets came carb care case cause cells chai chametz chemical city clarify clear com combination combo commentaries company condition consider constipates cow creates crunchy dad dead deepir define deoraita depends differently dimaaleh directly discuss discussing discussion dizzy doctors donnie dvarim dyers dyes edibility effects eliezer elo eluhen endorsement enola environment eruvien evidence example except explanations eyeball eyelid fact familiar fans fatimu fattened find finished fitness five footnote form forms fresh full game gets give gmarah goal goes grains hadash haedomi hai halacha halakhic hamet hamitsri hamitzri hanekeia happens haranim hare hashanim havavli havdala hazevil hello heres hes high hops house humane iftah ill individually inedible intent interesting ipushah isnt kadetz kaletz kamur karat kareh kareth kasheh khametz khomet kibad kibar kiddush kill kmana knock known kol kosher kutakh last lavor leeks lehay less levels lifespan lightly line literally looks low maalele maavir machishtaguf made main mans marbin mayimah median medical medicines melech mentioned mess michaels mile mind mindagan mishoom mixtures mizangvila moldiness molding molds mutar nashim nikiaf normal nuksha nukshah number nutritionists oat obrin occasional often ointment onions opened opportunity otherwise ovaria ove pack padnikiya page painter painters parentheses paste pasteurized patek pepper peppers permitted petskaccia places points posghim posture potentially professions protein qadet qamara rabbi radishes raen raise rambam raw reads real record red referring refrigerated related remove retiva rima rishonim roman rotten rub rule rye sabaim scotch scribes sea second seed seeing separate served shah shahman shalt shaman shamen shas shasta shechar shechat shul siddomit sigma slouched smida social sofrim solet specifically spelt starting state stew sticking stomachache straight strong taarovet tad takshiteh tallow tangent tangents tanur tanura tapir taprashi tarfuyot tarovet tastes tato telling thank tiny together told topic torah totally touches treat try turn turning ultra unless unmixed upright used usually vacuum vdekashe vegetable vzetom waiting warning wash ways went weve whey wife within womb work world worry yain years yerach yimateh yiraeh youll young youre zfirta אומר",
+ "words": 2851,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

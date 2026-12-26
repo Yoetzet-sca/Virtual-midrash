@@ -1,0 +1,90 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7oB8UZvxlf5ZPICReGK7fZ",
+ "title": "Mr. Sammy Saka – Mishna 1:17 “Impactful Leaders Listen, Learn & Act” | Pirkei Abot",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Pirkei Abot 1:17 and Silence",
+   "about": "Shimon ben Rabban Gamliel, silence for the body"
+  },
+  {
+   "at": 141,
+   "title": "Listening and Physical Health",
+   "about": "Rearranging silent to listen, stress, blood pressure"
+  },
+  {
+   "at": 360,
+   "title": "Silence as Medicine",
+   "about": "Hakham Ovadia Yosef, Rabbi Palachi, Gemara on silence"
+  },
+  {
+   "at": 432,
+   "title": "Speaking Less in Leadership",
+   "about": "Board meetings, speaking less, listening to become wiser"
+  },
+  {
+   "at": 534,
+   "title": "Action and the Learning Process",
+   "about": "Study versus action, college education, quarterback development"
+  },
+  {
+   "at": 724,
+   "title": "Excessive Speech and Family Talk",
+   "about": "Lashon hara, holiday tables, communicating with wives"
+  },
+  {
+   "at": 867,
+   "title": "The Middle Path and the Rambam",
+   "about": "Rambam middle path, Torah hayim, tranquility"
+  },
+  {
+   "at": 1053,
+   "title": "Study and Action in Rabbinical Training",
+   "about": "Sephardic Rabbinical College, Rabbi David Tawil, community leaders"
+  },
+  {
+   "at": 1146,
+   "title": "Business Speech and Shalom Bayit",
+   "about": "Talking out of a sale, Perasha Lech Lecha, shalom bayit"
+  }
+ ],
+ "unsupported": [
+  "relationship",
+  "offering",
+  "advice",
+  "home",
+  "family",
+  "training"
+ ],
+ "claims": [],
+ "summary": "Sammy Saka discusses Mishna 1:17 in Pirkei Abot, focusing on the teachings of Shimon ben Rabban Gamliel regarding the value of silence and listening. He explains the relationship between study and action, using examples from sports, leadership, and education. He also addresses why speaking excessively can lead to sin, offering advice on communication at home and in business.",
+ "subjects": [
+  "Pirkei Abot 1:17",
+  "Shimon ben Rabban Gamliel",
+  "Hakham Ovadia Yosef",
+  "the Rambam",
+  "Value of silence and listening",
+  "Health benefits of silence",
+  "Study compared to action",
+  "Excessive speech and lashon hara",
+  "Shalom bayit",
+  "Sephardic Rabbinical College"
+ ],
+ "questions": [
+  "Why did Shimon ben Rabban Gamliel consider silence so beneficial for the body?",
+  "How does listening help a person grow in wisdom and leadership?",
+  "Why does the Mishna state that action is more important than study?",
+  "How can talking too much lead to sin or harm in business?",
+  "What should husbands and wives focus on when speaking together?"
+ ],
+ "quality": "good",
+ "terms": "talk thats speak people thank theres learn action great college first even help rabbi silence shimon spoke study always game important lead learning listen school silent take year best dont good grew learned need talking bring find less rabbis sports torah ill involved listening midrash mishnah process should theyre time times wives words amongst body business class exciting father give granddaughter growing guy life nonsense perspective place raise sages second sin son speaks statement taking thought three tickets used wife ago another back better big came cant charge children come comment community continue day days doubt eventually everyone example feel gamliel getting golden greatest hard hashem invited last loha lose make meetings middle party pick quarterback question rabban rabbinical saying shes sit someone start sure telling today told usually wasnt watching whether accepted actions amazing angle answer basketball becoming beginning believer benefit birthday board book boys brings brought build chet communication course creativity dad daughter david different easy every firm fit five forget forth four gave god happen health healthy heat hes high holidays house ikar importance information ive kids kiriyah knew look louder medicines meeting moment money part path person rambam rearrange related remember respect rest schools shemon single speaking spiritual started starting starts still success talks teaching third trouble true trust trying turns value values victor wedding week weeks went whatever whole women won years youre yourself zach able abraham academics accessories alashon almost alouf amount answered anybody anywhere apply ashkenazi assay authority avoit aware away baburek bachelors bangam banshamon bar bat bayer beautiful became beda begin believe ben beno biglala bless blessed blessing blood blow bought brechah brenda bris brothers building businesses buy cabinical call career carey cell certain chachamavad chachamavadya chakamavadya childrens chod choose classes cleaner coaches comes commented computers conflict correlation country couple create dan dana danny definitely degrees dessert dinner director doctors draft drafted drift dweck early educating education elam elementary emotions end eskenazi especially everybody excessively excited exists experience ezra failed famous fan far fascinating fast finally fine florida focus found franco fridays fundraising games gel gelling gemara general giving graduated greater grow guess guidance guys halaphic hamaseh hanan happens hara harad hased hashiva hayim healthier heart hed heh helps hire holiday homes huwa idea ikaar imagine impossible institution insulted interesting islands jets jordan joseph judaic kabzehut kasson khayyim lashon lazy leader leadership lechecha lessons letters liao likes listened living maasin made makes matan mental mess message michael mickey might mind mirsky mishnahi mistakes moresha morning motel motor motto move myself nasi nazi negative next nick night nothing observing older omer ones online opposite organization overall paco palachi parashat pedeck pekab pekia perhaps perkavu physical physicality physically picked picture pidech planner platform please point pointing pool portfolio pose possible present president pressure prevents previous professional project proud ran ravad read real recommend recruit relatives remain remains reply rises robotics room rosh rounded rush rushed sale sammy sarah saw scouting seat sees sell sephardic shabbat shalom shavuot shem shema shemaon shidhika shift shouldnt shower shti shul side siobhan small sometimes spin stress studied studies studying stuff successfully supposed talent taurar teach teachers team tell thrilled throw ties till tips title tobias todays tok tonight towel tranquility translate translating try understand upon use vacation victors vitesh wanted weve whats whenever wherever whoever wisdom wiser wood word work workers world writing yankees yet yosef young younger yud zion",
+ "words": 3154,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

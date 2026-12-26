@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2315632898",
+ "title": "Lag La-Omer: Restraint",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rabbi Shimon Bar Yochai and the Romans",
+   "about": "Rabbi Yehuda Rabbi Yosei and speaking about Rome"
+  },
+  {
+   "at": 103,
+   "title": "Leaving the Cave and Burning the Fields",
+   "about": "hayesha'a hayesha'olam and the heavenly voice"
+  },
+  {
+   "at": 173,
+   "title": "The Meaning of Fire on Lag La-Omer",
+   "about": "bonfires Bosina Kadisha and burning fields"
+  },
+  {
+   "at": 244,
+   "title": "Learning Self-Restraint",
+   "about": "second emergence fixing fields and keeping quiet"
+  },
+  {
+   "at": 306,
+   "title": "Students of Hillel Hazaken in Masekhet Sukka",
+   "about": "Rabban Yohanan Ben Zakkai and Yonatan ben Uzziel"
+  },
+  {
+   "at": 422,
+   "title": "The Kotzka Rabbi on Hillel's Restraint",
+   "about": "burning birds Hillel and knowing when not to burn"
+  }
+ ],
+ "unsupported": [
+  "light",
+  "upon",
+  "brings",
+  "power"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the story of Rabbi Shimon Bar Yochai in Masekhet Shabbat and how he emerged from the cave. He discusses the fires lit on Lag La-Omer in light of how Rabbi Shimon Bar Yochai learned self-restraint upon leaving the cave a second time. He also brings an explanation from the Kotzka Rabbi on Hillel Hazaken and his students in Masekhet Sukka regarding the power to restrain one's fire.",
+ "subjects": [
+  "Lag La-Omer",
+  "Rabbi Shimon Bar Yochai",
+  "Masekhet Shabbat",
+  "The Romans",
+  "Rabbi Yehuda and Rabbi Yosei",
+  "Cave of Rabbi Shimon Bar Yochai",
+  "Masekhet Sukka",
+  "Hillel Hazaken",
+  "Rabban Yohanan Ben Zakkai",
+  "Yonatan ben Uzziel",
+  "The Kotzka Rabbi",
+  "Self-restraint"
+ ],
+ "questions": [
+  "What is the lesson behind the fire connected to Rabbi Shimon Bar Yochai on Lag La-Omer?",
+  "Why were Rabbi Shimon Bar Yochai and his son sent back to the cave for twelve months?",
+  "How did Rabbi Shimon Bar Yochai act differently after his second emergence from the cave?",
+  "What did the Kotzka Rabbi explain about Hillel Hazaken based on the Gemara in Masekhet Sukka?",
+  "How does the concept of self-restraint apply to speaking up and correcting others?"
+ ],
+ "quality": "good",
+ "terms": "rabbi gemara yochai bar shimon torah fire students cave studied people theyve done knew needs fields great greatest hillel lag laomer restrain story tells ben course himself imagine immediately least others place romans thats time world yosei burning burnt describes even flew focus greatness heres ironically lesson means mouth purposes restraint shichat son telling together yehuda yesterday yohanan amazing another answer approach assume beautiful bird birds bridges burn burned bursts call coming davor destructive diktuki emerge eyes fires fix forth good greater hazakim hes holy initial interpretation keep learned life look lowest made masechet meaning mention morning must name night oftentimes person presence reaction reason regards second self shut someone spoke spread started supposed teaches themselves theyre today true use years yonatan zakkai 34th abishimom abishimon accomplish activities adversely affect agadot against aleph anytime anyway asharet attribute away back bad baruch bathhouse bathhouses bayohai better bin bishim bonfire bosina brimstone built bursting business calls came candle cant capable celebrating certain certainly chatting citing classes collect come comes context conversation couldnt counter day described destroy destroying details devarim didnt different dont earthquakes eden effectively emerged emergence entirely eternal everyone exactly explain explains expression extension extremely familiar focused future gadot gan gematriot generations gets gezerot gives groups gun guy hai hakadosh halakot har hayeshaa hayeshaolam hazakein heard heavenly hide hilal hilel hillels hilula hiniach holiday hurricanes identical important inappropriate influential initially inspiration inspire inspired instead intended interpretations involved ish jump kadisha kafchay kalim katan katskorebi keeping kill kofzin kotzka lad lamidaled laome last learn learning leave led lessons love maamad make makes malachi mambayu marketplaces mentor meshalot midrash mikra moment moments monarchy months need needed negative negatively none occasion opening ourselves overarching overheard overwhelming parentheses peoples period persecuted placed politics possess praying proficient promoted properly pun punchline punished put puts putting qatsi question quiet qurebiyah rabban rabbis realize realizing reasons rebbe rebishimam recreated regular remember reminds repercussions reported respect result revealed run saw scheme sense set shabbat shavot shedim shouldnt showed shualim silent similar sinai sitting situations sofrim sometimes speak speaker speaking spouse standing startling straight stronger study studying suggest suggested sukhandaf system talking talmud tamud taxes teach tell temporal tendencies terms thereafter thinking tikalim tikkufot timed top tornadoes trouble truth try trying umishnaya ummeshalot underlying understand understood unless uziyeel uziyel vachamurim voice went werent whats whole wonderful working worldly wrong yehudah yet zakai zohar",
+ "words": 1683,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1X6LbvbZtme2fQdQuKSFEn",
+ "title": "Rabbi Ike Hanon – Pesahim 41a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Cooking After Roasting the Korban Pesah",
+   "about": "roasting then cooking, Gemara question, Rabbi Yose"
+  },
+  {
+   "at": 95,
+   "title": "Rabbi Yose, Rabbi Meir, and Matzah",
+   "about": "soaked cracker, whether cooking erases baking"
+  },
+  {
+   "at": 280,
+   "title": "Roasting the Meat Completely Charred",
+   "about": "teshavya harukha, burning the meat, malkut"
+  },
+  {
+   "at": 709,
+   "title": "Eating the Meat Raw",
+   "about": "eating kazayit hai, lashes, positive and negative commandments"
+  },
+  {
+   "at": 900,
+   "title": "Defining the Word Na",
+   "about": "Persian translation, abarnim, partially roasted meat"
+  },
+  {
+   "at": 995,
+   "title": "Cooking in the Hot Springs of Tiberias",
+   "about": "Hamei Teberia, Shabbat, toldot ha-ur, toldot ha-shemesh"
+  },
+  {
+   "at": 1234,
+   "title": "Rav Hisda and Violating Roasting on Fire",
+   "about": "Raba's explanation, seli esh, fire requirements"
+  }
+ ],
+ "unsupported": [
+  "against",
+  "yose",
+  "completely"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Gemara on Pesahim 41a regarding the prohibition against cooking the Korban Pesah. He discusses whether cooking after roasting erases the roasting, the status of meat that is raw or charred, and the definition of the word na. He also examines Rav Hisda's teaching about cooking in the hot springs of Tiberias on Shabbat and Pesah.",
+ "subjects": [
+  "Masekhet Pesahim 41a",
+  "Korban Pesah",
+  "Roasting and cooking meat",
+  "Rabbi Yose and Rabbi Meir",
+  "Matzah soaked or cooked",
+  "Meat charred or raw",
+  "Definition of na",
+  "Hamei Teberia",
+  "Toldot ha-ur and toldot ha-shemesh",
+  "Rav Hisda"
+ ],
+ "questions": [
+  "Why is someone punished for cooking the Korban Pesah after it was already roasted?",
+  "Does cooking a baked item erase its status as baked?",
+  "What is the rule if the meat of the Korban Pesah is completely charred or eaten raw?",
+  "What does the Torah mean by the word na?",
+  "Why is cooking in the hot springs of Tiberias treated differently on Shabbat than on Pesah?"
+ ],
+ "quality": "good",
+ "terms": "cooked youre roasted thats cook cooking roasting dont roast water eat cant allowed raw lashes partially pesach means shabbat hayav saying didnt fire hot rare should thank doesnt erases even liable question theres torah different exactly good korban pasuk punished rashi totally baked called commandment done first fully gemara happens learn negative opinion person second springs sun super answer anyway considered either hold lamb matzah meaning natural point positive rav ways whole wrong another ashi back burn derivative fact heated holds idea least makes meant mitzvah nam persian problem put putting reading sense sorry sounds still supposed theyre told use yeheh abarni according air amar ask ate baby bad bashel biyosah boiling break brings call case chemical commentaries commentary common consider cooks core correct count cracker cut derivatives difference dissolved earths ends esh eshu exempt explaining explanation fulfill give hagadol halakha hametveria hayab interesting israel jerusalem kazayit law letter level look meat medium mevushal might nah need needed omar ones passage persians pretend quote rabbi read real reason reassemble rebiyoseh sali shall shemesh shemish soaked sodot sound spring tamul teaches tiberias time together toldot unity vashel violated violating violation vlohi word yachol 41a abadanim abani abarnim abba adding agree akhal alien already amarav amarti amen amount animal answers apart apply asks author avasheh bachelet bake barakik barely basis beautiful bechametveria better bhamet bidaita biggest bimiyir birayitah bishul bleeding boil boiler boils bones bottles boy bring bsabbat burning burns burnt butcher butchers care catch chakak chametveria changing charcoal charred chart chasda chastah chastas chayam chidush cimber class clean come coming commandments counts crazy define definition delavsalim denominator discussed discussion divided donut dunk earth eaten eating eats edible ela else enokum entertaining essay excuse exemption explain explained explanations eyes falls flame food funny general generally gezerat gives gmarah gmonah god gray grishon ground guess hakatub halacha halakhic hamani hamivashel haruchah harukah hasda hashabbat hashadwi hashemesh hasnt haud hay hayah hayat head heart hebrew hechidami hechidamina hes high hope hostiles house ill inedible infer inferior itself jewish kaavar kali katani keeps khai kikasarui knew knowledge kol korah korvan land lav laws layers learning lecha less liquids lists literal literally location lomar long longer lord love machloket machlump made make making malchut malkut maravah mayim meirs mimenu minimum mishum must mutad nameh natan needs nice night nobody north novelty okol ota parsi patour patu patur people philotema piece possibility possible prayer precise preferring previous previously process prohibition puts qamilats rabbanan ravchiyah ready rebiyose red reliable require ribiyosehi roastered roasts rotisserie ruined safe sarkot science seems shalom shaniha shes shouldnt shown shul sila silaa silao siliyah sin singe sleeish sli sliash sliesh slyeshu sometimes somewhere son speak spoil spoke standard status stove struggle style substance sure suspend take taken takes taking talking tamil tanah tanur taste taught taur teach teaching technicality technically tell terms teshaviyah theme though thought throwing titania tittanya todo todot tokhlu tordot translation true try tshavya tugmana tveria tzarko tzorko unify unique used uses usually vana veino velo violate vishlama vsaruf vushal wafer wait weird welcome went whatever whats whether words work yahu yahyaa yehe yehechayav yehem yosei yotzin youd",
+ "words": 3341,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
