@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:y9syja5qd",
+ "title": "Standing Before Hashem: The Mindset of the Amidah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Standing Before Hashem in the Amidah",
+   "about": "tefillah, Amidah, standing before the King"
+  },
+  {
+   "at": 50,
+   "title": "The Blindfold Analogy and Emunah",
+   "about": "blindfold parable, emunah, trust in Hakhamim"
+  },
+  {
+   "at": 104,
+   "title": "Tefillah and the Beit HaMikdash",
+   "about": "Gemara, Beit HaMikdash, Har HaBayit, reverence"
+  },
+  {
+   "at": 198,
+   "title": "Joy in Connecting with Hashem",
+   "about": "direct connection, joy, relationship with Hashem"
+  },
+  {
+   "at": 297,
+   "title": "Transforming Prayer and Kavanah",
+   "about": "kavanah, daily prayer, focusing before Hashem"
+  }
+ ],
+ "unsupported": [
+  "role",
+  "comparison",
+  "reflects",
+  "cultivating",
+  "awareness",
+  "affect",
+  "analogy",
+  "transforming"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the experience of praying the Amidah and the concept of standing before Hashem. He addresses the role of emunah, trust in the words of the Hakhamim, and the comparison between tefillah and the Beit HaMikdash. He also reflects on how cultivating this awareness can affect a person's joy and kavanah during prayer.",
+ "subjects": [
+  "Tefillah",
+  "Amidah",
+  "Standing before Hashem",
+  "Emunah",
+  "Words of the Hakhamim",
+  "Beit HaMikdash",
+  "Har HaBayit",
+  "Kavanah in prayer"
+ ],
+ "questions": [
+  "What mindset is a person expected to have while praying the Amidah?",
+  "How does the analogy of being blindfolded explain the role of emunah in tefillah?",
+  "In what way is praying the Amidah compared to being in the Beit HaMikdash?",
+  "How can recognizing one's connection to Hashem enhance joy and kavanah in prayer?"
+ ],
+ "quality": "good",
+ "terms": "front standing hashem person hes tefillah amidah king youre blindfolded feeling pray prayers prays rabbis relationship understand able change connected imagine president told world beit believe beloved day difficult emunah enjoy feel gemara hamikdash harabayt kavanah master mentioned obviously place praying reach requires shin someone spitting tells thank therefore universe words work accordingly act allowed answer answered army avenue begin brings cannot chazal class concept connecting connection considered controls cousin creator daily dhumeh direct disrespectful disrespecting dona enjoyment entire even experience experiences fifth fix floor future gammites god good greater guy halakha halakhot heart himself however inhabits israel itll joy knowing knowledge level literally make mam means meeting mind minute minutes moments mora morning moshe nothing nowadays ourselves people pinkus pleasure possession problems questions quickly realize rejoice required ridge shekhinah shem shemad should somewhat soon source spit spits square starting still strong surround take talk tap teach tell telling theres times took tremendous trust truth understanding variation view welcome went whether whole wonderful worldly wouldnt zifr",
+ "words": 883,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

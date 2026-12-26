@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:944124d8-cc6c-4854-a8af-930eff2bb8c6",
+ "title": "Menaḥot 13 - Half Measures",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Improper Intention at Kemisa",
+   "about": "kemisa, komet, levona, pigul, karet"
+  },
+  {
+   "at": 288,
+   "title": "Half a Matir Causing Pigul",
+   "about": "two matirim, komet, levona, karet"
+  },
+  {
+   "at": 463,
+   "title": "Two Bowls of Levona on Lehem HaPanim",
+   "about": "Lehem HaPanim, frankincense, matirim"
+  },
+  {
+   "at": 919,
+   "title": "Two Lambs and Shete HaLechem",
+   "about": "Shabuot, Shete HaLechem, matirim"
+  },
+  {
+   "at": 1037,
+   "title": "Likut Levona by a Non-Kohen",
+   "about": "likut levona, Kohen, holakha"
+  },
+  {
+   "at": 1158,
+   "title": "Four Steps of Minha and Animal Sacrifice",
+   "about": "kemisa, shehita, kabbala, holakha"
+  },
+  {
+   "at": 1450,
+   "title": "Gathering Levona as Kabbala",
+   "about": "kedushat keli, kabbala, Kohen requirement"
+  }
+ ],
+ "unsupported": [
+  "start",
+  "lambs"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the start of the second perek of Masekhet Menahot on daf yod gimel. He discusses improper intention during kemisa, whether burning the levona or the komet outside the time makes a korban pigul, and whether one matir affects another matir. He also examines whether gathering the levona must be done by a Kohen.",
+ "subjects": [
+  "Masekhet Menahot daf 13",
+  "Korban Minha",
+  "Kemisa and levona",
+  "Pigul and karet",
+  "One matir affecting another matir",
+  "Two bowls of levona on Lehem HaPanim",
+  "Shete HaLechem on Shabuot",
+  "Likut levona by a non-Kohen",
+  "Holakha and kabbala"
+ ],
+ "questions": [
+  "What happens if a Kohen has improper intention to burn the levona outside of its time?",
+  "Can one matir make another matir into pigul?",
+  "Why does an animal sacrifice differ from a korban Minha regarding blood and sacrificial parts?",
+  "Must the gathering of the levona be done by a Kohen?",
+  "How does placing the komet into a vessel compare to kabbala of blood?"
+ ],
+ "quality": "good",
+ "terms": "burn matir thats youre blood mincha case mind frankincense komets time animal part pigul levona substance vessel levonah mizbeach eat make outside holacha bowl burning different sacrifice theyre act done flower kohen therefore another hes itself korban putting even kabbalah moving put tomorrow comes comets first halacha karet makes mishnah second yoseh agrees fact flour proof remainder similar difference dont matirim meat necessary reasoning significant sprinkle sprinkling theres big cause doesnt equivalent four nabi pasul permitted rest sacrifices shalimim shechita taking yosei according activities although bring disagrees independent kemetah kemisa law meant might order parallel parts point quote rabbi receiving regarding reject sanctification sanctified should step true without already burns connected corner distinction either explains good halechem heres intention kolban komet korvan leftover liable matidim means next offering pigol placed process rabbanan rabbis rather rebiyose resha sacrificial sefa since teaches whats ama ask asked banay basic become biyoseh bowls bread brings burnt come deeply delah devirmiah disagree else emorim eventually exactly format gathering general hell however impossible kemitah kemitsah kibes koanim legs level levonata likut literally mali molich move need number offered people pigu previous rebbe receive sanctifying saying sense sheteh side small someone spot take takes terms though together try unless vona whole able absolutely adding adonai affect agree agreed akashakil allows along amad amen animals anonymously answered answers anybody anytime apanim apply around asks assumed assuming attempted avadlah avodach bakli baruch bchasi begin beoseh bezad biosay biose bishlam biyose biyosef bnai bringing brought bsaro burned called cannot cant carrying chachamim chanameh chatat chayav choice clearly close collecting collection coming completely considered considering continue couldnt daaf dame dekasabad deolam dependent depends describe detema disproof distinguishing eaten ebi echad edible emurav emurim ena enough equally established everybody everyone exact example examples explain fine flesh flow form fully functions fundamental fundamentally gemara gets gimel give gold hachamim hadad hainu hakomeset hakometh half hamer hamincha haminchal hand hata higher hizbech holakha improper include included indeed introduce invalid item items kadeshim kalim kedushat kelihu kematah kemitsa kemitzah keret kilal kim kimisade kmitzah kohanim kol kolman komes kometh komis koranim korbanot korvanim kuch kva lachaka learn learned lechem lechol lehen lists machloket made mahu main making marie marih masechet material matia may meaning mefagelin memela menachot mikdidet mimei min minad minchat minham mishim mishum mizbech mshvela must naamihan nagubah name necessarily needs neshachish nevertheless new ninhu obvious offer offerings ones onto opinion originally otherwise pasur patech perak perek permissible permission person physically piece piquol place places placing pressure prevented prevents principle prohibited proving rabbana rav regard regular response rishakish rule sacrificed sagala sanctuary seem sefah separate separating service shalamims shavuot shea shekil shete shochet shuvahi simply source special spoons stand stated statement stepping still stone substantial sufficient sure taama taamad talking tamo tarvaihu tell tells thesis thinks thought tubazichim turn type typical ulvona undo undoing unusual vamaktir vamolich vdamei veamen veemurav veen venoten vramet wants wasnt whereas wonder words wrong yanan yitzha yod yosef youll zea zevach",
+ "words": 3964,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

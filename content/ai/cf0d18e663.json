@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:app2rzfqp",
+ "title": "Tefillah: Connecting to Hashem and Standing Before the King",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Meaning and Root of Tefillah",
+   "about": "shoresh pilul, judgment, and connection"
+  },
+  {
+   "at": 104,
+   "title": "Strengthening the Mental Connection to Hashem",
+   "about": "Rambam on focus, mind, and debekut"
+  },
+  {
+   "at": 205,
+   "title": "Levels of Connection and Standing in the Amidah",
+   "about": "omed lifne melekh, parable of being blindfolded before a king"
+  },
+  {
+   "at": 302,
+   "title": "The Reality of Standing Before the King",
+   "about": "comparison of Pesuke DeZimra and Amidah, decorum in prayer"
+  }
+ ],
+ "unsupported": [
+  "linguistic",
+  "roots",
+  "deeper",
+  "forming",
+  "citing",
+  "mental",
+  "unique",
+  "status",
+  "illustrating",
+  "awareness",
+  "required",
+  "root"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains the linguistic roots and deeper meaning of Tefillah as forming a connection to Hashem. He explores how thinking about Hashem strengthens this connection, citing the Rambam's explanation of mental focus. Finally, he discusses the unique status of the Amidah as physically standing before the King, illustrating the awareness and decorum required during prayer.",
+ "subjects": [
+  "Tefillah",
+  "the Rambam (Maimonides)",
+  "Amidah",
+  "Kavana in prayer",
+  "Standing before the King (Omed Lifne Melekh)",
+  "Debekut"
+ ],
+ "questions": [
+  "What is the root meaning of the word Tefillah?",
+  "How does keeping one's mind on Hashem affect one's spiritual connection according to the Rambam?",
+  "What is the difference between mental connection during prayer and the status of standing during the Amidah?",
+  "Why does the Gemara describe the Amidah as standing before a king?"
+ ],
+ "quality": "good",
+ "terms": "hashem standing connection front connected hes amidah means mind person praying take guy king tefillah word youre theres whos even concept existence find hashems level physically tell around ashre certain gets give imagine judges judgment keep obviously pilul place someone stronger weaker another appropriate big blindfolded bring connect course different explanation explanations getting gives made might minds necessary need next ourselves pay pray present rambam reality saying somewhat therefore thinking torah true understand able accordingly across act acts allow although always bakery bars beginning best better biflalim blindfold brought called cant case category cell child class closer day decorum describe devikut didnt difference difficult eating else end excuse explains eyes figment first floor focus foolish gemara glul god goes good greater guys halakha handkerchief hashanah head heart higher himself hits hold imagination imagining impression kavana kavanah keumid knowledge knows lashon lea levels life lifna looking makes mashal may meaning melech middle moment moments morning move moving neshama new parts penchas pesuket phone pilu places prayer prays presence probably put puts rashi real realize remove service sholash shorish shouldnt show simple sitting someones spacing spits stopped street strengthen strengthening strong taken talk tehirim tells thank thats theyll theyre though thought time times today together turning use verdict vetphalel veyamod vyifalel weak welcome whatever whether wonderful year zemra",
+ "words": 1110,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

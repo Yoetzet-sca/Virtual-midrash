@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:qec495av9",
+ "title": "Tefillah: Humility and Bowing in the Amidah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Ga'avah and the Purpose of Creation",
+   "about": "Rav Shimshon Pincus, ga'avah, Shekhina, en od milebado"
+  },
+  {
+   "at": 94,
+   "title": "Anavah as the Center of Tefillah",
+   "about": "humility in prayer, recognizing Hashem, praise before asking"
+  },
+  {
+   "at": 289,
+   "title": "Bowing for a Regular Person, Kohen Gadol, and King",
+   "about": "bowing in Amidah, Gemara rules for king and Kohen Gadol"
+  },
+  {
+   "at": 431,
+   "title": "Lowering Ourselves Before Hashem",
+   "about": "hakhna'ah, physical bowing versus exercise, relying only on Hashem"
+  }
+ ],
+ "unsupported": [
+  "role",
+  "book",
+  "shimshon",
+  "opposes",
+  "center"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the role of anavah in tefillah based on the book Shearim BaTefilah by Rav Shimshon Pincus. He explains how ga'avah opposes the purpose of creation and explores the Gemara regarding bowing in the Amidah for a regular person, a Kohen Gadol, and a king. He explains that bowing is an act of lowering ourselves before Hashem to recognize that all berakhot come from Him.",
+ "subjects": [
+  "Shearim BaTefilah",
+  "Rav Shimshon Pincus",
+  "Ga'avah and the Shekhina",
+  "Anavah in tefillah",
+  "En Od Milebado",
+  "Bowing in the Amidah",
+  "Bowing of a Kohen Gadol and a king",
+  "Hakhna'ah before Hashem"
+ ],
+ "questions": [
+  "Why does the Gemara say Hashem and a person with ga'avah cannot live together in the world?",
+  "How does humility give strength to a person's prayer?",
+  "How do the bowing rules in the Gemara differ between a king, a Kohen Gadol, and a regular person?",
+  "What is the meaning behind bowing during the Amidah?"
+ ],
+ "quality": "good",
+ "terms": "hashem person hes tefillah bow concept lower dont ourselves someone amidah bowing comes feel humility prayer sometimes thats world yourself beginning feels good hashems need nothing power powerful realize therefore time against another asking back bows entire feeling haughty humble less nowadays recognize take teach thank theres youre ben berachot besides better blessed chesed class coming common creation doesnt end every front full fully gaava gadol gemara give god great greater greatness help idea israel king kohen level life lowering mitzvot modim morning opposite order people persons place pushes realizes regular shefa show situation stand tells tremendous wall weve whatever without yeshua ability able absorb action add ain anav anava anavah ani announcing applies around attributes avot away baal baalam baruch based become begin beracha berachah big brings call cannot cause central certain choice clarity clearly coexist come contradiction control creator day denominator detail donated exact exercise explained explanation fact finishes focus forget gaavah given gives goal hachnaah hakadosh halakha hamstrings heart hearts height helpless hinders hoarding however humbled imagine important instill interesting introduction inyan job klum knows koach ladur lebado legs lev lie looking lora lulim make makes man masha meet megale megami message might needs never nishmat oneness oxymoron physical pink pinkas point points possible praising prayers purpose pushing rabbi rabbis rav reason reasons recognition refer refuah rely reveal sefer selma send shanim shechinah shemish shemmeh shul shurama sign sik single situations smart sore source speak special specific spoken straight stretching studying talent talking teaching tefilah theyre thought thrown tiffy times todays torah tremendously trying understand unfortunately vaat vehu wake wealthy welcome wise wonderful yekholin yemarath yimaz yoga zero",
+ "words": 1307,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
