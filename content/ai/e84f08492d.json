@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:mu2sz8i6b",
+ "title": "Amidah: The Spiritual Meaning of Standing in Tefillah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Pinchas and the Language of Amidah",
+   "about": "Sefer Sha'arim BaTefillah, Pinchas praying, standing as prayer"
+  },
+  {
+   "at": 49,
+   "title": "Standing Versus Sitting",
+   "about": "accepting work, lowering oneself, breaking down physical wants"
+  },
+  {
+   "at": 142,
+   "title": "Hovot HaLebabot and Hitbatlut",
+   "about": "giving the soul to Hashem, standing as prayer, feeling like zero"
+  },
+  {
+   "at": 245,
+   "title": "Standing as a Level of Nebuah",
+   "about": "Avraham Abinu standing before Hashem, Nebuah and tefillah"
+  },
+  {
+   "at": 336,
+   "title": "The Rambam and the Nabi's Connection",
+   "about": "the Rambam on thoughts, trembling of a Nabi, soul connecting to Hashem"
+  }
+ ],
+ "unsupported": [
+  "posture",
+  "state",
+  "experienced",
+  "prophets",
+  "versus",
+  "hovot",
+  "halebabot"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the spiritual meaning of the Amidah in tefillah based on the Sefer Sha'arim BaTefillah. He discusses why standing is itself a form of prayer that shows a person breaking down physical desires to serve Hashem. He also connects the posture of standing in prayer to the state of Nebuah experienced by Avraham Abinu and the prophets.",
+ "subjects": [
+  "Sefer Sha'arim BaTefillah",
+  "Pinchas standing in tefillah",
+  "Meaning of standing versus sitting",
+  "Standing as a form of prayer",
+  "Hovot HaLebabot on prayer",
+  "Hitbatlut before Hashem",
+  "Avraham Abinu standing before Hashem",
+  "Tefillah compared to Nebuah",
+  "The Rambam on where a person's thoughts are"
+ ],
+ "questions": [
+  "Why do we stand during the Amidah rather than sit?",
+  "How is the physical act of standing itself considered a prayer?",
+  "What does the Hovot HaLebabot teach about kavana in tefillah?",
+  "In what way is the Amidah connected to Nebuah?"
+ ],
+ "quality": "good",
+ "terms": "hashem tefillah person amidah front nebuah thats youre prayer connection ready standing body connected nothing physical stand concept entire level moment show whatever form give himself means needs total wants work world avinu begins break class comes coming end even feel feels good great high inyan itself jump languages life mind neshama nibuah omed ourselves pinchas pray saying similar somewhat soul source speak supposed tells thank tremble weve whos word abraham accept achai afternoon almost amida army available avraham breakdown breaks brother btefilah burden called chava climax close closeness come connecting day desires doesnt donated elokim enak every exactly explained explains falem focuses found general gets greatness hazeh heavy hes higher hitbat holding israel kalot kavanatenu kavanaugh kiim killed king kinhas lashon learn lecha lepne levavo levels literally loot lower lshonot mabshim machnia makes mentioned middle morning mouth nabi nefesh nipazuk odenu olam opening opposite part pasuk people persons praise prayed prerequisite problems question rabbi rabbis rambam rather reach reaches reason represents rest sefer separating serve shaarim shinfinkas should showing shows sit sits sitting soldier souls stepping still stone stood strength studying teach tefillot tell theres theyre thinking thinks though thoughts throw time times todays totally unique used veevraham vevraham vimevatel vivian vraoi vyaamod welcome wherever whole wife without wonderful words worthy yoke zero",
+ "words": 1043,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

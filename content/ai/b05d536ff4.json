@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:rb48dxqyu",
+ "title": "Hilkhot Tefilah: Trembling and Shaking During Prayer",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Chiluy and Trembling in Prayer",
+   "about": "Sefer Shearim BaTefillah, chiluy, shaking, Moshe Rabbenu"
+  },
+  {
+   "at": 97,
+   "title": "Standing in Front of Hashem",
+   "about": "trembling before Hashem, Shekhinah, Matan Torah"
+  },
+  {
+   "at": 143,
+   "title": "The Responsibility of Tefillah",
+   "about": "Chet HaEgel, prayer responsibility, avoiding plan B"
+  },
+  {
+   "at": 282,
+   "title": "Toiling and Breaking the Body",
+   "about": "toil in Torah, neshama, physical body barrier"
+  },
+  {
+   "at": 333,
+   "title": "Tsetel Katan and Physical Motions",
+   "about": "Rabbi Elimelech, Tsetel Katan, praying with all strength, bowing"
+  }
+ ],
+ "unsupported": [
+  "references",
+  "noam"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains why people shake and tremble during tefillah, based on Sefer Shearim BaTefillah by Rav Shimshon Pinkas. He discusses standing before Hashem, carrying the responsibility of prayer, and breaking the physical barrier of the body to connect to Hashem. He also references Moshe Rabbenu's prayer after Chet HaEgel and the Tsetel Katan of the Noam Elimelech.",
+ "subjects": [
+  "Rav Shimshon Pinkas",
+  "Sefer Shearim BaTefillah",
+  "Meaning of chiluy",
+  "Shaking during tefillah",
+  "Moshe Rabbenu",
+  "Chet HaEgel",
+  "Toil in Torah",
+  "Breaking the physical body",
+  "Tsetel Katan",
+  "Bowing and shaking in prayer"
+ ],
+ "questions": [
+  "What is the meaning of chiluy in tefillah?",
+  "Why do people shake back and forth while praying?",
+  "How does Moshe Rabbenu's prayer after Chet HaEgel illustrate responsibility in tefillah?",
+  "Why does a person need to break the physical body to connect to Torah and tefillah?",
+  "What does the Noam Elimelech write in the Tsetel Katan about prayer?"
+ ],
+ "quality": "good",
+ "terms": "person hashem tefillah torah bones able body break front physical hes fire praying responsibility awesomeness pray prayer speak theres tremble connected explains hard means ourselves shake success toil another awesome barrier breaks bring brings carrying chiluy comes connection dont entire explanation fear feel gemara greater ground hell however inyan learn learning moment moshe needs part people plan reason shaking shekhinah should shoulders side sometimes spiritual standing strength take tefillot thank thats trembles trembling understand using vayichal weve whos works world abraham acquire acting afterwards alaynou allah answer answered antsy appeasing aspects back balance ben better bnai bow bowing breaking burning call called case certain chet chibu chilui claims class connect connecting curing dancing day died doctor donated doomed easier elu end even example existence explaining explanations feels fever field find finished first forth full good goof great greatness hadesi haegel hanging happening healed hearts higher himself humbling imagine israel kaparaah katan kinds king letter level makes malimalech matan matzliach meaning medicine meeting melech melting mentioned mevatel mincha mishmat mitzrayim morning motions mountains moving nation nava need neshama neshamat night non number order past persons physicality pinkas piyus plant planting plows plus pocket prayed prays present presents price put rabbeinu rabbi rabbis rav real realize reasons reminds revealed salvation second secret seeds sefer separates shaarim shakes shako shimshon sick small soften someone soul stands studying sugh supposed teach teaches tefilot theyre though time today trembled tremendous tsetel type understanding view wants welcome whats wonderful word work yanov yeshua yet zion zochet",
+ "words": 1076,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

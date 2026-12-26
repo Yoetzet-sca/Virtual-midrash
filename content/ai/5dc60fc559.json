@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:pp5tv4btc",
+ "title": "Shaarim baTefilah: Serving Hashem vs. Serving Oneself",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Purpose of Aliyah LaRegel",
+   "about": "Aliyah LaRegel Bet HaMikdash Rav Pinkus"
+  },
+  {
+   "at": 140,
+   "title": "Doing the Will of Hashem",
+   "about": "Rav Huna servant and master center of life"
+  },
+  {
+   "at": 230,
+   "title": "A Test for Serving Hashem",
+   "about": "friendship analogy happiness in misvot motivation"
+  },
+  {
+   "at": 328,
+   "title": "Tefillah and Personal Needs",
+   "about": "Zohar parnasa sadness praising the King"
+  }
+ ],
+ "unsupported": [
+  "book",
+  "pesah",
+  "instead"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the book Shearim BaTefillah by Rav Pinkus and the reason for going up to the Bet HaMikdash during Pesah, Shabuot, and Sukkot. He explains that serving Hashem means focusing on what Hashem wants instead of focusing on personal needs. He presents a test from the Zohar regarding whether a person feels happy during tefillah and misvot.",
+ "subjects": [
+  "Shearim BaTefillah",
+  "Rav Pinkus",
+  "Aliyah LaRegel",
+  "Bet HaMikdash",
+  "Pesah, Shabuot, and Sukkot",
+  "Rav Huna",
+  "Serving Hashem",
+  "Zohar",
+  "Tefillah and happiness"
+ ],
+ "questions": [
+  "Why did the Jewish people go up to the Bet HaMikdash for Aliyah LaRegel?",
+  "Why did Rav Huna cry when reading the pasuk about appearing before Hashem?",
+  "How can someone know if their tefillah is focused on Hashem or on personal needs?",
+  "What does the Zohar say about people who study Torah despite their troubles?",
+  "Why do people sometimes feel sad when they begin tefillah?"
+ ],
+ "quality": "good",
+ "terms": "hashem person serving beit hamikdash need pray thats means moment serve should youre yourself come feel service start wants dont friend good relationship tefillah tells test always difficulties even find foundation greatest hashems life people rabbi seen serves shem theyre whats associate blessings brings cares change changes enjoy every filled forgetting great happy imagine jewish malachim purpose reason remember supposed theres thinking time times try used using view whole word zohar able aliyah aliyal allah along amazing answers applies around ask asking aspects bat bayit begging believe berachot bethlehem bow bring bshemcha bsimchat called caught center children clarity class comes completion connections cry day different difficult distance doesnt donated draw ebed emphasis enjoyable enjoying entire exact famous favor feelings focused forgets front gemara god haav hakhayim hakodesh hand hardships hatorah health heart hes holding however ibn inside king kurban laregel leroto leud lines litmus longer look lucky master merkaz meshem metzapelo midayek mimeinu mitzvah mitzvot moments morning moshem necessarily nehnev never osek osik ourselves paisuk parnasah parnassah pasuk persons pesach physical pincus pinkas place point points powerful praise praying question raa rabbo raeh rav ravuna read received refua regal remembrance ruach sabir sad sadness sake sama sarot second servant shalom shavuot shearim shekhinah shelemut simple sit situation sometimes speak spiritual stand studying sukkot tefilah thank today todays torah truly welcome whos wonderful work works world yet yeterakhek zebed",
+ "words": 1196,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
