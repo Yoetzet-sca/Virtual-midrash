@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6pjuNtDWOJIfEQwUj9nuk6",
+ "title": "Rabbi Ike Hanon – Pesahim 52a-52b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Understanding Rebbe Yehuda and the Dates of Saad",
+   "about": "Ravina, bi'ur, dates, leaves, thorns, accessibility"
+  },
+  {
+   "at": 338,
+   "title": "The Three Regions for Bi'ur",
+   "about": "Mishna Shebiit, Yehudah, Eber HaYarden, Galil, Rambam"
+  },
+  {
+   "at": 492,
+   "title": "Sub-Regions: Rashi and Tosafot",
+   "about": "Rashi, Tosafot, mountains, valleys, plains, topography"
+  },
+  {
+   "at": 866,
+   "title": "Derivation from Wild Animals in the Field",
+   "about": "Pasuk, behemah, hayah, distance animals travel"
+  },
+  {
+   "at": 961,
+   "title": "Bi'ur for Produce Brought Away from Israel",
+   "about": "Tanakhama, Rabban Shimon ben Elazar, be'arsekha"
+  },
+  {
+   "at": 1099,
+   "title": "Story of Rav Safra and the Barrel of Wine",
+   "about": "Rav Safra, Rav Huna, Rav Kahana, Rabbi Abbahu, Rav Yosef"
+  }
+ ],
+ "unsupported": [
+  "carrying",
+  "derivation",
+  "brought",
+  "away"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Gemara on Pesahim 52a and 52b, focusing on the rules of bi'ur for Shemitah produce. He reviews explanations by Rashi and Tosafot about the three regions and sub-regions in the land of Israel based on where wild animals feed. The class concludes with a story of Rav Safra carrying Shemitah wine and deciding which opinion to follow for bi'ur.",
+ "subjects": [
+  "Bi'ur for Shemitah produce",
+  "Dates in Saad",
+  "Food accessibility and thorns",
+  "Three regions: Yehudah, Eber HaYarden, and Galil",
+  "Rashi and Tosafot on sub-regions",
+  "Topography: mountains, valleys, and plains",
+  "Wild animals and domestic animals",
+  "Bringing Shemitah produce back to Israel",
+  "Rav Safra and his barrel of wine"
+ ],
+ "questions": [
+  "When does a person have to do bi'ur on dates during Shemitah?",
+  "How does the Mishna in Shebiit split the land of Israel for bi'ur?",
+  "How do Rashi and Tosafot explain the three sub-regions?",
+  "Does a person who leaves the land of Israel with Shemitah produce have to return it for bi'ur?",
+  "Why did Rav Safra follow Rav Huna regarding his barrel of wine?"
+ ],
+ "quality": "good",
+ "terms": "regions three sub theres animals eat region thats israel last cant side dates dont meaning rav back rabbi rashi runs still hes eating saying walk doesnt mishnah remove run yehudah gemara shemitah tanakhama continue even keep long means sense whats yehuda according bring difference eastern far first fruit galil land masechet pasuk theyre thorns based ben different food fruits hunah idea jordan makes place uda wild wine yerushalayim yosef amar certain city criteria didnt end explains feed following goes inaccessible leaves line made make mountains north ones ran ravina rebbe stop sure tosafot tradition type valleys west whole word youre aharon biur called camels careful central course date divided domestic exiled explain figs follow hand icah lenient life look main name page part practical produce remember saad sheba take thank third though traveling use within able accessible achat already ambiguity answer anybody aratot armisna ask asked asks available azad baaretz baartzecha barrel behemoth behind big bottom bred chachamim comes commentary cut day distance divide else every explained explanation fall field final find fun gone good halakha half happens hava house israeli kalu kare kept left listen live machlok nabi next nunbet order party plains point put quoted rashbagh ravinas repeated resettled safra saw seem settled shalosh shamita shefela sheviyit single sorry south story teach top topography tribes trying understand vachat wait went yuda yudah 50b 52a 6th abachimon abandon abba achloket adds aetzecha afatah agrees ahat always amad amarilu amen america ammar amongst amos amru amunbet another anyway anywhere apparently arasol area argue argues arguing asher ashid ashir asol assume atam attempt avhu avkanah azhar baadet bahar bahimah banned banshimon barhanina baruchva bchol becomes beetwood behade behadeh benches bengam bercecha bet better beudah bible bidaita bishop biud biuri broken bud bummed bunch call came camel care change chaya chilling chumal commander considered considers continues covered dead decide defend den derasha destroy didav dipping disagree disagreed disagreement double dribiyav dshmiya east ebed eber eden edible either elazad elazar elev elsewhere emek entire equal established ever exactly except exist expert expression extra famous fictive fields fig figure filled flatbush follows friends galuyot gamliel gamlielomer gave gemita gettable give gmanach great group grow grown guess guy haa hama hamekel hamudaleth hanakama hanetanae happen harabayit hard harder havasr haya hayaden hayar hayav heahela huda huh huu ika ike ill iman inside internal interpret interpretation inventory joke kaful kahana kahanah kamad kana katan kiss knew kol krah kribish kuntas labiyur later laws leading learn learned learns leave lebiur lechut lehemineh lerav levayad liel listening literally living love machlokah machloket magilo mahluket makil manjimun masechon material meant mearetz measher mekel mentioned meshom mishah mishna mistake moed momen moshe mount mountain mouth move mugamal musaf nafak named need none normal norse nowadays nun nunamubet ochlin oclin offense often omer opinion opposite orders oretz ownerless pag palm palms past pasukah pechol people peresha perfect perosh physically pickable piece presence promised prugta pumidita questions quote quotes rab rabban rabbeinu rambam randomly rashbog ravhuna ravika reacquire read real rehava remaining removing repeat respect restaurants restrictive ripping river rosh rule ruling salaretz sarcastically sawd school sea seva shall shalom shaping shebebayit shekhle shemalaya shemur shenemar sheyewu shviit simon sing sketch somebody somewhere son southern span speaking species specifically stav stick strict stuck student subdividing suggests svad talk talking tanaim tanakamah tanakh tanana tasted technically tell temple temporarily therefore theyll thought throw time times took topographies torah torahs tosafon travel traveled trees try tveria tzecha unclear used uses vahat veelecha veevir versus vgalil vlama vshalosh walking wasnt wed werent whatever whoever whos women wooden words work worry worshipped write yatosafot year yehudav yeshua yesterday yishu yisrael youll youve zero אמרו הרצות ולמה לביעור שלוש",
+ "words": 3755,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:039JfGdPMVIZGSXfJTeoXw",
+ "title": "Hobot HaLebabot Episode 12",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 46,
+   "title": "The Gate of Reflection",
+   "about": "Hobot HaLebabot and recognizing Borei Olam"
+  },
+  {
+   "at": 95,
+   "title": "Tov Adonai Lakol",
+   "about": "divine goodness and people not seeing it"
+  },
+  {
+   "at": 142,
+   "title": "Reason One: Wanting More",
+   "about": "relative happiness and first fruits"
+  },
+  {
+   "at": 292,
+   "title": "Reason Two: Taking Gifts for Granted",
+   "about": "thinking Borei Olam owes us"
+  },
+  {
+   "at": 345,
+   "title": "Reason Three: Bad Events and Viktor Frankl",
+   "about": "viewing suffering and negative reactions"
+  },
+  {
+   "at": 443,
+   "title": "Recognizing Daily Goodness",
+   "about": "saying thank you to Borei Olam"
+  }
+ ],
+ "unsupported": [
+  "oneself",
+  "urges",
+  "listeners",
+  "events"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the gate of reflection in Hobot HaLebabot, focusing on recognizing the goodness Borei Olam infuses into the world. He explains three reasons people walk around like blind people who do not acknowledge what God gives them, including comparing oneself to others and taking gifts for granted. He also discusses Viktor Frankl and urges listeners to say thank you to Borei Olam.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Gate of reflection",
+  "Tov Adonai Lakol",
+  "Bikurim and the farmer",
+  "Relative happiness",
+  "Viktor Frankl",
+  "Gratitude to Borei Olam"
+ ],
+ "questions": [
+  "Why do people struggle to recognize the goodness of God in their lives?",
+  "What three reasons does Hobot HaLebabot give for not acknowledging what God gives us?",
+  "Why did the farmer bringing first fruits lose his joy when looking at his neighbor?",
+  "What did Viktor Frankl say about suffering?"
+ ],
+ "quality": "good",
+ "terms": "god goodness farmer take dont first happy writes chavot gives granted bad day grow halevavot lives next olam should thank understand acknowledge always borei coming doesnt gods happiness looking opportunity people reason recognize appreciate every forward fruits good hamikdash happen life move negative owe theres today world able around baruch beit born bushels certainly come everyone eyes fact famous gifts hakadosh hope humbling infused initially jacqueline kindness meaning never number particularly pasuk ralph relative sponsored suffering thrilled torah abundantly acknowledging across actions adar adonai amara amount apparently ask asks author away awesome barminaan basis baskets become begin begins bet beth bikurim bitter bitterness blind bold bore bring brings bzat came capacity cashed catalyst causes change chapter chesed city class classes clear closer command commanding corner created creations crop daily derasha deserve difficult dirasha discussed disdain dissatisfaction dissatisfied dissipated door else embedded end enough entitled everybody examination experiences fantastic feel finished focus focusing forbid frankl fruitful gate given godil goes gratitude guy halivarot hashem helps hen hes high holocaust honor however idea incredibly individual innate instead ive ivrim katuv keep kemoshe kitavo knew kolulot kulam lakol learned level maalotan make mans matter mature mehavin merit mihakiran mine minute mishrashim mizvav moment necessarily need nobody obvious omar originally otherwise overlook owes parashat particular person picking point possibly purim put rabbis ready reaped reasons recognizing reflect reflection reminds rubam salient saw search second seeing shushan simply single spite statement stop street suddenly survivor symbol taken takes talked talks tehillah terzi tet therefore third though thought three tov towards tremendous tshikulimitzvot unfortunately unity use vav viktor vim walk ways weeks went whatever whats wisdom wonderful year חושבים טובה לזולתם שהם שיש",
+ "words": 1245,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

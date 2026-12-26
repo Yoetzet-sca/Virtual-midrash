@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0p7PC7VorHOPGW6tAzpRGM",
+ "title": "Daily Mishna #36: Berachot 6:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Blessings after the seven species",
+   "about": "Three opinions on berakha aharona and the seven species"
+  },
+  {
+   "at": 58,
+   "title": "The opinion of the Hakhamim",
+   "about": "Me'en Shavosh, Al HaMihya, Al HaGefen, and Al HaPerot"
+  },
+  {
+   "at": 111,
+   "title": "Rabbi Akiva on cooked vegetables",
+   "about": "Birkat HaMazon when satiated from vegetables"
+  },
+  {
+   "at": 170,
+   "title": "Blessings on drinking water",
+   "about": "Drinking water to quench thirst and Rabbi Tarfon's opinion"
+  }
+ ],
+ "unsupported": [
+  "follow",
+  "bore",
+  "category"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 6:8, focusing on which blessings follow foods such as the seven species of the Land of Israel, mezonot, vegetables, and water. It explains the views of the Hakhamim, Rabbi Akiva, and Rabbi Tarfon on Birkat HaMazon, Me'en Shavosh, and Bore Nefashot. The lesson concludes by reviewing the normative Halakha for each food category.",
+ "subjects": [
+  "Mishna Berakhot 6:8",
+  "Seven species of the Land of Israel",
+  "Birkat HaMazon",
+  "Me'en Shavosh",
+  "Al HaMihya and Al HaGefen",
+  "Rabbi Akiva on meals of vegetables",
+  "Blessing on drinking water",
+  "Rabbi Tarfon on Bore Nefashot"
+ ],
+ "questions": [
+  "Which blessing does the Mishna discuss saying after eating fruits of the seven species?",
+  "What did Rabbi Akiva say about making a meal of cooked vegetables?",
+  "Why does a person only say a berakha on water when drinking to quench thirst?",
+  "What blessing did Rabbi Tarfon say on water?"
+ ],
+ "quality": "good",
+ "terms": "hes allah israel thats eat need order species three water whatever akiva ala bekat bread cut land meal mechya therefore youre according achalta amazon amuel berachot besabata cooked doesnt drinking eating eats end even food gefen hahamim hashem item lack may mishnah opinion ounce pasuk person previous rabag reason rebiya satiated seven shehakol should tabazon terms theres thirst throat uberachta vegetable wine works yav abridged achal acharav active afiyo amazona answer applies apply bar behesronan berachah berakhah berkat bitata bittah bkatamazon bless blessed blessing boren breakdown care chill command continues court created creations creatures crucial decide depending disagrees discussed dont else enjoyment extreme fashod figs first fon foods fruits general good grain grapes haaretz hachamim haet hakamim hakol halakha hamazon hanonah hat hatoba help holds homunim ibi includes insignificant itd kalkala katamazon kivas korit kovea live long machloket maisonot mazon medicine meen meenchalosh mevarek mezono mezonot mishnakintinzinses mishnat mishnayot mistake murele nefashot normative omev opposed ounces pachot passage perot phara pira pleasure pomegranates praised provided quench quenching rabot rather rbitafon rebhi rebi reviit rishilofet saying seuda shavosh shellak shes since somebody someone specific still taking talfon tarfon taste tenura thank though tool type uberachtah vechaltavah vehu verachah version vsabbah warrant yabedvarot zatani",
+ "words": 708,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
