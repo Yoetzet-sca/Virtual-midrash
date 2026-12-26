@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3YxszlhD6Q13MmUS3c7IwF",
+ "title": "Hobot HaLebabot Episode 36",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Distinguishing Bittahon from Emuna",
+   "about": "Hobot HaLebabot, trust in Borei Olam, Bittahon, Emuna"
+  },
+  {
+   "at": 50,
+   "title": "Inner Peace Through Trust in Borei Olam",
+   "about": "tranquility, inner peace, trusting Hashem"
+  },
+  {
+   "at": 95,
+   "title": "The Cracked Wells in Yirmiyahu",
+   "about": "Yirmiyahu, freshwater spring, cracked wells"
+  },
+  {
+   "at": 145,
+   "title": "Relying on Strength, Intellect, and Money",
+   "about": "intellect, physical strength, wealth running dry"
+  },
+  {
+   "at": 269,
+   "title": "The Pitfall of Subservience to People",
+   "about": "flattery, subservience, achieving true confidence"
+  }
+ ],
+ "unsupported": [
+  "distinction",
+  "bittahon",
+  "relying",
+  "rather",
+  "placing",
+  "introduces",
+  "arise",
+  "developing",
+  "complete",
+  "need",
+  "overcome",
+  "distinguishing",
+  "yirmiyahu",
+  "pitfall",
+  "subservience"
+ ],
+ "claims": [],
+ "summary": "This class examines the chapter on trust in Borei Olam from Hobot HaLebabot, explaining the distinction between Bittahon and Emuna. It explores how true tranquility comes from relying on Hashem rather than placing confidence in wealth, intellect, physical strength, or other people. It also introduces the challenges that arise in developing complete trust and the need for tools to overcome them.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Bittahon and Emuna",
+  "Trust in Borei Olam",
+  "Yirmiyahu",
+  "Inner peace and tranquility",
+  "Relying on wealth and physical strength",
+  "Subservience from trusting people"
+ ],
+ "questions": [
+  "How does Bittahon differ from Emuna?",
+  "What are the consequences of placing trust in wealth or human strength?",
+  "Why does relying on other people lead to flattery and subservience?",
+  "How does trust in Borei Olam bring true inner peace?"
+ ],
+ "quality": "good",
+ "terms": "trust borei olam put putting hes vlo always baruch built chapter constantly eventually feel hashem money people puts sense support true whatever worshipping writes believe certain chavot cracked discuss else faith find freshwater give god hakadosh inner left myself peace person run someone spring themselves theyre thinking wants wells writing abundance adam adunah against agree alahem alim argue asaami avodat baadunah bag become begins believing belohim benefit benefits bithahon blessed brings build bvilti cant challenges comes committed concept confidence confused continue continues course day decided devices disappear disappears discussed discusses done dont dry easier efforts empty emunah ends enlav essentially even evils examples exists fact first flattering fulfills full gets great haftachato hageveri halavot happens harmony holding implement inevitably instead intellect inyana kimishenei lahem later leaking learn leave liish literatsot livnei loktam madmo mankind may meaning melehem might mimach mivtacho move must nation navigate needle next nothing number obstacles order oti ourselves part particular pasuk physical point pray problem problems promise raot resources rest rich shavua shehavoteach shelo sherivtach shtaim situation sold solely space strength subservient supposed takes talk televavot tell thought tires tools tov towards tranquility truly trusting vhaya vshelo vyihiyeh wash water whoever whole worn worry yaavden yaavod yachanif yacheh yachideho yakeve yamiyahu yaskim yira yivienu youre zulato",
+ "words": 810,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

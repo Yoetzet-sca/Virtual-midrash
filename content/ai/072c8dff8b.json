@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6hc45aFGBJXChAJPDsYP7u",
+ "title": "Rabbi Ike Hanon – Pesahim 58a-58b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Afternoon Tamid Slaughtering and Offering Hours",
+   "about": "hours for the afternoon Tamid on weekdays and Shabbat"
+  },
+  {
+   "at": 109,
+   "title": "Abaye on Musaf and the Bazichin Spoons",
+   "about": "order of Korban Musaf and burning the Bazichin spoons"
+  },
+  {
+   "at": 211,
+   "title": "Rava and Concern for Meat Spoiling",
+   "about": "Rava interpretation and concern about meat spoiling"
+  },
+  {
+   "at": 374,
+   "title": "Afternoon Tamid Schedule on Shabbat",
+   "about": "slaughtering hours for the afternoon Tamid on Shabbat"
+  },
+  {
+   "at": 431,
+   "title": "Individual Korbanot and Schedule Consistency",
+   "about": "concern that kohanim make a mistake regarding individual korbanot"
+  }
+ ],
+ "unsupported": [
+  "understand",
+  "argument",
+  "consistency"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Gemara regarding when the afternoon Tamid is slaughtered and offered on Shabbat and weekdays. He presents how Abaye and Rava understand the argument between Rabbi Yishmael and Rabbi Akiva regarding moving the afternoon Tamid earlier. The discussion examines the order of the Korban Musaf and the Bazichin spoons, concern about meat spoiling, and individual korbanot.",
+ "subjects": [
+  "Afternoon Tamid",
+  "Korban Musaf",
+  "Bazichin spoons of levona",
+  "Rabbi Yishmael",
+  "Rabbi Akiva",
+  "Abaye and Rava",
+  "Meat spoiling",
+  "Individual korbanot"
+ ],
+ "questions": [
+  "At what hour was the afternoon Tamid slaughtered and offered on weekdays and on Shabbat?",
+  "What is the argument between Rabbi Yishmael and Rabbi Akiva regarding moving the afternoon Tamid earlier?",
+  "Does the Korban Musaf come before or after the Bazichin spoons of levona?",
+  "Why is there concern about meat spoiling when slaughtering earlier?",
+  "How do individual korbanot affect the schedule for the afternoon Tamid?"
+ ],
+ "quality": "good",
+ "terms": "pesach weekday time saturday thats falls half shabbat tamid regular hours akiva earlier worried friday make rabbi arguing earliest erev hour meat mishnah musaf seven spoiling bazichin beerav beref cant come dibi dont eight ere fell possible procedure spoons theres theyre yishmael youre 6th 7th able according afternoon anyway back barullah bchol bishmael bring brought burned cause concerned day eidah eret even figure general interpretation kach kamar korban korbanot means moved musafim musafin nibiyaki nothing offered order practically rabaa reason saying shemael siduro six slaughter slaughtered talking theyll trying vaheyi whether yubi 14th abayas ago agrees akivas alamot aleph amar amarava amod answers aparim apple argue argues asks beshabbat bmichmar boiling bringing bsabbat bshabbat bsvaka bzichin called came chet comes confused consistent cook cooking days delay devote different distributed doesnt done dream ereti everybody exact explains extra garden generally give gives goes habayah hachikamal haki halakhically hall hapesach hes hidrobe holds individual interpret ishmael jizara kasavar keep kifla kisidro lechem levona maat machok mahlak mara meaning meats mention midah misha mistake nabi niddarim night nine october offer omer ones opinion page part people plucked pulls qalani race rav rava recording reporting review rush sabah schedule schools sharing shechaliyot shes shmael shmuel shulchan siduroh since tafsi taken talked tell thank thereby though till turning tveref universal vpesach vudor wednesday week weekend whole words worry yibat yibyot yishma zichin zoramiyah",
+ "words": 1309,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

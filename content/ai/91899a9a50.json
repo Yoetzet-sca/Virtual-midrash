@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7dgmFAlfVEQu06VONW1Ojp",
+ "title": "Daily Mishna #60: Peah 1:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Peah After the Field Is Cut",
+   "about": "giving one-sixtieth to poor people after harvesting"
+  },
+  {
+   "at": 103,
+   "title": "Smoothing the Pile and Terumot UMa'asrot",
+   "about": "calculations before and after smoothing over produce"
+  },
+  {
+   "at": 231,
+   "title": "Making Produce Ownerless",
+   "about": "ownerless food before and after the pile is smoothed"
+  },
+  {
+   "at": 276,
+   "title": "Feeding Animals",
+   "about": "giving meals to animals before and after the pile is smoothed"
+  },
+  {
+   "at": 328,
+   "title": "Replanting Produce in the Field",
+   "about": "Rabbi Akiva and Hakhamim on planting untied crops"
+  },
+  {
+   "at": 375,
+   "title": "A Kohen Buying from the Threshing Floor",
+   "about": "buying produce before smoothing to keep the gifts"
+  },
+  {
+   "at": 472,
+   "title": "Hekdesh and Redemption",
+   "about": "redeeming produce made holy for the Bet HaMikdash"
+  }
+ ],
+ "unsupported": [
+  "creates",
+  "rules",
+  "redemption"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 1:6 and the stage at which smoothing over a pile on the threshing floor creates an obligation for Terumot UMa'asrot. It discusses situations where a farmer cut an entire field without leaving Peah, made produce ownerless, fed animals, or replanted crops. It also explains the rules when a Kohen buys produce on the threshing floor and when items made Hekdesh for the Bet HaMikdash are redeemed.",
+ "subjects": [
+  "Mishna Peah 1:6",
+  "Peah",
+  "Terumot UMa'asrot",
+  "Smoothing the pile on the threshing floor",
+  "Ownerless produce",
+  "Feeding animals from harvested crops",
+  "Rabbi Akiva",
+  "Hakhamim",
+  "A Kohen on the threshing floor",
+  "Hekdesh and redemption for the Bet HaMikdash"
+ ],
+ "questions": [
+  "What must a farmer do if he cut down his entire field without leaving Peah?",
+  "How does smoothing over a pile of produce affect the obligation to give Terumot UMa'asrot?",
+  "Can someone feed animals from harvested food without calculating Terumot UMa'asrot?",
+  "What is the dispute between Rabbi Akiva and the Hakhamim about replanting produce?",
+  "May a Kohen buy crops on the threshing floor to keep the gifts for himself?",
+  "How does smoothing a pile affect food made Hekdesh and redeemed from the Bet HaMikdash?"
+ ],
+ "quality": "good",
+ "terms": "give pile person kohanim hes allowed field giving obligated cut smooth already include produce take beit make mishnah dont food kohen people poor smoothing wants youre calculation didnt doesnt floor hamikdash maasrat peah smoothed still thats threshing 60th back calculate end farmer harvested keep leviyim maasot maasrot made plant smooths top akiva animal becomes bought buy case discount entire equation example ground himself item leave leviim levim motu ownerless part pea portion question terumot though time tirumotu 160th animals away bananas big buckets buying came cant come continues count crops edible even hamikdashs hands happened hefkeh items laws maaswat means mojta moment negligent obligation opinion point possession processed rabbi realizes redeem replanted saying somebody terms theyre tirumah turned whatever worked wrong adds afterwards alef amount aniim aniyim another anybody applies approaches argue ate automatically bad banana basis beautiful better brought buys called clear collect comes coming consider couldnt cutting dashed deal deductible deducting done eating else ends eventually exempt farmers feed feeding foods full gave gifts given gives hachamim hachemim hagorin hakamim happening happens happy harvesting hekdesh hell hethked holy hundred ill included inedible instead instituted intricacies kernels kicks last leaves levi maasurat makes making masechet meal motor motto myself never pah parts pay paying perek permanent piah planted podeh potentially processing put ready rebi redeemed remainder removed rest rich rip sacred separated shilakhu since situation sixtieth special stage stalks sure talking terumoto terumotu themselves therefore theres theyll tiramotu town treasury trouble untied vav velevi werent whatevers without worth",
+ "words": 1698,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

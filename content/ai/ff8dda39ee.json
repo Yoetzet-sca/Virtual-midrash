@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:768rUe5dI36v8wffLvpUtS",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 1 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Series on High Holiday Tefilot",
+   "about": "Rosh Hashanah, Yom Kippur, Sidur, Shalosh Regalim"
+  },
+  {
+   "at": 50,
+   "title": "Agricultural and Historical Events of the Regalim",
+   "about": "Pesah, Shabuot, Sukkot, Korban HaOmer, Shete HaLehem, harvest"
+  },
+  {
+   "at": 169,
+   "title": "Rosh Hashanah and Kippur Compared to the Regalim",
+   "about": "Adam HaRishon, Moshe Rabbenu, second tablets, Bet HaMikdash"
+  }
+ ],
+ "unsupported": [
+  "combine",
+  "differences",
+  "dates",
+  "requirement",
+  "appear",
+  "compared"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton begins a series on the tefilot of Rosh Hashanah and Yom Kippur. He compares the Shalosh Regalim—Pesah, Shabuot, and Sukkot—which combine agricultural and historical events, with Rosh Hashanah and Yom Kippur. He points out differences in dates, the requirement to go to the Bet HaMikdash, and how they appear in the Torah.",
+ "subjects": [
+  "Shalosh Regalim",
+  "Pesah, Shabuot, and Sukkot",
+  "Korban HaOmer and Shete HaLehem",
+  "Rosh Hashanah and Yom Kippur",
+  "Creation of Adam HaRishon",
+  "Moshe Rabbenu and the second tablets",
+  "Ramban",
+  "Aliyat HaRegel and Bet HaMikdash"
+ ],
+ "questions": [
+  "How do Pesah, Shabuot, and Sukkot combine agricultural and historical events?",
+  "How do Rosh Hashanah and Yom Kippur differ from the Shalosh Regalim in the Torah?",
+  "What historical event is connected to Moshe Rabbenu on Yom Kippur?",
+  "What differences exist regarding going to the Bet HaMikdash on these holidays?"
+ ],
+ "quality": "good",
+ "terms": "hashanah kippur rosh days holidays day torah different thats beginning celebration event historical pesach sukkot yom agricultural clearly elul holiday shavuot significant dont events fruits harvest keep qurban represents season theres theyre three times additionally barley bringing comes coming creation dry end even exactly five forgiveness good haomed high israel jewish mentioned mind mishnah month moshe outside rabbeinu seven simcha summer sun tefilot throughout time wheat whereas world youre 15th 16th adam adin aliyad amban amongst another apart argument assumption based begin beit biblical bounty bring calendar came category celebrations clear come commemorate commemorating concept conjunction connect continents continue count dashalosh definitely desert differentiates discuss doesnt dried dual egel egypt eight eighth every far food foods forward gather great greatest growth haazif hamikdash happening harishon harvested hashem hearts hence hopefully idea ill importing individually instance interesting itself journey known land last later leave leaving left length lubs made mahluket matan may middle minutes mishal mitzvah moment months morning naeh necessarily never new next nisan obligated obviously offer offering omed order parashah parashat pause people peoples petzach point prayers praying probably processed psesah quote rabbis rain rainy receiving recording regalim regel represent rest sacrifices saying seasons second secondly seem series shifar shtehalechem sidur silly simple sin since sojourning special store symmetry tablets takes text therefore tishrei understand use wet whats winter year",
+ "words": 808,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

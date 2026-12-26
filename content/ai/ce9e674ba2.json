@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:z8sif628h",
+ "title": "Malkhut: The King's Role",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 46,
+   "title": "Concept of Gematria and Im Hakolel",
+   "about": "Gematria as part of Hohmah and being off by one"
+  },
+  {
+   "at": 138,
+   "title": "The Mashal of the Shulhan",
+   "about": "Five pieces of wood and the numerical value of Shulhan"
+  },
+  {
+   "at": 282,
+   "title": "Malkhut and Creating a New Reality",
+   "about": "How Malkhut brings independent components together"
+  }
+ ],
+ "unsupported": [
+  "components",
+  "demonstrates",
+  "individual",
+  "unite",
+  "completely",
+  "entity",
+  "drawing",
+  "parallel"
+ ],
+ "claims": [
+  "\"Rabbi Mizrachi explains the concept of gematria im hakolel using the mashal of a table and its components.\" Rabbi Mizrachi is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Mizrachi explains the concept of gematria im hakolel using the mashal of a table and its components. He demonstrates how individual parts unite to form a completely new entity, drawing a parallel to the concept of Malkhut.",
+ "subjects": [
+  "Malkhut",
+  "Gematria",
+  "Im Hakolel",
+  "Mashal of a Shulhan",
+  "Letters of Shulhan",
+  "Shabbat"
+ ],
+ "questions": [
+  "What is the concept of im hakolel in gematria?",
+  "How does a table illustrate the idea of parts forming a new entity?",
+  "What is the gematria calculation for the word Shulhan?",
+  "How does the mashal of a table explain the concept of Malkhut?"
+ ],
+ "quality": "poor",
+ "terms": "pieces table five wood leg malchut new shulchan chet concept gematria people shabbat speak together besides create explain explains hear independent inyan item king kolel letters made matria nothing nun part set theres using word add amed among anun arranged aside board bring brings called certain chochmah come comes course creation day discussing doesnt ever example form four gemaggia gematrias good itself joke kole lam lamed legs letorvata lost maala marketa mashal may means medina morning nice nope parts perfect place plus put question reality separate separately sometimes somewhat specific take thats theyre top torah totally uchan union weve wonderful works בתוך המו חולה ישראל שאל",
+ "words": 618,
+ "language": "ko",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

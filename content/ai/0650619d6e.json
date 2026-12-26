@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0wCfcHzNm0I5RHW6vppyYq",
+ "title": "Rabbi Moshe Tobal – Connection of Behar and Bechukotai & Beracha | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The three-year berakhah for Shemitah",
+   "about": "Shemitah food and questions on Torah berakhot"
+  },
+  {
+   "at": 93,
+   "title": "Netilat Yadayim, Hafetz Hayim, and Hazon Ish",
+   "about": "abundant water, wealth, and spiritual calculations"
+  },
+  {
+   "at": 248,
+   "title": "Testing Hashem with Ma'aser and Sedaka",
+   "about": "Ma'aser, testing Hashem, and emunah"
+  },
+  {
+   "at": 344,
+   "title": "Connecting Behar and Behukotai with Akhav",
+   "about": "Behar, Behukotai, Yehoshua, and Akhav"
+  },
+  {
+   "at": 496,
+   "title": "Erekh Apayim and the bigger picture",
+   "about": "delayed outcomes, curses, berakhot, and balance"
+  }
+ ],
+ "unsupported": [
+  "netilat",
+  "abundant",
+  "occur",
+  "expected",
+  "affect",
+  "unique",
+  "account",
+  "erekh",
+  "apayim"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses why the berakhah for keeping Shemitah or washing netilat yadayim with abundant water does not always occur as expected. He explains teachings from the Hafetz Hayim and the Hazon Ish about how personal zekhuyot and divine calculations affect these outcomes. He also examines Ma'aser as the unique place to test Hashem, and connects Behar and Behukotai through the account of Akhav and Eliyahu.",
+ "subjects": [
+  "Shemitah and the three-year berakhah",
+  "Netilat Yadayim with abundant water",
+  "Hafetz Hayim on wealth and washing hands",
+  "Hazon Ish on conditions for berakhot",
+  "Ma'aser and testing Hashem",
+  "Akhav and Eliyahu",
+  "The rebuilding of Yeriho and Yehoshua",
+  "Behukotai and Tokhaha",
+  "Erekh Apayim and divine balance"
+ ],
+ "questions": [
+  "Why does the Torah state that keeping Shemitah brings three years of food if that does not always occur?",
+  "How does the Hafetz Hayim explain why washing hands with abundant water does not make every person rich?",
+  "Why does Hashem say to test Him regarding Ma'aser and Sedaka but nowhere else?",
+  "What argument did Akhav present to Eliyahu about the curse of Yehoshua and the words of Moshe Rabbenu?"
+ ],
+ "quality": "good",
+ "terms": "happen hashem torah youre thats answer question rabbi curse please test year years yeshua doesnt give giving rich sure three wanted always away barachot bigger didnt happened hes moshe person picture rabbeinu rabbis saying telling achav berachot bracha good made saw seven teach wants water abundance agave akhav ashirut avodah bahar big bring came carefully chaim chavetz city come course curses delicate dont eliyahu else emunah everywhere famine food haftach hands hashems heard keep keeping kids look maser meaning name place problem rain row sent seventh shemitah should shouldnt sons story subject talks tap thank thought try tzedakah wash whole without work works yericho zara zichuyot 30th 60th 6th 70th 7th 80th aam acting addresses afternoon ahavtacha anonymous another anyone arashah asha asked avel avi bahai balance baruchot bay bechokotai benun benuns bera berachah berakhah berakhav berashiyot best bichonu bill biracha biyur bothering brach brachah brahah brought build building builds built buns calculations certain chayim chazamish chere chil children chomesh chotam choth classes coincidence comes command connecting crap date destiny destroyed details dew die died donated done doors easier eif eighth eliana eliaun erechafayim even everyone everyones evil extremely feel fifth first floor friend gave getting gives god gotzeh grandma great greater guy hafetz halakhah head heart hell hey history honor hung ill ish karmel kayim kayyem khazon kilalot kill later layadayim leanings level light lord mahabdil making matam menachem minor month muna myself nabi nava need needs nithilat obvious opposite overall pacha pant parasha people planting point police poured public raoi reason results sack saud sea sees shiva shivakal similar sitting someone son speaking started style subjects sufficient talking talon talor taolui tapped telloy tells thinking third time toch tokacha toward true turns tzaddiqah understand understood vasefer viti washes week weeks weimah whatever whats whos worked working yadam youll zedaka zekut zot",
+ "words": 1471,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
