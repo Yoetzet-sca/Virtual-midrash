@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1FLhsZ2syFFw5lsQKtYfit",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 1 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Selichot",
+   "about": "purpose of Selichot Elul Kippur"
+  },
+  {
+   "at": 70,
+   "title": "The Ran and Moshe Rabbenu",
+   "about": "second Luchot Rosh Hodesh Elul"
+  },
+  {
+   "at": 138,
+   "title": "The Kaf HaHayim and Creation",
+   "about": "creation embryo flood desert"
+  },
+  {
+   "at": 186,
+   "title": "Structure of Selichot and Piyutim",
+   "about": "poetry rabbis Spain core prayers"
+  },
+  {
+   "at": 239,
+   "title": "Core Prayers of Selichot",
+   "about": "Vidui attributes of mercy Avinu Malkeinu"
+  }
+ ],
+ "unsupported": [
+  "referring",
+  "breaks"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton introduces the Selichot prayers said from Rosh Hodesh Elul through Kippur. He explains why these days focus on Rahamim and Selicha, referring to the Ran and the Kaf HaHayim. He then breaks down the core elements of the prayer, including Vidui, the attributes of mercy, and piyutim.",
+ "subjects": [
+  "Selichot",
+  "Rosh Hodesh Elul",
+  "Moshe Rabbenu",
+  "Second Luchot",
+  "Ran",
+  "Kaf HaHayim",
+  "Vidui",
+  "Piyutim",
+  "Tahanun",
+  "Avinu Malkeinu"
+ ],
+ "questions": [
+  "Why do we start saying Selichot from Rosh Hodesh Elul?",
+  "What reason does the Kaf HaHayim give for praying across 40 days?",
+  "What are the core prayers found inside Selichot?",
+  "Where did the piyutim in Selichot come from?"
+ ],
+ "quality": "good",
+ "terms": "days hashem number thats first idea kippur silihot luchot second sili therefore core day god hoth new prayers understand coming create creation mercy piyotim saying spain theres went asking aspect basis begins brings chot concept confessing daily elul every expanded explain follows forgiveness gives good heart helping historically itself make moshe need next order ourselves pashanu rabbis reasons recording ruler secondly sense set silichot silly sins soul structure surrounding tifila tifilot time vidwi wants whats world written yom youre 1200s 1300s abide acknowledging added addition albert almost amisal anna attempting attributes avin avinu avit aware basic become becomes behave behavior better body broken call came certain chodesh come commit comprised confess confession continue covenant creating daraan david demonstrates desert different discussion earlier elements embryo enable end era even everybody explaining five flood forgives form formation four generation giving gods goes golden happening hatanu hatati havlad hayim hearing hopefully human important inside introduce kafah kernel kneged lastly later life main major majority makes malkeinu mandates meaning means mechila melech mention minhaag minute month mood morning obviously perspective pew plus poetry point possible pray praying prays pretty primarily project properly puts rabbeinu rabbi rahamim rains realize reason receive recreate regeneration religious renews rid rosh rules seliha seton several shema sileo silihal simultaneously sliha someone special start started sure tahanun takes talk talking team teshuva tifilo times told tomorrow try trying upcoming video whos within womans work years yitzchel yitzirat youll",
+ "words": 866,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

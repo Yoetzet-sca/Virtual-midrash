@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5jFUwT6JemoWb01ZovgDkk",
+ "title": "Rabbi Albert Setton – Parshat Eikev | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reward and Exile in Vehaya Im Shemoa",
+   "about": "Shema, Vehaya Im Shemoa, misvot, tefillin, mezuza, long life, exile"
+  },
+  {
+   "at": 102,
+   "title": "Rain in Eretz Yisrael Versus the Nile River",
+   "about": "Eretz Misrayim, Nile River, mountains, rain from shamayim, Hashem watching"
+  },
+  {
+   "at": 152,
+   "title": "How Misvot Impact Life on the Land",
+   "about": "Rain, fruit of the land, performing misvot, staying on the land"
+  },
+  {
+   "at": 198,
+   "title": "The Triangle of Torah, Am Yisrael, and the Land",
+   "about": "Moshe Rabbenu, Am Yisrael, Eretz Yisrael, Torah, Hashem's blessing"
+  }
+ ],
+ "unsupported": [
+  "ekeb",
+  "unlike",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton compares the paragraph of Shema with Vehaya Im Shemoa in Perasha Ekeb, noting that Vehaya Im Shemoa mentions long life on the land or exile based on doing the misvot. He explains that Eretz Yisrael needs rain, unlike Eretz Misrayim with the Nile River, because Hashem is watching over the land. Moshe Rabbenu combines this into a triangle of Am Yisrael, Eretz Yisrael, and the Torah.",
+ "subjects": [
+  "Perasha Ekeb",
+  "Shema and Vehaya Im Shemoa",
+  "Misvot of Tefillin and Mezuza",
+  "Long life and exile from the land",
+  "Eretz Yisrael and Eretz Misrayim",
+  "Rain and the Nile River",
+  "Hashem watching over the land",
+  "Moshe Rabbenu",
+  "Triangle of Torah, Am Yisrael, and Eretz Yisrael"
+ ],
+ "questions": [
+  "Why does the paragraph of Vehaya Im Shemoa mention reward and exile on the land while Shema does not?",
+  "How does the water supply in Eretz Yisrael differ from Eretz Misrayim?",
+  "What triangle of connection does Moshe Rabbenu describe in Perasha Ekeb?"
+ ],
+ "quality": "good",
+ "terms": "land mitzvot yisrael hashem torah idea eretz parashat rain triangle youre adds come dont god life long need paragraph parashah shamoah shema blessed combining connected dependent earlier fulfill give hashems live moshe rabbeinu reminds shemaa thats therefore three watching water add adonai adoreshota amen answer artists asher audits bring cant cell changed coming complete constantly create decide describe different discussing doesnt edith editing editz egypt elohecha elukicha end ene establish exiled eyes familiar filling floor foot forth fruit gave getting giving ground halaadit hashim hayayim hes however impact instance israel jewish kicked kimei learned limtada luch maan mentions mezuzah mitzrayim mitzvah mountain mountains nation nile order pasuk people performed picture pishukim pisukin presence promised rainfall rather relationship repeated reward river rivers shamaib shamaim sheba shemua special starting sudden talks tamid tefillin theres time tishnayim unique upon vayan vayem vehayaim vhayin weeks whether wind yibu yimebnechim yimechim",
+ "words": 563,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

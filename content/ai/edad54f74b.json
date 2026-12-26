@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:10ohNylhWrnQDhlQ9vZMJU",
+ "title": "Daily Mishna #47: Berachot 8:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Candle and Spices of an Oved Kokhavim",
+   "about": "Ner sheShabbat, parties of idol worshippers, Havdala"
+  },
+  {
+   "at": 63,
+   "title": "Candles and Spices for the Dead",
+   "about": "Candles lit for honor, spices meant to cover bad smells"
+  },
+  {
+   "at": 115,
+   "title": "Benefiting from the Fire",
+   "about": "Hana'ah from the flame, distinguishing fingernails and flesh"
+  }
+ ],
+ "unsupported": [
+  "outlines",
+  "aside",
+  "rule",
+  "blessing",
+  "custom"
+ ],
+ "claims": [],
+ "summary": "This class explains the Mishna in Berakhot regarding candles and spices that cannot be used for Havdala. It outlines why items used on Shabbat, items connected to idol worship, and items set aside for a corpse cannot be used. It also discusses the rule to benefit from the flame before blessing it and the custom of looking at one's fingernails.",
+ "subjects": [
+  "Mishna Berakhot 8:6",
+  "Havdala candle",
+  "Besamim",
+  "Oved Kokhavim",
+  "Ner sheShabbat",
+  "Spices for a dead body",
+  "Candle lit to honor the dead",
+  "Benefit from the flame"
+ ],
+ "questions": [
+  "Why can a person not use the candle of an Oved Kokhavim for Havdala?",
+  "Why are spices used for a dead body unfit for Havdala?",
+  "Why is a candle lit in honor of a corpse not used for Havdala?",
+  "When is someone allowed to say the blessing over the fire at Havdala?",
+  "Why do people look at their fingernails during Havdala?"
+ ],
+ "quality": "good",
+ "terms": "candle allowed use used dead havdalah light therefore benefit body designated give idol mishnah shabbat spices abu besamim bessamin dazara different fingers fire forth jew kochavim mesibot nier non order smell thats types whole achah assume bad behind benachah berachah besameen bessamim bore candles cant ceremony comes commanded comments common concept connected corpse cover creates days distinguish else esh exclusively fingernails flame flesh gemara general good haddalah halakha hanaa honor idea idolatry illumination item itself kochabim laws lighting likewise lit means met mivadachim near neer neid nothing ones oreha oud oved ovet owned parties party person practice probably purpose put puts rested ruling serve shelevde specifically spice stam stop talk talking terms theres throws times tries unique working worship worshipper",
+ "words": 497,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

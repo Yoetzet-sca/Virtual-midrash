@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:47yJKpPwoAniAEW5QEhKo7",
+ "title": "Rabbi Ike Hanon – Pesahim 55a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Melakha on the Eve of Pesah",
+   "about": "Mishna review, Yehuda and Galil customs, Bet Shammai and Bet Hillel"
+  },
+  {
+   "at": 101,
+   "title": "Minhag or Halakha",
+   "about": "Question on minhag and osrim, Rabbi Yohanan, two Tanaim"
+  },
+  {
+   "at": 146,
+   "title": "Yehuda and the Land",
+   "about": "Yehuda and Shomron, names of places in Israel"
+  },
+  {
+   "at": 338,
+   "title": "Rabbi Yehuda and Rabbi Meir on Local Practice",
+   "about": "Braita dispute, following local custom, isura and minhag"
+  },
+  {
+   "at": 488,
+   "title": "Weeding on the Thirteenth of Nisan",
+   "about": "Rabbi Yehuda on pulling plants, Korban HaOmer, hadash and yashan"
+  },
+  {
+   "at": 730,
+   "title": "Counting Three Days to Take Root",
+   "about": "Three day count before the sixteenth, work in the Galil, day and night"
+  },
+  {
+   "at": 926,
+   "title": "Ravina on Partial Days",
+   "about": "Counting partial days, planting on the thirteenth, Rabbi Yohanan upheld"
+  }
+ ],
+ "unsupported": [
+  "fourteenth",
+  "uses",
+  "thirteenth",
+  "land"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara on Pesahim 55a regarding doing melakha on the fourteenth of Nisan in Yehuda and the Galil. He examines why the Mishna mentions minhag and also uses the word osrim, presenting Rabbi Yohanan's explanation about Rabbi Meir and Rabbi Yehuda. He explores a teaching about weeding on the thirteenth of Nisan to replant grain before the Korban HaOmer, explaining how different answers account for the days needed to take root.",
+ "subjects": [
+  "Pesahim 55a",
+  "Melakha on the fourteenth of Nisan",
+  "Yehuda and the Galil",
+  "Bet Shammai and Bet Hillel",
+  "Rabbi Yohanan",
+  "Rabbi Meir and Rabbi Yehuda",
+  "Korban HaOmer",
+  "Hadash and Yashan",
+  "Taking root in three days",
+  "Ravina"
+ ],
+ "questions": [
+  "Why does the Mishna describe work as a minhag but then quote Bet Shammai saying osrim?",
+  "How did work practices on the eve of Pesah differ between Yehuda and the Galil?",
+  "Why did Rabbi Yehuda specify weeding on the thirteenth of Nisan instead of the fourteenth?",
+  "How many days does grain need to take root before the Korban HaOmer to become yashan?"
+ ],
+ "quality": "good",
+ "terms": "14th day thats hes 16th 13th work mishnah days didnt yehuda galil night allowed place rabbi root yudah full question theres bank partial west different even plant reb talking 15th call dont korban minhag take word yashan back bet cant case custom haomer jews meaning shammai three working yehudah youre asur bring brought hold holds meir melacha need places second should time according author authored called coming count doesnt farmers field halacha halakha jordan judea line osrim people pesach still takes whole worked wrote area barley calls chatzot comes considered end explains first four genius give hadash implies irrelevant israel live living locations make must name nisan north prohibited proof pulled puts real rebbe rubio saying shimon sudden thank took tried use used wide writing yochanan yohanan always anyway arabs asad ask avshashat beautiful beit better bishloshah borders braita bringing came care contradiction counting dependent dirt dry east excited following gman ground haomed happens harbi harvest hatzadiq huda ibi initially kev local lord manual matter means melachan mention new news normal obviously old owns permitted planted planting pre qurban ravina ready rebiyudah refer replant ribi shamayi shechem significant sounds started surah tana tanah tanaim teeth theyre tit tons transition udah understand using wanted wants wasnt weigh went wet whatever whether whoever works world year 12th 50a abimeir ago agu aleph allow amachlok amar amarava amaravah answers anymore arab areas argue argues arveh asked association authors bagalil bagaliyoshano baked bdikah bechema believe belonged beth bethuel beti betilel biohanans biyochanan bmira bte buddha building calling cement change changed chapter chevron city come conclude connection conquered contradict couple court current customs cut dan deadline deen desert die din directions dives ear eat elected ended enosin erev eve events every everybody excuse extra families farmer favor fights find flourish follow funny galileo galio gemara gets given gmana gmanah gmara gmarah god goes government grafting grain guy guys haachatot habachvelah hadzot hag haggid halayla hametz haminakesh hanavi haoman hashayh havet heamud hero hilil holding huckabee illegal implied impossible including instead instruction instructions isuraah itself jerusalem jewel judean kaamar kaleliyah key kibet kish knows korvana least lechem lel lenient long loosen machloket machmir mahmir making makom marava matters maximum meirat melachah melachon melchah melchizedek mentioned mentioning mentions midhag might mikelal min minha minhaag minhad minhaga minhah minot mishnayor mistake mostly muddy mutar names needed neighborhood nicht nobody noon number nun nuna omer option order part perfectly picked picks piece plants please pockets pointed possible power practice praise previously problem psachim pulling put quran rahel rav ravah reason rebi rebihudas rebu rebuda recap reconciliation recorded referring repeat represents responds ripped river ruling safest samaria samarian sayyid secretary sefirat settlement settling shamayim shana shanu shara share shas sheikh shemaim shomeran show significance smart soil somebody somethings sorry start starts state stay stole stop strict subsequently subtle sue sunrise sunset supreme sure survived taking tanayim teaches team thatll therefore thought thread throws transactions transitioning tremendous true trump usually vhai view viuda vsho wait weed weeding whats wheat whos within won wont words write years yesterday yet yisura yosef yot youd youll yuda",
+ "words": 3054,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

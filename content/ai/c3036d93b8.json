@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:623vk8szr",
+ "title": "Parashat Bereshit",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Technology and the Nations in Abodah Zarah",
+   "about": "Steve Jobs, reward, nations claiming infrastructure for Torah"
+  },
+  {
+   "at": 142,
+   "title": "The Brisker Rav on Bishbil Reshit",
+   "about": "Beresheet, purpose of creation, why the nations were fools"
+  },
+  {
+   "at": 248,
+   "title": "Gold in the Bet HaMikdash",
+   "about": "Perashat Teruma, four hundred kilos, why Hashem made gold"
+  },
+  {
+   "at": 357,
+   "title": "Rav Shmuel Birnbaum and Technology",
+   "about": "ocean parkway, tall buildings, purpose of technology for Torah"
+  },
+  {
+   "at": 409,
+   "title": "The Hafetz Hayim and the Aron",
+   "about": "Etz Hayim Hi, Uzzah, Torah holding up the world"
+  },
+  {
+   "at": 559,
+   "title": "Rabbi Tatz and the Purpose of Life",
+   "about": "Oxford machine, hamster wheel, working, learning Torah"
+  }
+ ],
+ "unsupported": [
+  "accounts",
+  "aron",
+  "tatz",
+  "stresses",
+  "meant",
+  "enable"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains that Hashem created the world for the Torah and the Jewish people, examining a Gemara in Abodah Zarah and an explanation from the Brisker Rav on Perashat Beresheet. He discusses accounts involving gold in the Bet HaMikdash, Rav Shmuel Birnbaum in the city, Uzzah and the Aron in the Navi, and a story from Rabbi Tatz. He stresses that all things in the world, including technology and work, are meant to enable people to learn Torah.",
+ "subjects": [
+  "Perashat Beresheet",
+  "Masekhet Abodah Zarah",
+  "The Brisker Rav",
+  "Bishbil Reshit",
+  "Reward and intention",
+  "Perashat Teruma and gold for the Bet HaMikdash",
+  "Rav Shmuel Birnbaum",
+  "The Hafetz Hayim",
+  "Uzzah and the Aron",
+  "Mashal from Rabbi Tatz"
+ ],
+ "questions": [
+  "Why does Hashem call the nations fools instead of liars in Masekhet Abodah Zarah?",
+  "What does the Brisker Rav explain about Bishbil Reshit in Perashat Beresheet?",
+  "Why did Hashem make so much gold in the world if the Bet HaMikdash only required four hundred kilos?",
+  "What did the Hafetz Hayim learn from the story of Uzzah and the Aron?",
+  "What point does Rabbi Tatz illustrate with the machine that recharges itself?"
+ ],
+ "quality": "good",
+ "terms": "torah hashem world people purpose theres able learn gold theyre life created around beit entire support thats time end jewish kilos reward sometimes built fools hamikdash lie means should work youre called chaim come doesnt dont gemara goes guy hes itself jobs money rabbis reshit steve tells tree understand uzzah aaron back battery box bridges creation didnt different explains famous heard hold huge machine midrash mind order person question rabbi realize rest roads seems shotim technology tell walks went whole ask bad bathhouses building buildings call certain city comes concept creations day died eden energy explain finally gan give happens holding invented lab liars look looking millions mitzvah navi never ourselves oxford parasha parashat powers recharge refers refocus returned romans somewhat subway supports table told week whats yeshiva yisrael addresses agala ago alam another answer anyone asks assume available avodah based became become beginning believe bereshit bet bidia biriah birnbaum bishbil bnai break bring briska brisker business businesses busy came cant carry cart catch chafet chafetz chidush clear coffee collect college coming connected constantly course create creating creator days decided demand deserve differences distract donate emptiness enough etz even everybody exactly face first floor focus fool foolish forget four front gavad gave gehinam giving good goyim hamikdamsha hamster hand hard hashems hat hazai held help hii himself holds huh idiot important impossibility infrastructure intentions internalize involved iphones ive keep keeps kimba kingdoms known knows laboratory lamachazi liar lifes list looked lying made make man mashallah mashiach meeting metal meyer middle might million mir mishra months motor moving nabi named nations need needed nice nothing number ocean olam ones oxymoron parkway parts pay pevishim philanthropist pieces place pounds power powerful put questions rav reach reason recharges recharging relax remind respond revolves rosh roshmul run runs sabbaths sake saying scared second sees sell serious sheba shmuelam shouldnt show simple since sing slip song sorry source speak spent spread stairs standing start started stories story stuff supporting sure tachlita tadzoi taken takhlita tats teruma therefore though today tomorrow touch train true truth try universe university used vacation vacuum void wagon walked weekend weeks werent wheel whereas white wing word working wouldnt wow yetzirah yinyan youll yourselves zarah zero",
+ "words": 2142,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

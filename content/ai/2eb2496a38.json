@@ -1,0 +1,55 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4rQjGuwXbsuqmL1fBXKCul",
+ "title": "Daily Mishna #45: Berachot 8:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reasons for Mayim Aharonim",
+   "about": "Mayim Aharonim, Birkat HaMazon, Melah Sedomit"
+  },
+  {
+   "at": 45,
+   "title": "Bet Shammai: Sweeping Before Washing",
+   "about": "Bet Shammai, sweeping the house, bizuy okhalin, kazayit"
+  },
+  {
+   "at": 139,
+   "title": "Bet Hillel: Washing Before Sweeping",
+   "about": "Bet Hillel, shamash, talmid hakham, pieces of bread"
+  }
+ ],
+ "unsupported": [
+  "danger",
+  "disagreement",
+  "occurs",
+  "avoid"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berakhot 8:4 concerning Mayim Aharonim after finishing a bread meal. It explains the Gemara's reasons for washing, including respect for Birkat HaMazon and the danger of Melah Sedomit. It then presents the disagreement between Bet Shammai and Bet Hillel on whether sweeping the house occurs before or after washing hands to avoid bizuy okhalin.",
+ "subjects": [
+  "Mishna Berakhot 8:4",
+  "Mayim Aharonim",
+  "Birkat HaMazon",
+  "Melah Sedomit",
+  "Bet Shammai",
+  "Bet Hillel",
+  "Bizuy Okhalin",
+  "Shamash"
+ ],
+ "questions": [
+  "What are the two reasons given by the Gemara for washing Mayim Aharonim?",
+  "Why does Bet Shammai require sweeping the house before doing Mayim Aharonim?",
+  "How does Bet Hillel prevent water from ruining bread left on the floor?",
+  "What qualification must a shamash have according to Bet Hillel?"
+ ],
+ "quality": "good",
+ "terms": "person bread food theres bigger first mayim kazayit nervousness aharonim beit hillel salt sweep thats therefore according allowed maharonim mishnah pieces waiter water gemara hands house make may pick piece smaller approach bizuy brings destroy god inedible knows lord ochalin ones reason remove respectful saddam separate shammai sure talk town use wash worshiping acharonim afterwards already amharitz arguing berkat bet betchamai betel beth bilqat bizui blind brkata certain chalin concern considered continues crumbs destruction didnt disgracing doesnt dropped eat entire even eyes finishes firstly floor foods forbid goes hakham hamazon hashash hebet hot issue kach kamazon last layadain lean lowe macharonim maimaharonim makabadin making manner mazor meal melah meshna morning obligation onto opposed ounce pinyin possible pray prohibition reasons regular removed rishonim room sedomit separately serving shamash shemaya situation situations spill spilled spoke strong sweeps table talmid tefillah though tilat touch touched touching treats used using washing watch whos wont yadaim youre אומר",
+ "words": 686,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

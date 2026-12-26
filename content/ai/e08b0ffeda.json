@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5mCXdbXnoNljZyq6luZ79k",
+ "title": "Rabbi Joseph Dana – Berachot 16b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Berachot 16b",
+   "about": "Keryat Shema and personal prayers after the Amidah"
+  },
+  {
+   "at": 58,
+   "title": "Verses from Tehillim on prayer",
+   "about": "Beshimkha esa khappai, korban, and Olam HaBa"
+  },
+  {
+   "at": 270,
+   "title": "The Rambam and the fixed Amidah",
+   "about": "Why fixed prayer was created and the loss of personal talk"
+  },
+  {
+   "at": 431,
+   "title": "Prayers for students and peace",
+   "about": "Love, brotherhood, peace, and Torah students"
+  },
+  {
+   "at": 575,
+   "title": "Rabbi Yohanan on Galut",
+   "about": "Asking Hashem for mercy and redemption from exile"
+  },
+  {
+   "at": 797,
+   "title": "Rav's prayer for life and health",
+   "about": "Hayim arukim, good health, livelihood, and fear of sin"
+  },
+  {
+   "at": 991,
+   "title": "Rabbi's prayer and Antinonus",
+   "about": "Protection from brazen people, bad neighbors, and Roman guards"
+  },
+  {
+   "at": 1230,
+   "title": "Rav Safra on peace and learning",
+   "about": "Peace in heaven, peace among rabbis, and Torah lishma"
+  }
+ ],
+ "unsupported": [
+  "verses",
+  "instituted",
+  "individual",
+  "sages",
+  "health"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana examines Berachot 16b, discussing verses in Tehillim about Keryat Shema and Tefilla bringing satiation like a korban. He explains why a fixed Amidah was instituted and why various rabbis added their own personal words at its conclusion. The class reviews the individual prayers of sages including Rabbi Yohanan, Rabbi Hiyya, Rav, Rabbi, and Rav Safra.",
+ "subjects": [
+  "Berachot 16b",
+  "Keryat Shema and Tefilla",
+  "Tehillim",
+  "Comparing prayer to a korban",
+  "The Rambam on fixed prayer",
+  "Personal prayers after the Amidah",
+  "Rabbi Yohanan on Galut",
+  "Rav on a good life",
+  "Rabbi and Antinonus",
+  "Rav Safra on peace and Torah lishma"
+ ],
+ "questions": [
+  "What does the verse in Tehillim teach about saying Keryat Shema and Tefilla every day?",
+  "Why did the rabbis set a fixed structure for the Amidah?",
+  "What personal requests did Rav make at the end of his prayer?",
+  "Why did Rabbi ask Hashem for protection even though Antinonus provided guards?",
+  "What did Rav Safra pray regarding students who study Torah not lishma?"
+ ],
+ "quality": "good",
+ "terms": "life hashem prayer dont torah allow people rabbi youre thats bad every words following live next personal peace reasons world good theyre ability alright exactly god rabbis thank amidah amongst even friend give korban learn learning prayers put shalom shema start talk time wrong big certain come coming deal deserve embarrassment end fixed front involved look means multiple neighbor real save students throw use youll always amar antinonus around bless bringing call consistent day embarrassed fear finish haba hands hes impact jewish judgment level lift lord lost negative page person praise rav realize renanot sin someone soul stop studying sudden sure talking thankful turn yourself zohim able abundance add adonai ahava another automatically back basis beautiful benefits body brought cases connection continue correctly dealing definitely destroyed dwell eloheinu encounters eventually everyone exile eyes fat fathers feeling fighting filled full goodness great guarded haki heart helev help honor hope huh ill israel jews kid king knowing lishma long losing love main make may mercy minutes morning name occupation olam omdim pasuk piece pious quality reap rebbe redeem redeemed roman saved seluta session set shehidat sing structure take tefillah therapy theres theyll though times touch tov try trying understanding upon used wake watch whether whole yochanan access act acting adapt adapted address adeshen adroa ahmad aina alav already amarach amida amudet ancestors answer anxieties anybody anymore aosetis appointed appreciate arokim arshi asking attendance away azad azar azhar bakasha bases basic bata batal batar beat bemitsvat bepamalia berachot berakhah beshimcha besides besivte better biel bkola bodys bones bonus book boom bother boundaries brazen bring brotherhood bshah care chaba chafilatons chaim change chasuk chaveh chief class clock clothe clothing coffee confidant continuation continuing continuous conversation covering covers crazy daily damage demsayem deshen didnt die different difficult dim dimmed disrespect disrespectful doesnt done door dots drawback elaborates elu emperor emphasize enthusiasm evil expensive faith falls family famously fanecha farecha feet finished finishes focus forces friendly friendship fulfilled galut game gareden gets getting gift gird gotta government governor grab grace grammar guard habitual hachi hanunim haolam happens happy hashems hate hayah hayim heaven heavens hed heres high hodaya iachem idea imar impactful incorporate influences information inherit insight isa job judgments kaba keryat khafai kippur knock lahakot lakim lano last lawsuit lefanecha legacy legions leilad levavin light likewise lines lips literal looks lose lucky maidikin makes making malachim malah matan matter metaphor midin mishachen moment money mouth myself nabi nation need needs negatives nervous night non nonsense normally nothing opposite otegaz parts passion pasuf pasukrum pazul pepper perfect pesach physical pick point policy politics port portion portions praises praising praying price privilege privileged protect punishment purpose quantity questions quran rabbit rambam rashi reading realms reason rebiel representative reut riches rid rinah role safra satan satiated satiating satiation school seconds sensitivities sentence seth shall shame shamecha sheba sheel shehayu shel shetasim shetitin shirea shotrim shouldnt showing shriq shul siluta sincerity singing sitting somebody someones songs sorry spiritual spirituality stand started strength strong sued support supposed survive taheilim taken teaching tefilah tegat tehillim tell teriyah tet thanking thanks thirds thought thoughts thrown tisban told top tova tremendous trust type tzfuta ulam umanuten umbrella upper vatal vehaolam vesivtei veterbekebogheir vnashkiv vnivsa walk wants weak whatever whats whos widened work working worlds worries worse wrap yahallal yearning yeduhinu yehalil yehashkuu yehidat yehu yet yiranot yiratom yislam yitzat yom zion הזה",
+ "words": 2864,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
