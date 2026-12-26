@@ -1,0 +1,91 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:382609ed-f291-4700-926b-7a57cd265ee8",
+ "title": "Menaḥot 23 - Multi Grain Mixtures",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Adding Oil to Minhat Hote",
+   "about": "Rabbi Yohanan and Resh Lakish on oil on a sinner's meal offering"
+  },
+  {
+   "at": 256,
+   "title": "Mixtures of Dry and Moist Menahot",
+   "about": "Rabbi Yehuda and Tanna Kamma on hareb shenit'arev bebalul"
+  },
+  {
+   "at": 805,
+   "title": "Hibure Olin on the Mizbeah",
+   "about": "oil absorbed in wood and bone attached to meat under a kezayit"
+  },
+  {
+   "at": 1288,
+   "title": "Mishna: Mixed Meal Offerings",
+   "about": "offerings mixed before kemisa or kometz mixed with other flour"
+  },
+  {
+   "at": 1504,
+   "title": "Nullification of Nebela and Shehuta",
+   "about": "Rav Hisda and Rabbi Hanina on mevatel and batel identities"
+  },
+  {
+   "at": 2114,
+   "title": "Testing the Amoraic Dispute Against the Mishna",
+   "about": "applying the rules to mixed menahot and Rabbi Zera's principle"
+  },
+  {
+   "at": 2639,
+   "title": "Kometz Mixed with Tebel and Shirayim",
+   "about": "Rabbi Zera on why kometz and shirayim do not nullify one another"
+  },
+  {
+   "at": 3095,
+   "title": "Spiced Matza on Pesah",
+   "about": "whether cumin or sesame seeds nullify the matza"
+  }
+ ],
+ "unsupported": [
+  "gemara",
+  "meal",
+  "placed",
+  "upon",
+  "elements",
+  "principles",
+  "dispute",
+  "testing",
+  "pesah",
+  "adding",
+  "hote",
+  "olin",
+  "amoraic"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary analyzes Gemara Menahot 23, beginning with the status of a sinner's meal offering that had oil placed upon it and whether attached elements are considered part of the offering. He explores the principles of nullification through the dispute between Rav Hisda and Rabbi Hanina regarding mixtures of nebela and shehuta. The discussion concludes by testing these rules against Mishnaic cases of mixed meal offerings and the law of seasoned matza on Pesah.",
+ "subjects": [
+  "Menahot 23",
+  "Minhat Hote",
+  "Resh Lakish and Rabbi Yohanan",
+  "Hibure olin",
+  "Mixtures of nebela and shehuta",
+  "Rav Hisda and Rabbi Hanina",
+  "Min BeMino and Bitul",
+  "Rabbi Zera on Kometz and Shirayim",
+  "Seasoned Matza on Pesah"
+ ],
+ "questions": [
+  "What is the status of a sinner's meal offering if oil is added to it?",
+  "How do Rabbi Yohanan and Resh Lakish debate whether an attached substance counts toward an offering on the Mizbeah?",
+  "Under what conditions is nebela meat nullified when mixed with shehuta meat?",
+  "What happens when the kometz of one meal offering becomes mixed into another offering or its leftovers?",
+  "Can spices added to matza nullify its status as matza on Pesah?"
+ ],
+ "quality": "good",
+ "terms": "רבה תודה batel therefore become rabbi thats shechuta case matzah nevelah oil should take tebel rav komets שאה mixed nullify burn kometz majority min אבל meat mincha בתל שאלה שבילה שלא תגידו cannot korban shirayim theres רבי comets mizbeach turn קורבן שזה another mevatel mishnah ובואו עוד according doesnt obligation ובחירה שכותה burnt cant chistah even following nebelah shiraim still dont fine fulfill opinion put regarding rule bowl chiyah considered falls follow good itself kolban minority sesame theyre yehuda קומץס תקוד against batele bmino challenge eat never nullified part sense took הוא כתוביות answer blood comments first flower however identity make mino neither nevela owner remainder since spices status talking ובחיר יהודה כתובר קומץ שאי תגיד תמי back gets item mixture question seeds together tumah valid yet youre אמר במינו התנתת ונתאו יגרו לבה שאים תחור anymore anyway apply around big bone btel burning called chanina chista different fell flour follows goes hanina komet komitz kosher matter means portion proper rabbanan rabbis rebichiyah seasoned second shechutah supposed taken whole איבא בון בפני דמו הקטרה וזה ונעת יחנן יפה כמו כמצ לבות לבעלים מיגי מין מינךה מלחת נכמסה נעד עצמה רשקיש שיריים שיריימד שלו שפשטרוי תקשיבו already analyze animal assume batil bemino biminoh bring cases direction eating either else eventually ever explain fact fulfills general gives haktara heres himself interprets keeps laws lecha look makes masah next opposite rebiyudah separated shechitah tashema use whose zera אולין אייל אין בבטל ביודא המשת זרעה חוטה חיבורי חנינה חרב כבסים כשתובות מבטל מזו מלחד נבילה עזינן שלאו שקיש תאו תמיד תנקמה תעבד ahead alibad alright amount amura appearance ask baraytah bekomes belong beshirayim bichanina bimino biudah call certainly comes compare compared consider defend depends designate designated didnt dropped dry ela fits french fries generally give havee hunah ideal interpretation invalid items ketchup kim koaneeam kolmetz last law leftover limb listen longer meant minchaz mitzvah mix mizbach mizbech nemrah nullification offer offering onto overpower patel previous problem rabbanant ratio rebizira regular relatively remove rots sacred saw separate shakish shouldnt sinners situation stable strong tahor tameh taught techila tevel torah whereas wipe within wood word works yehudah אוכנן אולה אולי אותה אחד אידי אינו אלה אליבה אמורה בזו בישלמה במינך בעצם דמינה הקומץ התחלוות התקלמות ואלים ובאי ובחינים ובירת וְה וזו וכנעת ומקטיר ונאמרה ונתערבו ועם ותארפור זרה חייב יותר יחול יקטיר יקריב יתקן יתתתה כאולין כאמר כאן כזאת כמסת כמצט כעולין כשרות להיות מחלוקת מינחה מיני מיתווה מלחה מנחות מנחת מפרשו נבלע נגדוי נוליף נכמסו נקד עבד עבר עושה עכשיו עלות עלי עליית פסולות פתור קומטס רשת שאתה שבחירה שבחירות שיער שמרות שני שנכמסה שעדים שרווי שתפת תבל תקריבות abatelin able allowed alta amar amin amorאים amrishnah animals aniyah answered anywhere arguing assuming attached avad azinan badaita banan banana bazot bchanina bchiyah bealim becomes bedi beginning benevela besheno betela betelot better beudah bihuda biologically bishlamah bishnah bitul black brings brought bshirayim btelot byizera bzera bzoh care chaberoh challenges chaninabav charev chavrita chaya chazi chia chisda chistha chiyas chiyaz circumstance combinations come commis conjunction contains continue cook count cumin damar decides derivation deshrakis detan died difference distinction edible efshad ena end enkomes eno enshirayim entire entity evidently explains explicitly fit food free fresh hakomets haktalah haktar halacha hanameh haninah haninan happen havent hechadeh hold honey huna idea impossible includes indeed isnt itll itza kama kamehitzah kamitsha kebatel kede kemitzah kezayit kezayt kids kodban kohanim kol kolba kolvah komas kometzd komisat korvan kumsa labatil later leaves leemaadelok legal leman lenient limited limits line lmevekebateh long loses maaseh machloket main makhloket makometh matzot meaning mebatel meet might mikmatz mim minchae mineh mishna mixtures moistly moldy mostly must necessarily nevertheless new nitaarev non none nowadays nullifying obligated offerings ones opinions opposed order original otherwise outset parallel parts perfectly permits person pesach peshita plus pot potential potentially pour prohibition proof purta quote rabchistan rabi rather ravuna raw read reason reasoning rebih relevant remaining remember remnants rest return ruin ruling sacrifice sacrificial sanctified saying seed seems shall shel shidaim shireim side similar simply small smells someone sometimes specifically spice squeeze staff subject substance sufficient sugar talks tanaim tanakh techilah tenan though thrown tiv true type types undo versus vmiktir wasnt ways went whats whether without wont wording words wouldnt yaktir yehudas youd yourself yudah zoh אגבי אהחנן אול אולל אומר אופרים איזה אילה איף אירדנטי איתי איתם איתסף אלא אליו אלמנד אלמנדה אסה אפisha אפילו אפשר אקד אתם באמת בבלול בדעיתה בְהּצּקָתָנִילה בואו בווד בוון בורכוין בורנגעדים ביוחד ביוחנן בייח בימין בין בירנת בכמצט בלו בלול בליד במינוהו בניתה בַנקלעקמר בפרבי בקשה ברד ברנת בַשִה בשיירה בתיל דאבה דאמר דאפיש דבסרו דבר דיון דלע דמן דמנחת דמר דער דקומצו דרבנן הדורי הדעדה הוו הווּלַה הווש הוות הויילה הולד הולך הזינן החברו הייתה היכן הכל הלבונה הלוג הלכתכילה המסבייה המעלה העמר הרב השם השמן השקיש התאם התגמות התקטרויבים ואודי ואי ואייל ואירים ואנם ואתם ובדי ובחירות ובחר ובחרניסויון ובי וביוד וביודת וביוחנן ובנות ובןי ובנסקריבות וגשתתו ודשי והעשם ויינסקה וכוינים וכי וכל וכתובה וכתובר וכתיב ולא ולה וליל ולילה ולנט ולפי ולשקיש ומחר ומיזו ומינחת ומעalehu ונחת ונעד ונעיל ונשא ונת ועולה ורבי ורוע ושיריימד ושמחים ושקורת ותיבלה ותנתתת זבייה חזותה חיה חנינאה חנן חרשת חתכותה יבורת יגרווי ידע ידעה יחדן יייה ייתן ילד ימלו יניבל יסים יסתדוי יעבל יפתער יקבל ישירים יתובדי יתובן יתמד כדאטך כדרבי כהבו כזה כזית כזעית כחברותיה כיש כישה כמבטר כמבתל כמובן כמפרש כמצו כמצים כמצת כסל כשששימן כתבלין לבטיל לבי לביוחנן לביטה לוא לוגו לטבלין לטיבלה ליבה לכזית למעדה למען לסיסט לספסותה לסת לצוירים לקומץ לקמוס לקמוץ לרבי לתתתתת מבה מבטליה מבטלין מביטה מבית מבתל מהו מהת מחלכת מיג מיגד מיזבחה מיזה מיין מייסטה מימסע מיץבייה מיצו מיץת מישנה מלבטל מלד מִנא מנחה מסכת מסרחה מרדה מרמדת משחשכו משימו משנה מתנות נאמרה נבי נגדים נדבה נדבר נדלב נולפי נחלוקת נחלנת נמיס נמר נעדכה נעשתה נשתת נתקן נתתתתת סבר ספרט עבנה עגן עדה עדים עודה עולין עזיל עזלינן עליו עמין עמניתית עמר ענמי ענת עצמו ערה עשים פדים פלים פלער פנדה פסול פסוק פעם פרושה פרחה פרים פריש פרעמי פרקולה פשוט פשיטה פתעת קוין קוינגן קומה קומט קומס קומע קומץת קומקס קומת קורבי קורט קשתתה רביוחן רבנן רלטי רמננצת רשכיש שאו שאווי שאווירים שאין שאפשר שבוות שבחלגת שבחקת שבחר שבחת שביבלוי שבנות שדעד שיריימן שכיש שכת שמונן שמי שמלחת שמנוע שמסער שמר שמרו שנה שנית שניתarev שנר שנתערב שעולה שפושה שפיים שפתה שפתרס שפתתתתו שקורת שרדים ששימנו שששימן שתה שתהיה שתהשתה שתם שתפלת תבטה תבטל תביאה תבלין תגדה תגור תגע תגעת תהן תווי תומעתה תוספתה תותלי תחלו תחתתו תיבה תיבן תכו תלחי תלכי תמלת תעת תפה תפלער תפלת תפעס תפעת תפעתו תפת תקטווי תקשיבה תרבונה תרבי תשמעו תשעת תתמר",
+ "words": 6216,
+ "language": "he",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
