@@ -1,0 +1,89 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:4a8CnRaiCYH1I4fUBiwmYs",
+ "title": "Mr. Sammy Saka – Pirke Abot 3:2 “Appreciating Law and Order”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirke Abot 3:2 and Rabbi Hanina Segan HaKohanim",
+   "about": "Introduction to the Mishna, the role of the Segan HaKohanim, and the importance of peace."
+  },
+  {
+   "at": 196,
+   "title": "Praying for the Government and Sukkot Sacrifices",
+   "about": "Prayers for the president, the 70 sacrifices of Sukkot, and Shemini Aseret."
+  },
+  {
+   "at": 353,
+   "title": "The Necessity of Law and Order",
+   "about": "Imagining society without law enforcement and the founding of the United States."
+  },
+  {
+   "at": 554,
+   "title": "Praying versus Trusting the Government",
+   "about": "The Ritva on Malkhut Shamayim, trusting Hashem alone, and personal involvement with state government."
+  },
+  {
+   "at": 702,
+   "title": "Local Community Leadership and Civic Pride",
+   "about": "Councilwoman Gita Kaplan, Mayor Harry Franco, and community involvement."
+  },
+  {
+   "at": 844,
+   "title": "Rabbi Yisrael Meir Lau and Pursuing Peace",
+   "about": "Survival of Rabbi Yisrael Meir Lau, his memoir Out of the Depths, and meeting world leaders."
+  },
+  {
+   "at": 1041,
+   "title": "Appreciating Law, Order, and Ultimate Peace",
+   "about": "Leadership in New York, the necessity of discipline, and looking toward Mashiach."
+  }
+ ],
+ "unsupported": [
+  "obligation",
+  "vital",
+  "necessity",
+  "prevent",
+  "drawing",
+  "distinctions",
+  "political",
+  "placing",
+  "highlights",
+  "lessons",
+  "civic",
+  "engagement",
+  "tradition",
+  "meir",
+  "versus",
+  "pride",
+  "pursuing"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka examines the teaching in Pirke Abot 3:2 by Rabbi Hanina Segan HaKohanim on the obligation to pray for the welfare of the government. He discusses the vital necessity of law and order to prevent chaos, drawing distinctions between praying for political leadership and placing ultimate trust in Hashem. He also highlights lessons on peace and civic engagement through Jewish tradition, personal experiences, and the life of Rabbi Yisrael Meir Lau.",
+ "subjects": [
+  "Pirke Abot 3:2",
+  "Rabbi Hanina Segan HaKohanim",
+  "the Rambam on peace",
+  "the Ritva on Malkhut Shamayim",
+  "praying for the government on Rosh Hashanah",
+  "Hakham Jacob Kassin",
+  "70 sacrifices on Sukkot and Shemini Aseret",
+  "civic engagement and local leadership",
+  "Rabbi Yisrael Meir Lau and Out of the Depths"
+ ],
+ "questions": [
+  "Why does the Mishna instruct us to pray for the welfare of the government?",
+  "What was the specific role of the Segan HaKohanim in the Bet HaMikdash?",
+  "What is the difference between praying for political leaders and placing trust in them?",
+  "How do the sacrifices offered on Sukkot and Shemini Aseret relate to the nations of the world?"
+ ],
+ "quality": "good",
+ "terms": "pray rabbi government israel hashem peace united world thats chief law welfare first great hanina order states thank kohen mishnah people state trust country deputy even gadol president theres today years america called dont may mayor name nations new person sukkot went course day deal fellow goes governments important seven should alive appreciate call chaos christie committee depths fear hashanah holidays king live never nine rosh sacrifices shemini son swallow though throughout time although around back book came ceremony chris concentration county days didnt end entire every founded franco give god grade hanenah harry hasedet hes ill jersey later life local machut mandani meet might monmouth praying probably quangado recognizing related remember saying talking talks washington yisrael york abih age ago allow ambaam awe baruch become benefit bih bloomberg bring camp close coming connect connected connection councilwoman creation doesnt education effect esaf ever famous flag gadot gave getting giuliani good governor haninah happened hashems heard heavenly holiday holocaust hot idea imagine invited kaddish key kingdom knows leaders living man mention mitzvot moraah nothing old omer pedic positivity prayer pretty put question rabbis realized recognize road roughly saw second senator sephardic shul silence soneh started tell third trivia trump used valuable wanted week west whole without youll achut act add afternoon against akasha akbar always amen another apartment applicable appreciative approach asakadosh aseri ashkenaz asked assisted average bar became ben break bridgigate brings calling camps cant careful castro chazan chute city civilization clarity cohen colon come comes commentator commission community connecting consequences constantly conveyed corner countries couple courts created creating david decisions different dinkins directions discipline done donnie downward dressed duties easy eighth emergency equals era eventually everyday evident evil example experiences extremely eyes families fault feelings fidel fight five forget forming friend friends future gado geeta general generation george gita given grades greatest guards hacham hakadosh hakohanim halacha halei hamelech hand happen happening happens happy harm hated hear hell help history honored hossein hussein ideas imetu incredible innocent input instead involved israels jan jefferson jerusalem jewish jews jordan kaplan kassin keep kept kiddush kids kippur kohanim kwan kwanee last lead letter lifetime look mad mail mainly make making male mandanis manhattan mansion marmoth married mashiach maya mayam meetings member mens mentioned midnight million minutes miraculously mitzvah model moment morality mouth myself nabi need negatives nobody non note numbers ocean often opened opinion opinions osha part pass peaceful perished police positive possible prakavu prayers pre protect protected read real recognized recommend recommended redeemed reflect relevant restrain revolve ritva role rut sacrifice sagana sakas sakem sam saved scary security sedorim seeing segan seventy shabbat shalom shana sharmayim sheilmaleh sheimaleh short shubah shuls six society somebody someone source speak special spoke spygate start starting statement statesmen steal still stood story straight strong sure survived survivor sutton swallowing synagogues syrian talk tavi thankfully therefore theyre thomas toba todays took total totally tough tour towards town towns township transmitted travel traveled treated trenton true tulkibor turn ultimate unbelievable undercurrent underground understand understanding unveiling vote wake welcome whatever whats wisdom words written wrote yaakov yonah younger zakat zooms",
+ "words": 2683,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
