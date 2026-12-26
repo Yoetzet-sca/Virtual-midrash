@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:t49g5grhr",
+ "title": "Sha'arim B'Tefillah: Why We Praise Hashem Before Prayer",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rina and Praising Hashem",
+   "about": "rina, Midrash, Yirmiyahu, praising Hashem before requests"
+  },
+  {
+   "at": 50,
+   "title": "Praise in the Amidah and Tefillah Deoraita",
+   "about": "three berakhot of Amidah, the Rambam, Rabbi Pinkus"
+  },
+  {
+   "at": 148,
+   "title": "Tefillah as Avodah",
+   "about": "avodah, Bet HaMikdash, korbanot, mesirut nefesh"
+  },
+  {
+   "at": 246,
+   "title": "Understanding Who We Stand Before",
+   "about": "purpose of praise, speaking to ourselves, entering tefillah"
+  },
+  {
+   "at": 294,
+   "title": "Establishing Hashem Before Asking for Needs",
+   "about": "requests without praise, comparison to asking people, avodah"
+  }
+ ],
+ "unsupported": [
+  "making",
+  "brought",
+  "helping"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the concept of rina, which is praising Hashem before making requests in tefillah. He discusses the view of the Rambam brought by Rabbi Pinkus that praising Hashem is part of tefillah deoraita. He also examines how tefillah is considered avodah like the service in the Bet HaMikdash, helping a person understand who they stand before.",
+ "subjects": [
+  "Rina in tefillah",
+  "Pasuk in Yirmiyahu",
+  "First three berakhot of the Amidah",
+  "the Rambam",
+  "Rabbi Pinkus",
+  "Tefillah deoraita",
+  "Avodah in the Bet HaMikdash",
+  "Korbanot and mesirut nefesh"
+ ],
+ "questions": [
+  "Why do the first three berakhot of the Amidah contain praises instead of requests?",
+  "Why does the Rambam consider praising Hashem part of tefillah deoraita?",
+  "How does tefillah connect to the service of korbanot in the Bet HaMikdash?",
+  "Why is praising Hashem considered something done for the person praying?"
+ ],
+ "quality": "good",
+ "terms": "hashem avodah person tefillah pray ask means needs praises speak understand god good korban part praise praising thats ben first therefore begin beit concept considered enter give hamikdash matter never rina serve service vgam advice always amidah asking bat begins bring brings chaime chaya class comes dont endless establish example find friend front gives hes korbanot living may nadal need order pasuk piece prayer praying properly rabbi refer refers refuge request shows someone standing talking type unless wasnt yam abhuda abilities able accomplished according actual adam address addressing afterwards amor anyone anywhere asks attribute avoda avodat avodazara beligivu berachot borders boundaries bringing btefilah call came cannot chesed chole consider day deoraita didnt difficult dina doctor doesnt donated elakut end exactly explains following gaylun gift giving godliness goes gold great greatness hashems himself inyan itself king kolhabar kurban laavod labor lahaviro likely love make meaning medication mention mesirut mevatel midrash mitzrayim mitzvah money morning moshe nation nefesh new nice nishmat norah otherwise ourselves physical pink pinkus president rabbis raise rambam realm referred reirina requirement respect serving set shaarim shabbat shalom shear should shouldnt sifr silver simple smart speaking start starting supposed sure tam teach tefillat thank theres three todays used vtok wavelength wealthy welcome whatever whether without wonderful work worked world yahu year yirmiyah yisrael yitzhak youll youre yourself",
+ "words": 981,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

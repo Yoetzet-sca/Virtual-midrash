@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:7x7ignfy3",
+ "title": "Tefillah: Simcha as a Sign of Avodah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Simha as a Foundation of Abodah",
+   "about": "Sha'arim B'Tefilah, serving Hashem with happiness, siman of abodah"
+  },
+  {
+   "at": 92,
+   "title": "The Parable of the Lost Bag",
+   "about": "mashal of finding bread versus jewelry, outward signs of value"
+  },
+  {
+   "at": 186,
+   "title": "Abodah Versus Other Misvot",
+   "about": "connection in abodah, comparison to taking a lulab, standing before Hashem"
+  },
+  {
+   "at": 234,
+   "title": "Divine Names and Lekha Dumiyah Tehillah",
+   "about": "names of Hashem, silence as praise, parable of praising a billionaire"
+  },
+  {
+   "at": 328,
+   "title": "Contemplating Hashem's Kindness in Prayer",
+   "about": "hitbonenut on divine goodness, understanding the words of tefillah, joy"
+  }
+ ],
+ "unsupported": [
+  "role",
+  "outward",
+  "true",
+  "idea",
+  "silence",
+  "parable",
+  "wealthy",
+  "individual",
+  "contemplation",
+  "should",
+  "naturally",
+  "produce",
+  "lost",
+  "versus",
+  "misvot",
+  "contemplating",
+  "prayer"
+ ],
+ "claims": [],
+ "summary": "This class explores the role of simha as both a necessary foundation and an outward sign of true abodah in serving Hashem. It examines the concept of praising Hashem through His various names, addressing the idea of silence as praise from Tehillim and the parable of praising a wealthy individual. The discussion explains how contemplation of Hashem's constant goodness and kindness during tefillah should naturally produce joy.",
+ "subjects": [
+  "Sha'arim B'Tefilah",
+  "Simha in abodah",
+  "Serving Hashem with joy",
+  "Mashal of finding a valuable bag",
+  "Misva of lulab versus abodah",
+  "Lekha dumiyah tehillah",
+  "Shemot of Hashem",
+  "Hitbonenut on Hashem's kindness"
+ ],
+ "questions": [
+  "Why is happiness considered a sign of whether a person is truly serving Hashem?",
+  "How does the inner connection of abodah differ from performing an action-based misva like taking a lulab?",
+  "Why does Tehillim suggest that silence can be the ultimate praise of Hashem?",
+  "What do the different divine names represent in our relationship with Hashem?",
+  "How does contemplating Hashem's kindness bring about joy during prayer?"
+ ],
+ "quality": "good",
+ "terms": "hashem serving understand hes person youre dont good different avodah gives serve doesnt happiness means names praise sign besimcha bsimcha face praising saying siman simcha speak thats therefore bag concept dollars find found guy happy hashems kindness love tells vegam ben chance class connected explains floor front goodness greatness however imagine language look loves name nothing opens pasuk praying rabbi smile street tefillah tehillim theyre thinking thousands walking whos able act alef almost asked automatically back bad based berakha besides best billions bnai bonenut bread btefilah bucket calling cares chaim charmazal chazal church close come comes compared component confident connect connection constantly continuing daled darchei day diamonds donated drop dumiyah elim elohim embarrassment example explain fallen finds foundations funny gemara generates gets give greatest hahashgachah hakirina hand hashkacha hundred inside insult interacts israel ivedu jewelry kamara kebavke keep known lecha looks mashal meaning mediyam midah minds minute mitlaheb mitzvah morning moshe necessary need neshma noraim obviously ones order pack parcel part perceive persons picks place places pretty properly punished punishment question quiet receive refer refua relate represent represents rinah sees sefer served shaarim shampoos shemot shilema show showers shows shubho sidur simon simple sitting small smiling sounds speaking stand starting sullen swell take tehillah tell time today todays torah towards truly trying tzamo understanding upon use valuable vemediyam vivian vsimcha wants ways welcome whatever whats without wonderful work worth yaduwa yesodot yisrael yitzhak yud",
+ "words": 1154,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2302353410",
+ "title": "Sefirat Ha-Omer - Counting Days & Counting Weeks",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Abaye's Statement on Days and Weeks",
+   "about": "Abaye, Gemara Menahot, Sefirat Ha-Omer"
+  },
+  {
+   "at": 48,
+   "title": "Torah Sources in Emor and Re'eh",
+   "about": "Perashat Emor, Perashat Re'eh, counting days and weeks"
+  },
+  {
+   "at": 158,
+   "title": "The Rambam: One Single Misva",
+   "about": "the Rambam, Sefer HaMisvot, one berakha, days packaged by weeks"
+  },
+  {
+   "at": 335,
+   "title": "Rabbenu Yeroham: Two Separate Misvot",
+   "about": "Rabbenu Yeroham, sacrifices, Bet Din, min ha-Torah and mi-derabbanan"
+  },
+  {
+   "at": 465,
+   "title": "Ra'avya: The Weeks as the Main Count",
+   "about": "Ra'avya, Tur, Ba'al HaMa'or, counting up to seven"
+  },
+  {
+   "at": 642,
+   "title": "The Order of Counting for Sfaradim",
+   "about": "Sfaradim, La-Omer, the Rambam, Hag Shabuot"
+  }
+ ],
+ "unsupported": [
+  "consists",
+  "verses",
+  "used",
+  "reflects"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the misva of Sefirat Ha-Omer and whether it consists of counting days, counting weeks, or both together. He reviews the views of the Rambam, Rabbenu Yeroham, and the Ra'avya based on the verses in Perashat Emor and Perashat Re'eh. He also explains how the order of words used by Sfaradim when counting reflects the Rambam's explanation.",
+ "subjects": [
+  "Sefirat Ha-Omer",
+  "Abaye",
+  "Masekhet Menahot",
+  "Perashat Emor",
+  "Perashat Re'eh",
+  "the Rambam",
+  "Rabbenu Yeroham",
+  "Ra'avya",
+  "Tur",
+  "Pesah",
+  "Shabuot"
+ ],
+ "questions": [
+  "Why does the Gemara mention a misva to count days alongside a misva to count weeks?",
+  "How does the Rambam explain why counting days and weeks is considered one single misva?",
+  "What distinction does Rabbenu Yeroham make between counting days and counting weeks without the Bet HaMikdash?",
+  "What is the opinion of the Ra'avya regarding counting weeks instead of days?",
+  "Why do Sfaradim say the word La-Omer immediately after stating the number of days?"
+ ],
+ "quality": "good",
+ "terms": "counting days weeks count mitzvah torah thats youre harambam day today dont mitzvot seven shavuot should abaye haram make rabbeinu sacrifice youll argues means min parashat separate statement time week writes yeroham yom bam describes fact following fundamentally ill opinion pasuk sense theres whats word beit berachot continues counts course din dollar fold haomer hayom independent laomer longer matan mentioned next omer organizational pesach point reasons regards sacrifices shivaa speak start suggests without words according age agriculturally applicable appreciate argument articulated ashkenazim assume bams ben beracha berachah binding complete differently echad emor even find first five full gemara getting great hamitzvot hand holiday hundred jamal kach korban listen logic main meaning medieval mention mentioning minyan morning nature need organizing packaging pennies perek period philosophical raav raavya rabbanan rabbenu rav reeh referring sefer sfaradim sfirah sfirat shavua shenem sheyagia simple specifically still summarize supposed tell tenu terms though three todays together told tur understand vekach yad yamin years zeman abbanam adonalei afterwards agrees along although always amen amounts anticipation approach aramban arent arguments arrival articulate articulation aruch asar attention atzma avall avih baam back bakama baomer baruch bchol began begin beginning behar belileha berakhot betin bfnei bhang biblical birura bitzror book breakfast bring broad brought call called carefully catch certainly chag chagat chapter chinook chirmish class clear collection command commands commentators conclude concludes considers context continue corrected countings david debate dedicated depiction depictions description devarim different doesnt easier eight embraced end ensuing enumerates everyone exactly excitement excuse explains facets famously fascinating fashion finished forth foundationed four fred french fundamental gamken german gimah give gives good haba hachayim haezri hag haiyu halacha halakha halechem halevi hamaor hamishim haomir haramdacham hare harvest hashavua hashavuot hatenufah hatorah haviachem haya hayamim hayinu hayon heiyotenu hilchot holocaust homrim ikan imachorat initial instead interestingly jews joseph kaf kafev katav kegon kiim korbanot lachem language laom laomr larger lastly layla least leatihi leilui leshavua leshiva levad level levels likewise limnot lines lost lspor maran married matter mazal meachil meant med memory menachot mentions mesadirim middle midr might mikdash mikkan million mistake mit miyom mnyanam monim mornings musafim nine nishmat nishmatam notably olam omr omrim opinions order organized pay penny pentecost per performing pesukim petet piecing placing plus potentially practice probably proof quickly quotes raaviyah rabbi rabbinic rabbis rak ram rather ready realize reception refer refers regardless remains remember reminding sake saying seem sefirat segment seiret separately seventh several shabbat shabbatot shabuah shabuot shall sheavar sheen shehem shem shemitah sheteh shetei sheva shivayamim shohan sifra siman simantaf single sirura six smile special speru step stood strong suggest suggesting supplemented support tachil tafpetet talk talking talmud taoma taomah tarikh tehiena tells temimot ten tepilin tetzayin theory timidim tisperu tisporlach tisvorlach tov true turin uncertain underpinnings usratem vaelah vague vayikra vaz veayinu veilu veomrenu wanted whatever wide wife work wouldnt yahr yal yamim yehoshua yesh yomar yomim yoroham yorucham yosef yovel ziman zirachiyah",
+ "words": 2261,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

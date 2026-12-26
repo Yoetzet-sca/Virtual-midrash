@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2301657464",
+ "title": "\"Shelo Asani Aved\" - The Blessing of Spiritual Freedom",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Three Berakhot in Gemara Menahot",
+   "about": "Rabbi Meir Berakhot Shelo Asani Bur"
+  },
+  {
+   "at": 105,
+   "title": "Rashi and Tosfot on Shelo Asani Bur",
+   "about": "Rashi Tosfot Rav Aha bar Yaakov"
+  },
+  {
+   "at": 178,
+   "title": "Shelo Asani Aved and Eved Kena'ani",
+   "about": "Eved Ivri Eved Kena'ani captivity"
+  },
+  {
+   "at": 238,
+   "title": "The Question in the Kovna Ghetto",
+   "about": "Rabbi Ephraim Oshri Holocaust forced labor hazan"
+  },
+  {
+   "at": 376,
+   "title": "Spiritual Freedom in Captivity",
+   "about": "Shelo Asani Aved spiritual connection"
+  },
+  {
+   "at": 487,
+   "title": "Spiritual Connection in the Three Berakhot",
+   "about": "spiritual connection Misvot"
+  }
+ ],
+ "unsupported": [
+  "starting",
+  "raised",
+  "held",
+  "forced",
+  "drawing",
+  "recorded",
+  "relates",
+  "servitude"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the Berakha of Shelo Asani Aved, starting from the discussion in Gemara Menahot regarding the words of Rabbi Meir and Rav Aha bar Yaakov. He explores a question raised in the Kovna Ghetto during the Holocaust about saying this Berakha while held in forced labor. Drawing on the response recorded by Rabbi Ephraim Oshri, he explains that the Berakha relates to spiritual connection rather than physical servitude.",
+ "subjects": [
+  "Shelo Asani Aved",
+  "Gemara Menahot",
+  "Rabbi Meir",
+  "Rav Aha bar Yaakov",
+  "Eved Kena'ani",
+  "Rabbi Ephraim Oshri",
+  "She'elot UTeshubot MiMa'amakim",
+  "Kovna Ghetto",
+  "Birkot HaShahar"
+ ],
+ "questions": [
+  "Why did Rav Aha bar Yaakov change the Berakha from Shelo Asani Bur to Shelo Asani Aved?",
+  "What kind of slave is referred to in the Berakha of Shelo Asani Aved?",
+  "Should someone who is physically enslaved or held captive say Shelo Asani Aved?",
+  "What question did the hazan in the Kovna Ghetto raise during the Holocaust?"
+ ],
+ "quality": "good",
+ "terms": "asani rabbi person slave aved saying thats didnt youre make baruch hakadosh shelo shilo berachav berakha commanded meir mitzvot morning number people rashi third time whos words abu beracha describes dharam disconnected eved gemara holocaust impressed isnt might praise should spiritual still answers appropriate ashri connectedness easy enslaved even every fact following ghetto interpretations jew kenaani least life non praising rather referring spiritually theyre three yourself able acha almost appreciate asking authentic avet berachah berachot bur core course david day different entirely everyone expression free gave god good goy haaretz heard ignoramus individual ived knaani knows labored mentioning nation oshri period perspective pesach physical physically question rav seems sense shiloh siman someone son story taken tefillah tishubot vav whats within woman working yosef abed ability abraham absolutely aftermath akim always amar amha amut anu anyway ashby asked asks asmenu aspect aspire assani asshilo assuming audits avraham back bad bar barachav barakav became beema bekhol beretet bet bidavid big birakhah birayta birkot bmasor bondage book boor bottom bring bshivya call camps cant captive captivity chazam cherutenu clear coming concentration connect consider continue conversation cried crisis damo damodal days describing description difficulty disturbed eivet enslavement ensuing ephraim essence evening exactly explain expressed expressing extreme far fear find fold forbidden front fully furthermore game gears genuine gimah gimal give gives great guess haaret hanetunim hard hashem hayat hazam hazan hear heart hes higher hile horin images imagining impact inappropriate incredulousness inspiring interpretation irrelevant isha ivri jewish kavna kibnei killed knowledge kovna labor laborers lamut language lavoh leh lihiggalot likewise lines lomar loss martyr maseich matters meet memdala memories menahot menim mepharshim mevarech mifashim mimama mind minyan mitzrayim mix moment named never nonetheless nothing omer opportunity ourselves owned paid part poetic point posed possibility potential pray put qualitative qualitatively quick read redemption replace resounding response roim service shahar shalom sheelotu sides situated solved soul sourcing speaking spectrum statement stop strenuous sufficient suggest suggests survivor swift take takes taking talk tanya tchil terrible theological thought times together told tomorrow tonight top tosfot trepidation ukrova ulatenu ultimately understand upon veilamai vira vzea wasnt writes written wrongfully yaakov yekom yeshuatenu yetziah zeman zot",
+ "words": 1477,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
