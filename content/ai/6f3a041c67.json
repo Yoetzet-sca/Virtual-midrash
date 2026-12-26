@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:72Yawrsslb4hqT6iG7KkHQ",
+ "title": "Rabbi Ike Hanon – Pesahim 41a-41b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hot Spring Water of Tiberias",
+   "about": "cooking in hot springs and roasting"
+  },
+  {
+   "at": 46,
+   "title": "Lashes for Eating Partially Roasted or Cooked",
+   "about": "Rava on sets of lashes"
+  },
+  {
+   "at": 143,
+   "title": "Lav Shebikhlalut and Abaye",
+   "about": "general negative commandment and lashes"
+  },
+  {
+   "at": 289,
+   "title": "Two Understandings of Abaye",
+   "about": "one set or two sets of lashes"
+  },
+  {
+   "at": 477,
+   "title": "Comparison to Muzzling an Animal",
+   "about": "Makot and specific negative commandments"
+  },
+  {
+   "at": 669,
+   "title": "Nazir Eating Grape Seeds and Peel",
+   "about": "Rava and Abaye on grape products"
+  },
+  {
+   "at": 1053,
+   "title": "Views of the Rambam and Tosafot",
+   "about": "Rambam and Tosafot on lashes"
+  }
+ ],
+ "unsupported": [
+  "argument",
+  "given",
+  "actions",
+  "comparison"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses whether a person gets lashes for eating food that was partially roasted, boiled, or cooked in hot spring water. He explains an argument between Rava and Abaye regarding lashes for a general negative commandment, comparing this to a Nazir who eats grape seeds or peel. He also examines how the Rambam and Tosafot address whether lashes are given for these actions.",
+ "subjects": [
+  "Hot springs of Tiberias",
+  "Eating partially roasted or cooked",
+  "Lashes for a general negative commandment",
+  "Lav shebikhlalut",
+  "Argument between Rava and Abaye",
+  "Nazir eating grape seeds and peel",
+  "Prohibition of muzzling an animal",
+  "Rambam and Tosafot on lashes"
+ ],
+ "questions": [
+  "Does a person get lashes for eating something that was not roasted?",
+  "What is a general negative commandment according to Abaye?",
+  "How many sets of lashes does a Nazir get for eating grape seeds and peel?",
+  "Why is the commandment against muzzling an animal connected to lashes?",
+  "How do the Rambam and Tosafot view cooking in hot spring water?"
+ ],
+ "quality": "good",
+ "terms": "roasted thats lashes eat dont general cooked torah negative cant peel question specific give partially eating eats gets grape theres water case cooking didnt grapevine includes thank abaye different prohibition seeds sets another ate boiled called good hes pesach commandment exactly fact hot look person positive raw saying flesh learned list nazir pasuk roasting seed violate doesnt even examples fully half lashed malkut opinion rambam rav roast second call chapter comes coming considered four gemara great korban lash laws love multiple rava rule since specifically spring springs statement three time whole zag abaya abayah absence adzag agree alav amar amre animals anyway aspect bite bottom burn came category chada considers cook derivative deserves differently direct discusses eight else getting gives guess hold idea kill killed koran last lav lavshe learn learning lokin muzzle muzzling nah nobody order part perfect piece prohibitions punished ravas reading set should shouldnt sometimes somewhere specifies takes tartehu though tosafot totally twice understand violation wants whats yesterday 41a abayas abayea abayeh abayes abayim abayir abayya abba abhay abiyah according achal ain alive allow allowed always amaravah ammar animal argues asked avah avaya azir back ball barreza bchalalut bchalut bechalu better biggest cannot catch chachamim chaim chametveria charsan chomet closing cloud come commandments commitment compare concept considering count couple cover covers dafah dan dayim days definitely dehasimah delalakeh dilalakeh done double drink echal eid enough every everybody example exclusive explained faith far filled fire fired first food footnote formula gave giving god grapes guy haamar hadana halacha halud hamed hamet hametveria harsher hasimah hayayin holds home hometveria ikade ill include included including iqad isnt israel ive kareth kazait kelav khadaname khametveria kiim knot kodam lacking lakeh lakheh lalakeh lalut lavshabekh law liable lokeh lokesh lokeshalosh looks lota machloka machloke machloket mahlokit makot makut malkuth masechem matter maudala meaning means meant meh mehar mehen memalen miat miss mivushal miyat money mouth naa need needing needs never next night opposite option outside page pashat pasukah peels pesuchim pishalach popped potentially printer problem product prohibited put quoting ramam rare ravah read ready real rules salah security seems seen seer separate seven sezegmarah shabbat shall shalosh shas shebech shebechalut shebekhalalut shows sir slashes smallest son sorry specified specify still strict supposed switched take taken talk talking teach tell therefore theyre tiberias times toldot tosachor trying turn tveria types tzanim unanswerable underlying understands understood use uvachakach varya veaochel veh veriyah versions vihr violated war wasnt ways week wine word world wrong yaha yeh yigefen youll youre",
+ "words": 3099,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

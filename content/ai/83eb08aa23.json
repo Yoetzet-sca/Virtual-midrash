@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:qf5qpfjmi",
+ "title": "Tefillah: The Power of Matnat Chinam and Tachanun",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Moshe Rabbenu and Matanat Hinam",
+   "about": "Vaethanan, tefillah, treasury of free gifts in Shamayim"
+  },
+  {
+   "at": 98,
+   "title": "Why Giving Sedaka Is Not a Free Gift",
+   "about": "ashir and ani, obligation, mashkenim al ha-sedaka"
+  },
+  {
+   "at": 247,
+   "title": "Mashal of the Son on Trial",
+   "about": "father, murder, orphan, asking judge for mercy"
+  },
+  {
+   "at": 389,
+   "title": "Tahanun and Asking Hashem for Free Gifts",
+   "about": "sin, health, parnasa, chinam gamur, tahanun"
+  }
+ ],
+ "unsupported": [
+  "drawing",
+  "shimshon",
+  "admitting",
+  "defines"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the concept of matanat hinam in tefillah, drawing from the teachings of Rav Shimshon Pincus on Moshe Rabbenu in Vaethanan. He explains why giving sedaka in this world is not a true free gift and shares a mashal of a son standing before a judge. He describes how asking Hashem for help while admitting that one does not deserve anything defines the level of tahanun.",
+ "subjects": [
+  "Rav Shimshon Pincus",
+  "Moshe Rabbenu",
+  "Vaethanan",
+  "Matanat Hinam",
+  "Tahanun and tefillah",
+  "Sedaka and the obligation of an ashir",
+  "Mashal of the son and the judge",
+  "Parnasa and health"
+ ],
+ "questions": [
+  "What does Moshe Rabbenu ask for with the word Vaethanan?",
+  "Why is an ashir giving sedaka to an ani not considered a true matanat hinam?",
+  "What mashal explains how people ask Hashem for mercy after sinning?",
+  "What is the treasury of matanot hinam in Shamayim?",
+  "What mindset defines the level of tefillah called tahanun?"
+ ],
+ "quality": "good",
+ "terms": "hashem man chinam give help free matanat dont father person thats gave wealthy ask even order rabbi tefillah therefore world able asking come comes concept deserve gift gives judge lashon money need please poor should tell time upset ani asks boy called class completely cry day didnt difficult doesnt explains good hashems health himself mashal means moshe necessarily orphan parable people pray properly rabbeinu reason saying shem speak supplication told torah totally treasurer treasury trial tzedakah understand youre afloat ala allocate anyone area argument around arrested ashir attain bad begin belongs ben beracha bint boys brought business calculations call came careful category cause certain chesed clothing collateral coming compare comparison considered days dimyon discussion domay donated donation else embarrassment english everyone exactly explain fair fault fed feel feelings force front full funds gamur gets gifts haim halacha halakha hanan happen hard helped hes hinam indian inyan israel jail judgment keep kesev kindness knows language laura level life lists looked lord lower made mamash mashkenim matanad matanot mazal mercy miriam morally morning murder murdered nasa needs neum new nothing obligation older owe pad passage physical pidim pinkas place police poorer prayed process protected punished put rabbis raised rav read realizes reflection relate responsible safe saper shamaim share shearim shin siddhaqah sin site someone sometimes speaking spending stand started stingy stole stood studying sultana support sure tachanun tachanunim take taught tefilah tells theres three times todays trade translate true truth unhealthy used vaet vaethanan vivian warn wealth wealthier welcome wonderful wont worthy yourselves zev zichut",
+ "words": 1123,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
