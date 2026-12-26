@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0SRH84NgYHFHRR8A98D6Tp",
+ "title": "Rabbi Ike Hanon – Pesahim 51b, Nitzavim-Vayelech | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Contradiction About Relying on a Sage's Action",
+   "about": "fat, sage, practice, contradiction"
+  },
+  {
+   "at": 101,
+   "title": "Sfichim During Shemitah and Cabbage",
+   "about": "Shemitah, sfichim, bi'ur, kruv"
+  },
+  {
+   "at": 248,
+   "title": "Rashi on Why Cabbage is Different",
+   "about": "Rashi, tree comparison, bi'ur, regeneration"
+  },
+  {
+   "at": 346,
+   "title": "Rabbi Akiba's Proof and the Decree",
+   "about": "Rabbi Akiba, pasuk, gezera, Hakhamim"
+  },
+  {
+   "at": 485,
+   "title": "Local Practice and Melakha",
+   "about": "Mishnah, melakha, stringencies, machloket"
+  },
+  {
+   "at": 624,
+   "title": "Explanations of Abaye and Ravah",
+   "about": "Abaye, Ravah, batlanim, custom"
+  }
+ ],
+ "unsupported": [
+  "amud",
+  "someone",
+  "sage",
+  "verse",
+  "keeping",
+  "location",
+  "action"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses Gemara Nunalef Amud Bet regarding an unresolved contradiction about whether one can follow what someone saw a sage do. He examines the debate between Rabbi Shimon bar Yohai and the Hakhamim over cabbage that grows during Shemitah, along with Rashi's explanations and a verse explained by Rabbi Akiba. Finally, he analyzes the Mishnah about keeping stringencies when going to a location with other customs about doing melakha on the day before the holiday.",
+ "subjects": [
+  "Shemitah and Sfichim",
+  "Rabbi Shimon bar Yohai",
+  "Rashi on cabbage in Shemitah",
+  "Bi'ur of Shemitah produce",
+  "Rabbi Akiba on harvesting sfichim",
+  "Decree of the Hakhamim on kruv",
+  "Local customs and avoiding machloket",
+  "Melakha on the eve of the holiday",
+  "Abaye and Ravah"
+ ],
+ "questions": [
+  "Why did Rabbi Shimon bar Yohai permit eating cabbage that grew on its own during Shemitah?",
+  "How does Rashi explain why cabbage is treated differently from other plants in Shemitah?",
+  "What does Rabbi Akiba learn from the verse about not planting and not harvesting?",
+  "Why does someone who avoids work in a place where people do work not cause an argument?"
+ ],
+ "quality": "good",
+ "terms": "dont youre place cabbage case eat theres cause people rabbi shimon thats work cant contradiction machloket safiyah talking chachamim hes shemitah theyre change even house local person practice rebbe runs saw tree allowed bar biur call came come different doesnt exactly eyewitness field harvest idea meaning melacha mishnah pasuk rashi remove story stringencies whether yochai always back ben coming fight first grow harvesting kids line make never new pesach pick plant planting prohibited second seems should told top working wouldnt agree akiva amar answer asin biakiva brooklyn chilev custom debate decree didnt explanations follow fridays gemara gezera good grew grows halacha himself hold interesting inventory karet kruv last makes minhag need number open produce proof put question read reasoning referring regular safikim safiyahe saying seed sense shouldnt stringency stuff take time week went whats wont youll abayah according allows amazing amre amunbet another anyway applied apply aretha argue asefah asked asura asurim ate atu automatically available badi based bashuka batlaneheva batlanim baville beginning beyarak bisham bishimon biud bottom branches brayta break bring brings bud called care chalev close considered creating customary deal deama debi definitely diel difference differences dikmanah disagree disagreed draw dunah eating eda either elah elazar elisha enough except expected explain explanation fact falls farmer fat feel fifth fights figure following force forever front gaznin general gets give gizera gmaday gmanah gmara goes great ground growth guess gwena haai haile halakhic hamaichai hanah hanhagah hard harvested hasadeh hell hen ideas ill israel izrah kama kayoze khanah kish kol lakunya lazy leaves left lemakom leniency lenient leolam letting liavad lon long look lord machlok machoket mahluket malachah market matter mayer meamar means melachan melakha mentioned middle might mikamah mimakom mubayachai mudbet next nobody nothing nunalapha nunalef obviously offer omer omrim onlooker opens opposed opposite others ovad overarched page pages particular passuk period permit persons planted plants point popping pops prefers previous promised quote quotes rabbah rabbinat rare rashid ravah ravahs ravishwaman reason reasons regenerating rely resolve resolving reverse ribi savar seeds seeing sfichim shalom shavu sheain sheenu shehara shema sheo shop sifichim sifikhim similar since smack specifically start stem store stricter students sulim summer sur talked tegmala telling thank theories though throw times took torah transmitter true vah vahem vchachamim versus vla wall wasnt without word works worried wrap year yohanan yoseh הוסיין למקום שאין",
+ "words": 2059,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

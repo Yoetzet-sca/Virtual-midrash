@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6DDXVTDaHf61tp4zhnSrYx",
+ "title": "Rabbi Joseph Dana – Berachot 16a-16b | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Workers, Shema, and the Amida",
+   "about": "Shema Amida lunch breaks"
+  },
+  {
+   "at": 206,
+   "title": "Habinenu and the Abridged Amida",
+   "about": "Habinenu Rabban Gamliel Rabbi Yehoshua"
+  },
+  {
+   "at": 369,
+   "title": "Paid Wages or Working for Food",
+   "about": "sakhar seudah work expectations"
+  },
+  {
+   "at": 469,
+   "title": "Shortening Birkat HaMazon",
+   "about": "Hamotzi Birkat HaMazon blessings"
+  },
+  {
+   "at": 703,
+   "title": "The Meiri and Serving as Hazan",
+   "about": "Meiri minyan Hazan on site"
+  },
+  {
+   "at": 805,
+   "title": "Shulhan Arukh and Modern Employers",
+   "about": "Shulhan Arukh Mishna Berura makpid"
+  },
+  {
+   "at": 1127,
+   "title": "Why Habinenu Is Not Said",
+   "about": "reasons against Habinenu kavana"
+  }
+ ],
+ "unsupported": [
+  "masekhet",
+  "rules",
+  "wages",
+  "serving",
+  "modern"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana discusses the Gemara in Masekhet Berachot about prayer rules for workers. He explains the differences in saying Shema, Birkat HaMazon, and the full Amida or the shortened prayer called Habinenu. He also looks at Shulhan Arukh and Mishna Berura regarding whether a boss allows workers time to pray with a minyan.",
+ "subjects": [
+  "Workers and prayer",
+  "Habinenu",
+  "Birkat HaMazon for workers",
+  "Rabban Gamliel and Rabbi Yehoshua",
+  "Shulhan Arukh",
+  "Mishna Berura",
+  "Meiri",
+  "Serving as Hazan on the job"
+ ],
+ "questions": [
+  "What prayers do workers say while working for a boss?",
+  "How is Birkat HaMazon shortened for people who work for wages?",
+  "Why do people no longer say the shortened Amida called Habinenu?",
+  "Can a worker serve as a Hazan during work hours?"
+ ],
+ "quality": "good",
+ "terms": "dont youre theyre hes allow amidah pray allowed guy cant time thats amida first owner paid thank work workers working always even saying usually full people words havinenu hazan nowadays whats whole day ill kavana question read regular talking tell theres abridged according afterwards baal big expectations food give middle praying problem put second shema shul take therefore three allows another become beforehand beracha bread break call company correct cut days different difficulty end getting goes government hamazon hang havideinu heres hiring hoshua kavanaugh lunch make minutes moment money name never particular person point prayed rabban rabbis short sorry stop tells type understand version wage wouldnt able alright aminah army arukh azita becomes benahots beosin berachot berkat board boss camp case challenge charles circumstances come coming cooking couldnt dealing difference din disaster done eat else exactly gamaliel generally giving good gotta habayit habinenu hain hand happy hat havinen hear high house idea institute israel kaan laakashya later leave level life long look lord lost matter means meidi mini minute minyan need next night option payment prayer productivity sit sitting situation takes tanya ten throws times vah walking walks wants worker write yehoshua yul ability abraham acha agree ahmeel alim allowable amarav amazon american animals anxious anymore arent argues around arupa aserah asking audits automatically avinenu avireno away ayem azan baby back barachot barahot behaidana bescharan besudatan better bigger bih bin birkat birullah bishra bitschum black boreinu bottom braytau bridge bright brings bscharan bshna bunei burdens business buy calls certain challenger changes changing charlie chazan checking chicken clarity clock cma combined compilation contradiction couple court craziness customs dahol davkhazan deal decheyelim declares deemed definitions difficult dinner dishonah doesnt double drama earlier easy employer eno enonose enough entire esre established etzel ever everyone expect fact feel feeling feet fence fighting finished five follow forgot fourth friends fully fun gamuiel gaza gemara general greatest guerrilla guess gum habanad habayat habayim habideinu hagimli hallelujah hamidah haminenu hamotzi hamwazi hands happen happens hapualim hard harder hashubcham hashukhan havirin hayak hazara head help helping hire hired hires hold home honest huh husband illa implies implying india individual iran isnt jairi javirenu job kabanah kalanasse kashyan kenachot ketikunah ketzad knuckle kohanim kuhel laborer lahem late lav least lefareha leikuvah leniency likewise liknate line lines literally lua mah mahloket making makpid makum man meal meals meaning meaty meen mekolelin melakha mercy midpalalin mignonne milyan min mind minhah minimum mishnah model mosque musaar necessarily needs new news nodeh normal nothing nuschaot nushalayim often old open oseel osin ought ourselves owners pager palel paralleling paycheck paying pecatabazole period picture pitch please poor prepare pressure pressuring proof quickly quoted raban rashid rav real reality reason rebiyah refrain regimenah regularly relax remember rest rights room sakhar samdaat sandwich schedule sense seudah shalaim shehayu shemone shes sheshat shifan shop shortening shot shots shouldnt shuhana shukhanu shukharu sites someone sometimes son soon special start stay still stressed strict subjah support synagogue taking talk tanur tapav tefilah tefilat telling theyll thinking third thirds though throw tired told tolmusa topic torah turn uleachalecha umistamaa umparechim unique unless use used velach versions vhuwa vim vision waste whatever whos within word works world worried worth wrong yard year yohoshua youd youll yurke",
+ "words": 3003,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

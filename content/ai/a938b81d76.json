@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:etag98rwi",
+ "title": "שבת מלכתא · Class 2",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The definition of Shabbat as the day of Hashem",
+   "about": "holidays and Hashem's day"
+  },
+  {
+   "at": 92,
+   "title": "Physical enjoyment and fasting",
+   "about": "eating and Yom Kippur"
+  },
+  {
+   "at": 139,
+   "title": "An invitation to eat with the Rambam",
+   "about": "hashbonot and great people"
+  },
+  {
+   "at": 190,
+   "title": "Sitting at Hashem's table",
+   "about": "celebrating Hashem's happiness"
+  },
+  {
+   "at": 237,
+   "title": "Matsa and going oleh regel",
+   "about": "Torah misvot and greeting the Shekhina"
+  }
+ ],
+ "unsupported": [
+  "focused",
+  "despite",
+  "normally",
+  "conflicting",
+  "contrasting",
+  "shares",
+  "illustration",
+  "served",
+  "invitation",
+  "oleh"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the theme of Shabbat as the day of Hashem, rather than a day focused on our own personal gain. He addresses why eating and drinking are misvot on Shabbat despite physicality normally conflicting with spirituality, contrasting this with Yom Kippur. He also shares an illustration about being served by the Rambam and compares eating matsa to greeting the Shekhina at the Bet HaMikdash.",
+ "subjects": [
+  "Shabbat as the day of Hashem",
+  "Eating and drinking on Shabbat",
+  "Fasting on Yom Kippur",
+  "The Rambam",
+  "Hatam Sofer",
+  "Hakham Ovadia Yosef",
+  "Sitting at Hashem's table",
+  "Eating matsa",
+  "Going oleh regel",
+  "Bet HaMikdash",
+  "Receiving the Shekhina"
+ ],
+ "questions": [
+  "What is the theme of Shabbat compared to other holidays?",
+  "Why do we eat and drink on Shabbat instead of fasting like on Yom Kippur?",
+  "What lesson is learned from an invitation to dine with the Rambam?",
+  "How does the misva of eating matsa differ from going oleh regel to the Bet HaMikdash?"
+ ],
+ "quality": "good",
+ "terms": "shabbat day hashem mitzvah eat hashems thats person pull rambam table wants youre certain different happiness yom able concept enjoy every holiday holy imagine matzah mitzvot ourselves physical theyre brings calculations celebrate class course drink even exactly example explain gain goes great hes honor however kippur main make point presence proper rabbi shekhinah shem sit sitting tells therefore theres torah whats wonderful adin against ainyan although always atonement attach automatically back baruch bateau beauty becoming befeeling beit benefit bread breakdown call called came celebrates cheshbonot close closeness compare connect definition difference dna donated drinks eating eats effort exact excited fadal farther fast fin finkes first foods gives good greet guest guy hakadosh hamel hamikdash hashanah hashbonot hatam havazah hazeh holidays holiness home house invited kabalat kiddushah levels literally living malketah mancheruteno mashal mevatel morning need never nothing obviously olam olivaregel onik order party penaa pesach piece put question rather rav reach receive receiving refueling regel rejoice rejoicement rejoicing remove removed rosh rough semchatenu seudah shechinah shefa shekhina side sime simple simply sofet sounds speak special specialness specific spiritual spirituality studying technically tell thank theme titles todays totally truth try type tzuka tzukaot understand usually vadia water week welcome without yad yomo",
+ "words": 897,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

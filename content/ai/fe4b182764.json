@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:fd261701-3951-4eab-8cdc-c39137e7d9f3",
+ "title": "Menaḥot 58 - Ramp Up the Violations",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Offerings on the Ramp",
+   "about": "placing parts on the ramp, Rabbi Yohanan and Rabbi Elazar"
+  },
+  {
+   "at": 279,
+   "title": "Voluntary Offerings of Shete HaLechem",
+   "about": "communal offerings, bikurim, and the word otam"
+  },
+  {
+   "at": 465,
+   "title": "Rules of Seor and Devash",
+   "about": "exceptions in the Mikdash and menahot leftovers"
+  },
+  {
+   "at": 765,
+   "title": "Flesh of a Bird Chatat",
+   "about": "Rami bar Hama, Rav Hisda, and the log of a mesora"
+  },
+  {
+   "at": 1011,
+   "title": "Measures of Kezayit and Kometz",
+   "about": "derivations from ki and kol, Abaye and Rava"
+  },
+  {
+   "at": 1240,
+   "title": "Lashes for Burning Mixtures",
+   "about": "four sets of lashes and lav shebikhlalot"
+  }
+ ],
+ "unsupported": [
+  "rules",
+  "concerning"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines whether placing parts of an offering on the ramp of the Mizbeach makes one liable, presenting views from Rabbi Yohanan and Rabbi Elazar. He analyzes rules concerning seor and devash, including voluntary offerings of Shete HaLechem and burning flesh from a bird chatat. The discussion also covers minimum measures of kezayit and kometz and how many sets of lashes apply for burning mixtures.",
+ "subjects": [
+  "Placing offerings on the ramp of the Mizbeach",
+  "Rabbi Yohanan and Rabbi Elazar",
+  "Shete HaLechem and bikurim",
+  "Exceptions for seor and devash",
+  "Decorations for bikurim baskets",
+  "Chatat of a bird and log of oil for a mesora",
+  "Rabbi Eliezer and Rabbi Akiva",
+  "Measures of kezayit and kometz",
+  "Lashes for burning mixtures of leaven and honey"
+ ],
+ "questions": [
+  "Is one liable for placing parts of an offering on the ramp of the Mizbeach?",
+  "Can an individual or a community bring Shete HaLechem voluntarily?",
+  "Does burning the flesh of a bird chatat on the Mizbeach make a person liable?",
+  "How do Abaye and Rava define the minimum measure for burning leaven on the altar?",
+  "How many sets of lashes does someone receive for burning a mixture of seor and devash?"
+ ],
+ "quality": "good",
+ "terms": "mizbeach seor thats korban bring burnt devash even therefore bikurim brought burn kol part lashes ramp cannot mixture pasuk called half kohanim measure prohibition theyre word kezait put rabbi supposed theres according community honey less liable referring applies birds exception halechem comes full individual voluntarily cant dont eaten however kometz law leaven mikdash prohibited sheteh yochanan youre zetim answer fact hand include interpretation items komet mesorah none otam permitted question rather seod specific still together whatever amad another apply ask back braita brings eat eliezer learn lechem may mimenu offered offering placed rebbe rest small someone take talking thank words allowed azad basic basket coming devas difference extra first fruit general generality hadah hamizbeach includes komets least leftover log made minimum next parts place putting rava rebi refer sete shavuot source taktiru top used whereas whole within abayah action added akiva alechem amount animals asks bamikdash barchama big bird bishyareh breitah case chata chatat chistah communal connected different elazar else essence exceptions fine flesh following four gemara goes haktara hatat heres hes hutar included itself kezayit komes laishim lav learned learns levin lists lok make malkut mandatory meaning means menachot mezbeach might mikkelalo min nedava need never obligatory oil opinions pachot package plus previous rami rav ravchista reb refers regarding seems set sets shehalechem shemen sheteha shte shtealeichem shtehelechem sides since subject taktidu tar themselves torah understanding violate voluntary whats wouldnt yesh abaye abayeh able aby accompany act adonai agrees akibah ala already amal amar amen animal answered applying around bae baita baraita barayta baruch bchalalot beginning besar biyochanan blood bqurim bringing bunch burning burns byohanan cases categories chol clarifying close considered contained contradict contradiction course davah debash decorate decoration depends derasha dip disagreeing disagrees doesnt dope edible either end enough entire est ever exactly example exceptional excluded exempt farmer feel figure fire fledglings flour follow follows fruits gabbe gabe gets gift gifts give gmarai gone grain hachamana hachistah hakebesh hamaale hamale hamet hametz hanhu hashem hayab holy ikadamere interpret interpretations itmar kamipalge karava keep ketanaeh key kiba kohen kolban korbanam korbanot korim kotban kulam kulo laeshim laws leated lecha leekol lehabi leolam levi limiting lips listed loaves lomad long look lost lrabot mabaye machloket machoket mahu makes masechid measurement meat mention methodologically miksatom mimendu minayin minchaz mishnah mix mizbech mizrash multiple multiply muzzle muzzling needs neither nevertheless nice nihu notice number obligation observe offer offerings ola oma ones opinion owners paradigm paragraph particular patur peace pehotam perhaps permission pesuk placing point practice precisely priestly printed ravah ravam requires rule sabad second sense separately shalamim shel shene shenei sheshimo shimo should shtealechem shteha size smallest solve sounds special sprinkle sprinkled start statement subcategory summarizes sweet tamik tamrud tanaim taneh taof teach teaches tell thinks though thus tied todah topic totally treads true ubi udvash unless valid veamen veaynameh veen vemay verava vhai violated vow wafers wanted wants wave without working yaalu yakribu youll zero אומר",
+ "words": 3643,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

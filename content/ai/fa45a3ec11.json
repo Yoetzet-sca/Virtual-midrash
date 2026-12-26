@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1USgM51qDsNS3TsTmIBjvH",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 9 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Thirteen attributes of mercy",
+   "about": "counting the attributes and Hashem repeated twice"
+  },
+  {
+   "at": 49,
+   "title": "Ending in the middle of a pasuk",
+   "about": "teshubah and consequences when people do not repent"
+  },
+  {
+   "at": 114,
+   "title": "Moshe Rabbenu and Yonah in Tanakh",
+   "about": "the Ramban in Perashat Shelah and Sefer Yonah"
+  },
+  {
+   "at": 214,
+   "title": "Kiyameh and zikhuteh for the sadikim",
+   "about": "Berit with the avot and why Yosef has zekhut"
+  },
+  {
+   "at": 268,
+   "title": "Kabbalistic order of the personalities",
+   "about": "seven midot corresponding to the sadikim"
+  }
+ ],
+ "unsupported": [
+  "thirteen",
+  "turn",
+  "clarifying",
+  "tanakh"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton discusses the thirteen attributes of mercy in the Selihot, examining how Hazal count them and how Moshe Rabbenu and Yonah say them. He also explains the prayer where we turn to the sadikim, clarifying why we say kiyameh for most of them and zikhuteh for Yosef.",
+ "subjects": [
+  "Thirteen attributes of mercy",
+  "the Ramban",
+  "Perashat Shelah",
+  "Het HaMeraglim",
+  "Sefer Yonah",
+  "Tomer Deborah",
+  "Teshubah",
+  "Berit and Zekhut",
+  "Kabbalah and the seven midot"
+ ],
+ "questions": [
+  "Why does the count of the thirteen attributes end in the middle of a pasuk?",
+  "Which attributes did Moshe Rabbenu and Yonah leave out when speaking to Hashem?",
+  "Why do we say kiyameh for the other sadikim but zikhuteh for Yosef?",
+  "Why are the sadikim arranged according to Kabbalah instead of chronological order?"
+ ],
+ "quality": "good",
+ "terms": "hashem interesting mentioned moshe yosef berit mention midot david establishes good mercy seven teshuvah word aharon always attributes dont god ill prayer sin sometimes thats therefore try yisrael youre abraham aglim answer brit comes continues day eat exact forgive forgiving gimel hamanah hes learns link make midah middot need pasuk pinchas post qiyameh ramban ramifications remember secret shlomo study talking theres theyre understand whole yaakov yaavod yonah 4th according additionally against appears aramaic asking automatic automatically avot based bazad bedil beginning biblical bishvil book call capacity characteristic chavah chetam children chronologically claim coming comment comments configuration continue continuing correspond corresponds count counting defining didnt different doesnt eftaheit either ended english establish established even exactly except first forgiven formation giml great haagil hamim hamraam happening hazel hedman help hence himself however idea ideas inet isaac jacob kabbalah kabbalistic keameh keep kma kodvedo last leave leaves made mahlukah major means merciful merit middah middav middle midut mind morning move mujun nach nachut nadi never nine number obviously ones order parashat parents people personalities peter point points praying prays project purpose purposes rabbeinu race rahabim rahamim read reading recitation relates remind requested rest sadikah sadikim second sefer send services sheer shelah sholomo silihot simple starting takes though time together tomorrow topic torah torment truthful understanding upon used utilizes various visits vodah vrachamim ways whatever whats working worth worthwhile yesterday yud yudh zichote zichoteh zidgimu zikhot zikhut zikhuti zizhak",
+ "words": 846,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

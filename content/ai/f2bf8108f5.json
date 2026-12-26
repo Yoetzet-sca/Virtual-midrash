@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2bFLfPzKV0ZxPnzlc7ECRW",
+ "title": "Mr. Sammy Saka – Pirke Abot 3:7 “Engaging in Torah”",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pirke Abot 3:7 and Exertion in Torah",
+   "about": "Rabbi Halafta, ten people studying, Shekhina, osek"
+  },
+  {
+   "at": 180,
+   "title": "Groups of Five and Three",
+   "about": "bundle of five fingers, judges, Daf Yomi group"
+  },
+  {
+   "at": 346,
+   "title": "Groups of Two and One",
+   "about": "Ketubim, cumulative value, tov shenayim min haehad"
+  },
+  {
+   "at": 458,
+   "title": "Conversation and Time Without Phones",
+   "about": "talking with one's wife, Shabbat, dinner without phones"
+  },
+  {
+   "at": 574,
+   "title": "The Power of Group Study and SRC",
+   "about": "study groups, community rabbis, broader skills"
+  },
+  {
+   "at": 719,
+   "title": "Parting Words from Rabbi Alouf",
+   "about": "speaking freely, Rabbi Kassim, learning at any age"
+  }
+ ],
+ "unsupported": [
+  "shekhina",
+  "concept",
+  "oneself",
+  "benefits",
+  "compared",
+  "reflects",
+  "spending",
+  "dedicated",
+  "without",
+  "distractions",
+  "power"
+ ],
+ "claims": [],
+ "summary": "Mr. Sammy Saka discusses Pirke Abot 3:7, which describes how the Shekhina rests upon groups of ten, five, three, two, or even a single person studying Torah. He explores the concept of exerting oneself in study and the benefits of learning together in a group compared to on one's own. He also reflects on personal experiences with study groups, rabbinic leaders, and spending dedicated time with family without phone distractions.",
+ "subjects": [
+  "Pirke Abot 3:7",
+  "Rabbi Halafta",
+  "Exertion in Torah study",
+  "Numbers of people studying Torah",
+  "Hakham Ovadia Yosef",
+  "Rabbi Alouf Senior",
+  "SRC study program",
+  "Tov Shenayim Min HaEhad",
+  "Daf Yomi study groups"
+ ],
+ "questions": [
+  "What does the Mishna in Pirke Abot 3:7 say about different group sizes studying Torah?",
+  "Why does the Mishna list groups of two, three, five, and ten if God is present even with one person?",
+  "How does studying in a group increase the value and quality of learning?",
+  "What advice did Rabbi Alouf give to rabbis in Deal before leaving for Israel?"
+ ],
+ "quality": "good",
+ "terms": "people even torah five rabbi important theres three day good time back learn sitting wife years group learning src study ten today together give minutes phone speak talking telling theyre whether always come definitely dont hashem might mishnah part talk thats understand ago better cant community every great hand hes individuals involved israel need person pounds quality salt saying scheme sit summer tell big bundle business class couple different dinner engaged example forth freely god groups ideas ive law lift myself number place rabbis remember session summertime upon went abiyonah able afternoon alouf amazing asked assembly break classes combine comes coming complex cumulative david deal divine dweck engage everybody exert exerting feel fingers gain getting gone grasp greater havent hours house however imagine inspiring interruptions jewish kassim kids life lighting look love lunch middle minds must name nice oso parting presence put quantity question senior speaking studying take usually value victor wide words 40s 60s 80s abad abihala adds afraid aha alex almost aluf amen among amount another answers anyone anytime apartment array asaraa asarash ask attest avot away baracha basis bath beautiful become begin beginning berakha bless book books bunch call called came careful cause certain challenging change chapter chazuk children clear clearly clock close comments connected connection continues continuing conversations creates credit dabi daf dana danis daph decision decisions deed discussion earth efforts email engaging enumerate equipped escher established everyone exertion experienced experiencing family famous fire fit focused forgot forward four friend full giving grab grandkids grew guy guys habutahs hacham halavta hanan hanans happened hear heard hearing helpful heres hillel home hour indescribable insight insights invited inviting isaac join judge judges ketuvim kolels leaders least leaving listen listened listens lit looking loved luk majority make mashiach matters mecha media meechad mentioned merits midst mignon mind mix morning morris multitude never night noticed older onto open osek oskin ourselves pasuk path pekir performance personally physically places plug pocket point pon possession present pretty probably products project psychology public quantities read reality reason recently regarding relative reminds rest riddles rolling room sadash saturday saw schools second setting seven seventh shabbat shall sharp sharper shbim shell shining shiro shnaim should shut single singular six skin sleep social someone sometime somewhere soon sorry soz spoke spoken sport stands starting struck synagogue taking tao teva thank third though todays topic tov towles traveling type unassembled unbelievable used veoskin visit wanted week whatever whats whip whole wintertime word world yomi yosbim yosef yosem yoshvin younger youngster youre zotaberecha",
+ "words": 2266,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

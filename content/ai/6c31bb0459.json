@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6Aoq0miBzBYgC0jlQQO8f7",
+ "title": "Rabbi Joseph Dana – Me'ilah 2:6 | Daily Mishna",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shelamim lambs and Shete HaLehem",
+   "about": "waving loaves, blood service, Kohanim eating"
+  },
+  {
+   "at": 50,
+   "title": "Consecration and crusting in the oven",
+   "about": "flour sanctity, crusting, Tebul Yom, Mehusar Kippurim"
+  },
+  {
+   "at": 111,
+   "title": "Crusting compared to shehita",
+   "about": "slaughtering lambs, higher holiness, blood thrown on mizbe'ah"
+  },
+  {
+   "at": 177,
+   "title": "Pigul and the removal of me'ila",
+   "about": "improper intent, karet, Kohanim eating, end of me'ila"
+  }
+ ],
+ "unsupported": [
+  "forms",
+  "outlines",
+  "rules",
+  "disqualification",
+  "apply",
+  "compared",
+  "removal"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explains Mishna Me'ilah 2:6, which examines the Shelamim lambs and the two loaves of bread, the Shete HaLehem, brought on Shabuot. He explores how the blood service of the lambs relates to the loaves, including when a crust forms in the oven and when blood is thrown on the mizbe'ah. The class outlines how rules of disqualification, pigul, notar, tameh, and me'ila apply to the bread.",
+ "subjects": [
+  "Mishna Me'ilah 2:6",
+  "Shelamim lambs on Shabuot",
+  "Shete HaLehem",
+  "Tenufa",
+  "Zerika on the mizbe'ah",
+  "Crusting of loaves in the oven",
+  "Tebul Yom and Mehusar Kippurim",
+  "Pigul, notar, and tameh",
+  "End of me'ila"
+ ],
+ "questions": [
+  "How are the Shelamim lambs tied to the Shete HaLehem on Shabuot?",
+  "What level of holiness do the loaves receive once a crust forms in the oven?",
+  "How does an improper blood service for the lambs disqualify the loaves?",
+  "When does me'ila stop applying to the Shete HaLehem?"
+ ],
+ "quality": "good",
+ "terms": "bread lambs lechem become shtea lamb theyre blood disqualified halechem kohanim slaughtered animal eat korban loaves permits time together applies becomes brought connected consecrated crust eating flour hashem higher holiness ishteh kippurim level liable meat meila meilah mishnah notar offering oven pigul problem service shelamim shtial talking tameh therefore tied yishte accompanied account addition alechem alehem allowed allows alone analogous baking becoming behalf bird breads called capable community consecration contact creates crusted crusting cut daman develop done dough eaten eats fit four given happens hayavin hes improperly ingredients ishu itself karet karmu kevasim kohen korbanot koshia laws leem linked lobes longer mahen mechosar mehusad mezbah mind minha moment nizrak onto person pigou point possibility proper property receive relate removes sanctity shalamim shavuot shechita shehita shel sheteh shte status steps subject talk tenufah tfulyom throwing thrown till touched tul turned type use veen verbal violations waved yom zedikah zereka zerika",
+ "words": 557,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

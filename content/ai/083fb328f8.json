@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:4e47xr5m2",
  "title": "Tefillah: Elevating Every Place and Moment",
@@ -8,64 +8,64 @@
  "chapters": [
   {
    "at": 1,
-   "title": "The Unique Impact of Each Tefillah",
-   "about": "accomplishment through individual prayers"
+   "title": "The Power of Each Tefillah",
+   "about": "accomplishment in each tefillah"
+  },
+  {
+   "at": 46,
+   "title": "Being Placed by Hashem to Make a Tikkun",
+   "about": "specific place, tikkun, kedushah"
   },
   {
    "at": 91,
-   "title": "Sanctifying Physical Surroundings",
-   "about": "praying Minha while traveling and infusing places with kedusha"
+   "title": "Saying Minha on the Highway",
+   "about": "rest stop, minha, kedushah in a spot"
   },
   {
    "at": 140,
-   "title": "Serving Outside One's Normal Routine",
-   "about": "the opportunity for tikkun away from home"
+   "title": "Serving Hashem in Galut",
+   "about": "galut, kavanah, being out of one's system"
   },
   {
    "at": 189,
-   "title": "The Definition of a Baal Teshuba",
-   "about": "Gemara on facing the Yetser HaRa in the same situation"
+   "title": "The Gemara on Baal Teshubah",
+   "about": "baal teshubah, yetser hara, test in the same place"
   },
   {
    "at": 235,
-   "title": "Rectifying the Place of an Abera",
-   "about": "remez on fixing the physical place of a sin"
+   "title": "Fixing the Place Where a Sin Occurred",
+   "about": "oto makom, fixing an abera, saving the world"
   }
  ],
  "unsupported": [
-  "performing",
-  "locations",
-  "circumstances",
-  "committed",
-  "unique",
-  "impact",
-  "sanctifying",
+  "impacts",
+  "shares",
+  "illustrate",
+  "power",
+  "make",
   "serving",
-  "outside",
-  "normal",
-  "routine",
-  "definition"
+  "occurred"
  ],
- "claims": [
-  "Rabbi Mizrachi explains how performing misvot and praying tefillah elevates the physical world and brings kedusha to different locations. (Rabbi Mizrachi is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Mizrachi explains how performing misvot and praying tefillah elevates the physical world and brings kedusha to different locations. He analyzes a teaching from the Gemara regarding a Baal Teshuba overcoming a test in the same circumstances. The class also presents a remez about rectifying the physical place where a person committed an abera.",
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains that Hashem places every person in a specific place and moment to accomplish a tikkun through tefillah, Torah, and mitzvot. He discusses how doing a mitzvah or saying Minha on the side of a highway or in an airport impacts the physical world with kedushah. He also shares a teaching from the Gemara about a baal teshubah to illustrate how one fixes a place affected by sin.",
  "subjects": [
-  "Tefillah outside one's regular shul",
-  "Impact of misvot on the physical world",
-  "Praying Minha while traveling",
-  "Gemara on Baal Teshuba",
-  "Overcoming the Yetser HaRa",
-  "Rectifying the place of an abera",
-  "Bringing kedusha to surroundings"
+  "Tefillah and its specific tikkun",
+  "Hashem placing a person in a specific spot",
+  "Kedushah imparted to the physical world",
+  "Saying Minha at a highway rest stop",
+  "Kavanah while in galut",
+  "Definition of a baal teshubah in the Gemara",
+  "Conquering the Yetser HaRa",
+  "Elevating the world through mitzvot"
  ],
  "questions": [
-  "How does praying or doing a misva affect the physical location where it takes place?",
-  "What should a person keep in mind when praying Minha while traveling or at a rest stop?",
-  "What definition does the Gemara give for a complete Baal Teshuba?",
-  "What remez is taught about rectifying a place where an abera was committed?"
+  "Why does Hashem place a person in a specific spot at a specific moment?",
+  "How does doing a mitzvah or learning Torah affect the physical world?",
+  "What special tikkun occurs when saying Minha at a highway rest stop or an airport?",
+  "What does the Gemara say defines a true baal teshubah?",
+  "How does going back to the place of an abera fix the sin?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "place sin tefillah world time back done moment person youre dont every thats tikkun accomplish aside entire fix level mitzvah ourselves physical pray specific spiritual teshubah theres ability able affected affecting around beings certain class even explain find full gemara greatest hashem inyan job mincha mitzvot oto personal put rabbis real sinned sometimes special specifically system test torah whats abbaal accomplished accomplishing affect airport almost always another avera avira baa baal becomes bring called came cannot cant circle coming concept connection conquer course day days didnt doesnt donated dvar everywhere exact exile fixing gain galut give good groove hand happens hara hemenu highway holy ill importance jew kavanah kiddushah learn learns levels life lift liyado mentioned metaken middle morning nebraska nice nowhere omaha opposite otomakom people perek placed places position praying previous properly quite rabbids reason rectify regular remez rest save saved self shoe side soaks someone speak spot stop surroundings tefilot tell teshuva teshuvah therefore though times todays tomorrow totally twist understanding vnitzal wants welcome whole wonderful work yetzir zeman",
  "words": 769,
  "language": "en",
