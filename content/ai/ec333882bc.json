@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:2uavxj4w8",
+ "title": "שבת מלכתא · פרק ב -3",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Understanding Hashem Through Derekh Shelila",
+   "about": "Hashem's greatness, negative theology, divine names"
+  },
+  {
+   "at": 94,
+   "title": "Shabbat as the Reflection of Hashem's Greatness",
+   "about": "meaning of Shabbat, rest, nullifying the world, Kavod Shamayim"
+  },
+  {
+   "at": 162,
+   "title": "Matan Torah on Shabbat and the Source of Kedusha",
+   "about": "giving of the Torah on Shabbat, relationship between their kedusha"
+  },
+  {
+   "at": 208,
+   "title": "Shabbat as the Gateway to the Torah",
+   "about": "Torah pre-existing creation, Shabbat as entrance to Hashem's kedusha"
+  }
+ ],
+ "unsupported": [
+  "human",
+  "essence",
+  "questioning",
+  "dynamic",
+  "acts",
+  "gateway",
+  "people",
+  "reflection"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains how human beings relate to Hashem through derekh shelila, understanding Hashem through what He is not, and connects this concept to the name and essence of Shabbat. He discusses the teaching of Hazal that the Torah was given on Shabbat, questioning the dynamic between the kedusha of Shabbat and the kedusha of the Torah. He concludes by explaining how Shabbat acts as the gateway and conduit through which people are able to connect to Hashem and His Torah.",
+ "subjects": [
+  "Derekh shelila",
+  "Greatness of Hashem",
+  "Names of Hashem",
+  "Kedusha of Shabbat",
+  "Matan Torah on Shabbat",
+  "Torah before creation",
+  "Shabbat as a gateway to Hashem",
+  "Rabbi Shimshon Pincus"
+ ],
+ "questions": [
+  "Why can human beings only comprehend Hashem through derekh shelila?",
+  "How does Shabbat reflect the concept of derekh shelila?",
+  "Why was the Torah given specifically on Shabbat according to Hazal?",
+  "Does Shabbat draw its kedusha from the Torah, or does the Torah draw from Shabbat?",
+  "How does Shabbat serve as a conduit for connecting to Hashem and the Torah?"
+ ],
+ "quality": "good",
+ "terms": "shabbat torah hashem hashems world name understand able thats connect greatness kedushah means ourselves always ben given obviously speak therefore wisdom agrees bring cant chazal class comes concept day derech different everyone exactly existed explains gate gets greater however itself kavod kiddusha matan meryem moshem names opinions perfect rabbi shilidi shlom shows strength tells thank theres time agree aleph area berichu bye called came chaim chesed closer concepts conduit connection creates creation deem difficult donated dont eliyahu elohim else enter entire entrance even ever example except experienced family fathom front give good great grows haaov happened hazal hes holding holiness interesting israel kavot kedusha keep kel kiddushah kucha lamed living make malkitav matter meaning mechaber mention morning moshim never null nurses opposite pinkest properly quiet reach refael refer referred referring relate rest reverse rewa saying shamayim shelilih shemayim shinchin simply soltanah somehow sometimes studying takes tell though torahs tremendous true truly use vivi void welcome weve whats wonderful yan zav",
+ "words": 721,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

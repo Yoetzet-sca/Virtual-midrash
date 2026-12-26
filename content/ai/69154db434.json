@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2332623695",
+ "title": "Eating Before the Daytime Kiddush (1)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Eating Before Daytime Kiddush",
+   "about": "questions about snacks and drinks before Kiddush in Bet Knesset"
+  },
+  {
+   "at": 53,
+   "title": "Sources and Status of Daytime Kiddush",
+   "about": "Pesahim, Zachor et Yom HaShabbat Lekaddesho, and whether it is min ha-Torah or mi-derabbanan"
+  },
+  {
+   "at": 160,
+   "title": "Kiddusha Rabba and Rav Asher in Mahoza",
+   "about": "Bore Peri HaGefen, Rav Asher, Rashbam, and the Ran"
+  },
+  {
+   "at": 329,
+   "title": "Dispute Between the Rambam and the Ra'avad",
+   "about": "prohibition of eating before daytime Kiddush and Maggid Mishneh"
+  },
+  {
+   "at": 468,
+   "title": "Shulhan Arukh and Hakham Ovadia Yosef",
+   "about": "Bet Yosef, Hagahot Maimoniot, Yabbia Omer, and the time of obligation"
+  }
+ ],
+ "unsupported": [
+  "brought"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the Torah and rabbinic sources for the daytime Kiddush on Shabbat and compares it to the Friday night Kiddush. He examines whether one may have a drink or taste something to eat in Bet Knesset before daytime Kiddush is made. He explains the dispute between the Rambam and the Ra'avad, the defense of the Maggid Mishneh, and the conclusion brought in the Shulhan Arukh as addressed by Hakham Ovadia Yosef.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Daytime Kiddush",
+  "Kiddusha Rabba",
+  "The Rambam",
+  "The Ra'avad",
+  "The Shulhan Arukh",
+  "Rabbi Yosef Karo",
+  "Hakham Ovadia Yosef",
+  "Eating before Kiddush"
+ ],
+ "questions": [
+  "Where is the daytime Kiddush mentioned in the Torah?",
+  "Why is the morning Kiddush called Kiddusha Rabba?",
+  "May someone have a drink or a snack in Bet Knesset before hearing Kiddush on Shabbat morning?",
+  "What is the disagreement between the Rambam and the Ra'avad regarding eating before daytime Kiddush?",
+  "How does Rabbi Yosef Karo determine the Halakha in the Shulhan Arukh on this question?"
+ ],
+ "quality": "good",
+ "terms": "kiddush shabbat gemara day eat morning boreh harambam thats night time called halacha theres grand haram regards words another class course eating good kiddusha maimoniot might mitzvah need raavad reference asked beforehand daytime friday guy hagahot himself min opinion order people prehagepen question result should torah view word yom yosef allowed amen aruch call cant even eyes fact harabah hashabbat lekadesho majority means pesachim rabba rabbi rabbis rav reason resh shohan siman simple suggests thought visited youre zachor add always answer approach asher attributes bab bam begins beracha beraitah bet big bring chachamim command commentary cup defends details determine didnt dont drink entirely explicitly full fully gave gefen hacham haftet haraba head hes hilchot ill initially kodem lahalachah lehalacha logic long looking made magid mahara maintains massechet mid midr minority mirottenberg mishneh mistake nature obligation others pasuk perek points possek potentially preegefin priya priyagefen rabanan rabbinic real saying second sometimes story stringency terms today true understanding understands vadya wait whats writes 70th abbanan able according address addresses adonai against alan alternatively amar angry applauded applies appropriate arrive articulated ask asmachta assist aware baman baruch basis beautiful began begin beginning beit bent berachah berachot beton biblical birthday bkidusha blessing bmakum bow brachot breakfast cack calls came candies case certain chelik chetet chupad circumstances cites claims clear closer concept conclude congregation connected continues conversation daph days debate dedicate deduction defend defense derasha derived describes desuoy develop different disagrees discuss dispute distinguish disturbed doesnt either elderly elongated emorahim end entire establishing euphemism explains fair far faradim fatal feature feel first flesh followed forbidden foremost forward frankels front gam generation german gets great habana hachamim hachayim hakidush halachayod halakha hand happen happens happiness haramam hashet hatorah havent hayim hazan hazid heads health hearing hold honor important inching include indeed instead interestingly introduce involved issue ive karo kelum kemo kidush kilum knesset knis kovav land larger lashon laws lead leadam leaned least leave leila lekadisho listen longer look machmir machoza maharami maimon maintain maintained maintaining make makes man maran masech maseche master matter may mea meals mechanisms medieval mention mephashim methodologies milad mishnah mock moments mornings nahor next nisim none nonetheless notably noticed noticing occasion olam omr ora overdoing part patience permitted person pesachot pesuch pesukim petet petit pidyonah place point poor posek post pray primary priyageven problem properly raba rabbah rabbeinu ran rashbam read realized realizing reavad refer referred referring remember responded return rottenberg sagi sanctify saw score seoda separate set sets severity shelo shiekadeh shiet shiye short shouldnt significant site situations slowly sman sound standing start status strong success takes taking tall talmud taste tell tells though throw told took tora truth understand upholds use vast veasur veiled viewers waiting walk walking week weekdays whatever wheres wise without writings written yabia years yehuda yet yid yisrim yitom yod yotet youll zachoret zaman zarek",
+ "words": 1980,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:39Gf1Vqk0RyEEetuHc1GbY",
+ "title": "Rabbi Moshe Tobal – Vayikra | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Moshe and the Kodesh Kodeshim",
+   "about": "Hashem calling Moshe, Yom Kippur korbanot, Sefer Hohmat Adam"
+  },
+  {
+   "at": 103,
+   "title": "Courtesy and Character",
+   "about": "Knocking before going in, teaching of the Vilna Gaon"
+  },
+  {
+   "at": 161,
+   "title": "Reaction to Danger in Bnei Brak",
+   "about": "Staying in control, asking a rabbi, reciting Tehillim"
+  },
+  {
+   "at": 266,
+   "title": "World War I Story",
+   "about": "Praying Shaharit under bombs, Rabbi Heskel Levenstein, Rosh Yeshiva"
+  },
+  {
+   "at": 486,
+   "title": "Following the Torah",
+   "about": "Asking what Torah requires, becoming an ebed Hashem"
+  }
+ ],
+ "unsupported": [
+  "opening",
+  "perashat",
+  "lessons",
+  "dangerous",
+  "moments",
+  "wartime",
+  "shares",
+  "great",
+  "focused",
+  "fulfilling",
+  "courtesy",
+  "reaction",
+  "danger",
+  "following"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses the opening of Perashat Vayikra, where Hashem calls Moshe before Moshe goes into the Kodesh Kodeshim. He explains lessons about character and asking what the Torah requires in dangerous moments, such as wartime. He shares stories of yeshiva students during World War I and how great rabbis focused on fulfilling the will of Hashem.",
+ "subjects": [
+  "Perashat Vayikra",
+  "Kodesh Kodeshim",
+  "Moshe Rabbeinu",
+  "Sefer Hohmat Adam",
+  "Aharon HaKohen",
+  "Yom Kippur",
+  "the Vilna Gaon",
+  "Rabbi Brevda",
+  "Rabbi Heskel Levenstein",
+  "Shaharit in wartime"
+ ],
+ "questions": [
+  "Why did Moshe not go into the Kodesh Kodeshim before Hashem called him?",
+  "What does the Vilna Gaon teach about fixing character?",
+  "What should a person do when facing danger according to the story in Bnei Brak?",
+  "What did Rabbi Heskel Levenstein do when bombs exploded during Shaharit in World War I?"
+ ],
+ "quality": "good",
+ "terms": "day hours person rabbi youre able hes moshe control dont floor complete facing first himself went asked back good hashem house people praying should ask burning doesnt every made must personality run thats window worth aaron adam bnei bombs brak care come gave ill kippur kodesh morning rest running single situation thousands true war whos yom around bechaz big briskirov call called chaya chazal continued door explaining exploding half happened hashiva hazal houses imagine israel kalevenstein kodeshim learn learned learning michals michl mistake nothing point rabbis robert rosh screaming second shacharit sitting stand story talking teach tell theyre today told took torah tzedakhi used walk 11th abenu abhish abraham abramski absolutely act age air altar animal animals answered anymore anytime aronah away balay balmy bara basic become beginning blowing book breit brendan brevda bring brings brought bunch calls came cant chaim character chochmat cohen coming considered couldnt danzig days dead describe didnt dog end enemies entire ethics even everybody everyone everywhere evidashem exclaiming father finish fixing flames flying friend gaon garbage grandpa hakorbanot heard hearing heskel hills hour however ilim influenced internalize kalim karsim kelim knock kohen korbanot later law levenstein life lithuania live lived living logic looked looking mataram meaning middhat mikhasko muna name neighborhood nevelah nobody norah obligated parasha parashah park parnasah pick piece place prayers pretty rabbeinu rebels rebichesk record recording require reshoot rob room seder sees sefer shouting side sirens someone someones son sorry stay straight stressful students success swept switch take talks tapes teaches teaching team telam thought time tovahinim translate turned tzadik tzedakhid vayikra vigilant vulna walking wanted wednesday weeks whatever wife world years yeshiva yiddish yisurim zero zunish",
+ "words": 1409,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

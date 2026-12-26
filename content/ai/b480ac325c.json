@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7hueYtZBVOW9IiUraKgEjV",
+ "title": "Rabbi Ike Hanon – Pesahim 58a II | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Times for the Afternoon Tamid",
+   "about": "Rava on Ben HaArbayim, six and a half hours, nidarim and nedavot, and Friday eve of Pesah"
+  },
+  {
+   "at": 399,
+   "title": "Minhah Gedolah and Minhah Ketanna",
+   "about": "Prayer times mirroring the Tamid in the Bet HaMikdash, Rambam, Musaf"
+  },
+  {
+   "at": 552,
+   "title": "A Baraita on Shabbat and Weekday Order",
+   "about": "Rabbi Yishmael, Rabbi Akiva, Abaye's reading of the text"
+  },
+  {
+   "at": 788,
+   "title": "Order of Musaf, Bazikhin, and Lehem HaPanim",
+   "about": "Two spoonfuls of levona, distributing bread, scheduling on Shabbat"
+  },
+  {
+   "at": 1179,
+   "title": "Counting the Hours of the Day",
+   "about": "The fifth hour, the sixth hour, completing hours before noon"
+  }
+ ],
+ "unsupported": [
+  "determines",
+  "ketanna",
+  "precedes",
+  "counting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the Gemara in Pesahim 58a on the times for slaughtering and offering the afternoon Tamid on regular days and before Pesah. He explains how the afternoon Tamid schedule in the Bet HaMikdash determines the times for Minhah Gedolah and Minhah Ketanna. He also reviews a Baraita on whether the Musaf offering precedes the Bazikhin and Lehem HaPanim on Shabbat.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Korban Tamid",
+  "Ben HaArbayim",
+  "Nidarim and Nedavot",
+  "Minhah Gedolah and Minhah Ketanna",
+  "Musaf",
+  "Bazikhin and Levona",
+  "Lehem HaPanim",
+  "Rabbi Yishmael and Rabbi Akiva",
+  "Rambam"
+ ],
+ "questions": [
+  "What does the phrase Ben HaArbayim mean according to Rava?",
+  "Why was the afternoon Tamid delayed on regular days throughout the year?",
+  "How does the schedule of the Tamid set the times for Minhah prayers?",
+  "What do Rabbi Yishmael and Rabbi Akiva disagree on regarding Musaf and the Bazikhin?",
+  "How are the daylight hours numbered when scheduling Temple offerings?"
+ ],
+ "quality": "good",
+ "terms": "half hour pesach thats hours six time tamid musaf korban day first weekday bread falls shabbat afternoon bring saturday akiva dont meaning mishnah rabbi year ben friday saying words give mincha regular seven sunrise earliest eight fifth means morning slaughter word answer brought burn city didnt exactly possible pray question talking youll always earlier ere make offer sun three youre back comes doesnt hes horizon ishmael meant prayer shal sunset theres took west bazichin call confusing distribution done eret explain five frankincense individual ive korbanot last levonah move need noon procedure read spoons thank times week 14th 7th according achataseh basichin completed corresponds different eid even every gave goes good harvayim ita kach kamar keves knows least mizbeach musa nine nobody override practical problem range ready reason schedule second seen sense sorry start starting tell torah whatever whats whether whole 15th 5th abaya add aleha arva author babokeh based basiquim beer begins behol benarbaim born buffer came cant chatzot come completion considered cook cooking couldnt days delay depending eat ede either eretz extra four gedolah gemana gets guess guy happened happens harbayim kisiduro koanim kohanim korvanot later latest lechem levona life line literal literally livona long midday name never nidarim order pazichin perfect pisaq prove putting rambam rava real reasons roasting safe savar shabat shachar shahadi siduro since sixth slaughtering slot sounds spoonfuls starts stash therefore translate usually voluntary wants wrapping yet yishmael youve zero abayah abayeh abayes abba abiyah able action adineh advahim age ahadav ahmad aleah allowed already amar amen amongst another anybody apanim arav arbayim arguing arvayim ask asked attempt attempts away bakiva bar basiqui beautiful becheche bechol bedaitah beginning begun beit benarvain beshabbat better biosho biraytah birthdays bishmael break broken bshesh bsheshu bsheveh bshmonah burning burnt called caught change chavayah chimed chodmin cidro closely comfortable comment corban dana decades dematkhil depends detect difference diika din dioraita disagreed disagrees distribute divided divire doche eating eder else enable end endless english erech eve except explains explanation explanations fact fall fancy farah feels fell fighting figure figured flexible flower fluctuate gemara gives gone gotten great hachi hagidola haki halakhah halakhic hamash hamikdash hapanim hashanah hatsot heel held helkach hmm holds holiday however hull ika instance interprets itd ivet joes join kippur kodam kurvan late learn left leh lemusafin letartishae levi listen livonan loaves look machloket machluchat man masaych mashallah meaharinan mechsa memory menchagidola menchah meshah middle miidna mike min minchat mine minhah minute mirror missing misspoken mitzvah mufsaf musafin must muzafi nabi nedavot news night nishhat nothing obligation obviously oclock omer opposite oraita orayta others otherwise overrides pasuk pathetic paused peak people peoples personal pichamesh picture piece pirachot plus preferable present prevalent probably problematic push puts questions quickly quodam quote rafas ravah ravahs reading rebbe rejected rest rosh rush sandwich scenarios sensitive shabin shacharib shachim shahs shalamin shas sheet shel shemael shimshalim should shuhan sidro skinny small sometimes somewhere soon source spice spices started status still students success super sure table take tami tamir tanah taught telling thinks third though throw told tommy top trader tried umechsa umechza understand unlike use vah vavdinah vavile vayim verses versus video vnedavot vpsachim wait wanted wasnt weather whenever work working world worry wrong wrote years yeh yesterday youd yourself zichin",
+ "words": 4057,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

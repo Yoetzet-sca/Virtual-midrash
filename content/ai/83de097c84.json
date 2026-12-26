@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7m8hIQboNzPr7QRr7cofw3",
+ "title": "Rabbi Ike Hanon – Pesachim 58b-59a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "A Question on Abaye",
+   "about": "Abaye, Rava, and a Baraita about Erev Pesah on Shabbat"
+  },
+  {
+   "at": 342,
+   "title": "The Morning Tamid as the First Offering",
+   "about": "The verse ve'arak aleha ha'olah and Tamid shel Shahar"
+  },
+  {
+   "at": 480,
+   "title": "Ending Offerings Before the Afternoon Tamid",
+   "about": "Abaye and Rava explaining hashlamim and completing offerings"
+  },
+  {
+   "at": 856,
+   "title": "Order of Tamid, Pesah, Ketoret, and Nerot",
+   "about": "Baraita listing the order of the afternoon service"
+  },
+  {
+   "at": 1189,
+   "title": "Verses for Pesah, Ketoret, and the Menora",
+   "about": "Explanations for ba'erev, ben ha'arbayim, and me'erev ad boker"
+  }
+ ],
+ "unsupported": [
+  "pages",
+  "verses"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the Gemara in Pesahim on pages 58b and 59a about the times and order of the afternoon Tamid, Korban Pesah, Ketoret, and the Menora candles. He explains the interpretations of Abaye and Rava regarding which offerings can be brought between the morning Tamid and the afternoon Tamid. He also examines verses showing why the Korban Pesah, Ketoret, and the candles take place after the afternoon Tamid.",
+ "subjects": [
+  "Masekhet Pesahim",
+  "Tamid shel Shahar",
+  "Tamid shel Ben Ha'arbayim",
+  "Korban Pesah",
+  "Ketoret",
+  "Lighting the Menora",
+  "Abaye and Rava",
+  "Rabbi Ishmael and Rabbi Akiva"
+ ],
+ "questions": [
+  "Why must the morning Tamid be brought before all other offerings?",
+  "What is the source that other offerings are finished before the afternoon Tamid?",
+  "In what order are the afternoon Tamid, Korban Pesah, Ketoret, and the Menora candles performed?",
+  "Why is the Korban Pesah an exception that comes after the afternoon Tamid?"
+ ],
+ "quality": "good",
+ "terms": "pesach thats tamid morning afternoon korban hes should saying time first ola half word ben korbanot last opinion read thank candles goes nothing shilamim erev hours mizbeach night offered torah according allah bring come comes day question words aleha another brought communal round whats akiva falls hashlem ketoret kodem makes olah pasuk prayer procedure prove rabbi reason saturday shabbat shal timing year youre back different dont end ere evening every fats finish friday harbaim kisiduro lit next offer part put rava regular shlamim talking theres three weve abaye amar boker braithah call changing confusing doesnt eight eretz exception fine forced gets hametz hapesach interpret ketorah koran later leave look nerot omer opposite page park ready refers second sense seven shalamim shows since still thought times told types use uses weekday yishmael aaron abaya aharon already anerot anyway arguing asked attempt auto baboker baerev barullah beautiful bil board brings called candle clean community complete concept cool davar done ela else except fell firewood gemara getting given guess halbayim haola hour individual instead ketore kohen korvanot kulan leaves made make making meaning means meerev mencha menchah menorah midata mincha minha multiple nabi name necessarily ones order perfect personal pray prepare proof putting quran rabbis ravaa ravah ravaz rebbe rest seems shabin shalameim shulamim six stay tamit taught tell toret tried trying using vad versions week whatever whether work years abanan abayah abayaz abayeha abayer abayes abayet abayin abayya abiyya able accident add added adding against agreed alava allowed alma always amarava amen amorah amplified answer aracha arbayim arrange arullah arvayim arvayyam ask atanero avad avah baarav bad bake baking bakuva banan basis baye bayim bchodea bdayta beah bear bearifah beereva beginning behedivu behold beit benim beratat bet better bishwama bless bonnevers bottom bracket braitah bsabbat bshabat buddha burn burned burning came cha changes chapter charles chasot chatzot chokat chometh cleaning cleans confused connected cook copper corbanot corresponding corresponds corroborating cut dad dahuk danger days dealma defense deveder didnt dirash dirasha dirashah dirashat direction discuss discussion dissenting ditanya divide divnet dnerot dola door dooraitah dvar earliest ebi ede eder either ekirena elaema elah erepesa even exact exactly example explain far fesha figure fire fit flower gave general gmana gmarah gmonah god golden good granted guarantee gverna haadbayin haar hallelujah hamah hamittash happens harbayan harbayin harder harmony harvayim hashanim hashlamim hasilamim haslem hatam hava havertah helpful herot himself hola holy house ibn ima includes inner interesting ishmael ishmaels ive kadbo keeping kesiduro ketorim ketua kippah kisidro kisidrov known kodemet kodim kodmim kol kola kolasanakula kolashanaa kosher kurban lan learn learning lecha ledonotav lektoret lerava letamid letnean lighting lights line lines lomar longest lord maam machistobabachimachsobelev machlok makakh man maravarava mashiach master matkifla matzot matzotten may meet meme mentioned mentions messed mestad met meti metiv middle min minayin mind minora mirai mishnah misnomer miut miyut mizbech months mudalif nakriv narvayim neamar necha need nerod never new offers often olahs olam omar opinions otherwise oto otoh outer overnight owner partner passover people pesah pesukim pituma places play plus pnei point pointed portion potentially pretty previous problem prohibition proves psuchim push quantity questioning questions rabab rabbah rachama rachmana range ravaas ravahs reading rebiyakiva reconcile referring regarding reinterpreting rekesad remember replacing reset reverse rishonah riskier riskiest rob runai samim score sedar seeing service shachar shahar shalami shalamin shalamiyam shalanim shalim shall shalom shalomim shani shelah shelo shenimar shilamimhu shiloh shlami shmairo shoban shobin shouldnt show showed shun sidro slaughter slaughtered slight smack smoother sometimes sorry souk sounds source spirit spiritual start sticking stuff sure taama tabayev take taking talmudah tamichel tamids tamu tamul tana tanah tangent tania tanur tanura tanurabana teach technically tema ten tenla terms theyre though thukmara timeit timi timidin toada tomorrow topic tore torret tries true try twice tzivuy ubanav ubenarbaim ubhalot ula upgraded upon used vaasham variations vead vearak veerba vehaliyot velo verb version voluntary vyiktira wait wala wall wallah wants went whenever yehe yisrael yuhar zone",
+ "words": 3731,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

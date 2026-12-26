@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7CV7RyVmVjwlvihayP38LX",
+ "title": "Hobot HaLebabot Episode 33",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Rambam on Time and Free Will",
+   "about": "Hilkhot Teshuba, time, free will"
+  },
+  {
+   "at": 60,
+   "title": "Foreknowledge Versus Predetermination",
+   "about": "knowledge, causing events, movie example"
+  },
+  {
+   "at": 157,
+   "title": "Hardening Paro's Heart as Giving Free Will",
+   "about": "plagues, Misrayim, threat, clean slate"
+  },
+  {
+   "at": 281,
+   "title": "The Idea of Rescinding Free Will",
+   "about": "plagues, Paro, losing choice"
+  },
+  {
+   "at": 404,
+   "title": "Praying for Signs and Clarity",
+   "about": "prayer, guidance, decisions, Bore Olam"
+  }
+ ],
+ "unsupported": [
+  "contrasting",
+  "received",
+  "reflections",
+  "guidance",
+  "daily",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias concludes a discussion on free will and God's control, contrasting foreknowledge with predetermination. He examines two explanations of why Hashem hardened Paro's heart in Misrayim, exploring whether Paro received a clean slate to choose freely or had his choice rescinded after multiple plagues. He concludes with reflections on asking God for clarity and noticing God's guidance in daily life.",
+ "subjects": [
+  "Rambam on Hilkhot Teshuba",
+  "Foreknowledge versus predetermination",
+  "Hardening of Paro's heart",
+  "Plagues of Misrayim",
+  "The choice to let the Jewish people go",
+  "Praying for signs and clarity"
+ ],
+ "questions": [
+  "What is the difference between foreknowledge and predetermination?",
+  "Why did Hashem harden the heart of Paro in Misrayim?",
+  "Can an individual lose the ability to choose freely?",
+  "How can someone ask Bore Olam for clarity in making decisions?"
+ ],
+ "quality": "good",
+ "terms": "free make paro god decision time doesnt borei choice send decisions happen hashem people wants ask fact olam plague question another back day future jewish life point though ability almost causing choose first foreknowledge heart hes knowledge knows last look makkah paros path situation ulam wanted whats yesterday youve add away camp cant case clarity comes conversation dont end essentially even eyes gives giving gods gun hardened head help hope intellect involved made making mitzrayim movie opportunity person power pray predetermination responsibility taken thank thats therefore theres threat today tremendous understand wasnt world 29th abuse abused act actors affected ahead already asked assume attacked attention attuned balk based believe bode book bore brings calling certain class clean coming conclude continue continues continuously control correct course demanded direction discussing dissolved encouraged enough episode ever everyone exactly example explain explains famously fashion faulty feel feeling feelings feels forced franco fundamental gave give given great ground halacha handful happening hardens hashkacha hilchot honor idea ignored instruction intention ive joey least limiting looming lose makes man manipulating meaning means mephashim mifashim might minyan misunderstanding mitzvot moment months morally multiple nambam nisan notice nudge often olams onto opportunities opposite others parov particular past paying peratit perekhev personal plagues possible predetermining present pulling rambam raquel reinstitution rescinded restatement restrictions saying scenario seeing seems seen shadow sign silly simply slate sometimes sponsored stated steps strings subject terms teshubah thought threatened tizkulu took tosfotiyam tov truth trying understanding usually volition watched ways whether without wonderful work works worried write wrong",
+ "words": 1275,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

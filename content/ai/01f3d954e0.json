@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0a77bOnjiOoR31ex3fH2tP",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 13 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Condition of Am Yisrael and Teshubah",
+   "about": "Tamannu Me'ra'ot backwards Aleph-Bet format troubles and lack of energy"
+  },
+  {
+   "at": 106,
+   "title": "Eternal Rahamim and Tilting the Scales",
+   "about": "Rahamecha me'olam forgiveness and tilting scales toward Hesed"
+  },
+  {
+   "at": 174,
+   "title": "Stopping the Satan",
+   "about": "Closing the mouth of the prosecutor and finding a defender"
+  },
+  {
+   "at": 227,
+   "title": "Loyalty and the Midot HaRahamim",
+   "about": "Remaining loyal and the ways revealed to the Ne'eman Bayit"
+  }
+ ],
+ "unsupported": [
+  "recited",
+  "acknowledges",
+  "remember",
+  "harahamim",
+  "condition",
+  "stopping"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explains the piyut Tamannu Me'ra'ot recited during Selihot. He discusses how Am Yisrael acknowledges that they are stubborn and have not done sincere Teshubah, yet they still turn to Hashem because of His eternal mercy. He explains how the poem calls for Hashem to close the mouth of the Satan, tilt the scales toward Hesed, and remember the Midot HaRahamim revealed to the Ne'eman Bayit.",
+ "subjects": [
+  "Piyut Tamannu Me'ra'ot",
+  "Selihot",
+  "Teshubah",
+  "Mima'amakim",
+  "Midot HaRahamim",
+  "Ne'eman Bayit",
+  "Hesed",
+  "Prosecution of the Satan"
+ ],
+ "questions": [
+  "How does the piyut Tamannu Me'ra'ot describe the condition of Am Yisrael?",
+  "Why does the poem mention that Hashem tilts the scales toward Hesed?",
+  "What role does the defender play against the Satan in the piyut?",
+  "To whom did Hashem reveal the Midot HaRahamim?"
+ ],
+ "quality": "good",
+ "terms": "hashem havent still day teshuvah help need perfect thats come dont good hes mentioned please troubles turn weve youre around back bayit chesed comes despite end first hashemunah introduction last midot mismod nehman people piyut poem previous quoting rachum rahabim revealed scales silicha sinned situation tell terrible therefore tilts time trouble vachanun ways whos yisrael yoshneinu ability able actions ahnu aleph alinu aliyun anu appease asked atom attempts award aware away backwards befallen begins beit changed clear close completely continued count couple crooked datenuat defender describes developed different disappear done dust earlier eloheinu ended energy essentially eternal evils explain eyes famous far finish foram forgive form format forward four fully gamu give goes goodness great ground half hand hashrak hasnt hearts helped hopefully house immecha innocent instead justify kachim kala keeam kindness kishia knows kufa level looking loss low loyal make meolam merciful mercy midata mimamakim miracle miraut mit morning mouth nations new next niman oda overcome person pew pithatan pizu pray prosecute prosecution prosecutor quite rahamecha rahameem rahum recitation referencing reish repented rest reveal righteousness sadat satan saying scare seemingly selahot signing similar since sincere sins somebody speak spoke stanzas started strength stubborn taasim tafshin take talking tamanu team terechicha thank theme theres third times today towards tune twice tzadik vachamin veloheinu weakened went world yastina yud yudgamumidot zumbovihidum",
+ "words": 701,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:29NdmVKtEdRedqsRaoda9r",
+ "title": "Daily Mishna #58: Peah 1:4",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "First Condition: Food",
+   "about": "Rule of kol shehu okhel and verses regarding harvest"
+  },
+  {
+   "at": 57,
+   "title": "Second Condition: Nishmar",
+   "about": "Ownership of the field versus ownerless property"
+  },
+  {
+   "at": 102,
+   "title": "Third Condition: Growing from the Ground",
+   "about": "Gidulav min ha'ares and why mushrooms are exempt"
+  },
+  {
+   "at": 149,
+   "title": "Conditions Four and Five: Harvest and Storage",
+   "about": "Gathering at once and bringing crops into storage"
+  },
+  {
+   "at": 209,
+   "title": "Examples of Tebu'ah and Kitniyot",
+   "about": "Five grains and types of beans that fit all five rules"
+  }
+ ],
+ "unsupported": [
+  "verses",
+  "connected",
+  "owner",
+  "highlighted"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 1:4, which presents five conditions for a crop to be obligated in peah. It explains the verses connected to each rule, including being food, having an owner, growing from the ground, ripening together, and being brought into storage. Examples such as tebu'ah and kitniyot are highlighted as types of crops that fit all five conditions.",
+ "subjects": [
+  "Mishna Peah 1:4",
+  "Conditions for peah",
+  "Kol shehu okhel",
+  "Nishmar and hefker",
+  "Gidulav min ha'ares",
+  "Lekitato ke'ahat",
+  "Storage of crops",
+  "Tebu'ah and kitniyot"
+ ],
+ "questions": [
+  "What five conditions make a crop obligated in peah?",
+  "Why is an ownerless field exempt from peah?",
+  "Why are mushrooms exempt from the obligation of peah?",
+  "Why does peah not apply to typical vegetables?"
+ ],
+ "quality": "good",
+ "terms": "peah thats number food harvested obligated different five ground pasuk theres type brought considered exclude leave owned storage certain grow harvest land mishnah nishmar obligation person qualifications ability air beans coming dont edible fact fall fig fit four gathered gidulav ketzira kitniyot learn missing ochel order ownerless points qualification somebody tevuah therefore together types vegetable year actual afterwards ahat already amru another aritz arsechem away baal baklalzeh barley become bekutz bklal bkutzrecha bring bushels cant category chayav come comes conditions corner crop doesnt dye else even example family field fifth finishes fits following fungi grains growing grown haaretz haaritz hachamim happened harvesting hefkid isnt item keechat kelal ketzir kol leaving lentils likita list main means min mushroom mushrooms needs normally oats okel opposed ownership peas picked plot poor purpose reason rechem ripe ripen ripened root roots rule rules rye shehu shot side singular someone spelt spoil state stranger telling theyre three times toka trees ulekitato vapeah wheat whole write yedek zeh",
+ "words": 688,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

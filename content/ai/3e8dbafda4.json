@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:09GTmjVvZkFmGjxnblSJna",
+ "title": "Rabbi Joseph Dana – Halachot of Kiryat Shema and Daily Prayer | Weekday Gemara",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Women and the Obligation of Shema",
+   "about": "Kabbalat Ol Malkhut Shamayim, Ohel Moed, and Shulhan Arukh"
+  },
+  {
+   "at": 296,
+   "title": "Berakhot of Shema and Yetsiat Misrayim",
+   "about": "Mishna Berura on whether women recite the berakhot"
+  },
+  {
+   "at": 494,
+   "title": "Exemption and Hinukh of Children for Shema",
+   "about": "Rashi versus Rabbeinu Tam on parental responsibility"
+  },
+  {
+   "at": 829,
+   "title": "Defining the Age of Hinukh",
+   "about": "Mishna Berura and Kaf HaHayim on age versus maturity"
+  },
+  {
+   "at": 971,
+   "title": "Teaching Torah and Verses to Young Children",
+   "about": "Rambam on teaching words of Torah as soon as a child speaks"
+  },
+  {
+   "at": 1139,
+   "title": "Obligation of Women in Tefilla",
+   "about": "Rambam versus Ramban on daily prayer as biblical or rabbinic"
+  },
+  {
+   "at": 1377,
+   "title": "Practical Prayer for Women and Historical Practice",
+   "about": "Praise, petition, and thanksgiving, Amida, and Sephardic custom"
+  }
+ ],
+ "unsupported": [
+  "halakhic",
+  "recitation",
+  "boys",
+  "debate",
+  "concerning",
+  "applies",
+  "defining",
+  "young",
+  "historical",
+  "practice"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explores the halakhic obligations of women and children regarding the recitation of Shema and daily Tefilla. He reviews sources from the Shulhan Arukh, Mishna Berura, and Kaf HaHayim regarding whether women say the berakhot of Shema, the age and scope of hinukh for boys and girls, and the debate between Rashi and Rabbeinu Tam. The discussion also examines the views of the Rambam and Ramban concerning whether daily prayer is biblical or rabbinic and how that applies to women's daily prayer.",
+ "subjects": [
+  "Shema for women",
+  "Berakhot of Shema",
+  "Hinukh for Shema",
+  "Rashi and Rabbeinu Tam on educating children",
+  "Mishna Berura",
+  "Kaf HaHayim",
+  "Obligation of women in Tefilla",
+  "Rambam and Ramban on Tefilla",
+  "Structure of prayer: Shebah, Bakasha, and Hoda'ah",
+  "Sephardic customs of women's prayer"
+ ],
+ "questions": [
+  "Are women obligated to say any part of Shema or its berakhot?",
+  "At what age does the mitzva of hinukh begin for teaching a child Shema?",
+  "Why did Rashi hold that a father is not obligated to ensure his young child recites Shema on time?",
+  "Is daily prayer considered a biblical or rabbinic obligation according to the Rambam and Ramban?",
+  "What form of daily Tefilla have Sephardic women traditionally fulfilled?"
+ ],
+ "quality": "good",
+ "terms": "shema obligated thats according time prayer should theyre age god old even exempt child hes woman teach theres rambam read women years alright first mishnah obligation torah chinook pasuk therefore youre biblical didnt hold rashi school whole father pray writes bible brings day dont hashem bet done home kids ohel reach talk talking tam though year back bound heart mitzvah moed morning next point rabbeinu rabbinic technically thought accepting aruch berura brought chinuch commandment correct everybody fathers form good katan left line mentioned mitzrayim night oclock positive reached sephardic shulchan son still try whatever work abed afterwards aleph always biblically children early gamken gemara gets girls house kafah learned learning look lose make men mitzvot moment moshe opinion people rabbi ramban remember saying set six slaves somebody song sorry start supposed sure till together worship yaakov yoke yosef adonai ago agree allowed amidah around bar baruch base ben benachot berachot born bottom brura called cant chaim countries custom daily earlier educate every exception exempted five follow gemaras getting grandmother haim halakha hebrew hillel hour idea involved jackie jewish kabbalat kav keryat kilat kilyat knows leave level longer malchut may mebirkot milatare money morashah necessarily nine older ones parents peturim post praising problem rabbis reaches reason remembering rule saw shabbat shemai shemaim shes since sivalan sleep sleeping small speak teaching tefilah text thank three times top train upeturot usually wake whats yetziat yisrael youd 1920s 7th abednego ability able accept accurate adal afilu afraid ahead alehem almost already amed amida amina amonai amonay anybody argued argues ask asking assuming ata atah attempt babokin baelev beautiful became bechen beforehand beit bekat benachon benutam besides big bitzvah block bold book boy brachot bring bringing bru bruna bunch call capabilities capability care careful chaims chamayim change checking class classes climes close come comes commanded conclusion connected conserve considered crazy crisis daughter deal dealing declaring depends difficult discuss dismissed doesnt easier echad eight either ela eleven elliot eloheinu elu emet enderatoms esr etzara ever exactly example fact famous fayesh flanted following forth gal game girl graza great hamazon haolam happening hashems hava head heaven heavenly hekaya high higia higya hinuch hinukh hodaah holding holds homes hook however huh hulelamedam imanis immature impossible incumbent inheritance initial isnt issue itself jeff judaism kabbalah katava kavua ken keshelo ketanim keven khut kid kiliyach kira kisukir knew kvansheva lahem latch learn least lechinoch life lights limb lines linnon live machmired machu mahluk mahmir mahok makasha maran mature means medina mekeryat min mit monitor movement must nachon nah name nashiim nashim never nosach number objective obligate obrim olma omafut oraita orayta orubode others page paper peturi piggy possible posthum praiseworthy proper properly put qabalat question quick quran raayah rabbe rabbinically rais ramah rambams raza real recently recommend religious rub ruk runs scheme send seven shebach sheen shemail shet shubhana shukhan shukvar shul side simply skip sold someone sometimes sounds started stop strict stuff subjective syria syrian system taking tams tapiche technique tediah tefillah ten tesha thanking themselves thomas tit today told took topic tosafot trust truth trying turning tzvot udashi uniquely upon ura uta uttam vavadim veenachon versus vyashin vyesh walk whatsoever whenever white whos window word words world wouldnt wow written yadua yassi yekabelu yetzirah yihud yitzhak yitzrayim yosid younger zman",
+ "words": 3234,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

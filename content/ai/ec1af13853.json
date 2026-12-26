@@ -1,0 +1,58 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5f4G0gxLcj85TbwR94HEGS",
+ "title": "Hobot HaLebabot Episode 32",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Free will and God knowing everything",
+   "about": "free will and God knowing all that will happen"
+  },
+  {
+   "at": 50,
+   "title": "The Rambam in Perek He",
+   "about": "Rambam on God knowing whether one will be a saddik or rasha"
+  },
+  {
+   "at": 164,
+   "title": "God and His knowledge",
+   "about": "man unable to fathom God's essence and knowledge"
+  },
+  {
+   "at": 269,
+   "title": "Tosfot Yom Tov on time",
+   "about": "time as a creation and God not being bound by time"
+  }
+ ],
+ "unsupported": [
+  "cites",
+  "created"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias discusses the question of how man has free will if God knows everything that is going to happen. He reads from the Rambam, who teaches that man cannot truly fathom God's essence and knowledge. He also cites an explanation from the Tosfot Yom Tov, explaining that God created time and is not bound by past, present, and future.",
+ "subjects": [
+  "Free will and God's knowledge",
+  "The Rambam",
+  "Perek He",
+  "Being a saddik or a rasha",
+  "Tosfot Yom Tov",
+  "Time as a creation of God",
+  "Past, present, and future",
+  "Human intellect versus God's intellect"
+ ],
+ "questions": [
+  "If God knows everything that will happen, how can man have free will?",
+  "Why does the Rambam say that human beings cannot fathom God's knowledge?",
+  "How does the Tosfot Yom Tov explain the question of God knowing the future?",
+  "How does God's relationship to past, present, and future differ from man's?"
+ ],
+ "quality": "good",
+ "terms": "god knows future man free time already gods happen knowledge question world cannot happening understand day impossible intellect make past present rambam truly yedah alone borei choice essentially fact faulty last olam tzaddik whats youre achieve answer answers ask bound concept constraint decisions doesnt external fathom hes himself hope imposing living means men operate outside plane saying sees sheye shezeye therefore today tov whatever writes yet yom 28th ability adam ahead ambaam amount aruka ashaq asking avot ball baruch bode bodeo boreh brings call cant case chadik change class clear clearly component construct continues creation crystal daata didnt different discussed dont end enkach entities essence everyone exists experience explanation following follows force franco give grasp great halakha halakhot harmonize honor human imposed impossibility irrelevant jive joey kach kadosh knew knowing komaa laasig lam limits lines live lives long lord makes mans meeret mentioned mida might mineyam minyan mitzvot moment months must need next nissan number obviously olams ones operating opposed ourselves parcel part pasuk pedek people peregim piece pirkei possible possibly power premise quote raquel rasha reading reason regarding reiterates reverse saw school separate shala sheela shema should side spectacular sponsored still tedvav teshubat thank thats thought tomar tomorrow tosfat tosfot understanding unquote upon urchava vhalo vkodem vlitsa volition weve works yodah",
+ "words": 1032,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

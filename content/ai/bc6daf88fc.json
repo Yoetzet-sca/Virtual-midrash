@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1iTIJ7R3od3aZVawAgpmgf",
+ "title": "Daily Mishna #57: Peah 1:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Beginning and end of a field and the first opinion",
+   "about": "harvest beginning and end, leaving peah anywhere"
+  },
+  {
+   "at": 57,
+   "title": "The opinion of Rabbi Shimon",
+   "about": "leaving peah at the end, combining middle and end, one-sixtieth"
+  },
+  {
+   "at": 105,
+   "title": "The opinion of Rabbi Yehudah",
+   "about": "leaving a single stalk at the end, hefker status of middle wheat"
+  },
+  {
+   "at": 170,
+   "title": "Differences between Rabbi Shimon and Rabbi Yehudah",
+   "about": "hefker, terumot u-ma'asrot, ani, Kohanim and Leviyim, fulfilling peah"
+  }
+ ],
+ "unsupported": [
+  "produce",
+  "affects"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Peah 1:3 regarding where in a field a person can leave peah. It presents three views from the first opinion, Rabbi Shimon, and Rabbi Yehudah about leaving peah at the beginning, middle, or end of a harvest. The discussion also explains whether produce left in the middle becomes peah or hefker, and how that affects terumot u-ma'asrot for an ani.",
+ "subjects": [
+  "Mishna Peah 1:3",
+  "Defining the beginning and end of a field",
+  "Leaving peah in the middle of a field",
+  "One-sixtieth of a harvest",
+  "Rabbi Shimon on leaving peah at the end of a field",
+  "Rabbi Yehudah on leaving a stalk at the end",
+  "Status of hefker produce",
+  "Terumot u-ma'asrot obligations for an ani",
+  "Gifts of the Kohanim and Leviyim"
+ ],
+ "questions": [
+  "Where in a field is a person allowed to leave peah according to the first opinion in the Mishna?",
+  "What does Rabbi Shimon require when peah is left in the middle of a field?",
+  "How does Rabbi Yehudah view wheat left in the middle if no stalk was left at the end of the field?",
+  "Why does an ani have to give terumot u-ma'asrot on hefker produce but not on peah?"
+ ],
+ "quality": "good",
+ "terms": "field peah end considered leave middle wheat give pea left person still thats youre beginning didnt according ani hes obligation ownerless stalk dont even fulfill gift mishnah part put rabbi shimon starts supposed take 160th allowed beehudah combination come corner example harvest hefken items last leaving long maasrat matter piah rest taking tanakh took wants yehudah amer anihim anybody asrot away bishimon cant care combine comes consider course cut defined difference direction doesnt else enables enough exempt finishes fulfilled fulfilling fully gave generally getting gifts gives giving good guy half hamaz harvested hefker hidush hurting inference inside item kama koharim leaves leviyim list make means metechilat mishum mitzvah moot mutah nebi need needs notin obligated opinion opinions opposed order paah pasuk patur pera persons point portion read rebbe ribi sadeh saying sedaqah shivan sixtieth sof somech stalks start stuff taken talk taxes technical technically theres third three tirumotu tons total umah weed whatever whatsoever wherever whole word worry yehuda yibishim אומר",
+ "words": 922,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

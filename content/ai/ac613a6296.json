@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3WSEse8yIJxcpD0b9OZWEm",
+ "title": "Rabbi Moshe Tobal – The Paradox of True Freedom | Passover",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 50,
+   "title": "Celebrating Freedom on Pesah",
+   "about": "Zman Herutenu, matsa, and Seder night rules"
+  },
+  {
+   "at": 141,
+   "title": "Paro and Moshe Rabbenu",
+   "about": "Yerushalmi in Pesahim, Paro, and the mashhit"
+  },
+  {
+   "at": 241,
+   "title": "Obligations and Being Free",
+   "about": "Abde Hashem, en lekha ben horin, and misvot"
+  },
+  {
+   "at": 340,
+   "title": "The Physical World and Alma DeShikra",
+   "about": "Gashmiut, the body, and the malakh of the tree"
+  },
+  {
+   "at": 488,
+   "title": "Freedom in Choosing Hashem's Will",
+   "about": "Ta'avot, yetser hara, and choice"
+  },
+  {
+   "at": 536,
+   "title": "Connecting Purim and Pesah",
+   "about": "Two months of Adar and connecting miracles"
+  },
+  {
+   "at": 636,
+   "title": "The Miracle of Purim and the Next World",
+   "about": "Nebuchadnezzar's idol, Rabbi Yossi, and the next world"
+  }
+ ],
+ "unsupported": [
+  "zman",
+  "even",
+  "involve",
+  "hundreds",
+  "detailed",
+  "statement",
+  "engaged",
+  "contrasting",
+  "urges"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobal discusses why Pesah is called Zman Herutenu even though the holiday and Jewish life involve hundreds of detailed instructions. He examines the statement of the Hakhamim that only one engaged in Torah is free, contrasting following physical urges with choosing Hashem's will. He also explores the connection between the miracles of Purim and Pesah and explains how this world compares to the next world.",
+ "subjects": [
+  "Zman Herutenu",
+  "Yerushalmi in Masekhet Pesahim",
+  "Paro searching for Moshe Rabbenu",
+  "Blood on the door and the mashhit",
+  "En lekha ben horin ela mi she'osek batorah",
+  "Gashmiut and alma deshikra",
+  "Connecting the miracles of Purim and Pesah",
+  "Nebuchadnezzar's idol and the decree"
+ ],
+ "questions": [
+  "Why is Pesah considered a celebration of freedom if Seder night has so many strict rules?",
+  "How do the Hakhamim define who is a free person?",
+  "Why does following physical drives act as a type of slavery?",
+  "What connects the miracle of Purim to the miracle of Pesah when there are two months of Adar?"
+ ],
+ "quality": "good",
+ "terms": "thats hashem world whole saying around celebrating slavery biggest free freedom pesach whats ask body man nothing pushing question real second thank celebrate malach miracle time tree called connection dont mind night person purim theres adars afraid blood cant death different faith gemara good hands happened hes life looks made mala mashchit matzah miracles moshe next paro people should soon ways years able adar ago always anyways ben brain certain cheroten communism decision didnt direction done eat everyones existence first forced found freed friday gashmir gave grow hmm hoax idol ill instructions jews killing landlord lean leave look make meaning mitzrayim ois ones pajamas pray ran ruchni saved simple someone sounds story street streets sure take teaching team torah tough worst wouldnt youd zvan abandoned abduz absolutely against akher alacha allowed alma amount another answers asked atuva avdeh away back bad batonah battle beautiful bechorim believe belongs besides bond born bottom bow bowed break bris build bumps call celebration chag chazal choice choose choosing churine clean cleaned clothing coming complain connecting course crazy dare day decide decree democracy die died difference directing dock doesnt door dov drink dying eight ela every everyone exact exist feats fesa fifth figured finally flying follow four freak fridge fucking fulfill fullest gashmiut gashmue gerut gizrat godin goes grandson great greatness hair haircut hallelujah havent heard heserah holidays house houses however influence jewish karpas khin khirat kids kizai knew korban last lecha lechab left line listen loisos looked looking love magifah makkah makum malachim mashael mashrit matala materialistic matzot means mekabel mine mitzvot morning nebuchadnezzars need needed nest nice obligations opposite otinu outside override pat pay pechorot peoples perek perikei pesachim peset physical piss plague point possibly powerful pushed put putting rabbi rabbis rabenu rana rats realize rebach reestablish rest rules run salud saw sees sending sense separate seqeetum sheosek shikra shouldnt shuttle sign single slave song sorry spirituality spoke spot stands stayed stephanie stop study switched taavot tava teach teaches tells ten teshuvah thought three toiling train trap truth turned utaino visit voice wants wasnt went whatever whos win write yama yamod year yerushalmi yeter yitzhak yossi yudim",
+ "words": 1888,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

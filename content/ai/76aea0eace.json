@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1XnTe3lLN460vPtBPP4lks",
+ "title": "Rabbi Ike Hanon – Pesahim 58b - Noah | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Recap of Abaye, Rava, and Rabbah bar Ulla",
+   "about": "opinions on Korban Tamid timing on Shabbat and Ereb Pesah"
+  },
+  {
+   "at": 184,
+   "title": "Individual Offerings and the Musaf Schedule",
+   "about": "gezerat nedarim u-nedabot, Musaf offerings, and bazikhin"
+  },
+  {
+   "at": 401,
+   "title": "The Beraita and the Calendar in the Bet HaMikdash",
+   "about": "kehaliyot bishini bishabbat, Rashi and Tosafot on the calendar"
+  },
+  {
+   "at": 736,
+   "title": "Rava's Defense of His Reading",
+   "about": "interpreting Monday as a regular weekday rather than Ereb Pesah"
+  },
+  {
+   "at": 916,
+   "title": "Perashat Noah: Hashem's Promise to Mankind",
+   "about": "Rav Asher Weiss, Rav Elimelech Biederman, yetser hara, flood"
+  }
+ ],
+ "unsupported": [
+  "dispute",
+  "ereb",
+  "ulla",
+  "challenges",
+  "avoided",
+  "insights",
+  "perashat",
+  "promised",
+  "despite",
+  "defense",
+  "promise"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon analyzes Gemara Pesahim 58b, examining the dispute between Rabbi Yishmael and Rabbi Akiva regarding the timing of the afternoon Korban Tamid on Shabbat and Ereb Pesah according to Abaye, Rava, and Rabbah bar Ulla. He explores challenges brought against Rava's reading, including a discussion of whether the calendar avoided certain days during the time of the Bet HaMikdash according to Rashi and Tosafot. He concludes with insights on Perashat Noah, discussing explanations from Rav Asher Weiss and Rav Elimelech Biederman for why Hashem promised never to destroy the world again despite",
+ "subjects": [
+  "Pesahim 58b",
+  "Korban Tamid",
+  "Rabbi Yishmael and Rabbi Akiva",
+  "Abaye and Rava",
+  "Rabbah bar Ulla",
+  "Musaf and Bazikhin",
+  "Calendar in the Bet HaMikdash",
+  "Rashi and Tosafot",
+  "Perashat Noah",
+  "Rav Asher Weiss",
+  "Rav Elimelech Biederman"
+ ],
+ "questions": [
+  "Why was the afternoon Korban Tamid delayed on weekdays instead of being brought at the earliest possible time?",
+  "What is the core disagreement between Rabbi Yishmael and Rabbi Akiva according to Rabbah bar Ulla?",
+  "Why does the beraita mention Monday when discussing the timing of Ereb Pesah?",
+  "How does Rava defend his interpretation against the challenge from the beraita?",
+  "Why did Hashem promise never to destroy the world again if humanity's evil inclination remained unchanged?"
+ ],
+ "quality": "good",
+ "terms": "bring thats pesach monday saturday time half rabbi dont hashem shabbat night weekday working meaning even falls whats according akiva eight question rashi sunday ishmael korban never opinion possible saying world bad day earlier earliest hes hours seven tamid afternoon brought certain friday good hour humanity last parasha rava read reason regular remember sometimes theres torah year alma answer everybody first individual make means people realized sabbath talking try worried wrong yom youre abaye agrees always arguing attack beit confused days dealma destroy end ere eretz fall forget give guys kippur learned leave light mankind musaf noah omechza pasuk person preferences procedure put rav ravah scheduling theyre though thought trying tuesday able animals another anymore ava barula bazichin bsabbat calendar chaff change created curse dad defends delay didnt difference different earth edict enactment ends erev example except fell great hamikdash happen heart homed hope inclination ishmaels israel karev korvanot kosher later makes mashal mishnah mizbeach musafin nice nothing page picked raba random ribiakiva round saw second set shes signal six son sounds speaker speaking spoons tell three tomorrow tosafot varav vsabbat wanted wants weeks window yetzir yishmael 14th 19th aba abaya abayel abayes abayir abba abbaias abi abishmael active advised agree allowed almost along already alright amar amarevahik anidavots answers anyway argument asher atimim avah babat bar barulas bas based basichin bchoth bdaitah begezerat beginning behal beho behold believe ber bere bereshit bet bethlehem better biakiva bidaita biederman big biggest birayta bishabat bishani bishini bishlama bishlamala bishmael biyakiva blinker blinking bottom braithah bread bringing brings brita brother bshabat bsheba bshem bsheva bshini bshmona btesha burned caching called car changed changes chat chorban city combined come comes coming comparing concern consistent constant convince court dark debuchadnezzar decided defend destroyed destroying devrede differentiated disagreed disagreement eid eli ella encourage enfocent eret eventually everybodys evil exact exactly examples exciting explain fal far fellow figure find fluctuate food forever front gazzrinan gemara getting gezera gezerah giddoim gives gmanachs gmanah goes guess gwana halayot halfway haliyot hamar hamikash happens hara harava hashuay hell hitting hod holds hoped ill initially instance instead ismail iyad kach kamifalige kasavad keha kehaliyot kem kesidura key khaasidro khatoa kihil kishini kisidro kisidroh kisiduro knows koanim kodmin kohanim kol koran korbanot ksiduro kula kurban labaye law lech levona line lines livona looking lose love mabool mabu mabuul made man markis meant melech met middle midrash might minute mission mizbach moon mostly must nebi nebuchadnezzar nebuchadnezzars needed neha new nidarim nidavah nidharim nishat nishchat noach non nunchetam october oedipus offer offered opinions ought pasha passover perfect personal pesah peshesh phenomenal piad pick possibility practically preventing problem protect rabbah rabbis reading real reasons recap sashica savar seder seeing seems send sense sent seventh shahaliyot shalom shana shanida shebet should siduro similarities sin sixth skip slaughtered sound special spoil spoke stand start started steer struggle sundays sure survived tamir technically tells thank therefore third threaten till times today top tov towards track turn turning twelve ubeereva ula ullah umersah unfortunately using version vishmona vkarev vnedarim wait weekdays weiss weve whiteboard winter witnesses word wouldnt wrap yashmael yeh youll zirizim",
+ "words": 2931,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
