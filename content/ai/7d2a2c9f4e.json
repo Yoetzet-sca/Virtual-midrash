@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2301180017",
+ "title": "Sefirat Ha-Omer at Night & in the Daytime",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Disputes on Counting During the Day",
+   "about": "Bahag, Tosfot, Rabbeinu Tam, Masekhet Menahot"
+  },
+  {
+   "at": 109,
+   "title": "Missing Both Night and Day",
+   "about": "Bahag, seven complete weeks, Tosfot dispute"
+  },
+  {
+   "at": 155,
+   "title": "The Position of Shulhan Arukh",
+   "about": "Shulhan Arukh Siman 489, counting without a berakha"
+  },
+  {
+   "at": 274,
+   "title": "Terumat HaDeshen and Mishna Berura",
+   "about": "Terumat HaDeshen, Mishna Berura, reconciling the views"
+  },
+  {
+   "at": 394,
+   "title": "Halakha Lema'aseh Summary",
+   "about": "Counting at night, counting in the daytime, resuming with a berakha"
+  }
+ ],
+ "unsupported": [
+  "positions",
+  "position"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the proper time to count Sefirat HaOmer and the disputes in Tosfot regarding one who did not count at night. He explains the positions of Bahag, Rabbeinu Tam, the Rosh, and the Shulhan Arukh regarding counting during the day and continuing the count on subsequent nights. He also details the reasoning cited in Mishna Berura from Terumat HaDeshen for resuming the count with a berakha after counting during the daytime.",
+ "subjects": [
+  "Sefirat HaOmer",
+  "Masekhet Menahot",
+  "Bahag",
+  "Rabbeinu Tam",
+  "Shulhan Arukh",
+  "Mishna Berura",
+  "Terumat HaDeshen",
+  "Counting during the daytime"
+ ],
+ "questions": [
+  "What should a person do if they did not count Sefirat HaOmer at night?",
+  "Can one count Sefirat HaOmer during the daytime according to Bahag and Rabbeinu Tam?",
+  "What is the dispute between Bahag and Tosfot if an entire night and day were missed?",
+  "What does Shulhan Arukh state if someone did not count on one of the days of the Omer?",
+  "Why can a person resume counting with a berakha if they counted during the day without a berakha?"
+ ],
+ "quality": "good",
+ "terms": "day night count counting bahag forgot tosfot according beracha berachah aruch even shohan didnt rabbeinu situation tam without person resume stringent subsequent continue halakha missed nonetheless regards counted hand thats barachah cant end full longer maintaining mishnah omer tosvot afterwards entirely first make matter morning next omr petet quotes although amen approach ben concludes days dispute disputes familiar geonim initially last logic lost maintained maintains matters menachot never opinions saif second seems seven shakhach should tells terumat though today tosfat true weeks words yamim youre 9th ach albeit aleph alternatively aluch amodalph another arent baal bahad bahagdaz bahai balayla barak based basing bayom beachad begin belo berakha best bilo biracha birech bishar book century chato cimantavpetet clear clearly complete cutting dachayin daytime details different disagreed disagrees discussing doesnt done either entire excuse fit follows forgetting forth fulfill fulfilled gidolot goes good great hadeshim hadeshon hag halacha halakhot halakot haomer himself ideal ideally independent individual initial insignificant issue katan kihil lamedale law least lebarach lemaasea lenient machlokot maha mahlokot maseche maseich massech meaning means megillah mentioned mentioning might minyan mishar mishnabir mishnayot miss mudalif need needs nowhere number omen omir omit opposite order point posekh posseh possible present presents proper provided question quite quoted reasoning remember remembered represents result rishon rosh safiq saifhet sait samech saw season sefirah sefirat shahrit shittot shohanaruch shulchan siban significant simantav sofer spectrum spell still stipulate stringently taf talk talks taomr tav themselves theres theyre time together tonight torah underlies upon vada velo verachah whether wonder writes written yamin yispor yom zion",
+ "words": 1367,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

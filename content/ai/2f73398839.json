@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:zpub82pgf",
+ "title": "Shaarim BaTefillah: The Power of Tefillat HeAni",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Three Tefillot in the Zohar",
+   "about": "Zohar Moshe David and an ani"
+  },
+  {
+   "at": 94,
+   "title": "Moshe Rabbenu Praying in Vaethanan",
+   "about": "Midrash in Sefer Debarim and locked gates"
+  },
+  {
+   "at": 291,
+   "title": "Praying Like an Ani",
+   "about": "Rabbi Shimshon Pincus on relying completely on Hashem"
+  },
+  {
+   "at": 382,
+   "title": "Not Hurting an Ani",
+   "about": "Rabbi Pincus on embarrassing someone with a broken heart"
+  }
+ ],
+ "unsupported": [
+  "quotes",
+  "strength",
+  "asked",
+  "enter",
+  "shimshon",
+  "hears",
+  "warns",
+  "hurt",
+  "hurting"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi quotes the Zohar regarding three prayers in the Torah: the prayer of Moshe Rabbenu, David HaMelech, and an ani. He explains a Midrash in Sefer Debarim about the strength of the tefillah of Moshe Rabbenu when he asked to enter Eretz Yisrael. Citing Rabbi Shimshon Pincus, he explains that Hashem hears the broken heart of an ani and warns not to embarrass or hurt someone who is suffering.",
+ "subjects": [
+  "Zohar on Tefillat HeAni",
+  "Tefillah of Moshe Rabbenu",
+  "Tefillah of David HaMelech",
+  "Sefer Debarim",
+  "Midrash on Vaethanan",
+  "Rabbi Shimshon Pincus",
+  "Tefillah with a broken heart",
+  "Not hurting an ani"
+ ],
+ "questions": [
+  "Why does the Zohar consider the tefillah of an ani greater than that of Moshe Rabbenu?",
+  "What happened when Moshe Rabbenu prayed to enter Eretz Yisrael according to the Midrash?",
+  "How can a person pray with the feeling of an ani?",
+  "Why must one never embarrass or hurt an ani?"
+ ],
+ "quality": "good",
+ "terms": "moshe tefillah hashem rabbeinu powerful midrash zohar person pray prayed prayer put ani careful rabbeinus someone another broken called continues david even every feel gadol greater lev tefillot tells theres time told understand whos accept almost always aneem ash baruch began betin connects devarim dont else eretz gate gates give imagine kaleiz king leani lived lock making man moment need pasuk people pincus praying prays raash referred sackcloth should sky thank three whats word world yisrael accepted adds against agav allowed already alright amalekh amazing angels anir announced baruchub bechol behalah biala bottom bring bshem cannot canon chazal closed come coming corner creations cursed cutting day detrimental difficult difficulty din dirt donated dots earth efer ely embarrass embarrassing ends family father feelings feels find forbid front gadot gam gift given gizar god good great hagimah hailokim haish hakadosh halonot hamelech hashubah heart hearted heaven heavens help himself hit hurry hurtful hushavura iish instantly kadosh karob kera kibod kosher lacking lani lavash lavin learn learned lefanaf lift listens lmoshhe lnishbere lord mailu malachim means mekomo men meod mephorash mikulam mishrat mishumshah mizeh morning needs nilmad note nothing nowhere nuraima opens order ota panic poor potents present properly protestant provide push rabbi realize reason redduba referring rely rock sack scared sefer severity shake shamaim sharp shavur shel shem shema shes small stood stop stopping stuck suffering surely sword tefilah tefilato tell telling tephila therese theyre though tiffy tinkas torah tremble trembling truly uncomfortable unstoppable vebetin vetchanan walmart wanted wasnt welcome windows wonderful words wrapped writes yaalu yekablu youre zaar zahil zekhut",
+ "words": 1045,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
