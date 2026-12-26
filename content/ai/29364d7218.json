@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1jQ3ViuIwun0JJgs2Q6Xrv",
+ "title": "Rabbi Joseph Dana – Baal Keri & Shema Halachot Recap | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Baal Keri and Ezra's Takana",
+   "about": "korbanot, mikveh, and learning Torah"
+  },
+  {
+   "at": 221,
+   "title": "Investigating Mishna and Gemara",
+   "about": "opinions on depth of learning Torah"
+  },
+  {
+   "at": 754,
+   "title": "Three Leniencies of Three Rabbis",
+   "about": "Reshit HaGez, Kilayim, and Divre Torah"
+  },
+  {
+   "at": 1228,
+   "title": "Nullification of Ezra's Takana",
+   "about": "Rambam on why rabbis cancelled dipping"
+  },
+  {
+   "at": 1383,
+   "title": "Ze'iri and Washing Hands Before Prayer",
+   "about": "Rav Hisda and searching for water"
+  },
+  {
+   "at": 1615,
+   "title": "Nine Kabin of Water",
+   "about": "pouring water instead of dipping in a mikveh"
+  }
+ ],
+ "unsupported": [
+  "amud",
+  "tannaitic",
+  "amoraic",
+  "associated",
+  "nullification",
+  "measure",
+  "prayer"
+ ],
+ "claims": [],
+ "summary": "Rabbi Dana explores the Gemara on Kaf Bet Amud Aleph regarding what learning a Baal Keri may do under Ezra's takana. He reviews tannaitic and amoraic opinions on Mishna and Gemara, as well as three leniencies associated with Rabbi Ilai, Rabbi Yoshiya, and Rabbi Yehuda ben Betera. The discussion also covers the nullification of dipping in a mikveh and the measure of pouring nine kabin of water.",
+ "subjects": [
+  "Baal Keri",
+  "Takana of Ezra",
+  "Rabbi Yehuda ben Betera",
+  "Rabbi Ilai and Reshit HaGez",
+  "Rabbi Yoshiya and Kilayim",
+  "the Rambam (Maimonides)",
+  "Ze'iri arriving from Israel",
+  "Nine kabin of water"
+ ],
+ "questions": [
+  "What learning is a Baal Keri permitted to do according to different opinions?",
+  "What are the three leniencies cited by Rav Nahman bar Yitzhak?",
+  "Why does Rabbi Ilai hold that Reshit HaGez applies only in the Land of Israel?",
+  "How did Rabbi Yoshiya define the prohibition of Kilayim in a vineyard?",
+  "What announcement did Ze'iri make upon traveling from Israel to Bavel?",
+  "How much poured water can substitute for dipping in a mikveh?"
+ ],
+ "quality": "good",
+ "terms": "youre rabbi thats allowed opinion ben israel baal learn torah dont ribi according even cant kiwi mishnah saying water betara doesnt rid different hold impure plant pray rambam theres uda another gemara investigate keri kilayim mixture rebi three become comes first following hagez hands held made outside pure regular thought betera fruits give good kedi kerem learning line make number people point prohibited takana time whats yudah aleph apply back basic cannot correct didnt dip donate elaborate eli everybody everyone follow gamliel great hybrid item learns leniency level matter mitzvah olam opinions rabbis read take theyre vineyard wash whatever wide words yohanan anybody asandlar babil becomes berakha book connect couldnt deep dipping every ezra far fire fits forbidden gallons grapeseed halikot head kileha leniencies next nullified pasuk second started supposed tanakh teaching therefore though together wanted washing whole wool zeva action adayim add alright amar amongst animals applies away beevudah bet bin blend bottle braita burn call came chaveh curse day discussion eat eir elaborating else end ended eno enter everythings exactly example find finished full fur gave goes graft green guy guys halakha hard hes hierarchy hilah holds holy ill impurity kaf kalvahomed keep kept last less lime limited lines look lshem machloket malachah man margin married mcveh midrash mikveh minute mistake mixing mixtures never night omed omer open order peach place plum pour probably put qedi rav reshit rishit saw search shabbat shear shirt show shower showing sink sorry strawberry sure talking talmud tenuah terumah tilay tirumah told true trust try type violate wait wasnt went wipe world worried writes yadayim yehuda yolai yoshia yoshiyah zeiri abanan accordance afterwards akiva alam allow allowing allows alone alrighty amen ammar amount amuram amut animal announce announces apple arcs areas arent around arrived ashit automatic ayun azur baalkeri baaretz balcony ball bama barakha barilayah baritzhak barley batanaq bedino beit bekilayim beoseth bereshit besides better biblical bidam big bikin bim bimiir bishun bkilayim bmapolet board bold books bottom box break breitah brings burial buy called callie candy capacity case cents certain changes charles class clothing color come complexity complicated concept concluding considered continue cooler correctly court create created creature cursed custom cut dah days deamar declare depth develops dibrer difficult dipped dips disagree dishnot distinct divner done drape edge effort ela emoraim enough ero eventually exertion existing extra faculties feel fifth fiswa flavor followed follows forbid forgot forth fruit galuk gemaraz getting gezera gives giz god grasping grow hagadot hagemarah halihut hamikdash hamishna hamu hanah hanina haninah happened hashem hasofi hayav hey highest highlighted histar hita holier ilai imagine important intense interesting intermarried introduction isnt items jewish jumps kabiin karmecha ked kehane kerbih ketanae kiata kidding kilayakerem kohen korban korbanot kuanim lack lave laws layat layers learned least leolam lidot likewise likrot limiting long looks lotizra lsluta luckily mahluk mahmid mahmir maran mass match matiah matziah matziahet matziyat mayim meghver megweh mehadhen meir mental metziyat middle mikra mile minutes mishna mishnayot morayim mord mumps mutar mutarim nachman name names necessarily nectarine needs new nice nine noheg nothing nullify obligated old oranges parasha part permissible permitted person picture plow poured prayed pretty problem profits proper publicity publicly purposes pushing qualify quality que quick quickly quote quotes rab rabbeinu rambams real rebim rebiyoshiyah rebiyudah referring relax remember room sabeh sandlar seed seluta shaadnez shearing sheep shema shia shinnaknu shitha shizra shnai shovel showered shows siat simple slowly sometimes soraim split spread stamina stand start still story strength strict strictly students stuff super support tahor takanat taking talk tanae tanur tanya teach telat tell tezra thank thrust tilayim till tishakabin tomorrow towards tradition tree trump trying tumaah turns ubaina uchot ugemarah understand unique united unity used valkeri valuable vamishna varishonim veeinu veenu ver veseora vhalzan vhamet vicinity violated vrayta wants week weve whatsoever wheat wild wolf word wow written wrong yad yamada yamara yashiyah year yourself youve zav zavim zeasur zeba zeidi zemutan",
+ "words": 3534,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

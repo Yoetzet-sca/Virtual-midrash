@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:sbvhmbq2g",
+ "title": "Shabbat: Malchut and Panim Chadashot",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 4,
+   "title": "Malchut and the Identity of Am Yisrael",
+   "about": "Hashem's oneness, glory, and Malchut Shamayim on Shabbat"
+  },
+  {
+   "at": 100,
+   "title": "Panim Hadashot and Sheba Berakhot",
+   "about": "World resting on Shabbat, Melekh HaKavod, and Sheba Berakhot"
+  },
+  {
+   "at": 146,
+   "title": "The Shekhina and Berakha for the Week",
+   "about": "Shomer Shabbat, Shekhina, and Shabbat giving life to the week"
+  },
+  {
+   "at": 192,
+   "title": "Creation Praising Hashem on Shabbat",
+   "about": "Six days of creation and Hashem's glory appearing on Shabbat"
+  },
+  {
+   "at": 239,
+   "title": "Mentioning Shabbat in the Mizmor of the Day",
+   "about": "Remembering Shabbat every day and holiness given to the week"
+  },
+  {
+   "at": 288,
+   "title": "The Name Yehudi and Shomer Shabbat",
+   "about": "Malchut Shamayim, the name Yehudi, and resting on Shabbat"
+  }
+ ],
+ "unsupported": [
+  "represents",
+  "serves",
+  "ceasing",
+  "makes",
+  "known",
+  "connection"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains how Shabbat represents Malchut Shamayim and serves as Panim Hadashot for Am Yisrael and the entire world. He discusses how ceasing work on the seventh day makes Hashem's glory known and brings berakha to the six days of the week. He also describes the connection between being a Shomer Shabbat, the name Yehudi, and remembering Shabbat in the Mizmor of each day.",
+ "subjects": [
+  "Malchut Shamayim",
+  "Panim Hadashot",
+  "Halakhot of Sheba Berakhot",
+  "Resting on Shabbat",
+  "The six days of creation",
+  "Remembering Shabbat through the Mizmor of the day",
+  "The identity and name of a Yehudi",
+  "Shomer Shabbat",
+  "Glory of the Shekhina"
+ ],
+ "questions": [
+  "Why is Shabbat described as Panim Hadashot?",
+  "How does the day of Shabbat bring berakha to the rest of the week?",
+  "Why is Shabbat mentioned when reciting the Mizmor of the day throughout the week?",
+  "How does stopping work on Shabbat show the kingship of Hashem?",
+  "What is the connection between accepting Malchut Shamayim and being a Shomer Shabbat?"
+ ],
+ "quality": "good",
+ "terms": "shabbat hashem days world day glory malchut new speak comes concept hashems six thats nothing panim people week animals called came even face greater person seen shomer someone therefore theres whats work yehudi accepts church created creation different find gets gives goes identity itself khadashat king life longer mention mentioned mirror monday name reality rest resting royalty shamaim shechina speaking special yisrael amin amiti animal applies associated baolam based become becomes berachah berachot birds brings call chadashot class collected common dark discussing earth entire entrance everybody giluia glorified good greatness hakavod halakhot hamalek hashivii heaven hes hiding holiness honor idea image injecting israel jewish kei khadashot kiddushah light makeover mastir meaning mesh midst mitokham mitzvah mizmur molek morning mountains need niche nikolay null oneness ones ourselves part police praises purpose rather realm reason regards relaxing remember rests revelation ruling seven seventh shayach shekhinah shem shemaim sheva shines showing since specifically still stops takef thank time today together torah truth turning uba uniqueness vavkei void welcome weve wonderful yom yudh",
+ "words": 810,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

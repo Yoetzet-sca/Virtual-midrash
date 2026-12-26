@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:bp3iamci8",
+ "title": "Shabbat Malketa",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 4,
+   "title": "Panim Hadashot and Malkhut Shamayim",
+   "about": "Sefer Shabbat Malketa, panim hadashot, and accepting Malkhut Shamayim"
+  },
+  {
+   "at": 98,
+   "title": "Rabbi Yehuda bar Ilai on Erev Shabbat",
+   "about": "Rabbi Yehuda bar Ilai preparing for Shabbat and resembling an angel"
+  },
+  {
+   "at": 144,
+   "title": "The Radiance of Moshe Rabbenu and Shabbat",
+   "about": "Iggeret HaNehama, the light of Moshe Rabbenu, and the Shekhina on Shabbat"
+  }
+ ],
+ "unsupported": [
+  "teachings",
+  "sefer",
+  "unique",
+  "spiritual",
+  "radiance",
+  "experienced",
+  "kabbalat",
+  "draws",
+  "onto",
+  "individual",
+  "contrasting",
+  "angelic",
+  "higher",
+  "holiness",
+  "citing",
+  "illustrates",
+  "parallels",
+  "divine",
+  "found",
+  "ilai"
+ ],
+ "claims": [
+  "Rabbi Mizrachi explores teachings from Sefer Shabbat Malketa regarding the unique spiritual radiance experienced on Shabbat. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi explores teachings from Sefer Shabbat Malketa regarding the unique spiritual radiance experienced on Shabbat. The class examines how kabbalat Malkhut Shamayim draws the Shekhina onto each individual, contrasting the angelic light of Erev Shabbat with the higher holiness of Shabbat day. Citing Iggeret HaNehama by the father of the Rambam, the lesson illustrates how the shine of Shabbat parallels the divine light found on the face of Moshe Rabbenu.",
+ "subjects": [
+  "Sefer Shabbat Malketa",
+  "Panim hadashot",
+  "Malkhut Shamayim",
+  "Rabbi Yehuda bar Ilai",
+  "Iggeret HaNehama of the Rambam's father",
+  "The radiance of Moshe Rabbenu",
+  "Hashra'at HaShekhina"
+ ],
+ "questions": [
+  "How does the spiritual light of Shabbat differ from the radiance of weekdays?",
+  "Why did Rabbi Yehuda bar Ilai resemble an angel on Erev Shabbat?",
+  "How does the Rambam's father explain the brilliance of Moshe Rabbenu's face relative to the sun?",
+  "In what way does the Shekhina rest upon an individual on Shabbat?"
+ ],
+ "quality": "poor",
+ "terms": "shabbat light every person face shine sun greater moshe hashem honor rabbi shekhinah speak thats called himself malach panim rabbeinus whats chadashot chazal created day explains gemara hashems however itself jewish kabbale malchut mevatel midrash resting sabbath shamaim shemaim thank themselves world accepted ala amalach arab baba basin beehudah berilai bnai bring brings bshem chazak class clothing comes comparable compare couldnt domeer dont eli erev father feet feis glory good greatness haav hands hanechama hashikhinah hashrat heaven hepach holy hot igeret israel kadosh kiddisho kiddushah kitah kvod letter make mal malachim manifested manifests mans maorpanim matan mekadesher mentioned mitzrayim morning moshes name nation new old panav persons pinkas rabbein rabbeinu rambams receive received receives referred rest rested rests rfouah rindoni rinse royalty sanctified saper saying shehiyah shem sherem shorea shoreh similar sit special starting talit talking tell tells therefore time times torah transformed turn water week welcome wonderful wrap writes yehuda yetzirah zeguaz",
+ "words": 580,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

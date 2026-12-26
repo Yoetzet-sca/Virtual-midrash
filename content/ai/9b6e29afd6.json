@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3gvBKMfVCQhQHFTYWgrJoh",
+ "title": "Rabbi Ike Hanon – Lech Lecha: The Future Over the Past | Breakfast Class",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Noah and Abraham in the Torah",
+   "about": "introductory descriptions of Noah and Avraham"
+  },
+  {
+   "at": 46,
+   "title": "Explanations for Abraham Being Chosen",
+   "about": "why Abraham's past is not given"
+  },
+  {
+   "at": 92,
+   "title": "The Words Shared by Noah and Abraham",
+   "about": "tamim and walking with Hashem"
+  },
+  {
+   "at": 139,
+   "title": "Focusing on the Future",
+   "about": "rewarding the future over the past"
+  },
+  {
+   "at": 190,
+   "title": "The Legacy of Avraham Avinu",
+   "about": "why Abraham became the forefather"
+  }
+ ],
+ "unsupported": [
+  "insight",
+  "actions",
+  "shared"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon compares how the Torah introduces Noah and Abraham Avinu. He examines why the Torah explains Noah was righteous in the past, while Hashem promises greatness to Abraham without describing his background. He explains an insight that Hashem rewards Abraham for his future actions and legacy.",
+ "subjects": [
+  "Perashat Lech Lecha",
+  "Noah and Abraham Avinu",
+  "The chosen people",
+  "Ish Saddiq Tamim",
+  "Walking before Hashem",
+  "Rewarding the past and the future",
+  "The legacy of Avraham Avinu"
+ ],
+ "questions": [
+  "Why does the Torah describe Noah's background but not Abraham's?",
+  "Why are the Jewish people always chosen by Hashem?",
+  "What is the difference between the description of Noah and Hashem's command to Abraham?",
+  "Why does Hashem reward Abraham for what he will do going forward?"
+ ],
+ "quality": "good",
+ "terms": "abraham hashem noah chosen future great walk avinu past tamim avraham chose comes tells words doesnt jews people perfect reward torah youre always amen appear believe bigger conditionally difference dont flood front gets happen idea introduced legacy nobody parasha promise reason rewards saved saw should son telling thats therefore theres walked abrahams amazing answer avnan background beautiful built call cares character chooses coming commentaries commentary consider course describe deserve destined different exact explanation explanations famous forefather forward greatness heard ill incredible infamous inspiration interesting ish lefanai look made make makes matters might moved perfectly person pest point promises quick resume rewarding righteous sadiq save show specifically stuff talech talich tell tense thank today tzaddik uses weve whats whole without yaakov yathach yourself",
+ "words": 655,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

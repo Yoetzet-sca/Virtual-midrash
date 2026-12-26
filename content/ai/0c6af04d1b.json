@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:21tkMRxJvMe5gXry12fEGP",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 7 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Kedusha and Melukha in the Third Berakhah",
+   "about": "kingship, authority, HaMelech HaKadosh additions"
+  },
+  {
+   "at": 64,
+   "title": "Ledor Vador Hamlichu and Ubkhen",
+   "about": "accepting Hashem as King, Hashem's name, reputation"
+  },
+  {
+   "at": 128,
+   "title": "Universal Awe and Acceptance",
+   "about": "Am Yisrael, fear of Hashem, all people acting as one unit"
+  }
+ ],
+ "unsupported": [
+  "bring",
+  "causing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explains the additions to the third berakhah of the Amidah on Rosh Hashanah and Yom Kippur. He describes how Kedusha and kingship connect when Am Yisrael accepts Hashem as King. He details how Hashem's actions for the Jewish people bring universal fear and awe, causing all mankind to accept Hashem's authority.",
+ "subjects": [
+  "HaMelech HaKadosh",
+  "Third berakhah of the Amidah",
+  "Rosh Hashanah and Yom Kippur tefillah",
+  "Kedusha and Melukha",
+  "Ledor Vador Hamlichu La'el",
+  "Ubkhen additions",
+  "Universal acceptance of Hashem as King",
+  "Am Yisrael"
+ ],
+ "questions": [
+  "Why do we say HaMelech HaKadosh during the High Holidays instead of HaEl HaKadosh?",
+  "How does Am Yisrael accepting Hashem as King affect the rest of mankind?",
+  "What is the connection between Hashem being Kadosh and accepting His kingship?",
+  "What process do the Ubkhen paragraphs in the Amidah describe?"
+ ],
+ "quality": "good",
+ "terms": "hashem people gods jewish should accept authority kadosh king therefore god everybody name hes idea make universal yisrael acceptance acknowledge actions become berakhah brechai commanding continue continues day fear good hakadosh hamelech high instead kingship meaning paragraph sanctified saying shift still time world ability acknowledgement action add additions alkomashibarat almost alone along amidah amongst awe baruch brezat concepts conclude connected connection created creating declare develops else equal even every first follow front generation haelech hamlichu hashanah hashems hatah hatha hihu holidays humanity interactions involved kedusha kiddush kippur known lael last ledor levado look mamlich mamlichet mankind marom melech melucha meluchah morning opening order paradox paragraphs partner place process rabbis rather reason reign reputation response rosh sake sanctify scared shemcha similar since specify spoke start starts strength takes tefillah thank theyre third though together transcendent tremble unit upon uvchen vador vkadosh wants words yom yourself",
+ "words": 525,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

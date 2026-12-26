@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:x21tauw1a",
+ "title": "What Went Wrong By Migdal Babel",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Questions on the Story of Migdal Bavel",
+   "about": "Rabbi Yitzchak Arama, Akedat Yitzchak, Masekhet Sanhedrin"
+  },
+  {
+   "at": 104,
+   "title": "Reading the Account in Sefer Beresheet",
+   "about": "building the tower, mixing of languages, scattering of people"
+  },
+  {
+   "at": 207,
+   "title": "The Sin of Overemphasizing Social Structure",
+   "about": "social priorities, Rambam in Moreh Nebukhim, spiritual development"
+  },
+  {
+   "at": 300,
+   "title": "Midrash Bereshit Raba and Bet Knesset Lessons",
+   "about": "Bereshit Raba, traveling east, purpose of the Bet Knesset"
+  }
+ ],
+ "unsupported": [
+  "punished",
+  "neglecting",
+  "emphasizing",
+  "account",
+  "overemphasizing",
+  "lessons"
+ ],
+ "claims": [],
+ "summary": "Rabbi Zaboulani examines the building of Migdal Bavel through the explanations of Rabbi Yitzchak Arama in Akedat Yitzchak. He analyzes why God punished the people and explains that their sin was making social structure their primary goal while neglecting spiritual connection to Borei Olam. He concludes by emphasizing that while community unity in the Bet Knesset is important, the primary objective is connecting with Hashem.",
+ "subjects": [
+  "Migdal Bavel",
+  "Rabbi Yitzchak Arama",
+  "Akedat Yitzchak",
+  "Masekhet Sanhedrin",
+  "the Rambam (Maimonides)",
+  "Moreh Nebukhim",
+  "Bereshit Raba",
+  "Purpose of the Bet Knesset"
+ ],
+ "questions": [
+  "What was the actual sin of the people who built Migdal Bavel?",
+  "Why does the punishment at Migdal Bavel seem less severe than the punishments in Gan Eden or the Mabul?",
+  "How does Rabbi Yitzchak Arama explain the balance between social unity and spiritual focus?",
+  "What is the primary objective of gathering in a Bet Knesset?"
+ ],
+ "quality": "good",
+ "terms": "arama story focus god rabbi yitzchak land migdal borei important olam social theyre united across city doesnt first main punishment scattered seem thats together wrong bricks community connect develop gives kahal languages man people pesukim purpose severe sin thought akedat another bavel beit bereshit blatant build built come connection continues development different emphasis find gana goal good great head heavens intellectual knesset language lose make men mentioned mind name objective perashah perush primary priority problem put questions read real realize shalom should society speeches spiritual studying track try unity went whats world able accomplish according action adam add addressed aeden aetz afterwards against already amongst analyzing answer area around arper away babel back bad badel bavell beautiful beings benefit benosam besuchim bimah bore bothering brings brought building burn called cant centered chak chava civilization common complete created creator cultivating day deal delving didnt direction dwell east eden end enough entire episode etzahayim everyone explains explanations fact fight focusing following forefront foremost gave goes hadad haechad harambams hashanah hashem hes hope human interaction interpretation intervene issues known least led lest listen lives look lost mabul making mankind masachet may meaning mentions mepharshim messaging midrash mikedem mix mixed moray mortar nahash nebuchim neshamon next nine noach nothing original originator ourselves page peace person peshat philosophy place places proceeds pulpit raba rebiz rebizchak reference references rejects sanhedrin sat scatters second seems sefer sense service shabbat shinar shiur sight societies specifically spirituality stone strong structure study stupid subject suggestion synagogues system take text therefore thoroughly time topic total tower traveled tzachar ulam unable understand understanding unified valley wasnt welcome yitzhak",
+ "words": 1124,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

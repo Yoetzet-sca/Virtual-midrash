@@ -1,0 +1,53 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1bCgieCJT72kEv0JTLrcZQ",
+ "title": "Hobot HaLebabot Episode 40",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bitahon and Working for a Livelihood",
+   "about": "Hobot HaLebabot bitahon earning a livelihood"
+  },
+  {
+   "at": 46,
+   "title": "Why Bad Things Happen to Good People",
+   "about": "righteous people suffering evil people making money"
+  },
+  {
+   "at": 154,
+   "title": "Moshe Rabbenu and Nebiim Asking Hashem",
+   "about": "Moshe Rabbenu Yirmiyahu Habakkuk Tehillim Malachi"
+  },
+  {
+   "at": 210,
+   "title": "The Explanation of Olam Haba",
+   "about": "Olam Haba eternal reward and judgment in this world"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Tobias explores a question discussed in Hobot HaLebabot: why bad things happen to good people and good things happen to bad people. He notes that Moshe Rabbenu and several Nebiim asked Hashem about this throughout history. He presents the first explanation from Hobot HaLebabot regarding reward in Olam Haba and judgment in this world.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Bitahon",
+  "Saddik VeRa Lo",
+  "Moshe Rabbenu",
+  "Sefer Yirmiyahu",
+  "Tehillim",
+  "Olam Haba"
+ ],
+ "questions": [
+  "Why do bad things happen to good people and good things happen to bad people?",
+  "What did Moshe Rabbenu want to understand when he asked Hashem to see His face?",
+  "What explanation does Hobot HaLebabot offer regarding Olam Haba?"
+ ],
+ "quality": "good",
+ "terms": "question people good asked olam understand world time answer bad guy wrong cant chavot getting happen answers bore evil hashem hes money reward beginning day delve give gives haba halevavot happening may neviim theyre throughout whatever work writes able although ask asks borei business done dont enjoy eternal every famous flip grasp help himself hishtadut history hope imperative least mitzvot moshe person punishing rabbeinu righteous settled side suggestions thank trust try turn tzaddik upstanding achiniach adon ahead alevavot amen answered asha asking avii back bask beezat best beur bitachon break calculation catch chabakuk cheating cheshbonot cheshponot citizen citizens class classic complete deeds derech deserve deserves despite discussing dishonest easy efficient eighth eternity everyone example explain explained face fact fahirivim fall farshim fashion feel feet feim first fist fleeting food franco given glory god great greatest greats grow halfway hand haomed hashems heels hishtalut honor human ilad inner iyad joey judgment keeping kiddusha leave livelihood lords losing lying madua make makes makhtir making malachi man meaning meet might mind minyan months move navigate never none note number offer offers opportunity overtaxing philosophical pick provide punished raquel rewarded rewarding saddik sadiq salecha seems sefer sense shabbat shain shirt sky smooth somebody son spectacular sponsored stab stealing successful table talking tehillim tell teshuvah thats theyll theyve times tiskul today trees true trusting ulam ultimate unpack vavot vralo vtovlo weekend weve whos wicked workings yilmiyaw yisaf yomar zeh",
+ "words": 1038,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

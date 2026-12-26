@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1MrPTJd5PTsQj8uhCztZxd",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 8 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of the Berakha of HaMelech HaKadosh",
+   "about": "Hashem as king and creator over the whole world"
+  },
+  {
+   "at": 45,
+   "title": "Honor for the Nation and Opening of the Mouth",
+   "about": "Hope for those who seek Hashem so they are no longer embarrassed"
+  },
+  {
+   "at": 159,
+   "title": "Preparation for Mashiach Ben Yishai",
+   "about": "The role of Mashiach in convincing humanity to fear God and respect His kingship"
+  },
+  {
+   "at": 219,
+   "title": "Rejoicing of Sadikim and the Disappearance of Evil",
+   "about": "Sadikim and Hasidim rejoicing and the evil kingdom being removed"
+  }
+ ],
+ "unsupported": [
+  "continuation",
+  "request",
+  "bringing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton explains the continuation of the expanded Berakha of HaMelech HaKadosh during the High Holidays. He discusses the request for Hashem to give honor to the Jewish people and reveal Himself so that those who place hope in Him will no longer feel embarrassed. He also addresses the role of Mashiach in convincing all of humanity to acknowledge Hashem as king, bringing joy to Hasidim while evilness disappears.",
+ "subjects": [
+  "High Holidays",
+  "HaMelech HaKadosh",
+  "Amidah",
+  "Kingship of Hashem",
+  "Mashiach Ben Yishai",
+  "Hasidim and Sadikim",
+  "Removal of evilness"
+ ],
+ "questions": [
+  "Why do people who put their hope in Hashem feel let down before He reveals Himself?",
+  "What is the ironic role of Mashiach in relation to Hashem?",
+  "What will happen to evilness when Hashem reveals Himself through Mashiach?"
+ ],
+ "quality": "good",
+ "terms": "god hashem mashiach king should days himself theyve world acknowledge fear people reveals therefore continue day kingship whole become ben bmhira coming concept embarrassed everybody gilu give gods good hope invested literally mouth preparation sadikim thats theyre throughout words yalozu yesterday yishayaha yishayim ability able acknowledged almost amidah anticipation arichah asking avdach awesome barakah barata beep behalf berinayah biashen bminu bracha byamenu candle clearly close come conclude convincing couple created creator david destroyed develop different disappear discuss divinity dont essentially established everyone evil evilness expanded feeling finally follows form forth forward greater hakadosh hamelech happen happy hashim hasidim hasnt hes high holidays honor hopefully hoping humanity ignore ironic ismahu jewish job joyce ken kingdom known kolmash land leader leven longer looking mashiachs master meaning meshichaha morning nad nation ner ones open opening paragraphs place positive praise pray presence referencing rejoice removed respect result revealing role saying seek sense shall shemchan shilat smecha soon sorry speak started still talk tchleh telling terms thereby three time today tomorrow ubchen upcoming uraal vaalichat vhasidim vinayah viru vismahu vrishakula vsharim waiting whose whosing worship yishai zadon",
+ "words": 557,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7hLt87dYW8SqrlJH3SEn2G",
+ "title": "Rabbi Moses Hidary – Laws of Bedikat Chametz | Passover",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Timing and Preparation Before Checking",
+   "about": "time for checking, meal restrictions before dark, shul bulletin"
+  },
+  {
+   "at": 50,
+   "title": "Berakha of Al Biur Hamets and Where to Check",
+   "about": "berakha in the mahazor, intention to burn, checking rooms"
+  },
+  {
+   "at": 146,
+   "title": "Thorough Cleaning and Pesah Products",
+   "about": "cleaning differences, supermarket look-alikes, checking ingredients"
+  },
+  {
+   "at": 297,
+   "title": "The Custom of the Ten Pieces",
+   "about": "minhag of ten pieces, kezayit size, writing down spots"
+  },
+  {
+   "at": 347,
+   "title": "Using a Candle or Flashlight",
+   "about": "Hakham Ovadia Yosef ruling, candle use, switching to flashlight"
+  },
+  {
+   "at": 465,
+   "title": "Checking Other Places and Knapsacks",
+   "about": "office, glove compartment, diaper bag, knapsack"
+  },
+  {
+   "at": 514,
+   "title": "Nullifying and Burning the Hamets",
+   "about": "Kal Hamira, adding hefker, burning next morning, translating Aramaic"
+  }
+ ],
+ "unsupported": [
+  "procedures",
+  "versus",
+  "leftover",
+  "preparation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the procedures for checking for hamets on the night before Pesah, including the timing, the berakha, and where to look throughout the home. He discusses the custom of placing ten pieces of bread, the use of a candle versus a flashlight, and checking places like an office or glove compartment. He also explains the declaration to nullify hamets at night and burning leftover pieces the following morning.",
+ "subjects": [
+  "Bedikat Hamets",
+  "Berakha of Al Biur Hamets",
+  "Hakham Ovadia Yosef",
+  "Ten pieces of bread",
+  "Checking with a candle and flashlight",
+  "Look-alike products for Pesah",
+  "Nullifying hamets with Kal Hamira",
+  "Burning hamets"
+ ],
+ "questions": [
+  "What time should a person begin checking for hamets, and when must one stop having meals beforehand?",
+  "What berakha is made before checking the house for hamets?",
+  "How should the custom of the ten pieces of bread be handled?",
+  "Is it permitted to check for hamets using a flashlight instead of a candle?",
+  "How does one properly nullify hamets if one does not understand Aramaic?"
+ ],
+ "quality": "good",
+ "terms": "hametz should youre make check dont kosher passover around house looking candle checking clean flashlight pieces sure beracha find people theres tonight burn lights look need places sometimes take time use bathroom cleaning come diaper even pesach saying ten thats try bag book breadcrumbs buy doesnt found guy hamet hef holiday left less means mentioned nullify place put puts rid set shul stuff takes throw times turn write youll amets aramaic beautiful bedikah beer bending bidika big bread bright bulletin cart checked cleaned closer dust earth especially every free game goes good great half happened hes hide home hopefully hour jewish kazai keep kids light minute next nice night non nullified obviously office per piece pretty products properly remember someone speaking spring stash story third three tomorrow understand whatever wife able add afterwards aisle alikes always answer anyone anyways anywhere arbit back baruch basement bedikaya bediqah bedroom berachah beth betikaa better beyond bishnah biur boketov bottom boys bra bring buying cabinets car care careful certify chicken closet comes coming compartment confuse cooking copies couch cream cs739 custom dark day declaration definitely department didnt double dumpster easily edmund emphasis english everyone exposed extra fair far fetching fire first focused follow food glove guess guys hamad hamas hames hamets hamez happens hashem hawking heard hefker hero hiding homes hope ice idea inkjet inside intention interested interesting kachamidah kak keeps kezayit kineset knapsack kodacha kuracha ladies large last later leave leaves leds legal long looks love mahazor making mashiach mashups matzah meal merit middle might minchan minhag minyan misanoil mishnah miss mom moment morning never nine noted notes nowadays odds odorless open ownerless pack park pass past pita piud practically prior problem proclamation purchase quarter question rabbi rabbis random read reading ready real realize repeat resume retrieve roll room run running salad school section seeing seek seltzer service shalom shelf shules similar since six siyums size somewhere son stage start stashed store stranded sudden supermarkets table talking technically teenage tell telling tells thank theme therefore theyd theyll thorough thought today together took transition unfortunately usually vintage wake walk walked wanted wasnt wegmans went whatnot whole wont word work worse writes yass year yesterday yetzirah yisrael young",
+ "words": 1829,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

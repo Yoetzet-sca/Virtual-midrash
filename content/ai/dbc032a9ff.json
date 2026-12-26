@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2333998703",
+ "title": "BeHa'alotekha: Appearance",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Complaining About the Man in Sefer Bemidbar",
+   "about": "Asafsuf, desire for Egyptian food, focusing on eyes"
+  },
+  {
+   "at": 102,
+   "title": "Appearance Versus Taste",
+   "about": "Coriander seed, bedolah, the role of looks in human experience"
+  },
+  {
+   "at": 160,
+   "title": "Masekhet Yoma and the Midrash on the Man",
+   "about": "A blind person eating, man tasting like anything, lack of variety"
+  },
+  {
+   "at": 221,
+   "title": "Books and Pictures Displayed in the Home",
+   "about": "Living room tables, fashion and boat books, family pictures on walls"
+  },
+  {
+   "at": 335,
+   "title": "Presentation, Dress, and Inner Self",
+   "about": "Personal dress, values displayed at home, lessons from the man"
+  }
+ ],
+ "unsupported": [
+  "asafsuf",
+  "bene",
+  "citing",
+  "connects",
+  "daily",
+  "versus",
+  "displayed"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the complaint of the Asafsuf and Bene Yisrael in Perashat Behaalotekha, noting that they focused on what the man looked like rather than its taste. Citing Masekhet Yoma regarding a blind person eating and a Midrash on the taste of the man, he explains how looks define a person's experience. He connects this lesson to daily life, discussing the books on living room tables, family pictures on walls, and how people dress before others.",
+ "subjects": [
+  "Perashat Behaalotekha",
+  "Sefer Bemidbar",
+  "The Asafsuf",
+  "Appearance of the man",
+  "Masekhet Yoma",
+  "A blind person eating",
+  "Midrash on the taste of the man",
+  "Books and pictures in the home",
+  "Personal dress and presentation"
+ ],
+ "questions": [
+  "Why did Bene Yisrael mention their eyes when complaining about the man?",
+  "Why does the Torah describe the color and look of the man rather than only its taste?",
+  "According to Masekhet Yoma, why are blind people never fully satiated when eating?",
+  "If the man could taste like anything, why were the people in the desert unhappy with it?",
+  "What lesson can be learned from the man about the books, pictures, and clothing people display?"
+ ],
+ "quality": "good",
+ "terms": "man experience good appearance dont food thats book books complaining look oftentimes others people pictures significant taste torah words based bnai egypt eyes ourselves theyre dress homes instead looked true whats appreciate beautiful cant color decide describes desire even fashion home israel looks realize speaking tasted understand asaf aside define defines described dry encounter exactly families fish focus focused gemara hes initial issue ive lesson level life might moment never new parashat per place pleasant present remember result satiated sefer sense should shouldnt suf suggest teaching theres together truth whatever without yisrael addition aleph amount another appealing arent art artwork asatsuf assume baruch basic bedolach beginning behaalotekha behind believe better beyond big bimidbar bland blend blind bmidbar boat boaters boats brit built certain child children clean come community complaints consciously contents continues core coriander counterbalance counterbalancing course cover cucumbers defined delectable delicious describe describing desert determine determiners digestive directors doesnt early eat eating een else endeavor enenu examples except experiential fact family famous feel final find fits five foods foot forces forth front full fullest fully fun fundamental fundamentally gastro gather gathered goes gourds great ground growing growths habedolah hanukkah hashem heres hones human ideal ideals identifies identifying ill imagining immediately independent inner inside inspired isnt joined journey judge known lastly least leave lessons levels line listen living longer looking love made make makes march masichet may meaning mention mesh midrash mila modest morning mouths musar must next normal noticed observe occasions old onto opening order parla parsi penetrates peoples perik person pick places pleasurable point portray preach pressure probably rather reaction read readers reason relevant rooms sabbaths seed seen self selling set seven simple six sometimes sorts souls speak speaks splendid starving statement step stomachs stone study subconsciously supplement supplementing taava tabayt taking talking teach teaches terms thought thoughts tracts trees truly try trying turn unassuming unpleasant used values variety veenok vegetables visceral walls wasnt werent word world year yet yod yoma",
+ "words": 1522,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

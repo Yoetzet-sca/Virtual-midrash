@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5y7mJELfXczGEpwJGRrpQH",
+ "title": "Daily Mishna #66: Peah 2:6",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Harvesting Two Types of Wheat",
+   "about": "peah, wheat, harvest, field, poor people"
+  },
+  {
+   "at": 46,
+   "title": "Rabbi Shimon of Mispah and Rabban Gamliel",
+   "about": "Rabbi Shimon, Mispah, Rabban Gamliel, Sanhedrin"
+  },
+  {
+   "at": 101,
+   "title": "Halakha LeMoshe MiSinai",
+   "about": "Rabbi Meyasha, Zugot, Nebiim, Har Sinai, Mesorah"
+  },
+  {
+   "at": 148,
+   "title": "Noten Peah Ahat or Shete Peot",
+   "about": "harvesting together, shete geranot, peah"
+  }
+ ],
+ "unsupported": [
+  "depending",
+  "ahat"
+ ],
+ "claims": [],
+ "summary": "This class covers Masekhet Peah, Perek Bet, Mishna Vav. It discusses leaving peah when two types of wheat are planted in one field, depending on whether one harvests them together or separately. It also recounts how Rabbi Shimon from Mispah and Rabban Gamliel went to the Sanhedrin, where this tradition was transmitted as Halakha LeMoshe MiSinai.",
+ "subjects": [
+  "Mishna Peah 2:6",
+  "Halakha LeMoshe MiSinai",
+  "Rabbi Shimon of Mispah",
+  "Rabban Gamliel",
+  "Sanhedrin",
+  "The Zugot",
+  "Nebiim",
+  "Mesorah of Torah Shebe'al Peh",
+  "Leaving peah for poor people"
+ ],
+ "questions": [
+  "How does the method of harvest affect how many corners of a field are left as peah?",
+  "What question did Rabbi Shimon of Mispah ask Rabban Gamliel?",
+  "Where did the Sanhedrin find the tradition regarding two types of wheat?",
+  "How was this Halakha LeMoshe MiSinai transmitted down to Rabbi Meyasha?"
+ ],
+ "quality": "good",
+ "terms": "different tradition types wheat makes species peah corner gives harvests mishnah people person planted poor rabbi received went color considered didnt field gamliel halakha individually mesorah mitzpah neviim noten rabban shekibel sheteh torah zugot actual answer asha asked back bet big brown called came conclusion cuts even example father first geranot giving harvest hat kibbelu law leave leaves left lemosheh man masechet meabba meazugot meyasha min misinai named pair pairs part pea peir peot perek pile place plants previous question rabbis recount restate sadeh sanhedrin sat scribe seal separate shei shimon shit shot shubba sinai situation somebody tahar take terms thats though together told took tosfot tov transmitted vav wanted whats white written yom",
+ "words": 439,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

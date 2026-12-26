@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:5vxplb2zRXPKfviDQth685",
+ "title": "Rabbi Albert Setton – On the High Holidays, Episode 9 | High Holiday Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Word Ubkhen and Ester HaMalka",
+   "about": "Ubkhen, Ester HaMalka, Ahashverosh, redemption, king"
+  },
+  {
+   "at": 70,
+   "title": "Progression of the Ubkhen Paragraphs",
+   "about": "Pahdekha, Ten Kabod, Am Yisrael, removing evil"
+  },
+  {
+   "at": 130,
+   "title": "Hashem Reigning in the Bet HaMikdash",
+   "about": "Hatsiyon, Bet HaMikdash, nations acknowledging Hashem"
+  },
+  {
+   "at": 227,
+   "title": "Kadosh Ata and Justice",
+   "about": "Kadosh Ata, Mishpat, Sedaka, HaMelech HaKadosh"
+  },
+  {
+   "at": 273,
+   "title": "Mishpat, Kedusha, and Melukha",
+   "about": "Mishpat, Kedusha, Melukha, Rosh Hashanah, Kippur judgment"
+  }
+ ],
+ "unsupported": [
+  "connection",
+  "ester",
+  "standing",
+  "pointing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton reviews the expanded HaMelech HaKadosh Berakha said during the High Holidays. He explains the connection between the word Ubkhen and Ester HaMalka standing before the king, pointing to a process of redemption. He also examines how the closing section combines Mishpat, Kedusha, and Melukha for Rosh Hashanah and Kippur.",
+ "subjects": [
+  "HaMelech HaKadosh",
+  "Ubkhen paragraphs",
+  "Ester HaMalka and Ahashverosh",
+  "Ten Pahdekha",
+  "Ten Kabod",
+  "Bet HaMikdash",
+  "Mishpat, Kedusha, and Melukha",
+  "Rosh Hashanah and Kippur"
+ ],
+ "questions": [
+  "Why do paragraphs in HaMelech HaKadosh begin with the word Ubkhen?",
+  "How does the action of Ester HaMalka relate to standing before Hashem for judgment?",
+  "What progression of redemption appears in the Ubkhen paragraphs?",
+  "What concepts are joined in the conclusion of the HaMelech HaKadosh Berakha?",
+  "Why is the expanded HaMelech HaKadosh used on both Rosh Hashanah and Kippur?"
+ ],
+ "quality": "good",
+ "terms": "people jewish god hashem theres world away far hashanah king kippur rosh word day definitely exalted good hamelech kadosh paragraph redemption yudushalayim acts appearing beautiful becomes beit expanded hakadosh hamikdash hashverosh hatsiyon illegally judgment justice mishpat nations pahdecha paragraphs process reign respected state talking time uchen ultimately words yisrael aadhihha abused acknowledging act adat adonai ali amecha amgbal appearance asking avu awesome back bamishpat barachah baruch began begin berachah berecha betta brechat chenten close combines coming community concept connote considering culminates culmination deal differences ellow elokeinu else end essence ethics even everyone evil fear find finished firstly following four front full haikba hakatuv hamalkah hamecha hasheloch hatashem hes high holidays ideal ideals ideas ill inhabitants international kadoshhata kavod kedashimcha kiddushah lastly leads lofty look make manner meluchah mikdash morality morning name need niktash obvious obviously opposed oppressed order pass perspective place play positive praised progress proper pursuing rabbis reach refer reigning represents revert review saying seed sevaot shall shemehha shes should siddhaqah similarity spent stayed talk tefillah ten ter thats therefore theyre third though tifilot today torah trying turn uchan uses uvchen ven venora version wants ways yom youll youre",
+ "words": 608,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

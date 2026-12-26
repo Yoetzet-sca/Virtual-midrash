@@ -1,0 +1,49 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:1hBi9zwayEYOTnweRsS6uU",
+ "title": "Daily Mishna #65: Peah 2:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "One species harvested at two different times",
+   "about": "wheat, two shifts, ulkitato ka'ahat, one peah"
+  },
+  {
+   "at": 94,
+   "title": "Two species planted in one field",
+   "about": "barley, beans, two peot, aniyim"
+  },
+  {
+   "at": 153,
+   "title": "Two types of wheat with different colors",
+   "about": "white wheat, brown wheat, one goren, two geranot"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "This class explains Masekhet Peah, Perek Bet, Mishna He, regarding when a person gives one peah or two peot. The explanation addresses one species of wheat harvested in two shifts, two species such as barley and beans gathered together, and two types of wheat with different colors.",
+ "subjects": [
+  "Masekhet Peah 2:5",
+  "Leaving peah for aniyim",
+  "One species harvested in two shifts",
+  "Ulkitato ka'ahat",
+  "Planting barley and beans in one field",
+  "Two species gathered into one pile",
+  "White wheat and brown wheat",
+  "Asa'an goren ehat and shete geranot"
+ ],
+ "questions": [
+  "How does harvesting one species of wheat in two shifts affect giving peah?",
+  "Does a field with barley and beans gathered together require one peah or two peot?",
+  "What rule applies when a person plants two different colors of wheat in the same field?"
+ ],
+ "quality": "good",
+ "terms": "different field species peah hes person considered leave mishnah together wheat even give though consider entire gathering individually peot decision example gathered half needs noten plant produce shete shift since situation theyre times wants achat big case cut cutting decides earlier harvesting kernels making pea pile plants put second section still thresh types afa allowed aniyim another answer asaan barley beans bet bringing brown cant choice color colors continues contradict corner course cover crop cuts discussed doesnt echad echat ends etc fact factors finished first five following gather gathers geranot gives goranot gorin guy happens harvests hazorea hybrid item itzadehu kaahat leaving make masechet massechet min need order osehu paah perek pichehu place plans process processing qualifications reason revealing ripe ripens shifts somebody take talk talking technically treating trying turn ulkitato week whatever wheats white",
+ "words": 719,
+ "language": "en",
+ "made": "2026-12-25",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
