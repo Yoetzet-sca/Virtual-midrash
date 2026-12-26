@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:0sZAa3EBR8mw7VQtj5gPyg",
+ "title": "Daily Mishna #14: Berachot 3:2",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Leaving the Cemetery and the Shura",
+   "about": "Mishna Berachot 3:2, funerals, shura, nechum abelim"
+  },
+  {
+   "at": 50,
+   "title": "Reciting the First Pasuk with Kawana",
+   "about": "Bartenura, ikar misva, Shema Yisrael, haosek bemisva patur min hamisva"
+  },
+  {
+   "at": 118,
+   "title": "Inner and Outer Rows of the Shura",
+   "about": "inner rows exempt, outer rows obligated, Meiri on walking to the shura"
+  }
+ ],
+ "unsupported": [
+  "recitation",
+  "following",
+  "burial",
+  "attendees",
+  "proceed",
+  "form",
+  "conditions",
+  "recite",
+  "rules",
+  "itself",
+  "distinguishing",
+  "reciting"
+ ],
+ "claims": [],
+ "summary": "This class examines Mishna Berachot 3:2, discussing the recitation of Shema following a burial as attendees proceed to form the shura to console the mourners. It explains the conditions under which one should recite the first pasuk of Shema on the way from the cemetery. It also addresses the rules for those in the shura itself, distinguishing between the inner rows, who are exempt, and the outer rows, who are obligated to recite Shema.",
+ "subjects": [
+  "Mishna Berachot 3:2",
+  "Kiryat Shema",
+  "Kabod HaMet",
+  "Shura",
+  "Nehum Abelim",
+  "HaOseq BeMisva Patur Min HaMisva",
+  "Bartenura",
+  "Meiri"
+ ],
+ "questions": [
+  "Under what conditions may someone recite Shema on the way from a cemetery before reaching the shura?",
+  "Which part of Shema must one have enough time to finish with kawana when leaving a burial?",
+  "Why are people in the inner rows of the shura exempt from reciting Shema?",
+  "Why are people in the outer rows of the shura obligated to recite Shema?",
+  "Why is everyone temporarily exempt from Shema while walking toward the shura?"
+ ],
+ "quality": "good",
+ "terms": "theyre shema shura mitzvah mourners funeral hes people start mishnah talking cemetery end ability dont engaged exempt line point row rows should time walk already console converse deceased done front hamet inner involved kavana kavod kelyat kiryat laws leaving mentioned obligation pasuk person points returning shurah somebody still temporarily theyll till weve yisrael arent avelim back bartinura bashurah beginning berachot bet bmitzvah buried cant community component consoling continue continues continuing continuous deoraita different doesnt entire everybody exactly fall finish first fulfill full gets gimel great hamitzvah haosek hayavin honoring ikar imlab imlav last later left lining main masechet may midi min minhag mitzvot moment mourner must nechum obligated outer outside part pass patur perek peturim peturin pinimim practice process procession reason respected route saying shouldnt showing shows shudah specifically stop suspend talk tanchumea umdim veelim wait waiting walking whole",
+ "words": 616,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

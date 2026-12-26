@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:10c7dace-662f-4933-9966-1b19989f7686",
+ "title": "Menaḥot 38 - May One Wear a Talit Without Tekhelet?",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna on Sisit and Tefillin Requirements",
+   "about": "tekhelet and white strings tefillin shel yad and rosh"
+  },
+  {
+   "at": 69,
+   "title": "Rabbi Yehuda HaNasi versus the Hakhamim",
+   "about": "derivation from Uritem Oto singular versus plural"
+  },
+  {
+   "at": 266,
+   "title": "Winding Order and Garment Colors",
+   "about": "Rav and Rami bar Hama winding white or blue first"
+  },
+  {
+   "at": 797,
+   "title": "Rava on Severed Strings",
+   "about": "gardumei tekhelet cut strings remaining kosher"
+  },
+  {
+   "at": 958,
+   "title": "String Length and String Thickness",
+   "about": "length to make a knot Rav Ashi thick and thin strings"
+  },
+  {
+   "at": 1158,
+   "title": "Knots in Sisit and Shaatnez",
+   "about": "multiple knots first knot midoraita permission of shaatnez"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "hama",
+  "proofs",
+  "connected",
+  "requirements",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the Mishna in Menahot concerning whether white and blue strings in sisit prevent one another from fulfilling the misva. He explores explanations by Rav, Rami bar Hama, and Rava regarding winding order, garment colors, and severed threads. The class also analyzes whether knots in sisit are required midoraita, using proofs connected to shaatnez.",
+ "subjects": [
+  "Menahot",
+  "Sisit strings of white and tekhelet",
+  "Tefillin shel yad and shel rosh",
+  "Rabbi Yehuda HaNasi and the Hakhamim",
+  "Winding order of strings",
+  "Severed strings and gardomei tekhelet",
+  "Minimum length to make a knot",
+  "Knots in sisit and shaatnez"
+ ],
+ "questions": [
+  "Does lacking tekhelet prevent a person from fulfilling the misva of sisit with white strings?",
+  "How does the Gemara explain the Mishna according to the view of Rabbi Yehuda HaNasi?",
+  "What is the rule if the blue or white strings become severed?",
+  "Is making a knot in sisit required midoraita?"
+ ],
+ "quality": "good",
+ "terms": "white blue first mitzvah thats string knot dont make fulfill knots still mishnah garment means wind strings techelet tie youre need put shel should inch rabbi talking missing prevent case didnt rosh teaches theres chachamim color fulfilling good long winding yad amar backup cant cut even explain lavan multiple severed windings answer gets kanaf linen name required sense undone able according asi baraita corner every explains fulfilled however last left likely makes obligation opinion oto part rather set shatnes sissit therefore thick uritem without wouldnt abanan another barchama beresha biud connection discussion ena end enough entirely hanasi hatechelet ideally itself line loose meaning medir min nasi opinions order pasuk point problem question rava reconcile saying shmuel sounds sufficient techeret tefillah thicker thin together top torah type understand usually valid whole wool wound yosei yudha accordance against already altogether always anasi approach ariyuch ask based begin better called cannot completely dela different doesnt ela found hakanaf halavan half hameakebet hashem hes hole hyssop ideal indeed judge king kosher ksharin lacking learn least length levi liable longer look meakibet necessary nice original permitted place proper protection rami rav rebi remnant similarly since sisi sit snail sons source started tanya tefilin tefillin tell theyre thickness though touching tzisit word yet youd yudhan zeet abraita actual afilu ago agree agrees akadim akarach allowed ami among amount answers argue arm around asks attach ayta baa baeh bahalaavan bar beforehand beginning besisit best beud beyond bichayah bnei branches byod call cause certain certainly chama chiser chiyah cloak collection come common considered context contradictory couldnt curious days deano debirer decades definitely dem demefarshat denominator derive determine disagrees doraita dov ealime eat else eno entire established ever everybody everythings except explaining extra ezob fact far feet filling fix follow followed fourth fulfills gardomei garments gemara general giving gun halacha halachat hatenach havu heres honorific hundreds identify ilai important inches individually ingredients interpret interpretation interprets invalid ishtere israel itll jumped juxtaposition kanafi katine kerebi kulaha kvotsa lakdume laktumei language lanisrachela lava laws learns leave leerami leetlanba leh leha lehakdim lekadem lelavan lemma letalit letan letecheret level list llavan lonitsrachela lost lots lsedin made mai maihi making maranameh matintin matter mayhi meakebin meakevet meakevetat meakibetet measure melamed mentioned mianbi mianvi mid mileta minimum minute mizfav must names natan necessarily nez nisrachah nothing obvious obviously often omedim ones optimal originally otam otherwise pahaita paraduma particular pasukim perik permission petil phrase piece pile possible possibly prevented properly pulled putting quote rabbanan rambam ravache ravaches ravah reading reb rebichiyah recently recognizable reconcilable reconciled reconstruct recovered redactor regarding reject rejects repeat revi rishonim seat second section seeable seems shaat shechiser shekula shells shemeakebin shore shorter simple single singular sissi somehow someone son sources species sprinkling standard start statement stop supposed taama takanaf talk tamri tana tchelet teach techedet teelet teheret temizfav temizvah temoto tephila tetib thought thread three tied told tradition true try uda udi unsolved unwound use vegardomei vei version vimikdim vshel vyak wanted waters wed werent whatever whats whereas wont words wrong yasa yatsa years yehuda yemenite yitzchak yudan",
+ "words": 3725,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

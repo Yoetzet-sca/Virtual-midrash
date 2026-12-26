@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:516HbiB0KEmDDjNIr98hSf",
+ "title": "Daily Mishna #13: Berachot 3:1",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Exemptions of an Onen",
+   "about": "Tirda Shel Misva onen Shema Tefilla Tefillin"
+  },
+  {
+   "at": 46,
+   "title": "People Carrying the Mitah and Substitutes",
+   "about": "carrying the mitah substitutes shifts kavod hamet"
+  },
+  {
+   "at": 164,
+   "title": "Exemption from Tefilla and the Bartenura",
+   "about": "finished carrying Shema obligation Bartenura deoraita derabbanan"
+  },
+  {
+   "at": 281,
+   "title": "Focus in Tefilla versus Shema",
+   "about": "focus Amida start to finish Shema first line"
+  }
+ ],
+ "unsupported": [
+  "occupied",
+  "rules",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "This class explains Mishna Berachot 3:1, examining how an onen is exempt from Shema, Tefilla, and Tefillin due to being occupied with a misva. It details the rules for people carrying the mitah and their substitutes during a funeral procession. The explanation includes reasons brought by the Bartenura for why people at a funeral are exempt from Tefilla.",
+ "subjects": [
+  "Masekhet Berachot",
+  "Mishna Berachot 3:1",
+  "Tirda Shel Misva",
+  "Onen",
+  "Kavod HaMet",
+  "Nosei HaMitah",
+  "Bartenura",
+  "Shema and Tefilla"
+ ],
+ "questions": [
+  "Why is an onen exempt from Shema, Tefilla, and Tefillin?",
+  "When are people carrying the mitah or waiting in line to carry exempt from Shema?",
+  "Why does the Bartenura explain that people at a funeral are exempt from Tefilla even if obligated in Shema?",
+  "How does the required focus for Tefilla differ from the focus required for Shema?"
+ ],
+ "quality": "good",
+ "terms": "people shema theyre carry tefillah carrying mitzvah casket exempt focus funeral mishnah mitah moment pray therefore arent cant engaged involved line switch talking comes dead everybody first gets kavod kiryat needs obligated person proper rest saying three waiting already asked brings called carried currently deceased doesnt dont end even front hamet hayavin malchut met mind mitzvot need never onen opposed patur perik persons portion praying procession relative shel since substitutes third time wants went whole ability acceptance aleph alone amidah another answer answers apply ase bahen bar bartzimrata beginning berachot biblical big body brought burial buried commands consumed continue continues continuing course deoraitah didnt different earlier enough ensuring escorted escorting exact filiacema focused focuses fulfilling generally gimel giving hamitah happen happening haseh heavenly hes homer honor honoring individual kabalat kalva kediyah keliat known last later least lenient level leviah literally make mark masechet mention middle nosei obligate obviously order part piturin point positive possibly previous previously process properly put rabanan rabbanan rabbis reason respects responsibility sadness second sense shamayim shemayim shift solech somebody specifically start started stop substituted supposed tefillin tenura thats theme theres till tirdah top torah tough tree turn upon vchilufehen weve wont worker yoke zechut",
+ "words": 884,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

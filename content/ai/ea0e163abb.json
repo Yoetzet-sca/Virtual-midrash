@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3DgiQ9LOBU4kxD1MwpDX2Z",
+ "title": "Daily Mishna #15: Berachot 3:3",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Exemption from Keriat Shema and Tefillin",
+   "about": "Women, slaves, Keriat Shema, Ol Malkhut Shamayim, Tefillin, time-bound misvot"
+  },
+  {
+   "at": 206,
+   "title": "Hinukh for Minors in Shema and Tefillin",
+   "about": "Hinukh obligations for children, time of Shema, guf naki for Tefillin"
+  },
+  {
+   "at": 306,
+   "title": "Obligation in Tefilla and Mezuza",
+   "about": "Tefilla for women and slaves, Rambam and Ramban, connection between Talmud Torah and Mezuza"
+  },
+  {
+   "at": 474,
+   "title": "Birkat HaMazon Obligations",
+   "about": "Birkat HaMazon de'oraita or derabbanan, connection to the division of the Land, hinukh"
+  }
+ ],
+ "unsupported": [
+  "behind",
+  "halakhic",
+  "category",
+  "rules",
+  "dynamics",
+  "lecture",
+  "stem",
+  "enactment"
+ ],
+ "claims": [],
+ "summary": "This class analyzes Mishna Berachot 3:3, examining why women, slaves, and minors are exempt from Keriat Shema and Tefillin while obligated in Tefilla, Mezuza, and Birkat HaMazon. It explores the Talmudic reasoning behind each halakhic category, including the rules of time-bound positive misvot and the dynamics of hinukh for a child. The lecture also addresses whether these obligations, such as Tefilla and Birkat HaMazon, stem from the Torah or rabbinic enactment.",
+ "subjects": [
+  "Mishna Berachot 3:3",
+  "Keriat Shema",
+  "Tefillin",
+  "Tefilla",
+  "Mezuza",
+  "Birkat HaMazon",
+  "Misvot Aseh Shehazeman Gerama",
+  "Hinukh",
+  "the Rambam",
+  "the Ramban"
+ ],
+ "questions": [
+  "Why does the Mishna need to state that women are exempt from Keriat Shema if it is a time-bound positive misva?",
+  "Why are young children exempt from wearing Tefillin as part of hinukh?",
+  "Why are women and slaves obligated in Tefilla even though prayers are fixed at specific times?",
+  "What textual connection might have suggested that women are exempt from Mezuza?",
+  "Why is there a doubt whether women are obligated in Birkat HaMazon from the Torah or rabbinically?"
+ ],
+ "quality": "good",
+ "terms": "obligated woman mitzvah shema mishnah time child make sure tefillin comes mezuzah hes may person father torah mitzvot tefillah bound come exempt slave teach therefore theyre obviously saying son always eved even gemara gerama old apply berkat chinuch connected doesnt fathers goes hidush keliat man mezuzot morning night obvious order part period pesukim positive properly put rabbis should thats though times wearing women years accepting answers ase asking bar certain children educate enough every god hamazon hazman heavenly home instituted isnt katan keliad kiryat living obligation pasuk putting safek shes sukkah talking talmud theres year yoke able act action afterwards age allowed alone amount answer anybody arent around ashed ayved baruch based basic becha bed big bikhatamazon bishnah bkata body boys bread busy catamazo catan clean command commandments commands connect connecting connection continues continuing course day daytime deal different discussing divided division dont door doors doubt earlier eat eats either else emunah end ensure entire evening example exempted exists follow forward fulfill fulfills full gates gave girama good guf haaretz hachamim hakadosh hashem hatovah hinuch homes idea included israel kamash kazayit kedes keriah kick kicks kiliat kilya kiriyat kisukim kumecha lach land lands last later laws learning leaves look makhluket malan malchut mazon mazor mechanech mentioned mercy mid minor mishnayot mitzvat month naki natan need negative next normal oraitah ordered outlier outside paragraph pefilim people piece pizukim point pointed possible practice pray prayer praying pretty previous push puts qatan rambam ramban read reads ready reason rises save second set shamaim sheh shelo shokh side since situation situations slaves sleep stays still study studying system taaseh takanav talk talks taseh teaches teferimim teflin tethylene teviah thashashash thought three totally towards training true unable understand undo wakes wear weeks went weve whats whenever whole without working works write young",
+ "words": 1638,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

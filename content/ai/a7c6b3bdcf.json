@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:3zoGoQE6ijhXlfwT8nfCT8",
+ "title": "Rabbi Ike Hanon – Pesahim 46b-47a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Ho'il and Sick Animals",
+   "about": "Rav Chastah, ho'il, kazayit, slaughtering sick animal"
+  },
+  {
+   "at": 95,
+   "title": "Schedule for Baking Lehem HaPanim",
+   "about": "showbread, 9 days, 10 days, 11 days"
+  },
+  {
+   "at": 277,
+   "title": "Immediate and Distant Shebut",
+   "about": "rabbinic prohibitions in Bet HaMikdash, immediate need"
+  },
+  {
+   "at": 563,
+   "title": "Miracle of the Showbread",
+   "about": "bread freshness, complaint of Korah"
+  },
+  {
+   "at": 617,
+   "title": "View of Rabban Shimon ben Gamliel",
+   "about": "overriding Yom Tov, Yom Kippur, debate on distant shebut"
+  },
+  {
+   "at": 713,
+   "title": "Rashi on Two Days of Rosh Hashanah",
+   "about": "Rosh Hashanah in Israel, Bet HaMikdash"
+  },
+  {
+   "at": 914,
+   "title": "Challenge from the Two Loaves",
+   "about": "Shabuot two loaves, baking before Yom Tov"
+  }
+ ],
+ "unsupported": [
+  "schedule",
+  "observance"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explores Pesahim 46b and 47a, examining questions brought against the view of Rav Chastah regarding preparing on Yom Tov. The discussion focuses on the schedule for baking the showbread in the Bet HaMikdash and why baking does not override Yom Tov or Shabbat. He also addresses Rashi on Rosh Hashanah observance and introduces a question from the two loaves brought on Shabuot.",
+ "subjects": [
+  "Lehem HaPanim",
+  "Bet HaMikdash",
+  "Rav Chastah",
+  "Ho'il",
+  "Shebut in the Bet HaMikdash",
+  "Rabban Shimon ben Gamliel",
+  "Rosh Hashanah in Israel",
+  "Two loaves of Shabuot",
+  "Rashi"
+ ],
+ "questions": [
+  "Why was Lehem HaPanim eaten on the ninth, tenth, or eleventh day after baking?",
+  "Why did baking the showbread not override Yom Tov in the Bet HaMikdash?",
+  "What distinction did the Hakhamim make between an immediate rabbinic prohibition and a distant one?",
+  "Why did Rashi specify Rosh Hashanah as a two-day holiday during the era of the Bet HaMikdash?",
+  "Why were the two loaves of Shabuot not baked on Yom Tov itself?"
+ ],
+ "quality": "good",
+ "terms": "holiday day thats friday bake allowed days bread even shabbat override saturday thursday youre baked dont need question should baking case hashanah israel thank doesnt hamikdash opinion rosh tov falls theres wednesday allow eat holidays keep next nine saying showbread yom away bet done hes last needs old rashi sunday torah cant challenge distant eaten eating immediate make meaning normal shavuot still three always biblical didnt far lechem level point shivut though able anymore back breads defends either fresh god hitiru idea instead itself kippur later lose monday money necessary never nowadays prepare rabbinic rabbinically rav second serve since stayed theyre time tuesday alleviated animal anyway assumption beit bite bothered brought cases certain circumstances consider couldnt earlier example final following forbid freshest hapanim hold ian ill infer interesting korach less loaves long meant miracle morning neachalot nechal new night ninth observing page picked possible prohibitions rabbis regular responded saturdays save scenario sense serving shimon shorosh simplest slaughter solution sometimes son sorry take today tovim understand whats yamim youll 10th 11th 46b according accounts address against alavs alleviate allowances almost amar americans amongst amount ancient answer answers apparently arent asar ask asking attractions ayam baker ban based become becoming beed believes best betamitash biblically big biom bishnayim bottom bsabbat bump call calling came chastah chayom claimed close coming commentaries concept condition correct cow davka deal debate deputy destroyed diom discusses discussing divine doche eleventh elsewhere ena end enough entire eve ever every everybodys exactly explained explaining explains explanations fact fahot faith fashion fast fee fell fight figure first force found function gamli gemara ghastah given gmanah gmonah halechem hard hashem hashtag hasta hell highest himself hoil holds hot humans initially instructed intention interpreting introduce kazayit kedarko keeping kerova kerovahitiru ketsad kirova kitsad korban kosher lasara law leave legitimate leh letisha letishah leyom libi limit line lines liyom liyot look lsabbat lshoshah made marie math mativ means memabha mibaya middle moshe moshes mubet must naeachalot name nearby nechar neefah nice nishnaim observe observed obviously offering ones opinions order outside pahod panim paradox part people permit permits permitted person plans possibly praying premise preservatives prevent previously problem procedure procedures prohibited prohibition prohibitive questioned questioning reason rechoka rehokah religion replace required responds sagan savar scenarios seems sees sete shana share sheteha shnei short show sick sir som soon special specifically squaring stood struggle supposed taking talking tanaim tell telling temple tenth term theyd theyll theyve times tomorrow tradition transgressed true turning type ulerashpag ushnei veen ven vet vilo week weeks work wouldnt yoter youd",
+ "words": 2844,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6qTlQhML9Z0IoOcO4lRAwt",
+ "title": "Rabbi Ike Hanon – Pesahim 47a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Recap: Rabba vs. Rav Hasda on Ho'il",
+   "about": "Ho'il, cooking on Yom Tov, biblical vs rabbinic prohibitions, Erub Tabshilin"
+  },
+  {
+   "at": 90,
+   "title": "Baking the Lehem HaPanim and Yom Tov",
+   "about": "Nine, ten, or eleven days schedule, Korah's complaint, shbut kiroba and shbut rehoka"
+  },
+  {
+   "at": 422,
+   "title": "Rashi on Two-Day Rosh Hashanah in the Bet HaMikdash",
+   "about": "Witnesses for Rosh Hodesh, two days of Yom Tov in Israel and the diaspora"
+  },
+  {
+   "at": 791,
+   "title": "The Shete HaLehem of Shabuot",
+   "about": "Schedule for baking the two loaves, whether baking overrides Yom Tov"
+  },
+  {
+   "at": 1067,
+   "title": "The Derivation of 'Lakhem' and Cooking for Gentiles",
+   "about": "Excluding Bet HaMikdash offerings, Abba Shaul's view, cooking on Yom Tov for non-Jews"
+  }
+ ],
+ "unsupported": [
+  "derivation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Gemara on Pesahim 47a continuing the debate between Rabba and Rav Hasda regarding the concept of ho'il and cooking on Yom Tov for Shabbat. The class explores why the Lehem HaPanim and Shete HaLehem on Shabuot do not override Yom Tov, analyzing rabbinic prohibitions in the Bet HaMikdash and the scriptural limitation of 'lakhem'. Rabbi Hanon also touches on the prohibition of cooking on Yom Tov for non-Jews based on the derivation of Abba Shaul.",
+ "subjects": [
+  "Pesahim 47a",
+  "Ho'il",
+  "Cooking on Yom Tov for Shabbat",
+  "Erub Tabshilin",
+  "Lehem HaPanim",
+  "Shete HaLehem on Shabuot",
+  "Shbut kiroba and shbut rehoka",
+  "Derivation of 'lakhem'",
+  "Cooking for non-Jews on Yom Tov",
+  "Rabba and Rav Hasda"
+ ],
+ "questions": [
+  "Why does baking the Lehem HaPanim not override Yom Tov according to Rav Hasda?",
+  "How does the concept of ho'il differentiate the views of Rabba and Rav Hasda?",
+  "Why are the Shete HaLehem on Shabuot baked before Yom Tov instead of on the holiday itself?",
+  "How does the Gemara interpret the word 'lakhem' regarding food preparation on Yom Tov?",
+  "Is one permitted to cook for a non-Jewish guest on Yom Tov?"
+ ],
+ "quality": "good",
+ "terms": "thats holiday day shabbat tov bake yom allowed days even youre cook friday saying question opinion allow eat hes saturday sunday theyre baked doesnt dont hamikdash need rabbinic time bread cant cooking eating hashanah hold lachem nine bet level rosh theres back eaten exactly good override prohibition rav serve today week weekday according baking falls next rabbis shavuot should though three thursday whole 9th anyway beit ben case chastah different distant end hoyil later lechem new old questions rabbi regular shimon torah asked bring consumption fell function hapanim hitiru immediate israel meaning might never shvut sorry still yesterday always another banan better biblical big bottom bringing called came come considered everybody fact first future guests hasda human korach less machloket makes mishnah name nefesh night pasuk permit purposes rashi reason second seder sense serves sins standard stretch true word worth youve 47a abba against ago agrees answer ask askan ate ayam bothered boy breads call clarify combo comes commentaries count debate deflected destiny didnt done eruf every everythings family flip following friend gentiles hashems hit hoil holds holidays huyo interesting iruv issue jewish keeping kirova knocked knocks kohen lenient line midrash mikdash monday obviously ochil offering ones original point pointed preparation rabba rabbah rabbanan read residential responsible scenario seeing shaul shavon shivut show shulchan specifically start strength successfully top try tuesday use waive water wednesday whats within witnesses year 46b abbas abhastah able accompany accused across adds afanim ahad ahara ahazah aita akdash alleviate allowing allows almost alright amad amaelera amemar amninan amudalif answers apart applying approach argue asar asara ascan asking asks assume asurid attractions avar avchash avchashatah avoid awesome baglera based bayi beak bed beforehand bekelech betam bethlehem biblically bitzah bunch byom calling category cause challenge charles chazda church circumstance closer coming common communal company concept considers continue coranim corbat course crying cryptic dangerous danny dealing deep deeper deoraita depending deputy destruction didachta difference dig dochet dohert donkey doraita drawn dug eddy eight either ended ends enemies erev especially eve example except extra fall far finding fire flour foil forbade fresh freshness funny galiyot gamaliel gamliel gemaran gentile god goes goyim grandpa greeks grind hafanim halakha halechem hamapanim hamikash hamitash hamuvve haparim hard harvest hashilin hashim hashtag haskat hastar head hey hirukha hot house housekeepers humans huyot ikdash implying important infer info interest interpret introduced invite involving itself jews kadashim kalou karnium khal kidarkol kippur kirovah kneading korban lachim last late laws learn leave lecham lechon life limit liot live livelihood located long look lord love maaseb made make making manah means meant mechal melacha men menachot mentioned meshumribi mevav mibaya michael middle milachot minimize minimum mistaken mitigating mizrabanat moderate moed moon morning morse mutar muvet neafot near necessarily nimzayin nisim non nothing nugget obliterate observe obvious ocha onion orita page panim passover past people permitted picked points positive post potentially presented probably problem procedure prohibited prohibitions punctilious purpose put questioning quick rakhasa ravad ravahs reasons rebbanan rebhi recap rechem rechokah refer replaced require responds revan rhehokaloh rip risky run ruth script seem seems sellout series service serving settle shabal shabbaton sheteh shlamin shnei shohan shorosh shot shtay shtayalechem shuhan shuut sides simanim since single skan son spectrum started statement stays stelech step stick stopped studio super supremacy surmidoorayta sustaining sustenance table tafshimit take talking tanakhama tashilin tavshilim tavshilin taw tell temple terrible thank third thought todays together told tomorrow ton tovim transgressed truth type understand using usually vava vchasta veta visible vote wasnt weeks wild without wondering work worse worst wouldnt yamim yaseh yechal yet yield yishnah yisurim youll yurach",
+ "words": 3848,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

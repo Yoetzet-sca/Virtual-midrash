@@ -1,0 +1,54 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2eMNz80PIB1XmsBgtFPY4X",
+ "title": "Daily Mishna #12: Berachot 2:8",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hatan and Saying Shema",
+   "about": "Hatan exemption, Rabban Gamliel, Malkhut Shamayim"
+  },
+  {
+   "at": 49,
+   "title": "Who May Say Shema When Exempt",
+   "about": "Hakham meticulous with misvot, being super strict"
+  },
+  {
+   "at": 108,
+   "title": "Custom in the Shulhan Arukh",
+   "about": "Shulhan Arukh, wedding night, custom nowadays"
+  }
+ ],
+ "unsupported": [
+  "wants",
+  "someone",
+  "notes",
+  "states"
+ ],
+ "claims": [],
+ "summary": "This class discusses whether a Hatan is allowed to say Shema on his wedding night if he wants to do so. It explains the view that only someone known as a Hakham who is meticulous with misvot can say it when exempt. The class also notes what the Shulhan Arukh states regarding the custom for a Hatan nowadays.",
+ "subjects": [
+  "Mishna Berakhot 2:8",
+  "Hatan saying Shema",
+  "Rabban Gamliel",
+  "Malkhut Shamayim",
+  "Exemption of a Hatan",
+  "Hakham meticulous with misvot",
+  "Shulhan Arukh on wedding night custom"
+ ],
+ "questions": [
+  "Is a Hatan allowed to say Shema on his wedding night if he wants to?",
+  "Why was Rabban Gamliel strict about accepting Malkhut Shamayim?",
+  "Who is allowed to say Shema when exempt from the misva?",
+  "What does the Shulhan Arukh state is the custom for a Hatan nowadays?"
+ ],
+ "quality": "good",
+ "terms": "הוא רבה תודה פשוט תשתת even exempt hes mishnah shema אבל ידינגנית ידעו discussing known mitzvah night somebody super wedding חתן יגיד כבר משנה פרקהבנה קריאל שאיתו שמה accepting ago allowed arrogant aruch ban comes common consummating custom day fact focused gamliel grab guy hacham hatan hattan hed isnt kiliat kiriach last look looks machmir malchut marriage mentioned meticulous mind mishna mishnayot mitzvot next nowadays otherwise part patur recite reciting regular reputation saying shemayim shulchan situation starting strict sudden wise youd אינגנת בלאחות גמליר גרום דירים הכל הלוחד הראשון הרבה הרושה השולחן השם ידינג ידעה יכולה ירלווי כמו לבית לברוי להגיד ליטולת לילה לנכת לקרות מווי מיטול מיץפה מסכת ניתן נעד נעדו נשמה פרק פשמוד קורא קמון רצה שלאו שעוד",
+ "words": 326,
+ "language": "he",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

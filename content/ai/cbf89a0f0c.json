@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2319748286",
+ "title": "Bikur Holim - Of The \"Same Age\"",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "No Shiur for Bikur Holim",
+   "about": "Gemara Nedarim 39b on whether en lo shiur means reward, stature, or effort"
+  },
+  {
+   "at": 127,
+   "title": "Taking One Sixtieth of Sickness",
+   "about": "Why bringing sixty visitors does not instantly cure a sick person"
+  },
+  {
+   "at": 225,
+   "title": "Explanations of Ben Gilo",
+   "about": "Views of the Mefaresh, the Rosh, and the Ran on age categories and mazal"
+  },
+  {
+   "at": 342,
+   "title": "The Meiri and the Rambam on Relatability",
+   "about": "Understanding ben gilo as psychological support, relatability, and prayer"
+  },
+  {
+   "at": 562,
+   "title": "Midrash Vayikra Rabba",
+   "about": "Visiting someone like one's own soul and being attentive to the person"
+  }
+ ],
+ "unsupported": [
+  "requiring",
+  "show",
+  "prayer",
+  "support"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the Gemara in Nedarim regarding the misva of Bikur Holim and the statement that a visitor takes away one sixtieth of a sick person's sickness. He explores what the Hakhamim mean by requiring a visitor to be ben gilo, looking at explanations of age, mazal, and relatability. He explains how the Meiri, the Rambam, and a Midrash in Vayikra Rabba show that visiting a sick person works through personal understanding, spiritual prayer, and psychological support.",
+ "subjects": [
+  "Gemara Nedarim 39b",
+  "Bikur Holim",
+  "En lo shiur",
+  "Gadol to katan",
+  "Removing one sixtieth of sickness",
+  "Ben gilo",
+  "The Mefaresh and the Ran",
+  "The Meiri",
+  "The Rambam",
+  "Midrash Vayikra Rabba"
+ ],
+ "questions": [
+  "What does the Gemara mean when it states that Bikur Holim has no shiur?",
+  "Why does the Gemara say that a visitor takes away one sixtieth of a sickness?",
+  "What is the meaning of the requirement that a visitor must be ben gilo?",
+  "How do the Meiri and the Rambam explain the effect of visiting a sick person?",
+  "What does the Midrash in Vayikra Rabba teach about visiting someone who is like your own soul?"
+ ],
+ "quality": "good",
+ "terms": "gemara person even age words 60th ben dont midrash shiur individual might theyre times away terms cant hundred measurement mitzvah take thats theres writes youre able amar baruch bikur bring cholim first gilo harambam help listen means next refer reward sick stature takes understand work young abaye according anyone assume better concept conversation doesnt either elderly following forth hakadosh instead need needs old people point refers relatability should spectacular still strengthening understanding whole word youll 160th ability aged alternatively amen answers approach approaches attempt bayom beraitah born choleh come cure echad else everyone explanation fix foremost furthermore giloh gilot gives great hakatan hurt imagine informing initially invite kala kiilu knowing kol lastly leh lematan line magically mathematically mazal mazalo mealav meant mentioned mevaker middle misvot mitzvot moment natal notion notlin others per pohatin pray probably put ran rashi rav reality reference remains secharan shel sickness speak specifically spiritual stated suggest taken together underlying understood vehekal visit visiting visitor went whos year yodaled yosef younger abrasive absolute abundance actual adonai affect afil afilogadol afilu agreed already alternative although altogether aluch always ama among amutbet answer anytime appropriately around ask assist assisting atayodea attaching attending avel barhanina based begin behar beings bemisvah beraita beresh beyond bmazalo bnei boxes brief bsaaro call careful carefully category chachamim characteristics check chilak cholyo coming commentator community congregation constellation contained continues continuing couldnt count daled day dberbi deamara define derived describing details difference different divinely doable draw effect effort ela encapsulate enjoy especially etzel every excitement excuse existential explain extends eye fact finger fixed forever forget forgetting fulfill gadol general gilom gimana gimara giving goes gone good greater group gyosa habeh hachamim hakol halachat ham hamura hand haste havarambam heart heavenly helped helping helps hes hevesa hideous hilchot holy horoscope human huna hurting hurts idea identical importantly incredulously injects instructing ironically irrespective isiru ive katan kebahamura ken kinship lametet lamidaled language last leabaye lealun lememar leolam lgadon light lightened lightens likewise literally live logic loshi lower mai make mandaf masechen masechet massech matan matriach mea mechubbad medieval meets meholyo meiri meirias men mention mepharej mepharsh message mevakerin midhe mies miidi miiri mine mischnaan mishim mishishim misled mivakir morning neither never nidari nidarim none notel older opens ourselves page pain parashat peamim peamin pekeavot perek perik perush pinpoints positively power psychological psychologically pull question rabah rabbis rava ravuna read realize referred referring refuah regards relate relating remember remove reshinna respond responds response result rishon ron rosh saar sachar sandaf sava saw saying scaling scholarly scrupulous sechara severe shakha share sheen sheinon shenolad shishim shitin shohan shopech shouldnt sicknesses side siman similar single situations sixtieth skipping smiling snap someone someones sorts sotah soul sounds specific spiritually state statement states straight student studied suggested suggesting suggests system tachole tamim tanya teaches technically telling tendency thinking thought time trying turbiahah turn turning twofold ubeben ubeven ubi vadonai vakaret vakire vayera vayikra vechol vecholio vehatenand vekol velukmoha version visits week whether without works world yata years zahir",
+ "words": 1887,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
