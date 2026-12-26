@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2YrcdpI6Vm6B8y6619fA8h",
+ "title": "Daily Mishna #46: Berachot 8:5",
+ "topic": "Mishna",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "One Cup for Birkat HaMazon and Havdalah",
+   "about": "Seudah Shelishit, one cup of wine, Bet Shammai and Bet Hillel"
+  },
+  {
+   "at": 93,
+   "title": "Agreement on the Order of Ner and Havdalah",
+   "about": "Adam HaRishon, fire after Shabbat, not rushing to end Shabbat"
+  },
+  {
+   "at": 151,
+   "title": "Dispute on Mazon and Besamim",
+   "about": "Obligation of Birkat HaMazon versus pairing Ner and Besamim"
+  },
+  {
+   "at": 202,
+   "title": "Wording of the Blessing over Fire",
+   "about": "Shebara versus boreh, singular me'or versus plural me'ore, colors of fire"
+  }
+ ],
+ "unsupported": [
+  "proceed",
+  "shelishit",
+  "dispute",
+  "sequence",
+  "birkat",
+  "blessing",
+  "debate",
+  "concerning",
+  "precise"
+ ],
+ "claims": [],
+ "summary": "This class explains Mishna Berachot 8:5 regarding how to proceed when one has only one cup of wine at the conclusion of Seudah Shelishit on Shabbat. It details the dispute between Bet Shammai and Bet Hillel over the sequence of Birkat HaMazon, Besamim, and Havdalah, as well as why both agree that the blessing on fire comes first and Havdalah comes last. It also addresses their debate concerning the precise wording of the blessing over fire.",
+ "subjects": [
+  "Mishna Berachot 8:5",
+  "Seudah Shelishit",
+  "Birkat HaMazon",
+  "Havdalah",
+  "Bet Shammai and Bet Hillel",
+  "Ner and Besamim",
+  "Adam HaRishon",
+  "Bore me'ore ha'esh"
+ ],
+ "questions": [
+  "What is the dispute between Bet Shammai and Bet Hillel when someone has only one cup of wine for Birkat HaMazon and Havdalah?",
+  "Why do both Bet Shammai and Bet Hillel agree that the blessing on fire is recited first?",
+  "Why does Havdalah come at the very end of the order?",
+  "What is the reason Bet Hillel places Besamim immediately after Ner?",
+  "Why do Bet Shammai and Bet Hillel disagree over saying 'shebara me'or ha'esh' versus 'bore me'ore ha'esh'?"
+ ],
+ "quality": "good",
+ "terms": "bet fire hillel shabbat shammai first mazon beit ner boreh havdalah besamim order past away haesh talking agrees bara beracha mishnah reason word bekat benefit besameem colors created different dont end esh everybody gave goes hashem kata meor meore obligation person recognizing adam color creates cup disagree getting hamazon includes last literally make omrim pesuchim provide situation sure tell therefore theres together types umazon use whatever wine youre according acknowledge acknowledging agree aner another back bchamayah ben berach berachah berachan berachat berachot berakhan besameim best betila bidkat big bigger bir bkata blue bore boreme burden candle care case certain check chet chovah comfort coming continues creation dark differences display email ending enjoy entity experience experienced flip following four fulfill games gefin gift give god haan hadishon hakos half halishon hamavdil happened happiness havdalab hilel hoshich huk ill illumination illuminations inclusive inyanim items katamazon kodesh light lost loyal luckily machloket masechet may mentioned message mishnahe motsaa ned need needs neer neshamot neviim obviously oleh omlim omnim opinion orange part perek phone play present publicly push red relaxation restore ruach run sad seems seudah shammayim shedishit show singular six stay stones symbolic take talk thats theyre throughout tilel times today ube ubsamim unison upsamim uses vahavdalah veavdalah video whats whole within words yellow",
+ "words": 956,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
