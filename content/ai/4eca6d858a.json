@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7sbh8BJXzUjqxfUbFiF8lQ",
+ "title": "Rabbi Albert Setton – On Selichot, Episode 12 | Selichot Series",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Three Piyutim and Their Alphabetic Structures",
+   "about": "Introduction to Anshe Emuna Abadu, its companion piyutim, and poetic patterns including alef-bet, reverse alef-bet, and atbash"
+  },
+  {
+   "at": 69,
+   "title": "Anshe Emuna: The Loss of the Righteous Defenders",
+   "about": "Explaining Anshe Emuna, their righteous deeds, and standing in the breach like Moshe Rabbenu in Tehillim"
+  },
+  {
+   "at": 176,
+   "title": "Righteous Intercession and Hashem's Rahamim",
+   "about": "How the prayers of the righteous served as a shelter to appease and turn aside divine wrath"
+  },
+  {
+   "at": 240,
+   "title": "Losing the Saddikim Due to Sins",
+   "about": "The departure of the righteous because of sins and the absence of those who can mend the fence"
+  },
+  {
+   "at": 349,
+   "title": "Shavnu Elekha: Returning Through Teshuva",
+   "about": "Exhausting all external solutions, standing in embarrassment, and realizing that Teshuva is the only answer"
+  }
+ ],
+ "unsupported": [
+  "anshe",
+  "serves",
+  "poetic",
+  "structure",
+  "trio",
+  "lament",
+  "loss",
+  "leaders",
+  "intercede",
+  "without",
+  "figures",
+  "must",
+  "turn",
+  "directly",
+  "genuine",
+  "structures",
+  "defenders",
+  "intercession",
+  "losing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Setton analyzes the Selihot piyut \"Anshe Emuna Abadu,\" which serves as an introduction to the recitation of the Yud-Gimel Middot Rahamim. He discusses the poetic structure of the trio of ancient piyutim and explains the lament over the loss of righteous leaders who could intercede before Hashem. Rabbi Setton concludes that without these great figures, Am Yisrael must turn directly to Hashem through genuine Teshuva.",
+ "subjects": [
+  "Selihot",
+  "Piyutim",
+  "Yud-Gimel Middot Rahamim",
+  "Anshe Emuna Abadu",
+  "Moshe Rabbenu",
+  "Tehillim",
+  "Teshuva"
+ ],
+ "questions": [
+  "What poetic structures are used in the three piyutim associated with the Yud-Gimel Middot Rahamim?",
+  "Who are the \"Anshe Emuna\" referenced in the piyut, and what power did their prayers have?",
+  "How does the reference in Tehillim to Moshe Rabbenu standing in the breach connect to the theme of the piyut?",
+  "What realization must Am Yisrael come to once the righteous defenders are no longer present?"
+ ],
+ "quality": "good",
+ "terms": "hashem people theyre theres actions breach comes munah sins thats three words anger come help longer nothing pray shei avadu away baim composed corners format four gods goes lost realize reish seems shelter strength teshuva able acheia alef aleph alphabet appease baayt bchawach coming day elecha else first give gizirot great introduction king kuf moshe order ourselves piyut play poet prays push put rahamim rest return search seem shavnu shin stand taf therefore times today trouble troubles try upon wall wants weve word written abel abundance akhim always amad amen amended ancient angry answer answered answering ashkenazim atbash author avenum avonenu backwards bad bahatainu baimuchu based bash bchiru bchowach beboshet begins belachasham besides bet better bishavam bperec bpeyres bring call calling cant chat choices clearly committing completely constantly continuing convey daled definitely description destroy destruction different dohim earlier elu embarrassed embarrassment empty emunaa enough essentially eternal even evil exactly faces faithful feeling fence find follow form forth front gathered gemara gibbonim gimbal gimel giziru globe gmal god good half halfway hall hamasehim handed happening heal hebrew hemaas hide hopefully hopes introduce jewish knows lachash left lehm limit live look loyal maasehim make masihem maud may meaning medicine mend menum mercy merov middot miraot mismore mizmur morning need nesfum never nope notice oted overturning pandemic panenu pasuk person peter pew phrase piute piyutim poems poets posts prayers project proper punish quite rabinu raining rather recitation redeeming reduce refuge research returned righteous saddikim salichal salichatenu sarotinu saying season set shamunate shavam sili sin sinned solution somebody someone son spiritual stances stands start stood stop submitting supposed sure svaradim take taken talamed talking talks team tehillim tells ten tgezerot thamanu thank third tifilot time tisha together toughian tried true tuhayim unit vadu vah vyavor went whatever whos wonderful worked works wrath wshea yeshua yisrael yud yudh zekhut",
+ "words": 1051,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

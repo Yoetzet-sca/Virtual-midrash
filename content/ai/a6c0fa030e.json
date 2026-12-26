@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6ZXzYZlA2xrGMBiyYYxshH",
+ "title": "Hobot HaLebabot Episode 29",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 35,
+   "title": "Free will versus God in control",
+   "about": "Hobot HaLebabot, mind and soul, question"
+  },
+  {
+   "at": 102,
+   "title": "The first approach: man has free will",
+   "about": "free will, choice, reward and punishment"
+  },
+  {
+   "at": 151,
+   "title": "The second approach: God is in control",
+   "about": "Bore Olam, control of actions"
+  },
+  {
+   "at": 201,
+   "title": "Reward and punishment under God's control",
+   "about": "reward and punishment, justice of God"
+  },
+  {
+   "at": 298,
+   "title": "The third approach: acting with both views",
+   "about": "trust in God, acting with free will"
+  },
+  {
+   "at": 347,
+   "title": "Human inability to fully understand",
+   "about": "human weakness, hidden knowledge"
+  },
+  {
+   "at": 440,
+   "title": "Looking to the Rambam in Hilkhot Teshuba",
+   "about": "the Rambam, Hilkhot Teshuba perek 5"
+  }
+ ],
+ "unsupported": [
+  "discussed",
+  "text",
+  "finds",
+  "mentions",
+  "inability"
+ ],
+ "claims": [],
+ "summary": "Rabbi Tobias presents the question from Hobot HaLebabot on whether God is in control of everything or people have free will. He reviews three approaches discussed between the mind and the soul, including how reward and punishment fit if man does not choose his actions. He notes that the text finds human beings too weak to understand this, and mentions that the Rambam addresses the topic in Hilkhot Teshuba.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Free will",
+  "God being in control",
+  "Reward and punishment",
+  "The mind and the soul",
+  "the Rambam",
+  "Hilkhot Teshuba",
+  "Bore Olam"
+ ],
+ "questions": [
+  "How does Hobot HaLebabot frame the debate between free will and God being in control?",
+  "How does the concept of reward and punishment fit if God controls human actions?",
+  "What are the three approaches presented by the mind in Hobot HaLebabot?",
+  "What source from the Rambam addresses the question of free will?"
+ ],
+ "quality": "good",
+ "terms": "control god man question essentially understand dont free answer given people punishment reward side idea mind predetermined saying approaches asked chavot coin day fact gets give halevavot olam parties spectrum tomorrow world alahem answered approach beings borei chag choosing clear continue conversation dance deeper depth different doesnt explore hope human left maasim path programmed punished reconcile rewarded should sides soul thats time today wrong 23rd 5th able accolades act actions alim answering answers anyway arhu asher ask asks atinu atzala avot azot back bahem bareh basar based bdelech bear bedino beeluhim beezat begins believe believes best bittkhan blame bode boreo bring brings byado camp cant case catalyst cheshbon choose chovot classes concept concrete continues controlled correctly creates dealt debated delve derech difficult digs distinct end enjoyable everyone explain faithful famously feeble flip follow franco full gives gmu good great guidance haadam haanoshim haikliach halev hands hanging haokim happens hashem help hilchot himena history honor ideas immemorial injustice inyan inyanehem isru jewish joey jump kaashei kadam kesahana khefetz kirovar knowing knows koha kvar ladam lanham lemala literature long maasaro machlokot maem mahem mans mazim meaningful meantime memshelet men mikol mimena mimeno minded minyan mish mishamar mitzvot months munachim necessarily nimlat nisan opposite others pachot pages pause pedic perhaps pesach pesukim play power pre present pressed provides purely rambam raquel read recognize reconciles regular responsible reveal righteous rikshu rules sameach schedule second seem separate set sheyamin shiit somewhere sponsored starts subscribe table taken teshuvah thank therefore though three tizkul together topic trust try tzedek ukzeirato vadad vea veanish veen vein velo versus vishlito vkohohu volumes vtachat vyayanesh ways weak works worlds write writing ycholotok yigamev zichroh הטובה ובסוכל ולזה מיופנה מימנו נאלע פנים תנו",
+ "words": 1140,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
