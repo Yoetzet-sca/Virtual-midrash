@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:57daQlxVqyaKdax5N0pTno",
+ "title": "Rabbi Ike Hanon – Pesahim 43b-44a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Combining Permitted and Prohibited Food",
+   "about": "kazayit, Rabbi Yohanan, heleb"
+  },
+  {
+   "at": 99,
+   "title": "The Exception of a Nazir",
+   "about": "bread soaked in wine, mishrat"
+  },
+  {
+   "at": 198,
+   "title": "Se'or on the Mizbe'ah",
+   "about": "Ze'iri, Abaye, Rabbi Eliezer"
+  },
+  {
+   "at": 243,
+   "title": "Hametz Mixtures",
+   "about": "ta'arovet hametz, lashes"
+  },
+  {
+   "at": 598,
+   "title": "Rav Dimi and the Teruma Stew",
+   "about": "Abaye, mikpah, garlic, oil, tebul yom"
+  },
+  {
+   "at": 987,
+   "title": "Eating Within Akhilat Peras",
+   "about": "kazayit bikhdei akhilat peras, lashes"
+  }
+ ],
+ "unsupported": [],
+ "claims": [],
+ "summary": "Rabbi Hanon examines the Gemara regarding whether permitted food combines with forbidden food to make a kazayit. He discusses exceptions such as a nazir, placing se'or on the mizbe'ah, and a hametz mixture. He also analyzes a case of a stew of teruma touched by a tebul yom and eating a kazayit within the time of akhilat peras.",
+ "subjects": [
+  "En heter mitzaref le'isur",
+  "Kazayit",
+  "Nazir and bread soaked in wine",
+  "Se'or on the mizbe'ah",
+  "Ta'arovet hametz",
+  "Batil and shishim",
+  "Hatzi shiur",
+  "Mikpah shel teruma",
+  "Tebul yom",
+  "Kazayit bikhdei akhilat peras",
+  "Rabbi Yohanan, Ze'iri, and Abaye",
+  "Rav Dimi and Rabba bar Bar Hana"
+ ],
+ "questions": [
+  "Can permitted food combine with forbidden food to reach the amount of a kazayit?",
+  "Why is a nazir who eats bread soaked in wine considered to have transgressed?",
+  "What happens when a tebul yom touches a stew made with teruma?",
+  "How does the measure of akhilat peras apply when eating a forbidden mixture?"
+ ],
+ "quality": "good",
+ "terms": "eat theres thats kazayit garlic hametz oil broth kazait permitted time eating forbidden half wine hes saying kazai dont nullified ounce soup tirumah bread mixture should take youre combine different mizbeach prohibition torah bite even lashes meaning nazir part amount give make mixing prohibited putting takes touched touches whats abaye case create example kol loaf majority seod still three transgress true whole become call chametz chulin combining comes full gemara grape halachically less need partial person punishable question ravdimi reason significant soaked volume abaya achilat allowed answer back certain day doesnt end except exception exceptions far general giving gone good hole look looking machloket minutes mishrat opinions page pasul peras poke pras problem product specifically stuff taarovet taste thank though today together amar amarabi asur atfulyom boom called chometz combined connected consumed contact days definition eggs eight fat food gets getting hetem heter idea ignoring ikah impure ingredient isnt issue kut lisur long made magao makom malkut matzah meant might mitzaref mitzvah mix mixed new next normal nursing opinion order ounces partially pesach pick picked piece pig place point prohibitions pure put raba rabbi regular related remember rid seems since sior sitting six soak soaks spices spoon taught therefore theyre top totally treating tried violate vow wait wondering yet yohanan yom zeiri 10th 43b abayah abiyah able according achila added adding adumah afternoon afu ago alevs amrat amrinan analyze anavim anim another avidei azad azir baah babahana bad bal bar based batel batheel batil bayer bchdeh becomes bielezer big bilvad bottom briefly bring broths brought building cannot cant causes challenge challenging chamez chanetz chatzish chilev chudin chutzmi class closer combination combines coming commandment commentaries completely concept constrained contracted corner criteria deha dehaktara demon deoraita devash didnt differentiate dimi dinner dipped dips disbelief discussed discussing discussion dissolved eaten eats edy else enheted eruvo essence everybody everyone exactly explained fact falls family fires five form four fulfilling gao garbage gmalah gmana gmanah grapes great haarev hakhenameh haktara halacha halib halif hamikpah happens hard hashemen hashum hatinan havinah havinan haylev heterony hit holding homogenize hoping hours ideas ikhti ila important ingredients initial invalid irrelevant iti itll izbeach justified kadet kashrut kazaib kede keri khana khulin knowingly knows kohen lash lashing last lav leabayel learning learns leravdimi likely line lisuad love makes makut mal mala malgut meals measurement measurements meet mekom mikveh minah minority miqba misadafu misbeach mishnah monday morning multiple name nazirut needs negate negative nezirut nine non nose nullifies nullify number old olive opposed otherwise pahot para pasal pasuk pedek pipasul pot previous produce products purpose purposes quantity quarter quarters rabah range rashi rav real rebiliyaz rebiyel recap reif required response rest restricted restriction round ruined rule rules rumah salvage secret seor shal shalchulin sharei shebet shechar shel shemen shemesh shishim shot shum side somebody somethings sorry span split spoonful spoons spot starting stew stipulates sunset suray suspend taamah tak taktiru tamet tarov tarovet tasteless tawul teach teaches teaching tell tfuyam third thought throat tido tonight topic transgressed transgressing tulyam tumah tumat tvul unholy used vechom velav versus vinegar vini violated water wherever whether within word worse yain yatib yazir year yesterday yezer yishter yisroodim yisurin yiswah yitzaref yochanan yura zayidi",
+ "words": 3220,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
