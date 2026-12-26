@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:2wS83Q0Q5OTs3cGFMD1aj8",
+ "title": "Rabbi Ike Hanon – Pesahim 52a, Nitzavim-Vayelech | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reviewing Rabbi Yehuda in the Mishna",
+   "about": "Rabbi Yehuda, Tanna Kamma, Shemitah fruits"
+  },
+  {
+   "at": 94,
+   "title": "Abaye Explains the Mishna",
+   "about": "Abaye, traveling with fruits, hometown"
+  },
+  {
+   "at": 329,
+   "title": "Rav Ashi Questions Abaye",
+   "about": "Rav Ashi, donkey, traveling between towns"
+  },
+  {
+   "at": 381,
+   "title": "Three Pickled Vegetables in a Barrel",
+   "about": "barrel, Rabbi Eliezer, Rabbi Yehoshua, Rabban Gamliel"
+  },
+  {
+   "at": 577,
+   "title": "Connecting the Mishna to the Pickle Dispute",
+   "about": "Rashi, Tanna Kamma, Rabban Gamliel"
+  },
+  {
+   "at": 894,
+   "title": "Shemitah Produce and Field Availability",
+   "about": "field, pantry, personal consumption, mixture"
+  }
+ ],
+ "unsupported": [
+  "tanna",
+  "taken",
+  "given",
+  "raised",
+  "studies",
+  "linking"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explores the Gemara in Pesahim on page 52a, analyzing the dispute between the Tanna Kamma and Rabbi Yehuda regarding Shemitah fruits taken between towns. He examines the explanation given by Abaye and the question raised by Rav Ashi about produce carried on a donkey. He then studies Rav Ashi's suggestion linking this dispute to the rules of three vegetables pickled together in a barrel.",
+ "subjects": [
+  "Pesahim 52a",
+  "Shemitah produce",
+  "Rabbi Yehuda",
+  "Tanna Kamma",
+  "Abaye",
+  "Rav Ashi",
+  "Pickled vegetables in a barrel",
+  "Rabbi Eliezer",
+  "Rabbi Yehoshua",
+  "Rabban Gamliel",
+  "Rashi"
+ ],
+ "questions": [
+  "What is the status of Shemitah fruits taken to a place where they ran out and then brought back home?",
+  "Why does Rav Ashi reject Abaye's explanation regarding fruit carried on a donkey?",
+  "How does the dispute over three vegetables pickled in a single barrel connect to our Mishna?",
+  "When does produce stored in a house have to be removed during Shemitah?"
+ ],
+ "quality": "good",
+ "terms": "run place thats fruits didnt barrel back saying mishnah field first ran even hes remove last three eat case dont fruit meaning rabbi tanakhama brooklyn continue different rav theres allowed mixture question town whole goes runs strict trying become cant home lenient theyre time understand went yoshua asher bag cauliflower find gamliel machloket pickles status youre another bring brought entire expiration expire figure guess guy long make mentioned rebbe species suggestion thank used vegetables yeshua agrees available based came come cucumbers date doesnt donkey eating fact hard kalu keep left liel made meant opinion pack peppers put rabangam shemitah six snacks spent still take tanakh together try whats year abaye abiyadah according always amar analogy announcements answer anymore ashers asks asur attempt becomes better beudah change changing city considered consumption couple deal disappeared divided eliezer exactly explains fit follows forbidden good guys heard help joshua khmall kinds kulan logic look machlok magic may means mino missions nebeliezer need new next nothing page pantry personal pin plane plural potion produce rabban rashi read rebiyu rid satisfying scroll seems should since speak stricter talking tanaim telling throw totally tradition traveled trip types use whatever words world yesterday yet abayya abhinah abiyah abiyahs able absorbed absorbs added afterwards agaba aggression alamed almost amhudah amishan amount animals app apples argue arguing argument around art artschool ashi asked atu availability beginning behuda bet bible bieliazah biudah book brine bringing budah buddha bullied car carry catch challenging chamara charles chayat chidush comes coming commercial components confusing connect connected connecting consider cook correctly correlate crazy cryptic daasez daomer days deaytinhu debutas deel dehane depleted derived despite detail determines discussed dvorev dwindled easier eaten eddie either ended ends eno entirety every example excellent except exhausted expires explain explanation explicitly extent extreme extremes factors fancy feel figs fine flip fly follow footwork fourth fun funny gamlio gets giel give god gone great hachikamad hadishon halacha halakha halakhah happened happens harishon hasnt hayab helps hershey hold homed hometown hotel hudah huh human hundreds implication infer initially israel issue items ive kama kaman kamars kamav kerebi kids knows kol lchaafatah length leolam lev likely line lmyoteh longest machoke main makes manitim marinated market mechel meecha mention middle minahavit minasadeh mishhtamea mixed morning multifood multifruit nunamu obligated obligative obvious obviously offer okhlin omer ones opinions park part particular past pasuk pears perfect phenomenal pickling playing present previous previously pugta questioning rebiyudah rebuda recall region regions revan reversed rights rules ruling running savarla screens serve sevave several shekala shouldnt sing single slept smack snack somebody sometimes sorry sounds started statement stopped store suggest suggests swoon synonymous takes tanaheh tanaimah tanakama tanakamah temporarily themselves thinking though throws till times took top touch tough towns track travel tried turn uda udahu unless uses using usually vehachiy versa verse vetana vice vimon visited walked warm wasnt weekend wide wonder yehuda yeshuas yivaaer yul",
+ "words": 3474,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
