@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2294569610",
+ "title": "Why Do We Drink 4 Cups of Wine on Pesah?",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Four Cups and the Languages of Redemption",
+   "about": "Mishna Pesahim, Hagadah Shelema, Rashi, Rashbam, Arba Lishonot Shel Geula"
+  },
+  {
+   "at": 132,
+   "title": "The Butler's Dream and Resolving the Mordekhai",
+   "about": "Mordekhai question on wine, Sar HaMashkim dream, Bigdei Yesha"
+  },
+  {
+   "at": 265,
+   "title": "Shira on Wine and Stages of Redemption",
+   "about": "Rabbi David Pardo, En Omrim Shira Ela Al HaYayin, Netziv, Rabbi Shlomo Zalman Auerbach"
+  },
+  {
+   "at": 370,
+   "title": "A Peshat Approach from the Tosefta",
+   "about": "Professor Shamma Friedman, Tosefta Pesahim, Tamhui charity, Greek and Roman symposiums"
+  },
+  {
+   "at": 570,
+   "title": "Structuring the Seder and Derekh Herut",
+   "about": "Four cups in the Seder, Derekh Herut, freedom, Medinatenu"
+  }
+ ],
+ "unsupported": [
+  "instituted",
+  "required",
+  "allocations",
+  "described",
+  "gatherings",
+  "resolving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores why the Hakhamim instituted four cups of wine for Leil Pesah, examining both why the number is four and why wine is required. He reviews explanations from Rashi, the Mordekhai, Rabbi David Pardo, the Netziv, and Rabbi Shlomo Zalman Auerbach regarding the languages of redemption and singing praise over wine. He also presents a peshat approach regarding holiday food allocations from charity described in the Tosefta and gatherings where people spoke over drinks.",
+ "subjects": [
+  "Mishna Pesahim",
+  "Arba Kosot",
+  "Arba Lishonot Shel Geula",
+  "Rashi",
+  "The Mordekhai",
+  "The Netziv",
+  "Rabbi Shlomo Zalman Auerbach",
+  "Rabbi David Pardo",
+  "Tosefta Pesahim",
+  "Derekh Herut"
+ ],
+ "questions": [
+  "Why do we drink four cups of wine on Leil Pesah instead of eating four massot?",
+  "How does the dream of the Sar HaMashkim relate to the four cups at the Seder?",
+  "Why is wine chosen as the drink for shira and praise?",
+  "What does the Tosefta teach about charity distributions of four cups of wine?"
+ ],
+ "quality": "good",
+ "terms": "four wine cups thats number used certain geula leil another express lshonot rashi regards three amount baruch gemara make mishnah night people shel specifically times back beginning called commentary even feel find hakadosh kos languages meal per pesach reason redemption seder beautiful best book course discuss dont dream expression fact great hachamim holiday initial interpretation interpretations likewise maseche means mentions midrash next pashtan pesachim point question rabbi shira should speak suggestion taking theres time true writes yesha yosef youll youre already altogether always appreciate arbaa berachot berkat big bigdei bnai calls complement cup davar david day delicious develop didnt different doesnt done drinking drinks else enjoying festive freedom furthermore given givers haamek hakos halel hamazon hayain high hodaat ideas jews later leading least lofty mashkim meals medium mention mentioned mikdash mitzvah moment mordechi need needs normal onto order ourselves parallel parashat perek person plus quote reasons rosh song space stage stages suggest talmud thankful though today understand vayera whether written yerushalmi yisrael ability able achila adds adjusted afternoon age alan alcohol aleph allowance along altar alternatively amen amod among approaches appropriate arba arbach arbala arbat around aware bam bar basic basing beforehand began begin bekat berachah bet better birkat bottom bring bringing brit butler cherut child collective collectors come comes commemorate concepts continue contradiction conversation counts cream davsadite deeper deliberated derashot derech desires developed deyesha disagree discussed drink eat egypt ela elaborate elaborates end enomrim erez everyone explains expressing eyes families family famous feeling final flamidhe following food footnote fourth free friedman fulfill fund fundamentally galti gasa german giving glaring god good grander grandpa grateful gratitude greater greek grew growing hagadah halacha halichot halil hamazono hand hashanah hashkim hayayin hazal heru highest history hodaah homes ice idea ideal ideals imagine individuals interestingly interpreting isnt israel jewish kachar kachti kaddosh kiddush kiddusha known kosot last less leviim libated lines lishonot long loud lover magid maintains maror masachit masot massech matters may mazon mechanism medina member menachem menegh message might milah mind mishnayot mizbech morning moshe multitude musa name nation nationhood needed netziva nice non none occasion oftentimes old opposed orbach page pardo paro patek period peshat pieces pinnacle place pleasures poskhim poured praise probably professor progress promises questions quick quota quotes rare rashayk rashvam rather records redeem regular relationship remember repeat responsible roman saad sadi safe sam sar sarham satham schnapps scholar sedaka seems sephardic settlement shabbat shal shama shelema shelomo shil shiraat shlomo shonot shoshanim siddhaqa significance sing sit small sommo songs sons sorts sound speaking speaks speedy statement storied structure suggests surprisingly svh symposiums table take tamchuy tamut teaches tells tenu tetamudbet tete thankfulness theyre thinking third threshold toast tomorrow tonight top torah tosefah toseftah truly truth turn ultimately valashin veraita vgaalti vhaveti vheveti vhisalti vhosei vla vlakachti ways went whatever whole word words yaalanu years yosefs zalman zaman zeddy",
+ "words": 1998,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

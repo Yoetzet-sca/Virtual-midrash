@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:vz2qwgp8j",
+ "title": "Tefillah: Why We Must Express Our Needs to Hashem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hashem's Knowledge and the System of Tefillah",
+   "about": "Sefer Shearim BeTefillah, Hashem's omniscience, and the need for prayer"
+  },
+  {
+   "at": 93,
+   "title": "Presenting Needs to Hashem and the Bear Mashal",
+   "about": "derekh of Hashgaha, bringing matters before Hashem, mashal of a child outside"
+  },
+  {
+   "at": 186,
+   "title": "Mashal of the Expert Cardiologist",
+   "about": "parable of a son hospitalized without informing his cardiologist father"
+  },
+  {
+   "at": 233,
+   "title": "Articulating Our Needs to Hashem",
+   "about": "communicating difficulties to Hashem and receiving divine assistance"
+  }
+ ],
+ "unsupported": [
+  "shearim",
+  "relationship",
+  "providence",
+  "role",
+  "prayer",
+  "individuals",
+  "articulate",
+  "specific",
+  "rather",
+  "relying",
+  "omniscience",
+  "alone",
+  "parables",
+  "requested",
+  "treatment",
+  "illustrate",
+  "necessity",
+  "knowledge",
+  "system",
+  "articulating"
+ ],
+ "claims": [
+  "Rabbi Mizrachi opens Sefer Shearim BeTefillah to discuss the relationship between Hashem's providence and the role of prayer. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi opens Sefer Shearim BeTefillah to discuss the relationship between Hashem's providence and the role of prayer. He examines why individuals must articulate their specific difficulties to Hashem rather than relying on His omniscience alone. The lesson presents parables, including a doctor's son who never requested treatment, to illustrate the necessity of tefillah.",
+ "subjects": [
+  "Sefer Shearim BeTefillah",
+  "Rav Shimshon Pincus",
+  "Tefillah",
+  "Hashgaha",
+  "Expressing needs in prayer",
+  "Mashal of the bear",
+  "Mashal of the cardiologist"
+ ],
+ "questions": [
+  "Why do we need to pray if Hashem already knows everything we are going through?",
+  "How does the principle of Hashgaha operate when a person does not express their troubles?",
+  "What mashal does Rav Shimshon Pincus provide regarding a cardiologist and his sick son?",
+  "What role does verbal articulation play in bringing Hashem's help into our lives?"
+ ],
+ "quality": "poor",
+ "terms": "hashem dont son doesnt time father hes number cardiologist door help tell theres world day front hospital however mashal need outside person pray tefillah thats able always appropriate bring class comes course difficult even every give good house important lives local man nothing obviously open shem speak therefore though todays understand use whats aid almost asks aware bear best bin book businessman chest closed coach condition crying dangerous derech deteriorate doctor donated ears eliyahu expert fathers finish following friend god goes great haabat hagamal hakodesh happenings hashkacha hears helping himself ill inyan israel kaviachol keep knows life live love loves makes mamash may mazad middle midyam mind minutes moment morning name never nowhere ones opening order pains pink put rabbi rav refuel remember room ruach rules runs sadiq screaming sees sefer set shabbat shalim shalom show sick sight similar simple sitting situation slowly sometimes specify standing starting starts still sudden tefilah telling tells times told turns unless updated upset uses visit vivian wait welcome whatever wonder wonderful wrong youre",
+ "words": 766,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

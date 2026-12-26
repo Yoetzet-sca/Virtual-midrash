@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:7Kwzx7cFftEY298OZaBpHZ",
+ "title": "Rabbi Ike Hanon – Vayikra: Meaning of Korbanot | Weekly Parasha",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Korbanot in Vayikra",
+   "about": "korbanot, lessons, pasuk"
+  },
+  {
+   "at": 49,
+   "title": "The Meaning of Semikha",
+   "about": "semikha, hands on animal, atonement"
+  },
+  {
+   "at": 95,
+   "title": "Building Confidence in Teshuba",
+   "about": "teshuba, coming close to Hashem, transferring sin"
+  },
+  {
+   "at": 189,
+   "title": "Becoming Acceptable to Hashem",
+   "about": "grammar of acceptance, repentance, restoring relationship"
+  },
+  {
+   "at": 282,
+   "title": "Applying the Values of Korbanot Today",
+   "about": "teshuba today, prayer, Hashem taking us back"
+  }
+ ],
+ "unsupported": [
+  "concept",
+  "placing",
+  "action",
+  "builds",
+  "shares",
+  "building"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses the concept of korbanot in Perasha Vayikra, focusing on the act of semikha, placing hands on an animal. He explains how this action builds confidence that teshuba is accepted by Hashem and helps a person come close to Hashem. He also shares a comment on becoming acceptable to Hashem through repentance.",
+ "subjects": [
+  "Perasha Vayikra",
+  "Korbanot",
+  "Semikha on the korban",
+  "Teshuba and atonement",
+  "Transferring sin",
+  "Confidence in forgiveness",
+  "Root word karov",
+  "Lessons of korbanot today"
+ ],
+ "questions": [
+  "Why does a person place hands on the head of a korban?",
+  "How does the act of semikha give someone confidence in teshuba?",
+  "What does the word korban mean regarding our relationship with Hashem?",
+  "What lessons can be learned from korbanot today?"
+ ],
+ "quality": "good",
+ "terms": "hashem teshuvah korban person hands korbanot even hes need sin animal confidence explains acceptable accepted dont meant theres back come different give idea mess putting still thats close coming feel gives himself make should simicha accept apply become believe bringing burning called closer comment feeling grammar head help instead learn lessons pray put relationship restore saying sefer takes technical teshuva thank theyre though today topic transferring try vayikra word wrong youre amazing animals another answer anymore arosh aruch atone atonement bagh beautiful begin beginning behalf behind bet bezrat body bring brings catharsis certainly commentators complicated conclude core court deep depth details discussed easy everybody exists experience explaining facilitate fasuk favorite forgiving form getting good hakabalah hamitash hand haolah hebrew hell helps introduces karov keshuvah ketab killing kof korobah korvan korvanot korvanotter lay leaving loh lord meaning miracle mishkan morning names needing nifal parashah parashat part pasuk physical procedure process puts raabag rabbah rabbi raised ravag ravak read real reflecting release reminder removed repentance reshbet return root sacrifice seems semicha shabbat shall shalom shemot simichah sins sometimes sorry sorts stand success take time tishuvah top torah ullah unfortunately upon values vehicle vesamach vinicielo vnirca week whats working works yado",
+ "words": 973,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

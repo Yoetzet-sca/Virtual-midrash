@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:8x6e5yryr",
+ "title": "Tefillah: Understanding the Severity and Depth of Prayer",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Understanding the Severity of Prayer",
+   "about": "shav'ah, severity of tefillah, purpose in life, serving Hashem"
+  },
+  {
+   "at": 94,
+   "title": "Rabbi Akiva and the Loss of Torah",
+   "about": "Rabbi Eliezer, Lo Titgodedu, Tosafot, anguish over missing Torah"
+  },
+  {
+   "at": 284,
+   "title": "The Bet HaMikdash and Fulfilling Misvot",
+   "about": "Bet HaMikdash, the Hafetz Hayim, positive commandments, serving Hashem"
+  },
+  {
+   "at": 384,
+   "title": "Focus in Study and Attaining Shav'ah",
+   "about": "Rav Chaim Volozhin, focus in learning, internal feeling in tefillah, shav'ah"
+  }
+ ],
+ "unsupported": [
+  "importance",
+  "recognizing",
+  "especially",
+  "intense",
+  "cites",
+  "magnifies",
+  "study",
+  "deep",
+  "internal",
+  "elevate",
+  "fulfilling",
+  "attaining"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the importance of recognizing the severity and depth of what a person prays for, especially when asking to serve Hashem and for the rebuilding of the Bet HaMikdash. He examines Rabbi Akiva's intense mourning over the loss of Torah and cites the Hafetz Hayim regarding the misvot that depend on the Bet HaMikdash. Presenting a teaching from Rav Chaim Volozhin about how focus magnifies Torah study, he explains how deep internal focus can elevate one's prayer to the level of shav'ah.",
+ "subjects": [
+  "Severity of tefillah",
+  "Yearning for the Bet HaMikdash",
+  "Rabbi Akiva",
+  "Rabbi Eliezer HaGadol",
+  "Prohibition of Lo Titgodedu",
+  "Mourning the loss of Torah",
+  "the Hafetz Hayim",
+  "Misvot dependent on the Bet HaMikdash",
+  "Rav Chaim Volozhin",
+  "Tefillah of shav'ah"
+ ],
+ "questions": [
+  "Why was Rabbi Akiva permitted to grieve so intensely over the passing of Rabbi Eliezer?",
+  "How does the lack of the Bet HaMikdash impact our Torah study and fulfillment of misvot?",
+  "What did Rav Chaim Volozhin say about the impact of focus in Torah learning?",
+  "How can a person reach the powerful level of shav'ah in prayer?"
+ ],
+ "quality": "good",
+ "terms": "person tefillah moment rabbi torah hashem akiva hamikdash life beit able understand comes praying serve feeling gemara hes level lives need purpose relative affects bet dont eliezer even feel himself however learn living means pray serious sometimes tells thank theres tremendous type youre allowed anguish ask bleed build certain children class come concept cut explanation focus focused greatness higher hitting inside lacking learning lose lost may missing mitzvot moments mutar needs persons point rabchaim reach save saying seem serving severity shabah shavaah should simple skin soul speak still talking therefore velazhan weve whats world accepted accomplish almost amazed amount another answer anyone applicable asher asks atem avot away banana began ben benima betamikdash betcha better bnei bothered bounds brings called cant cause chafetz chaim chayim chayyav check chimshin climbs close commandments complicated connect contemplate continues cool counts cuts cutting day dead debre depending depends depths died different distraught donated done enam entire ever everyone exist explains extremely eyes fall feels felt focuses following funeral gamma gives god godedu goes good greatest hadorot hagadol haimu hamegash hashems heard heart heavens help high hit hood hour hours ikari ilah interesting israel kebatech ken lack lama lamaa leaps levels light longer looks losing loss lotit loyally main make med mind mora morning moshe moshra nabi nishmat nowadays obviously optimal order outside passed physically pinkas police positive powerful prayer properly purify pursuit quite rabbeinu reason regesh ridad rufu sakban salmon saved shabbat shadim shapir shocked short shown shows simply sitting situation small someone spoke state subject sufer supposed sword take taking tana tanaiim tem thats themselves theyre thinks though time times todays tosfor tosfoy ulyam understanding vacation vanim welcome went wonderful wouldnt yearning yisur yisurim yourself",
+ "words": 1337,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

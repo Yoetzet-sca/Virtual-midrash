@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:gqw7v3cqa",
+ "title": "Tefillah: Rambam vs Ramban on the Torah Obligation",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Source for the obligation to pray",
+   "about": "Torah requirement to serve Hashem through tefillah"
+  },
+  {
+   "at": 48,
+   "title": "Rambam on praying once a day",
+   "about": "the Rambam's view on Torah requirement versus rabbinical requirement"
+  },
+  {
+   "at": 95,
+   "title": "Ramban on praying when betzara",
+   "about": "the Ramban's view on praying when in pain or difficulty"
+  },
+  {
+   "at": 145,
+   "title": "Fulfilling the obligation",
+   "about": "Sefer HaHinukh and difference between opinions"
+  },
+  {
+   "at": 197,
+   "title": "Three words during a conversation",
+   "about": "Lishuatcha kiviti Hashem and being troubled over advice"
+  },
+  {
+   "at": 250,
+   "title": "Length and language of tefillah",
+   "about": "connecting to Hashem and praying in any language"
+  }
+ ],
+ "unsupported": [
+  "mentions",
+  "guidance",
+  "length"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi presents the views of the Rambam and the Ramban regarding the Torah obligation to pray. He explains that while the Rambam requires praying at least once every day, the Ramban connects the biblical obligation to moments when a person is in difficulty or pain. Rabbi Mizrachi also mentions how saying three words can fulfill tefillah whenever someone turns to Hashem for guidance.",
+ "subjects": [
+  "the Rambam (Maimonides)",
+  "the Ramban (Nahmanides)",
+  "Torah obligation to pray",
+  "Praying at least once a day",
+  "Obligation to pray when betzara",
+  "Sefer HaHinukh",
+  "Lishuatcha kiviti Hashem",
+  "Praying in any language"
+ ],
+ "questions": [
+  "What is the Torah requirement to pray according to the Rambam?",
+  "When does the Ramban require a person to pray mideoraita?",
+  "How did a rabbi fulfill the view of the Ramban in the middle of a conversation?",
+  "Can tefillah be recited in languages other than Hebrew?",
+  "How long does a tefillah need to be according to the class?"
+ ],
+ "quality": "good",
+ "terms": "pray person hashem day torah requirement hes required may ramban rambam tefillah youre difficulty doesnt explains feels felt praying should situation three times whenever words according advice anytime ask briskarav class concept connection conversation even exactly good guide however language learn least long major middle morning rabbi rabbis shachrit sometimes therefore used abdoh always amongst argues arvit asking banan based bayit ben betzara betzarah biblical brings brought bshemsh btsara business chayav children chiyuv comfortable coming commands connected crossroad deeper difference difficult discussing donated eliyahu every explanation fact feel finds finkas friend fulfilled give great guiding hachinuch hebrew himself hope hour israel kiviti learns life lives lookout mahloket meaning means measure menchaan mideoraita midirah minutes mishmat moments moshe mouth multiple must needs never notice obligation opinion opinions pain pained pasuk people please point put qul rabbinical reason refuah regards requirements requires responsibility rishonim rishuatecha salma salvation sarah save sefer sephir serve shaarimba shalom shirama shul simple sitting someone son sorry speaking strong studying talking tefilah tells theres theyre thinking todays total tremendous troubled turn tzara vivian wake welcome whatever whoever whos wonderful works worried year yearn yilin yotzeh zephid zuh",
+ "words": 790,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

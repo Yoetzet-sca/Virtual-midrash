@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:f0dff3b2-dc89-49ec-990d-d599e039f899",
+ "title": "Zevaḥim 84 - What Goes Up and Does Come Down",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Invalid Offerings Placed on the Mizbeach",
+   "about": "korbanot left overnight blood and meat"
+  },
+  {
+   "at": 120,
+   "title": "Rabbi Yehuda on Night Shehita and Spilled Blood",
+   "about": "shehita at night blood spilled on floor"
+  },
+  {
+   "at": 180,
+   "title": "Rabbi Shimon on Disqualification in the Sanctuary",
+   "about": "sanctuary area kodesh receiving offerings"
+  },
+  {
+   "at": 225,
+   "title": "Disqualifications Outside the Sanctuary",
+   "about": "bestiality idolatry baal mum and terefa"
+  },
+  {
+   "at": 403,
+   "title": "Live Animals on the Mizbeach",
+   "about": "live korban shehita on top of Mizbeach"
+  },
+  {
+   "at": 474,
+   "title": "Rabbi Yehuda's Derivation from the Verse",
+   "about": "three limiting words zot hi haola"
+  },
+  {
+   "at": 580,
+   "title": "Rabbi Shimon's Inclusion from Torat HaOla",
+   "about": "Torat HaOla inclusionary and limiting words"
+  },
+  {
+   "at": 883,
+   "title": "Rabbi Yehuda's Comparisons for Inclusions",
+   "about": "meat left overnight time of bamot and tameh"
+  },
+  {
+   "at": 1108,
+   "title": "Deriving Cases from Valid Offerings",
+   "about": "Torat HaOla comparisons to decide cases"
+  }
+ ],
+ "unsupported": [
+  "compared",
+  "using",
+  "torat"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains Masekhet Zebahim on whether invalid offerings placed on the altar stay there or come down. He details the views of Rabbi Yehuda and Rabbi Shimon regarding disqualifications that happen in the sanctuary compared to those that happen outside. He also analyzes how the Gemara derives these cases using words in the verses and comparisons to other offerings.",
+ "subjects": [
+  "Invalid offerings that stay on the Mizbeach bediavad",
+  "Disqualifications that happen in the sanctuary",
+  "Shehita performed at night",
+  "Blood spilled on the floor without a vessel",
+  "Rabbi Yehuda and Rabbi Shimon on Torat HaOla",
+  "Animals with a mum",
+  "Private altars during the time of Bamot",
+  "Offerings consumed outside the time or place"
+ ],
+ "questions": [
+  "When an invalid offering is put on the Mizbeach, does it stay there or come down?",
+  "What is the difference between Rabbi Yehuda and Rabbi Shimon regarding blood spilled without a vessel?",
+  "Why does Rabbi Shimon distinguish between invalidations that happen in the sanctuary and those that happen outside?",
+  "How does the Gemara derive which invalid items stay on the Mizbeach from the words in the verse?",
+  "How does Rabbi Yehuda use the time of Bamot to explain which offerings stay on the Mizbeach?"
+ ],
+ "quality": "good",
+ "terms": "invalid put blood leave outside thats animal rabbi bring mizbech sanctuary mizbeach even meat three day korban should torah word kasher cases courtyard shimon situation take tameh theyre time valid dont goes good include ola place sense since supposed zot acceptable disqualified first left list night overnight pasul pigul placed second shechita sprinkled taken used youre according already avad bad come pasuk sacrificial taola therefore totally went yehuda akiva back bamot became bediavad beudah bishimon cannot directly done floor following idolatry innards law learn limiting line make mum onto received red stays vessel vha although born decide definition derivation didnt eat elu exclude general happen included inclusionary items kodesh kohanim kohen lan lecha live means mind rebbe rule section temple theres top true use words agree agrees alive allowed area bakodesh becomes beginning behuda bestiality bhechshedo burn case category chathat clean comes communal criteria curtains dama different disagrees doesnt dofen dog else enough everybody exclusionary fine happened includes including inside instead intention involved item itself korbanot kosher learned learning leaves leniency lenient limit makes never number offering order part perfectly pesach pissulan price primary prohibited receive revi sanctity shalamim shalim shehaya shelo situations skin someone source specifically techila tehillah terefa umin witnesses worse worshipped worst yudah zonah abhuda abod accepts achaz adonai akiba alta altars amen animals another answer anytime aside ask baal baalem backyards balaila baruch bealem become bedam bedi beemurin behar belong betu biudah blemish boxes breeding brought burning burnt butcher buy cant caught cents certain cesarean check chuz comparisons concerning consume consumed correctly cut dam danin dava days define deputy derivations derive deriving disagree disqualification eaten edible either emudin etnan every example exchange excluded excludes extra farm father gemara gets give given giving ground group hanina haolin happens hare hayav hayoseh hekesh heres hoil hoilu holy however hudas ileyi inclusion injury intestines invalidated invalidation itll karet katub kelaim khus kilaim kol labodat learns lechatech leolam licha limbs limitation limitations lizmano long machmir made main makshir marbeani masechet meaning mechir mentioned midava mikdash minor mishka mishkan mistake mixed mosiyani mrasse mukseh mutrefa neabad nevertheless next nishhata nishpach north northern offered offerings oveya parallels particular parts payment people peoples perat pieces pigulo plowing portions poured premises private procedures processing question real reb reject remain sacrifice saying scenario seems set shanim sheet shelosha shilamim shiliba shim shimons shouldnt sick sin slaughtered slaughtering someones somewhat somewhere species spilled sprinkles state stay stone stoned talking tamodomar tanya taolah taref tarefa teaches tered though throw together tomorrow type tzad tzibur umchir umiat usual usually utin vamukseh vanilabad vanilba vchi veamen versus vetnan veutal vkelai vyoseh whatever whats whole without witness yachor yasa year yet",
+ "words": 3102,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

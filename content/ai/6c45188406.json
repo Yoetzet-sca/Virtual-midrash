@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "greatest-parasha-podcast:1d5c0418-b114-466b-ba34-a87c0e120bbe",
+ "title": "Hukat Balak: Rabbi Joey Soffer on Mei Meriva",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 99,
+   "title": "The Story of Mei Meriva and Miriam's Well",
+   "about": "Miriam's death, water stopping, and the complaints of the nation"
+  },
+  {
+   "at": 401,
+   "title": "Hitting the Rock Versus Speaking to It",
+   "about": "The commandment to take the staff and Rashi's commentary"
+  },
+  {
+   "at": 730,
+   "title": "Two Generations in the Desert",
+   "about": "Different needs of the new generation entering Eretz Yisrael"
+  },
+  {
+   "at": 1047,
+   "title": "Aharon's Staff and the Kal VaHomer",
+   "about": "Keli Yakar, Hizkuni, and the dried staff that blossomed"
+  },
+  {
+   "at": 1258,
+   "title": "Recognizing Miracles in Nature",
+   "about": "Seeing Hashem's hand and hidden miracles in life"
+  }
+ ],
+ "unsupported": [
+  "narrative",
+  "struck",
+  "instead",
+  "differed",
+  "parents",
+  "commentaries",
+  "significance",
+  "presence",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Soffer analyzes the narrative of Mei Meriva in Perashat Hukat and explores why Moshe Rabbenu struck the rock instead of speaking to it. He explains how the new generation in the desert differed from their parents who left Misrayim, examining commentaries from Rashi, the Ramban, and Hizkuni. Rabbi Soffer also discusses the significance of Aharon's staff and the lessons of recognizing Hashem's presence.",
+ "subjects": [
+  "Perashat Hukat",
+  "Mei Meriva",
+  "Merit of Miriam",
+  "Moshe Rabbenu and the rock",
+  "Staff of Aharon",
+  "Rashi on striking the rock",
+  "Ramban on Moshe's anger",
+  "Generations of the desert"
+ ],
+ "questions": [
+  "Why was Moshe Rabbenu punished so severely at Mei Meriva?",
+  "What role did Aharon's staff play at the rock?",
+  "How did the generation born in the desert differ from the generation of slaves?",
+  "According to Rashi, why did Moshe strike the rock after speaking to it?",
+  "How does the Ramban explain Moshe's reaction to Bnei Yisrael?"
+ ],
+ "quality": "good",
+ "terms": "rock moshe water stick hashem staff god bnai hes people generation take bring thats whats yisrael back dont time rabbeinu talk told last miracles need point away didnt israel look speak supposed years hit mitzrayim saying story theyre whole able pesukim spoke coming desert first life miriam parashat testing use alive doesnt give happened listen make rabbi rebellious tells test theres youre according bnei care come different great happen hits least left midiva miracle moshes part second seeing sin terevun thank wait work ago balak boom call came complaining course dried end enough eretz even ever fact fight fighting forth grew guys hamorim hashim himself itself land lesson matecha meh mentioned mephashim mif must nature needed notice parasha pasuk process saw started sudden taking tell telling therefore totally try twice understand verse waters week weeks weve aaron add adonai aharon almonds almost angry anymore apparently asher aspect beginning bet big blew born bringing brings brother bsukim called calls change chomer chukat classes complain complaints day dies edom equating every excited explanation famous fantastic figure find flock flowers getting giving gods goes good ground guess haam happens harsh hashems heres hitting idea inside kach kava kiddush living long looking masaw methodology mind minute minutes mistake moshin name nation never new nothing old passes person punishing put question quick ramban read reason recognize regular result rocks rod sadal school seems shemunah should showing sitting speech start starts step stuff sure takes talking thinking thought torah treatment tremendous trying wanted watching words year youll zikhut 7th accuses adjuma agree aharons alan alatzur aleph amban amins ancestors anger answer arad arbat argue ask asked asking asks attacking avor avu baal babies baeh balach bam barakai base bchorev beating beautiful became becomes beer begin beit best bigger bilam bishalach bishalak blesses bnot boit bshalach bullet bziknei calling carefully catching challenged chance changing check chizkun circle clothing clouds cohen collapses comes community complained complains concerned concludes connect conversation cool correct correctly couldnt cross curious curse cursing damen dayan deal deen deep define derive detached die difficult dispute distraught divun double dragged drain drinking elazar else emma encountered ends ereti eshah esk everywhere exactly expected explanations falling far fast fault finally follow following food force forefathers forwarded fought frantic front fruit fulfill full gadol game gather gathers gaza gets giddush gives greater greatest guiding half hamoos hand hanechoshet happening haron hayaor hear heart hema hidden high hikita hinini hirschul homer honor hukat ill imadi important impossible inanimate intended intent interesting interpretations isnt itcha iva ive joining jump kadesh kalba keep kept kids kin kliakar kodesh kodir kozbi kriyat lai lap lashon later leave leaving lebanon lefanecha lefnei lena les lifts lines list listened listens literally lived looks lucky luxury magifah maim main making malicious manner masam masau mateh mati matter mbarsin means medigar mediva medivah meimid melech memeriva mentality mentioning merit meriva message messengers met midbar midrash might milif million mineshkenazi mishka mishkan miss missed misunderstanding misunderstood mitzan moab moist moving nachash natural necessarily needs nehashem nehmeri nest nicely nobodys non nur october ome ones open opened opens opportunity otherwise otib overview para particular pass passed past pasuch pay penalized perfect perpetrators perspective pertinent phashem physical pick picks pickup pinchas place places plan plus podcast previous prior probably problem protection psukim pun punished punishment purify quote rabinu rashi reaction reading realize rebbe refuse refuses regression remember rene reproach rewind ridiculous riva river role rosh salaam sanctified sanctify sanctifying save saves sci section seen seer sel sends sense sephardi shabbat shalach shalom shem shibas shifting shimonah short shul sichon sil since single situations slaves slightly smacking sofer soldiers someone son soper speaking specifically spent spoken stabs stake stand starting steps sticks stop stopped stories successful suf sukkim summer synopsis tadashat taken talked talks task tenasun teor tested teva theyll theyve thinks though three threw times together total tough transfers trap traveling treat treating tries true tumat type umatenasun used vadecha valid vatzur vayom vhalachta vhikita vshata vyaaz vyatsumimenu waited waiting war wars wasnt welcome went whenever wish word worked worshipping wrong yav yitzhak yitziat yudgimot zikhud zilfer zimri מלפני",
+ "words": 4113,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:n54tayuri",
  "title": "Tefillah: Purifying the Person as Part of the Korban",
@@ -8,69 +8,52 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Tefillah and the Service in the Bet HaMikdash",
-   "about": "Tefillah, Bet HaMikdash, tahara, purity of service"
-  },
-  {
-   "at": 47,
-   "title": "Purity of Kohanim and the Menora",
-   "about": "Kohanim washing, Shlomo HaMelech purifying gold, sacred vessels"
-  },
-  {
-   "at": 94,
-   "title": "The Worshiper as a Vessel and Korban",
-   "about": "Keli sharet, person as part of the korban, obligation of prayer"
+   "title": "Purity of Vessels and Kohanim in the Mikdash",
+   "about": "Bet HaMikdash tahara, Kohanim as vessels, menorah of Shelomo HaMelech"
   },
   {
    "at": 140,
-   "title": "Rabbi Shimshon Pincus on Difficulty Focusing",
-   "about": "Rabbi Shimshon Pincus, drifting thoughts, purifying prayer versus self"
+   "title": "Rabbi Shimshon Pincus on Focus in Tefillah",
+   "about": "lack of concentration in prayer, person as part of the korban"
   },
   {
    "at": 239,
-   "title": "Disqualification in the Mikdash and in Prayer",
-   "about": "Kohen ba'al mum, tameh, animal offering, differences with tefillah"
+   "title": "Comparing the Invalid Kohen to Prayer",
+   "about": "kohen ba'al mum or tameh, halakhot of tefillah versus Bet HaMikdash"
   },
   {
-   "at": 287,
-   "title": "Double Effort: Purifying the Person and the Prayer",
-   "about": "Double hishtadlut, siata diShemaya, acceptance of tefillah, personal purity"
-  },
-  {
-   "at": 379,
-   "title": "Clean Hands on the Mountain of Hashem",
-   "about": "Ascending the mountain of Hashem, clean hands, tahara like a Kohen"
+   "at": 333,
+   "title": "Purifying Both the Prayer and the Person",
+   "about": "double hishtadlut, clean hands, achieving shlemut in tefillah"
   }
  ],
  "unsupported": [
-  "functions",
-  "element",
-  "dual",
-  "effort",
-  "oneself",
-  "achieve",
-  "worshiper",
-  "disqualification"
+  "often",
+  "struggle",
+  "concentration",
+  "idea",
+  "drawing",
+  "parallel"
  ],
  "claims": [
-  "Rabbi Mizrachi presents a teaching from Rabbi Shimshon Pincus comparing tefillah to the service in the Bet HaMikdash. (Rabbi Mizrachi is not mentioned in the transcript)"
+  "\"Rabbi Mizrachi discusses teachings from Rabbi Shimshon Pincus regarding why people often struggle to maintain concentration during prayer.\" (Rabbi Mizrachi is not mentioned in the transcript)"
  ],
- "summary": "Rabbi Mizrachi presents a teaching from Rabbi Shimshon Pincus comparing tefillah to the service in the Bet HaMikdash. The class discusses how the person praying functions as both a vessel and an element of the korban, requiring personal tahara. It also explores the dual effort needed to purify both oneself and one's thoughts to achieve accepted prayer and better focus.",
+ "summary": "Rabbi Mizrachi discusses teachings from Rabbi Shimshon Pincus regarding why people often struggle to maintain concentration during prayer. The class explores the idea that prayer requires not only purifying one's thoughts and words, but also purifying the person praying, drawing a parallel to a Kohen bringing a korban in the Bet HaMikdash.",
  "subjects": [
-  "Tefillah compared to the Bet HaMikdash",
   "Rabbi Shimshon Pincus",
-  "Tahara of Kohanim and sacred vessels",
-  "Shlomo HaMelech and the Menora",
-  "The worshiper as a keli sharet and korban",
-  "Focus and stray thoughts during prayer",
-  "Disqualification of a Kohen and korban",
-  "Double hishtadlut in prayer"
+  "Tefillah",
+  "Bet HaMikdash",
+  "Tahara",
+  "Kohanim",
+  "Korban",
+  "Menorah of Shelomo HaMelech",
+  "Kavana in prayer"
  ],
  "questions": [
-  "How does the service in the Bet HaMikdash relate to personal tefillah?",
-  "Why does Rabbi Shimshon Pincus explain that people struggle to focus during prayer?",
-  "In what sense is the person praying considered part of the korban?",
-  "What two areas of effort are required for tefillah to be accepted?"
+  "Why do people often find their minds wandering during tefillah?",
+  "How is the person praying compared to a Kohen bringing a korban?",
+  "What kind of purity is required to achieve complete acceptance in prayer?",
+  "How did Shelomo HaMelech emphasize tahara when constructing the menorah?"
  ],
  "quality": "poor",
  "terms": "person tefillah hashem beit hamikdash pray purity should prayer himself make part front itself menorah ourselves purify standing vessels focusing half kohanim kohen mentioned minds praying pure shem thats themselves thoughts time utmost working able animal besides bringing busy cant comes considered dash didnt different doesnt done dont emphasis find hands hes however important korban kurban laws mikdash mind mitzvah nothing pasu people pincus purified put rabbi reason service serving similar still strong tifila times whether whos words work accepted actual although answer area aside asking aspect avodah away baamum balmum bathroom beautiful beta betara better bodies brings bshlemut business cesar class clean come coming concept conversation course dagesh day depending difficult dip donated double drifting either else every fact feet finished focus fulfill furnace god goes gold good hamakdash hamelech hard hashems hatzlacha head help helps hishtadlut hit imagine integral invalid issues job keep kefulah kelesharet leratzon life lord lratzon lud made mark matter maya migwe missing morning mountain need nowhere number obligation onto order past pasuk pasuq perfect pincas places prayers preparation process proper purifies purifying racing reasons remember required sake saying secret services shalomo shape shimshon siata smells soiled speaking strict success supposed tahara tahor tahrad tameh tamer tefillot tephila thank therefore thousand tip top totally tremendous true turn twofold used vessel wash wasnt welcome weve whose wonderful yanim yourself zohar",

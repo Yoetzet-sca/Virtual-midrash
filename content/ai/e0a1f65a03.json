@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:6Lqw3fqJmrPDLWZkEHtEof",
+ "title": "Rabbi Ike Hanon – Lehem Oni: Adding or Subtracting? | Passover",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rashi and Rambam on the number of matzot",
+   "about": "lehem oni, lehem mishneh, broken matzah"
+  },
+  {
+   "at": 95,
+   "title": "Whether Lehem Oni means to add or take away",
+   "about": "Rashi, Rambam, Rif, two and a half matzot"
+  },
+  {
+   "at": 283,
+   "title": "Breaking the matzah before Maggid",
+   "about": "speaking the Haggadah, berakhah on broken bread"
+  },
+  {
+   "at": 381,
+   "title": "Reasons for three matzot at the Seder",
+   "about": "Sara Imenu, three se'im of flour, korban toda"
+  }
+ ],
+ "unsupported": [
+  "interprets",
+  "relation",
+  "shares",
+  "sara",
+  "toda"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon explains the machloket between Rashi and the Rambam regarding whether we use two or three matzot at the Seder on Pesah. He discusses how each opinion interprets the words Lehem Oni in relation to lehem mishneh and why the matzah is broken before Maggid. He also shares explanations for using three matzot, connecting them to Sara Imenu and the korban toda.",
+ "subjects": [
+  "Lehem Oni",
+  "Machloket between Rashi and the Rambam",
+  "Number of matzot at the Seder",
+  "Lehem mishneh on Yom Tov",
+  "Rav Papa on broken matzah",
+  "Breaking the matzah before Maggid",
+  "Three se'im of flour baked by Sara Imenu",
+  "Korban toda and three types of matzot"
+ ],
+ "questions": [
+  "Why do Rashi and the Rambam have a machloket over having two or three matzot at the Seder?",
+  "How does the phrase Lehem Oni relate to the number of matzot on Pesah?",
+  "Why is the matzah broken before Maggid rather than right before the berakhah?",
+  "What reasons are given for having three matzot at the Seder table?"
+ ],
+ "quality": "good",
+ "terms": "broken three matzah need thats whole matzot lechem break make rashi poor rambam youre half based loaves oni take bread last person according answer hold mans seder supposed theres week always beracha berachah bring dont read saying seim adah angels another ask away baked came every flour gmanah hamotzi korban machloket making opinion pesach put question standard types usually word yishneh add amen beautiful bothered captivity chachamim comes coming corban corresponding different eats egypt ending everybody exception explanation fact good haggadah hashem hes less magid matzoa means mentioned minhag morning night others papa rashid rav reasons regular shabbat soft speak tell theyll theyre thought time tov try understand understanding whats yitzhak yom achilah addition additional addressed adizal agrees ala already ambaam anbam ani answers anytime anyway arrive avinov bed behind berachav better birakhah birth blachav born bottom breaks bringing brings broke chila circumstances close commentaries connecting connection cons considered correspond corresponds dashi dashii day dief differently discusses doesnt dombam drop eat end enough erd explained explanations famous first flower fold following found four free freeing gemara gemarasas give given gives gmarah guests hamanhig hamotis hard hed hey hole holiday home imenu informed interesting jewish khmara kid knows kohen korbanot korvan lech lechemoni lechim left lehemoni letting levi loaf logic machlokah magids makes man masod matah matzahot matzotah meal measurement men menhag menuh metzah middle mishneh mitzvahs motzi motzih name needing net note number ones opportunity ordinarily parasha pasukah phenomenal piece pieces poorer posseh proofs proper pros reason reciting released requirement rif roll root ruch sarah sarai saturday saw seems separate shidaga shilemoth shiragah shivat should shuhana sifat since sounds still summary swallow swallowing thank thanksgiving toada todah tohala topic torah total understands understood uses using visit wonder wondered words works yachad yamim year yeshivot yishne yisrael",
+ "words": 1664,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

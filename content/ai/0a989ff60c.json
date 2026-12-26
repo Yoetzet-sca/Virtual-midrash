@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "sp:345lIzHPQe7XFDNLwIHFtF",
+ "title": "Rabbi Ike Hanon – Pesahim 113a | Weekday Gemara",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Advice to Rav Aseh",
+   "about": "horses, dogs, alarms, doctors, marriage"
+  },
+  {
+   "at": 173,
+   "title": "Advice to Rav Kahana",
+   "about": "nevela, work, travel, carrying food"
+  },
+  {
+   "at": 319,
+   "title": "Advice to Hiyya",
+   "about": "medicine, jumping a ditch, pulling teeth"
+  },
+  {
+   "at": 416,
+   "title": "Three Not to Provoke",
+   "about": "gentile child, baby snake, young student"
+  },
+  {
+   "at": 514,
+   "title": "Advice to Aibu on Business",
+   "about": "selling goods, wine spoiling, taking payment first"
+  },
+  {
+   "at": 707,
+   "title": "Brewing Dates into Beer",
+   "about": "dates, beer production, measurements"
+  }
+ ],
+ "unsupported": [
+  "shared",
+  "household",
+  "warnings",
+  "dangerous",
+  "cities",
+  "business",
+  "instructions",
+  "merchandise",
+  "quickly",
+  "collecting",
+  "payment",
+  "items"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hanon discusses teachings from Pesahim 113a, focusing on practical advice Rav shared with Rav Aseh, Rav Kahana, and his household. The class examines warnings about dangerous animals, cities where dogs do not bark, and never breaking promises. Rabbi Hanon also explains business instructions from Rav to Aibu, including selling merchandise quickly and collecting payment before handing over items.",
+ "subjects": [
+  "Pesahim 113a",
+  "Rav Aseh",
+  "Rav Kahana",
+  "Skinning a nevela in public",
+  "Traveling with food",
+  "Advice to Hiyya",
+  "Three things not to provoke",
+  "Advice to Aibu on selling merchandise",
+  "Selling wine quickly",
+  "Date beer and brewing dates"
+ ],
+ "questions": [
+  "Why does the Gemara say one should avoid living in a city where horses do not neigh or dogs do not bark?",
+  "What advice does Rav offer Rav Kahana about accepting paying work, even skinning a carcass in public?",
+  "Why does the Gemara warn against provoking a gentile child, a baby snake, or a young student?",
+  "What rules does Rav share with Aibu regarding selling goods like wine and collecting payment?"
+ ],
+ "quality": "good",
+ "terms": "dont thats hes rav advice city take kahana meaning saying theres food might even make job read sell snake tooth amar animal another better carcass didnt first giving harsh incite kids live medicine open pull rabbis sure three time try whats wine work advices always away bad beer beneath big day dead end gets give horses keep kill kod kohen never people rabbi roof second teach thank theyre trip turn whatever women young youre against aseh back bag behind bmata break bunch buy certain chacham cheap comes dates demons different ditch doctor dogs drink ears famous far farmer gave gentile good ground guy head healthy hold honor horse hundred ill income interesting intruder inventory jobs jump kav line local market marry money neigh nobody nowadays number pesach pick pig products pumpkins put regret short sometimes son still taking talking test third travel used wallet word yet youll abbanan ago aibu alarm alarms already amarava amass amen antibiotics atah atlatasea authority available baby bark barks became becomes bezuza bigger bishukah blitz body bother breaks breh brew brewery brushing busy buying calls cant charge chayab child chiyah class clean clothes cold come conserve conspire conspiring continue continues corners cost danny date definitely dentist depends dirt disgusting distracted doctors doesnt dog dur earn eating emperor enough errors escape every except experience explains explanation feel feet finished floor follow following forbid gallons garment general gimal gives gmarach god goi goy guys habit hand happens hashbam hell herder high hmm home hurt important infected infection interpret israel itll ive kareh kid kingship knows kof last late learning leave leaybu lehe lesson lived lost low main makahanaana making married mea measurement merit mess metaphor midrash minutes mouthwash name needs nevela next nigara ones opposed others pages painful pay paying pays permit person piece place potential price process promise provoke public pulling realistic reason relates relating respect retail rome round rulership run salaf salvage sama sand school sees shiloshah should siah sick sign similar simple sir six skin soda sold somehow somewhere soon sounds spoil stay store storeroom story stranded strides student talmud tamim tanur teaching technically technologies teeth telling teshavar though till topic torah touch tradition traveling treat tremendous tried understanding unemployed unlike value venom vila vinegar vision vla wait waiting wanted wears weather went wholesale wide wife woman words working works worth yod zavin zeminach zoos",
+ "words": 1850,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
