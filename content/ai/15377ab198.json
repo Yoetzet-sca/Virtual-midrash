@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2271771827",
+ "title": "Women's Obligation in Reading the Megilah (1)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Women's Obligation in Megilah",
+   "about": "Mishna in Megillah, Arachin 3a, and Rabbi Yehoshua ben Levi's principle"
+  },
+  {
+   "at": 117,
+   "title": "Understanding Af Hen Hayu Be'oto Hanes",
+   "about": "Rashi and Rashbam versus Tosfot on the women's role in the miracle and persecution"
+  },
+  {
+   "at": 250,
+   "title": "Reading Megilah for Men: Rashi, Bahag, and Rosh",
+   "about": "Debate over whether a woman can fulfill a man's obligation; keri'ah versus shemi'ah"
+  },
+  {
+   "at": 466,
+   "title": "The Halakha in Shulhan Arukh and Rama",
+   "about": "Stam and yesh omrim in Shulhan Arukh 689, Rama's ruling on the berakha"
+  },
+  {
+   "at": 658,
+   "title": "Hakham Ovadia Yosef on Pressing Situations",
+   "about": "Hazon Ovadia, Sephardic practice, and reading Megilah bishe'at hadehak"
+  }
+ ],
+ "unsupported": [
+  "talmudic",
+  "establishing",
+  "hanes",
+  "differing",
+  "concept",
+  "offered",
+  "consists",
+  "traces",
+  "behalf"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the Talmudic sources establishing women's obligation in reading the Megilah, focusing on the principle of af hen hayu be'oto hanes. He explores the differing explanations of this concept offered by Rashi, Rashbam, and Tosfot, and addresses whether the obligation consists of reading or hearing. Finally, he traces the discussion through the Rishonim, the Shulhan Arukh, and Hakham Ovadia Yosef regarding whether a woman may read the Megilah on behalf of a man.",
+ "subjects": [
+  "Masekhet Megillah 19b",
+  "Masekhet Arachin 3a",
+  "Af hen hayu be'oto hanes",
+  "Rabbi Yehoshua ben Levi",
+  "Rashi and Rashbam on miracles",
+  "Tosfot on the gezeira",
+  "Bahag (Halakhot Gedolot)",
+  "Rosh on shemi'ah versus keri'ah",
+  "Shulhan Arukh Siman 689",
+  "Hakham Ovadia Yosef on Megilah reading"
+ ],
+ "questions": [
+  "Why are women obligated in reading the Megilah despite it being a positive time-bound misva?",
+  "How do Rashi and Tosfot differ in understanding the phrase af hen hayu be'oto hanes?",
+  "Can a woman read the Megilah to fulfill the obligation of a man according to the Rishonim?",
+  "How does the Shulhan Arukh structure the halakha regarding women reading Megilah for men?",
+  "What does Hakham Ovadia Yosef rule regarding hearing Megilah from a woman in a pressing situation?"
+ ],
+ "quality": "good",
+ "terms": "women megillah read obligated men man aruch woman even miracle mishnah part statement reading thats tosfot words writes bahag fulfill shohan ben conversation mitzvah others rabbi regards should shulchan speaking time approach cant explicit generally hear kosher levi matter migilah mitzvot rashi reader simple situation aleph explicitly first mikra page saif seems since theyre though whos although approaches brought clear comes explains far gemara hakol halacha halakha hayu heard hearing include integral joshua means period permitted persecution person pesach position question role tell tosevta yoshua anashim androginos answer arachin assume back baruch beginning black book bootohanes briefly certainly continues course danger different discuss dispute doesnt dont elsewhere everyone exempt explaining fact following forth fundamentally gimal hamegillah hanukkah hen hes ideally instead known male masechet maseich maseichet megila nashim needs obligation opinion pesachim played point positive rashbam referring rosh samech seem shouldnt sounds summarize tells theres ukh unfortunately vadya white yosef zayin 9th ability accepted addition additionally adonai afhen afiotet afyoteta ago alternatively amen amongst amrim androgynous anonymous arbaa arguments ashkenazim aside attempting attribute author authority baal bahad bar batbeda beet beraitot berakhah besafik breakfast broad broaden bshaat caused century certain chacham chutz circumstance circumstances cite class clearly context converts couldnt cups dachak daf dafdalet dafyoteet daph dedicated define defines defining denotes details didnt differently difficult difficulties difficulty done earlier easy educate egypt either end entirely ester esther everyones except excluded excuse explanation extension extent eyes famous female forefathers foremost found four fulfilled fulfilling gedolot gemaras gemarat general geonim gezira goes good group hadin hagahot hakadosh halachot harkens haruch hayubot hazon herself horizons however idea ikar important inan included inclusive initial insinuated isha karashi kesherim kiriat kiriyah kishirin kol koreh kosot krotet ksherin laid later lay leatoyer leel left leolam level levis likroata lishmoa lists lkach mahlok mahloket main maintaining make masech maseche masechit massechet massechit megilaan megiland meikar mentioned merit midrashim migillah mimenu minan miracles miriam mishraan mixture modet morning mornings mosiotet mpurim mudbet muram named namely need neither nerot never night niraali nothing nun obscuring obvious omrim ones open organs outlining people per perhaps permit perspectives petet poshki poskim possible prayer preceded precipitated prefer presents pressing principles probably prompts protagonist publicize questions quote rabbinically rama ramifications reads reasoning record redeemed references refers result righteous rishonim sake sara second sense separately set several shabbat shachan shah sheaf shes shimiah shimiata shomeam shomrim simandalit simplest simply somewhat sorts sound speak spell starts stating status story structuring suggest suggests svaradim table tafresh taim take tester thankful thought times today tohanes tragic translated ultimately understand vantage veamen vital vyeh vyesh wants weigh whats whether whoever wide wine word wording worship yasaach year years yehudit yeshu yourself ziman",
+ "words": 1976,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
