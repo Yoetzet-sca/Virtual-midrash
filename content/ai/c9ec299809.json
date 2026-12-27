@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2277936608",
+ "title": "Accompanying the Deceased After the Funeral",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Obligation of Accompanying the Deceased",
+   "about": "Funeral home confusion, Gemara Berachot, Mishle, lo'eg larash"
+  },
+  {
+   "at": 66,
+   "title": "Rav Hamnuna in Darumta and the Threat of Nidui",
+   "about": "Masekhet Moed Katan, Rav Hamnuna, haburot caring for the dead"
+  },
+  {
+   "at": 188,
+   "title": "Lessons of Mortality from Sefer Kohelet",
+   "about": "Rabbi Meir, Kohelet, Rashi and Ritva on eulogizing and burial"
+  },
+  {
+   "at": 334,
+   "title": "Halakhic Ruling in Shulhan Arukh and the Four Amot",
+   "about": "Shulhan Arukh, Rabbenu Yona, Rosh, minimum four amot"
+  },
+  {
+   "at": 494,
+   "title": "Watching Until Out of Sight: Leket Yosher and Hizkuni",
+   "about": "Leket Yosher, Hizkuni on Egla Arufa in Parashat Shofetim"
+  },
+  {
+   "at": 597,
+   "title": "Hakham Ovadia Yosef on Accompanying from a Vehicle",
+   "about": "Hazon Ovadia, exiting car, standing on bus, summary of practice"
+  }
+ ],
+ "unsupported": [
+  "obligation",
+  "service",
+  "talmudic",
+  "halakhic",
+  "rulings",
+  "concerning",
+  "severity",
+  "rather",
+  "immediately",
+  "requirements",
+  "distance",
+  "stepping",
+  "lessons",
+  "mortality",
+  "ruling",
+  "vehicle"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the obligation of levayat hamet, accompanying the deceased after a funeral service. He examines Talmudic sources and halakhic rulings concerning the severity of showing respect to the deceased rather than leaving immediately. The class details practical requirements, including walking the minimum distance of four amot, watching until the casket is out of sight, and rulings by Hakham Ovadia Yosef on stepping out of a car or standing.",
+ "subjects": [
+  "Levayat Hamet",
+  "Kavod Hamet",
+  "Masekhet Berachot",
+  "Masekhet Moed Katan",
+  "Shulhan Arukh",
+  "Hakham Ovadia Yosef",
+  "Leket Yosher",
+  "Hizkuni on Parashat Shofetim",
+  "Minimum distance of four amot"
+ ],
+ "questions": [
+  "What does Jewish law require someone to do outside the funeral home when the casket is brought out?",
+  "What is the minimum distance one must walk to accompany the deceased?",
+  "Why does the Gemara view failing to accompany a deceased person so severely?",
+  "Should a person watch the vehicle carry the casket away until it is out of sight?",
+  "What did Hakham Ovadia Yosef rule regarding someone in a car or bus when a funeral procession passes?"
+ ],
+ "quality": "good",
+ "terms": "deceased should people gemara individual youre feet person six theyre honor place writes amot certain death turn accompany car casket four hamet words appropriate around berachot cant doesnt even family least make pasuk responsibility rishonim still theres according afterwards better funeral hes ideally inspiration leket living rav realize terms together understand walk walking wont yosef accompanying activities amar aruch away bare burial city crying cursing day difficult dignity dont engaged excommunicated excommunication following goes hamnuna heart himself hizkuni important kavod known levayat met necessity need others outside page part quoting saying sees sight situation stand statement torah vadya able aleph although block bury carried carry cheref clear come commentators conclusion designated destitute didnt different earlier encouragement end eulogized fact first foremost forever gives god good group halacha halakha home house inspired instead interestingly introspection involved ive kol lastly liable life likewise live longer maseich matters medieval meir members mentioned mentions moed moment moments mourning name necessary needs new niftar nonetheless observed occasion osehu point quote rabbi regular resh result sefer shin shulchan significant someone sometimes sorts source speak speaking standing stop strong take tells tend themselves theyll though told upon watch whos work yosher youll 16th 67th accorded admits ahead alive along always amit amud antaf appreciate arba arufah aside assumption avelut avideta bar baruch basing began ben benidui body book breakfast brief bring buried bus business capable care careful carrying cause century ceremony chacham chatting chava chaza chet cites class close comes community conclude confusion daf dafiot darumta davkav deal dedicate dedicated deep denying deshachda direction discussion dispute doth effort eglah elders elses elsewhere emotional engage engagement eulogies eulogize eulogy ever every everyone everyones excuse exerting explains eyes far feel feeling forced found fulfill fulfilled future gemaram generally gets gimal gimau give groups habura hacham hagim hahamvad haitene hakadosh halachically hamit hamnunah hamudvet hanach haredim haroe hayab hayar hazon hear heard hesped heti hilchot hint hinted honored honoring horse hugging ideal idly ill inche indefinite initial interpreted iqla isnt itll jersey joseph kaavde katan katana kiddushin kissing kohelet lamit larash late later learn leave ledarumta lehu libo lighter lightly literally livayat livoi loig long loving makes making mala masech maseche masechet massechet masseich matter melavehu member memory might milavei milavet min minhag minimum mishle mishum mocks morning mornings moved moving nachmani niduyu noticed oftentimes omer opposed overdo owed paid pameth paragraph parashat park parts partying passed passing past pause perhaps permitted personalities persons perspective pick poor posgim poskrim possible practice principle proper qualitatively quotes rabbeinu rabbis rachel raise ramban rash rashi reason records rejoicing remez respect respects response responsible riding rightfully ritva rosh saif samech saw scary scorning scorns secondly seder seems segment serious severe shama shehebar shipura shofetim shohan short show showed side siman since slow sobbing soul sound sourcing statements story street strongest stuck support talked tanya technically tendency tet text thats thinking threat threaten three treating true trumpet tzadik ulafachot unless veeno violate violation vision visited voice wailing wait walked wants warning ways whered wise word working write yehuda yilavinu yod yodhet yonah yoshe yourself youve zayin",
+ "words": 2217,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

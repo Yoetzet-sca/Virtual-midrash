@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:60b56b74-c3f4-4138-820d-14b4359bf470",
+ "title": "Zevaḥim 33 - Can't Change the Temple Architecture",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Partial Entry and Semikha for Offerings",
+   "about": "Ula, Resh Lakish, partial entry, semikha and shehita"
+  },
+  {
+   "at": 120,
+   "title": "The Mesora at Sha'ar Nikanor",
+   "about": "mesora, Ezrat Nashim, Sha'ar Nikanor, north of the Mizbeah"
+  },
+  {
+   "at": 359,
+   "title": "Rav Yosef and King David's Pattern",
+   "about": "Rav Yosef, pishpash, King David, Bet HaMikdash"
+  },
+  {
+   "at": 562,
+   "title": "Semikha on an Asham Mesora",
+   "about": "weight on animal, Rav Adda bar Mattana, deoraita and derabbanan"
+  },
+  {
+   "at": 927,
+   "title": "Malkut and Karet for Courtyard Entry",
+   "about": "Ravina, Resh Lakish, malkut, karet, korban Pesah"
+  },
+  {
+   "at": 1047,
+   "title": "Touching Sacrificial Food While Tameh",
+   "about": "Rabin, touching kodesh, woman after childbirth, warning for eating"
+  }
+ ],
+ "unsupported": [
+  "counts",
+  "receives"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines whether sticking a hand into the Bet HaMikdash courtyard counts as a full entry. He explores why a mesora performs semikha at Sha'ar Nikanor and why a new doorway cannot be added to the Bet HaMikdash. The discussion also addresses whether a person who is tameh receives malkut for touching or eating sacrificial food.",
+ "subjects": [
+  "Partial entry into the Bet HaMikdash courtyard",
+  "Semikha and shehita in the same place",
+  "Korbanot of a mesora at Sha'ar Nikanor",
+  "King David and the design of the Bet HaMikdash",
+  "Leaning full weight during semikha",
+  "Asham of a mesora deoraita or derabbanan",
+  "Touching sacrificial food while tameh",
+  "Warning against eating sacrificial food while tameh"
+ ],
+ "questions": [
+  "Is sticking a hand into the courtyard considered the same as entering completely?",
+  "How does a mesora perform semikha without entering the courtyard?",
+  "Why was it forbidden to add a new door to the Bet HaMikdash?",
+  "Does a tameh person receive malkut for touching sacrificial food?"
+ ],
+ "quality": "good",
+ "terms": "thats semicha shechita place someone tameh courtyard karet therefore korban putting mesorah done hands mikdash put animal answer area eating kodesh malkut pasuk ula warning body hes simicha deoraita even food hand law mizbeach part pesach theres touching cannot learn north permitted problem prohibition rav sacrificial temple whos back baraita bring cant come different dont gets hasham hashem means proof since talking word case door full korbanot mesora nashim regarding saw semichat touch use weight allowed amar another assume blood braita bringing enter entering entry far fine head however immediately level meaning must outside partial rather tahor thumb yosef adah already around asham author bet day doesnt enough entire entrance erev except ezrat fact gate hamikdash hashish heres included itself lav make mesodah misorah mount name need northern number opinion order puts rabbi reason resh rosh semichah shaar slaughtered small tahod though torah touches upon uses west woman youre anash anyone anyway apply away barmatanah becomes beginning birth btorin chatat chathat comes continuation daita deoraitah didnt doorway easily eat eighth everybody exception ezat find gave give good halacha hashamot impure include includes indeed inside lashes liable masechet misora next nikanor offerings opening overridden override owner paraitah person pesukim picture possible punishment purpose question ravina reach reference reshrakish rest revi samicha section shekita should somewhere source spot statement step stick still take teruma tosefta totally true tumato vetechev vizhir vsachat vsamach wasnt whoever whole yesterday yisrael yochanan yom 8th abhu according add afkan afraid agree agrees almost although amad amid amisora animals anywhere architecture asha ashakish ashrakish ask associate association assumes assuming assumptions atiyah avada azara azhara backs balmatana banan bar bardelah based basic become betta big bipsiah bshar byoh came challenge challenged change chayav cite clarify coming comparing completely concern conclusion connected connection convenient course dabbed daf david deal deserve disagree disease dodaita ear ela else elsewhere end entranceway esorah exact explanation extra feel foods gemara generally gezer gezera gimel gives gizir goes hanan hanodem happens harab hashava hell hoshea impossible impurity including inner interprets involve ipuch isnt israel issue itmar kanod kash keshe king kodashim kodeshim kotche lachish lakish lakisha lamed last laws lean learns leochel life linyan live long loophole loose lord lower machlokit made making maladan marat matanah meant mibiat middorah midit might mikveh mishnah mistake move namemashkachat necessary needs negayim negia never new nicanor note obligation obviously ochel offer oil onesh opinions opposite oraita overridable overriding parallel pattern perform pesuk pishpash places placing possibility press previous prohibited proves provision pure quoting rabbanan rabbis ravine rayta recently regard rely responds return revealed rishakish sadaat sanctity sarat seem sees semichas separate shaanik shaanikanor shakish shall sharni shavah shechetah shechitah show shows side simpler simply sin sinned sometimes specific sprinkle sprinkled stand standing stands started state steps sticks stuff sufficient support switch taaseh takes taking talo tanah taneh tarev tavo tavul teach telling tevul text theoray theyre thought tibay tiga toe top trying tumata understanding usually various vela version viya vtmein wait ways went whatever wider william wise women wonder wondered words works worried writing wrong yosefs youd zat zevachim",
+ "words": 3543,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
