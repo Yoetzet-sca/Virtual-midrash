@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2274542669",
+ "title": "Tessaveh: Being a Messenger for Others",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hazan Meyer Levy and the Purpose of a Hazan",
+   "about": "Hazan Meyer Levy, Shaliyah Sibur, congregation messenger"
+  },
+  {
+   "at": 53,
+   "title": "The Kohen Gadol and the Hoshin",
+   "about": "Kohen Gadol, majestic clothing, Hoshin breastplate, names of B'nai Yisrael"
+  },
+  {
+   "at": 165,
+   "title": "Megillat Ester and Ahashverosh",
+   "about": "Shushan, Ahashverosh, Vashti, displaying personal honor and glory"
+  },
+  {
+   "at": 275,
+   "title": "Lists of Names in Shushan vs. Esther and God",
+   "about": "Ministers' names, Bigtan and Teresh, Esther, presence of HaKadosh Baruch Hu"
+  },
+  {
+   "at": 375,
+   "title": "Masekhet Megillah and True Service",
+   "about": "Masekhet Megillah daf zayin, Baruch Mordechai, Arur Haman, serving others"
+  }
+ ],
+ "unsupported": [
+  "lists",
+  "service"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses what it means to be an authentic Hazan and a Shaliyah Sibur, looking at the Kohen Gadol who carried the names of B'nai Yisrael on the Hoshin. He contrasts this focus on others with the kingdom of Ahashverosh in Megillat Ester, where people showed off their own glory and personal names. He also explains a teaching from Masekhet Megillah about Purim and the mission of using God-given capabilities to serve the congregation.",
+ "subjects": [
+  "Hazan Meyer Levy",
+  "Role of a Shaliyah Sibur",
+  "Kohen Gadol and the Hoshin",
+  "Names of B'nai Yisrael on the breastplate",
+  "Perashat Tessave",
+  "Ahashverosh and Vashti",
+  "Excessive mention of names in Megillat Ester",
+  "Esther and Mordekhai",
+  "Masekhet Megillah daf zayin"
+ ],
+ "questions": [
+  "What is the true mission and purpose of a Hazan as a Shaliyah Sibur?",
+  "Why did the Kohen Gadol carry the names of B'nai Yisrael on the Hoshin?",
+  "How does the kingdom of Shushan in Megillat Ester contrast with the lesson of the Kohen Gadol?",
+  "Why does Megillat Ester record so many names of ministers and officers?",
+  "What lesson does Masekhet Megillah teach regarding Mordekhai and Haman on Purim?"
+ ],
+ "quality": "good",
+ "terms": "names people name kohen esther others sibur gadol good lesson look megillat shaliyah hazan hoshin mordechai baruch description everyone haman mentioned nothing parashat purpose rather show tells yourself ahashverosh anyone build course ester even heart honor inspired job megilat messenger shushan story tetzaveh theyre vashti always arur become believe blessed bnai carry contrast cursed dester fact focus gadols glory god hashverosh himself insignificant later learn levy looking means megilatis message meyer ministers mission objective person purim read sent seven teaches times today torah voice wanted words world yisrael abused against agent aharon alav another appropriate aside authentic avakta avinu away badge barely becharkas bechtava best bigtan breakfast breastplate bring bringing bzeta came capabilities capable carrying center chachamim characters chazans chest class clear clothing coin come congregation connected connection consults contrasted conversation cords counter court davzayin days dazzled dedicated deeds define defined demands describes describing dessert didnt difference discerning display displaying drink driven drunk either else epitomizing essence every excessive existed extent facts family fathers fetch find focal focused focusing forth gain garb gaz gemara given gloss goes goodness great greatness grow guess hakadosh happiness harbona hashalom hatach hearts hegai household important inspire intoxicated ironic karshena kavod king kingdom known left legacy leharot levity line listen live living long looked lost main majestic man mar marks masechet matatashish megillah mehuman melodies memuchan mention mentioning meres mind minds morning mornings natured obsessed often overused paradigmatic parties passing pathway peoples plot point preached presence presents proclaiming prompts rabbis realizing reason recognize refracted relevance relevant replete representing rises role royal save sena serve shaash shaliach shamaim sheba shes showing side since single sons sought speak speaks standing state stature stones stood strange summons supposed supreme taking tarad taught teach tell ten teresh thats themselves thinking though thought thoughts time told true truly truth turns uncertain understand understanding understands understood unless unnecessary unwritten victorious vocal watch wealth wear whereas whether whos whose wife willed women wore yet zeta",
+ "words": 1220,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

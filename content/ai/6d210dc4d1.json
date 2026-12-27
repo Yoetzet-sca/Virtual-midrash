@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:81fec73d-581a-4f15-baba-a4510bb55096",
+ "title": "Zevaḥim 8 - Types of Sin Offerings",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Improper Intention in a Korban Chatat",
+   "about": "shinui shem shinui baalim four avodot"
+  },
+  {
+   "at": 279,
+   "title": "The Chatat of a Nazir",
+   "about": "derivation chatato Rav Huna Ravina"
+  },
+  {
+   "at": 628,
+   "title": "Attempting Derivations from Mesora",
+   "about": "chatat mesora chatat heleb differences"
+  },
+  {
+   "at": 973,
+   "title": "Deriving the Law from Shelamim",
+   "about": "zot hatorah meakev avodah zarah oleh veyored"
+  },
+  {
+   "at": 1213,
+   "title": "Korban Pesach Slaughtered During the Year",
+   "about": "slaughtering Pesach off season turning into shelamim"
+  },
+  {
+   "at": 1455,
+   "title": "Analyzing the Extra Word in the Verse",
+   "about": "extra word lezevach general and detail"
+  }
+ ],
+ "unsupported": [
+  "connects",
+  "attempting",
+  "verse"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the derivations regarding intent for a korban chatat, focusing on shinui shem and shinui baalim during the four avodot. He explores how the Gemara connects different types of sin offerings, including chatat heleb, nazir, mesora, and avodah zarah. He also analyzes an unoffered Korban Pesach slaughtered during the rest of the year.",
+ "subjects": [
+  "Korban chatat",
+  "Shinui shem and shinui baalim",
+  "The four avodot",
+  "Chatat heleb",
+  "Chatat of a nazir",
+  "Chatat of a mesora",
+  "Korban Oleh Veyored",
+  "Sin offering for avodah zarah",
+  "Korban Pesach during the rest of the year",
+  "Parashat Pinhas"
+ ],
+ "questions": [
+  "From which verses do we learn that a korban chatat requires proper intention for the sacrifice and the owner?",
+  "Why can one not derive the laws of a standard chatat heleb directly from a nazir or a mesora?",
+  "How does a sacrificial animal designated for Korban Pesach function if slaughtered during the rest of the year?",
+  "What happens if a leftover Korban Pesach is slaughtered under the name of an olah or another sacrifice?"
+ ],
+ "quality": "good",
+ "terms": "korban learn chatat mind pesach shalamim thats kosher mitzvah nazir chathat regarding different fulfill word even extra hatat lshem dont bring brings didnt else hashem pasuk law type avodot baalim good learned ola shelamim types cannot doesnt kodesh lezebach olato regular shinoi therefore zevach brought cant kohen lishmo offer rav someone sprinkling use 14th animal another blood first karet means mesorah next offering offerings owner question sake shinui source still teach chaleb chatato fact far generalization intention kalal kolban olat purpose sacrifice should since stringent totally wrong altogether amar answer ask back day detail disqualified korbanot long meakev meal nisan shechita slaughter son together uprat apply asham avodah bealim bshinoi designated done either hes match mesora methodology min minchato offered olah olev pasul pesukim shalim sheep shelo shem take theres three time whats year yored asa bringing chatam classic come comes conclusion derivation derive earlier formula four gemara holacha include kabbalah later laws lechatat month nisko obligation person purified ravina referring rest sacrifices shlamim special talking teaches theyre unfit vav vniskehem whatever write yet yoshua youre zebach alhamitahe already ashkechan assume atone atonement avav basic become bird birds case cases challenge change chatats chedev chelab chelib context continue couldnt ela emma equivalent example general happens harpekod hason huna includes interpret ishmael itself kasher kelal kera klal kol koran left libations make meaning midiach mincha mishnah misora night nothing number ones order others otherwise owners part phrase poor rabbi rather read reading receiving refer rich rule saying school sham shilamim shinuri similar sin sins standard step torah true uklal undo wait whole without wouldnt yaakov youd zara zidikah שלamim 10th 15th able abu according acharin actual add adonai afilu ala alright amarav ambiguous amen animals anybody anyway applies arina around asht asiyot asking asks atchame automatically ava avina avinas azara bakkelal balaila balim bamin baruch batra bech becomes bedz beforehand beheh behu best bisharimot bitusif bizmano bloods board build call called care catch category certain characteristic chathats chayav cheap chedem chedep chele cheleb command common compare comparing conclude conjunction consecration contexts correct dabar darash deal dechtib decide decided defined dekhti dekhtiba depending difference dikhtib dishmuel disqualifies disqualify distinction donate drawing eating eats elama elameata element enough equal essential established exactly fall false festival final fine fit found friend gamra gamri generalize getting goat guy hadar haeleb harina hasham hashtag hatayim hatharat hey hilkach himself hold however huonabe idea ill included income indeed intend introduces join kamah kapoladapim keep kelala kilal klalim koban kolbanot korbano korbanots korman kuvan laadamei laalichtob lakeb leakev lechol leftover leheveh lekelala lemachar lenient leolam less level levels lezevach liable libation limitation lots mahasad maidara makes man matkif matter may meakiv meatikif mechatat mehadadeh mehakeb mehshelamim menaleh mibaeleh midam middle midi mikdash minaleh minelan mistake mix musafim name namely nedarim nedava neder nedet need needs nezirut nullified officially old originally otah paradigm paradigms paradox parashat parentheses perform permitted pesuk pinchas pisukim places plain point presents promise proper prove proved put rabanan rabbis rava ravinas ready reasons reference referred refers reject rejects require sacrificed sacrificial salacha separate serve set shachit shalamiim shana sheberat shechitan shecht shehu sheteh shichad shimiyat shiteh similarity situation skip skips slaughtering somebody specific sprinkle stage stand story supposed swear swished switch tahor taken taking talks tally tameh tasted tat taught tell tenor term testimony though tichti times today took transfers transform tried try tumah turn ukelal understand understanding undone uperat upon upratu using vah vanakirae vasat vashkachan veamen veasa veasham veashkechan vegomer vekiped velakacha veshachat veshem vessel vimin vitu vkalal wants whether wine witnesses words work wrote yehet yehezzeh yonah zarah zedikah zirika zlikah להשם",
+ "words": 4857,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

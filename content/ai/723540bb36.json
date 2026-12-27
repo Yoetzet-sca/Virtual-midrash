@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:h4wbdiaf5",
+ "title": "Chovos Halevavos: Working with Bitachon vs Without Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pursuing Parnasa With and Without Bitahon",
+   "about": "Sha'ar HaBitahon chapter 5, working for a livelihood, bitahon"
+  },
+  {
+   "at": 51,
+   "title": "Contentment in Good and Difficult Circumstances",
+   "about": "bitahon, gratitude, Iyob, Hashem gives and takes"
+  },
+  {
+   "at": 102,
+   "title": "Singing to Hashem in Kindness and Judgment",
+   "about": "Tehillim, hesed u'mishpat, Gemara, thanking Hashem with joy"
+  },
+  {
+   "at": 148,
+   "title": "The Mindset of Lacking Bitahon",
+   "about": "taking credit for success, blaming Hashem during hardship"
+  },
+  {
+   "at": 239,
+   "title": "Internalizing That Success Comes From Hashem",
+   "about": "acknowledging berakha, recognizing Hashem's care, enduring difficulties"
+  }
+ ],
+ "unsupported": [
+  "contrast",
+  "pursuing",
+  "livelihood",
+  "versus",
+  "trusts",
+  "remains",
+  "favorable",
+  "circumstances",
+  "citing",
+  "verses",
+  "iyob",
+  "contrasts",
+  "individual",
+  "claims",
+  "credit",
+  "hardship",
+  "mindset",
+  "internalizing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi begins the fifth chapter of Sha'ar HaBitahon, examining the contrast between pursuing a livelihood with bitahon versus without bitahon. He explains that one who trusts in Hashem remains content in both favorable and difficult circumstances, citing verses from Iyob and Tehillim. He contrasts this with an individual lacking bitahon, who claims credit for personal success but places blame on Hashem during hardship.",
+ "subjects": [
+  "Sha'ar HaBitahon chapter 5",
+  "Bitahon in pursuing parnasa",
+  "Accepting both good and bad from Hashem",
+  "Iyob on Hashem giving and taking",
+  "Tehillim on Hesed and Mishpat",
+  "Gemara on blessing Hashem through difficulty",
+  "Taking personal credit during success",
+  "Recognizing berakha comes from Hashem"
+ ],
+ "questions": [
+  "What is the first difference between working with bitahon and working without bitahon?",
+  "How does a person with bitahon respond when circumstances become difficult?",
+  "What lesson is drawn from the words of Iyob regarding Hashem giving and taking?",
+  "Why does someone lacking bitahon tend to credit their own acumen during prosperous times?",
+  "How can a person practice bitahon when things are going well in business?"
+ ],
+ "quality": "good",
+ "terms": "hashem good difficult seems someone happens bitachon person work difference hes name should ashira doesnt however knows running side sing taking thank always bad bina blessed care content day feel first gave gemara happy iyuv judgment kindness means parnasah show sick start still thats therefore understand weather whatever whether without works abitachon able acumen asuk away ball beat begin believe belokim best birakha bitachan bitahon bitakhan bitakhonin bithahom blame bless blessing brains brings brought business cant chaiset chapter chesed class clearly comes coming deems differences drop earth easier emotions emsae even everythings explain fifth gemaillai gets geza give gives giving goes great hands hanukkah happening happiness harder hashems heavy huru ilukim jew lacking lakach level love make matter may merutseh mevorach minute mishpat morning moshe mtsahay natan necessary needed negotiating next nothing number obviously order outline perekhe place proper purpose raa reason remember shaar shehaboteach shouldnt sign siman sit skills skip starts sure takes tall tehillim tell thanks time tomorrow tova watching welcome whats wonderful wont worry yishem yisraeli youre yourself zameh",
+ "words": 741,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
