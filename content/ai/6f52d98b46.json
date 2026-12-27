@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:4eac6s7tb",
+ "title": "Chovos Halevavos: Why Torah Rewards Hidden and Public Mitzvot Differently",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Physical Rewards and Hidden Rewards",
+   "about": "rewards and punishments in the Torah"
+  },
+  {
+   "at": 46,
+   "title": "Open Actions and Hidden Actions",
+   "about": "public misvot and averot"
+  },
+  {
+   "at": 94,
+   "title": "Commanding the Nation as a Whole",
+   "about": "blessings of rain, parnasa, and health"
+  },
+  {
+   "at": 139,
+   "title": "Helping One Another Serve Hashem",
+   "about": "looking out for others to avoid sin"
+  },
+  {
+   "at": 232,
+   "title": "Spiritual Needs and Public Misvot",
+   "about": "lighting Menora, sisit, and not talking in shul"
+  }
+ ],
+ "unsupported": [
+  "assist",
+  "actions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains why the Torah mentions physical rewards and punishments in this world while keeping other rewards hidden. He discusses how people are commanded as a nation to help one another serve Hashem and keep misvot in the open. He also notes the need to assist others with spiritual matters like wearing sisit and praying with a minyan.",
+ "subjects": [
+  "Physical rewards and punishments",
+  "Open and hidden misvot",
+  "Serving Hashem as a nation",
+  "Rain, parnasa, and health",
+  "Lighting the Menora in public",
+  "Hesed and physical needs",
+  "Refraining from talking in shul",
+  "Misva of sisit and praying with a minyan"
+ ],
+ "questions": [
+  "Why does the Torah mention physical rewards and punishments instead of the next world?",
+  "Why are rewards for hidden misvot kept hidden?",
+  "Why did Hashem command the nation as a unit to keep the misvot?",
+  "Why is it important to help others with spiritual matters like prayer and sisit?"
+ ],
+ "quality": "good",
+ "terms": "hashem mitzvot torah open people another help hidden wants reward therefore dont give keep mentions nation physical punishment punishments rewards should whats able averot comes mention someone youll business commanding doesnt however look public shouldnt btachon cant day entire even ill ive kept light lord make menorah parasha person push question refers refrain seen shul specifically tells theyre time ulam whether world aamu abba adolam although alzeh amazing aniglot answer answers ben berachot bin called chanukah chas chayab chesed chobotah chubot closer commit concept convince corner course crawl curses didnt discussing donated easy eliyahu elokeinu else end explain find following friend gave getting giliyot good group grow guy habba hanishtarot happen harder health helping hes hid involved inyanim israel kadesh keeping known lalnu matter matters means meant mentioned middle miliam mind minyan mishad mitzvah mizvot morning moshe multiple necessarily needs never ovedet parnasah path position possible praying precisely proof pump quiz rain reason recent referring refua requirement ruchaniyim rulavod serving shahar shara shilama show sin sins sometimes speak spiritual spoke starting talk talking talks tamon thats therell times todays tzavr tzitzit ulbanenu unit vshalom wanted wearing welcome weve whatever whole wonderful worried wrote yashigichu youre zameach מצוות רעברות",
+ "words": 953,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

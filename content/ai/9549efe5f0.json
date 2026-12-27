@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2280181811",
+ "title": "Selling Hamess - A Brief History",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "History of Selling Hametz and Biblical Prohibitions",
+   "about": "Bal Yera'eh, Bal Yimmaseh, Tashbitu, background"
+  },
+  {
+   "at": 59,
+   "title": "The Boat Case in the Tosefta",
+   "about": "Jew and non-Jew on a boat, Bet Yosef"
+  },
+  {
+   "at": 129,
+   "title": "The Rambam on Stipulations",
+   "about": "giving without conditions, Hilkhot Hametz UMatza"
+  },
+  {
+   "at": 189,
+   "title": "Bahag and Rabbenu Yeroham on Ha'arama",
+   "about": "loopholes, slyness, making conditions explicit"
+  },
+  {
+   "at": 288,
+   "title": "Terumat HaDeshen and Property Removal",
+   "about": "15th century Austria, removing hametz from the home"
+  },
+  {
+   "at": 402,
+   "title": "The Bach on Tavern Keepers in Poland",
+   "about": "beer industry, selling the room and location"
+  }
+ ],
+ "unsupported": [
+  "case",
+  "must",
+  "leave",
+  "biblical",
+  "removal",
+  "keepers"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari reviews the early history and development of selling hametz before Pesah. He discusses the case in the Tosefta of a Jew stranded on a boat with a non-Jew, followed by discussions in the Rambam, Bahag, Terumat HaDeshen, and the Bach. He explains how each source addresses issues like conditions, ha'arama, and whether hametz must leave the owner's property.",
+ "subjects": [
+  "Selling hametz",
+  "Bal Yera'eh and Bal Yimmaseh",
+  "Tosefta in Pesahim",
+  "the Rambam",
+  "Bahag on ha'arama",
+  "Rabbenu Yeroham",
+  "Terumat HaDeshen",
+  "the Bach (Rabbi Yoel Sirkes)",
+  "Bet Yosef"
+ ],
+ "questions": [
+  "What does the Tosefta say about a Jew stranded on a boat with hametz before Pesah?",
+  "Why did the Bahag warn against ha'arama when giving hametz to a non-Jew?",
+  "How did the Terumat HaDeshen deal with keeping hametz out of one's property?",
+  "What did the Bach permit for Jewish tavern owners in Poland who could not move their beer?"
+ ],
+ "quality": "good",
+ "terms": "youre selling hametz even hes jew possession sell harambam situation non thats theres afterwards bach back bahag behalf boat certain course dont give hamet maran per property rabbeinu slick sly still talking today torah tosefta yisrael allowed amen century community fear getting haarama home hundred later liquor location long make means might perek person point rabbi regards removed should time understand yeroham yosef another around bal bali baruch based beer beit bet buying cant circumstance cites clear concept conditional couldnt dealing earliest early eat economy furthermore giving good great hadesh halacha history holding idea industry issue mentioned mentions move norm outside owners people pesach possible pressing qualifies rabbis reality responsibility result shouldnt siman straight supposed terms terumat truth violation words work writes writing years yirae 15th 20th 21st absolutely achar addition addressed adonalei agreement agrees alof amount apparent apparently appears applicability approaching asaken ashkenazic assume assumption atzah austria aval away baby bam bchashamer bechalanyam bematana benefit benefiting best birth book bringing brings bsvinah buy called came change changed chot circumstantially cited classes closer come communally communities complete concludes condition conditionally congregants context conversation correctly country daag daal days deals describes destroying development develops devilchot didnt doesnt double eating enough entirely especially everybody exactly existed explained explicit explicitly extent face fact familiar far fast final finding finds following forth forward forwarding found fully furthest future garner generation geonim girl goodwill haaramay hadashin halachic halakha hametsu happiness harehu harezze helek heres higher hold holiday however immediately implications importantly inappropriate individual individually individuals innovation instead interpretation jews kaddosh knows kofkaf late legal legally legoy longer loophole loopholing maarim madrug makes marah marlene matah matana matzeh meant mechira memennu mention michael mimhet mindset mocher moment morning nachat name need needs new normalizing noted objective obligation olam onotno oseret others page part past path pay perhaps period permitted pesachim phenomenon poland pose price problem problematic prohibition provided qualification question quotes raeh ramifications read realize reason referring remember reminded reminds rental retrieve room salem second seen several shayu sheme similar sirkish situations sold sources sourcing space special stages standardized stated statement stay stipulation straightforward stranded stuff success sufficient suggests support taf taking talbze talk taram tashbitu taverns tenay themselves though throw tirumat together tosefda tosevta touch trickery tuned tura type ubilvad umatza understanding used value vav vegoi vehozeh velo velokeh verbally vim wasnt werent whats whole without word world written wrongfully yerohams yet yimasei yimkor yirei yiten yochlem yoel zayin",
+ "words": 1587,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

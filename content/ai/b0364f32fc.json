@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:ee38b09e-25c1-4437-9d0c-015ebd478083",
+ "title": "Zevaḥim 42 - How Many Blood Sprinklings Occur on Yom Kippur?",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pigul intention on inner and outer altars",
+   "about": "rules of pigul, inner Mizbeah, Rabbi Meir, Hakhamim"
+  },
+  {
+   "at": 242,
+   "title": "Sprinklings of the par and sair on Yom Kippur",
+   "about": "43 sprinklings, Kodesh HaKodashim, parochet, Mizbeah"
+  },
+  {
+   "at": 479,
+   "title": "Spilled blood between sprinklings",
+   "about": "blood spilling, taking another bull, Shehita with improper intention"
+  },
+  {
+   "at": 985,
+   "title": "Explaining the position of Rabbi Meir",
+   "about": "Resh Lakish, continuous intention, multiple sprinklings"
+  },
+  {
+   "at": 1570,
+   "title": "Baraitot on 43, 47, or 48 sprinklings",
+   "about": "mixing blood for corners, pouring blood on the base"
+  },
+  {
+   "at": 1704,
+   "title": "Improper intention on kometz and levona",
+   "about": "minha offerings, kometz, levona, challenge to Resh Lakish"
+  }
+ ],
+ "unsupported": [
+  "rules",
+  "creates",
+  "liability",
+  "baraitot",
+  "debate",
+  "outer",
+  "position"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the rules of pigul when a kohen has improper intention during parts of the blood sprinklings on Yom Kippur or the burning of the kometz and levona. He explores whether Rabbi Meir requires improper intention for the entire avoda or if improper intention for only part of the avoda creates liability to karet. The class also explores baraitot that debate whether 43, 47, or 48 sprinklings take place on Yom Kippur.",
+ "subjects": [
+  "Masekhet Zebahim",
+  "Pigul and karet",
+  "Rabbi Meir and Hakhamim",
+  "Resh Lakish",
+  "Blood sprinklings on Yom Kippur",
+  "Par and sair of Yom Kippur",
+  "Inner and outer Mizbeah",
+  "Kometz and levona",
+  "Pouring blood at the base of the Mizbeah"
+ ],
+ "questions": [
+  "How many blood sprinklings take place inside the Bet HaMikdash on Yom Kippur?",
+  "Does improper intention during part of an avoda make a korban pigul according to Rabbi Meir?",
+  "Why do different baraitot count 43, 47, or 48 blood sprinklings on Yom Kippur?",
+  "What occurs if sacrificial blood spills before all required sprinklings are finished?"
+ ],
+ "quality": "good",
+ "terms": "intention pigul first thats blood second therefore case four corners another improper even karet third outside shechita whole according doesnt liable part rav corner make order burn mizbeach youre levona meir put rabbi sprinkling hes specific sprinkle sprinkled bimeir offering principle proper rest animal avodah eliezer good hachamim matter mincha opinion question sprinklings theres assume ben bull chachamim entire fourth however komets means mishnah time times together yom answer didnt different fit interpretation kohen might onto rebimeir service still three words already avoda become continue done inner kippur korban kosher left machshava makes mikdash necessary need pigol rava specifically spills talking acceptable action although amar ashe back bar brings brought comes considered consume continues continuing disagrees eight fact heres itself kodesh kometz making middle pad problem quiet rebbe required resh resha sacrifice seven spilled supposed takes thought used water whether yitzhak against agrees ask atonement avin badaita banan baraita barishona basic becomes beginning braita bulls challenge chayav consider dont explain fulfill gadol kezayit kodeshim korbanot logic next offerings pigel pod rule seems shetika should someone start take talk towards wanted without work קרת abeliezer achieve alav altar altogether analogy arbaim around ava baita base bashenia bashenishit bechol bowl bring bshtika burning burns burnt called cant chada chidush construct daamar defend disagree end enough examples floor flour following furthermore gemara gets gives goat goes hacha himself inside kamash katane keman kigon komet lakishs lkeranot look malan mearvin mix mizbach mor must nabi nevertheless obligation offer omer partial pasul permitted placed placement plus point pot pouring properly putting ravaz reading rebim reveals sair saying sayyid seem separately shachish simpler since sufficient teach thinks though trying understanding use wasnt whatever wording yesterdays yet במחשבה בשתיקה הלבונה הקומס ואת abishimon absolutely acharkach achieved act activity add adding adds adonai agree alone amatier amen animals applies apply argue argument atone avins azad b48 bad bama banhatats baraitah barayta baruch bashilishit bashiniya bechaybin behalf bet bible bmachshava bmaiskinan bmeid bmeir bokaret bother brahita braintah braith brayta breita bshechita burned byimeir calculated cases chamehim chamim chance cited clearly collected combine comets communal complicated concept considering continued continuous count counting curtain cut dabbed dabbing daf daft daily damar dependent difficulty disbaraitah discussion dispensable ditnan duration eats eir ela eli else ema entirety entity equivalent especially eventually every extra ezer final fine finish fire flower follows fulfilled fundamentally funny general give goats hachi hadehainu hakhamim hakippur hakippurim hakish hakomets haktara half hamikdash hamim hapenimi happens hasam hasat hatanya hechal humatechil ill included indeed indicate intended intending intent interpret introduced iskinan item items judges kashya kemitah ketorich kevan kishs knows koen kolban lakish lamali language last later law learned leave leaves leolam levonah ling looking loose made mancha marshava masechet mashiach matir matkif meal meirs menachot miadal midi miha mimakom misham mistake mizvat natanata natanta needed needs neshach object obviously ochet omerim padokhet par paraita parim parochet pederk perform piger piguleh praita presume purpose purposes puts quite rachamim rather ravah ravashay rber read reason reasoning receive regarding regular reject rekishs remainder repeat repetition requires resht revealing revi rshakish sages sanctuary seidim sense shata shechitas shepasak sheyifagel simple situation somewhat sounds sprinkles stand standalone started statement steps substantial sufficiently suggest sure switching tad taking tanya tar techad tell term theyre tried true ufalig umrim using valid vamen vases veacharkach vechada vechaybin vehaketoret vehalibona veod version vhamar vhat vshalosh vsheva wait went whats whereas whose wouldnt youll yudah אבל אומר אומרים אין בחייבין בכל החמים המתיר ובימייר חייב להקטרה נתן עליו פיגול שיפגל שנתן",
+ "words": 5019,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

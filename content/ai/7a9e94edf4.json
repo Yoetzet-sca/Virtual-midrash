@@ -1,0 +1,62 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:mxgy77527",
+ "title": "Chovot HaLevavot: Reward and Punishment in Olam Hazeh and Olam Haba",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 20,
+   "title": "Rewards and Punishments in the Torah",
+   "about": "Olam Hazeh and Olam Haba"
+  },
+  {
+   "at": 103,
+   "title": "Payment for Hidden Misvot",
+   "about": "Olam Haba Tehillim David HaMelekh"
+  },
+  {
+   "at": 152,
+   "title": "Fear of Hashem and Shabbat",
+   "about": "fearing God keeping Shabbat heart"
+  },
+  {
+   "at": 201,
+   "title": "Punishment for Sins of the Heart",
+   "about": "sins of the heart and mind"
+  }
+ ],
+ "unsupported": [
+  "without",
+  "separates",
+  "connects"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses why the Torah mentions reward and punishment in Olam Hazeh without explicitly mentioning Olam Haba. He presents an explanation from Chovot HaLevavot that separates misvot into those seen on the outside and those hidden in a person's heart like Bitahon and fear of Hashem. He explains how David HaMelekh in Tehillim connects hidden goodness in Olam Haba with misvot and sins of the heart.",
+ "subjects": [
+  "Chovot HaLevavot",
+  "Bitahon",
+  "Olam Hazeh and Olam Haba",
+  "Reward and punishment",
+  "Misvot seen on the outside",
+  "Misvot hidden in the heart",
+  "Tefillin, lulav, and sukka",
+  "David HaMelekh in Tehillim",
+  "Fear of Hashem",
+  "Keeping Shabbat"
+ ],
+ "questions": [
+  "Why does the Torah mention reward and punishment in Olam Hazeh but not Olam Haba?",
+  "How does Chovot HaLevavot categorize misvot?",
+  "What kind of reward is given for hidden misvot like Bitahon?",
+  "How does David HaMelekh describe the reward hidden away in Olam Haba?",
+  "Where are sins of the mind and heart punished?"
+ ],
+ "quality": "good",
+ "terms": "mitzvot olam hashem hidden shabbat person seen haba heart however reward speak therefore torah world avi bin bitachon keep khemad mazal mind outside punishment refueling rewarded tefillin thats theyre averot away cant class david doesnt elevavot example fear god good habba hazer knows never people punished refers ulam whatever abba able accordingly another applies azeh baolam bitzvot bonds break breaking btahon called categories chavot chobot commanded connection course day donated dont even ever everybody explicitly fearing fears find focusing generally goodness great gulav guy hamelech hamezach hazay hearts hes hidim keeping keeps known level makes means mekayem mention mentioned mentions mishalem mitzvah morning necessarily next nice nobody obvious obviously olama open payment pays placing private punishments rav reason refer rely rewards secret sees sekhar serves shalom sins speaking split sukkah technically tehillim thank though todays true uses wearing welcome wonderful word wore youre",
+ "words": 628,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

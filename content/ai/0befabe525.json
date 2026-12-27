@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:89dxyg3hv",
+ "title": "Chovot Halevavot: True Bitachon and Olam Haba",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Proper Bitahon for Olam Haba",
+   "about": "Hobot HaLebabot on bitahon and Hashem's hesed in Olam Haba"
+  },
+  {
+   "at": 49,
+   "title": "Removing Love for Olam Hazeh",
+   "about": "Despising this world and placing love for Hashem first"
+  },
+  {
+   "at": 95,
+   "title": "Examples of Devotion to Hashem",
+   "about": "Abraham Abinu, Daniel, and the Asara Haruge Malkhut"
+  },
+  {
+   "at": 141,
+   "title": "Acting Properly with Bitahon",
+   "about": "Acting like Zimri while expecting the reward of Pinehas"
+  },
+  {
+   "at": 189,
+   "title": "Teaching the Way of Hashem",
+   "about": "Reaching out to teach others rather than worrying about image"
+  },
+  {
+   "at": 240,
+   "title": "Holding Emuna and Doing Misvot",
+   "about": "Standing firm in difficulty and finding a minyan for Arbit"
+  },
+  {
+   "at": 287,
+   "title": "Choosing Abodat Hashem over Pleasures",
+   "about": "Preferring the service of Hashem over worldly wealth and ease"
+  }
+ ],
+ "unsupported": [
+  "described",
+  "haruge",
+  "placed",
+  "ways",
+  "place",
+  "avoiding",
+  "laziness",
+  "devotion",
+  "choosing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the proper bitahon described in Hobot HaLebabot for receiving Hashem's hesed in Olam Haba. He examines how Abraham Abinu, Daniel, and the Asara Haruge Malkhut placed Abodat Hashem before everything else in this world. He also details practical ways a person can train to place Hashem first, such as teaching others and avoiding laziness in misvot.",
+ "subjects": [
+  "Bitahon and Olam Haba",
+  "Mo'es Ba'Olam Hazeh",
+  "Akedat Yishak and Abraham Abinu",
+  "Daniel in the lion's den",
+  "Asara Haruge Malkhut",
+  "Acting like Zimri and wanting the reward of Pinehas",
+  "Teaching others the way of Hashem",
+  "Standing firm in emuna during difficulty",
+  "Avoiding laziness in kiyum hamisvot"
+ ],
+ "questions": [
+  "What kind of bitahon does Hobot HaLebabot describe for receiving the pleasures of Olam Haba?",
+  "Why are figures such as Abraham Abinu and Daniel cited regarding love of Hashem?",
+  "Why does the Gemara compare certain expectations to acting like Zimri and wanting the reward of Pinehas?",
+  "What practical actions help a person train to place Abodat Hashem before worldly desires?"
+ ],
+ "quality": "good",
+ "terms": "hashem hes person level people able maadif even hell love number serving someone ala avodat chesed comes course means pleasures proper serve thats ulam wants willing wonderful act cant class concept corner difficult doesnt else embarrassed gives god good hashems however huddled important morning olam ourselves pray puts should take teach train truly try whatever world abba abraham accordingly acting acts actual adit allah anyone asara avinu bahasidim baimunah baulam beahava behind bemunatam biryut bitachon bitaron boteach burned chasidim chavad commanded continues count daniel darchei dariavish day den desire despise didnt difficulty dod donated dying emunah end essence evident examples explains far find fire first fool forefront gave gemara getting give godot goes habab habba haneviyim happen hazeh hazer hazi heart help high hold idea image itmaheg kday kedat kiddush kiyuma koli laamod laavod lazy lions list live lives look main malchut matter may mazen meet mekabel mentioned milibo mind minyan mitzvot moes musad need never neviim nisayon nothing oavot omid oni order osher overa pinchas prayed probably promotes prove pulls push ready reason receive remove reply retzonah reward rewarded ruge sacrifice sara sarah service shalva simple sometimes son speak stop store tabarapak tell tests themselves theory though three thrown trusts ubilbad use vot weird welcome wherever whether without worried yesir yitzchak zimri",
+ "words": 844,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

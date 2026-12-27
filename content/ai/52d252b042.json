@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2280914873",
+ "title": "Red or White Wine For Kiddush & Pesah",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "White wine for Kiddush and libations",
+   "about": "Gemara question, Rashbam, Rabbenu Gershom, and Mishle"
+  },
+  {
+   "at": 106,
+   "title": "White wine for Kiddush in Shulhan Arukh",
+   "about": "Rambam, Rif, Rosh, Ramban, and Hakham Ovadia Yosef"
+  },
+  {
+   "at": 273,
+   "title": "Red wine for the four cups on Pesah",
+   "about": "Masekhet Pesahim, Rabbi Yehuda, and Shulhan Arukh"
+  },
+  {
+   "at": 387,
+   "title": "Reasons for red wine on Pesah",
+   "about": "Taz, Kaf HaHayim, Makat Dam, and blood in Egypt"
+  },
+  {
+   "at": 507,
+   "title": "Wine quality and mixing red with white",
+   "about": "Ramah, Hakham Ovadia Yosef, and coloring wine"
+  }
+ ],
+ "unsupported": [
+  "codifies",
+  "modern",
+  "applications",
+  "positions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether red or white wine should be used for Kiddush on Shabbat and for the four cups of wine on Pesah. He examines passages in the Gemara, the views of the Rambam, Rif, Rosh, and Ramban, and how Rabbi Yosef Karo codifies the law in Shulhan Arukh. He also explains modern applications, including the positions of Hakham Ovadia Yosef and Hakham David Yosef.",
+ "subjects": [
+  "Red and white wine for Kiddush",
+  "The four cups of wine on Pesah",
+  "Shulhan Arukh on wine for Shabbat",
+  "Masekhet Pesahim on appearance of wine",
+  "Hakham Ovadia Yosef",
+  "Hakham David Yosef",
+  "The Rambam, Rif, and Rosh",
+  "The Ramban on white wine",
+  "Kaf HaHayim on Makat Dam",
+  "Mixing red wine with white wine"
+ ],
+ "questions": [
+  "Can white wine be used for Kiddush on Shabbat?",
+  "Is red wine preferred for the four cups of wine on Pesah?",
+  "Why is red wine considered especially significant on Pesah?",
+  "May someone mix red wine or grape juice into white wine on Pesah?"
+ ],
+ "quality": "good",
+ "terms": "wine gemara white red kiddush even pesach regards four halakha should aruch cups words yosef ideal ideally use using bet comes quality blood dam pasuk points question referring shohan siman specifically used appearance ayin dye edom fulfill makat mitzvah person rabbi redness seems shulchan suggests thinking though throughout vadya whats year adam assumption bava beit cant context contrast didnt future hacham high libation parallel questioning ramban searching thats theres writes yain alternatively amar another answers approach batra better commentary concludes david doesnt dont either emerges ezekot following furthermore grape halacha harambam hayim hazono helik juice leave maintain masech may meaning mention mentioned mishle mizbeach mizbech morning nachmani need never nonetheless number order poskim ramah rav read result rif rosh seemingly sfaradim shabbat spilt tafaim three time turn yayin yehuda yerushalmi absolutely accept actual adds adduces adom adonai afford afkof ahar air almost already altera although amen amongst analyzing answer answered anyway apply appreciate approaches assumed assuming ava avraham baruch based batran bavabatra bdiavad bearing bediavad ben berura bilderici breakfast called chacham chayayin chet chetamudbet class clear clearly codes codifying coloring coming costs course dafzadizayna dalet dedicated define defined definition dichtiv difference different diminished dispute distinguish earlier effectively egyptians eliyahu entirely eshel every explains explicitly fact fashion fear find finding first follows fulfills gemaras general generally generations gereshom getting give giving good great grouts haam hadiv hakohen halavan hamar haposkim havarian hayayin hes higher however ilui imagined importantly inclusion indeed invalid invalidates isura jews kafa kafahayim karo katan khidr kiith kit large lastly law lea lealtere leaves lechadver leel lemasein lenient leolam less lhalacha libate line lower maaseh mahluk maintains mamenu maram maran mareh maseche masechet masichet means mekil melacha might mishubach mix mixture mornings mutbet nahmanis necessary necessity needs neither nesachim nishmat nisuch nitzu nod notes obvious others page parol passage pasul per permitted pesachim posek possible practice precisely prefer preferred principle pristinely problematic punchline push putting quoted quotes rabbeinu rashbam rather reading realize reason recorded records redemption relevant remembering resh saif sarif seeking seen sense shouldnt shove simple slightly sman sofer somewhat son speak spelt stated statement stating stature suffice taam taamad taf tafayin talk talmud taste taz tere terms tet tint top tosfot traditional truly understanding vadei vamen vresh ways whatever whereas whether whos without wording world wouldnt wrote yaakov yaen yashib yeshu youre zayin",
+ "words": 1647,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

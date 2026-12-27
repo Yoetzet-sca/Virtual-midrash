@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:3dpvhceaz",
+ "title": "Chovot Halevavot: Bitachon Brings Menuchat Hanefesh",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Working With and Without Bitahon",
+   "about": "bitahon trust Hashem calm"
+  },
+  {
+   "at": 47,
+   "title": "Menuhat Hanefesh and Contentment",
+   "about": "menuhat hanefesh peace of mind trust"
+  },
+  {
+   "at": 94,
+   "title": "The Restlessness of Lacking Bitahon",
+   "about": "worry complaining desire for more"
+  },
+  {
+   "at": 144,
+   "title": "Rejoicing in One's Lot",
+   "about": "same'ah behelko contentment"
+  },
+  {
+   "at": 190,
+   "title": "The Lesson of the Hafetz Hayim",
+   "about": "Hafetz Hayim tailor-made situation happiness"
+  }
+ ],
+ "unsupported": [
+  "contrast",
+  "grants",
+  "peace",
+  "mind",
+  "leaves",
+  "restless",
+  "recognizing",
+  "places",
+  "restlessness",
+  "rejoicing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi examines the contrast between working with bitahon and working without it. He describes how trust in Hashem grants menuhat hanefesh and peace of mind, while a lack of trust leaves a person restless and discontented. The lesson concludes with a teaching from the Hafetz Hayim on recognizing that Hashem places everyone in their exact situation.",
+ "subjects": [
+  "bitahon",
+  "menuhat hanefesh",
+  "working with bitahon",
+  "trust in Hashem",
+  "contentment with one's lot",
+  "same'ah behelko",
+  "the Hafetz Hayim"
+ ],
+ "questions": [
+  "What is the difference between working with bitahon and working without it?",
+  "How does bitahon bring menuhat hanefesh to a person?",
+  "Why is someone who lacks bitahon never satisfied with what they have?",
+  "What did the Hafetz Hayim teach about whether a situation could be better?"
+ ],
+ "quality": "good",
+ "terms": "hes able situation always better good hashem someone bitachon bad calm content happy strive supposed wants whats breeds btahon chaim class days enjoy even exactly feels first healthy knows lack life man million never next number person physical put puts sameach second shemak situations sometimes step works world worried against anefesh anis asked bechilko believe benuchat btachon byichovot called calmness causes certain change chubbota collective complaining constant constantly day desires difference different difficult difficulty disgusted donated every exact feeling gamitzak gave greatness hafez hamid hanukkah happiness havetz however hurting important king lacks laura lavot lev live look looking made matt means menuchat mirceh moment morning mshtet nefesh opposed party people pleasures point poor position raim samar saw shabbat shalom should sounds starting story tailor take tephe thank thinking thinks though throughout time todays told top trusts vitaron watch welcome whether whos winnish without wonderful",
+ "words": 632,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
