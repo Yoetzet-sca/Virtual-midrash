@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "old:5276",
+ "title": "Hukat",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 57,
+   "title": "What Moshe Did Wrong at the Waters of Meriba",
+   "about": "Moshe, Aharon, the rock, entering Canaan"
+  },
+  {
+   "at": 103,
+   "title": "Rashi and the Command to Speak",
+   "about": "Rashi, Parashat Beshalach, Refidim, hitting the rock"
+  },
+  {
+   "at": 340,
+   "title": "The Rambam on Moshe and Anger",
+   "about": "Rambam, anger, character traits, Ramban"
+  },
+  {
+   "at": 554,
+   "title": "Taking the Staff from Lifne Hashem",
+   "about": "taking the staff, Mishkan, lifne Hashem"
+  },
+  {
+   "at": 1141,
+   "title": "The Staff of Aharon in Parashat Korach",
+   "about": "Parashat Korach, Aharon, staff with almonds"
+  },
+  {
+   "at": 1422,
+   "title": "Two Staffs and Two Models of Leadership",
+   "about": "staff of Moshe, staff of Aharon, top-down leadership"
+  },
+  {
+   "at": 1872,
+   "title": "Transition for the Second Generation",
+   "about": "Sefer Bemidbar, Shelach, bottom-up leadership"
+  }
+ ],
+ "unsupported": [
+  "story",
+  "showing",
+  "required"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari analyzes the story of Moshe and Aharon at the rock in Perashat Hukat and why they could not enter the land of Canaan. He examines explanations from Rashi, the Rambam, and the Ramban regarding hitting the rock and Moshe showing anger. He also discusses how the second generation required a transition from top-down leadership to a different model before entering the land.",
+ "subjects": [
+  "Perashat Hukat",
+  "Moshe and the rock at Meriba",
+  "Rashi on speaking to the rock",
+  "The Rambam on Moshe's anger",
+  "The Ramban on the rock",
+  "The staff of Moshe and the staff of Aharon",
+  "Perashat Korach and the budding staff",
+  "Leadership of the second generation"
+ ],
+ "questions": [
+  "What did Moshe do wrong when he hit the rock instead of speaking to it?",
+  "Why does the Rambam explain the sin of Moshe as an issue of anger?",
+  "Which staff was Moshe told to take before he gathered the people?",
+  "How does the leadership model change between the first generation and the second generation?"
+ ],
+ "quality": "good",
+ "terms": "dimatorzok staff moshe god means words people generation moment speak speaking theres time front land leadership rock should turn generally hashem next place strength took turns wrong accept anger entrance gone imagine israel last leader look parashat point reference still take theyre together torah try ultimately year alternatively backward build certainly command commands date development differently direct earlier family first flaw focus frust future gather inappropriate instructed interactions jewish korach left make man mateh parents positive potentially probably read rebels rhetorically sense shelach shepherd stone stop suggests thats though understand used vantage water wed went whats whereas world years youll aaron absolute acts afterwards against aharon already alright america anashim angered angry another approach appropriate area asked awards balak beautiful begging beginning bemidbar beshalach bitter bitterly bnai bottom bring brings call called canaan cant car carefully chosen chukat circumstances closer collective community complaining complete consent consequences consistently contexts crazy denotes dependent designates determined die different diligent direction disobeying doesnt dont egypt emotional end english enter enters episode etamateh even everyone evidence exactly exasperated eyes face fact falling familial familiarity fashion feel fine focal focussed following foremost forth funny getting giver gods governance governing graduate great guidance haremet havad herd hes hit hitting holding holidays individuals instead introduced job kach kiryat large law leading lecha lifnei listen listening location longer mainly married matecha matej maturity meriva message might mind mindset miscar mishkan misleading model moments mosiah nation national needed neh nile number observe onset order orthodox ourselves parashot paro pasha past pasuk pause per perfect personal picks picture piecing play positively power presence previous pride properly prophet provided purity quoting rabbis raise reads ready references refidim reflect regular relevant remind rene repeat represented result role sake sanctified saying second seeing seem seems sefer serpent shifting shown side snake somewhat source south stack standpoint stood strong success suggest suggesting syria taking talked talking tells test theyll thought thoughts tower trait transitional trust turned unless unted upon use value veata vulnerability waned wasnt week weeks wholesome wipe without wont wrongdoing wrongfully yadecha yamsu zone",
+ "words": 4698,
+ "language": "ru",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

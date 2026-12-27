@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2272532348",
+ "title": "Women's Obligation in Reading the Megilah (2)",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review: Women's Obligation in Megillah",
+   "about": "Rabbi Yoshua ben Levi, Bahag, Rashi, and Shulhan Arukh"
+  },
+  {
+   "at": 170,
+   "title": "The Ritva and Kebod HaSibur",
+   "about": "aliyah for a woman, me'era, and Berkat Hamazon"
+  },
+  {
+   "at": 354,
+   "title": "Tosfot and Sefer HaIttur on Megillah Reading",
+   "about": "Zila Behum Milta, Semag, and Kol BeIsha"
+  },
+  {
+   "at": 456,
+   "title": "Hakham Ovadia Yosef in Hazon Ovadya",
+   "about": "Yishuv Katan, Kebod HaSibur circumstantial definition, and Or LeSion"
+  },
+  {
+   "at": 628,
+   "title": "Kol BeIsha and Holy Scripture",
+   "about": "reading with the Ta'amim, Sefer Torah, and pressing circumstances"
+  },
+  {
+   "at": 733,
+   "title": "Conclusion and Practical Summary",
+   "about": "obligations, reading for men, and future topics"
+  }
+ ],
+ "unsupported": [
+  "megillat",
+  "esther",
+  "highlights",
+  "analysis",
+  "aside"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines whether a woman can read Megillat Esther for men according to the Halakha. He analyzes discussions in the Gemara, Rishonim such as the Ritva, Tosfot, Semag, and Sefer HaIttur, and issues like Kebod HaSibur and Kol BeIsha. The class highlights the analysis of Hakham Ovadia Yosef in Hazon Ovadya regarding when and how these factors might be set aside in pressing circumstances.",
+ "subjects": [
+  "Kiryat HaMegila",
+  "Shemi'at HaMegila",
+  "Masekhet Megillah",
+  "Kebod HaSibur",
+  "Kol BeIsha",
+  "Ritva",
+  "Tosfot",
+  "Hakham Ovadia Yosef",
+  "Hazon Ovadya",
+  "Sefer HaIttur",
+  "Semag",
+  "Shulhan Arukh"
+ ],
+ "questions": [
+  "Why might a woman not read Megillah for men even if she is technically allowed to do so?",
+  "How does the concept of Kebod HaSibur factor into a woman reading Megillah or getting an aliyah?",
+  "Does the concern of Kol BeIsha prevent a woman from reading Megillah or the Sefer Torah?",
+  "What does Hakham Ovadia Yosef say about a woman reading Megillah in a small settlement where no man knows how to read?"
+ ],
+ "quality": "good",
+ "terms": "woman read megillah women reading shouldnt even man men regards ritva sefer gemara thats theres aliyah although first hasibur statement dont great nonetheless obligated wrote congregation however mentioned name needs should words yosef bahag ben beraitah fulfill hamigila honor issues kavod meera mishnah number rabbi recall rishonim sibur technically theyre though voice wrong according beraita concept consideration cursed defined different family hacham hear hes husband issue kavot kevot kiryat kosher levi longer matter mepene migila mitzvot opinion permitted purposes question rashi referring saif saying status tosfat tosvot weigh writes addressed alluding almost amorphous approach arev aruch away beracha black chacham circumstance circumstantially cites conversation course define earlier else entirely exception explains following front fully grandmother haitur halakha hamegillah harambam hard historically ideal important inappropriate irva kaf kivot maintains masech maseche mitzvah never nobody others page part pleasant punchline quite rabbis reason reference restrict rule samech seductive separate settlement shameful shohan shulchan shy situation smag small talking time torah tosfot understanding using vadya ways whats white wife wrongful yesh yesterday youre accept accepted accepting addressing adia adonai alef aleph alpidin alternatively amen amru amudalif angle another anyone applicable applying approaches arevah argument arise assumption attributing authority aval bar baruch bat bchananya beamene beautiful beda beemet began beginning behum beisha berachot berkat bet binding book botohanesh bound breakfast brought call case certainly chatan chetamudal child circumstances circumstantial class classes clear clearly comes commentators completely congregations consistent contemporary context curse curseful dachyotet daf daflamet daft daftalit dalet deal dedicated defining deodam determined dibura didnt doesnt dollar employs engaging envision especially etc exactly example except exempts expand explained exposing external face fact factor fashion fine follow followed foremost fundamentally gathering gemarot general getting gimala gimau gmarat goes good hakol halachic halachically halachot haleel halil hamazon hamudbet hand haramban haruch hatarachin hatemazon hatorah havent hayavot hayu hazon hearing hen himself holy ideally illiterate importantly inappropriateness inclusive independently initially interpreters interpreting ishaava isnt jarring joshua katan katanhe kavdalit kavim kebo kerbiyo keriata keriya kima kiriat kiriata kivan knows kol kolbe kolbo kvot lahalacha lam lamethet lasibur last latorah law leading leave lecha legimara lemaseh leniency level likewise listening lisyon logic loose lots maaseh maran masecha masecheh masechet masih massechit masseikh matchil matriarch matters may meaning means megilandah meir members mentioning mentions mepenek might migillah mikra million milta minachashah minutes miracle mirasaka miriam mishmat mitigating morning mornings mosiot mudalif nakedness narrow necessary need obscure oleh omrim opinions option ovadia ovadyan people per person petit pidin points positive poskim possibility present presenting presents pressing prevent principle print properly qualifies quoted quotes rashis rather realize referred refua relevant remember reminiscent restricted result rishon room rosh saran scripture sebek second secondly seems segment sense shabbat shabbaton shabbot shalema sheaf sheen sheilot shemiat shoa sibor siman simply since singing sites snag somewhat songs spanish specifically stam state stem still suggesting sukhandach surprising taamim taaseh tafresh take talked tamigila technical tehillah thought today tzibur tzukan ukha understand understood upon usage use vadiyah vajahs value vhem wasnt weighed whether whos without working written yishuv yosefs yoshua zila בכלל מערה",
+ "words": 2151,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
