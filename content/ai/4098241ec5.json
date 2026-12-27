@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:2yvgcme8f",
+ "title": "Chovos Halevavos: Applying Bitachon to Mitzvot vs Gashmiyus",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction and Bitahon in Misvot",
+   "about": "dedication, mitzvot, ruchaniyut, applying bitachon"
+  },
+  {
+   "at": 48,
+   "title": "Avodat Hashem vs. Worldly Matters",
+   "about": "Chovot HaLevavot, physical matters, gashmiyut, medical choices"
+  },
+  {
+   "at": 98,
+   "title": "Uncertainty in Gashmiyut vs. Clarity in Misvot",
+   "about": "business decisions, Avodat Hashem, clarity, keeping Shabbat"
+  },
+  {
+   "at": 169,
+   "title": "Conviction in Misvot and Limits of Bitahon",
+   "about": "choosing mitzvot, gray areas, circumstances beyond control"
+  }
+ ],
+ "unsupported": [
+  "distinction",
+  "halevavot",
+  "shaar",
+  "habitahon",
+  "individuals",
+  "must",
+  "certainty",
+  "fulfilling",
+  "facing",
+  "inherent",
+  "uncertainty",
+  "decisions",
+  "medicine",
+  "clarifies",
+  "applies",
+  "carrying",
+  "clarity",
+  "limits"
+ ],
+ "claims": [
+  "Rabbi Mizrachi addresses the distinction between Avodat Hashem and worldly matters in Sefer Hovot HaLevavot, Sha'ar HaBitahon. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi addresses the distinction between Avodat Hashem and worldly matters in Sefer Hovot HaLevavot, Sha'ar HaBitahon. The class discusses why individuals must act with certainty when fulfilling misvot such as Shabbat, while facing inherent uncertainty in physical decisions like business or medicine. It also clarifies at which point bitahon properly applies when carrying out a misva.",
+ "subjects": [
+  "Sefer Hovot HaLevavot",
+  "Sha'ar HaBitahon",
+  "Bitahon",
+  "Avodat Hashem",
+  "Gashmiyut",
+  "Observing Shabbat",
+  "Tefillin and prayer",
+  "Uncertainty in worldly choices"
+ ],
+ "questions": [
+  "What is the difference between applying bitahon to physical matters and to misvot?",
+  "Why does bitahon not apply to the decision of whether or not to observe Shabbat?",
+  "How does a person approach situations in business or health where the right choice is uncertain?",
+  "At what point in the performance of a misva does relying on bitahon belong?"
+ ],
+ "quality": "poor",
+ "terms": "hashem person comes bitachon choose exactly shabbat supposed thats therefore avodat doesnt dont keep mitzvot path should ben cant come good however wants accomplish apply btachon business choice class control conviction correct involve knows make matters matzliach mentioned needs never ones persons physical plan put question refrain sense shahr shul steps take vakam world youre able adin advil almost amo antibiotics application area areas averot avodah avot bat befitting beginning best better bithachon btahon chavodah chaya chobot choleh clear considered cut day dictates difference different discussing donated dry duties elia elohim example expected explains feel feeling first foolish forced formulate gashmiyut god gray hahevdel halehavot happens help hes holidays human incorrect keeping labtahon logic lora lose love lulav makes mashae mazah miriam mitzvah money morning motion nishmat notenet paths people pick place point praying proper ravot refuaah rely required ruchaniyut sfer shilama shurat simple someone sometimes speak stage starting still stopping successful sukkah tefillin theres theyre times todays towards tries truly trust tzitzit unsureness vamin vtoh wearing welcome weve whats whether wonderful yichavot yisrael yitzhak zemar",
+ "words": 746,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

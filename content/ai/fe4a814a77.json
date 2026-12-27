@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:k4bzz7chp",
+ "title": "Chovot Halevavot: Bitachon in Mitzvot and Free Will",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Bitahon in Misvot Between Man and Hashem",
+   "about": "Hobot HaLebabot, fourth area, misvot, averot, Sukkah, Sisit, Shabbat"
+  },
+  {
+   "at": 97,
+   "title": "The Three Steps of a Misva",
+   "about": "behira, conscious choice, deciding how to do it, physical action"
+  },
+  {
+   "at": 147,
+   "title": "Behira and the Example of Sisit",
+   "about": "buying sisit, free choice, why bitahon does not belong in choosing"
+  },
+  {
+   "at": 196,
+   "title": "Bitahon for the Third Step",
+   "about": "obstacles, driving to the store, leaving the end result to Hashem"
+  },
+  {
+   "at": 290,
+   "title": "Reward When a Misva Cannot Be Completed",
+   "about": "receiving reward for choosing, averot, completion of misvot"
+  }
+ ],
+ "unsupported": [
+  "belongs",
+  "depends",
+  "action",
+  "completed"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi teaches from Hobot HaLebabot regarding bitahon in the area of misvot between a person and Hashem. He explains the three-step process of choosing to do a misva, deciding how to do it, and physically doing it. He discusses where behira belongs and when a person depends on Hashem to bring the action to fruition.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Misvot between man and Hashem",
+  "Behira (Free choice)",
+  "Three steps of doing a misva",
+  "Misva of Sisit",
+  "Reward for choosing a misva"
+ ],
+ "questions": [
+  "Can a person depend on bitahon instead of choosing to do a misva?",
+  "What are the three steps in doing a misva according to Hobot HaLebabot?",
+  "At which point in doing a misva does a person need bitahon?",
+  "Does a person receive reward if they are unable to complete a misva?"
+ ],
+ "quality": "good",
+ "terms": "person mitzvah choose hashem tzitzit mitzvot bitachon comes area btachon choosing part plan proper averot cannot every first gave however put reward step therefore truth able affect avirah ben buy call choice chose class commanded decides drive driving example fourth free fruition god himself life make number pair people shahr sin still store third use wants writes abbot against amo anyone apply aside bat bechida bekhira benefit body bring btahon busy called carve carves caught chavot chaya chobot cholei come complex conscious continues damage day decide different direction discusses doesnt donated dont else end etc following fool full gets getting given goes good guide halevavot hear hell hes holidays ilum inflicts interesting leave libom love lulab machlit man mashalim matter matzpono mazab meriah meriahu mind morning moshe need neshmat nothing path personal physically president process putting rabot reason rebavot refrains refua regards rely request result section set setting sfer shabbat shlama show sitzit sometimes speak start starting steps stop straying subject sukkah take tell thats thinks three time todays tools torah tzamo vchavot vichavot vivian welcome whatever whats whether wonderful work yashar yisrael youll youre",
+ "words": 900,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

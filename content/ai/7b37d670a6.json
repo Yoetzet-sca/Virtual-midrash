@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2278668749",
+ "title": "Ki Tissa: Equal Opportunity",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Midrash Tanhuma on Two Uses of Zeh",
+   "about": "Midrash Tanhuma Chet Ha'egel and Zeh Yitenu"
+  },
+  {
+   "at": 102,
+   "title": "Chet Ha'egel and the Remedy of Mahasit HaShekel",
+   "about": "lack of self-confidence and needing an intermediary"
+  },
+  {
+   "at": 206,
+   "title": "Equal Access to Hashem and Personal Validation",
+   "about": "identical giving equal opportunity and student participation"
+  },
+  {
+   "at": 325,
+   "title": "Masekhet Abodah Zarah and Owning One's Torah",
+   "about": "Tehillim 1 Torat Hashem becoming Torato"
+  },
+  {
+   "at": 426,
+   "title": "The 600,000 Letters and Mentoring Others",
+   "about": "finding one's letter and encouraging an independent path"
+  }
+ ],
+ "unsupported": [
+  "crisis",
+  "showed",
+  "establishes",
+  "citing",
+  "passage",
+  "cultivate",
+  "ownership",
+  "remedy",
+  "validation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines a Midrash Tanhuma that compares two uses of the word zeh in the Perasha, one regarding Chet Ha'egel and the other regarding Mahasit HaShekel. He explains that the crisis at Chet Ha'egel showed a lack of confidence in connecting to Hashem without Moshe, whereas Mahasit HaShekel establishes that every individual has equal access to Hashem. Citing a passage in Masekhet Abodah Zarah on Tehillim, he encourages mentors and individuals to cultivate a direct, personal ownership of Torah.",
+ "subjects": [
+  "Midrash Tanhuma on the word zeh",
+  "Chet Ha'egel and the demand to Aharon",
+  "Mahasit HaShekel as an equal requirement",
+  "Masekhet Abodah Zarah on Tehillim 1",
+  "Torat Hashem becoming Torato",
+  "Tradition of 600,000 letters in the Torah",
+  "Personal connection to Hashem"
+ ],
+ "questions": [
+  "How does the Midrash connect Chet Ha'egel to the command of Mahasit HaShekel?",
+  "What vulnerability did Bene Yisrael expose when Moshe was delayed?",
+  "What lesson does the identical contribution of Mahasit HaShekel convey?",
+  "How does Masekhet Abodah Zarah explain the transition from God's Torah to an individual's Torah?",
+  "How can parents and teachers encourage others to find their own place in Torah?"
+ ],
+ "quality": "good",
+ "terms": "torah moshe dont connection midrash baruch bnai find hakadosh lesson thats yisrael class connect opportunity haish need theres zeh zei felt first give hashekel initially machasit part place point went belashon cant direction encourage equal every hushpelu letter question shekel times understand adonai elevated happened hashem independent kol lines lowest moment parashat perspective should someone wording youll ability access ago aharon another assist becomes belu confidence contrast course despair draws everyone father gemara guide haovera hugbehu individual khuma kittisa lead letters lives look love low lowly man meha mentor mizmor others person personal positive reason reference significant simple spoke tan teaches tehillim truth turned whats word yadaanu yalo yitenu zehuch zeyyitenu absence add additionally alakashiyah alav allow almost along altogether amount antidote anxiety appropriate ashari asher aside asked asking attending attention attracted avodah became become beginning believe ben betorat borei breakfast built chachamim chaytaigel chet children chukbehu classes colored commands confusion connected connecting contact continues continuing continuously contradiction conversation correspond couldnt day days decades dedicated demanded depth describes description develop developed developing development difficult diler dirasha disconnected dispel distant earlier effectively egil engage engrossed enough envision erase existence expose families far filled filling fix fixed focused forge fully gives god good grandchildren great guidance hachamim haegel haishs haover hapikudim haqamim hashalom hasidim hataagil haylik healthy hefetz hefzo heta high hinting hus identical idol ignored immediately important inability individuals infinite inspired interesting intermediary interpretation israel joseph kiim kittisav kizeh known lacked language lapikudim last later less level life live looking loving machasif machatita mahasif mahasit make mala masechet matters meaning means medicine member memory message middle mikubalim mind mitrash moreover morning mornings moving national necessary never night notion obvious open panicking parasha parts past pasuk path paused paying people per peshat pikudim pinpoint places praiseworthy preached preceded presence proverbial provide quickly quote rabbeinu rabbi rabbis rahel rather read realized realizing reasoning recounting referring refers regretted remembered remembering repeat replace replacement represented result saying seamless second seemingly sefer self several shall sin single situation somewhat speak speaking status strength structure suggest surprising surround symptoms tanchuma tashem tells tenu terms thought time together toh tradition tragic transitions trying ubtorato ulam ultimately understood uptorato uses valayla validated vision vulnerability wasnt weeks werent whens whose wisdom without woman wont words worth wrong yehgeyo yitinu yosef youre yourself zarah zem zey zeyi zeyitenu",
+ "words": 1661,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

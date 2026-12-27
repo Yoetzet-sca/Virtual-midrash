@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:xvq3v2h7t",
+ "title": "Chovot Halevavot: Why Torah Rewards Focus on Olam Hazeh",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why the Torah Mentions Olam Hazeh",
+   "about": "Hovot HaLebabot, Olam Hazeh, Olam Haba, Torah rewards"
+  },
+  {
+   "at": 99,
+   "title": "Speaking to a Child on His Level",
+   "about": "father and son, Mishnayot, candy, toy, instant gratification"
+  },
+  {
+   "at": 192,
+   "title": "Hashem Giving Graspable Rewards",
+   "about": "abstract Olam Haba, Orekh Yamim, physical rewards and punishments"
+  },
+  {
+   "at": 249,
+   "title": "Creating a Personal Reward System",
+   "about": "personal rewards, daf, masekhet, shelo lishma"
+  }
+ ],
+ "unsupported": [
+  "instead",
+  "complete",
+  "attend",
+  "mentions",
+  "creating"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains an explanation from Hovot HaLebabot for why the Torah speaks about rewards and punishments in Olam Hazeh instead of Olam Haba. He discusses how Hashem spoke to the Jewish people on their level, like a father giving a child a candy or toy for learning Mishnayot. Rabbi Mizrachi explains how a person can set up a personal reward system to push himself to complete a daf or attend class.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Rabbenu Bahya",
+  "Olam Hazeh and Olam Haba",
+  "Torah rewards and punishments",
+  "Educating children",
+  "Learning Mishnayot",
+  "Mitokh shelo lishma ba lishma"
+ ],
+ "questions": [
+  "Why does the Torah mention rewards in Olam Hazeh instead of Olam Haba?",
+  "How does a father encourage an eight-year-old child to learn Mishnayot?",
+  "Why did Hashem speak to the Jewish people on their level when giving the Torah?",
+  "How can a person use a reward system to push himself to complete a daf or attend class?"
+ ],
+ "quality": "good",
+ "terms": "torah yourself ulam hashem learn people able connect give person real reward tell youre level never proper son told youll abstract day dont drive ill sit theyre times understand weve buy child class come course didnt eyes father finish goes good haba habba hes himself immediate leshma living long masachet mature mind mishnah mishnayot physical places properly punishments reason refers rewards saying seems speak speaks special thats therefore time use week werent yichavot abah abba accepted accomplishing another anyways around ask azay baby babyish bal best black btahon candy cant chances chavot chayotzebaz chesed childs connected continues corner couldnt daaf deals dealt deep different difficult direct eight end even every experienced feel find focus gave gives god grasp gratification grow growing guide haam halevavoth happen hard hazer hazi head help helps hidden holding however imagine infuse instant itll jewish kibelet knew laavot learned life listen look main make mituch morning motivation olam old oreh ourselves paddick pane path piece punishment pushes receive refer referring rewarding seen shamayim shelo sometimes speech spoke supposed system take talk teach theres thinker third today toy trick trip trouble turn understanding vazat wants welcome whatever whats white whole wonderful wont yameen years young youve אבה בנו הקטן חומל כמו",
+ "words": 929,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

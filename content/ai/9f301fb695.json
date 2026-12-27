@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:e4jt54gd4",
+ "title": "Bitachon: Mitzvot Involving Others and L'Shem Shamayim",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Misvot Involving Other People",
+   "about": "bitahon sedaka honoring parents"
+  },
+  {
+   "at": 109,
+   "title": "Advice, Tefillin, and Hiding Misvot",
+   "about": "tefillin trust in Hashem public misvot"
+  },
+  {
+   "at": 202,
+   "title": "Doing Misvot L'Shem Shamayim",
+   "about": "reward praise from people kavanah"
+  },
+  {
+   "at": 253,
+   "title": "Rabbi Zusha at the Inn",
+   "about": "Rabbi Zusha wedding money lost money"
+  },
+  {
+   "at": 348,
+   "title": "Hashabat Abeda and Pure Intentions",
+   "about": "Hashabat Abeda ten percent l'shem shamayim"
+  }
+ ],
+ "unsupported": [
+  "area",
+  "else",
+  "pure",
+  "intentions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses having bitahon in the area of misvot that involve other people. He explains how to trust in Hashem when doing a misva for someone else and why a person should do misvot l'shem shamayim without praise. He also tells a story about Rabbi Zusha giving away his wedding money to help people in an inn.",
+ "subjects": [
+  "Bitahon in misvot involving others",
+  "Sedaka and teaching Torah",
+  "Hiding misvot from the public",
+  "Doing misvot l'shem shamayim",
+  "Problematic tefillin in shul",
+  "Hashabat Abeda",
+  "Story of Rabbi Zusha at the inn"
+ ],
+ "questions": [
+  "How does a person apply bitahon when doing misvot that involve other people?",
+  "What should a person do if a misva cannot be hidden from the public?",
+  "Why should someone avoid wanting praise from people when doing a misva?",
+  "Why did Rabbi Zusha ask for ten percent when returning the money?"
+ ],
+ "quality": "good",
+ "terms": "rabbi people person money gave mitzvah zusha hashem should went hes started told able find found mitzvot thank back dont favor help hide lost peoples asked away ben course eyes give inn involve lshem order reward saw shammai story tefillin tell thats time wedding whatever wrong adam already btahon cannot case choose class day finding gives good greater guy helping lashem look next others package pay required room sat section sees shouldnt somebody someone stopped took town whats youre abed abzusha act advice allow amor amount anim applies argue ask asking avavot bag bechira bin bitakhon bithahon bithar bless btshubah call cant chayabat chobot choice chose chuzed city clearly collecting come coming consider correct crazy curse decided dham distraught donated done embarrasses end ends everyone evolution exact exactly examples feel felt fifth fine formulate fruition full funny given giving great haanah habeda habedah halacha happen happy hashabbat hashavuat heard hearing heed hell hey hiding himself home honoring however hurt ill improperly includes infinitely involved ishtadlut item kavanah keep kept kholi larouche lchavero level loans looked lose loses losing make makom mekayim mercy midgay mind miriam morning moshe must named needed nishmat nizal number object obviously ones open outside parents passed paying persons place plan praise praising presented problem problematic proper properly public qadarud rabzusha rabzushas rav refuat rejoice rely remind respectfully return returning rub sameach scream screaming seaman secrets shabbat shahr shalom shamayim shara shemaim shemayin shul situation speaking starting student supposed sure surveil take taking tamah teaching torah troubled trust truth turkish types tzaddik tzedakah understood unfortunately vborah visit vivian vkam walked wanted wants wasnt wearing welcome without wonderful work worried wow yar yisrael yitzhak yourself zichut",
+ "words": 1335,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

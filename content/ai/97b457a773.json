@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2279718596",
+ "title": "VaYakhel: Patience",
+ "topic": "Perasha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shabbat and the Mishkan in Parashat Vayakhel",
+   "about": "opening pesukim, Shabbat, Mishkan, Rashi"
+  },
+  {
+   "at": 100,
+   "title": "Fixing the Sin of the Golden Calf",
+   "about": "impatience of Bnei Yisrael, tardiness of Moshe, building the calf"
+  },
+  {
+   "at": 214,
+   "title": "Shabbat as a Lesson in Patience",
+   "about": "pausing work on the seventh day, dedication, perseverance"
+  },
+  {
+   "at": 319,
+   "title": "Patience in Torah Study and Relationships",
+   "about": "morning study, phones, enduring connections"
+  },
+  {
+   "at": 422,
+   "title": "The Red Cow and Lasting Growth",
+   "about": "Parashat Para, Para Aduma, process of purity"
+  }
+ ],
+ "unsupported": [
+  "detailing",
+  "personal",
+  "depend",
+  "growth"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines why Parashat Vayakhel presents the misva of Shabbat right before detailing the construction of the Mishkan. He explains that both Shabbat and the Mishkan counter the impatience that led to the sin of the golden calf. He connects this lesson to Torah study and personal relationships, which depend on perseverance and patience.",
+ "subjects": [
+  "Parashat Vayakhel",
+  "Mishkan",
+  "Shabbat",
+  "Rashi",
+  "Sin of the golden calf",
+  "Patience and perseverance",
+  "Parashat Para",
+  "Para Aduma"
+ ],
+ "questions": [
+  "Why does Parashat Vayakhel begin with the misva of Shabbat?",
+  "How does the building of the Mishkan address the sin of the golden calf?",
+  "What does the command to rest on Shabbat teach about patience?",
+  "Why do personal relationships need time and patience to succeed?"
+ ],
+ "quality": "good",
+ "terms": "mishkan moshe shabbat calf parashat take patience yisrael golden immediate sin time wait bnai come egil needed place seventh took chet days even find haegel lesson mitzvah para perseverance relationship told torah begins beyond bnei build construction couldnt cow day deliberation didnt enduring feeling forth god good instead kitisa need ourselves people read relationships rest six speak today vayakel youll achievement adumah assume authentic bava bring building came cant decision dedicating dedication demand every fact feat fire first fixing genuine gold immediately impatience impatient important impurity kama masechet may men midst morning mother pause physical purity purpose red remind reminded seemingly study teaching tells thats theyll theyre three together topic understand vayakil wasnt week work ability absolute absolutely according action activities adom afterwards ago aharon amount answers appear appropriate appropriately artisans aside avodazara back backward baruch beautiful began best bnesel born boshesh brought chachamim chaita character cheta chukat cited classes collect comes coming command commanding connect context counteracted craftsmen crowning dapim daze defilement deliveries demonstrate depth description develop development devices digressing direction directly dont dozen dyes early efficiency efficient endeavor endeavors entirely erect exciting extension fabrics fail failing finished fix flaw focus focused focusing fulfilling furthermore giant glance governed grueling haam hahar hakadosh hakamim hand hazal hearts hinting homes hope idea imagined impact impetuousness information initiative instructing intense israel keeping kindle laredet last lasting later learning less light lives lomar long look mail make mandate mandated mastered maturity mephashim metals middle might min mind minds minutes moment moments mornings mountain myself necessity needing needs nonetheless nothing observing occasion often oftentimes ones opposite order others overrides owed parashot parties parts past paused pekudeh perfect pesukim phones pisukim planning process purely purify push put quicker rashi reality rectifying remedying reminding result sanctuary seeking segment sentence set several shoes should significant sinned solely someone sometimes speed spiritual spot sprinkling state steadfast step stop striving structure success successful suggest suggested taking tardy telling terumah tetzaveh threw tikkun true truly truth try underlying understanding upon vayar virtue vision waiting waking weave whereas wrongfully wrote yet yourself zapped",
+ "words": 1334,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

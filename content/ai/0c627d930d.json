@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:43879d44-ed9f-48f1-856c-9cc5ef20be73",
+ "title": "Zevaḥim 39 - Inner Offerings Require All Four Corners",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Laundering blood from a hatat",
+   "about": "Rav Papa, blood splattered on a garment, and proof from the Mishna"
+  },
+  {
+   "at": 160,
+   "title": "Ravina on the horn and base",
+   "about": "Distinguishing blood on the horn from blood fit for the base"
+  },
+  {
+   "at": 458,
+   "title": "Sprinkling on the inner altar",
+   "about": "Inner offerings requiring sprinklings on the parokhet and all four corners"
+  },
+  {
+   "at": 525,
+   "title": "Textual repetition in Vayikra",
+   "about": "Learning the requirement of all four corners from redundant words in chapter 4"
+  },
+  {
+   "at": 694,
+   "title": "Comparing different offerings",
+   "about": "Kohen Mashiach, communal offerings, Abodah Zarah, and holiday offerings"
+  },
+  {
+   "at": 882,
+   "title": "Semikha and shirayim",
+   "about": "Atonement when semikha or pouring blood on the yesod is missed"
+  }
+ ],
+ "unsupported": [
+  "passage",
+  "concerning",
+  "studies",
+  "verses",
+  "textual"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary analyzes a passage in Zebahim daf 39 regarding when blood from a korban hatat requires laundering if it splatters onto a garment. He explains Ravina's reading of the Mishna concerning blood from the horn and base of the altar. He then studies the verses in Vayikra requiring sprinklings on the parokhet and all four corners of the inner altar for atonement.",
+ "subjects": [
+  "Masekhet Zebahim daf 39",
+  "Laundering blood on a garment (kibus)",
+  "Rav Papa and Ravina",
+  "Inner altar (mizbeah hapenimi)",
+  "Four corners of the inner mizbeah",
+  "Sprinkling on the parokhet",
+  "Par for the community and Kohen Mashiach",
+  "Se'ir for Abodah Zarah",
+  "Semikha and pouring shirayim on the yesod"
+ ],
+ "questions": [
+  "When does hatat blood splattered onto a garment require laundering?",
+  "How does Ravina explain the Mishna's phrasing about the horn and the base of the altar?",
+  "Why must all four corners of the inner altar be sprinkled with blood to achieve atonement?",
+  "What is the law if an inner offering was brought without semikha or pouring the leftover blood on the base?"
+ ],
+ "quality": "good",
+ "terms": "onto thats required garment require blood four pasuk sprinklings corners mishnah dont laundering ready yesod already base launder makes min poured sense sprinkled sprinkling include miss mistake specific words community corner inside means outside still apply cup kohen korban learn make mina put rather seven youre although atone chatat falls first good horn horns keren kibus meaning mitzvah opinion placed rav second should since splatters terms yaaseh absolutely answer applied ask bring bringing case comes curtain even exactly fit fourth gadol holidays inner judges ken lists mamash mizbeach mizbech need next offering papa places previous proof prove referring splattered taon teach therefore theyre third three wouldnt always around avodazara bechom chodesh coming communal daf details didnt done eno extra following hachatat hechal kaasher ketoret kippur later laundered lechatat limiting literally maakivot makom mentioned methodology minah minakeren mizbacha occasion offerings ones pad parochet pod pour rabbi raoi rapa read reading regarding repeat rest rosh sair saying semichan shireim sin sprinkle sure tell telling types various vechiped vessel waiting word yom אלו accept adonai afterwards against ala almost altar altars alternate amen amrata animal anitaniyit anybody anytime anywhere asa asked assume atonement atones avad avod avpapa bahazaot baruch beforehand beget besides besmicha bid bounced bounces brought cant cases chachamim chad challenge chapter chatas chathats cleansed commandment common consistent continued correct cover covers decide detailed directly disqualified dripped ela elu esod everybody exclude excluded exclusive exegesis exegetical fact fell find fitting forgiven forth gets give given hapahs haraoi hashem hatat hayesod hayisod hazara hazat however idol implies includes inclusive inconsistency inconsistent individual inferred inferring islach items itself kalvachomer keded kippar known kol kolban konmashiach korbanot kurin lakeren lamed laws leftover leodam lpar maashirani majority mandatory masechet maseret meant minakedah minay minayasod minayisod missed mistakes mitzvot mizbecha must necessary nechemya nechemyah neck nitadz nothing optional others papas par parachatat pasu people person phrase pinimi plus point posel pot power process question quoted rau rauilayisod ravina ravinas redundant remainder remnant repeating repetition requirement requirements requires rule saire sanctuary savad saw sheen shiraim shirayim shows simicha siyir somehow start statement stop stops structure supposed taken talked tamodomar tet thank time times treat true tumah twice type using vayikra vchipar veamen venislach violate vnislach vshirayim wait wanted wash washing went whats without wordy worship yayesod years yesterday yet zevachim ומה חודש עבוד עזרה עשית ראית ראש רבות שרירים",
+ "words": 2515,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
