@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:5cb4d006-a43b-4882-b94d-02ec5cfe7bb8",
+ "title": "Avoda Zara 63 - Put It on My Tab",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Payment to a Zona and Sacrificial Restrictions",
+   "about": "zona payment animal korban designation"
+  },
+  {
+   "at": 183,
+   "title": "Acquiring Through Meshikha and Courtyard",
+   "about": "meshikha pulling courtyard collateral condition"
+  },
+  {
+   "at": 536,
+   "title": "Rabbi Yannai's Household and Shebi'it Debts",
+   "about": "Rabbi Yannai poor Shebi'it eighth year Rabbi Yohanan"
+  },
+  {
+   "at": 710,
+   "title": "Employer Paying for Workers' Food",
+   "about": "employer workers lunch grocery store Shebi'it"
+  },
+  {
+   "at": 938,
+   "title": "Store Tabs and Liens on Property",
+   "about": "open tab credit lien guarantor Rava"
+  },
+  {
+   "at": 1395,
+   "title": "Prepayment and Direct Delivery Interpretations",
+   "about": "Rav Pappa prepayment Rav Zebid Rav Yemar"
+  }
+ ],
+ "unsupported": [
+  "passages",
+  "repay",
+  "sacrificial",
+  "tabs",
+  "interpretations"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines baraita passages regarding payment given to a zona and whether that animal may be used for a sacrifice. He analyzes why the household of Rabbi Yannai was permitted to repay borrowed Shebi'it produce with eighth-year produce. The discussion addresses whether an employer paying a grocery store tab for his workers' food transfers the status of Shebi'it to his payment.",
+ "subjects": [
+  "Payment to a zona for a korban",
+  "Meshikha and non-Jewish acquisition",
+  "Courtyard acquisition with conditional collateral",
+  "House of Rabbi Yannai",
+  "Debts involving Shebi'it produce",
+  "Rabbi Yohanan",
+  "Rav Sheshet",
+  "Employer paying a grocery tab for workers",
+  "Guarantor and liens according to Rava",
+  "Explanations of Rav Pappa and Rav Yemar"
+ ],
+ "questions": [
+  "When is an animal given to a prostitute prohibited from being brought as a sacrifice?",
+  "How can a person acquire an animal without physically pulling it?",
+  "Why was the household of Rabbi Yannai allowed to repay borrowed Shebi'it produce with eighth-year produce?",
+  "Does an employer create an issue of Shebi'it when paying a grocery store for food eaten by workers?"
+ ],
+ "quality": "good",
+ "terms": "sheep store case back pay thats coin owner even hes money boss later prohibited take time permitted shivit drink eat produce property sin already doesnt give payment therefore workers year grocery dont giving problem theyre acquire didnt exchange gives courtyard paying true baraita food lien loan theres acquires another credit debt goes lamb prohibition should since tab though whatever zona answer cash first gave heres jew make open pays rather rav second shiviit talking tells took words youre animal come comes designated eighth employer generally house instead people person saying services takes wednesday years alone borrowed braitha challenge deduct designate dinar directly distinction employee immediately jewish law listen lunch owes physically point poor pull regular simple someone taking telu together totally use act always ask barter becomes brayta bring buy came certainly chiv commerce considered day fact fine grocer however ill intercourse members monday paid put rabbi reading saw seems seventh shes sinned sins status used ushtu vechlu without works worry youll afterwards although amar applies around become beforehand beraita bill bni borrow brings brought buying cases certain change days delivers different disconnected employees exactly explain explanation favor fit forbidden free given good grown guarantee guarantor guy hafapa happens himself holding home hundred item items korban kosher maaseh man matter might obviously order originally owe particular pulling pulls rava rebbe record regularly restrictions salad sheshat shevite shivite shviit somewhere storekeeper sure taught telling three transfer wait went written yemar yesterday yet yohanan according acquired adetane adonai allowed amad amarla amen answered approved asked ate authorizes automatically backyard baita bar barayta baraytas baruch belong betaleze bnis borrowing bought braita breitah breitahs calculate call cannot cant charge chista chooses clear clearly closer coins collateral collect coming complicated condition consider contradiction contradicts correct couldnt counter create creates deliver dependent destroy difference dollar donkey drivers effect else engage everybody everyone explaining family father field figuring finer front fruit furthermore general getting guys haala hacha hamichasar hand happen hashayi indebted keep keeps kegon kenyan laborers land leaned left lender leniency lent leolam lerav leteneh limited line long lots lunchtime maasad makes matthew mayhave meshichah mibaele mishicha miyachit moment monetary nesech nesek non nothing number objected occasion ochanan opposite original owns papa papas period perishable physical piece place pointing prepaid problematic prohibitions prostitute providing reason reconcile render requirement resolves responsibility responsible restaurant restaurants restricted retroactively sacrifice sandwich send separate seu sheviit sheviyit shibudah shikdim shivait shivii shows simply single sinning sometime soon sounds specific spend sufficiently sunday suu taken talk teaches theyd thus till tomorrow torah trading transferred transferring understand unless vamen vchi verifying versus wallet wasnt whereas whether window worth wrong yahi yai yanai yayin zeh zeviit",
+ "words": 4089,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

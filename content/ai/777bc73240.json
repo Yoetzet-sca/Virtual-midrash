@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:2kqm24ah3",
+ "title": "Chovos Halevavos Shaar Habitachon: The Advantage Over the Alchemist",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Alchemist's Two Approaches",
+   "about": "Hobot HaLebabot, ba'al bitahon, storing gold versus making it as needed"
+  },
+  {
+   "at": 95,
+   "title": "Constant Anxiety of the Alchemist",
+   "about": "fear of authorities, robbery, missing materials, trust in Hashem"
+  },
+  {
+   "at": 142,
+   "title": "Divine Nourishment in the Womb",
+   "about": "Hashem providing parnasah, child nourished through the mother"
+  },
+  {
+   "at": 188,
+   "title": "A Chick Inside an Egg",
+   "about": "sustenance without an entrance, birds and sea creatures"
+  },
+  {
+   "at": 236,
+   "title": "Kefirim Rashu and the Power of Bitahon",
+   "about": "lions going hungry, Dorshe Hashem, relying on Hashem over a cash cow"
+  }
+ ],
+ "unsupported": [
+  "halebabot",
+  "contrasts",
+  "constant",
+  "anxiety",
+  "bulk",
+  "producing",
+  "security",
+  "relies",
+  "entirely",
+  "illustrates",
+  "sustenance",
+  "creation",
+  "developing",
+  "nature",
+  "approaches",
+  "nourishment",
+  "kefirim"
+ ],
+ "claims": [
+  "Rabbi Mizrachi explains the fourth advantage of a ba'al bitahon over an alchemist according to Sefer Hobot HaLebabot, Sha'ar HaBitahon. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi explains the fourth advantage of a ba'al bitahon over an alchemist according to Sefer Hobot HaLebabot, Sha'ar HaBitahon. He contrasts the constant anxiety of an alchemist, whether storing gold in bulk or producing it as needed, with the security of one who relies entirely on Hashem for parnasah. The class illustrates divine sustenance through examples in creation, such as a child in the womb, a developing chick inside an egg, and animals in nature.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Ba'al bitahon",
+  "The alchemist",
+  "Parnasah",
+  "Nourishment of a fetus in the womb",
+  "Development of a chick in an egg",
+  "Kefirim rashu vera'ebu"
+ ],
+ "questions": [
+  "What is the fourth advantage of a ba'al bitahon over an alchemist according to Hobot HaLebabot?",
+  "Why does an alchemist experience fear and worry regardless of how he manages his gold?",
+  "How does the development of an embryo or a chick demonstrate Hashem's ability to sustain life?",
+  "How does trusting in Hashem grant a person peace of mind regarding livelihood?"
+ ],
+ "quality": "poor",
+ "terms": "hashem hes money time gold always supports worried alchemist egg needs trust chick days doesnt every food good however makes place strong support turn wants able advantage baby bar bithahon brings btachon cash cow day either evidence example greatest house inside keeps mother person relying someone sometimes source stainless steel strength therefore theres theyll turns whats worry abavot abilities absolutely against alevavot amount animals another ant anywhere authorities avod baal bars behooves believe benefits birds bitachon bye cant chemicals chicken child chobot chol class come completely concepts creatures cubs cut dorshe entrance exact examples fear feed find first fish forget fourth full give gives grow grows havot himself home hungry jungle keep kepirim kitchen lacking lacks large learn lion make may metal metals mikha morning mothers never nourishes number parnasah parnassah paths pesuk plain potential power prepares quantity questions rashu rely rob sea seek sefir sheara should sits sky small smallest somebody stores strongest structure studying supported takes thats theyre tiles tiny tov tree trouble trusts uses vodul vraebu weakness welcome wills wings womb wonderful world worrying yachseru yet",
+ "words": 730,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
