@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:7365d8fa-f835-4125-a2e5-147476625ce2",
+ "title": "Avoda Zara 45 - Over the Hills",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mountains and Hills Worshipped as Idols",
+   "about": "Mishna on mountains, hills, gold and silver coverings, verses in Debarim"
+  },
+  {
+   "at": 295,
+   "title": "Human Involvement and Asherah Trees",
+   "about": "Rabbi Yose HaGelili, trees versus mountains, human involvement"
+  },
+  {
+   "at": 485,
+   "title": "Gold Coatings and Rami bar Hama",
+   "about": "Rami bar Hama, Resh Lakish, coatings of gold or silver on mountains"
+  },
+  {
+   "at": 641,
+   "title": "Trees Worshipped After Planting",
+   "about": "Rav Sheshet, trees planted for regular use, Rabbi Yose ben Yehuda"
+  },
+  {
+   "at": 1222,
+   "title": "Sequence for Uprooting Idolatry",
+   "about": "Rabbi Yehoshua ben Levi, Rav Huna, cutting idols, chasing enemies, burning"
+  },
+  {
+   "at": 1483,
+   "title": "Derogatory Nicknames for Idols",
+   "about": "Giving mocking names, Bet Galya, Bet Karya, En Kol, En Kos"
+  }
+ ],
+ "unsupported": [
+  "debates",
+  "tannaim",
+  "amoraim",
+  "procedure",
+  "requirement",
+  "hama",
+  "sequence"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the Mishna and Gemara in Abodah Zarah discussing whether mountains, hills, and trees worshipped by idolaters become prohibited. He examines debates between the Tannaim and Amoraim regarding human involvement, gold coatings on a mountain, and trees worshipped after planting. He also discusses the procedure for destroying idols and the requirement to give them derogatory nicknames.",
+ "subjects": [
+  "Masekhet Abodah Zarah",
+  "Mountains and hills worshipped as idols",
+  "Human involvement in idolatry",
+  "Gold coating on a mountain",
+  "Trees worshipped after planting",
+  "Rabbi Yose HaGelili and Rabbi Akiva",
+  "Rabbi Yose ben Yehuda",
+  "Rabbi Yehoshua ben Levi and Rav Huna",
+  "Derogatory nicknames for idols"
+ ],
+ "questions": [
+  "Are mountains and hills worshipped as idols prohibited or permitted for Jews to use?",
+  "Why does the Gemara treat a mountain differently from an asherah tree?",
+  "What is the status of gold or silver that coats a worshipped mountain?",
+  "What sequence did B'nai Yisrael follow when destroying idols during war?",
+  "Why does the Gemara mandate giving derogatory nicknames to idols?"
+ ],
+ "quality": "good",
+ "terms": "tree pasuk mountain thats prohibited should burn planted even name need cut take call coating destroy fun give gold itself make regular silver use already explain first idol language might mountains permitted rabbis teach trees worshipped derogatory dont double elohim hills house human idolater idolatry land making nice part place rabbi saying since themselves asherah back chapter comes difference different doesnt enemy extra fully gods hashem hes idols instead involvement law learning nickname prescribed rav roots theres upon youre לישבח abhor agrees altars ask asking change come conquering covet create detest devarim distinction earth else end everybody explains eye figuratively fire good hill however idolatrous ill known laudatory learn mention names never nicknames order pillars praise process quickly quoted relevant seems smash source sources takes talk tanakhama teaching time treat war whats words worship written youll אדם הגvaot והנח ידה יחו שיש תפיסת abdileh abominable abomination according adonai agree agreeing akima akiva amen ancient answer approach arguing argument attitude avado ayin bad badaitha banan barchama baruch basic basof become becomes begin ben bnai bnayta bowed braita brightah bring burned burning burnt called cant case changes cherem coats coded coming connected conquers continuation correct cutting decide decided derivation deriving destroyed destroying didnt differently digging disagreeing discussion disgusting eastern either elevating elevation eli enemies enough ensnared ensuing every example examples explaining explicitly fact find finish fit follow follows gemara gemini giving god goes greek grew growing halacha heads hiking himself humans huna idea idolaters ilan images include indeed initial initially intro israel jew kamipalge kill kos leafy learns leave leaves leolam less lest levi literally look luxuriant matter meaning means minute misfat mishnah months nai nashirah natural naturally near neutral next obviously padaita peace people person pesukim phrases physical plain plant planting please positive precedes previous probably put quarry quiet quite quoting rami rather rebiyas rebiyoseg rebiyuda reconstituted remain rid run sacred sacrificed saw seeing segelim served shade shashat shenetolu sheshats shred shulubi similar someone sometimes son sounds spin statue step still strong stuff surface talking talks tapim teaches tear tegadeon therefore theyre thorn though three together top towards turns underground uproot uprooting vachabi vashara vashim veamen veda verse wait wanted wants went wherever wonder wouldnt years yehuda yisrael yoseb yoseh yoshea yourself אלה אלוה אסור אסורים בריתה גליל ההרים התך וזהב וכל ולא ומה וניטסתם ושיברתם חסקת יוסף כסף לגנאי מוטרים מזבותם מזבחותם עליהם פנה רים שנאמר שעלה תחמוד",
+ "words": 2392,
+ "language": "fa",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

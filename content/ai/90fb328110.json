@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ci3p6ijc4",
+ "title": "Maamar HaBitachon: Worrying About Tomorrow and Parnasa",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Beit HaLevi and the Lesson of the Man",
+   "about": "commandment of bitachon, the jug of man, relying on Hashem"
+  },
+  {
+   "at": 107,
+   "title": "Worrying About Tomorrow",
+   "about": "Hashem in control, new parnasa from Shamayim, lack of emunah"
+  },
+  {
+   "at": 157,
+   "title": "Hakham David Laniado and Sedaka",
+   "about": "story from Yosef Raphul, emptying pockets at night, trusting Hashem"
+  },
+  {
+   "at": 204,
+   "title": "Bitachon and Children's Future",
+   "about": "fear of college and jobs, schools with Torah, parnasa from Hashem"
+  }
+ ],
+ "unsupported": [
+  "speaks",
+  "taught",
+  "rely",
+  "rather",
+  "recounts",
+  "livelihood",
+  "stop",
+  "directing",
+  "toward"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi speaks about the Beit HaLevi on bitachon and the lesson of the man, which taught the people to rely on Hashem each day rather than worry about tomorrow. He recounts a story of Hakham David Laniado, who emptied his pockets to sedaka every evening with trust that Hashem would send parnasa the next day. Rabbi Mizrachi also explains that worry over future livelihood should not stop parents from directing their children toward Torah.",
+ "subjects": [
+  "Beit HaLevi",
+  "Bitachon",
+  "Emunah",
+  "The man",
+  "Parnasa",
+  "Hakham David Laniado",
+  "Sedaka",
+  "Raising children in Torah"
+ ],
+ "questions": [
+  "What lesson about parnasa does the jug of the man teach?",
+  "Why does worrying about tomorrow reflect a lack of emunah?",
+  "What did Hakham David Laniado do with his extra money at the end of every day?",
+  "How does bitachon relate to decisions about Torah schooling for children?"
+ ],
+ "quality": "good",
+ "terms": "hashem day man tomorrow person torah bitachon every people worry ben children david give levim lin new parnassah rabbi take today yaddo bithachon chacham class commandment connecting control days doesnt dont end good grow hows known lack level live message money morning moshe need paisuk places pockets put remember should someone son thats theres times weve whats worries yerushalayim aaron able according affect alava allowed alone anyone aron asks attain azzeh become beit best bible bread came care charity chaybat close college comes coming commanded concept connected considered course decide decrees didnt discussing eat empty emunah even extra fear feels fill fire focused future gave goes grandfather halevi ham hamdavidu hashems hashulamit heard helping hes high imunah interesting job jug keep kids kilo knew knows lacks laniyados laura lekaneh less lev leviah linyar maamara make mazav means men meryem messages minash month next nogea obviously panacea parnasah pasuk point poskim push raising raphul ratz refrain refugee salma sam save school sefer sending set shad shaloms shammai shemai shows sometimes spoken story strive studying survive sustain sustained talks teach tells themselves therefore tidvak tissue todays trusts tzedakah wanted ways welcome whatever wonderful worth yadav yitzhak yosef young",
+ "words": 721,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
