@@ -1,0 +1,85 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:f32nrh6es",
+ "title": "Chovot HaLevavot: Seven Conditions of Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of the Initial Conditions of Bitahon",
+   "about": "Hovot HaLevavot and previous conditions"
+  },
+  {
+   "at": 50,
+   "title": "The Sixth Condition: Complete Submission to Hashem",
+   "about": "control and jurisdiction"
+  },
+  {
+   "at": 100,
+   "title": "The Prisoner Analogy and Total Reliance",
+   "about": "analogy of jail and father"
+  },
+  {
+   "at": 146,
+   "title": "The Seventh Condition: Baal Hesed Betakhlit",
+   "about": "Hashem as Siba and ultimate kindness"
+  },
+  {
+   "at": 204,
+   "title": "Trusting in Hashem Regardless of Merit",
+   "about": "unconditional hesed and sin"
+  },
+  {
+   "at": 261,
+   "title": "Accepting Decrees and Judging Hashem Favorably",
+   "about": "contentment with gezerot and favorable judgment"
+  }
+ ],
+ "unsupported": [
+  "placing",
+  "shaar",
+  "habitahon",
+  "ultimate",
+  "regardless",
+  "merit",
+  "perspective",
+  "accept",
+  "decrees",
+  "actions",
+  "initial",
+  "submission",
+  "prisoner",
+  "analogy",
+  "reliance",
+  "accepting"
+ ],
+ "claims": [
+  "Rabbi Mizrachi goes through the concluding conditions for placing one's trust in Hashem from Hovot HaLevavot, Shaar HaBitahon. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi goes through the concluding conditions for placing one's trust in Hashem from Hovot HaLevavot, Shaar HaBitahon. He discusses being completely under Hashem's jurisdiction and recognizing Hashem as the ultimate source of continuous hesed regardless of merit. The class explains how this perspective allows a person to accept Hashem's decrees and judge all His actions favorably.",
+ "subjects": [
+  "Hovot HaLevavot",
+  "Shaar HaBitahon",
+  "Conditions of bitahon",
+  "Analogy of a prisoner in jail",
+  "Siba and Misobeb",
+  "Baal Hesed Betakhlit",
+  "Unconditional hesed of Hashem",
+  "Being content with divine decrees",
+  "Judging Hashem favorably"
+ ],
+ "questions": [
+  "Why must someone be completely under Hashem's jurisdiction to truly trust Him?",
+  "What does the example of a prisoner teach about relying on Hashem?",
+  "How does knowing that Hashem is the ultimate doer of hesed affect our bitahon when we feel undeserving?",
+  "Why should a person judge Hashem favorably even when circumstances seem unfair?"
+ ],
+ "quality": "poor",
+ "terms": "hashem hes person deserve father life care chesed even given properly someone trust able dont good powerful truly whats whether always class completely control every feel help however knows may never seven speak take weve youll youre ability aspect baal back ben best bitachon btachon chobot concept conditions content controls day different example favorably form fully happens jail judge loves master number order people pure shahr taking thank therefore understand whos writes affect agorema alevavot almost amo around avod avot ball bat bater betachlip betachlit bhashem called cares cause certain chavod chavot chaya chaz cholei close come condition constantly contains continue course deserves doer doesnt donated dropped elevavot elia ends fair finds five focus following gezerah gezerot give goes halevavot happen hashalom hashems helped hurt important jumps jurisdiction knowing led lelu levels line lives locked long look lora lose loses mazab means mentioned middot middots might miriam misobeb morning moshe nishmat obviously ourselves persons possession possible reason recognizes rfuash rule running rvivim salma second seventh sfer shavii shirema siba sight sinned situation sixth sometimes spoken step stop studying takes telling thats theres though times todays totally traits trusting uses walking wanted watching welcome whatever wonder wonderful world yichavot yisrael yitzhak yourself אותו בכל דינהו ולדון ולהיות זכות לכף מגזרותיו מרוצה",
+ "words": 916,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

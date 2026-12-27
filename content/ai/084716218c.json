@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:72d804dd-e94d-49ca-ae00-ff28193f67fa",
+ "title": "Avoda Zara 72 - The Siphon: Not Just",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Fixing a Price for Transactions",
+   "about": "Rav Yosef, Abaye, proof from donkey drivers"
+  },
+  {
+   "at": 492,
+   "title": "Offer of Higher Money for Land",
+   "about": "Rav Kahana, 100 dinar offer, 120 dinar offer"
+  },
+  {
+   "at": 676,
+   "title": "Assessment by Three or Four People",
+   "about": "Bet Din, majority, expert assessors"
+  },
+  {
+   "at": 867,
+   "title": "Mishnah on Funnels and Pouring Wine",
+   "about": "Kosher wine, non-Jew jug, remnant on funnel"
+  },
+  {
+   "at": 975,
+   "title": "Liquid Streams in Tumah and Tahara",
+   "about": "Mishnah in Teharot, mikveh, moving water"
+  },
+  {
+   "at": 1256,
+   "title": "Stream Connections in Yayin Nesek",
+   "about": "Rav Huna, nisok, proofs and refutations"
+  },
+  {
+   "at": 2029,
+   "title": "Instructions for Wine Pourers",
+   "about": "Rav Chisda, pouring in splashes, non-Jewish helpers"
+  },
+  {
+   "at": 2111,
+   "title": "Siphons and Shared Drinking Vessels",
+   "about": "Large tube, small tube, vacuum, drinking with straws"
+  }
+ ],
+ "unsupported": [
+  "disputes",
+  "instructions",
+  "shared"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary discusses whether a transaction requires fixing a price and analyzes disputes about setting land prices through assessors. He examines whether a flowing liquid stream forms a connection regarding wine and tumah. He also explores cases of pouring wine, using a siphon, and drinking through tubes with non-Jews.",
+ "subjects": [
+  "Fixing a price in transactions",
+  "Assessment of land value by assessors",
+  "Nisok and liquid stream connections",
+  "Tumah and Tahara with water flows",
+  "Pouring wine into a non-Jew's vessel",
+  "Yayin Nesek and kosher wine",
+  "Pouring with interruptions",
+  "Siphoning wine with tubes",
+  "Drinking wine from multi-tube vessels"
+ ],
+ "questions": [
+  "Does an agreement to sell land count as a final transaction if no price was fixed?",
+  "What happens if a buyer asks for more expert assessors to set a sale price?",
+  "Is a liquid stream of wine considered a connection between vessels?",
+  "Why did Rav Chisda advise pouring wine with interruptions when filling a non-Jew's vessel?",
+  "Can a Jew share a multi-tube drinking vessel with non-Jews?"
+ ],
+ "quality": "good",
+ "terms": "wine thats jew prohibited price stream non pouring funnel connection sell jug liquid mishnah vessel youre transaction first kosher people proof barrel therefore even make buyer hes still connected three considered drinking fix permitted rav second someone case comes mikveh point dont take time tumah whats assessors betin final flow four good top water whatever another become didnt flowing goes jews pour remains upper guy house infer long moist remnant should stop tameh whole yayin bottom cannot derive donkey hose land lower measure money since snow talking use yet already belongs bring drink halacha however makes measured need possession put rather seah seller selling sold tahara theres though together tube upstream air back baraita better came certain change chistah coming continuous decide drop else esech expert higher ill incline isnt jewish law level made measuring merchandise mind moving nesech order pool poured prohibition question sale shoulders source tamay theyre took touched try wasnt words according account against agree amount apply around big brought cant carrying cistern come connecting deciding different doesnt either end fact falling fill fish fixed fixing floor forbidden gemara idolatry inside item itself large logic majority mid nesich next opposite owned party person pours rava regarding rest sense small stops suck teaching tells tubes used went without wouldnt yai abaye agreed amad amar areas ask asking assessed assessment avkana becomes body bottle brings buy buyers buying carried cases certainly chibur compelled conclude connect container continues contraption dinar discuss ditnan donkeys downstream echiyah enough entire ever evidently extra fine flour following form full gave getting gezera give gravity group guarantee halakha help hold home hunah immediately itll labaye laws lip masechet may middle might mix mouth necessarily necessary nesek nitzok number opinion otherwise papa part pekod planning pond pourers pulls rabanan rabbis ravuna reaches read ready reason rebi resha rule running school sefa separate set shema siphon slope standing story straw straws streaming strength stringent sure tahod takes tank taught tell tenan told touch touches touching treating true unless usually vacuum wait wet whether whos wont workers yain yosef youll abanan abayeh able accept accepting accomplished acquire acquired acquires acquisition addressing adinan adonai advice afterwards agishta agreeing ahead akom allah allow along always amen anasuhu answer answered anyway ashboden asked asks assess assume assuming avod avodah avunah away azara backwards backwash baha barrels baruch based bene benefiting bible billion binding bor bought called cellars chamra chavit chibor circumstance city claim clear clearly complete completed conclusion connector consider consistent continue continued continuing contradiction count created daasir day deal decided definite delay difference dimakev dinahu dip direction directly disagree disagreed discussion downward downwards drank drawn drivers driveway effort element elements empty emptying esek everybody everybodys evident exact exactly example exchanged exclude experts explain fast figured filled filling find findings flower follow force fresh friend friends fully furthermore garir gemini general gets gishta given giving ground guaranteed guaranteeing guard haizuzeh hand handkerchief hanisok happens happy hard hasich hatam heres himself hoses hribur huna hunahs hundred idea idolatrous immersed important include inferences inferred initial interrupting interruptions kahana kai kalacha kama kana katafres katefe katufe kedekam keep kelim kenyan knowledge kom laborers lanu lapasak lav learn least lechamra legal legoyim lenient leolam less lift lifted litokho litu loaded look looking lots madad major manuscripts masichet massechat match meadem means meant measech measures midr million minan mixes moisture moment must mutad mutar nachman nahar najus narrow nesih nevertheless nisok nobody offered official oil ones open opposing oral origin owner pasa perform perhaps picture piece place precisely predictable prevent privited problem process professional proficient purchaser quite quoted rabah rabahuna ravah reasons recommend related relevant remained require reshkaluta resting reuse revert rightful rim sage sato saviyata saying section seems sefavda sells selochito semiyah sephah setting shalopasak shana shareh sheara shepechat side sidewalk siphoned sitting slowly sometimes somewhere son soon sounds splash splashes spot start started starts stated statement status streams stringency student stuff sufficient sur swishes swishing system tadot taharah taken taking tamavasudin tamdeku tane tanks tanya tashemah teach teaches technically teharot temporarily thank themselves thinking third thought throw tired tofeach towards transfer truth tuma tumatahara ubat umashket unforeseen unit using utensil valid veamen vedayta veha vessels walk wanting wants waterfall winding wrong yaakov yahin yahya yainese years yen yenesich yin yohua youd yourself zarah zoos",
+ "words": 6088,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

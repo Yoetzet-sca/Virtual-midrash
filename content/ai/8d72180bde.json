@@ -1,0 +1,91 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:f212d9c0-056d-4fbf-bc88-1f7b617c5f3a",
+ "title": "Avoda Zara 71 - When Does a Seal Break the Deal?",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Wine Barrels When an Army Enters a City",
+   "about": "open and sealed barrels during peace and war"
+  },
+  {
+   "at": 219,
+   "title": "Paying Jewish Workers with Yayin Nesek",
+   "about": "accepting or rejecting barrels of wine as wages"
+  },
+  {
+   "at": 349,
+   "title": "Paying Taxes Through an Agent",
+   "about": "sending a non-Jew to pay a tax collector"
+  },
+  {
+   "at": 491,
+   "title": "Setting Prices Before Measuring Wine",
+   "about": "fixing the price before pouring wine for a buyer"
+  },
+  {
+   "at": 682,
+   "title": "Pulling an Object as an Acquisition",
+   "about": "Amemar on whether pulling acquires for a non-Jew"
+  },
+  {
+   "at": 802,
+   "title": "Rav's Advice to Wine Sellers",
+   "about": "taking money before pouring wine into a buyer vessel"
+  },
+  {
+   "at": 1263,
+   "title": "Liquid Streams and Buyer Vessels",
+   "about": "whether a stream connects and vessel acquisition in a shop"
+  },
+  {
+   "at": 1533,
+   "title": "Ruling of Rabban Shimon ben Gamliel",
+   "about": "wine mixtures and paying for forbidden wine"
+  },
+  {
+   "at": 1752,
+   "title": "Metal Scraps and Noahide Theft",
+   "about": "buying scraps with an idol and Noahide rules"
+  }
+ ],
+ "unsupported": [
+  "rules",
+  "times",
+  "object",
+  "guidance",
+  "receiving",
+  "agent",
+  "setting",
+  "ruling"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the rules of wine barrels when an army enters a city during peacetime and times of war. He explores whether pulling an object completes an acquisition for a non-Jew according to Amemar and other rabbis. He also analyzes Rav's guidance to wine sellers regarding receiving money before pouring wine into a buyer's vessel.",
+ "subjects": [
+  "Wine barrels in times of war",
+  "Yayin nesek payment to Jewish workers",
+  "Appointing an agent to pay a tax collector",
+  "Pulling an item as an acquisition",
+  "Amemar on gentile acquisition",
+  "Rav's advice to wine sellers",
+  "Liquid streams and connection",
+  "Rabban Shimon ben Gamliel on wine",
+  "Noahide theft laws"
+ ],
+ "questions": [
+  "What is the status of wine barrels when an army enters a town?",
+  "Can a Jewish worker reject a payment of yayin nesek before it enters his possession?",
+  "Does pulling an item complete an acquisition for a non-Jew?",
+  "Why did Rav tell wine sellers to collect money before measuring out wine?",
+  "How does a vessel acquire items when placed in another person's shop?"
+ ],
+ "quality": "good",
+ "terms": "jew money non thats yayin rav transaction nesek take wine first make youre already hes pay pulling case doesnt esech give barrels explain fact paid possession accepting acquired acquisition afterwards amemar barrel become dont enters even floor holding means mishnah never open permitted should tell vessel yainesach accept acquires advice allowed assume back becomes benefit cannot cant else gamliel loan matter noahide payment pouring precisely price problem prohibited proof return sell according acquire advance another asheh ask assuming baraita begin ben buyer cash challenge city come comes commissary completed connection continues derive didnt direct dollar domain done drink follow following gave giving hand however immediately indirect instead item jewish liquid logic measure messenger nanju paying pour pours pulls rab resha saying second shopkeepers similar since stead steals stream sure takes taking talking tax theyre thief throw took touch use workers תאמה acquiring against amad amale amemad amishnah answer answering army around asher assumes avale avav barayta basket becoming begoi behalf belong belonged benefiting boss bring causing certainly change collector concept conclusive consistent continuation controversy courtyard damya dead death difference dinad disagree distinction distress drop effective effectuates elses entered esha exactly example except exchange explaining final finalized fits fix fixed form gentiles getting gifts gives goes haoser happened happens hashe hashems heres home huge idol implies important jews kamat killed konah laoser late later law leha leteni libation limitation line live makes measures mentioned meshicha metal might military min minds moment must nanja nesich nezich obviously omelo ones owe owns peacetime penalty person please pocket possess possibility pull pulled questioning raban rabban rabbi rabs ravs reason reject represent rest retract returning salary scraps sea seems seller selling sending sends sense set shavon shimon shop shows simply someone soon space stealing still takhtai teaches technically tells theft therefore theres though told top understand unit vessels wait whats whether whole within work worker worth yai yain yaines yet youll אמה הלכה יחי כרבן מידיהו ספה שמון",
+ "words": 2129,
+ "language": "fa",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

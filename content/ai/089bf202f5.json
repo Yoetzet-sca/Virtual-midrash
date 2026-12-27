@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:tdbdpdd76",
+ "title": "Chovot Halevavot: Bitachon and Traveling for Parnasa",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Benefit of Bitahon Regarding Travel",
+   "about": "Hovot HaLebabot, Sha'ar HaBitahon, weakening on the road, Tehillim"
+  },
+  {
+   "at": 55,
+   "title": "A Servant of Hashem Travels to the Far East",
+   "about": "story of business travel, serving Hashem, reaching a distant city"
+  },
+  {
+   "at": 108,
+   "title": "Conversation with an Idol Worshiper",
+   "about": "critique of wooden idol, response of the idol worshiper"
+  },
+  {
+   "at": 154,
+   "title": "The Contradiction of Traveling for Sustenance",
+   "about": "Hashem as sole provider, idol worshiper questioning the journey for parnasa"
+  },
+  {
+   "at": 202,
+   "title": "Accepting the Musar and Strengthening Bitahon",
+   "about": "returning home, bitahon everywhere, Hashem providing parnasa"
+  }
+ ],
+ "unsupported": [
+  "recounts",
+  "servant",
+  "challenged",
+  "illustrates",
+  "spares",
+  "physical",
+  "distant",
+  "referencing",
+  "highlights",
+  "sustains",
+  "provide",
+  "musar"
+ ],
+ "claims": [
+  "Rabbi Mizrachi recounts a story of a servant of Hashem who traveled to the Far East for business and was challenged by an idol worshiper about his trust in Hashem. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi recounts a story of a servant of Hashem who traveled to the Far East for business and was challenged by an idol worshiper about his trust in Hashem. The discussion illustrates how bitahon spares a person from the physical wear of traveling distant roads for parnasa, referencing a verse from Tehillim. The lesson highlights that Hashem sustains all life and can provide sustenance wherever a person may be.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Bitahon",
+  "Parnasa",
+  "Traveling for parnasa",
+  "Tehillim",
+  "Story of the servant of Hashem and an idol worshiper",
+  "Hashem as the sole provider of sustenance"
+ ],
+ "questions": [
+  "How does having bitahon protect a person from the physical wear of traveling?",
+  "Why did an idol worshiper challenge a servant of Hashem about traveling far for parnasa?",
+  "Can Hashem provide a person with sustenance without them having to travel far from home?",
+  "What lesson did the servant of Hashem learn from his encounter in the Far East?"
+ ],
+ "quality": "poor",
+ "terms": "hashem person dont idol told youre far need order anywhere business certain city god someone stay time travel able believe brings calls class days east find foolish hes home hospital man parnasah people send served strength support tells thats trip worship worshipper accepted actions afflicted air another asad back ben benefit bitachon bitahun bittachon blinded body bothers btahon came chobot closer common continues contradict conversation course created day drawn end ever exactly family farnassah following gives good grueling habtahon hakol hamechalke hamefarnes havavot help high himself however israq kamohu land layechidi leiluin level life line lord may mechalkeh mefarnes mentioned meshmat morning moshe musa must necessary never nevorah nowadays padna panasach parnassah parsuk period persons pirushim place places president pull put religious required rfashma road roads salma saves saying search seemingly serious service shaar sheen sheenkamor shortened singular source starting story struck supporter sustenance tehillim telling times todays took traveled true truly trust understand uvde weakened wears welcome went weve wherever wonderful wooden words worked world worshiper yachol yechidi",
+ "words": 622,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

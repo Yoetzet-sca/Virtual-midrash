@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:3d8f22c7-1b04-4935-95b4-56b54a1146be",
+ "title": "Avoda Zara 67 - Leaves a Bad Taste",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Vinegar in Hot and Cold Beans",
+   "about": "Shemuel, noten ta'am lifgam, split beans, temperature"
+  },
+  {
+   "at": 220,
+   "title": "Multiple Factors Contributing to Bad Taste",
+   "about": "Resh Lakish, over-salted food, inedible mixtures"
+  },
+  {
+   "at": 400,
+   "title": "Ta'amo U-Mamasho and Lashes",
+   "about": "Rabbi Yohanan, kezayit bikhdei akhilat peras, riba"
+  },
+  {
+   "at": 723,
+   "title": "Rabbi Meir and Rabbi Shimon on Bad Flavor",
+   "about": "Abaye, Resh Lakish, permitted or prohibited bad taste"
+  },
+  {
+   "at": 825,
+   "title": "Proof from Midianite Vessels",
+   "about": "Rabbi Meir, purging vessels, Rav Huna, bat yoma"
+  },
+  {
+   "at": 1016,
+   "title": "Source from Nebelah",
+   "about": "Rabbi Shimon, ger toshab, spoiled meat, rancid food"
+  }
+ ],
+ "unsupported": [
+  "multiple"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the rule of noten ta'am lifgam, where a forbidden ingredient that imparts a bad flavor into a mixture may leave the food permitted. He discusses whether a negative flavor is judged at the moment of falling into hot or cold beans, and how this applies when combined with other ingredients like salt. He also examines the disagreement between Rabbi Meir and Rabbi Shimon regarding whether bad taste is permitted, looking at Midianite vessels and the laws of nebelah.",
+ "subjects": [
+  "Noten ta'am lifgam",
+  "Vinegar in split beans",
+  "Hot and cold mixtures",
+  "Combined factors making food inedible",
+  "Ta'amo u-mamasho and ta'amo ve-lo mamasho",
+  "Kezayit bikhdei akhilat peras",
+  "Rabbi Meir and Rabbi Shimon",
+  "Vessels of Midian and bat yoma",
+  "Nebelah and the ger toshab"
+ ],
+ "questions": [
+  "What happens if a non-kosher food gives a bad flavor when it falls into hot food versus cold food?",
+  "Does a bad flavor permit a mixture if extra salt also contributed to making the food inedible?",
+  "When does a person receive lashes for eating a mixture containing pieces of non-kosher food?",
+  "What is Rabbi Meir's proof from the vessels of Midian that bad flavor remains forbidden?",
+  "How does Rabbi Shimon learn from nebelah that an inedible forbidden substance is permitted?"
+ ],
+ "quality": "good",
+ "terms": "taste bad prohibited eat kosher permitted even good still gives thats vinegar pieces time fell salt falls non shemuel day edible rabbi vessels agree dish kezait lashes later theres within youre already amar called cold considered hot loaf makes making mixture nebelah ruling shimon stew substance therefore amount asur beans better give half ingredient lakish look make noten rav riba spices tastes torah unedible version another basic consider contributing factors falling first hours itself jew lacking learn nevela principle take tasted whole wouldnt animal beginning bread byohanan case combination depends dog dont eating ela enough everybody flavor food geretoshab goes hes inference judge kezayit killed law lifkam long meir opinion perfect pig rancid rather reason reshrakish rule salted second sounds taamo totally use used war word worse yehuda agrees allowed alone amad amiru answer became bimeir bnai bred call came crest dla doesnt elchanan else ereti factor fire ged gets girisin halakha heat huna item items jews kedrav language lenient less letoch liable made matter meal midianites might mixed moment morning mutar name nebib outset people pot put ravchiyah ravine rbi regarding resh respond rish saying shishbiach shiur sistel slaughter someone source split standard statements taam tam tasting teaching though together turn using vessel whether won absorbed according achilat actuality add adds adonai afternoon afterwards ala amen among amor amplified answers anyway applies apply ask asra ava avdimine baruch bat batel bavail bechda becomes big birchanan bishimon bishimons bishlama briochanan bunch burn byabhu cant certain changes choose combined cook cooked dama damano days defgamhu delicious deolam detract dfkam didnt difference differences dimi disagree disagrees discuss disease disgusting edithi entire everybodys except exclude fact far figure following follows forbidden form formulation general geoleh getting goyim hachamana hachi hachinameh haim halacha halcheta hanan happen hard haveli heard hell himself however ikalaman imparts impossible indeed ingredients inside instead interact israel kaamar kemi kill kin kol koshering lasebirale lashena lav laws leabaye learned leave lebasof lechaye leniency lifgam liquid lives lrotchin majority malchut mamashah mamashot mashed mashho meals means measure measurement meat meirs midian mikilad mikilhu minutes nafa nasa natan negative never new next neymar nifkam night normally notentaam nullified ochanan originally oten pagam part pasuk pedas peras period pesukim point premise privated process prohibition proof proper proves purging question quite quoting rabaye ratio ravhunah real rebiyo referring remember reported ribi rulings sages selteb shenafa shenu sipori slight soninin sour spoiled statement stringent taan takes talking tamlifkam teach technically tell telling temperature tentan today true trying type uma vamen veamar veasar vehirtichan velo versa vezehu vice vidach wall wanted wasnt water whatever whats whilst wont yisrael yoma youd",
+ "words": 2970,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
