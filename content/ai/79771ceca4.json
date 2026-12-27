@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:i2izyyy36",
+ "title": "Bitachon: How Trust in Hashem Guides Our Parnasa",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Parnasa as a Means to an End",
+   "about": "bitahon in work, earning money to live, purpose of serving Hashem"
+  },
+  {
+   "at": 92,
+   "title": "Protecting Spiritual Well-Being in Hishtadlut",
+   "about": "avoiding jobs that harm spirituality, counterproductive hishtadlut"
+  },
+  {
+   "at": 139,
+   "title": "The Mindset of One Who Lacks Bitahon",
+   "about": "living to earn money, compromising on minyan, rationalizing misdeeds"
+  },
+  {
+   "at": 232,
+   "title": "Focusing on the Purpose of Parnasa",
+   "about": "freedom from tirdot, learning Torah, performing misvot"
+  }
+ ],
+ "unsupported": [
+  "perspective",
+  "cautions",
+  "harms",
+  "compromises",
+  "observance",
+  "sake",
+  "making",
+  "protecting",
+  "mindset"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the difference in perspective between someone who has bitahon when working and someone who lacks it. He discusses how a person who trusts in Hashem views parnasa as a means to fulfill life's true purpose of serving Hashem, learning Torah, and doing misvot. He also cautions against taking on hishtadlut that harms one's spiritual well-being or compromises Torah observance for the sake of making money.",
+ "subjects": [
+  "Bitahon in parnasa",
+  "Purpose of earning a livelihood",
+  "Serving Hashem through work",
+  "Avoiding spiritually harmful work",
+  "Hishtadlut and spiritual boundaries",
+  "Consequences of lacking bitahon",
+  "Minyan and business conflicts",
+  "Freedom from worldly distractions (tirdot)"
+ ],
+ "questions": [
+  "What is the difference in how someone with bitahon and someone without bitahon views parnasa?",
+  "Why should a person avoid business opportunities that negatively impact their spiritual life?",
+  "What spiritual compromises can occur when a person works without bitahon?",
+  "What is the ultimate purpose for which Hashem provides a person with a livelihood?"
+ ],
+ "quality": "good",
+ "terms": "hashem purpose able hes money person serve doesnt understands bitachon himself needs parnasah someone therefore torah away btachon care class knows live spiritual work working world affect brings certain deal dont earn every fifth focus food forever giving good hands hell learn life meal minyan mitzvot opportunity ourselves parnassah part pay place servant should sometimes take taking thats thinks trust understand understanding years affects against ahare asked avoid bad bally bills bitakhan bitarhon bring bringing careful choose closer clothing come comes continues costs counterproductive cure dadlut day determine difference differentiate earns end even event evident extra fact free fulfill gain gets give grabs guaranteeing haavim head help important involved israel itself job lacks lead lie lives lord loves maavivin may means milayam miss morning motoh need never order paranasah parcel path people prepare prevent regard religious report requirements road seemingly sees send service shelter shtadlut sick sickness sit sits situation somehow soul speak spoken statutes stay step study thank theyll tirdot true trusts trying view welcome weve whats whether white whole within wonderful wrong",
+ "words": 840,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
