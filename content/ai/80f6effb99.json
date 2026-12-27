@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:4d918bbf-b102-4d69-bd69-e1b416e77ef2",
+ "title": "Horayot 14 - Sinai or Uprooter of Mountains",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Sinai and Oker Harim",
+   "about": "Rabban Shimon ben Gamliel, memorization, analytical reasoning"
+  },
+  {
+   "at": 125,
+   "title": "Rav Yosef and Rabba",
+   "about": "owner of wheat, head of yeshiva, Eretz Yisrael and Bavel"
+  },
+  {
+   "at": 282,
+   "title": "Abaye Defends His Thesis",
+   "about": "unrefuted thesis, Nachmani, lecture"
+  },
+  {
+   "at": 379,
+   "title": "Penetrating Questions or Solutions",
+   "about": "Rabbi Zera, Rabba bar Rav Matana, asking questions, solutions"
+  }
+ ],
+ "unsupported": [
+  "played",
+  "deciding",
+  "providing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the discussion in Masekhet Horayot comparing a Sinai, who memorizes the raw material of Torah, to an uprooter of mountains, who has sharp analytical reasoning. He explains how this debate played out in deciding who should head the yeshiva between Rav Yosef and Rabba, and later between Abaye and other sages. He also reviews how the sages considered whether asking penetrating questions or providing solutions is more important.",
+ "subjects": [
+  "Horayot 14",
+  "Rabban Shimon ben Gamliel",
+  "Sinai and Oker Harim",
+  "Rav Yosef and Rabba",
+  "Eretz Yisrael and Bavel",
+  "Abaye and Raba",
+  "Rabbi Zera and Rabba bar Rav Matana",
+  "Asking questions compared to solutions"
+ ],
+ "questions": [
+  "What is the difference between a Sinai and an uprooter of mountains?",
+  "Why did Eretz Yisrael recommend Rav Yosef over Rabba to head the yeshiva?",
+  "Why did Rav Yosef refuse to allow the bloodletter to come to his home?",
+  "How did Abaye demonstrate his ability to become the next yeshiva head?",
+  "Which skill was debated as more important between Rabbi Zera and Rabba bar Rav Matana?"
+ ],
+ "quality": "good",
+ "terms": "rav yosef rosh best sinai thats ask hashiva abaye questions reasoning able come haaba head memorization question raw blood debate great important letter material matter next raba should whats adif data doesnt dont eretz even figure generation give greatest harim home insight knowledge malach masechet person proofs saying someone type uproot yeshiva yisrael ability accept already amar amen another argue arguments ben considered difficult first gamliel greater hadamar heart highest himself honor lava lecture make meaning memorize mountain mountains nachmani need needs oker opposite people position process rabban rabi refuted roshi sage sages saw sharp shimon shiva therefore thesis torah wheat work yochanan zera abba academy advanced afilu against alive allow always amor amoraim analogies analytical answers anybody appointing asked babylonian back backwards baker baratot baton baveil bavel bavell became become bete better bizerah bring brought called cant chalif chayziye chief coming completion computer conceptually conclusion continue daled damar debating defend degree deserves differences different dime else esrin essential every everybody everybodys except fact famous flour focus form forwards fourth gabba gave generally generations giving group guba haiman hand handing horayot humble itself ker knew knowledgeable known knows lamarechitaya later law learning lecturer look main master matana matanah memorized memorizes memorizing memory midrash mishnayot mizrashim moderate morakol moved name nobody number oral original overpass owner passed penetrating petach pili place preferred presented previous pristine problem problems proper propose public quote rab rabar rabbah rabbal rabbanan rabbi raising rather reason reasoned rebbe recite recommend refused rejected reports required resha sent shalchulehu shene shinin shouldnt showed sitting skills solution solutions solve sometimes sources srechim still taf take test theses theyre third time trying umana uprooter using vadar vchol veemar visit vtatei whereas whole within without wont words world worthy years yod youre",
+ "words": 1177,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
