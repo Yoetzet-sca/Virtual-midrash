@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:37bd6b3i2",
+ "title": "Chovot Halevavot Shaar HaBitachon: The Advantage Over Business",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Third Advantage: The Alchemist's Dilemma",
+   "about": "Hovot HaLevavot, bitahon, alchemist turning metal to gold"
+  },
+  {
+   "at": 47,
+   "title": "Fear of Disclosed Trade Secrets",
+   "about": "guarding trade secrets, parnasah, fear of losing wealth"
+  },
+  {
+   "at": 94,
+   "title": "David HaMelech and Freedom from Fear",
+   "about": "David HaMelech, trusting Hashem, taking pride in bitahon"
+  },
+  {
+   "at": 145,
+   "title": "Modern Business and the Anxiety of Theft",
+   "about": "business secrets, cash cows, hackers, vulnerability"
+  },
+  {
+   "at": 193,
+   "title": "The Freedom of Bitahon in Business",
+   "about": "sharing openly, trusting Hashem for livelihood, peace of mind"
+  }
+ ],
+ "unsupported": [
+  "comparison",
+  "free",
+  "constant",
+  "competitors",
+  "unlike",
+  "modern",
+  "owner",
+  "citing",
+  "highlights",
+  "confidence",
+  "peace",
+  "mind",
+  "gained",
+  "relying",
+  "entirely",
+  "dilemma",
+  "disclosed",
+  "freedom",
+  "anxiety",
+  "theft"
+ ],
+ "claims": [],
+ "summary": "The class presents the third advantage of bitahon from Hovot HaLevavot Shaar HaBitahon, examining the comparison to an alchemist who turns metals into gold. It explains how someone who trusts in Hashem is free from the constant fear of competitors stealing trade secrets, unlike an alchemist or modern business owner. Citing David HaMelech, the lesson highlights the confidence and peace of mind gained from relying entirely on Hashem.",
+ "subjects": [
+  "Hovot HaLevavot",
+  "Shaar HaBitahon",
+  "Bitahon",
+  "The alchemist turning metals into gold",
+  "Trade secrets and business competition",
+  "Parnasah",
+  "David HaMelech",
+  "Freedom from fear through trust in Hashem"
+ ],
+ "questions": [
+  "What is the third advantage of bitahon discussed in Hovot HaLevavot?",
+  "Why does an alchemist constantly fear that others will discover his trade secrets?",
+  "How does having bitahon free a business owner from the anxiety of competition and theft?",
+  "What verse from David HaMelech demonstrates having no fear of other people?"
+ ],
+ "quality": "good",
+ "terms": "people someone business bitachon doesnt share however steal trade trust whether youre advantage alchemist always cash cow even fear gold hashem hes metals trying worried amelech around ben bigger chobot david etc greatest hell learn man may secret secrets source thank third turn wealth whatever within worry able adam alevavot amo batakhti belokim beneficial benefit big bittachon btachon btahon buyers call chayabat cholay circles class company computer confident continues copy course crown day different dont eliyahu everyone factory farnassah figure figuring friends good greater hackers ira keeps khaleis laura livelihood longer lookout matter mazal mentioned message miriam morning moshe nobody nowadays option outside particular person pride product protected rebavot reference reis rilaylun salma sefer sends shad shara somebody someones starting still take target therefore though turns use vivian ways welcome wonderful wont worth writes yaase yisrael yourself zidoni",
+ "words": 578,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

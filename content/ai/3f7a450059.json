@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:k7wcp7frf",
+ "title": "Chovot Halevavot Shaar HaBitachon: Advantages of Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Seventh Advantage of Bitahon",
+   "about": "Hobot HaLebabot, baal bitahon, alchemist, money and food"
+  },
+  {
+   "at": 46,
+   "title": "Sustenance in Times of Famine",
+   "about": "limits of wealth in famine, Hashem providing in any place"
+  },
+  {
+   "at": 93,
+   "title": "Miraculous Sustenance and the Eighth Advantage",
+   "about": "Eliyahu HaNabi, man in the midbar, fear versus security"
+  },
+  {
+   "at": 142,
+   "title": "Menuhat Hanefesh and a Calm Life",
+   "about": "freedom from anxiety, living comfortably, peace of mind through bitahon"
+  }
+ ],
+ "unsupported": [
+  "contrasts",
+  "limitations",
+  "material",
+  "wealth",
+  "assurance",
+  "provide",
+  "circumstances",
+  "grants",
+  "allowing",
+  "free",
+  "miraculous"
+ ],
+ "claims": [],
+ "summary": "This class examines the seventh and eighth advantages of the baal bitahon over the alchemist from Shaar HaBitahon in Hobot HaLebabot. It contrasts the limitations of material wealth during times of famine with the assurance that Hashem can provide sustenance under any circumstances. It also explains how bitahon grants a person menuhat hanefesh, allowing one to live a calm and enjoyable life free from fear and anxiety.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Shaar HaBitahon",
+  "Baal bitahon versus the alchemist",
+  "Limits of wealth during famine",
+  "Hashem providing sustenance anywhere",
+  "Eliyahu HaNabi fed by birds",
+  "The man in the midbar",
+  "Menuhat hanefesh",
+  "Living with calm and bitahon"
+ ],
+ "questions": [
+  "What is the seventh advantage of a baal bitahon over an alchemist?",
+  "Why does wealth fail to guarantee food during a famine?",
+  "What examples demonstrate Hashem's ability to provide food miraculously?",
+  "What is the eighth advantage of bitahon regarding personal security?",
+  "How does bitahon bring a person menuhat hanefesh and a calm life?"
+ ],
+ "quality": "good",
+ "terms": "person food hes life live able alchemist city send ben bitachon enjoy famine hashem money whether advantage always btachon calm class course doesnt lives people place secure stay therefore theres whats alchemists alevavot although anxiety anyplace anytime baal baarso belokim birds bitaron bring buy called calms cannot cant cause chaybat chobot church comfortable comfortably counterfeiter day difficult donated eighth eliyahu end enjoyable enjoying even example fears figure good guaranteed habotach hell higher ilya inner israel labetach lack lacking laura level living long lord lost man matter mazal means menuchat midbar middle miracle miriam mishag mishmat monotrust morning moshe mountains move nabi necessarily needs nefesh never outside peace possibility rav realize reasons result rfuah salman secret sent seventh sfer shaar shalama sits situations somewhat speak story stuck studying suffering sustained sustenance thank times todays trouble vivian void ways welcome without wonderful world worries worry yilu yosheb בכל ובכל ימיו מקום סוף",
+ "words": 495,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

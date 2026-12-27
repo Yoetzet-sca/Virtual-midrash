@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:3amjbgz98",
+ "title": "Chovot HaLevavot: Bitachon Brings a Person to Avodat Hashem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Benefit of Bitahon in Serving Hashem",
+   "about": "Chovot HaLevavot and Avodat Hashem"
+  },
+  {
+   "at": 46,
+   "title": "Troubles of Olam Hazzeh",
+   "about": "business, health, and children taking time from Hashem"
+  },
+  {
+   "at": 93,
+   "title": "The Example of the Alchemist",
+   "about": "potion turning metal into gold and parnasa"
+  },
+  {
+   "at": 141,
+   "title": "Focusing the Mind on Avodat Hashem",
+   "about": "turning thoughts away from Olam Hazzeh"
+  },
+  {
+   "at": 186,
+   "title": "The Example of the Retired Philanthropist",
+   "about": "moving past making money to helping people"
+  },
+  {
+   "at": 231,
+   "title": "Working on the Neshama",
+   "about": "tefilla, kavana, Gemara, and Tosafot"
+  }
+ ],
+ "unsupported": [
+  "leads",
+  "removes",
+  "security",
+  "toward",
+  "example"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains a teaching from Chovot HaLevavot that bitahon leads a person to serve Hashem. He discusses how trouble over business, health, and parnasa can consume a person, and how bitahon removes these worries of Olam Hazzeh. Through this security, a person turns the mind toward Torah, misvot, kavana in tefilla, and Avodat Hashem.",
+ "subjects": [
+  "Chovot HaLevavot",
+  "Bitahon and Avodat Hashem",
+  "Troubles of Olam Hazzeh",
+  "Parnasa and business",
+  "The alchemist turning metal to gold",
+  "Messiah da'at from worldly worries",
+  "Kavana in tefilla",
+  "Gemara and Tosafot",
+  "Yirat Shamayim"
+ ],
+ "questions": [
+  "How does bitahon help a person serve Hashem?",
+  "What example does Chovot HaLevavot give about turning metal into gold?",
+  "In what way does security in parnasa change how a person thinks about Olam Hazzeh?",
+  "What spiritual areas can a person focus on once parnasa worries are removed?"
+ ],
+ "quality": "good",
+ "terms": "person hes hashem money bitachon class life lord prayer take worries busy care daat day gold helps holy important mitzvot next past speak spirit taking therefore turn basement becomes bithahon brings business call children concept consumed dont every following longer messiah move persons potion put secure serve serving ten torah truly ulam understand whats working abdel ability able alchemist almost amen another anytime areas attains avodat babot bed begin begins benefit better bigger bittachon bring bye calm central change chavot church comes comfortable coming constant continues doesnt donor dunk enough explains feels focus foth foundational frame free gemara give giving god good greater haleavot haolam hazaih hazeh hazekh hazzeh health hear helping himself however hummingbird imagine interesting irat israel job kavana learning level made makes making may meinyane mentioned mesiyach metal metals middle mind mix morning moving need needs neshama olam organizations panmasa parnasah parnassah people petty philanthropist praying properly race rat real retires sell seriously service shamayim side silver similar simple sitting someone sons soul source starting steel step takes tefillah thoughts time todays tomorrow tosa totally troubles understanding vtachon ways welcome weve whether whole wonderful work world worlds worried worry worrying worthy yechobot yesterday השם עבודת עניינים",
+ "words": 742,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
