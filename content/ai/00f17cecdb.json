@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:tmt7r69mz",
  "title": "Chovot Halevavot: Saving Money and Bitachon",
@@ -8,65 +8,61 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Characteristics of One Who Has Bitahon",
-   "about": "emotional calm and trust in Hashem"
+   "title": "Characteristics of Bitahon in Hobot HaLebabot",
+   "about": "trust in Hashem, lack of worry, not hoarding for the future"
   },
   {
    "at": 96,
-   "title": "Saving Money and Trust in Hashem",
-   "about": "whether saving for retirement or weddings contradicts Bitahon"
+   "title": "Saving Money and Bitahon",
+   "about": "retirement, wedding expenses, questioning if saving implies doubt"
   },
   {
    "at": 145,
-   "title": "Rabbi Matisyahu Salomon on Hovot HaLevavot",
-   "about": "saving when anticipating upcoming expenses"
+   "title": "Rabbi Matisyahu Salomon on Budget and Savings",
+   "about": "Rabbi Matisyahu Salomon, calculating future expenses, unexpected windfalls"
   },
   {
    "at": 243,
-   "title": "Budget Calculations and Future Needs",
-   "about": "normal earnings versus extraordinary expenses"
-  },
-  {
-   "at": 289,
-   "title": "Saving Out of Fear Versus Preparedness",
-   "about": "evaluating motivation and building Bitahon"
+   "title": "Saving Out of Fear Versus Regular Calculation",
+   "about": "normal salary, fear of change, setting aside funds for large expenses"
   }
  ],
  "unsupported": [
-  "concept",
-  "reflects",
-  "cited",
+  "passage",
+  "concerning",
+  "signifies",
+  "drawing",
   "matisyahu",
-  "differentiate",
+  "anxiety",
+  "circumstances",
+  "decline",
   "beyond",
-  "evaluate",
-  "intentions",
-  "managing",
-  "finances",
-  "anticipating",
-  "obligations",
-  "characteristics",
-  "preparedness"
+  "ordinary",
+  "highlights",
+  "motivations",
+  "assist",
+  "strengthening",
+  "characteristics"
  ],
- "claims": [
-  "\"Rabbi Mizrachi discusses the concept of Bitahon regarding whether saving money for the future reflects a lack of trust in Hashem.\" (Rabbi Mizrachi is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Mizrachi discusses the concept of Bitahon regarding whether saving money for the future reflects a lack of trust in Hashem. He presents an explanation cited from Rabbi Matisyahu Salomon on Hovot HaLevavot to differentiate between saving out of fear and setting aside funds for expenses beyond one's regular budget. The class considers how a person can evaluate their intentions when managing finances and anticipating upcoming obligations.",
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi discusses a passage from Hobot HaLebabot concerning whether saving money for the future signifies a lack of bitahon. Drawing on an explanation from Rabbi Matisyahu Salomon, he explores the difference between saving out of anxiety that one's circumstances might decline versus setting aside funds for expenses beyond one's ordinary budget. He highlights how awareness of one's motivations can assist a person in strengthening trust in Hashem.",
  "subjects": [
+  "Hobot HaLebabot",
   "Bitahon",
-  "Hovot HaLevavot",
   "Rabbi Matisyahu Salomon",
-  "Trust in Hashem",
   "Saving money",
-  "Saving for weddings",
-  "Financial anxiety versus proper planning"
+  "Trust in Hashem",
+  "Wedding expenses",
+  "Retirement savings",
+  "Anxiety about the future"
  ],
  "questions": [
-  "Does saving money for future expenses demonstrate a lack of Bitahon?",
-  "When is putting aside money considered appropriate rather than a lack of trust in Hashem?",
-  "How does a person distinguish between saving out of fear and planning for extraordinary expenses?"
+  "Does saving money for retirement or a child's wedding show a lack of bitahon?",
+  "What does Hobot HaLebabot teach about accumulating and saving for future times?",
+  "How does Rabbi Matisyahu Salomon distinguish between proper savings and a lack of bitahon?",
+  "When is putting aside extra funds considered consistent with what Hashem wants?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "money save lack hashem hes bitachon saving future doesnt able amount person speak thats time considered lord times wants wedding worry according afford expense explanation giving guy however make means starts whatever youll youre always based bitajon btahon calculations care change childrens class continue course difficult exactly expenses getting give hell job kids lacking life line may need normal people purpose put recognize regular salary saying sending sent should side simple thank therefore within wonderful account among aside aware big bitahon book boteach budget call calm code comes coming couple date day diet difference difficulty done enjoys example explained extra fall fear find finds fit following futures gather gift given god good hand hard hasiga home horn ill important ishaa ive kid knows later least lechovot levavot level likes lottery love loves low makes making married matisseau midst might mithaseo morning natural needs nowhere old older pained pay pem perhaps persons points prapavita prayer present president probably problem putting raffle reason request retirement savings seeks seemingly seems seen sense setting seventh site solomon solomons someone soon stays still supposed take taking thinking thinks trust trusts understand usual velokim versus vitachon vitality weddings welcome whats wins wont work worried writes year years yuchal",
  "words": 1056,
  "language": "en",
