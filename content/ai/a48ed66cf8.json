@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2282306156",
+ "title": "Beginning The Seder After Nightfall",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna and Nightfall",
+   "about": "not eating until dark, question of Tosfot"
+  },
+  {
+   "at": 58,
+   "title": "No Tosefet for Masa and Maror",
+   "about": "Tosfot, Tosefta, ba-layla hazeh, Korban"
+  },
+  {
+   "at": 167,
+   "title": "Starting Kiddush and Magid",
+   "about": "Beit Yosef, Terumat HaDeshen, 35 minutes after sunset"
+  },
+  {
+   "at": 321,
+   "title": "Shulhan Arukh on Kiddush",
+   "about": "Shulhan Arukh 472, Magen Abraham, Taz, Arba Kosot"
+  },
+  {
+   "at": 419,
+   "title": "Rabbi Soloveitchik on Taz",
+   "about": "Taz, Rabbi Soloveitchik, Rambam, Sipur Yesi'at Misrayim"
+  },
+  {
+   "at": 539,
+   "title": "The Significance of the Night",
+   "about": "reviewing the sources, mindset at the Seder"
+  }
+ ],
+ "unsupported": [
+  "rule",
+  "point",
+  "insight",
+  "linking"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the rule from the Mishna that eating stops before nightfall and whether parts of the Seder can begin before that point. He discusses explanations from Tosfot, Terumat HaDeshen, the Shulhan Arukh, Magen Abraham, and the Taz regarding Masa, Maror, Magid, and Kiddush. He also presents an insight from Rabbi Joseph B. Soloveitchik linking Kiddush with Sipur Yesi'at Misrayim and the uniqueness of the night.",
+ "subjects": [
+  "Kiddush at the Seder",
+  "Tosefet",
+  "Masa and Maror",
+  "Magen Abraham",
+  "Taz",
+  "Shulhan Arukh",
+  "Terumat HaDeshen",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "the Rambam (Maimonides)",
+  "Sipur Yesi'at Misrayim",
+  "Arba Kosot"
+ ],
+ "questions": [
+  "Why must Masa, Maror, and the Korban be eaten only after nightfall?",
+  "Can Kiddush or Magid begin before nightfall at the Seder?",
+  "How does Terumat HaDeshen view starting the Seder before nightfall?",
+  "Why does the Shulhan Arukh rule that Kiddush should not be recited until dark?",
+  "How did Rabbi Joseph B. Soloveitchik explain the connection between Kiddush and Sipur Yesi'at Misrayim?"
+ ],
+ "quality": "good",
+ "terms": "kiddush pesach nightfall part maror mitzvah time mishnah words day night cups mitzrayim need understand four sipur yisiyah eating korban masa rabbi start story taz based cant done first minutes needs regards eat eid even friday halakha magid masah means mitzvahim pasuk prior sipu speaking sunset telling terumat tosefet tosvot abraham comes else explained following gemara importantly mention necessary recitation sanctity shabbat tell thats wine yitzhah youre according add afternoon aleph although appropriate bavim beforehand beginning beit certain certainly chapter cites coming dark different drinking explains fact forth furthermore generally goes great hadesh happen haram havent hekesh interestingly kod magin man maran masechet mentioning might mitzvot parcel past performed pesachim present question quite quoted quotes reality reason salvechik seder sentence shohan significant sipuri specifically starting statement tafayin theres tosfot uniqueness whats writes 14th abba able achot adding additional afal alluding along aluch amen amudbet applicable appropriately arbaa aruch aside asking assume aval avsaditet baavur bager balayla ban baruch basing beautiful ben bet biblical bin book brings bru bsiyat call called chachamim chosen class commentators community concept conceptually concludes connected connection contrast cup curious davkab deolam depending derive derives detail detailed detailing developed dispute dont earlier eaten entranceway erev eve ever experience explaining explicitly expressing extend eyebrows eyes father fathers feeling flesh focus focuses found fulfilling fundamentals future gav gave give given good hadashin hadeshim hadeshon haggadah hakamim halacha hametz hayom hayum hazeh heilek hilchot hinting hours humatzad ideas importance indeed inspire interim interpretation interpretations involved kadesh known kodesh korbil kosot lamed last lectures leil lezecher lhalacha lines long loosely magi make mandate matzah mazah mazkir meat mekadesh mindset misaper mishraim mori morning moshe mosi name nation near nifsach nisan nobody others ourselves outside parts people perform performance performing period persons place plenty possible practical preceded preliminary primarily questions rahayim raises rassi realized realizing recite records remembering results rim saloveitchik sede segment sets seventh shavuot sheva shiur shiurim short should siat side significance significantly signifying siman simankov simply sivan sleep soloveitchik sourcing speak specific stages state stated states stop structure structured subtly suggested suggestion suggests sukkot summarize supposed sure taa take takes talk teach teaching technically tehshach tells thinking though throughout tob tosef tosefta tosfat translate translated transpired turn tzolmat unai understood unique upon usually van veamen weve whereas without wrote yard yet yisiat yisrael yom yomar yosef zachor zaif zayim zeh zichirat zikaron zion",
+ "words": 1743,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

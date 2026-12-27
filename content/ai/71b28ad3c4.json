@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:wber69ed3",
+ "title": "Chovot HaLevavot: Developing Bitachon in Times of Crisis",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Stages of Trust in a Person's Life",
+   "about": "Hovot HaLebabot stages of trust parents coworkers"
+  },
+  {
+   "at": 91,
+   "title": "Turning Bitahon to Hashem in Uncontrollable Situations",
+   "about": "uncontrollable events rain travel natural disasters"
+  },
+  {
+   "at": 139,
+   "title": "Bitahon in Health and Illness",
+   "about": "health control small ailments serious illness"
+  },
+  {
+   "at": 230,
+   "title": "Calling Out to Hashem in Times of Distress",
+   "about": "pasuk difficulty pain turning to Hashem"
+  },
+  {
+   "at": 276,
+   "title": "Distinguishing Bitahon from Giving Up",
+   "about": "hishtadlut prayer trusting Hashem avoiding despair"
+  }
+ ],
+ "unsupported": [
+  "description",
+  "shifting",
+  "reliance",
+  "coworkers",
+  "toward",
+  "often",
+  "human",
+  "hardship",
+  "authentic",
+  "rather",
+  "despair",
+  "calling",
+  "distress",
+  "distinguishing"
+ ],
+ "claims": [],
+ "summary": "The class explores Hovot HaLebabot's description of how trust develops throughout life, shifting from reliance on parents and coworkers toward Hashem. It examines why placing bitahon in Hashem is often easier in situations beyond human control, such as illness or natural hardship. It also explains that authentic bitahon means trusting Hashem to take care of the situation rather than giving up in despair.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Bitahon",
+  "Stages of trust in life",
+  "Circumstances beyond human control",
+  "Bitahon during illness",
+  "Hishtadlut and prayer",
+  "Differentiating bitahon from despair"
+ ],
+ "questions": [
+  "How does a person's trust develop through the different stages of life?",
+  "Why is it often easier to have bitahon in situations that are completely out of human control?",
+  "How should one approach bitahon when facing a serious medical situation?",
+  "What is the difference between genuine bitahon and simply giving up in despair?",
+  "What role do prayer and hishtadlut play when placing one's trust in Hashem?"
+ ],
+ "quality": "good",
+ "terms": "hashem person control people nothing bitachon take theres care thats turn areas certain easier feel gets give health himself trusts affecting area attitude automatic become begins beyond bible bitaon brings cetera completely easy finished first giving greatness illness life make mature may milk older persons put rain ralavot situation situations someone sometimes somewhat starts takes thank time times traveling trust willing work works able accept adam added advil against ailments amount armo avot becomes beginning believe ben betok bigger bitahan bitahon breast business cant chambam chavot class comes continue continues course cow cure day desert despondent different difficult difficulty disaster disease doesnt dont drinks eat even example exercise farming father fickle fine given god good grows guerria haim hamim handle hands happen healthy hell help hishtadrut home hope however include khirim khovot khuley knowing knows learning left level litzlan livestock lose mad meaning mercy mind morning mother natural need next ourselves pain parnasah pasuk pernes places plague point prayed rahmanah realize reason refuel relies saud save scares sea shar small stages still stop strength subservient sure taking tell telling themselves theyre told tomorrow trusting tylenol understand vien vitachan wall weight welcome whatever wonderful yisrael youre yourself zat ורואה חוסד יחולתם",
+ "words": 880,
+ "language": "en",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

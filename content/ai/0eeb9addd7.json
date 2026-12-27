@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:bc7904f0-a531-4503-af76-18c85f6a47c4",
+ "title": "Zevaḥim 51 - Baseless Argument",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Binyan Av upon Binyan Av",
+   "about": "double derivation and leftover blood"
+  },
+  {
+   "at": 246,
+   "title": "Disqualified Offerings on the Mizbeah",
+   "about": "yotse tame and pigul bedi'abad"
+  },
+  {
+   "at": 514,
+   "title": "Derivation from Zot Torat Ha'Ola",
+   "about": "ribui verse and offerings on the altar"
+  },
+  {
+   "at": 698,
+   "title": "Pouring Blood on the Western Base",
+   "about": "shirayim and the entrance of Ohel Moed"
+  },
+  {
+   "at": 818,
+   "title": "The Three Mentions of El Yesod",
+   "about": "sin offerings base of the altar and kal vahomer"
+  },
+  {
+   "at": 1069,
+   "title": "Lack of Base on the Inner Mizbeah",
+   "about": "derashot for the king and Kohen Gadol"
+  }
+ ],
+ "unsupported": [
+  "gemara",
+  "mentions",
+  "lack"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains Gemara Zebahim 51a, examining whether a law can be derived through a Binyan Av based on another Binyan Av, using examples of offerings left on the Mizbeah bedi'abad. He also discusses the pasuk Zot Torat Ha'Ola and analyzes where the leftover blood of sin offerings must be poured on the base of the Mizbeah.",
+ "subjects": [
+  "Zebahim 51",
+  "Binyan Av",
+  "Offerings left on the Mizbeah bedi'abad",
+  "Blood left overnight",
+  "Zot Torat Ha'Ola",
+  "Base of the Mizbeah (Yesod)",
+  "Leftover blood (Shirayim)",
+  "Mizbah HaPenimi",
+  "Sin offering of the Kohen Gadol",
+  "Kal VaHomer"
+ ],
+ "questions": [
+  "Can a rule be derived using a Binyan Av that is built upon another Binyan Av?",
+  "Which disqualified offerings can stay on the Mizbeah once placed there bedi'abad?",
+  "Where must the remainder of the blood be poured after inner sprinklings?",
+  "Does the inner Mizbeah have a base like the Mizbah Ha'Ola?"
+ ],
+ "quality": "good",
+ "terms": "mizbeach put base leave day law thats outside pour binyan even therefore blood should next pasuk since learn ola inside kohen tameh teach first kasher youre gadol leftover poured talking yesod already chutz left mizbach mizbech offering regarding scenario seems theres comes corners dont haola korban korbanot lan meat night permitted side sprinkled take allowed avad back based bediavad compare derasha figure followed homed include itself king kolban kosher lecha make makes mizbah need pigul question remainder sacrificial shalamim shirayim sprinkling supposed time torah yotzeh another answer area baraita build cant come coming continue done eat example fire including kavach leftovers lemkomo lezmano might mizbacha mizbecha pasul pod pouring shelamim shouldnt sprinkle taola though upon use western אוהל התותנות יסוד מואר altar always around aspect atonement basar basis bhechshero bnayta braita built cannot case certain chaola consumed corner courtyard derive effectuate else emorin encounter end examples extra fit front fundamental general give goes happens hekesh impossible inner intent kadosh kalvach kodesh kohanim learned lechapara list morning part permission phrase place placed pot rather rest samich share sheh shel shiraim sibur sin southeast tana teaching techila tehillah teona theyre three took try whatever whats word words work yisod yisou yoseh zot אולה סיבור abid abiyakiba accept acceptable activities adjacent afterwards although amad amar amen amina analyze animal anin anywhere applies apply argument assuming avodat backyard baelei bain banan barai baseboard basic bdayta bdi bebama became become bedam bedi beginning bemurin beraita bet betumah binyanaf bishma breita bring brought bui bunch burn burning burnt chapter chayaf clarify clearly communal community comparable comparisons concluded continuation continuing correctly daatach dam dava days defended define dei derivation deriving dham disqualified doesnt double emurin enoela entrance eri expand facing firewood floor food free gezr good hadah halakha hamikdash hana hapenimi hashava hatat hav helping horns however inclusive information innards instances invalid investigation issue kami karet kedichtib kept kera ketoret kings kippur klee kodashim kodsheh kolbanot kolbat lamalii last laws learning legufeh leheh lehu level likely lissod looking maamadu may meaning means mechaperin mesbides midava miha mipnei mishnah mizbakh mizot model moed mor must needed never nights nowhere odin ohel omed onto order pad padah par particular parts penimi perform peshot pinimia prohibited properly prove purpose rechid reference relying remember reverse riba ribah riboy sacrifice sair salka save sayyid section sense shall sheen shemechaperet shidayim similar sins slaughtered smoh someone someones source spot sprinklings stay steps still straight tamehim teaches techilat tells temple ten tenor thereby third times together top truth ubaa unanswered underneath using valid various vayikra veen velo vukash vyoseh walk walls ways weve whichever whole whos wouldnt written yehe yesodah yom youd zevach zotorat אדוני אשר בבניין בבשר בדיעבד בדם בהקש ברוך ברשע גבי דבר דחזו דעפיח דפנון הדם הווד הלבות הלמד המזבחה הפנימי ואמן ובגבינן ובגגזרה ובקלבח וחולה ולו ושתתו זווחים חומר יפה כשר לבלם לברי לגבי לעבודת מהו מהי מזבחה מסכת מפח נחפסולים עוד עמד פגע פדחתת פתח רבה רחיב שווה שיגתו שיירה שילמד שרה שתווהים תאמה תברי תודה תחילה תמה תמוד",
+ "words": 3222,
+ "language": "he",
+ "made": "2026-12-26",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
