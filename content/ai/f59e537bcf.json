@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:8hirjwmaz",
+ "title": "Chovot Halevavot: The Seven Conditions of Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Seven Conditions of Bitachon",
+   "about": "Listing the seven conditions from Chovot HaLevavot"
+  },
+  {
+   "at": 91,
+   "title": "Mercy and Love Come from Hashem",
+   "about": "Why love and mercy from others originate from Hashem"
+  },
+  {
+   "at": 182,
+   "title": "Watching Over All Needs",
+   "about": "How Hashem watches over internal organs and unknown needs"
+  },
+  {
+   "at": 277,
+   "title": "David HaMelech in Tehillim",
+   "about": "Calling on Hashem in success and in difficult times"
+  }
+ ],
+ "unsupported": [
+  "presented",
+  "apply",
+  "come",
+  "solely",
+  "rather",
+  "parents",
+  "verses",
+  "times"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi reviews the seven conditions for bitachon presented in Chovot HaLevavot and explains why they apply only to Hashem. He analyzes why even mercy and awareness of personal needs come solely from Hashem rather than parents or other people. He also discusses verses from Tehillim where David HaMelech calls out to Hashem in both salvation and difficult times.",
+ "subjects": [
+  "Chovot HaLevavot",
+  "Sha'ar Bitachon",
+  "Seven conditions of bitachon",
+  "Hashem as Ba'al Rahamim",
+  "Care of bodily organs",
+  "David HaMelech",
+  "Tehillim"
+ ],
+ "questions": [
+  "What are the seven conditions needed to have bitachon according to Chovot HaLevavot?",
+  "Why cannot a person place full trust in parents or siblings?",
+  "How does Hashem watch over physical needs beyond what people can monitor?",
+  "What does David HaMelech mean when calling on Hashem in both salvation and distress?"
+ ],
+ "quality": "good",
+ "terms": "hashem person needs mercy number seven hes good love found people properly aware conditions even find help therefore bshem constantly else explains hashems mentioned obviously someone trust whats always another areas beginning body btachon call care chavot cup david deserve dont ekra exists hamelech however hurt knows mashgiach mashkiach merciful mother myself name need never since speak tehillim thats told watches whos wont world able accomplish according allows avot baal bala beracha besides best blessings bring brought bye cares case changes chidush child chobot class cleans comes complain condition day difficult dinav doesnt drink emtah end esah ever explaining father feeds five four fulfill give goes halevavot handling heart hell helping inner interesting kidneys kim kol koz lavot leading lebavot life liver makes mashpia may mention morning navi nobody nobodys obvious order organs pamper part perhaps persons pieces places point possesses powerful quickly rahameen rahamin raising recognizes referring salvation saying second seem seemingly sense shaar shehum should sibling six someones starting stomach stronger successful tachon takes talk tenaim theyre three tissue tonight torah tsara tzarachaf unaware viyagon watch watching welcome whatever without wonderful working worries worry writes yeshua yeshuot yichavot yitiaches zephah",
+ "words": 899,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

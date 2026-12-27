@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:w4v9t9jbq",
+ "title": "Bitachon: How Trust in Hashem Guides Career and Business Choices",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Wealth Comes from Hashem",
+   "about": "bitachon, parnasa, real estate, berakha of Hashem"
+  },
+  {
+   "at": 93,
+   "title": "Choosing Work Based on Personal Skills",
+   "about": "different skills, carpentry, computers, bitachon"
+  },
+  {
+   "at": 187,
+   "title": "Proper Hishtadlut Without Danger",
+   "about": "hishtadlut, stress, danger, enjoying life"
+  },
+  {
+   "at": 232,
+   "title": "Work and Spiritual Health",
+   "about": "spiritual health, shul, learning Torah, misvot"
+  }
+ ],
+ "unsupported": [
+  "particular",
+  "enables",
+  "select",
+  "matches",
+  "without",
+  "excessive",
+  "permits",
+  "proper"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains that wealth and success come from the berakha of Hashem and not from any particular business. He describes how bitachon enables a person to select work that matches their physical, emotional, and spiritual needs without excessive stress or danger. He also notes that having trust in Hashem permits one to focus on learning Torah, going to shul, and doing misvot.",
+ "subjects": [
+  "Sha'ar HaBitachon",
+  "Bitachon",
+  "Berakha of Hashem",
+  "Parnasa",
+  "Hishtadlut",
+  "Spiritual health",
+  "Personal skills and emotional abilities",
+  "Torah learning and misvot"
+ ],
+ "questions": [
+  "Does a person's wealth come from the business they are in?",
+  "How does bitachon help someone pick a job?",
+  "What role does hishtadlut play in earning parnasa?",
+  "How can work affect a person's spiritual health and misvot?"
+ ],
+ "quality": "good",
+ "terms": "person people business certain bitachon spiritual doesnt dont good hashem health businesses day job knows need president put allow another danger enjoy hes least life may myself set skill sometimes thats times whatever ben btachon choose class come computers course crazy deal effect estate focus garbage helps himself hishtadlut human make makes money mshem parnasah probably real situations success successful thank towards understands wealth wealthy whats work works ability able affect alevavot ashir associate barachah battery benefit berakhah bitakhan blessing body brikata brings built called cannot cant career carpentry chavot chooses collects comes deals detrimental different differently drive duties emotional emotionally etc even every everyone example extremely feel following gains gave gemara great habitachon handle hands happy headspace heart heita however ill important involves israel itll ive jewish keep last lean learn learning leolim lifestyle live long look lorev lucrative men middle mitzvot morning moshe negative nervous nice night nose part personal persons physically pick places poverty purpose required rfashem rough safe sefer selma shaar shul skills smart speak speaks spirituality strength stress studying take talk talkers taz technology tells thanks themselves therefore todays toilet trait unity vivian welcome whereas wonderful wont world worry youll",
+ "words": 832,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,88 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:yh2uj4bku",
+ "title": "Chovot HaLevavot: Bitachon and Recognizing Hashem's Kindness",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Sixth Condition of Bitahon",
+   "about": "Hobot HaLebabot and recognizing Hashem's kindness"
+  },
+  {
+   "at": 46,
+   "title": "Rosh Hashana as Yom HaDin and Yom Tob",
+   "about": "Judgment, Zikhronot, and the misva of simha"
+  },
+  {
+   "at": 103,
+   "title": "Balancing Awe and Simha Through Bitahon",
+   "about": "Trust in Hashem's judgment and avoiding sadness"
+  },
+  {
+   "at": 150,
+   "title": "Approaching Judgment with True Bitahon",
+   "about": "Recognizing the gravity of judgment with trust"
+  },
+  {
+   "at": 198,
+   "title": "Focusing on Hashem's Continuous Hesed",
+   "about": "Recounting goodness from birth and enduring hardship"
+  },
+  {
+   "at": 290,
+   "title": "Sha'ar HaBehina and Closeness to Hashem",
+   "about": "Accepting Hashem's ways and deepening connection"
+  }
+ ],
+ "unsupported": [
+  "requires",
+  "bestows",
+  "upon",
+  "mankind",
+  "perspective",
+  "applies",
+  "solemnity",
+  "hadin",
+  "trust",
+  "constant",
+  "love",
+  "enables",
+  "face",
+  "draw",
+  "simha",
+  "approaching",
+  "true",
+  "continuous",
+  "habehina"
+ ],
+ "claims": [],
+ "summary": "This class discusses the sixth condition for bitahon in Hobot HaLebabot, which requires recognizing the great goodness and kindness that Hashem bestows upon mankind. It explores how this perspective applies to Rosh Hashana, balancing the solemnity of Yom HaDin with the joy of Yom Tob through trust in Hashem's judgment. The lesson explains that recognizing Hashem's constant love and goodness enables a person to face difficulties and draw closer to Him.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Rosh Hashana",
+  "Yom HaDin",
+  "Simhat Yom Tob",
+  "Zikhronot",
+  "Amida",
+  "Sha'ar HaBehina",
+  "Hesed of Hashem",
+  "Bitahon in judgment"
+ ],
+ "questions": [
+  "What is the sixth condition necessary to properly acquire bitahon according to Hobot HaLebabot?",
+  "How should one balance the solemnity of Yom HaDin with the obligation of Simhat Yom Tob on Rosh Hashana?",
+  "Why is a person forbidden from being sad on Rosh Hashana?",
+  "How does recognizing Hashem's past kindness help a person endure difficult situations?",
+  "What role does Sha'ar HaBehina play in strengthening one's connection to Hashem?"
+ ],
+ "quality": "good",
+ "terms": "hashem good person bitachon course hashanah gives rosh difficult recognize understand yom day focus give loves order properly year able different dont even hand happy people somewhat thats tov accept balance become beginning btachon called cant chesed class come great happen happened happens hashems hospital kindness mention rabbis serious situation speak take threat ways weve whats without world aavot adin allowed although amidad angelic anichavot area automatic avodahs bad barav bechina began begins ben betuchim bitakhon bitaron chapter chavot chobot close closer comes concept condition connection cool count court creations days deeper derachai detour difficulties din doesnt donated done easier eat else elu fast feel feeling food foresh free gabhut goodness guess halevavot hato hefkerwelt helps hes himself holding however important judged judges judgment knowing knows ladam last laura levavot level life lives loose make man meal men metiv midarcheichem might mitzvah moment morning moshe must nishmat number past please prayer president read recognizing recount remember remembers rid sad scary second sefer selma seriously shaar shaara shabbat shalom shehelokim sheyedav shishi simchat sixth someone sometimes started steps strength studying supposed surrounds system teach tefillah tell tenaya thank therefore theres theyre though todays tovah trick understands universes ush vadim welcome wonderful work works worthy yakir youre zichronot",
+ "words": 898,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

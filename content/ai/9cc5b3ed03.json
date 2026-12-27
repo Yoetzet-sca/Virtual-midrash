@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:b6b350f5-0922-4aef-9ebd-82759da2b950",
+ "title": "Avoda Zara 73 - Drip...Drip",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna: Min Bemino and Shelo Bemino",
+   "about": "yayin nesech mixtures and noten ta'am"
+  },
+  {
+   "at": 147,
+   "title": "Rav Dimi on Rishon Rishon Batel",
+   "about": "pouring prohibited wine barrel into cistern"
+  },
+  {
+   "at": 635,
+   "title": "Rav Yitzhak bar Yosef and Canteen Pouring",
+   "about": "canteen stream cistern batel"
+  },
+  {
+   "at": 797,
+   "title": "Rabin and the Principle of Ro'in",
+   "about": "water permitted wine ro'in"
+  },
+  {
+   "at": 1166,
+   "title": "Hizkiyah and Rabbi Yohanan on Order",
+   "about": "dispute over order of falling liquids"
+  },
+  {
+   "at": 1307,
+   "title": "Comparison to Leaven in Masekhet Orlah",
+   "about": "terumah hullin dough Rabbi Eliezer"
+  },
+  {
+   "at": 1537,
+   "title": "Rabbi Yohanan and the Two Mixed Cups",
+   "about": "two cups hullin terumah water"
+  },
+  {
+   "at": 1675,
+   "title": "Prohibitions Forbidden in Any Amount",
+   "about": "min bemino tebel yayin nesech"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "liquids",
+  "absent",
+  "forbidden",
+  "comparison"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the Mishna in Masekhet Abodah Zarah concerning mixtures of prohibited wine or water with permitted liquids, focusing on the rules of min bemino and noten ta'am. He analyzes several versions of statements from Rabbi Yohanan about pouring prohibited wine little by little and the rule of rishon rishon batel. He also examines whether permitted wine can be viewed as absent using the principle of ro'in and discusses which prohibitions are forbidden in any amount.",
+ "subjects": [
+  "Mishna Abodah Zarah 73",
+  "Min bemino and shelo bemino",
+  "Noten ta'am",
+  "Rishon rishon batel",
+  "Pouring from a canteen or barrel",
+  "The principle of ro'in",
+  "Dispute between Hizkiyah and Rabbi Yohanan",
+  "Mishna in Masekhet Orlah",
+  "Terumah and hullin leaven",
+  "Tebel and Yayin Nesech"
+ ],
+ "questions": [
+  "What is the rule when prohibited wine falls into permitted wine compared to when it falls into water?",
+  "How does the principle of rishon rishon batel apply when someone pours prohibited wine into a cistern all day?",
+  "Does the order of liquids falling into a mixture change whether the mixture is permitted?",
+  "How is the dispute between Hizkiyah and Rabbi Yohanan compared to the Mishna in Masekhet Orlah?",
+  "Why is tebel treated as an exception alongside yayin nesech regarding mixtures in any amount?"
+ ],
+ "quality": "good",
+ "terms": "prohibited wine permitted water falls whole mishnah thats even first enough rabbi batel make becomes case fell rav yochanan taste mixture pouring yohanan give min terumah doesnt last matter substance theres day principle didnt makes statement answer cistern different still chulin comes goes long rather rise talking version consider end order pour tirumah entire itself kol name prohibitions read rishon shmuel taam tebel therefore though torah yain youre already barrel become chizkiah cups dough hes kivateh means mix nullified rebbe regarding rule second should take tanya true against always another beginning big bmino canteen chachamim dont find follow gives grain machloket mixed parallel put rest roin shehu time together vminan whatever whether abi according agree amount around asked asur bar braita came chulim clarification coming consistent dimi directly drop eliezer general gets hakish heter isur kelal leaven majority meaning mixes next part patel point poured pours prohibition retroactively shemuel simple supports tidumah used vresh yisura zeha add afilu afterwards aminah anymore back ben bezeket biminah biyo bmayad bminoa bri brita bsheenomino cases category challenge chames deoraita diluted every extra fall gave giant greater habaye haisur hanan hetar hold however idolatry important include interpretation isshin kadam kolshehu kulo lebor levin look masechet nesech nesek new noten ochanan overpower pile pitcher primitive prohibit prohibits propose question reading reb reconcile remain removed saying separate shva significant similar slightly someone started statements status stream stringent sufficient tahod ten tevel theyre three totally using vnoten vsileket wake ways whats whereas yai yayin yishon yosef yudah accordance achad acharon added adding adds adonai agreed alright amad amar amen amudeh ani anytime applies apply aside ask atar attach ava avodah ayin baah baruch basof batele batiel bekolshehu bemashu beminan beminoh benshenoh betechilah bieliezer bigger biyachanan biyohanan bkoshu bma bmashu bmayim bmina bmoten bnoten bochanan bows bring bshelom bsheno byain byohanan careful causing challenged chamra chidush chidushim chimesu chizkiyah clock commentary commenting confirms considering continues contrast davin decided dehetera dekan depends difference dilute dilutes dimis disagreeing dittnan doin done earlier ela eli ends erez esech eser evidently exactly examine example examples except exception exceptions explained explains fact falling finally fine fixed following foods forever fourth furthermore generality gimel giving gone good haamad hameare hayom heap heres heted hey idea idolater increase increased independent initial instead interpretations interpreting isnt issa isud katan kedeh keep kept kernel kilal kolayom kosher lahachmiz large later laws learned left lemayad leniency lenient leolam less letoch libations line liyezer looked love lrizkiah maaser maaset machalokot making mashehu mashir material matters mayin meareh mechavit med mentally mentioned might mina minah mino minoh misasur mixing nafil nameh need neesech nesach nevertheless neymar nien nobody non nothing number omadim opposite orla overpowered permission permit perverted practical privated problem produce provoked quote rabbanan rabi ravim ravims ravines rebi report reported revi rezer rice rizkiah ruling save saw sefah sense seod seor seriousness set shalom shalub shanaflu shanu sheebo shel shenafal shlo side simply small smaller solve sometimes soon special starfu students system taking tam tashimah tebabel tell tells temporarily terms third tom type umayin umidireshah understand undo vamen vat vbatel ven veoser versions vesher view vmashir vmino vshelo vshinom waterfalls wheat work worse wouldnt yehuda yemiah yenesech yet yisrael yisraq yitzhak zea zekilal zera zeradav",
+ "words": 4660,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

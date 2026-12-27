@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:qrshsmgni",
+ "title": "Chovot Halevavot: The Benefit of Bitachon in Daily Life",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Bitachon and Business Worries",
+   "about": "goods that cannot sell, agmat nefesh, parnasa, stress"
+  },
+  {
+   "at": 140,
+   "title": "Applying Bitachon Everywhere",
+   "about": "happiness, smaller things in life, personal nature"
+  },
+  {
+   "at": 188,
+   "title": "The Mesudar Person and Schedule Changes",
+   "about": "marriage, comfort zones, losing cool, staying composed"
+  },
+  {
+   "at": 283,
+   "title": "The Example of the Mother and Baby",
+   "about": "crying baby, washing and diapers, Hashem caring for our needs"
+  }
+ ],
+ "unsupported": [
+  "helps",
+  "avoid",
+  "organized",
+  "pushed",
+  "shares",
+  "book",
+  "applying"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains how bitachon in Sefer Chovot HaLevavot helps a person avoid stress when goods cannot sell, money is not collected, or plans change. He discusses how knowing that Hashem chooses what is best brings calm when an organized person is pushed out of their comfort zone. He also shares the book's example of a mother caring for her baby to show that Hashem worries for each person's needs.",
+ "subjects": [
+  "Sefer Chovot HaLevavot",
+  "Sha'ar HaBitachon",
+  "Bitachon",
+  "Parnasa and agmat nefesh",
+  "Stress in business",
+  "Being mesudar",
+  "Comfort zone and family plans",
+  "Example of a mother caring for a baby"
+ ],
+ "questions": [
+  "How does bitachon help someone when business goods do not sell or money cannot be collected?",
+  "Why does bitachon apply to everyday life and not only to business matters?",
+  "How can an organized person stay calm when daily schedules change unexpectedly?",
+  "What does the example of a mother caring for her baby illustrate about Hashem?"
+ ],
+ "quality": "good",
+ "terms": "person knows bitachon hashem whats even dont always good sometimes thats best comfort doesnt hes myself needs times zone another cant care mesudar mother nature sell speak though worry able applies baby ben benefit btahon causes child class concept day example feel goods important knowing learn life money morning physical take thank therefore time today type whether wonderful youre accountant actual against agmat aitzhak beforehand believe better bita bitaron brings business businesses byitachon calm cannot car cares change changed chobot choose chooses cleans clear collect comes comfortable commonly compose connected cool course cry cut dad dedicated definitely doctor else every everythings everywhere facets family famous feeling feels filled fix gets guy happening happens happy himself hon ill inventory irritable khan lawyer leftover levavot lose mabboshah married matter matters matzliach may meeting merchandise message mikhavot misudad mora natural necessarily nefesh next niece order owed pain pamper panasa people persons plan point purpose puts rfoyah salmo saved schedule scream sefer shahr shalom show situation six smaller stop stress studying sudden takes taking theyre thinking todays toilet trying uncomfortable unnecessary vlavot wakes washes welcome wimish works world worries wrong",
+ "words": 894,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
