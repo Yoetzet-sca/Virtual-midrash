@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:00458dc4-2132-4c6e-b33b-f4a8461b6678",
+ "title": "Zevaḥim 21 - Two Alarm Clocks",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Dipping hands and feet into the kiyor",
+   "about": "washing basin mikveh spigot mimenu"
+  },
+  {
+   "at": 271,
+   "title": "Lowering the kiyor to avoid lina",
+   "about": "lina sunset sunrise Rabbi Hiyya bar Yosef"
+  },
+  {
+   "at": 453,
+   "title": "Opinions of Rav Hisda and Rabbi Yohanan",
+   "about": "Rav Hisda Rabbi Yohanan morning underground"
+  },
+  {
+   "at": 926,
+   "title": "Terumat ha-deshen and morning washing",
+   "about": "terumat hadeshen Abaye Rava washing hands"
+  },
+  {
+   "at": 1373,
+   "title": "The noisy pulley and Gebini the crier",
+   "about": "pulley wheel morning signal Gebini Kohanim"
+  }
+ ],
+ "unsupported": [
+  "disputes",
+  "signal",
+  "deshen"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary discusses the laws of sanctifying hands and feet from the kiyor in the Bet HaMikdash and whether dipping them into the basin is valid. He examines rabbinic disputes regarding when the kiyor must be lowered into groundwater so that the water does not become disqualified through lina. He also analyzes the noisy pulley mechanism built for the kiyor and why it served as a morning signal for the Kohanim.",
+ "subjects": [
+  "Kiyor and washing hands and feet",
+  "Dipping into a mikveh versus the kiyor",
+  "Disqualification of water through lina",
+  "Dispute between Rabbi Hiyya bar Yosef and Rav Hisda",
+  "Rulings of Rabbi Yohanan on lowering the basin",
+  "Terumat ha-deshen before sunrise",
+  "Opinions of Abaye and Rava",
+  "The noisy pulley mechanism and Gebini the crier"
+ ],
+ "questions": [
+  "Can a Kohen sanctify his hands and feet by dipping them into the kiyor instead of washing from the spigot?",
+  "At what point must the kiyor be lowered underground to avoid lina?",
+  "How does Rav Hisda explain when the kiyor must be in the ground compared to Rabbi Yohanan?",
+  "Why was the pulley mechanism for the kiyor made to produce a loud sound?"
+ ],
+ "quality": "good",
+ "terms": "night use put hands thats feet water day sunrise back even blood leave mikveh sunset bring good kohen underground according morning rabbi next service therefore still dipping kior kiyod middle should cant evarim ground light lina lower time whole kiyor long yochanan youre answer avodat sprinkling used agree case come dont kohanim rav saying statement wash bichiyah doesnt first getting hear heard order permitted theres though yosef become cannot daytime everybody hes layla make mechanism might pasul problem seems sprinkle wants able bar dark different dip following hadeshon hanan matir matirin means mizbeach name need nighttime people previous proof rebiyo sunk using words 1st allowed banan body brought call chisda chistah didnt difference end entire explain forget kosher language learn lecha made meara opinion opinions otherwise quen question raised rebbi sanctify sound spigot start sufficient supposed sure theyre tremat understanding violate wait washes whatever yohanan yom abaye abihu afterwards against already another avad azabar basin beochanan bishimon brayta came cave certainly comes contradict contradiction crier cutoff days disqualified done drav eat effective fact fine gets haktarat hand however ilfa innards inside itself jump keribi key kor korban law leheh lenient meaning meant meh meshakat noisy part past pick picked point prohibited purposely putting raising rava ready reb rebi saw second sounds specifically statements stuff tahara take technically tehillah wake wheel wont wouldnt youd abad across activity adav adayim adonai agrees alarm alma although amen amud animal announcer anymore ashes ask assuming atonement audible avodah avodatayom baraita baratah baruch becomes bedi bediavad beforehand beginning ben benai best better board breitah byohanan certain chalavim challenge challenged chamber chambers chaya chissar christa cleanse clocks close coin connected constantly consume continue continues continuous couldnt count counts couple crows cut demokim deolam derab derive desh dips direction discussion dish distracted earlier easier eating elchanan eliezer enough essential everin exactly example exposed fats forth gathered gevini gezerah gezerat goes gone gravity groundwater guy half hanans hard hayu hektar himself idea ika ilva inference interpretation ishtama item itll kadim keevarim kiddush kiyot kohan koloh koranim kronim kyodah lahi land last late laws least lechadesh leevarim left leftovers lift lines literally lowered lowering lrava machine makes making masechet matadeshin matid matter mekiyod mid midrabanan mikdash mimenu mishnah misunderstood mitzvah mizveh moving must nasi nebuchadnezzar needed nevi nights ochanan onto open otoh outside overnight padaita parts pass pasuk pieces placed points precisely prepare presumably probably pulley purpose rain raise rashi reads reason referring regarding regular remember responsible revi revise rewashing roin rooster sanctifies sanctifying sense serves services shachar shechitav shikuwa shimon shomin shouldnt side sink someone specify spills sprinkled sprinkles staff starts stay stays step sticks stringent sumat summarize sync tahor talking tamer tami tehillai tell terms theyll thought three till tirmata tma today towards true turmat understandings usable uses usual vamin velo vessel vraglayim waiting wanted washed washing waters whats whoevers without wood word yehuda yichiyah",
+ "words": 4377,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
