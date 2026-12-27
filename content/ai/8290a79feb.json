@@ -1,0 +1,87 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2276789666",
+ "title": "Why Don't We Say a Berakhah on Mishloah Manot?",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why No Berakha on Mishloah Manot: The Rashba",
+   "about": "Rashba, matanot laebyonim, recipient acceptance"
+  },
+  {
+   "at": 53,
+   "title": "The Rama's View on Rejected Mishloah Manot",
+   "about": "Rama, fulfilling the misva when food is denied"
+  },
+  {
+   "at": 115,
+   "title": "The Purpose: Sustenance or Brotherhood",
+   "about": "Terumat HaDeshen, Rambam, Alkabes, Hatam Sofer"
+  },
+  {
+   "at": 231,
+   "title": "No Berakhot on Interpersonal Misvot",
+   "about": "Mikraei Kodesh, Rambam on ben adam lahabero"
+  },
+  {
+   "at": 301,
+   "title": "Seride Esh: Sincerity and the Human Touch",
+   "about": "Rabbi Yehiel Yaakov Weinberg, midot, genuine care"
+  },
+  {
+   "at": 362,
+   "title": "A Constant Obligation and Summary",
+   "about": "ongoing misva, continuous extension to others"
+  }
+ ],
+ "unsupported": [
+  "recited",
+  "contrasting",
+  "goal",
+  "meal",
+  "fostering",
+  "unity",
+  "perspectives",
+  "blessings",
+  "omitted",
+  "nature",
+  "idea",
+  "continuous",
+  "obligations",
+  "rejected",
+  "sustenance",
+  "sincerity",
+  "obligation"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses the question of why no berakha is recited on the misva of mishloah manot. He explores different understandings of the misva's purpose, contrasting the goal of providing food for a meal with that of fostering brotherhood and unity. He also presents several perspectives on why blessings are omitted, including the nature of interpersonal misvot and the idea of continuous obligations.",
+ "subjects": [
+  "Mishloah manot",
+  "Mikra Megilla",
+  "Rashba",
+  "Rama",
+  "Terumat HaDeshen",
+  "the Rambam",
+  "Rabbi Shelomo Halevi Alkabes",
+  "Hatam Sofer",
+  "Mikraei Kodesh",
+  "Seride Esh",
+  "Ben adam lahabero"
+ ],
+ "questions": [
+  "Why is there no berakha recited when sending mishloah manot on Purim?",
+  "Does a person fulfill the misva of mishloah manot if the recipient refuses to accept it?",
+  "What are the differing opinions regarding the primary purpose of mishloah manot?",
+  "Why are berakhot generally not recited over interpersonal misvot?",
+  "How does the Seride Esh explain the absence of a blessing on mishloah manot?"
+ ],
+ "quality": "good",
+ "terms": "manot mitzvah mishloch person dont fulfill make food should even rabbi thats approach deny berachah giving might purim rashba still though another berachot deesh denied harambam interpersonal need never ramah siman according aleph alternatively baruch ben beracha berakha bring constant door established explicitly extending forth halevi megillah mentioned mitzvot per perek rama reasoning receive sheelotu situation suggested talks terms theres times tishubot writes accept achmanot adam amen based berachan bet book coming day denies dependent didnt doesnt eat fact feel fulfills hamintash known logic loses matanot megilat mikra mishlo mishra myself nice often point provide purpose question rabbis reason receiver seems sofer sorts together told torah touch tzri upon whats words yehudim yosef able address addresses agree allude always amongst anyway appear argue armanot asher ashkenazim assisting aware away back beautiful berakhan berichu beto better beyond bmesotah boonest bottom breakfast brother brotherhood brothers brought bshut calendar called came cant care chovat circumstances cites class clear come commentary community concludes constantly counter course creative deal debate debated decree dedicated delivering depth dester different direction discussion disjointed disparate divided dust echot eevionim enough essence ester etc evionim explain explains extension famous famously favorite frank friend friends fulfilled fulfilling fulfillment fund fundamentally gather gave generally getting goes good haachmanot hachayim hadeshim haim hakadosh halachah halakha hamanot hamans hand haramban haseudah hashverosh hatam hatem havent hechot hes heser himself hopefully human imagine important inspire instead intention interested interpretation ish issue itself kabet kaddishanu kashrut kenoset kodesh kucha lamakom lands lastly lech lechad lereehu levatalah lhavero life line listen looking love loving lreeu lshem lulav maala maintains making matter means megillat mem memory midot mikraeh mishlach mishloh missed missing moments morai morning mornings morris moshe moving name nasty nation necessarily needs nikalu nishmatos noted odi onward orach original ourselves people pesach points poskine possibly quote rachel ramak rashpah read reading regards resolve resonates result sadihe sameach samech second selling send set sets settles shailot shalomu shavda shofar show showed showing significant significantly siri smacks sometimes speak srid straight sufficient suggestion suggests tafresh take talked tchaylech tehi telling tells terumat tesseh tishbot tishubah today trust truth turning tzedakah tzoror tzvi understand vechot vrabotai vsivanu walks weinberg weinberger whereas whole write wrote yaakov yechiel yehud yet yish yisraeli yod yodhet yourself yumin הזה מנות מצווה משלוח",
+ "words": 1462,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
