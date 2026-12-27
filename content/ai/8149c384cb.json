@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:can2tg53u",
+ "title": "Chovot Halevavot: Why We Do Hishtadlut and Parnasah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Why Hashem Wants Us to Do Hishtadlut",
+   "about": "Hovot HaLebabot Shaar HaBittahon and the requirement of hishtadlut"
+  },
+  {
+   "at": 49,
+   "title": "The Two Reasons for Work",
+   "about": "Testing commitment to misvot and staying busy against sin"
+  },
+  {
+   "at": 104,
+   "title": "Who Is Patur from Hishtadlut",
+   "about": "Dedication to Avodat Hashem, learning Torah, and minyan"
+  },
+  {
+   "at": 178,
+   "title": "Parnasa Comes Only from Hashem",
+   "about": "Serving Hashem, hard work, and freedom from stress"
+  }
+ ],
+ "unsupported": [
+  "asks",
+  "directly",
+  "dedicated",
+  "fulfills",
+  "wants"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the two reasons from Hovot HaLebabot why Hashem asks us to do hishtadlut even though parnasa comes directly from Him. He notes that working tests whether a person will keep the Torah and misvot and also keeps a person busy so boredom will not lead to sin. He describes how someone dedicated to Avodat Hashem, learning Torah, and praying with a minyan fulfills those purposes and is patur from hishtadlut.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Shaar HaBittahon",
+  "Hishtadlut",
+  "Parnasa from Hashem",
+  "Avodat Hashem",
+  "Staying busy to prevent sin",
+  "Learning Torah",
+  "Tefilla with a minyan"
+ ],
+ "questions": [
+  "Why does Hashem ask us to do hishtadlut if parnasa comes only from Him?",
+  "What two reasons does Hovot HaLebabot give for why a person has to work?",
+  "How does staying busy help keep a person from sin?",
+  "Who is patur from doing hishtadlut according to Hovot HaLebabot?"
+ ],
+ "quality": "good",
+ "terms": "hashem person busy hes reason day keep work against always doesnt number reasons test avodat best class end god needs serving torah able already although bittachon chooses come comes free friend good himself hish learning life mitzvot need order ourselves second should showing sin someone tadlut take try world anyways around ben bin bored boredom brings chase chobot comfortable dadlut days difficulties donated elu even every explain explained fears give giving gozered hagman halevavot hard heart hours improve interested isayon ishtadlut jobs keeping known larefuah last laura laws leads live living long longer loves make man matters mentioned midst mind minyan mitchazek money morning moshe nishmat omed parnassah patroud patur praying properly purpose required salma save sefer serve serves shaar shabbat shalom sholema show speak staying still strengthen stress strong studying sure tablut talut taxing therefore theres thoughts todays travel trusts type understands use uses vagam vivian ways wealth welcome weve wherever without wonderful works wrong",
+ "words": 660,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
