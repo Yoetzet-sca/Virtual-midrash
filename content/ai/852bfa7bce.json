@@ -1,0 +1,82 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ergrqakey",
+ "title": "Bitachon: Medical Treatment and Trust in Hashem",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bitachon and Hishtadlut in Health",
+   "about": "trust in Hashem, sickness, and medical effort"
+  },
+  {
+   "at": 48,
+   "title": "Permission to Heal and the Source of Refuah",
+   "about": "doctors, medication, and Hashem as healer"
+  },
+  {
+   "at": 95,
+   "title": "Healing Through Counterintuitive Means",
+   "about": "Moshe Rabbeinu, bitter wood, and Elisha HaNabi"
+  },
+  {
+   "at": 143,
+   "title": "The Snake on a Stick",
+   "about": "plague of snakes, Moshe Rabbeinu, and healing"
+  },
+  {
+   "at": 189,
+   "title": "The Ramban on Hashem's Control",
+   "about": "Ramban commentary, Ki Ani Hashem Rofekha"
+  },
+  {
+   "at": 234,
+   "title": "Maintaining Bitachon While Taking Medicine",
+   "about": "medication, hishtadlut, and recognizing Hashem"
+  }
+ ],
+ "unsupported": [
+  "fulfilling",
+  "illness",
+  "brings",
+  "counterintuitive",
+  "means",
+  "citing",
+  "hanabi",
+  "cites",
+  "emphasize",
+  "required",
+  "true",
+  "solely",
+  "permission",
+  "maintaining"
+ ],
+ "claims": [
+  "\"Rabbi Mizrachi discusses placing trust in Hashem while fulfilling one's hishtadlut through doctors and medication during illness.\" - Rabbi Mizrachi is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Mizrachi discusses placing trust in Hashem while fulfilling one's hishtadlut through doctors and medication during illness. He examines how Hashem brings healing through counterintuitive means, citing Moshe Rabbeinu sweetening bitter water with bitter wood, Elisha HaNabi healing water with salt, and the snake on a stick. He cites the Ramban to emphasize that while taking medicine is required hishtadlut, true refuah comes solely from Hashem.",
+ "subjects": [
+  "Bitachon and hishtadlut in health",
+  "Reshut for doctors to heal",
+  "Moshe Rabbeinu sweetening water with bitter wood",
+  "Elisha HaNabi healing water with salt",
+  "The snake on a stick",
+  "The Ramban on miraculous healing",
+  "Hashem as the true source of refuah",
+  "Proper mindset when taking medication"
+ ],
+ "questions": [
+  "Does seeking medical treatment contradict having Bitachon in Hashem?",
+  "Why did Hashem heal through things that naturally cause harm?",
+  "What was the significance of Moshe Rabbeinu placing a snake on a stick?",
+  "What should a person keep in mind when taking medication?"
+ ],
+ "quality": "poor",
+ "terms": "hashem water person make snake bitter comes good made makes moshe thats medication rabbeinu stick take animal better course cure different doctors find hell himself however probably should sweet worse avi away ben bitachon certain city class day doctor elisha first great headache heal health hishtadlut include inyan man may people physical piece ramban salt showing sick sickness taking time told took torah tylenol went whatever wood word world youre according across add adding advil ailment along always ambulance ani around aspects attacked bad based become becomes best bithachon biting bnai brought concept considered continue control cracker cured difficult doesnt dollar donated dont due dying eileen end everyone example examples faculty feel fixed gami gets god goes hashems heals help hes israel learn live look lora love making medications medicine million morning navi new normal order ossif outcome part persons place plague put refuah remember remind researching reshut rofecha salman salty science sees shabbat shalom shmat show sign similar situation situations spends supposed tach takes technology therefore theres throw times together travel tremendous trust universal usually venom wants welcome whichever whos wonderful work writes yisrael",
+ "words": 794,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
