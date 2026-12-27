@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:482ukvbj6",
+ "title": "Bitachon: Relying on Hashem Instead of Human Connections",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Mordechai in Sackcloth",
+   "about": "Mordechai, sackcloth, crying in Megillat Esther"
+  },
+  {
+   "at": 96,
+   "title": "Megilat Setarim on Mordechai's Connections",
+   "about": "Megilat Setarim, king palace connections, relying on Hashem"
+  },
+  {
+   "at": 141,
+   "title": "Esther Inviting Haman",
+   "about": "Esther, Achashverosh, Haman, Targum Sheni"
+  },
+  {
+   "at": 237,
+   "title": "Bitachon and Dimyon",
+   "about": "bitachon, hishtadlut, imagination, relying on Hashem"
+  },
+  {
+   "at": 284,
+   "title": "The Narrow Bridge and the Brooklyn Bridge",
+   "about": "Rabbi Nachman, Brooklyn Bridge, walking across, Hashem"
+  }
+ ],
+ "unsupported": [
+  "requirement",
+  "trust",
+  "alone",
+  "insights",
+  "targum",
+  "prevented",
+  "example",
+  "sackcloth"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi discusses bitachon and the requirement to trust in Hashem alone. He explains insights from the Megilat Setarim and Targum Sheni on why Mordechai and Esther prevented people from relying on human connections. He also explains the concept of the narrow bridge using an example of the Brooklyn Bridge.",
+ "subjects": [
+  "Bitachon",
+  "Bet HaLevi",
+  "Megillat Esther",
+  "Mordechai",
+  "Megilat Setarim",
+  "Targum Sheni",
+  "Esther and Haman",
+  "Reliance on Hashem",
+  "Rabbi Nachman",
+  "Brooklyn Bridge example"
+ ],
+ "questions": [
+  "Why did Mordechai scream and wear sackcloth in the streets?",
+  "Why did Esther invite Haman to her banquet with Achashverosh?",
+  "What did Targum Sheni say about Esther's invitation to Haman?",
+  "How does the Brooklyn Bridge example explain Rabbi Nachman's narrow bridge teaching?"
+ ],
+ "quality": "good",
+ "terms": "hashem bridge people part rely walk mordechai across haman knew mordecai safe bitachon else imagination megillah theyre called class connections esther gate happen inside invited make mind party put read shouldnt sides someone thats theres time another answer ask away based beezrat care cried didnt dimyon dont feel find heard helps jewish king line look lost made megilat men might morning nachman narrow order person place realize reason scream screaming setarim show start streets take team therefore walked went whats whole world yaakov able account achashverosh afraid alam allowed anonymously aqza around asav ash avram back bank bechorah bet blessings bought brains brooklyn btachon call calm clothing concept connected continues course crumble cut danger dangerous day decree different donated dressed dymion ends enough ephed esav ester estera exact exactly explains falling famous fear felt figment following found gemara geshir gidola good guilty gumb halevi hamans hashverosh hatfacha head health heart hes hishtalut holding hope house however ill imagine invite jobs keeps kill kings kola kulo life lines listeners loud maamara main makes making malka man medications megillot meol merge mibresler nothing old palace pasha physical praying problem proper question questions rabbi reasons reliance relying remove rest running sakva sat save saw saying scarier scary screamed sefer separate sevet shell shenih shot should shur side sitting situations somebody somewhat song spot spots starting stead step stick strength subconsciously switched tachon tefillah tehillim thank times todays told try tsar umara use used vayilbash walking wasnt weeping welcome werent whatever white wonderful words work worry wrenching wrong yaaka",
+ "words": 1065,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

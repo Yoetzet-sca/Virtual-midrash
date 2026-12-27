@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:63c82w2ij",
+ "title": "Chovot Halevavot: Five Introductions to Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Five Introductions and Seven Traits",
+   "about": "Perek Gimel introductions bitahon traits"
+  },
+  {
+   "at": 92,
+   "title": "Hashem as the Source of Mercy",
+   "about": "rahmanut mercy water metaphor"
+  },
+  {
+   "at": 185,
+   "title": "Hashem's Knowledge of Creation",
+   "about": "Yesh Me'ayin human needs builder"
+  },
+  {
+   "at": 277,
+   "title": "Power and Constant Vigilance",
+   "about": "divine power watchful care healing"
+  },
+  {
+   "at": 326,
+   "title": "Recognizing Goodness and Hashem's Decrees",
+   "about": "blessings gezera nature moving parts"
+  }
+ ],
+ "unsupported": [
+  "perek",
+  "reviewed",
+  "knowledge",
+  "constant",
+  "vigilance",
+  "decrees",
+  "surpass",
+  "comparison",
+  "highlights",
+  "alter",
+  "decree"
+ ],
+ "claims": [],
+ "summary": "This class reviews the five introductions needed for bitahon in Hashem in Perek Gimel, focusing on the seven midot reviewed in the first introduction. It explains how Hashem's mercy, knowledge of human creation, power, constant vigilance, and decrees surpass any worldly comparison. The lesson also highlights recognizing Hashem's goodness and understanding that no creation can alter His decree.",
+ "subjects": [
+  "Perek Gimel",
+  "five introductions to bitahon",
+  "seven midot of Hashem",
+  "Hashem as the source of rahmanut",
+  "Yesh Me'ayin",
+  "Hashem's constant vigilance",
+  "recognizing Hashem's goodness",
+  "Hashem's gezera over creation"
+ ],
+ "questions": [
+  "Why does a person need five introductions to attain bitahon in Hashem?",
+  "How does Hashem's mercy compare to human mercy?",
+  "Why does Hashem understand human needs better than anyone else?",
+  "Does Hashem ever lose sight of what an individual needs?",
+  "Can any creation alter or override Hashem's decree?"
+ ],
+ "quality": "good",
+ "terms": "hashem person seven mercy number knows need properly five good hashems order wet built concept mentioned thats world conditions first hand loses nothing sight thank tissue traits trust whats able affects aside car condition day drop even explains gezera goes greater heart help lord means mechanic never possess possesses power rahmanut recognize shadow source speak therefore theres understanding whatever ability abitah anyone bad baraks becomes beginning ben besides best bitachon bitakhon blessing break bridge build called card chalokim change child class comes continues created creation didnt differently donated done dont elim end every example far following four fourth friends gap gimel given gods goodness gozed gozer hack hagdamot hands happens haqdamot head heal hes himself hornchrist however human hurt interesting introductions key ladam last laura looking love loves made meayim merachem merciful metib midot missing moment morning moshe moving nature necessarily needs nishmat nonetheless notice obviously original parent parts pedagymal peddic pedek people pere persons pieces previous put putting quicker rab rachmanut rachmanuts salman saying sees seferd single sink situation six someone stop stuck sure take takes taking talked though thought three time toba todays together touch truly understand understands understood vacation water welcome wonderful works yadaw yakir yesh youre",
+ "words": 967,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

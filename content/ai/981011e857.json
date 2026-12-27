@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:87276f2b-59c7-463d-8832-aaf8a6666501",
+ "title": "Avoda Zara 56 - The Six Year Old Who Mastered Avodah Zarah",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "When Juice Is Classified as Wine",
+   "about": "upper vat, lower vat, yayin nesech"
+  },
+  {
+   "at": 60,
+   "title": "Maaser in the Winepress",
+   "about": "sediment floating, skimming, barrels, maaser"
+  },
+  {
+   "at": 186,
+   "title": "Rabbi Akiva and the Rabbanan",
+   "about": "floating in lower vat, barrels, Baraita"
+  },
+  {
+   "at": 576,
+   "title": "The Basket in the Upper Vat",
+   "about": "gargutni, strainer basket, stream of wine"
+  },
+  {
+   "at": 711,
+   "title": "Nitzok and Touching Vessels",
+   "about": "nitzok chibur, Pharisees, Sadducees, funnel"
+  },
+  {
+   "at": 873,
+   "title": "The Six-Year-Old Child",
+   "about": "child testing, treading grapes with a non-Jew, libation"
+  }
+ ],
+ "unsupported": [
+  "creates",
+  "strainer",
+  "passage"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the Gemara on Abodah Zarah 56 regarding when grape juice is classified as wine for yayin nesech and maaser. He discusses whether a liquid stream creates a connection between vessels, analyzing the case of a strainer basket in a winepress. He also reviews a passage where a six-year-old child answers questions about treading grapes with a non-Jew.",
+ "subjects": [
+  "Abodah Zarah 56",
+  "Yayin nesech",
+  "Maaser",
+  "Upper vat and lower vat",
+  "Rabbi Akiva",
+  "Nitzok chibur",
+  "Pharisees and Sadducees",
+  "Tumah",
+  "Treading grapes with a non-Jew",
+  "Six-year-old child who learned Abodah Zarah"
+ ],
+ "questions": [
+  "At what stage of wine production does juice become yayin nesech or become liable for maaser?",
+  "Does a flowing stream of liquid connect an upper vessel to a lower vessel under halakha?",
+  "Why does putting a basket back into the upper vat affect the wine inside it?",
+  "May a Jew tread grapes in a winepress alongside a non-Jew?"
+ ],
+ "quality": "good",
+ "terms": "vat lower wine prohibited mishnah upper thats basket floats even jew non rabbi floating goes stream top akiva answer become take barrel funnel step therefore becomes bottle liquid opinion still whatever bottom pipe ravuna baraita case hands maaser time vessel according back braita dont lenient maser permitted pouring put talking theres already considered different drink flowing later law libation masechet opinions pit rav saying second seems shema starts stringent tameh touching yayin barrels called cant child comes connect connecting didnt doesnt float foot generally grapes hes jews maasad nesech question quoted rabbanan rava remains sediment stuff tie touch tread version wait went whole yai among avodah avuna bichia call change connection continuation continues contradiction ditnan empty explain filled fills first flows gargutni hechazir however hunah ina initially itself juice kipui kosher lagat leave maasrot make makes min nesach nitzok paraitah pharisees pits pour praita previous problem processing rabbis rather reason regarding residue saw should siphon skim skin smart someone soon started statement steps stringency taking tamishnah tanya taught technically theyre though three touched touches tumah water whatevers winepress wording youre zarah accept account adonai afterwards akiba allowed along amar amazing amen anonymous another answers areas around ask asked asking astringency asur avale avodazara bagat banan baruch beginning belongs ben berabbanan bethamikdash big body borrowing bshit catch chibur cistern classified clear clearer completed conclude connected contents context controversy correct dafnun dechavit defining devor distinction dreg dtana ela enters example extend ezek fact far field flask follow full gat gemara gemaras gets god haat hahu hakivah halacha hell help heres hola hours huge hunahs huyinuka iba idolaters idolatrous immediately indeed indicates instead intention interesting isnt kibah kibam kid kipu knows kulet labor laws learn learned leolam less level liable liquor maasrat manufacturing maodidroch masrat match material matter means minah mind minute move must nanju nasech necessary nesich next nisok nukri number obligated obligation old omineh ones open order oseye oshayah parallel part passes peh peshat pick pile place point prevailed process processed produce proposing putting questions ramifications ravanan ravas raviyah reaches reading rebbe reinterpretation reinterpreting remember respectful reword rin rishonah sadducees school scum sense separate shani shanu shelo sheneh sheyered shoteh simple sin siphoned six sometimes somewhat sound stopper strict switched tachmiru tadakamats talks tanaim tanakh tanakhama tanayim teruman tested themselves theyll tied took tractate treading true understand unless upstream usually vamen vav veno vor whats whereas within without worry yaanesech yain yainesech years yelehu yenesech yet yinuka yona youll zavid",
+ "words": 2812,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
