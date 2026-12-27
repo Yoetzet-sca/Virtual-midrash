@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:2yvgcme8f",
  "title": "Chovos Halevavos: Applying Bitachon to Mitzvot vs Gashmiyus",
@@ -8,66 +8,45 @@
  "chapters": [
   {
    "at": 1,
-   "title": "Introduction and Bitahon in Misvot",
-   "about": "dedication, mitzvot, ruchaniyut, applying bitachon"
+   "title": "Bitahon in Ruchaniyut and Misvot",
+   "about": "Misvot between man and God, tefillin, prayer, and Shabbat"
   },
   {
    "at": 48,
-   "title": "Avodat Hashem vs. Worldly Matters",
-   "about": "Chovot HaLevavot, physical matters, gashmiyut, medical choices"
-  },
-  {
-   "at": 98,
-   "title": "Uncertainty in Gashmiyut vs. Clarity in Misvot",
-   "about": "business decisions, Avodat Hashem, clarity, keeping Shabbat"
+   "title": "Physical Matters and Gashmiyut",
+   "about": "Medicine choices, business questions, and trusting Hashem"
   },
   {
    "at": 169,
-   "title": "Conviction in Misvot and Limits of Bitahon",
-   "about": "choosing mitzvot, gray areas, circumstances beyond control"
+   "title": "Choosing Avodat Hashem with Conviction",
+   "about": "Keeping Shabbat, avoiding averot, and when events are out of control"
   }
  ],
  "unsupported": [
-  "distinction",
-  "halevavot",
   "shaar",
   "habitahon",
-  "individuals",
-  "must",
-  "certainty",
-  "fulfilling",
-  "facing",
-  "inherent",
-  "uncertainty",
-  "decisions",
   "medicine",
-  "clarifies",
-  "applies",
-  "carrying",
-  "clarity",
-  "limits"
+  "puts",
+  "prayer",
+  "already",
+  "must"
  ],
- "claims": [
-  "Rabbi Mizrachi addresses the distinction between Avodat Hashem and worldly matters in Sefer Hovot HaLevavot, Sha'ar HaBitahon. (Rabbi Mizrachi is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Mizrachi addresses the distinction between Avodat Hashem and worldly matters in Sefer Hovot HaLevavot, Sha'ar HaBitahon. The class discusses why individuals must act with certainty when fulfilling misvot such as Shabbat, while facing inherent uncertainty in physical decisions like business or medicine. It also clarifies at which point bitahon properly applies when carrying out a misva.",
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi discusses Sha'ar HaBitahon regarding the difference between Avodat Hashem and physical matters of the world. In physical matters such as business choices or choosing medicine, a person cannot know which path will be successful and puts trust in Hashem after choosing. In Avodat Hashem, such as keeping Shabbat, tefillin, and prayer, a person already knows what is expected and must choose with conviction to do the misva.",
  "subjects": [
-  "Sefer Hovot HaLevavot",
   "Sha'ar HaBitahon",
-  "Bitahon",
   "Avodat Hashem",
   "Gashmiyut",
-  "Observing Shabbat",
-  "Tefillin and prayer",
-  "Uncertainty in worldly choices"
+  "Bitahon in business decisions",
+  "Shabbat",
+  "Misvot and Averot"
  ],
  "questions": [
-  "What is the difference between applying bitahon to physical matters and to misvot?",
-  "Why does bitahon not apply to the decision of whether or not to observe Shabbat?",
-  "How does a person approach situations in business or health where the right choice is uncertain?",
-  "At what point in the performance of a misva does relying on bitahon belong?"
+  "How does bitahon work in physical matters compared to Avodat Hashem?",
+  "Why should a person not rely on bitahon when deciding whether to keep Shabbat?",
+  "At what stage does bitahon enter into doing a misva such as coming to shul?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "hashem person comes bitachon choose exactly shabbat supposed thats therefore avodat doesnt dont keep mitzvot path should ben cant come good however wants accomplish apply btachon business choice class control conviction correct involve knows make matters matzliach mentioned needs never ones persons physical plan put question refrain sense shahr shul steps take vakam world youre able adin advil almost amo antibiotics application area areas averot avodah avot bat befitting beginning best better bithachon btahon chavodah chaya chobot choleh clear considered cut day dictates difference different discussing donated dry duties elia elohim example expected explains feel feeling first foolish forced formulate gashmiyut god gray hahevdel halehavot happens help hes holidays human incorrect keeping labtahon logic lora lose love lulav makes mashae mazah miriam mitzvah money morning motion nishmat notenet paths people pick place point praying proper ravot refuaah rely required ruchaniyut sfer shilama shurat simple someone sometimes speak stage starting still stopping successful sukkah tefillin theres theyre times todays towards tries truly trust tzitzit unsureness vamin vtoh wearing welcome weve whats whether wonderful yichavot yisrael yitzhak zemar",
  "words": 746,
  "language": "en",

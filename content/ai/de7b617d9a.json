@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:33dba89yq",
+ "title": "Chovot Halevavot: Earning Olam Haba and Divine Reward",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Punishments and Rewards in the Torah",
+   "about": "Hovot HaLebabot on why Olam Haba is not mentioned"
+  },
+  {
+   "at": 48,
+   "title": "Helping Others Serve Hashem",
+   "about": "Guiding others in the good way and teaching them"
+  },
+  {
+   "at": 96,
+   "title": "Hesed Hashem and Olam Hazeh",
+   "about": "Hashem's goodness in this world and divine judgment"
+  },
+  {
+   "at": 188,
+   "title": "Physical Rewards Mentioned in the Torah",
+   "about": "Kibbud Ab Va'em, parnasa, and health"
+  },
+  {
+   "at": 243,
+   "title": "The Rambam on Physical Reward",
+   "about": "Tools and conditions to continue doing misvot"
+  },
+  {
+   "at": 291,
+   "title": "Receiving Olam Haba Through Kindness",
+   "about": "Hesed Hashem granting reward rather than exact payment"
+  }
+ ],
+ "unsupported": [
+  "detailing",
+  "must",
+  "entering",
+  "depends",
+  "shares",
+  "receiving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi explains teachings from Hovot HaLebabot regarding why the Torah does not explicitly mention the reward of Olam Haba for misvot while detailing physical punishments for aberot. He discusses why a person must teach others to serve Hashem and how entering Olam Haba depends on Hesed Hashem. He also shares the explanation of the Rambam for why the Torah mentions physical rewards like health and parnasa.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "the Rambam",
+  "Olam Haba",
+  "Olam Hazeh",
+  "Hesed Hashem",
+  "Reward and punishment",
+  "Teaching others to serve Hashem",
+  "Kibbud Ab Va'em",
+  "Parnasa and health"
+ ],
+ "questions": [
+  "Why does the Torah mention punishments for sins but rarely mention Olam Haba for misvot?",
+  "Why must a person help others do misvot in order to enter Olam Haba?",
+  "Why are a person's misvot alone not enough to receive reward in Olam Haba?",
+  "According to the Rambam, why does the Torah mention physical rewards such as health and parnasa?"
+ ],
+ "quality": "good",
+ "terms": "mitzvot reward person hashem torah good abba continue dont gives millions olam people rambam chavot chesed comes deserve even hashems hes needs never punishments thats ulam unless able according admitted bring class day doesnt explains explicitly haba helping however kindness life matter mentions necessarily need order path physical second serve sure tap telling world youll abad abirot acherin actions adam add allah already another atov attain averot avodat avot baarim barakh based battle bavot bene besides betin bitaron blesses boray bottom called cancel card case chose clean component components concept conducive consider course credit cut deep del different dry end equal etc exact example exists five gave gets giving greatest haolam haveem hazer health hell help helped helps judge judgment justice kapdanut keep kibud lavot long maba madrig malkuth maxed means medzvot melamed mention mentioned minute mitat mitzvah morning necessary paid parnasah parnassah payment per post pretty properly punished puts reason refrain sadiq scary should show side simple sin sinned sins speak tab taught therefore times tobaah tools tovot transgressing vederach welcome whats whether wipes wonderful write written yet zero zochet zohar zohe zuchet",
+ "words": 876,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
