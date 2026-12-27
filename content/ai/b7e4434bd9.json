@@ -1,0 +1,77 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:wmqn4t2j9",
+ "title": "Chovot HaLevavot: The Boundaries of Creation and Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Seventh Condition for Bitahon",
+   "about": "borders and boundaries of creations"
+  },
+  {
+   "at": 48,
+   "title": "Exact Limits Established by Hashem",
+   "about": "limits and set times of existence"
+  },
+  {
+   "at": 94,
+   "title": "Multi-Step Changes in Creation",
+   "about": "wheat flour dough bread"
+  },
+  {
+   "at": 140,
+   "title": "Purpose of Natural Steps and Human Effort",
+   "about": "intermediaries testing recognition of Hashem"
+  },
+  {
+   "at": 185,
+   "title": "Recognizing Hashem Behind the Scenes",
+   "about": "divine will in everyday events"
+  }
+ ],
+ "unsupported": [
+  "found",
+  "requires",
+  "sets",
+  "established",
+  "multi",
+  "processes",
+  "stages",
+  "rather",
+  "instantly",
+  "emphasizes",
+  "perceiving",
+  "natural",
+  "interactions",
+  "daily",
+  "limits",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "This class examines the seventh condition for attaining bitahon found in Sefer Hovot HaLebabot, which requires recognizing that Hashem sets exact boundaries and times for all creations. It discusses why Hashem established multi-step processes and human intermediaries, such as the stages of turning wheat into bread, rather than creating everything instantly. The lesson emphasizes perceiving Hashem's will behind all natural changes and human interactions in daily life.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Bitahon",
+  "Boundaries of creation",
+  "Hashem's will",
+  "Steps in creation",
+  "Wheat to bread",
+  "Human intermediaries",
+  "Recognizing Hashem"
+ ],
+ "questions": [
+  "What is the seventh condition needed to properly attain bitahon according to Hovot HaLebabot?",
+  "Why did Hashem create multi-step processes, like turning wheat into bread, instead of making things instantly?",
+  "How should a person view the limits and boundaries set for each creation?",
+  "What role does human effort play in the unfolding of Hashem's will?"
+ ],
+ "quality": "good",
+ "terms": "hashem make should bread world decided exist person time dough flour ground hashems next steps whatever able big cause changes chavot class created later part recognize set small speak turns wanted wheat amount around attain become begin beginning behind bigger bitahon bittachon blaavot border borders boundary brought caused change chobotalevavot coming condition constantly continues create creation creations day didnt different donated earlier early effort elavot even exact exactly example existence explain explains goes good gozed gozeh gozel great greatness grows happens human intermediaries inyan knows lenses life may morning motions move moving multiple notice order people piece plan president properly question realize runs scenes seem seemingly sees sefer seventh shouldnt smaller stalk studying test thank thats throughout times todays took try weed welcome whenever wonderful",
+ "words": 515,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

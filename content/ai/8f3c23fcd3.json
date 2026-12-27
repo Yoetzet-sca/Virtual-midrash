@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:26uuifrj9",
+ "title": "Chovot Halevavot: Understanding Hishtadlut and Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Cause and Effect vs. Hashem's Decree",
+   "about": "Hovot HaLebavot, bitahon, cause and effect, Gezerat Hashem"
+  },
+  {
+   "at": 97,
+   "title": "Two Errors in Attempting to Change Outcomes",
+   "about": "mistakes in hishtadlut, decrees from creation, Hashem's good"
+  },
+  {
+   "at": 192,
+   "title": "Required Effort for Misvot and Abodat Hashem",
+   "about": "full effort for misvot, limmud Torah, going to shul for minyan"
+  },
+  {
+   "at": 285,
+   "title": "Maintaining Moderation in Physical Hishtadlut",
+   "about": "moderation in material effort, acknowledging Hashem's control"
+  }
+ ],
+ "unsupported": [
+  "shaar",
+  "habitahon",
+  "human",
+  "reliance",
+  "contrasts",
+  "complete",
+  "required",
+  "decree",
+  "errors",
+  "attempting",
+  "maintaining"
+ ],
+ "claims": [
+  "\"Rabbi Mizrachi explores teachings from Hovot HaLebavot, Sha'ar HaBitahon, regarding human effort and reliance on Hashem.\" (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi explores teachings from Hovot HaLebavot, Sha'ar HaBitahon, regarding human effort and reliance on Hashem. The lesson examines misconceptions about cause and effect in the physical world and contrasts worldly hishtadlut with the complete effort required for misvot and Abodat Hashem.",
+ "subjects": [
+  "Hovot HaLebavot",
+  "Sha'ar HaBitahon",
+  "bitahon",
+  "hishtadlut",
+  "Gezerat Hashem",
+  "Abodat Hashem",
+  "limmud Torah",
+  "minyan"
+ ],
+ "questions": [
+  "What two mistakes do people make when attempting to alter the timing of worldly events?",
+  "How does the obligation of hishtadlut differ between physical matters and misvot?",
+  "Why must an individual keep hishtadlut for material needs in moderation?"
+ ],
+ "quality": "poor",
+ "terms": "hashem person change world good cant knows come happen knowledge later truly whats youre ben cause class comes dont lacks levavot make makes mitzvah people thank thats time trying understands within acquire bed believe bring btachon cannot coming field fish grain hes making millions minyan number properly runs seemingly service shahr tend top tries turn wants wheat ability alevavot already amo area areas ask atid avodat back bat causes chavodah chavot chaya chobot chole chovot christ closer concept constantly controls convincing course created day discuss donated effect effects effort either eliyahu elu entire etc every except explained fod gezerah gezirah gizrat gozera ground grows haberia happens hashems hayitzchak hazi hell hishtadut however keep kernels lack lacking last lihiyot lives lohar lut mashal mazhar meshmat million mind miriam mistake mitbonen mitzvot moderation mood morning moshe mtechilat need negzad nimtzai nothing order ourselves persons physical piece point pray rate recognize related remotely replanted rufuah rules running salma series shilam shtadlut shul sit soon sooner state stop studying supposed tells therefore thus todays torah town true ulam understandings veaumed vivian welcome whatever wonderful working yisrael yourself",
+ "words": 758,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

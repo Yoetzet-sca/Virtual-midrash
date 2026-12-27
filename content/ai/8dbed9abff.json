@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:esxecmcg5",
+ "title": "Chovot Halevavot: Not Partnering Bitachon with Other Things",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Third Foundation of Bitahon",
+   "about": "Hobot HaLebabot, trusting Hashem alone"
+  },
+  {
+   "at": 93,
+   "title": "King Asa and Doctors",
+   "about": "Asa Melech, seeking doctors, no plan B"
+  },
+  {
+   "at": 139,
+   "title": "Example of Two People for One Job",
+   "about": "Hobot HaLebabot example, combining bitahon"
+  },
+  {
+   "at": 235,
+   "title": "The Role of Hishtadlut",
+   "about": "effort, parnasa, outcome from Hashem"
+  }
+ ],
+ "unsupported": [
+  "functions",
+  "role"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi examines the third foundation of trust in Hashem from Hobot HaLebabot Sha'ar HaBitahon, discussing what happens when someone partners trust in Hashem with people, doctors, or business ventures. He discusses the story of King Asa and an example of appointing two people to do one job. He also addresses how hishtadlut functions when working for parnasa.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Bitahon",
+  "King Asa",
+  "Asa Melech",
+  "Hishtadlut",
+  "Parnasa"
+ ],
+ "questions": [
+  "What does Hobot HaLebabot say about combining bitahon with other things?",
+  "Why was King Asa punished when he became sick?",
+  "What example does Hobot HaLebabot bring about appointing two people for a job?",
+  "How should someone relate to hishtadlut while pursuing parnasa?"
+ ],
+ "quality": "good",
+ "terms": "hashem trust dont people person doesnt appoint plan another bitachon business certain course deal good guy happens ill job speak trusting youre although ben brings class common difficult doctors done explain give hand happen hishdadlut however king matter means necessary need never outcome punished relying shaar strong times try whatever able act alelokav always amo asah asheri avod baashem back barofim baruch bat became bitchono bittachon bivien brai btachon btof build cant chavot chaya chobotet choice chole combines combining come comes continuing convince dagesh darash day del deliver difference donated double else emphasis end ends everybody exactly example explained explanation feel fool foundation fully gets getting goes great guess habtachon hagever hamaa hashelishit hasid hes hishtadlut hisshadot house imagine important introduction involves ishtadlut item kiim knows language laura lebavot lelui life lives look looks lose loses make mazal meabed medication medications meet melech mentioned messes miptachoh miriam mishmat mitzchak morning moshe named navi neither nevi ones order ourselves parnasah part partner partnered partners period persons pesuk place pray pressure properly ptach putting quite rabbis rather realize refuaah relies righteous sahamelech salma seek sefer seriously shal show sick similar skip smart someones stop story success take tazos tells thats third todays towards trusted trusts trying type understand uparnassah venture verse vhakdama vhaya vlavot wants welcome weve wise wonderful work yamim yechavot yisrael אחר מישהו משתף",
+ "words": 831,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
