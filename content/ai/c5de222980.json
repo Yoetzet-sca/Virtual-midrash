@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2281762103",
+ "title": "Selling Hamess When Traveling Abroad",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Prohibitions of hametz on Pesah",
+   "about": "bal yera'e, bal yimase, knas, hametz she'abar alav haPesah"
+  },
+  {
+   "at": 97,
+   "title": "Time differences between America and Israel",
+   "about": "traveling abroad, six hour difference, start and end of Pesah"
+  },
+  {
+   "at": 143,
+   "title": "Oneg Yom Tob and Hesed LeAbraham",
+   "about": "hefta versus gavra, Masekhet Pesahim daf Lamed Alef"
+  },
+  {
+   "at": 267,
+   "title": "Rabbi Tzvi Pesach Frank on the verses",
+   "about": "lo yera'eh lekha, bridging the dispute, isur hana'ah"
+  },
+  {
+   "at": 327,
+   "title": "Early sale and buyback methods",
+   "about": "separate forms for travelers, rabbi buyback conditions"
+  },
+  {
+   "at": 387,
+   "title": "Filling out the wrong form",
+   "about": "safek, sale taking effect on sixth hour in America"
+  },
+  {
+   "at": 457,
+   "title": "Rabbi Moshe Feinstein and Hakham Ovadia Yosef",
+   "about": "humra, safek derabbanan, leniency for hametz after Pesah"
+  }
+ ],
+ "unsupported": [
+  "hefta",
+  "status",
+  "pesah",
+  "referencing",
+  "differences",
+  "verses",
+  "methods"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses how to sell hametz when a person travels abroad, such as traveling from America to Israel across different time zones. He reviews whether the sale follows the person (gavra) or the hametz (hefta), citing the Oneg Yom Tob, Hesed LeAbraham, and Rabbi Tzvi Pesach Frank. He also explains the status of food after Pesah if someone filled out the wrong form, referencing Rabbi Moshe Feinstein and Hakham Ovadia Yosef.",
+ "subjects": [
+  "Bal yera'e and bal yimase",
+  "Hametz she'abar alav haPesah",
+  "Selling hametz when traveling abroad",
+  "Time differences between America and Israel",
+  "Oneg Yom Tob on Masekhet Pesahim",
+  "Hesed LeAbraham and Mikra'e Kodesh",
+  "Rabbi Tzvi Pesach Frank",
+  "Rabbi Moshe Feinstein",
+  "Hakham Ovadia Yosef",
+  "Safek derabbanan"
+ ],
+ "questions": [
+  "How does a person sell hametz when traveling between America and Israel?",
+  "Does the sale of hametz follow the person or where the hametz is placed?",
+  "What does Rabbi Tzvi Pesach Frank suggest to reconcile the Oneg Yom Tob and Hesed LeAbraham?",
+  "What is the status of hametz after Pesah if a traveler filled out the wrong sale form?"
+ ],
+ "quality": "good",
+ "terms": "hametz israel pesach america based person youre possession rabbi situation thats selling earlier buyback hours result time torah violation even form hamet regards yom abraham goes later prohibition sell siman six sold tob afterwards american benefit hour lecha prohibited question rabbinic still theyre wrong alternatively back biblical bought called course day didnt effect fact feinstein filled good machloket matter moshe object oneg safik several supposed talking theres whats addition address alav aleph amen approach approaches attempting bal balye book bring buying cant chesed debated ends extreme fill following frank great halacha homet humra issue isur knas kodesh lamed make ora penalty potentially proof rabbis safek sale sheelotu since sixth speaking suggests talked terminology traveling tries uncertain violations weighed years yerael yeshiva zone 19th according achtut across actual against ago allowed already among ample appropriate argument around arrives ashkenazic ask assuming asur avar bahanaah balyemaseh balyerae began begins benefiting beyond board bridge call century certain chaim chesel child circumstance cites come comes condition daf deal dealing deliberated derabbanan destruction develop different discrepancy doesnt done earliest early easily easy eating effectively either end envision ereph erev ever everyone example explicitly extra fantastic felt finished finishes first focused followed food foremost found frenzy friend fulfill gap gavra gemara gives hacham haisal halakhot halef hamakom hanaa hands hang hapesach hat hayim helek hes hopefully house humer hundred importantly interested invalidate isurim karet lachar lamedhe large last leave left leniency level levels lived maaseh maasim made masechev may means meave mikrae mikraya mind mistake mitzvah mitzvot morning nature nonetheless number nunhe onig onik opinions opposed opposite others overseas panic pasuk people permitted personality pesachim place point points poskin practically prevalent principle prism probably problem prohibitions prohibits prominently properly punishment put putting rabban rae ramification rather reason room safeg second section sells seor separate serious severity sheavar sheavara sheilot sheni someone sounds sources specific staying stringency swirl taken takes talk terms teshubah teshubot teshuvot themselves though tobim tobu today together told trouble tshubot tzadidaled tzadihe tziv tzvi ultimately uncertainty understand unkosher unspoken unwritten using vadiyah vav wait waited waiting wants ways whether whos within without word words works written wrote yamatzeh year yet yiraiu yisrim yosef zones",
+ "words": 1780,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

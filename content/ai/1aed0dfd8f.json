@@ -1,0 +1,61 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2276040887",
+ "title": "Eating Meat During the Purim Meal",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bread and Wine at the Purim Meal",
+   "about": "Hakham Ovadia Yosef, bread, wine, and yeme mishteh vesimcha"
+  },
+  {
+   "at": 48,
+   "title": "The Rambam and Shulhan Arukh on Meat",
+   "about": "Rambam Hilchot Megilla, Pesahim, and an onen in Shulhan Arukh"
+  },
+  {
+   "at": 224,
+   "title": "Magen Avraham and Dibre Moshe",
+   "about": "Shalme simha, Bet HaMikdash, and Rav Velvel Soloveitchik in Emek Beracha"
+  },
+  {
+   "at": 410,
+   "title": "Serving Two Cooked Dishes",
+   "about": "Mishloah manot, Rabbi Soloveitchik, and Masekhet Ta'anit on se'uda hamafseket"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "ester",
+  "shares",
+  "serve",
+  "serving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari discusses whether a person must eat meat at the Purim meal, examining the words of the Rambam, the Shulhan Arukh, and the Magen Avraham. He explains why Megillat Ester describes Purim as yeme mishteh vesimha and considers the difference between Purim and other holidays. He also shares a view from Rabbi Soloveitchik regarding whether to serve two cooked dishes at the meal.",
+ "subjects": [
+  "Se'udat Purim",
+  "the Rambam on eating meat",
+  "Hakham Ovadia Yosef in Yehaveh Da'at",
+  "Shulhan Arukh and Orhot Hayim on an Onen",
+  "Magen Avraham on meat and the Bet HaMikdash",
+  "Rabbi Moshe Halberstam in Dibre Moshe",
+  "Rabbi Joseph B. Soloveitchik (the Rav)",
+  "Masekhet Ta'anit and Se'uda Hamafseket"
+ ],
+ "questions": [
+  "Does the Rambam state that a person must eat meat at the Purim meal?",
+  "How does the Shulhan Arukh deal with an onen drinking wine and eating meat on Purim?",
+  "Why does the Magen Avraham question having meat on Purim after the destruction of the Bet HaMikdash?",
+  "Why did Rabbi Soloveitchik suggest serving two cooked dishes at the Purim meal?"
+ ],
+ "quality": "good",
+ "terms": "meal meat purim need comes obligation should thats wine writes dont simcha torah aruch beit bread fulfillment halakha manot mishloch onen regards shohan whats appropriate cooked dish drink hamikdash haram harambam holidays rabbi rejoice seudah theres abraham aside cant class communal conversation course day days defined dishes drinking eat established even explicitly family festive fulfilled gemara holiday imagine level lmaaseh means megilat mishteh mitzvot morning per perform person simple tells time according action ago ase bebasar book burial called chodah clear context cook discussed divrei done eating food furthermore goes hakam happiness importantly mavseket member mentioned miggila mishdeh mishneh moshe name necessary nothing opinion physical point rav rejoicing room sacrifices sending shalmei sheelot sheomer siman specifically state taaseh terms theyre together tomorrow tsehy tshubot vadya vsimcha words yesh yesterday yosef youre abroad absolutely accept add added adela adilayada advisable afburim afterwards although amen another around articles asleep attention away balev bama baram based bazar beracha bomb borei briefly brisk call case certain chaim chalakal change chovat cited close commentary conclude connect continues dafzayin dan deachei deahid debate deciding deoraita derabim destruction detail dibre difference doesnt eimek ela elated emanates emotionally entirely establish establishing exceptionally explain explained explains explicit fall familiar fathers feeling felt figure filchot focused following foods forbidden foremost forth fulfill fziman generally gets good graham haavedut halacha halakhic halberstam hamanot hamet hanada hard hasteh havent hayav hayim heart heres hes hilchot however implying inish initially inner interestingly internal internally interpretation ironically issue kabbalanin kaf kav kavod kesad kiyum kof koftet laatei late leaves lebasumeh lechem lesmoh less light line linked logic longer looking maaseh mag magen magian magid make makes mandate mandating mani masech masecher maseich matter may meals megillat meim might migila migilah mikdash milashon mind minutes mishra mistaken mitzvah moment monday mornings mudalaf mutar necessity needs night normally noteworthy objectify obligatory olam orchot orhot parties passes pasuk pay perek performed performing perhaps perik personal pesachim peteh pieces planning plans pointed points possible post power prohibited prophetic prove public push pushed pushes put question quotes rabbis read reading reason rekabala relevant reported responsible sacrificing sadivav salavechik salvechik salveitch saying seems send seodah seudat shem shetiyah sheyokhal shouldnt shulchan simchadi sites situation someone speaking specific spirits spot statement straightforward suggest suggesting suggests summer supposed taanit tafresh taking tav tell teshuba tet tetvav today tpurim tshabeaf understand unhealthy valvol vava vesimcha veto veyahin vyayim week whereas whether whole whos wife wont write yada yahavedat yeme yemeh zoh zoth",
+ "words": 1559,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

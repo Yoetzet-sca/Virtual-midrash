@@ -1,0 +1,59 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:j5edw5fmm",
+ "title": "Chovot HaLevavot: Reward and Punishment in Olam Haba",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Reward for Misvot",
+   "about": "misvot reward in Olam Haba and this world"
+  },
+  {
+   "at": 101,
+   "title": "Punishments in the Torah",
+   "about": "averot malkut death payments Gan Eden and Gehinam"
+  },
+  {
+   "at": 148,
+   "title": "First Reason: Concept of the Neshama",
+   "about": "neshama without a guf understanding what hurts or pleases"
+  },
+  {
+   "at": 245,
+   "title": "Second Reason: Mesora from Forefathers",
+   "about": "tradition passed down din veheshbon Nevi'im"
+  }
+ ],
+ "unsupported": [
+  "states",
+  "known"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi examines the discussion in Hovot HaLevavot regarding reward for misvot and punishment for averot. He explains that while the Torah states punishments of this world such as malkut, it does not describe Gan Eden or Gehinam in Olam Haba. He presents reasons for this, including that we have no concept of a neshama without a guf, and that Olam Haba is known through mesora.",
+ "subjects": [
+  "Hovot HaLevavot",
+  "Reward and punishment",
+  "Olam Haba",
+  "Gan Eden and Gehinam",
+  "Punishments of this world",
+  "Malkut and death penalty",
+  "Neshama and guf",
+  "Mesora from forefathers",
+  "Din veheshbon"
+ ],
+ "questions": [
+  "Why does the Torah mention punishments in this world but not Olam Haba?",
+  "What kinds of punishments for averot are written explicitly in the Torah?",
+  "Why do people have no concept of what a neshama experiences without a guf?",
+  "How does mesora from forefathers explain why the Nevi'im did not need to write about Olam Haba?"
+ ],
+ "quality": "good",
+ "terms": "torah reward find person speak theres mitzvot neshama concept certain doesnt generation haba punishment reason therefore ulam abba answers averot different dont fathers give hashem however olam people speaks tradition world btehon chavot chobot class comes deal didnt first given gives goof great interesting long look mentioned navi need never persons physical punishments receive since sins specifically talk three understanding whats written almost already amounts answer anywhere avot away ben beyond black body brings bunch burning called cant chavod chavodah clothed commit continue continues damaged day death din donated eden elohim enjoy enjoying enjoyment enjoys enough every excuse explain explains explicitly forefathers form gan gehinam general goes good happen hes hurt hurts important israel itself kilalit learn levavot life makes malkut means medzvot mesurit misorah mitzvah morning moshe naveem neviim new nishmat note ofen onesh passed passes pay payments places promised put quite rare ravod ravot reasons reference refua remove rewarded salma saying second section sections sefer shaad shachat shemima sin single someone split spoken stalled start starting subject suffer thats theyre though times today told understand vchashbon vivian wants welcome whatever white without wonderful yerbun youll",
+ "words": 860,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
