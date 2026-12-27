@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:6zv7xex6c",
+ "title": "Chovot HaLevavot: Introduction to Shaar HaBitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Sha'ar HaBitahon",
+   "about": "completion of Bet HaLevi and starting Hobot HaLebabot"
+  },
+  {
+   "at": 45,
+   "title": "The Link to Sha'ar Abodat Elohim",
+   "about": "bitahon as a foundational midda for serving Hashem"
+  },
+  {
+   "at": 92,
+   "title": "Serving Hashem as an Ebed",
+   "about": "complete dedication and being freed from worries"
+  },
+  {
+   "at": 139,
+   "title": "The Innate Human Need to Trust",
+   "about": "placing trust in Hashem versus relying on other things"
+  },
+  {
+   "at": 187,
+   "title": "Channeling Trust Exclusively to Hashem",
+   "about": "consequences of relying on health or bank accounts"
+  }
+ ],
+ "unsupported": [
+  "introduces",
+  "connection",
+  "preceding",
+  "dedication",
+  "requires",
+  "free",
+  "distracting",
+  "reliance",
+  "material",
+  "link",
+  "ebed",
+  "innate",
+  "exclusively"
+ ],
+ "claims": [
+  "Rabbi Mizrachi introduces the section of Sha'ar HaBitahon in Hobot HaLebabot and explains its connection to the preceding chapter on serving Hashem. (Rabbi Mizrachi is not mentioned in the transcript)"
+ ],
+ "summary": "Rabbi Mizrachi introduces the section of Sha'ar HaBitahon in Hobot HaLebabot and explains its connection to the preceding chapter on serving Hashem. He explores why total dedication to Hashem requires bitahon to free a person from distracting worries. He also discusses how trusting in Hashem compares to placing reliance on material things.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Sha'ar Abodat Elohim",
+  "Bet HaLevi",
+  "Abodat Hashem",
+  "Bitahon",
+  "Serving Hashem as an ebed",
+  "Relying on Hashem"
+ ],
+ "questions": [
+  "Why does Hobot HaLebabot place Sha'ar HaBitahon directly after Sha'ar Abodat Elohim?",
+  "How does bitahon enable a person to serve Hashem properly without distraction?",
+  "What happens when someone chooses to rely on their bank account or health instead of Hashem?",
+  "Why is the natural human tendency to place trust in things considered a hesed from Hashem?"
+ ],
+ "quality": "poor",
+ "terms": "hashem person youre rely chapter relying automatically dont serve worries bitachon cannot dedicated else freed fully leaves relies someone task therefore account avodat bank begin beginning begins boteach called chavot elohim explains foundational health help hes master mind order place service shaad shaar slave totally trust work yourself abavot abitachon able abodat albitra aleph alevavot alf allow along always avid began beth bitahon bitaron bithahon book buy care central channel characteristic chelek chesed completed completely course day different done echeverot end explain fish follow followed following fool gave gilk give given god good habitachon haglama halebavot halevi hand hornquist human impossible introduction kindness last life long looking make mavot may means midah moments morning needs new obviously occupied ourselves part people peticha previous properly psychology question reason safe saying second sefer sends shaara sorry speak strength supermarket sure takes thank thinking trusting tuna unless ushada vod vtachon welcome wife wish without wonderful",
+ "words": 626,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

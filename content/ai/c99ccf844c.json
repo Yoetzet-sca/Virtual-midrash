@@ -1,0 +1,64 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:vzsirdrxk",
+ "title": "Chovot Halevavot: Why We Must Work for Parnasah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why Man Must Seek His Needs",
+   "about": "Hovot HaLebabot question on working for parnasa and physical necessities"
+  },
+  {
+   "at": 102,
+   "title": "Creation and the Purpose of Reward",
+   "about": "Hashem wanting to bestow good and testing man in this world"
+  },
+  {
+   "at": 147,
+   "title": "Parnasa as a Test of Honesty",
+   "about": "facing temptations in business and avoiding dishonesty"
+  },
+  {
+   "at": 243,
+   "title": "Trusting Hashem for Livelihood",
+   "about": "recognizing that parnasa comes from Hashem and remaining loyal to misvot"
+  }
+ ],
+ "unsupported": [
+  "human",
+  "labor",
+  "livelihood",
+  "pursue",
+  "necessities",
+  "adherence",
+  "seek",
+  "trusting"
+ ],
+ "claims": [
+  "Rabbi Mizrachi presents a lesson from Hovot HaLebabot in Sha'ar HaBittahon examining why human beings must labor for their livelihood: Rabbi Mizrachi is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Mizrachi presents a lesson from Hovot HaLebabot in Sha'ar HaBittahon examining why human beings must labor for their livelihood. He explains the teaching that Hashem created the need to pursue parnasa and worldly necessities as a test of honesty and adherence to misvot.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Sha'ar HaBittahon",
+  "parnasa",
+  "purpose of creation",
+  "Olam Hazeh",
+  "honesty in business",
+  "reward and punishment"
+ ],
+ "questions": [
+  "Why does Hashem require people to work for parnasa instead of providing for them directly?",
+  "What is the underlying purpose of Hashem creating the world?",
+  "How does viewing parnasa as a test help a person remain honest in business?"
+ ],
+ "quality": "poor",
+ "terms": "hashem game world find test good realize yourself able purpose start ben choose first food honest lie loyal make man need needs person put reward speak thats therefore wanted ability class created done dont give hes live lord made parnasah parnassah part place send sends stay testing ulam ultimate wants white wife work accounts act alamhazeh allah always anyways around ashab aside asks avot based begin btachon business buy called chapter chavot chayabat children chobot clothe clothing come continues corners create creation cut day death deposit didnt different direct disheveled dishonest donated drink drinks dropped earn every explained fed finding foolish gets gives habtachon halevavot hard hazay haze house however hozer israel jews job joy laura looking married matter mazal metiv midbar midst miriam mizvot money month morning moshe nazal nechavot nervous neshemot next nutshell order ourselves padna parmasa pass physical previous question ravot realizes reason reasons receive required rfuah run saha salma scheme search serve set sfer shaar shalema sin sooth studying today todays torah trying ulesabem vivian welcome weve whats whole wins wonderful wont word yair yitzhak youre",
+ "words": 816,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

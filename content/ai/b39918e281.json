@@ -1,0 +1,84 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:5cr3jydqv",
+ "title": "Chovot Halevavot: Overcoming Peer Pressure Through Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction to Sha'ar HaBitahon",
+   "about": "Hobot Halebabot and serving Hashem"
+  },
+  {
+   "at": 47,
+   "title": "An Amora's Blessing on Fearing Hashem",
+   "about": "deathbed blessing to fear Hashem as much as man"
+  },
+  {
+   "at": 145,
+   "title": "Positive and Negative Peer Pressure",
+   "about": "social influence on berakhot, tefillah, and classes"
+  },
+  {
+   "at": 196,
+   "title": "Embarrassment in Serving Hashem",
+   "about": "netilat yadayim and peer pressure"
+  },
+  {
+   "at": 242,
+   "title": "Overcoming Peer Pressure Through Bitahon",
+   "about": "relying on Hashem rather than human honor"
+  }
+ ],
+ "unsupported": [
+  "impact",
+  "religious",
+  "practice",
+  "encourage",
+  "misvot",
+  "embarrassment",
+  "lead",
+  "observance",
+  "references",
+  "amora",
+  "urging",
+  "strengthening",
+  "individual",
+  "exclusively",
+  "without",
+  "swayed",
+  "desire",
+  "approval",
+  "human",
+  "habitahon",
+  "positive",
+  "negative"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explores the impact of peer pressure on religious practice, noting both how social motives can encourage misvot and how embarrassment can lead people away from proper observance. He references an Amora's deathbed blessing urging his students to fear Hashem as much as they fear people. He explains that strengthening bitahon allows an individual to serve Hashem exclusively, without being swayed by the desire for social approval or human honor.",
+ "subjects": [
+  "Hobot Halebabot",
+  "Sha'ar HaBitahon",
+  "Bitahon",
+  "Peer pressure in serving Hashem",
+  "Fear of Hashem and fear of man",
+  "Blessing of an Amora on his deathbed",
+  "Netilat Yadayim",
+  "Berakhot and kavana",
+  "Seeking kavod from others"
+ ],
+ "questions": [
+  "What blessing did an Amora give his students on his deathbed regarding the fear of Hashem?",
+  "How can peer pressure positively influence a person's religious practice?",
+  "In what ways can social embarrassment lead someone to neglect misvot?",
+  "How does having bitahon help an individual overcome negative peer pressure?"
+ ],
+ "quality": "good",
+ "terms": "hashem sometimes dont fear peer pressure rabbi look embarrassed hes people person serve told affect bitachon class should ben god normally properly service serving students allow anybody area around berachot better btachon came certain cetera friends gemara good great honor man money never strict tells thank thats therefore theyre times visit watching works accept accepted always amuraim avera away benefit benefits beracha bless blessed blessing boss boys business bvin call cant chavodah chavot chaybat chobot course day deathbed different doesnt donated elebabot elevavot elohim essence everybody everyone fall feel feeling following friend gave give halewai hands hatzon health helps himself however introduction kavanah kavod knows layahu lebabot level lore major mariam may means men mentioned mitzvah morning moshe motives mzal netilat nifgah nishan ourselves party path private ratshah reach realize refuaa rely salma sefer set shaar shema sholamit shul sin since sink social someone somewhere speak studying supposed talking time todays tremendous try understand vgam wash wed welcome whatever wonderful worse yadaim yehid yet yitzhak",
+ "words": 745,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

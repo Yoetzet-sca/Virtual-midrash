@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:zzqcfy5ai",
  "title": "Chovot Halevavot: The Three Categories of Parnasah",
@@ -8,73 +8,74 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Acting as a Pipeline for Parnasa",
-   "about": "parnasa emsai mistake in distribution"
+   "title": "Serving as a Pipeline for Parnasa",
+   "about": "pipeline distributing livelihood to others"
   },
   {
    "at": 49,
-   "title": "Category One: Basic Necessities",
-   "about": "guaranteed parnasa food shelter kalkalat gufo"
+   "title": "Category One: Guaranteed Sustenance",
+   "about": "basic necessities guaranteed by Hashem"
   },
   {
    "at": 99,
-   "title": "Category Two: Supporting Others",
-   "about": "parnasa for family workers and pipeline"
+   "title": "Category Two: Providing for Others",
+   "about": "parnasa given for family and dependents"
   },
   {
    "at": 145,
-   "title": "Category Three: Geder Hon",
-   "about": "accumulated wealth bank account unused money"
+   "title": "Category Three: Accumulated Wealth",
+   "about": "geder hon and holding unused money"
   },
   {
    "at": 237,
-   "title": "The Yetser Hara and the Illusion of Need",
-   "about": "excuses for hoarding kalkalat gufo hayekha kodemin"
+   "title": "The Fallacy of Needing It All",
+   "about": "rationalizing wealth as personal necessity"
+  },
+  {
+   "at": 291,
+   "title": "Overcoming the Yezer Hara",
+   "about": "yezer hara hayekha kodem giving to others"
   }
  ],
  "unsupported": [
-  "concept",
-  "viewing",
-  "financial",
-  "resources",
-  "outlines",
-  "livelihood",
-  "taught",
-  "distinguishing",
+  "described",
+  "contrasting",
+  "sustenance",
   "funds",
-  "intended",
+  "provided",
   "accumulated",
-  "overcome",
-  "inclination",
-  "hoard",
+  "unused",
+  "warning",
+  "against",
+  "rationalization",
   "solely",
-  "serve",
-  "else",
-  "acting",
-  "hara",
-  "illusion"
+  "survival",
+  "serving",
+  "providing",
+  "fallacy",
+  "overcoming",
+  "hara"
  ],
- "claims": [
-  "Rabbi Mizrachi discusses the concept of bitahon regarding parnasa and the mistakes people make in viewing their financial resources."
- ],
- "summary": "Rabbi Mizrachi discusses the concept of bitahon regarding parnasa and the mistakes people make in viewing their financial resources. He outlines the three categories of livelihood taught in Hovot HaLebabot, distinguishing between basic necessities, funds intended for supporting others, and accumulated wealth. He also explains how a person can overcome the inclination to hoard money that was given to him solely to serve as a pipeline for someone else.",
+ "claims": [],
+ "summary": "Rabbi Mizrachi goes through the three categories of parnasa described in Hovot HaLebabot, contrasting guaranteed basic sustenance with funds provided to support others. He also addresses accumulated wealth that sits unused, warning against the rationalization that all of one's money is needed solely for personal survival.",
  "subjects": [
   "Hovot HaLebabot",
   "Bitahon",
   "Three categories of parnasa",
-  "Basic necessities (kalkalat gufo)",
-  "Serving as a pipeline for others (emsai)",
-  "Accumulated wealth (geder hon)",
-  "Hayekha kodemin",
-  "Yetser hara"
+  "Guaranteed sustenance for basic necessities",
+  "Parnasa to support others",
+  "Geder hon",
+  "Yezer hara",
+  "Hayekha kodem"
  ],
  "questions": [
-  "What are the three categories of parnasa described in Hovot HaLebabot?",
-  "Which category of livelihood is guaranteed by Hashem to every living creature?",
-  "Why does Hashem grant a person more financial resources than necessary for basic survival?",
-  "How does the yetser hara persuade someone not to give money to others who are in need?"
+  "What are the three categories of parnasa discussed in Hovot HaLebabot?",
+  "Which category of livelihood is guaranteed by Hashem to every creation?",
+  "Why does Hashem grant a person funds intended for the support of others?",
+  "What is the status of accumulated wealth that a person does not use?",
+  "How does the yezer hara trick people into withholding financial support from others?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "sometimes money person parnasah people may give given holding needs persons amount hes life need part basic different goes guaranteed hashem live million necessities order parnassah receives someone support thats therefore whats youre another away called category certain children comes dont every family first focus food mistake number patnasah pipeline realize second should supposed sustain tells theres times type use wife able account add ahavad alvats always arch asher back bank based believing big brother btachon buy call came chavadah chayecha class course creation day difficult distribute doesnt dollars emtsai enemy envelopes feed fit fooled forever geder gives giving god good gufo haelokim haim hakan hawad help hon hundred includes inherit kalkalat khabat khawad kids kodmin language lchol looks lose make makes means meant member mistaken morning mouth mubtachat myself nasa needed new nvrah others padnasa panasah par parent parents parnasage parts place portion presence properly pulls purpose put recalibrate ruach sees sharp shomer since sister sits sof somebody sound specifically split step supporting sustained take talking tamit test third three trick try used using varnassah watches wealth week welcome weve whoever wonderful work yamav year years yesterday yetzirah yourself zuu",
  "words": 803,
  "language": "en",

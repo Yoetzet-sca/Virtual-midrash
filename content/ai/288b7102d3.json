@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:8a8t78a7d",
+ "title": "Chovot Halevavot: The Fifth Midah of Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Introduction to the Fifth Midah of Bitahon",
+   "about": "Hobot HaLebabot and lifelong care"
+  },
+  {
+   "at": 47,
+   "title": "The Limited Knowledge of a Human Doctor",
+   "about": "medical tests and medical history"
+  },
+  {
+   "at": 93,
+   "title": "Creating the Medicine, Disease, and Patient",
+   "about": "progression of the doctor analogy"
+  },
+  {
+   "at": 188,
+   "title": "Applying the Parable to Hashem",
+   "about": "why complete trust belongs to Hashem"
+  },
+  {
+   "at": 236,
+   "title": "Hashem as the Manhig HaYehidi",
+   "about": "singular guide and Rabbi Miller quote"
+  }
+ ],
+ "unsupported": [
+  "habitahon",
+  "analogy",
+  "patient",
+  "true",
+  "placed",
+  "creator",
+  "highlights",
+  "completely",
+  "throughout",
+  "human",
+  "applying",
+  "parable"
+ ],
+ "claims": [],
+ "summary": "This class discusses the fifth midah of bitahon from Hobot HaLebabot, Sha'ar HaBitahon. Using the analogy of a doctor who creates the medication, the disease, and the patient, the teaching explains why true trust can only be placed in the Creator. The lesson highlights Hashem as the Manhig HaYehidi who knows each person completely and guides them throughout life.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "the fifth midah of bitahon",
+  "analogy of the doctor",
+  "bitahon in Hashem",
+  "Manhig HaYehidi",
+  "Rabbi Miller"
+ ],
+ "questions": [
+  "What is the fifth midah required to have true bitahon in someone?",
+  "Why does the analogy of a doctor illustrate the limits of human knowledge?",
+  "How does knowing Hashem created the disease, cure, and patient lead to trust?",
+  "What does it mean that Hashem is the Manhig HaYehidi throughout a person's life?"
+ ],
+ "quality": "good",
+ "terms": "doctor created person knows disease even hes imagine hashem someone truly understanding body course different help medical medication persons properly thats therefore trust 5th affecting affects ben bitachon bitaron case class cure day doctors fifth front greater history information ins knowing life lives master old order outs singular used verse whatever world ability advantage age allergic based beginning begins behokobot best bodies bothering cant care cause chabot characteristic charge chayabat check child children comes control country create cures design designer didnt doesnt effects eliyahu end entire exactly feeling field found future goes good guide gun handling happened hathwa hayechidi heal himself however important inside israels knowledge known leader levabot levavot limited makes manhig mazal medications medicine midah miller miriam morning moshe need nishmat number obviously options ozebubot particular perfect put rabbi react reacted running salma sees sefer sense sensitive shear shemayitag side small sof speak studying surely tachon takes tests thank todays treated treating trusting type ultimate understands vivian war welcome whats whole wonderful work works wrong yama",
+ "words": 744,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

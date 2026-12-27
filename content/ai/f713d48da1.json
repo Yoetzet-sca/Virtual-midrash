@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:pi8945g8m",
+ "title": "Chovot HaLevavot: Why Relying on Money and Strength is Foolish",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Introduction to Bitahon",
+   "about": "Hobot HaLevavot Sha'ar HaBitahon and relying on things"
+  },
+  {
+   "at": 46,
+   "title": "Putting Trust in a Chair",
+   "about": "how people naturally trust a chair to hold them up"
+  },
+  {
+   "at": 96,
+   "title": "Trusting in Strength and Wisdom",
+   "about": "why trusting in physical strength and wisdom is foolish"
+  },
+  {
+   "at": 145,
+   "title": "The Problem with Relying on Wealth",
+   "about": "money disappearing, pikadon, and money kept for harm"
+  },
+  {
+   "at": 238,
+   "title": "Saving Money and Bitahon in Hashem",
+   "about": "training to rely on Hashem instead of outside measures"
+  }
+ ],
+ "unsupported": [
+  "serve",
+  "themselves",
+  "rather",
+  "putting",
+  "problem"
+ ],
+ "claims": [
+  "\"Rabbi Morris Mizrachi teaches from Sefer Hobot HaLevavot, Sha'ar HaBitahon, about where a person places trust.\" - Rabbi Morris Mizrachi is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Morris Mizrachi teaches from Sefer Hobot HaLevavot, Sha'ar HaBitahon, about where a person places trust. He explains why relying on personal wisdom, physical strength, or wealth is foolish, noting that money can disappear in a moment or serve as a pikadon for someone else. He explains that people who save money should train themselves to rely on Hashem rather than outside measures.",
+ "subjects": [
+  "Hobot HaLevavot",
+  "Sha'ar HaBitahon",
+  "Bitahon in a chair",
+  "Relying on physical strength",
+  "Relying on wisdom",
+  "Trusting in wealth",
+  "Money as a pikadon",
+  "Shamur lib'alav lera'ato",
+  "Saving money and bitahon"
+ ],
+ "questions": [
+  "Why does the teacher use sitting on a chair as an example of trust?",
+  "What are some everyday things people foolishly put their trust in?",
+  "Why does Hobot HaLevavot say it is foolish to rely on wealth?",
+  "What does it mean for money in a bank account to be a pikadon?",
+  "How should a person view saving money while having bitahon in Hashem?"
+ ],
+ "quality": "poor",
+ "terms": "person persons chair money wealth hashem hold rely trust dont moment save always bank ben class day good people strength trusts account alevavot bitachon bithahon call chobot course different doesnt end foolish give head lora maishak man meant mentioned nature outside place put refua relying shil sometimes time todays wisdom work abadi accounts admit alida already around baalav bitahon brings came change chavot comes completely concept continuing conversation created desired dhabi difficult disappear donated eliyahu elohim else enjoy especially even everybody experienced fall fell first fits floor fragile full fully gave given gives god gone guide haneeman happen happened harm hashrochet helping hishted however ideas interesting items lavavot layli life lives loot lose love lraatoh make measures million morning moshe move need neshmat onto opposed others ourselves outcome owner past peace physical picadon point prove purpose puts reach real realize relies rest rightful salman saving savings saying sefer shammur shear shouldnt sit sits sitting someone somewhat specifically studying sure table tau technically tend thank therefore theres theyll train trusting trying tsakbolo twice understand use watched ways weak welcome whether wish wonderful worst wrong yishmat youre yourself",
+ "words": 757,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

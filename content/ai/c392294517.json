@@ -1,0 +1,70 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:a5mpsucie",
+ "title": "Maamar HaBitachon: Expecting Salvation From Unexpected Places",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 21,
+   "title": "Rabbi Yitzchak Zev Soloveitchik and His Kolel",
+   "about": "Yerushalayim kolel donation list"
+  },
+  {
+   "at": 67,
+   "title": "Yeshua Mimakom Aher",
+   "about": "salvation from unexpected places"
+  },
+  {
+   "at": 114,
+   "title": "Collecting Funds in Manhattan",
+   "about": "missed meeting for yeshiva check"
+  },
+  {
+   "at": 163,
+   "title": "An Unexpected Check",
+   "about": "receiving fifty thousand dollars"
+  },
+  {
+   "at": 213,
+   "title": "The Test in Bitahon",
+   "about": "deals falling through and what Hashem sends"
+  },
+  {
+   "at": 260,
+   "title": "Master Design from a Master Designer",
+   "about": "Rabbi Miller quote and Hashem's perfect world"
+  }
+ ],
+ "unsupported": [
+  "speaks",
+  "help",
+  "recounts",
+  "trying",
+  "aher"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi speaks about bitahon and knowing that Hashem sends help from places a person never thought of. He recounts Rabbi Yitzchak Zev Soloveitchik trying to open a kolel in Yerushalayim and a rabbi collecting funds in Manhattan for his yeshiva. Rabbi Mizrachi explains that a person receives exactly what Hashem plans for him at the perfect time.",
+ "subjects": [
+  "Bitahon",
+  "Rabbi Yitzchak Zev Soloveitchik",
+  "Yerushalayim",
+  "Yeshua mimakom aher",
+  "Collecting funds for a yeshiva",
+  "Rabbi Miller",
+  "Emunah in business"
+ ],
+ "questions": [
+  "Why does salvation come from unexpected places?",
+  "What happened when Rabbi Yitzchak Zev Soloveitchik made a list of donors for his kolel?",
+  "How should a person view a business deal that falls through?",
+  "What is the test of bitahon when an unexpected check is received?"
+ ],
+ "quality": "good",
+ "terms": "supposed hashem told come exactly rabbi person sometimes thats went deal funds give perfect city dont made office send time used wrong yeshiva amount another came certain check collecting didnt different knows man master meet met needed nowhere open people persons place realizes sent test thought wanted whatever work wouldnt yerushalayim youre acher almost always apparently approach back badly bchallal believe bitachon bittachon bmakum brisque btahon business busy calculation call cause chashvu cheshbon cheshbonot couldnt day design designer done enenu eret esher europe even expecting extra falls fellow first gave great guy guys heard hes home ill improper institution kohot kolel kulel large list lost make manhattan matter means miller mimakom minha miss moved names need never nothing ourselves partners penny phone plan planned point pops promised proper put rav receive received salavechik seems sending sends sitting someone staying students teach tell tend thanks thoughts today train unexpected unfortunately walking ways wonderful worked world wrote yeshua yisrael yitzchak zev",
+ "words": 833,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
