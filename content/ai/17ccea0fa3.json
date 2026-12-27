@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:nfd3ew2x9",
+ "title": "Chovot Halevavot: Isolation for Spiritual Growth",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Solitude for Abodat Hashem",
+   "about": "Hasidim secluding themselves in private spaces to focus on duties of the heart"
+  },
+  {
+   "at": 47,
+   "title": "Elisha HaNabi and Eliyahu HaNabi",
+   "about": "Elisha parting from his parents to pursue prophecy without distraction"
+  },
+  {
+   "at": 99,
+   "title": "Finding Purpose in Being Alone",
+   "about": "Understanding bitahon and the spiritual benefits when one is alone"
+  },
+  {
+   "at": 146,
+   "title": "The Saddik Visits an Unusual City",
+   "about": "A community wearing identical clothing to prevent ga'aba"
+  },
+  {
+   "at": 195,
+   "title": "Graves and Minimizing Distractions",
+   "about": "Taking musar from graves and maintaining focus away from family life"
+  }
+ ],
+ "unsupported": [
+  "solitude",
+  "assist",
+  "example",
+  "following",
+  "secluded",
+  "community",
+  "structured",
+  "avoid",
+  "arrogance",
+  "material",
+  "individual",
+  "themselves",
+  "circumstance",
+  "productively",
+  "grow",
+  "closer",
+  "purpose",
+  "visits",
+  "unusual",
+  "minimizing"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explores teachings from Hovot HaLebabot on how isolation and solitude can assist a person in spiritual focus and Abodat Hashem. He examines the example of Elisha following Eliyahu HaNabi, as well as a story of a secluded community structured to avoid arrogance and material distractions. Rabbi Mizrachi explains that an individual who finds themselves alone can use that circumstance productively to grow closer to Hashem.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Bitahon",
+  "Abodat Hashem",
+  "Elisha HaNabi",
+  "Eliyahu HaNabi",
+  "Ga'aba and humility",
+  "Remembering mortality",
+  "Misvot and ma'asim tobim"
+ ],
+ "questions": [
+  "Why did early pious individuals isolate themselves in forests or private areas?",
+  "What spiritual lesson is derived from Elisha leaving his family to follow Eliyahu HaNabi?",
+  "How should a person view their situation if they find themselves living alone?",
+  "Why did the community in the story from Hovot HaLebabot dig graves directly in front of their homes?"
+ ],
+ "quality": "good",
+ "terms": "person hashem alone order take family house needed place reach reason should told away ben came clothing course elisha everyone feel good leave levels next noticed properly serve therefore able ashir avodat children city class come concept day duties eliyahu finds grave graves hes himself homes however life near need number people similar towards tzaddik wanted wear week whats aavot abilities acharecha alevavot amo among ani apparently aravot asked attain avi avivim azat baal back bad benefits better bitachon blessed btachon cannot care certain chabad chassidim chavarot chavot chaya chodesh cholei continues difference discuss distract distractions doesnt dollar donated door dressed dug duty eishokana every far father find focus forest found front gaava gamariah gave hanavi hasidim heart hell hide high hint hobot important interesting kebarim kiss last laura leabi learn light live maasim make miryam mitzvot morning moshe mother moving musar navi nazah never notice physical places praised private put realize refugee required run saying serious seven shabbat shahr shalom shemah shouldnt since situation speak starting story successful talavot tells theres time todays tov tovim troubles tzama ulimi understood used veelecha village welcome whenever whole without wives woman women wonderful words wore world yinyan yisrael yitzhak",
+ "words": 739,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
