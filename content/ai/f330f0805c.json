@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:ymd4b4twf",
+ "title": "Bitachon: Why We Shouldn't Tell Hashem How to Help Us",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Yaakov Abinu and Eliezer in the Midrash",
+   "about": "Yaakov Abinu Eliezer Laban jewelry Bitahon"
+  },
+  {
+   "at": 51,
+   "title": "The Bet HaLevi on Offering Advice to Hashem",
+   "about": "Bet HaLevi advice to Hashem parnasa business deals"
+  },
+  {
+   "at": 146,
+   "title": "Hishtadlut and Trusting Hashem's Ways",
+   "about": "hishtadlut doctors health parnasa Bitahon"
+  },
+  {
+   "at": 193,
+   "title": "Avoiding Fixation on a Single Outcome",
+   "about": "hyper-focus business deals trust in Hashem"
+  }
+ ],
+ "unsupported": [
+  "habitahon",
+  "concerning",
+  "solutions",
+  "particular",
+  "medical",
+  "treatment",
+  "reflects",
+  "emphasizes",
+  "provide",
+  "means",
+  "requiring",
+  "people",
+  "perform",
+  "hishtadlut",
+  "without",
+  "becoming",
+  "fixated",
+  "single",
+  "outcome",
+  "eliezer",
+  "offering",
+  "ways",
+  "avoiding",
+  "fixation"
+ ],
+ "claims": [],
+ "summary": "The class analyzes a teaching from the Bet HaLevi's Sefer Maamar HaBitahon concerning a Midrash about Yaakov Abinu traveling to Laban. It explores how suggesting specific solutions to Hashem, such as a particular business deal or medical treatment, reflects a lack of Bitahon. The lesson emphasizes that Hashem can provide parnasa through any means, requiring people to perform hishtadlut without becoming fixated on a single outcome.",
+ "subjects": [
+  "Bitahon",
+  "Sefer Maamar HaBitahon",
+  "Bet HaLevi",
+  "Yaakov Abinu",
+  "Laban",
+  "Eliezer",
+  "Parnasa",
+  "Hishtadlut"
+ ],
+ "questions": [
+  "Why is suggesting specific solutions to Hashem considered a lack of Bitahon?",
+  "What lesson did Yaakov Abinu learn on his way to the house of Laban?",
+  "How does focusing entirely on a single business opportunity affect trust in Hashem?",
+  "What role does hishtadlut play when seeking parnasa or health?"
+ ],
+ "quality": "good",
+ "terms": "hashem need give send lost needs yaakov bitachon doesnt lack midrash deal dont idea sometimes theres trust work advice ben bittachon class considered doctor even exactly faith jacob meeting sends shem situation specific thats time vgambi walmart went abinu able abraham anywhere avino avinu avinus aviv back bait beautiful beautifully beit benava benora bracelet bracelets business buy came certain chayabat church comes controlling cousin day dependent different donkeys earring earrings easy eli elia else explains ezer falls fathers feel first fixed focus focused fulfill gift giving good goods grandfathers halevi happened health hell help helping high hishtadut house hyper ideas ill inheritance israel jewelry kakhayebed laban level levoui long looking lottery maamara make malim married matter may mazav medication min miriam money morning moshe mshaam nothing onto original originally padmasa padnassah panasa panasai panassa parnasah partners person presented problem ramayitzak realize refuash related ribka sarag saying seal sefer selma servant shidduch shows smoothly solely started step stopped studying suggest take teaching technically tell thank therefore thought ticket times todays totally traveling wants welcome whole wife wishes wonderful word yet yitzchak youre",
+ "words": 716,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

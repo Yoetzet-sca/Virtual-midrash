@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:u6vn3mmuz",
  "title": "Chovot HaLevavot: The Fifth Benefit of Bitachon",
@@ -8,54 +8,53 @@
  "chapters": [
   {
    "at": 0,
-   "title": "The Fifth Benefit of Bitahon",
-   "about": "Hobot HaLebabot, the alchemist's fear, confidence of bitahon"
+   "title": "The Alchemist's Fear vs. the Baal Bitahon",
+   "about": "Hovot HaLebabot fifth benefit alchemist fear"
   },
   {
    "at": 95,
-   "title": "Calmness in Interpersonal Dealings",
-   "about": "interactions, confidence in Hashem, lack of bargaining chips"
+   "title": "Why Respected People Fear a Baal Bitahon",
+   "about": "calmness independence bargaining chip advantage"
+  },
+  {
+   "at": 141,
+   "title": "Fear of Animals and Inanimate Objects",
+   "about": "animals domem rocks Yosheb BeSeter Elyon"
   },
   {
    "at": 187,
-   "title": "Divine Protection in Tehillim",
-   "about": "Yoshev Beseter Elyon, Rashi, protection from worldly harms"
+   "title": "Seven Protections Mentioned in Tehillim",
+   "about": "Tehillim Rashi protection from famine war and dangers"
   }
  ],
  "unsupported": [
-  "presented",
   "contrasting",
-  "peace",
-  "mind",
-  "believer",
-  "perpetual",
-  "experienced",
-  "complete",
-  "removes",
-  "influential",
-  "commentary",
-  "harms"
+  "inanimate",
+  "objects",
+  "dangers",
+  "described",
+  "mentioned"
  ],
- "claims": [
-  "Rabbi Mizrachi discusses the fifth benefit of bitahon presented in Hobot HaLebabot, contrasting the peace of mind of a believer with the perpetual fear experienced by an alchemist. (Rabbi Mizrachi is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Mizrachi discusses the fifth benefit of bitahon presented in Hobot HaLebabot, contrasting the peace of mind of a believer with the perpetual fear experienced by an alchemist. He explains how complete trust in Hashem removes any disadvantage during interactions with influential people. He also reviews a mizmor in Tehillim and Rashi's commentary regarding divine protection from various worldly harms.",
+ "claims": [],
+ "summary": "The class discusses the fifth benefit of bitahon from Hovot HaLebabot, contrasting a person who trusts in Hashem with an alchemist. It explains that respected people fear a baal bitahon because his calmness shows he needs nothing from them, while noting that animals and inanimate objects fear him as well. The lesson also covers how Hashem protects the person with bitahon from seven dangers described in Tehillim.",
  "subjects": [
-  "Hobot HaLebabot",
+  "Hovot HaLebabot",
   "Sha'ar HaBitahon",
   "Bitahon",
-  "The alchemist",
-  "Trust in Hashem",
-  "Tehillim",
+  "The alchemist compared to a baal bitahon",
+  "Fear of a baal bitahon by respected people",
+  "Domem and animals fearing a baal bitahon",
+  "Yosheb BeSeter Elyon in Tehillim",
   "Rashi",
-  "Divine protection"
+  "Seven protections of bitahon"
  ],
  "questions": [
-  "What is the fifth benefit of bitahon compared to alchemy according to Hobot HaLebabot?",
-  "Why does a person with complete bitahon maintain an advantage in interactions with others?",
-  "What protections are promised to someone who trusts in Hashem according to Tehillim?"
+  "What is the fifth benefit of having bitahon over being an alchemist?",
+  "Why do respected people feel they have no advantage over a baal bitahon?",
+  "How do animals and inanimate objects react to a baal bitahon?",
+  "What seven dangers does Hashem protect a person of bitahon from according to Tehillim?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "save person hell hes someone hashem people afraid always bitachon btachon even nothing advantage different alchemist ben disadvantage means pasuk refers speak theres theyre animals baal bitakhan calm care chashuv class confident either fear may money prices protection respected shear somebody taking youre able abnim adults afford alyon ambush amen amo anyone arad arez avot baed bandits bargaining basks bat benefit beseter bitahon bitakon blocks brings business called calmness certain chabot chavot chaya children chip chole continues conversation day deal dealing dealings doesnt domem donated eilun elevavot elieo embarrassed every everyone exactly expensive explain famine famous fifth first friend front god goes good government greater guarantee hayata himself hobot however ill illegal interaction knows land lashon laura levavot life machloket maizhag makhsi making matter mazal mchol meets milchamot miryar mizmod mizmor morning moshe need neshmat obviously omar opposite others perfect phrase placed protected raab rashi read refresh regards reveal robbers rocks salma seder seven shade shodedin shows sits size sometimes studying stumbling talking tehillim tell thank thats todays towards trouble trust umsudati usually vivian war welcome whats whereas wonderful work world worries worry wrong yisrael yoshev",
  "words": 690,
  "language": "en",
