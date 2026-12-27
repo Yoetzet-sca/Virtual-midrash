@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:9nkcayvjh",
+ "title": "Chovot Halevavot: Supporting Others as a Test of Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Supporting Others as a Test from Hashem",
+   "about": "Hashem providing parnasa through one person as a test"
+  },
+  {
+   "at": 51,
+   "title": "The Parable of the King and His Dependents",
+   "about": "analogy of a king supporting workers servants and army"
+  },
+  {
+   "at": 99,
+   "title": "Three Tests Faced by a Provider",
+   "about": "upholding Halakha generosity and recognizing the true provider"
+  },
+  {
+   "at": 152,
+   "title": "The Error of Compromising Halakha for Livelihood",
+   "about": "rationalizing halakhic compromises or missing minyan for work"
+  },
+  {
+   "at": 205,
+   "title": "Trusting Hashem for Parnasa",
+   "about": "choosing Rason Hashem and trusting Hashem to send sustenance"
+  }
+ ],
+ "unsupported": [
+  "spiritual",
+  "arises",
+  "provides",
+  "single",
+  "individual",
+  "outlines",
+  "provider",
+  "illustrated",
+  "parable",
+  "compromising",
+  "business",
+  "emphasizing",
+  "must",
+  "fulfill",
+  "trusting",
+  "provide",
+  "error",
+  "livelihood"
+ ],
+ "claims": [],
+ "summary": "This class examines the spiritual test that arises when Hashem provides parnasa to many people through a single individual. It outlines the three tests faced by a provider, illustrated through the parable of a king supporting his country and workers. The discussion focuses on the mistake of compromising Halakha or missing minyan for business, emphasizing that one must fulfill one's duties to Hashem while trusting Him to provide.",
+ "subjects": [
+  "Bitahon",
+  "Parnasa",
+  "Hobot HaLebabot",
+  "Parable of a king supporting his country",
+  "Serving Hashem versus rebelling",
+  "Praying with a minyan",
+  "Upholding Halakha in earning a livelihood",
+  "Relying on Hashem for sustenance"
+ ],
+ "questions": [
+  "Why does Hashem provide sustenance to many people through a single individual?",
+  "What spiritual tests does a person face when others depend on them for livelihood?",
+  "Is a person permitted to compromise on Halakha or miss praying with a minyan for business?",
+  "Who is ultimately responsible for sending a family their parnasa?"
+ ],
+ "quality": "good",
+ "terms": "people hashem person king family number support whats able certain course halakha hes may parnassah relying situation sometimes supporting torah wife according called children choose country duties example expected feed first gives ill keep lie look mistake money order parnasah purpose send steal talking tests theres theyre three act army around asher beezat btachon cant chavot cheap chobot choice class day dependent different difficult doesnt dont due effort faces families feeling fooled game generals give good halevavot heart hell himself imagine israel isurim job love make making meeting minyan miss mitzvot morning necessarily never owe owns padnassah pee place praying question ratzon ravot realize rebel regards revenue servants serve set small stealing sugyah supported supports supposed tells test thats thirdly though today towards true understands welcome whos without wonderful workers working wouldnt youll youre",
+ "words": 649,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
