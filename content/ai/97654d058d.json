@@ -1,0 +1,68 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2273142962",
+ "title": "Sending Mishloah Manot Before Purim",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Safek of the Baer Hetev",
+   "about": "Sending Mishloah Manot and Matanot LaEbyonim before Purim"
+  },
+  {
+   "at": 176,
+   "title": "Ben Ish Hai: Terumat HaDeshen vs. Manot HaLevi",
+   "about": "Torah Lishma on the underlying purpose of Mishloah Manot"
+  },
+  {
+   "at": 348,
+   "title": "Hakham Ovadia Yosef and Kaf HaHayim",
+   "about": "Recipient perspective, friendship, and advance delivery"
+  },
+  {
+   "at": 412,
+   "title": "Arukh HaShulhan and Divrei Moshe",
+   "about": "Giver's simha and delivery timing"
+  },
+  {
+   "at": 589,
+   "title": "Minhat Asher on Purim Gifts",
+   "about": "Rabbi Asher Weiss comparing Mishloah Manot and Matanot LaEbyonim"
+  }
+ ],
+ "unsupported": [
+  "halakhic",
+  "arranging",
+  "recipient",
+  "experience",
+  "gifts"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the halakhic question of arranging and sending Mishloah Manot and Matanot LaEbyonim before Purim for delivery on the holiday itself. He explores the underlying reasons for Mishloah Manot according to the Terumat HaDeshen and Manot HaLevi, and whether the misva focuses on the giver's action or the recipient's experience. He reviews the discussions of various Poskim, including the Ben Ish Hai, Hakham Ovadia Yosef, the Arukh HaShulhan, and Rabbi Asher Weiss.",
+ "subjects": [
+  "Mishloah Manot sent before Purim",
+  "Matanot LaEbyonim sent in advance",
+  "Terumat HaDeshen and providing meal portions",
+  "Manot HaLevi and fostering brotherhood",
+  "Ben Ish Hai in She'elot U'Teshubot Torah Lishma",
+  "Hakham Ovadia Yosef in Hazon Ovadia",
+  "Kaf HaHayim",
+  "Arukh HaShulhan on giver's simha",
+  "Rabbi Asher Weiss in Minhat Asher"
+ ],
+ "questions": [
+  "Can one fulfill the misva of Mishloah Manot by paying for or sending gifts before Purim if they are delivered on Purim?",
+  "What are the two primary reasons given by early authorities for the misva of Mishloah Manot?",
+  "Why did the Ben Ish Hai differentiate between the reasons of Terumat HaDeshen and Manot HaLevi regarding advance sending?",
+  "How does Hakham Ovadia Yosef address the argument that advance sending impairs love and friendship?",
+  "What comparison does Rabbi Asher Weiss draw between Mishloah Manot and Matanot LaEbyonim?"
+ ],
+ "quality": "good",
+ "terms": "manot day mishloch sent ben matanot mitzvah purim suggests thats theres advance book fulfill great people send words delivered dont given halevi person rabbi according feel give happiness mishlah order poor question wrote argues beforehand giving love matter others someone whether yosef another certain connection conversation end food hadeshon ish meal mishloh mitzvot need obligated reason received sending siman yishchai youre ago argument aruch asher away comes community delivery didnt door enhance even evyonim following giver hes means might mishlach moshe name needs paid per provided regards since theyre today tzermat writes written able among asked based beautiful brotherhood case certainly chacham course debate deliver difference difficult divrei doesnt doubt eivyonim example fact family far feeling focused friends fulfillment furthermore gave gets good hai hashulchan hayim hidur holiday imagine interesting ishay ishchai kahli kof leevionim lereehu levionim listen live majority matanah meals megillat members money objective opinions ovadia package page pasuk place questions quotes result saying sheelot signed sometimes weiss years yehazkel yesterday yet yisrael action adonai advancement aevionim afiyonim age aleph alternatively although amen amongst analyzed anyone apply applying area arhetev arucha aside atzmo author baal baer baghdad baruch basing bat batei beda begin beginning bet binyan block bmi breakfast briefly brotherly busy came capable chaim chalik childrens claim claims class coin coming commentary committing compare conversations core current daled dayan days deals debainam decipher dedicated defend define delivering depends describe designated different dispute distinction dodi dust earlier early eastern editions elated else embracing ensure entirely envision epstein eretz essence europe everyone exciting fashion first fix floor flowers focus friday fulfills gesture gimal goodness haaharon hachayim haevionim halakhot halberstam halivi hamanot hamaor hand handing hands happy hashohan hasnt hatam hayam hazon helps hetev highest himself historically home however hundred ideally identical ilui important importantly interestingly israel issue itself jewish kabetz kafa kafah kafchet knesiot knock known kodem kolbo lametet law lchatechila lchavero lecha leolam letter level leviyanim lishma lishnei logic long machasit make making matters megillah meir memdalet mentioned mertanot michal minchat miriam mishra moadim morning mornings motion nervous nevada nights nira nishmat nistapakti nonetheless note old opened opinion opposed otherwise parents pay pechet perform performed points poski poskim presents prior probably provide purpose put quadrant qualitatively quote rann rather reality recap receiver receivers receives receiving recently refuah remember ressadihei rich rulings saddles sadihe samichtal saphik sara scrupulous second seems sefer shabbat shebimbedinat shek shema shenei sheshalach shetei shilomo should shouldnt shulchan sides simankov simantaf simantafresh simcha simple sing six sofeng someones speaking specifically still stringency style suggested tafis take talking technology tells tengi terms terumat teshubah testimony thankfully therefore time title todays together tomorrow took torah tshubot tuesday turn ultimately understand usually vadya veamen viable visited wait went werent wife world writing yad yasa year yechiel yishai yod youd youll yourself yourselves zechle zion",
+ "words": 2168,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
