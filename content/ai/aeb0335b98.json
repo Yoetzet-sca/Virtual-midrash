@@ -1,0 +1,75 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:mmqijbwg3",
+ "title": "Chovot HaLevavot: The Illusion of Wealth and Honor",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Desire for Wealth and Honor",
+   "about": "amassing wealth and chasing kavod"
+  },
+  {
+   "at": 93,
+   "title": "The False Respect Given to the Rich",
+   "about": "jealousy flattery and false honor"
+  },
+  {
+   "at": 185,
+   "title": "True Honor Through Serving Hashem",
+   "about": "serving Hashem Torah wealth and honor"
+  },
+  {
+   "at": 231,
+   "title": "The Distraction from Duties of the Heart",
+   "about": "overworking losing focus on misvot"
+  },
+  {
+   "at": 277,
+   "title": "Recognizing the Source of True Wealth",
+   "about": "putting kohot in the right place"
+  }
+ ],
+ "unsupported": [
+  "teachings",
+  "pursuit",
+  "false",
+  "association",
+  "financial",
+  "status",
+  "distracts",
+  "study",
+  "spiritual",
+  "desire",
+  "rich",
+  "distraction"
+ ],
+ "claims": [],
+ "summary": "The class discusses teachings from the Hovot HaLebabot regarding the pursuit of wealth and the false association between money and honor. It explains that overworking for financial status distracts a person from Torah study, Misvot, and spiritual duties of the heart.",
+ "subjects": [
+  "Bitahon",
+  "Hovot HaLebabot",
+  "Pursuit of wealth",
+  "Kavod and honor",
+  "Flattery of the wealthy",
+  "Serving Hashem",
+  "Torah study and Misvot",
+  "Duties of the heart",
+  "True wealth and happiness"
+ ],
+ "questions": [
+  "Why do people dedicate their lives to amassing wealth?",
+  "Does having great wealth truly bring genuine honor and respect?",
+  "Why do people flatter and show honor to wealthy individuals?",
+  "How does the pursuit of money distract a person from their spiritual duties?",
+  "Where do true honor and wealth really come from?"
+ ],
+ "quality": "good",
+ "terms": "people wealthy wealth honor person hashem make mistake ends kavod respect somehow amass become becomes comes dont even place put therefore theres torah true truly work able away brings busy capabilities day duties flattering focus give given good hell hours kohot realize recognize second serves taking thank thats wealthiest world account associate associates available avot bank bavot becoming believe better big biminav btachon business bye chases chavot chobot chovot class come common concept course deal doesnt easier end enough entire faster flatter following fooled friendly gap gifts giving goal god guy haavot halevavot happiness hard havot healthy heart himself homed honorable honored ideas ideology involve involved israel jealous jehovah kahoots kavad kavot keep khabat larger lavot learn left level lifes love makes making mamunam mission mitzvot money morning need never next nicer number obviously och orech osmosis owes pasuk point rabat reach reason scary sense shahr shakuah since smart sometimes speak spends thinking thinks time use uses welcome whether wonderful working yamim yep youre zokhet",
+ "words": 718,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

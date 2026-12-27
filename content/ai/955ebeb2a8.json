@@ -1,0 +1,71 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:icyyxh5yb",
+ "title": "Chovot Halevavot: Bitachon Versus Bank Account Security",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Bitahon Versus Bank Account Security",
+   "about": "distinguishing trust in Hashem from financial comfort"
+  },
+  {
+   "at": 93,
+   "title": "The Baal Sekhel and Trust in Hashem",
+   "about": "Hobot HaLebabot on trusting Hashem more than money in hand"
+  },
+  {
+   "at": 142,
+   "title": "The Story of the Rolex Raffle",
+   "about": "a raffle winner assuming Hashem gave the prize for personal use"
+  },
+  {
+   "at": 197,
+   "title": "Wealth Intended for Sedaka and Others",
+   "about": "possessions given to support others rather than keep"
+  },
+  {
+   "at": 246,
+   "title": "Praying for Parnasa Every Day",
+   "about": "recognizing true security and praying despite having money"
+  }
+ ],
+ "unsupported": [
+  "possesses",
+  "genuine",
+  "simply",
+  "possession",
+  "distribute",
+  "consequently",
+  "individual",
+  "substantial",
+  "must",
+  "story",
+  "intended"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explores the teaching of Hobot HaLebabot regarding whether a person possesses genuine Bitahon in Hashem or simply relies on the security of a bank account. He explains that money in one's possession is not necessarily meant for personal use, but may have been given to distribute through the misva of sedaka. Consequently, even an individual with substantial wealth must continue praying to Hashem each day for parnasa.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Bitahon versus bank account security",
+  "Parnasa",
+  "Misva of Sedaka",
+  "Story of the Rolex raffle",
+  "Praying daily for parnasa"
+ ],
+ "questions": [
+  "How can a person know if their sense of security comes from Bitahon or from their bank account?",
+  "Why might Hashem give money to a person if it is not meant for their personal use?",
+  "What lesson did Rabbi Mizrachi learn from someone who won a Rolex watch in a shul raffle?",
+  "Why should a wealthy person continue to pray every day for parnasa?"
+ ],
+ "quality": "good",
+ "terms": "hashem bank gave give people person secure someone sometimes account bitachon hes money able even good rolex shul sure thats big btachon dont given god may meant mentioned send support therefore times told won asked believe ben certain class correct day doesnt else feel feels gives hands keep life lives might obviously ourselves parnasah realize security should thank theres torah trusts unfortunately wanted weve whats youre along always area away baal back batuah bitajon btahon care chobot christian comfort cushion didnt donate donated elavot entire every everyone explain failed family food fool forbid full guy hand however important incorrect israel knows lack lacking learn lelui level levels line lora love make man members message metzvot mind miriam mishtadel mitzvah morning moshe mouth moving musar name necessarily need never nice nishmat nothing nowadays opposite padnassah parnassah pass persons praying proper put question rabbis raffled raffles reach realization refueling regards remember requires saying seem sefer sekhel sense shabbat shalom shear shomer sitting started starting still supposed take theyre thinks though time todays tons train true trust truth type tzedakah tzelma use vgam vivian wants wealth wealthier welcome whatever wonderful working world wow wrong yerbim yet yitzhak",
+ "words": 922,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

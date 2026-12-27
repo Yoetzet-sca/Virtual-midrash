@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:sefgxuw4f",
+ "title": "Chovot Halevavot: Relying on Miracles and Hishtadlut",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Danger and Relying on Miracles",
+   "about": "danger, miracles, zikhuyot"
+  },
+  {
+   "at": 47,
+   "title": "Yaakov Avinu and Deductions from Zikhuyot",
+   "about": "Gemara, Yaakov Avinu, Targum Onkelos, zikhuyot"
+  },
+  {
+   "at": 104,
+   "title": "The Role of Normal Hishtadlut",
+   "about": "bitahon, hishtadlut, danger, food, parnasa"
+  },
+  {
+   "at": 166,
+   "title": "The Example of the Field and Business",
+   "about": "farming, business, parnasa from Hashem"
+  }
+ ],
+ "unsupported": [
+  "causes",
+  "deductions",
+  "seen",
+  "role",
+  "example"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses teachings from Hovot HaLevavot regarding bitahon and hishtadlut. He discusses why a person should not rely on a miracle or put himself in danger, which causes deductions from his zikhuyot as seen with Yaakov Avinu. He also explains why a person has to do hishtadlut by working for parnasa, eating, and drinking, even though parnasa comes from Hashem.",
+ "subjects": [
+  "Hovot HaLevavot",
+  "Shaar HaBitahon",
+  "Hishtadlut",
+  "Relying on miracles",
+  "Deductions from zikhuyot",
+  "Yaakov Avinu",
+  "Parnasa"
+ ],
+ "questions": [
+  "Why should a person avoid relying on a miracle?",
+  "What did Yaakov Avinu fear regarding his zikhuyot?",
+  "Why does a person do hishtadlut if parnasa comes from Hashem?",
+  "How does working in business compare to planting and plowing a field?"
+ ],
+ "quality": "good",
+ "terms": "person hashem good himself miracle doesnt even hell situation business comes danger grow hishtadlut knows lose may option put speak therefore though worried avinu ben btachon class continue course dangerous field hishtadut nothing parnasah part plant plow putting saved second should vavot vchavot work yaakov aavot account adavot away beachobot bible bitachon busy buy cant chesed chobot clarity coming costly day deducted depending die donated done dont drink eat eating emunah explains first food gemara gets give guy habaah hamza helping hes hishdad however imagine itll keep killing liable life live lora lut menachin mentioned mitzvot mizichuyotav morning msh myself nervous never normal order ourselves padnasa perhaps place puts rabbis refueling regardless rely relying required reward sell selma shara shmat side similar sit starting still subject supposed tadlut taken taking targum tashem teach teaches thank time todays tseh ulam unculus vgamitach wants water welcome whatever wim wonderful yesterday youre yourself zero zichuyot zikhuyot zivar",
+ "words": 619,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

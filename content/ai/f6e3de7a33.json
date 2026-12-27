@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:5emsiub8b",
+ "title": "Chovot HaLevavot: Bitachon and Physical Danger",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Hishtadlut and protecting physical life",
+   "about": "bitahon, hishtadlut, eating and drinking, parnasa"
+  },
+  {
+   "at": 93,
+   "title": "Stepping into physical danger",
+   "about": "entering danger, crossing the street, lions, ocean"
+  },
+  {
+   "at": 187,
+   "title": "Considered like a murderer",
+   "about": "gezerat Hashem, actions causing death, murder"
+  },
+  {
+   "at": 233,
+   "title": "Mashal of the servant leaving his post",
+   "about": "mashal of a servant, king, serving 120 years"
+  },
+  {
+   "at": 279,
+   "title": "Shemuel Hanavi and Shaul HaMelech",
+   "about": "Shemuel Hanavi, Shaul HaMelech, David HaMelech, korban"
+  }
+ ],
+ "unsupported": [
+  "must",
+  "hishtadlut",
+  "instead",
+  "stepping",
+  "example"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi explains the teaching of Hovot HaLebavot regarding bitahon and physical life. He discusses why a person must do hishtadlut to protect his physical being, such as eating and drinking, instead of stepping into danger like crossing the street with eyes closed or tackling a lion. He also reviews a mashal of a servant leaving his post and the example of Shemuel Hanavi worrying about Shaul HaMelech.",
+ "subjects": [
+  "Hovot HaLebavot",
+  "Bitahon",
+  "Hishtadlut",
+  "Protecting physical life",
+  "Crossing the street with eyes closed",
+  "Mashal of a servant leaving his post",
+  "Shemuel Hanavi",
+  "Shaul HaMelech and David HaMelech"
+ ],
+ "questions": [
+  "Does bitahon mean a person does not have to work for parnasa or eat and drink?",
+  "Why is a person considered like a murderer if he dies from entering danger?",
+  "What does the mashal of the servant leaving his post teach about a person's life?",
+  "Why did Hashem tell Shemuel Hanavi to take an ox when going to David HaMelech?"
+ ],
+ "quality": "good",
+ "terms": "person hashem live life option told dont thats bitachon comes considered decides even first hell himself king physical protect though avot die goes ill persons place shemuel should time against allowed already amount bad brings chavot danger day days decided doesnt eat explains gavad gezerat good hamelech however jump lack lion long mashal murdered ocean options order post put required sees serve speak theres took wants watch worry years abitahon able abore act action adam affect allah back barakh bechol bederich ben bench betochecheheru birsuto bring building built cannot cause certain cetera chashbon chavotul chayabat cholayamu class closed closer coming commanded consider continue cross dangerous david death decide died dies different discussing donated drink effect elohim elokim end eyes fire five gamal gets gives gizirata guy guys halevavot hanavi happen happens health hear hes hishtadut hisshadlut indian initiative jam jungle kill kings knows kurban leave leaves left lord make mashallah master mazabah mentioned meryem morning moshe murder murderer natural necessary nechavot neshmat never outcome ovedeh parkway parnasah pesuchim proofs proper properly punishes puts refua regular responsibility responsible salma second secure sent serious servant servants shalema shaul shem shemoto since sleep someone standing steps street sudden suitor supposed tackle take taking three todays try upset vadano vivaim wal walks welcome wonderful work world wouldnt wrestle wrong yadari yehobin yesterday yet yisrael youre yourself zot",
+ "words": 928,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

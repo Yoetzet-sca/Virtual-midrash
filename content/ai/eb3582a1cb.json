@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:23af3321-420e-44fd-a221-f14cddd31a36",
+ "title": "Zevaḥim 17 - On the Pathway to Purity",
+ "topic": "Gemara",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Deriving the Law for a Tevul Yom",
+   "about": "Kohen, Tevul Yom, Kabbala, pasul, Vayikra"
+  },
+  {
+   "at": 295,
+   "title": "Connecting to Teruma Through a Gezera Shava",
+   "about": "bald spot, Teruma, Gezera Shava, source"
+  },
+  {
+   "at": 482,
+   "title": "Raba on the Need for Three Categories",
+   "about": "Raba, Tameh, Tevul Yom, Mehussar Kippurim"
+  },
+  {
+   "at": 963,
+   "title": "Para Aduma and Mehussar Kippurim",
+   "about": "Para Aduma, Onen, Mehussar Kippurim, Yosef HaBavli"
+  },
+  {
+   "at": 1217,
+   "title": "Stringencies of a Zav and Tameh Met",
+   "about": "Zav, Tameh Met, Sheres, Kal VaHomer"
+  }
+ ],
+ "unsupported": [
+  "affects",
+  "deriving"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines the sources regarding a Kohen who is a Tevul Yom, showing how his service affects a korban. He then discusses Raba's question of why the Torah mentions three levels of impurity: someone who is Tameh, a Tevul Yom, and a Mehussar Kippurim. Finally, he considers how these categories apply to burning the Para Aduma according to the Tanna Kamma and Yosef HaBavli.",
+ "subjects": [
+  "Tevul Yom",
+  "Mehussar Kippurim",
+  "Kohen who is Tameh",
+  "Kabbala and Zerika",
+  "Vayikra 21 and 22",
+  "Gezera Shava",
+  "Raba",
+  "Para Aduma",
+  "Yosef HaBavli and Tanna Kamma",
+  "Zav and Tameh Met"
+ ],
+ "questions": [
+  "From where do we learn that a Kohen who is a Tevul Yom makes a korban pasul?",
+  "Why does the Torah mention all three categories of Tameh, Tevul Yom, and Mehussar Kippurim?",
+  "Can a Tevul Yom or a Mehussar Kippurim burn the Para Aduma?",
+  "In what way is a Zav more stringent than someone who is Tameh Met?"
+ ],
+ "quality": "good",
+ "terms": "yom tevul tameh someone thats kippurim mechusar zav cannot korban therefore eat pasuk hes tumah learn make kipurim stringent tahor totally kohen source talking aduma azav mekhusar mikveh terumah three already even pada pasul still went dead night time yosef action became bring doesnt lamet mouse need prepare spot tanakh whos abavli according apply body burn came certainly law mentioned para should tamei tirumah touched vayikra whats allowed although bold case context day dont lacking level makes makhloket means mishnah must onen opinion pesukim regarding regular serious stringency till true wait adumah applies become cases connects different duma first gashes gets goes good hashavah head himself hol homer however kabbalah kama karet kolban left lenient maaseh matter mechosar next nighttime paraa point profane punishment punishments raba relatives saw sense sheni tamer tanaim teach teruma torah able against agree agrees amar another answer astringency atonement avodah bald beard becoming beginning blood brought cant challenge closest couldnt didnt disqualified dumah eating emission everybody explaining fact follow gezer habavli immediately impart kalvach kamah kodashim kol korcha lamed laws learned liable look meaning mor morning mourning nap order outside partially people perform person previous process prohibited prohibition proof purification rabba rather ravah redundant savar served serves take talks tavul tavulyom tebul tevulyom theyre vuyom waited weak weaker whereas whether whole within word words wouldnt yesterday across adds adonai ahead alav almost alright amen amor analyze anybody anymore anyway appropriate asks assume assuming ate atoned attach author away banot baraita baruch becomes behaka beit beparaa berosham better beyond bideh bmekhusar bnesel board bond breitah brighter bringing brings bsimai btrumah btvul burns burnt caret categories category chol coin come comes completely considered contact creates dameh dar dark dechtib dekatab depending derivations destroys devarim disease done else emma end enough equally esheretz essence explain explains extra factor far fine finish finished fire flesh following follows gemaran gizad gods guy hach hair hak haka halacha hamas hamikdash hanam hand harazetim hashem haul heads hed help heres hey hezitim hilul hint holacha holy illegally ineligible inside interesting involved inyanu ish itll kavach kavachomer keep ken kenari keshera kezav known koanim koche kodesh kohanim kohenu kolbanot koreach kosher kula laatemine laatemineh lachamana lama later least leave leolam less limeh list low lyekuchu maaser maasev machloket machmir maila making makot may mechloke mechussar mekhusad met mikilar minority mishnas missing mitah name nightfall offerings officially omed ones opinions oral others overriding palgea palget parah parasha parashah part pasu peadzakan pedic period pesuk pesukin pesula prepares prohibitions proofs proved puts quite rabah rabahs read reads receive regards related relative remains remember requires restrictions retains sacrifices saying second sefer serve service seven shamayim shave shehro shehu shekashel sheken sheretz sherez shouldnt show side sidichia siding since six slaughtered sleep somewhat sounds sprinkle sprinkled sprinkling stage stages stringencies talked tanahehi tanakhama tanya teaches tell tenehu tezav theres thinks though tivul together total towards tradition try tuma tumad tumatmet type types umah umashchid uncomfortable unless unlike uvatzek veamen vehachaa veizaa violate vtumato waiting wake whoever wife william yegalechu yet yichalelu yisrael yitana yosea youd zirika",
+ "words": 3348,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
