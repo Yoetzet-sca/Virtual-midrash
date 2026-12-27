@@ -1,0 +1,81 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:uk836acnt",
+ "title": "Chovot Halevavot: Why Tzadikim Have Difficult Parnasah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "Parnasah Difficulties for Saddikim",
+   "about": "Saddikim, reshaim, and parnasah"
+  },
+  {
+   "at": 51,
+   "title": "The Question Unanswered by Nebiim",
+   "about": "Nebiim, Moshe Rabbenu, hidden matters"
+  },
+  {
+   "at": 98,
+   "title": "Reasons for Hardship: Cleansing and Reward",
+   "about": "Difficulties in this world, reward"
+  },
+  {
+   "at": 172,
+   "title": "Serving Hashem and Revealing Real Saddikim",
+   "about": "Serving Hashem, tests, reshaim"
+  },
+  {
+   "at": 217,
+   "title": "Responsibility to Stop Wrongdoers",
+   "about": "Being mohe'ah, community responsibility"
+  },
+  {
+   "at": 276,
+   "title": "Strengthening Emuna in Hashem",
+   "about": "Emuna, Hashem running the world"
+  }
+ ],
+ "unsupported": [
+  "sefer",
+  "might",
+  "earning",
+  "provided",
+  "text",
+  "experience",
+  "hardship",
+  "reminding",
+  "listeners",
+  "strengthen",
+  "trust",
+  "runs",
+  "without",
+  "revealing",
+  "strengthening"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses Sefer Hobot HaLebabot and addresses why a saddik might have difficulty earning parnasah while a rasha seems to do well. He reviews five explanations provided in the text for why good people experience hardship in this world. Rabbi Mizrachi concludes by reminding listeners to strengthen their emunah and trust that Hashem runs the world without mistakes.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Parnasah",
+  "Moshe Rabbenu",
+  "Saddikim and Reshaim",
+  "HaNistarot LaHashem Elokenu",
+  "Yisurim",
+  "Responsibility to be Mohe'ah",
+  "Emuna"
+ ],
+ "questions": [
+  "Why do some saddikim have difficulty with their parnasah while bad people seem to do well?",
+  "Why did the Nebiim not give a single answer to why bad things happen to good people?",
+  "What five reasons does Hobot HaLebabot give for hardships experienced by righteous people?",
+  "Why might a righteous person receive punishment if they do not try to stop wrong actions in their community?"
+ ],
+ "quality": "good",
+ "terms": "person hashem people sometimes good order time tzaddik gives hes reason someone answer difficult doesnt even responsibility take thats whos ability bad brings difficulty however loyal make may parnasah question sin speak times torah tzaddikim world able always around ask avot btachon class concept course difficulties dont find fix give guys haba happening help hidden never neviim nichavot nistarot ones punished seemingly serve should show sinning sticks theres theyre though whats yet answers area army aside asked aspect based best blind body certain chobot clarify clean clear comes community considered day definitely demarcation deserves didnt different donated done easily easy elokeinu emunah exactly eye family faster fifth finds five flaw follows fourth friends gave generation given goblin great guns guy hard haymet ill instead kavot keep keeps knows lacking lanu learn leolam levavot life line love marbeh mistakes mitzvot mocheh morning moshe niglot number options part perfect possibilities principles punishment purifies purpose rabbeinu rasha real reasons reshaim reward running screaming seem sent separate serves serving sever shaar side sikharo similar situations soon start still stop stopped strong studying talking tests therefore third todays told tough turns tzadik ulam ulama ulbanenu vavot wants welcome weve whatever wonderful work wrong yisunim yob",
+ "words": 942,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

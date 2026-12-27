@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:cr9erq232",
+ "title": "Chovos Halevavos: Why Hashem Makes Us Work for Parnasah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Why Hashem Makes Us Work for Parnasa",
+   "about": "Hobot HaLebabot avoiding boredom and sin"
+  },
+  {
+   "at": 69,
+   "title": "Appreciating Parnasa Through Hard Work",
+   "about": "effort recognition and gratitude to Hashem"
+  },
+  {
+   "at": 121,
+   "title": "Mercy of Hashem and Staying Busy",
+   "about": "Mehemlat HaBoreh Olam HaBa and staying away from sin"
+  },
+  {
+   "at": 166,
+   "title": "Balancing Work and Abodat Hashem",
+   "about": "taking time for Torah and exemption from hishtadlut"
+  },
+  {
+   "at": 211,
+   "title": "The Purpose of Work and Hishtadlut",
+   "about": "serving Hashem and keeping busy"
+  }
+ ],
+ "unsupported": [
+  "habitahon",
+  "people",
+  "instead",
+  "providing",
+  "without",
+  "effort",
+  "labor",
+  "prevents",
+  "developing",
+  "kindness",
+  "engaging",
+  "study",
+  "affects",
+  "obligation",
+  "hishtadlut",
+  "balancing",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "This class examines a teaching from Sefer Hobot HaLebabot in Shaar HaBitahon on why Hashem requires people to work for parnasa instead of providing it without effort. It discusses how labor prevents boredom and sin while developing gratitude to Hashem for His kindness. The lesson also explores how engaging in Torah study and abodat Hashem affects a person's obligation of hishtadlut.",
+ "subjects": [
+  "Sefer Hobot HaLebabot",
+  "Shaar HaBitahon",
+  "parnasa",
+  "boredom and sin",
+  "gratitude to Hashem",
+  "Mehemlat HaBoreh",
+  "Olam HaBa",
+  "hishtadlut",
+  "abodat Hashem",
+  "Torah study"
+ ],
+ "questions": [
+  "Why does Hashem require people to work for parnasa instead of providing it effortlessly?",
+  "How does working for a living help prevent a person from sinning?",
+  "How does earning a livelihood build gratitude toward Hashem?",
+  "When is a person exempt from hishtadlut to engage in abodat Hashem or learn Torah?"
+ ],
+ "quality": "good",
+ "terms": "hashem person parnassah work busy therefore bored hes wouldnt reason avodat ben class easy good hard keep learn made parnasah sin able appreciate appreciation attention btachon chobot day debt deposit direct either give gratitude haba halevavot leads moment olam ourselves preparing properly required run second sins take time torah wants youre alevavot always amo away bat become boredom brings called chadlut chavot chesed choleh chooses comes continues dadlut dangerous divya donated elieo elu enough ever extra feeling focus future game gather gets given gives giving greater guide haboreh halachot hish hours interesting kick knew lacks lashon line listen longer lora make man mazah mechemlat mercy miriam mishag morning moshe nchaya nishmat none nothing owe panasah parnasan part patud play proper rebel receives recognition recognizing requirements rifuah salma serving shaar shadlut shahr shalema shmeasy speak starting stay sure tadut talk thats theres times todays welcome whats whole wonderful working yisrael zephyr",
+ "words": 612,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
