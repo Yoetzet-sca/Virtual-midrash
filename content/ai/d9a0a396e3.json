@@ -1,0 +1,79 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:be99e30c-3375-4a9e-b18b-cd2ee235ee01",
+ "title": "Avoda Zara 61 - Mashgiach Who Comes and Goes",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Mishna: Wine Stored in a Non-Jew's Courtyard",
+   "about": "wine manufactured for non-Jews, thoroughfares, city populations"
+  },
+  {
+   "at": 436,
+   "title": "Gates, Windows, and Palm Trees",
+   "about": "city gates, Shemuel, windows, garbage dumps, palm trees"
+  },
+  {
+   "at": 662,
+   "title": "Four Cases of Courtyards, Keys, and Seals",
+   "about": "Braita cases, storehouse rentals, keys, seals, Rabbi Yohanan"
+  },
+  {
+   "at": 1082,
+   "title": "Hakhamim and a Watchman Coming and Going",
+   "about": "arguments of Hakhamim, fixed times, coming and going"
+  },
+  {
+   "at": 1390,
+   "title": "Rabbi Shimon ben Elazar on Non-Jewish Domains",
+   "about": "leniency versus stringency, storing wine with friends, collusion"
+  },
+  {
+   "at": 1735,
+   "title": "Parzak the Vizier and Sharecroppers",
+   "about": "Parzak the vizier, non-Jewish sharecroppers, fear of the boss"
+  },
+  {
+   "at": 1896,
+   "title": "Non-Jew Seen Near Barrels",
+   "about": "wine barrels in town, fear of being regarded as a thief"
+  }
+ ],
+ "unsupported": [
+  "passersby",
+  "trees",
+  "prevent",
+  "caught",
+  "regarded"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary explains the Gemara on daf Samech Aleph of Masekhet Abodah Zarah regarding wine manufactured by a Jew on behalf of a non-Jew and stored in a courtyard. He explores whether passersby, windows, palm trees, keys, seals, or a watchman who comes and goes prevent a non-Jew from touching the wine. The discussion also addresses storing wine with sharecroppers and whether a non-Jew caught near barrels would be regarded as a thief.",
+ "subjects": [
+  "Masekhet Abodah Zarah daf 61",
+  "Kosher wine stored in a non-Jew's courtyard",
+  "Yayin nesech and libations",
+  "Public thoroughfare, windows, and palm trees",
+  "A watchman who comes and goes",
+  "Keys and seals on wine storehouses",
+  "Rabbi Shimon ben Elazar on domains of non-Jews",
+  "Collusion among non-Jews",
+  "Parzak the vizier and sharecroppers",
+  "A non-Jew seen near wine barrels"
+ ],
+ "questions": [
+  "When is wine manufactured for a non-Jew permitted if it is stored in his courtyard?",
+  "How does a window, garbage dump, or palm tree affect whether wine is permitted?",
+  "What are the requirements for a watchman who comes and goes?",
+  "Why might non-Jews collude when storing wine for one another?",
+  "What happens if a non-Jew is seen standing near wine barrels?"
+ ],
+ "quality": "good",
+ "terms": "jew non wine courtyard case thats jews hes touch even permitted theres afraid come theyre prohibited barrels doesnt time key therefore make someone city dont living chachamim owns jewish tree always domain sure number saying worry collusion comes need owner property rabbi take cover lenient nearby people person point public should stored different house lives since stringent vizier words guy hey might palm watchman according back belongs didnt disagreeing elses goes hell kosher long note opinion seal seen sounds storehouse sufficient though times touches touching another around cases certainly coming exactly first good keys knows may mishnah money owned pay place rather sharecroppers store watching appointed belong ben braita four halakha important likely live looking manufacturing mashkiach meaning notice opposite sell sold sometimes street talking tanakh tell thoroughfare unless walking whos window wont yohanan anybody arguing bachanan behalf beyado bought cant certain charge check climb closed correct criteria dates day enough fact fixed forth garbage gentiles god guard guys half ill keep larger last look manufactured meant middle mutar nachman name nanju near ochanan open ownership passing put question ruling second seems shimon still stores storing tana tanakamah theyll thief three town wants watch within able agreeing allowed already although amar ask asur barrel beir bimeir bishamon boss came cannot catch change courtyards date disagreed discuss doors dump ebi else everybody friend gemara general give giving goyim grapes grow hanan help however kamad law leniency libation loan luck makes matter means mine nebi nobodys paid palms part pass peddlers placed preparing press problem rav reading reason rebbe rebiyo received rented rents room sale saw shel shemuel shomer side simple someones tanah tanakhama told top touched travelers usually vechotam worried yayin yet yochanan youre yudah zili abishamon acheret achteach add adds afapish against agree ahaya aili akhati aleph allow amaz amazili amendation amorah anybodys anymore anyway applies avodah away azad bebyit beforehand behaser beit belonged belonging beohanan beota bereshutoh berishuto better beyir bishimah bishop boundary business buys chameem chameim chaser chopped chotam clause clear coconut collude community complete considered considers corrected correcting couple course covered crop crossbar customers cut daf dar delatayim delivers depending depends detrimental disagree earlier elandrus elazar end ensure equal equals esech every everybodys example extra far faraway favor feel feels fit follow footing forgot fourth front fruit gates given gives goi governor halacha ham hamteher hands hapatoach happen haramayin hire hires home including interpret interrupted interrupting introduce job joo kama lachamir lakir land landlord lassad lazar least libations lien lived logic lose losing lreshutah lulav making manufacture manufactures market massechet mavteach mayor meir mendation merchandise mind minority mipne mutad nanjah nazan nebuchadnezzar necessarily nesech never nevertheless next night nobody nokri noon obediyah official often ones opens opinions overlooking owners particular parzac patazak pazak perik pesikreshe please points probably problems produce professional puts quote rabim raised randomly rava read reasons receive recitation reciter reference remember resha rest rishutko ruin sages sales samech scared seals seeing sees selling sense separate shamed share shean shekula shem shemafteach sheyashla sheyish sheyisheb shomet showman single sit sits sitting son sources space specific specifically standing stands stood stop stringency stuff supports surely swindlers taher taneh teach temporarily third thought towns transport treat treatment try umshamer veha vehu venotno versa version veyisraelim vhu vice vyisrael watches whatever whats whereas won worked writes yaanesech yano yeno yesterday yim yosef zabrayta zah zara zarko zeiri",
+ "words": 5622,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

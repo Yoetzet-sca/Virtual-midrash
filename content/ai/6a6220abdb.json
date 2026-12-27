@@ -1,0 +1,63 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:exacth5jt",
+ "title": "Chovot HaLevavot: Bitachon and Hishtadlut in Physical Matters",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Physical Matters in Hovot HaLebabot",
+   "about": "physical world life health clothing parnasah"
+  },
+  {
+   "at": 99,
+   "title": "Hashem Controls All Physical Outcomes",
+   "about": "trust in Hashem no person changes outcomes"
+  },
+  {
+   "at": 156,
+   "title": "The Purpose of Doing Hishtadlut",
+   "about": "working finding housing taking medication emuna"
+  },
+  {
+   "at": 209,
+   "title": "Choosing the Proper Hishtadlut",
+   "about": "proper actions outcomes decided by Hashem"
+  }
+ ],
+ "unsupported": [
+  "decides",
+  "actions",
+  "recognizing",
+  "brings",
+  "result",
+  "controls",
+  "purpose"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses the teachings of Hovot HaLebabot regarding bitahon in physical matters such as life, health, clothing, and parnasah. He addresses why a person does hishtadlut, including working or taking medication, when Hashem decides all outcomes. He explains that one takes the proper actions while recognizing that only Hashem brings the result.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Shaar HaBitahon",
+  "Bitahon in physical matters",
+  "Parnasah",
+  "Health and illness",
+  "Emuna",
+  "Hishtadlut",
+  "Choosing proper hishtadlut"
+ ],
+ "questions": [
+  "What does Hovot HaLebabot teach about trust in Hashem for physical needs?",
+  "Can any human being change what Hashem wants for someone's life or parnasah?",
+  "Why should a person go to work or take medication if Hashem controls the outcome?",
+  "How should a person approach hishtadlut when facing a physical issue?"
+ ],
+ "quality": "good",
+ "terms": "person hashem take theres ben live means outcome perfect physical point whats world chavot choose even give good place taking thats understands whatever acting applicable change chooses clothing comes else emunah equal health hes himself hishtadut knows life looks make medication proper shear speak wants 7th aavot always amo avivim bad ball bat beginning best betuch bitrachon born call care category chaya chobot choice choleh clarity class classes clearly day death despite difference doesnt donin dont doubt drop end exactly explain fact faith feet figure find first gamaliyah given god goes gozed haadam habitachon halavot hanhagav hashems hazzeh headache hell hishtadl hishtadlut include ish laura leguf leravot leroyim llo longer makes man mashal mazal mentioned middot milyam mishak morning moshe myself necessary needs niqzad nogeah nothing olam parnasah persons president repoah required safeq salma sfer shemah shemat sick sickness situation sometimes starts supposed sure sustaining tell throw tomorrow trying type wanted welcome without wonderful work worked wrong yisrael youll yourself zed",
+ "words": 696,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

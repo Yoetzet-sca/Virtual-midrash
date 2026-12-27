@@ -1,0 +1,83 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:6fmqd4at9",
+ "title": "Chovos Halevavos: Separating Hishtadlus from Parnassah",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Separating Effort from Success",
+   "about": "Shaar HaBitahon and separating hishtadlut from parnasa"
+  },
+  {
+   "at": 45,
+   "title": "Effort as a Misva",
+   "about": "Mesillat Yesharim and working as Hashem's commandment"
+  },
+  {
+   "at": 102,
+   "title": "Reward for Effort Regardless of Outcome",
+   "about": "Kavana, earning reward, and Hashem as the true provider"
+  },
+  {
+   "at": 156,
+   "title": "Parnasa Directly from Hashem",
+   "about": "Hashem providing sustenance through any channel"
+  },
+  {
+   "at": 205,
+   "title": "A Stress-Free Approach to Work",
+   "about": "Viewing daily labor as a misva distinct from income"
+  }
+ ],
+ "unsupported": [
+  "halebabot",
+  "distinction",
+  "human",
+  "effort",
+  "commanded",
+  "earns",
+  "irrespective",
+  "financial",
+  "since",
+  "livelihood",
+  "decreed",
+  "maintaining",
+  "mindset",
+  "allows",
+  "individual",
+  "without",
+  "control",
+  "sustenance",
+  "regardless",
+  "outcome",
+  "approach"
+ ],
+ "claims": [
+  "\"Rabbi Mizrachi explores the teachings of Hobot HaLebabot and Mesillat Yesharim regarding the distinction between human effort and parnasa.\" - Rabbi Mizrachi is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Mizrachi explores the teachings of Hobot HaLebabot and Mesillat Yesharim regarding the distinction between human effort and parnasa. He explains that working is a misva commanded by Hashem that earns reward irrespective of financial success, since livelihood is decreed entirely by Hashem. Maintaining this mindset allows an individual to work without stress, knowing that business outcomes do not control one's sustenance.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Shaar HaBitahon",
+  "Mesillat Yesharim",
+  "Hishtadlut and parnasa",
+  "Kavana in work as a misva",
+  "Reward for effort",
+  "Bitahon in Hashem",
+  "Relieving workplace stress"
+ ],
+ "questions": [
+  "What is the true purpose of hishtadlut if it does not determine a person's parnasa?",
+  "Why does someone receive reward for work even if a business deal fails?",
+  "How does understanding that parnasa comes directly from Hashem relieve work-related stress?"
+ ],
+ "quality": "poor",
+ "terms": "hashem person work parnasah mitzvah hes parnassah wants becomes ben bithahon comes day doesnt hishtadlut kavanah make nothing rewarded separate whether able actual business class directly gets give ishtadlut job money persons required shear should successful theres vagam aliyao amo avivin betuch boss brings buy buyer chayabat cheshbon children chobot chole come commandment deal determined didnt difficult doctor donated easier effect elevavot else elu ends entire every farmer free good health help heshtad hishtadut hishtalut however ishtadut kavana knowledge knows land laura lose lut married masilat matter mazah mekayem miriam moil morning moshe mukhrach nepos never nishmat osek padmasa parts physical pointless president rifuah saper scream screamed send sending shalama sketch speak specific spend starting stress success talui thats tied time todays totally true trying tzalma vlo welcome whatever wonderful wont wrong yanim yisharim yishtadlut yisrael yitzchak yorhishtadlut youre",
+ "words": 621,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

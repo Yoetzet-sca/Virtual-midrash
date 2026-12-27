@@ -1,6 +1,6 @@
 {
  "v": 6,
- "tries": 1,
+ "tries": 2,
  "model": "gemini-3.8-flash",
  "id": "by:tdbdpdd76",
  "title": "Chovot Halevavot: Bitachon and Traveling for Parnasa",
@@ -8,65 +8,47 @@
  "chapters": [
   {
    "at": 0,
-   "title": "Benefit of Bitahon Regarding Travel",
-   "about": "Hovot HaLebabot, Sha'ar HaBitahon, weakening on the road, Tehillim"
+   "title": "Bitahon and Traveling on Far Roads",
+   "about": "Hobot Halebabot, benefits of bitahon, Tehillim, wear on the road"
   },
   {
    "at": 55,
-   "title": "A Servant of Hashem Travels to the Far East",
-   "about": "story of business travel, serving Hashem, reaching a distant city"
+   "title": "A Trip to the Far East",
+   "about": "story of a person who served Hashem traveling for business"
   },
   {
    "at": 108,
-   "title": "Conversation with an Idol Worshiper",
-   "about": "critique of wooden idol, response of the idol worshiper"
-  },
-  {
-   "at": 154,
-   "title": "The Contradiction of Traveling for Sustenance",
-   "about": "Hashem as sole provider, idol worshiper questioning the journey for parnasa"
+   "title": "Conversation with the Idol Worshiper",
+   "about": "the idol worshiper asking about God supporting a person anywhere"
   },
   {
    "at": 202,
-   "title": "Accepting the Musar and Strengthening Bitahon",
-   "about": "returning home, bitahon everywhere, Hashem providing parnasa"
+   "title": "Accepting Musar and Knowing Hashem Sends Parnasa",
+   "about": "working on bitahon, returning home, parnasa anywhere"
   }
  ],
  "unsupported": [
-  "recounts",
-  "servant",
-  "challenged",
-  "illustrates",
-  "spares",
-  "physical",
-  "distant",
-  "referencing",
-  "highlights",
-  "sustains",
-  "provide",
+  "relates",
+  "asked",
   "musar"
  ],
- "claims": [
-  "Rabbi Mizrachi recounts a story of a servant of Hashem who traveled to the Far East for business and was challenged by an idol worshiper about his trust in Hashem. (Rabbi Mizrachi is not mentioned in the transcript)"
- ],
- "summary": "Rabbi Mizrachi recounts a story of a servant of Hashem who traveled to the Far East for business and was challenged by an idol worshiper about his trust in Hashem. The discussion illustrates how bitahon spares a person from the physical wear of traveling distant roads for parnasa, referencing a verse from Tehillim. The lesson highlights that Hashem sustains all life and can provide sustenance wherever a person may be.",
+ "claims": [],
+ "summary": "Rabbi Mizrachi teaches from Hobot Halebabot, Sha'ar HaBitahon, about how bitahon saves a person from traveling on far roads for parnasa. He relates a story of a man who traveled to the Far East for business, where an idol worshiper asked him why he traveled if his God can support him anywhere. Rabbi Mizrachi explains that Hashem can send parnasa to each person wherever he is.",
  "subjects": [
-  "Hovot HaLebabot",
+  "Hobot Halebabot",
   "Sha'ar HaBitahon",
   "Bitahon",
   "Parnasa",
   "Traveling for parnasa",
   "Tehillim",
-  "Story of the servant of Hashem and an idol worshiper",
-  "Hashem as the sole provider of sustenance"
+  "Musar"
  ],
  "questions": [
-  "How does having bitahon protect a person from the physical wear of traveling?",
-  "Why did an idol worshiper challenge a servant of Hashem about traveling far for parnasa?",
-  "Can Hashem provide a person with sustenance without them having to travel far from home?",
-  "What lesson did the servant of Hashem learn from his encounter in the Far East?"
+  "How does bitahon save a person from traveling on far roads?",
+  "What did the idol worshiper ask the man who traveled to the Far East?",
+  "Can Hashem send a person parnasa anywhere he is?"
  ],
- "quality": "poor",
+ "quality": "good",
  "terms": "hashem person dont idol told youre far need order anywhere business certain city god someone stay time travel able believe brings calls class days east find foolish hes home hospital man parnasah people send served strength support tells thats trip worship worshipper accepted actions afflicted air another asad back ben benefit bitachon bitahun bittachon blinded body bothers btahon came chobot closer common continues contradict conversation course created day drawn end ever exactly family farnassah following gives good grueling habtahon hakol hamechalke hamefarnes havavot help high himself however israq kamohu land layechidi leiluin level life line lord may mechalkeh mefarnes mentioned meshmat morning moshe musa must necessary never nevorah nowadays padna panasach parnassah parsuk period persons pirushim place places president pull put religious required rfashma road roads salma saves saying search seemingly serious service shaar sheen sheenkamor shortened singular source starting story struck supporter sustenance tehillim telling times todays took traveled true truly trust understand uvde weakened wears welcome went weve wherever wonderful wooden words worked world worshiper yachol yechidi",
  "words": 622,
  "language": "en",

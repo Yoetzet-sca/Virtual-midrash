@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:a4b76a4c-4613-4159-bd43-c0235372095f",
+ "title": "Avoda Zara 57 - Conversion Progress Bar at 50%",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Shemuel's Delay in Nahar De'a",
+   "about": "Shemuel, three festivals, Nahar De'a, treading grapes"
+  },
+  {
+   "at": 99,
+   "title": "Measuring Wine: Rabbi Natan and Tanna Kamma",
+   "about": "hand or foot, Rabbi Natan, intention, selling wine"
+  },
+  {
+   "at": 298,
+   "title": "Touch Without Intention: Rav's Ruling in Biram",
+   "about": "Biram, palm branch, Rav, drinking versus benefit"
+  },
+  {
+   "at": 483,
+   "title": "Ebed Kenaani: Berit Mila Without Tevila",
+   "about": "Ebed Kenaani, Bene Shefahot, Tum'ah, spit"
+  },
+  {
+   "at": 670,
+   "title": "Wine Touched by Adults and Minors",
+   "about": "gedolim, ketanim, knowledge of Abodah Zarah, Rav"
+  },
+  {
+   "at": 1165,
+   "title": "Shemuel's Twelve Month Rule",
+   "about": "Shemuel, twelve months, forgetting Abodah Zarah"
+  },
+  {
+   "at": 1291,
+   "title": "Challenging and Reconciling the Baraita",
+   "about": "Baraita, Rav Nahman, Rav, Shemuel"
+  }
+ ],
+ "unsupported": [
+  "creates",
+  "natan",
+  "rule"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary examines Gemara Abodah Zarah regarding wine touched without intention, analyzing stories of Shemuel in Nahar De'a and Rav in Biram. He explains discussions about an Ebed Kenaani who did Berit Mila but not yet Tevila, and whether their touch creates Yayin Nesech or Tum'ah. He also explores whether one waits twelve months after a slave does Berit Mila and Tevila before the wine they touch is permitted.",
+ "subjects": [
+  "Treading grapes with a non-Jew",
+  "Measuring wine with hand or foot",
+  "Rabbi Natan and Rabbi Shimon",
+  "Yayin Nesech and Stam Yenam",
+  "Ebed Kenaani and Bene Shefahot",
+  "Berit Mila and Tevila for slaves",
+  "Tum'ah of spit and midras",
+  "Twelve months to forget Abodah Zarah"
+ ],
+ "questions": [
+  "Why did Shemuel wait three festivals before answering about grapes stepped on by a non-Jew?",
+  "What is the status of wine touched by a non-Jew who has no intention to make a libation?",
+  "Can an Ebed Kenaani who did Berit Mila but not Tevila cause wine to become Yayin Nesech?",
+  "Why did Shemuel rule that a master waits twelve months after a slave does Tevila before drinking wine the slave touched?"
+ ],
+ "quality": "good",
+ "terms": "thats even jewish non wine someone theyre tevila child make intention permitted bought milah touch jew slave spit vchen case home makes process still law prohibited rav stringent yayin idolatry benefit brit challenge opinion shefachot shemuel first tahor word according answer buys drink jews problem teach tevilah therefore touches adult baraita grew market need regarding sell shivcha son tameh though tumah used yet applies cases category didnt doesnt dont esech kenani put avodah baby categories cause certainly children gedolim grows ketanim marketplace name old osin status true waiting yenesech adults another becomes binatan bnei day eved household means measure mitzvot nesich palm second support theres weight whats whole yai already born conversion finished foot immediately leniency lenient nachman nesek public tamayh teaches whos without zara apply bnai cant comes coming different distinction enough follow give grapes hand however long making master months nesech person rather saying seems shifcha should since source tahara tell totally touched tree upon wait wanted went yain yay accessories against although applying asked assume avadim avod away azaram bar barrel become betiv brimila brought came canani cannot chayav city drinking ebed end equivalent evid explain fact fechen finish halacha halakha happened hes interpret libation man meant meshachah mila mind mitzvah never number oseh people permit point previous private rabbi ravaseh ravkanav read reading rebina rebinatan remain sefeq shem shimon slaves sons story stringency tahar tahod talking tanah tanomel themselves theyll tinok touching veelo waited within yainesech yainesich year yodim zarah abene abinashimmon abinatan able accordance adonai afavadim afraid afterwards agree amad amal amar amen amri ana analyze anyone appropriate arent around arukanu asev asking assuming automatic banaa bareg baregel baruch bashuk bdaita bdit bebiram benyomo benyomohu beyad bidimila bin binatang biram birimila biyadasur blipina bna boy braita braithah branch breitah broad bshtiyah btevila called chance chaya chayavim chidush clause clear climbed come conclusion connected continues converted converts daachachid daat damarav damri daram dava dea define definitions delah deosin depending depends difference directly discuss doubt dumya either emad emur enam equate equates equating esich especially esrav exclude explains extra feet festivals finger forget full furthermore gemara geramah getanim getting gezerah giving goes good grow gufah guy half halfway happen hazeran heres hudamar idol infer inference intentional kaamar kalvachomer kamah kamashmalan ken knew knows laalakha lah lapukeh learn lehu leolam lerav less lesser level lives made maidservant main mashimuel matter meantime medu midirav midrabanan midraoraita midrasah mikveh minor minority mishnah mistake miyamad mother mouths mutar nachmana nahar nameh nanju nasech natural needed needs nesach next ones opposite order owned perhaps pesach possible presumably previously processes prohibition quoted rabbanan rabbis rabinatan reason reconcile reconciled reconciliation refuses regard regular rest rukan ruled sense serve shavuot sheh shepachot sit socializing solve soon stamienam standard stepping stops street subcategories sukkot supposed sure swearing tanakama tanakh tanakhama targema teaching tergemaa terms tha thought three tip together told took tread treading tried tuma tuman twelve types umidrasan undergoes understand understands various vchain vchan veamen vechen vha vhamor vnav vrayta wasnt water whatever whenever whereas whether whose women words works wouldnt yayineseh yeenan yeneseh yinesich youre yourself",
+ "words": 4133,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
