@@ -1,0 +1,76 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:pd3x3r8d5",
+ "title": "Chovot HaLevavot: Having Bitachon with Family Obligations",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Being Alone Versus Having Family",
+   "about": "trust in Hashem and personal focus"
+  },
+  {
+   "at": 51,
+   "title": "Demands of Family and Relatives",
+   "about": "time spent on spouse children and parents"
+  },
+  {
+   "at": 98,
+   "title": "Feeling Weighed Down by Obligations",
+   "about": "modern pace and family responsibilities"
+  },
+  {
+   "at": 191,
+   "title": "A Situation Tailor-Made by Hashem",
+   "about": "Hobot HaLebabot on fulfilling duties for family"
+  },
+  {
+   "at": 240,
+   "title": "Serving Family Without Seeking Honor",
+   "about": "proper kavanah to fulfill misvat bore"
+  },
+  {
+   "at": 286,
+   "title": "Berakhot and Reward in Olam HaBa",
+   "about": "proper intentions and receiving blessings"
+  }
+ ],
+ "unsupported": [
+  "fulfilling",
+  "duties",
+  "household",
+  "rather",
+  "seeking",
+  "emphasizes",
+  "circumstances",
+  "brings",
+  "versus",
+  "without"
+ ],
+ "claims": [],
+ "summary": "This class covers having bitahon when dealing with family obligations and the needs of relatives. It explores teachings from Hobot HaLebabot about fulfilling duties toward one's household with the intention to serve Hashem rather than seeking honor. It emphasizes that a person's life circumstances are tailor-made by Hashem and that serving family with proper intentions brings berakhot.",
+ "subjects": [
+  "Bitahon in family life",
+  "Hobot HaLebabot",
+  "Obligations to spouse, children, and parents",
+  "Serving family for Hashem",
+  "Misvat Bore",
+  "Kavanah in helping relatives",
+  "Avoiding the pursuit of kabod",
+  "Reward in Olam HaBa"
+ ],
+ "questions": [
+  "How should a person view the time and energy demanded by family obligations?",
+  "What does Hobot HaLebabot teach about helping relatives without seeking honor or praise?",
+  "Why should someone trust that their family circumstances are tailor-made by Hashem?",
+  "What is the proper kavanah to have when taking care of family members?"
+ ],
+ "quality": "good",
+ "terms": "person hashem should healing son help feel needs people wants whether serves supposed thats didnt exactly gets good kavod made proper situation times whatever wife work youre alone berachot care child children chobot class different dont etc expecting family gam haba helping kabod life may moment moving olam pertaining put reward serve seven take thank weighed ability alayhu albi always amount area around ask attending attention avot away bad bitachon bitahon boreh brother busy call cant certain chovot continues day dealing demand deserve difficult doctor doesnt donated elsewhere emotional etzivuyo extra fast father fill finds focus freer full gave generation give grow heart himself holy homework honor important intentions ishaa job kavanah kedei keruvim key klapahem knowing lean learn lishmor lives look lord loses loyal matters mekayem mitzvat morning mother night obligations ones osher parent parents peoples place praised relatives requirement requirements return rewarded samahot school set shouldnt sibling siblings sister somethings sometimes speak spirit spoke stuck support tailor takes talavod talking teach therefore theyre time torato towards trust type understand weighing welcome wonderful worried worry wrong yourself",
+ "words": 834,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

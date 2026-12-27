@@ -1,0 +1,67 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2275560176",
+ "title": "Megilat Esther: Being Attractive To People & To God",
+ "topic": "Nebiim and Ketubim",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Three Midrashic Views of Esther's Appeal",
+   "about": "Megilat Esther, Rabbi Yehuda, Rabbi Nehemiah, Midrash"
+  },
+  {
+   "at": 122,
+   "title": "Favor in the Eyes of God and Man",
+   "about": "Elyonim and Tahtonim, authenticity, rejecting people-pleasing"
+  },
+  {
+   "at": 271,
+   "title": "Authenticity as the Source of True Charm",
+   "about": "Genuine character, lasting impressions versus superficiality"
+  },
+  {
+   "at": 332,
+   "title": "Connection to Pirke Abot and Derekh Yeshara",
+   "about": "Pirke Abot, straight path, pleasing Hashem and humanity"
+  }
+ ],
+ "unsupported": [
+  "description",
+  "emphasizing",
+  "connecting",
+  "abot",
+  "allows",
+  "integrity",
+  "hashem",
+  "fellow",
+  "charm",
+  "connection"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari explores the description in Megilat Esther of Esther finding favor in the eyes of all who saw her. He analyzes three interpretations from the Midrash regarding her appeal, emphasizing the view that she found favor both with people below and with God and angels above. Connecting this to Pirke Abot, he discusses how genuine authenticity allows one to live with integrity before both Hashem and fellow human beings.",
+ "subjects": [
+  "Megilat Esther",
+  "Esther finding favor",
+  "Midrash on Megilat Esther",
+  "Rabbi Yehuda",
+  "Rabbi Nehemiah",
+  "Elyonim and Tahtonim",
+  "Authenticity and integrity",
+  "Pirke Abot",
+  "Derekh Yeshara"
+ ],
+ "questions": [
+  "What are the three Midrashic explanations for why Esther found favor with everyone who saw her?",
+  "How could Esther remain pleasing to Hashem while also appealing to the Persian court?",
+  "Why is genuine authenticity more attractive to people than simple people-pleasing?",
+  "How does Esther's conduct reflect the teaching in Pirke Abot about choosing a straight path?"
+ ],
+ "quality": "good",
+ "terms": "esther eyes people person esthers speaks authentic beings midrash path approach genuine god human impress women ability attractive beeneh different dont focus instead looked make true values angels another derech even favor feel first interactions life looking pasuk rabbi specifically statue straight thats time upon vision approaches attract attractiveness attributed beene beginning bending choose consistently core deeper dismissing doesnt elohim ethics expense explains fact found greatness haadam hen identity impressing interpretations knew lesson lowly may means megillat message might moshe others rabbanan refers second shi sight surrounded tiferet wasnt words world yeshara yonim able act adam ahashverosh akinon akuma almost ambition amidst amrin appeal appears aside asked authentically authenticity avot away back backward backwards baruch beauty becoming bottom bust calls capability celestial center chachamim chiseled chosen circumstance circumstances clarity constantly couldnt creatures crooked days describes difficult direction displeasing dominant elyonim enduring envisioned envisions essence every everyone everyones ezo failing fake fashion feels find finding finds focused focusing forget forth gave gazing gets giving good great haelionim haelyonim hakadosh hatachtonim head highest hours ignoring imagine implement interested king kol kolroehra leading learn leaving leosa leoseha level lineup live lived lives living longer look lose losing lower madai migilat min minutes mishnah mission missions moments morals morning moserchen natural negate neglect neglecting nehemiahs nosei ourselves paradigm parsi per perceived perek perkei persons petty physical please pleaser pleasing predominant prompted quite rabbana realized rebi regards relevant rise room scratch seem sees self set shine should similar simply single social solely sometimes speaking splendor stand standing state statement states stood strong suggest surface tahtonim takes tchin teaches tells thatll theyre thinking third thousand thousands three tough tov track transcending truly truth turn ultimately universe victorious vseichir whats wont yavor years youre yudah ברוך הוא הקדוש לסעשה תפרת",
+ "words": 1204,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
