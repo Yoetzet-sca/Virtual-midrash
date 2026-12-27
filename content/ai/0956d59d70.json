@@ -1,0 +1,80 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:e3bc0c8a-dd84-4a5f-a3d0-f30d67338c3e",
+ "title": "Avoda Zara 59 - Halacha for Ignoramuses and for the Learned",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rebi Hiya bar Abba in Gavla",
+   "about": "Rebi Hiya bar Abba, Gavla, wine, lupins, converting"
+  },
+  {
+   "at": 134,
+   "title": "Rebi Yohanan on Gavla and Bishul Goyim",
+   "about": "Rebi Yohanan, mamzerim, water in wine, lupins, benei Torah"
+  },
+  {
+   "at": 310,
+   "title": "Criteria for Bishul Goyim and Lupins",
+   "about": "Rav, food for a king, shulhan shel melachim, raw food"
+  },
+  {
+   "at": 460,
+   "title": "Carrying Grapes to the Wine Press",
+   "about": "Rav Kahana, Rav Yemar, grapes, baskets, gat, nazir"
+  },
+  {
+   "at": 580,
+   "title": "An Etrog in a Wine Barrel",
+   "about": "etrog in wine, hand in barrel, Rav Ashi, tipping barrel"
+  },
+  {
+   "at": 687,
+   "title": "Suing for Damages When Wine Is Poured",
+   "about": "Rav Ashi, damages, market value, court claim"
+  },
+  {
+   "at": 832,
+   "title": "Opinions on Wine Poured Away from an Idol",
+   "about": "Tanna Kamma, Rabbi Yehuda ben Baba, Rabbi Yehuda ben Betera"
+  }
+ ],
+ "unsupported": [
+  "report",
+  "hiya",
+  "instructions",
+  "gave",
+  "prohibitions",
+  "dropped",
+  "person"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary discusses Masekhet Abodah Zarah daf 59, examining the report of Rebi Hiya bar Abba from Gavla and the instructions Rebi Yohanan gave him. He reviews prohibitions involving bishul goyim, non-Jews pouring water into wine, and carrying grapes to a wine press. The lesson also looks at an etrog dropped in a wine barrel and whether a person may sue a non-Jew for damages after wine was poured for an idol.",
+ "subjects": [
+  "Rebi Hiya bar Abba in Gavla",
+  "Rebi Yohanan on berit mila and tevila",
+  "Non-Jews pouring water into wine",
+  "Bishul goyim and lupins",
+  "Foods fit for the table of a king",
+  "Carrying grapes to the wine press",
+  "Etrog in a barrel of wine",
+  "Suing a non-Jew for damages to wine",
+  "Rabbi Yehuda ben Baba and Rabbi Yehuda ben Betera"
+ ],
+ "questions": [
+  "Why did Rebi Yohanan instruct Rebi Hiya bar Abba to forbid lupins cooked by non-Jews in Gavla?",
+  "What should be done if a non-Jew puts his hand into a barrel of wine to pull out an etrog?",
+  "May a non-Jew carry grapes to the wine press?",
+  "Can a Jewish owner collect damages from a non-Jew who poured wine for idolatry?",
+  "How does the status of food served to a king relate to the rules of bishul goyim?"
+ ],
+ "quality": "good",
+ "terms": "wine non jew even prohibited permitted rav torah tell hes jews make theyre hand ben thats eat grapes jewish problem though yet barrel came cant power still therefore come didnt etrog food goyim idol intention king should allowed another around away bishul certainly doesnt far pouring reason saw although benefit bnei child collect cooked front halacha however opinion place raw theres touching vat water yisrael against already baba bnai carrots carry carrying chaza children close cooking damages dont drink eating kana lupins mamzerim market milah nazir point rbiyochanan regarding saying sell someone stay stir take technically theyll time vineyard went abba amad apply asher avashay avodah becomes belongs benet berit betera bin biudah braita brit called cannot chiyabar claim comes considered cook damage destroyed drinking eaten ebi fact fathers follows fully gavla goes goy hold itself kama knowledgeable learned level libation long lower mamzed move needs nobody number ochanan onto opinions pay pours previous process put rebi result second shel shemuel small tamad tanakh told totally value verbiuda whats whole yayinesech abberan abraita according act adin adultery afraid aled allah amaaleh amar amin amzirim analyze anan anandju announce answer anybody asked asur atalik avad avim bachanan back baimila bama baraba baraita baratum barbi barrels baskets bat become becoming bedi beforehand belong benetorah benetorov besalin betara bifnei big binot bishu bishudeh bitter bnehem bomishul bread break bring brought burnt butt byohanan careful case cases cause caused challenged chamra chieno chiyah circumcision confused consistent converted converting cooks court criteria customs daf day deenam definition demi destroys detanya different difficult drain edible effectively elsewhere enan encountering eved example extra fair fancy fell fine first flows foods furthermore gezerat goe guardrail guess guy habnei half happened happens hashay hasheh heavy held idolatrous idolatry ikla important incest intact involved issue jewous juice jumped kahana kahanas kalye kamed kanah keep kenani kiach kol lagat last legavla legume lehu lehugoyim leniency lepisha lhalacha libations lishana llapet lose loss low lshulchan lupines made majority mamzer man mans marav masechet matirin matter may meikad melachim mena mezgogoyim middle midi migoyim mikla mila mine mixed mixing monetary mothers moving musa musan name nan nanjuh near necessarily need nesek nevertheless next nezich nisei obviously ole part people perhaps physically picks poor possible pour poured pregnant press prime privated problematic production profit prohibitive putting question quickly reasons rebidahs regoyim relations relationship reshatu revi ruling rulings sages sebir seh selling set shaking shakle share shareh sheh shehevi shelo shem shemalu situation slave sounds source spills spraying staff steak step stepping stories story strict stringency stringent stuck stuff suing table tablu tadavs talking tamaden teaches tet tevila tevilah thank thinking third thought three tip together touch trog turim vachli vachrezal vegetables velo vishum visitor vla vlama votapat vyohanan walk wants watching weight wishes woman women wont words worst worth wrong yain yamar yayin yisraqa yitzchak yochanan yohanan youre zara zarah zero",
+ "words": 2393,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

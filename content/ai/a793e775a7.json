@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:3h29wkcmk",
+ "title": "Bitachon: Believing Hashem Sends Everything in Its Time",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Salvation Comes in Its Proper Time",
+   "about": "Bitahon, Brisker Rav, proper timing"
+  },
+  {
+   "at": 91,
+   "title": "Wanting Everything Upfront",
+   "about": "Trusting Hashem, wire transfers, bank accounts"
+  },
+  {
+   "at": 141,
+   "title": "The Story of the Switzerland Medication",
+   "about": "Brisker Rav, pills from Switzerland, two pills left"
+  },
+  {
+   "at": 241,
+   "title": "Donations for the Kolel",
+   "about": "Brisker Rav, kolel donor, Ereb Rosh Hodesh, abrekhim"
+  },
+  {
+   "at": 292,
+   "title": "Hakham David Laniado Emptying His Pockets",
+   "about": "Hakham David Laniado, trusting Hashem for tomorrow"
+  }
+ ],
+ "unsupported": [
+  "speaks",
+  "shares",
+  "collecting",
+  "mentions"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi speaks about bitahon and the teaching that salvation comes in its proper time. He shares stories of the Brisker Rav receiving medicine from Switzerland and collecting money for his kolel only for what was needed at the moment. He also mentions Hakham David Laniado emptying his pockets each day and trusting Hashem for tomorrow.",
+ "subjects": [
+  "Bitahon",
+  "Rabbi Yitzhak Zev Soloveitchik (the Brisker Rav)",
+  "Yeshua tabo besha'ata",
+  "Trust in Hashem",
+  "Medication from Switzerland for the Brisker Rav",
+  "Money for the kolel",
+  "Ereb Rosh Hodesh payments to abrekhim",
+  "Hakham David Laniado emptying his pockets"
+ ],
+ "questions": [
+  "Why does Hashem send what a person needs in its proper time rather than all upfront?",
+  "How did the Brisker Rav respond when his medicine from Switzerland ran down to two pills?",
+  "Why did the Brisker Rav decline a donation meant to cover several months for his kolel?",
+  "What did Hakham David Laniado do with his money at the end of each day?"
+ ],
+ "quality": "good",
+ "terms": "hashem need day money time give king medication proper send someone dont pills come every holding next rav used bittachon hold left secure story switzerland told account area back ben better briska bshaata came class concept dose hoard home ill level medicine months morning new offered sometimes tabo take taking thank tomorrow took worried yeshua 21st afternoon always amount asked available avrechim away bank became bet bita bitachon bithahona bring briskarav brisker brought brzezker bshata cant century certain chacham chodesh comes concerned continue course cover cure david days deliver dhl donation door empty emulate enough eretz erev even everybody extra family fedex feel find forth foundational front fully future gave gives giving goes good guy hais happier haq hayishua help hes high house israel item karav keys khalil khon knocked known kolail kolel last leilu lenyado lerefashim life looking lora maamara means moment month moshe nabrskarov needed nervous nice nishmat nothing obviously older order overnighted pay people periodically person pockets put rabat rabbi raise rather realize realized receive reliant rely remedy rizka rosh salman salvation scale sefen shata sitting slowly small soloveitchik starting supposed sure tabbo tabriz talari tell thats times todays tomorrows transfer traveling trust understand upfront vrizgarav wait waiting wants wasnt watch welcome weve wire wish wonderful wouldnt yishua yisrael yitzhak zev",
+ "words": 912,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

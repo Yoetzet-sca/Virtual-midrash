@@ -1,0 +1,74 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "richard-hidary:c1f19304-9bf1-47ce-a638-abdf79a539f5",
+ "title": "Avoda Zara 60 - Anger Management",
+ "topic": "Daf Yomi",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Stopping wine from leaking out of a barrel",
+   "about": "barrel hole Rav Papa and tevul yom"
+  },
+  {
+   "at": 240,
+   "title": "Pouring wine and carrying a wineskin",
+   "about": "pouring from a barrel and carrying a wineskin"
+  },
+  {
+   "at": 540,
+   "title": "Direct and secondary force on a wine press",
+   "about": "pressing directly and turning the screw of a wine press"
+  },
+  {
+   "at": 716,
+   "title": "Barrel splitting and standing in a wet vat",
+   "about": "hugging a barrel and moisture in a vat"
+  },
+  {
+   "at": 960,
+   "title": "Unintentional touch, loans, and liens",
+   "about": "falling into a vat and liens on wine"
+  },
+  {
+   "at": 1680,
+   "title": "Throwing a barrel in anger and comparison to a zav",
+   "about": "throwing in anger and rules of a zav"
+  }
+ ],
+ "unsupported": [
+  "concerning",
+  "handles",
+  "leak",
+  "carries",
+  "comparison"
+ ],
+ "claims": [],
+ "summary": "Rabbi Hidary discusses rules concerning wine when a non-Jew touches or handles a barrel, a wineskin, or a wine press. He examines cases where wine becomes prohibited to drink or prohibited to sell, including when a non-Jew stops a leak, carries a wineskin, or falls into a vat. He also analyzes whether a non-Jew who throws a barrel in anger makes the wine prohibited.",
+ "subjects": [
+  "Wine from a leaking barrel",
+  "Rav Papa",
+  "Tevul yom",
+  "Force applied to a wine press",
+  "Carrying a wineskin",
+  "Standing in a wine vat",
+  "Loans and liens on wine",
+  "Rebi Shimon",
+  "Throwing a barrel in anger",
+  "Comparison to a zav"
+ ],
+ "questions": [
+  "What is the status of wine when a non-Jew stops wine from leaking out of a barrel?",
+  "Is wine permitted if a non-Jew carries a wineskin while a Jew walks behind him?",
+  "Does a non-Jew make wine prohibited if he turns the screw of a wine press?",
+  "Can wine be sold if a non-Jew falls into a vat or removes foam with a stick?",
+  "Why is wine permitted if a non-Jew throws a barrel into a vat out of anger?"
+ ],
+ "quality": "good",
+ "terms": "jew wine non hes prohibited permitted thats barrel touch vat case drink even top bottom sell take therefore around hand loan make rav come money pay doesnt side threw touching wet wineskin didnt full intention general holding hole lien move note pushing put stop touched assume cant force indirect inside mishnah theres zav anger away cases jews moving nanju press another benefit cup directly dont makes papa pouring shimon standing still time although angry certainly else first however look matter mind ownership rest since someone stick sure tameh become cause comes coming depends fell foam good hell jewish machloket may moist owes property push pushes rabbi reason rebi regarding rule screw should status table taking though throws touches version watching whether wont yayin adana agree akubah ananju apart asheh beam becomes board boards cannot clear collect document either esech everybody fact far feel give goi guy half hey hornet keep kol last made making might moves near order owner point rolls shemuel specific splitting swishing thereby throwing took tossed totally tumah turning ways words yemar yisrael absorbed according acting actual afraid air alive almost already amad amar apply asher asir azav beaker begoy big bishimon brick buyer came carrying contents couple cut direct drowned easy empty entire falls feels god goes grapes haben hamada himself hugged idol idolatrous itself iye juice kaateh keeping kocho kosher later law learn lengthwise lenient line lower manufactured means middle mineh mishu nesech nevertheless next nicely noticeable nowhere opinion osseh owed pekhod pelige pit possession problem process proof putting rapapa rather reasons rebihuda receive residue room seconds shake shakes shaking sharev shebe spigot stepping stringent swish tahor tanakhama tell together true type use used vertically vgoi whatever whats whole without writes yaakov yet yom youre able absorption access action actions adjacent adonai against agitates agitating ahoreh allow allowed ama amen amount answer anytime area arms ask assuming back ball baruch barza bat behind beit bekoach bekoch bekocho belong ben black blessings body business certain challenges chamara chamra chavit cistern cleansing close closed consistent contact container daf dakaazil darei day dead dealings debate deduct deolam different disagrees done drowns effectively end eno enough equivalent everyone example exceptions fermenting festival find finger finished flies follow following form free furthermore gave gets getting giving gratitude habashin hai halacha halakhaz hapah hapapa happened hard hashah hatam hava head helping hire holds holiday idolaters idolatry imagine implies inadvertent inconsistent indirectly initial interpreted inwards itd jug jumped kaazil keeps ketanae kinds knows lahadeh lands lapapa least leftovers legally leniency lever libation liquid lying mai main man manufacture mashkiach matir meaning meantime measure measures middleman mikohach mikveh minahal mix mixed mood mostly motion moved nagah nahal nesich nighttime nochri nothing owe owns paid papi peoples permission physical picked piece pierced pits place platform pole pour pours presses pressure prohibit pulled pulling pushed puts quarters question rapapet reach reaches realizes received remain remaining removing requires result rinsing rolling round safe sake save second secondary sense sent shean shemuels shenikeva shoulder shows sides sideways sitting skin son spill split spout squeezing step stopper stored story strength subject supported sways taama takes talk talking tame tanaim tanakama taor target teaches temea temeah tevul thank thanksgiving theyre thinking three throw tilt tipping try tumul turn ubadah understanding upper usual vashar vassad veamen visrael walking walks wanted wants wash watch waving weighing weights went weve white whoever widthwise withhold wood yainesich yard yaynes yoshua youd youll zika",
+ "words": 4862,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,60 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:q4d579kg6",
+ "title": "Maamar HaBitachon: Learning Bitachon from Life Experiences",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Briska Rav's Kolel in Yerushalayim",
+   "about": "funds for the kolel, unexpected sources, sibot and Hashem"
+  },
+  {
+   "at": 98,
+   "title": "Paying Abrekhim on Rosh Hodesh",
+   "about": "monthly payments, not worrying early, refusing future donations"
+  },
+  {
+   "at": 192,
+   "title": "HaHayim Melamdim Bitahon",
+   "about": "life experiences teaching Bitahon, Hashem helping in past situations"
+  }
+ ],
+ "unsupported": [
+  "drawn",
+  "conduct",
+  "unexpected",
+  "encourages",
+  "back",
+  "trust",
+  "rather",
+  "future"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses lessons in Bitahon drawn from the conduct of the Briska Rav in Yerushalayim. He explains how past life experiences teach that Hashem sends help from unexpected places exactly when a person needs it. He encourages looking back at life to build trust in Hashem rather than worrying about the future.",
+ "subjects": [
+  "Beit HaLevi",
+  "Maamar HaBitahon",
+  "The Briska Rav",
+  "Kolel in Yerushalayim",
+  "Paying abrekhim on Rosh Hodesh",
+  "Sibot and Hashem's Yeshua",
+  "HaHayim Melamdim Bitahon",
+  "Learning from past experiences"
+ ],
+ "questions": [
+  "What did the Briska Rav learn when raising funds for his kolel in Yerushalayim?",
+  "When did the Briska Rav allow himself to worry about paying his abrekhim?",
+  "Why did the Briska Rav decline a large donation that covered future months?",
+  "What does the phrase 'HaHayim Melamdim Bitahon' mean?",
+  "How can looking back at past life experiences help a person grow in Bitahon?"
+ ],
+ "quality": "good",
+ "terms": "hashem need money life time person month send dont every kolel rosh times train big chodesh mentioned next old used years ahead allowed always briska btachon cause come day different effect exactly figure give greatest however learned lesson months morning never night offered ourselves paid rav sends sometimes speak start still thats try weve worry youre able abrekhim affect almost arab assemble begin beginning beit believe ben better bitachon bitakhan bithachon bittachon bring brits build bye care causes chayim class classes collect comes coming concept course deal didnt donation else ended even experiences extra find fix fixes focus four funds gets god grow habtachon halevi happens heart help himself hora iberta ideas ill incorrect israel itself knew kodesh lacking late lavi learn leilun level line listen lord maamad make melamdim meshat messages mind moshe musar name older order past pay people place previous push rabbi realize refua remember rights salma sar sefarim shema sibot sifat single situation situations someone somewhere specific studying stuff sure take teaches thank therefore thought thoughts throughout todays tomorrow took totally tremendous trying type use wanted ways welcome whatever whats whenever wherever whole wonderful work worked yerushalayim yeshua yet yitzchak yourself אין במקום ננו",
+ "words": 781,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

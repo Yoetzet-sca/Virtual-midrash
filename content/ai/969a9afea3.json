@@ -1,0 +1,65 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:j4x74ks4t",
+ "title": "Bitachon: Parnasa and the Lesson of the Dull Axe",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Pasuk in Kohelet and the Dull Axe",
+   "about": "Kohelet, Bet HaLevi, dull axe"
+  },
+  {
+   "at": 47,
+   "title": "Swinging Harder Versus Sharpening the Axe",
+   "about": "wood chopper, swinging harder, proper remedy"
+  },
+  {
+   "at": 95,
+   "title": "When Parnasah Goes Down",
+   "about": "parnasah, Beit HaLevi, changing businesses"
+  },
+  {
+   "at": 141,
+   "title": "The Real Source of Parnasah",
+   "about": "hishtadlut, Hashem, sharpening the axe"
+  },
+  {
+   "at": 187,
+   "title": "Going Straight to Hashem",
+   "about": "prayer, looking to the source, talking to the boss"
+  }
+ ],
+ "unsupported": [
+  "relates",
+  "hits",
+  "rather",
+  "simply",
+  "adding",
+  "versus"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi begins the Bet HaLevi on bitahon, explaining a pasuk in Kohelet about an axe that lost its sharpness. He relates how a wood chopper who hits a tree harder wastes his energy instead of fixing the metal. Rabbi Mizrachi explains that when parnasah goes down, a person has to look to Hashem and pray rather than simply adding more hishtadlut.",
+ "subjects": [
+  "Kohelet",
+  "Bet HaLevi",
+  "Bitahon",
+  "Parnasah",
+  "Hishtadlut",
+  "Tefilla"
+ ],
+ "questions": [
+  "How does the Bet HaLevi explain the pasuk in Kohelet about a dull axe?",
+  "Why is swinging an axe harder not always the right remedy when it is dull?",
+  "What should a person do when his parnasah goes down instead of only adding hishtadlut?",
+  "Why does a person need to look to Hashem when facing difficulty in parnasah?"
+ ],
+ "quality": "good",
+ "terms": "need axe person harder sometimes lacking swinging youre ben doesnt sharpen therefore fix halevi hashem hes look sharp source start tree wood always boss btahon class course cut dull enough figure hard hit however learn letter life metal parnassah remedy starts strength swing talk wants able adam adds alavi aliyah amid area backwards barzad barzail bazook beatron become beit bet bethel business businesses byit cause change choice chokmah chopper chops correct daachisaron day dealt decides different difficulty dont ease energy explain factory falasemayit find finds fine fixing found future give gone good guy haabat hab habarzel happens haqq hashaur heksher help hishtalut hitting hubamaa inqeha instead ishtadlut israel issue kan keha kohelet leilu leva looks lore lost maamara make mariam matter may mazal men mevim mishmat morning moshe nittmaet obviously order paper parnasah parnasato pasuk piece platform pray proper question raat real realize sees sefer selling sharpness sheainlo smart soldiers starting straight switch tabut thats times todays trying tzelma vagam valevi veano vivian wasting welcome whats wise wonderful work writes wrong yasef youve",
+ "words": 608,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

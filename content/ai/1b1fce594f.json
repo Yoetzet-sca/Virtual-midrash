@@ -1,0 +1,72 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:684p379zg",
+ "title": "Bitachon: Trusting Hashem Like a Pilot",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Interviewing a Doctor Before Surgery",
+   "about": "Questions patients ask surgeons and medical experience"
+  },
+  {
+   "at": 96,
+   "title": "Why Passengers Trust a Pilot",
+   "about": "Contrasting a surgeon with a pilot who shares the flight"
+  },
+  {
+   "at": 144,
+   "title": "Applying the Parable to Hashem",
+   "about": "Trusting Hashem who is invested in our situation"
+  },
+  {
+   "at": 192,
+   "title": "Imo Anokhi BeSara and True Bitahon",
+   "about": "Hashem feeling our pain and always doing what is good"
+  }
+ ],
+ "unsupported": [
+  "comparison",
+  "passengers",
+  "naturally",
+  "journey",
+  "outcome",
+  "contrasting",
+  "physician",
+  "remains",
+  "separate",
+  "patient",
+  "applying",
+  "parable",
+  "providence",
+  "shows",
+  "distress",
+  "true"
+ ],
+ "claims": [
+  "\"Rabbi Mizrachi discusses bitahon through a comparison between trusting an airplane pilot and trusting a doctor.\" - Rabbi Mizrachi is not mentioned in the transcript."
+ ],
+ "summary": "Rabbi Mizrachi discusses bitahon through a comparison between trusting an airplane pilot and trusting a doctor. He explains that passengers naturally trust a pilot because he shares their journey and outcome, contrasting this with a physician who remains separate from the patient. Applying this parable to divine providence, he shows how Hashem is with a person in times of distress and only does what is good.",
+ "subjects": [
+  "Bitahon (trust in Hashem)",
+  "Parable of the doctor and the airplane pilot",
+  "Imo Anokhi BeSara",
+  "Hashem sharing in human suffering",
+  "Rabbi Pinchasi",
+  "Trusting Hashem's salvation"
+ ],
+ "questions": [
+  "Why are people often willing to trust an airplane pilot without questioning his experience?",
+  "How does a person's relationship with a doctor differ from their relationship with a pilot?",
+  "In what way does Hashem share in the difficulties of Am Yisrael?",
+  "How does the concept of Imo Anokhi BeSara strengthen a person's bitahon?"
+ ],
+ "quality": "poor",
+ "terms": "hashem hes pilot doctor person therefore trust ask ben hurt plane question speak tell always comes dont goes good help hurts needs never part take willing youre acl beautiful career class different done even first fly game gami give guy himself ill knows must need people should skin sometimes surgery tells times wants weird whats without yasham acceptable amo anokhi arabic asked asks aviv bat bet betuch big bin bitachon btachon call chaya check cholay comfort coming considered course curious day difference difficulty doctors doesnt easily exactly example experience experienced feel flew flown forbid forget gets god happen happens hashems heard hello hours however imagine interrogate interviewing knowing leave leaves leewim leg life lorna mazal meet meets meryem minute morning moshe named nation new nice odd onto ourselves pasuk penchasi pinchazis plans please power procedure put rabbi ratshashonamit recommendations rgami risk route salman sarah security shar shmeck since situation situations smell someone start suffer surgeries surgical talk tazam tel time todays treat trouble turn tzedakah week welcome willingly wonderful wont yashmat yeshua yishak yisrael york youll",
+ "words": 768,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
