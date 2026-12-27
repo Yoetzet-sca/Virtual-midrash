@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2277352664",
+ "title": "\"Weakened Taste\" - Nat Bar Nat (7) - While Cooking",
+ "topic": "Halakha",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Review of Nat Bar Nat Dehetera",
+   "about": "pasta in a meat pot, fish in a meat pan, Shemuel in Hullin"
+  },
+  {
+   "at": 242,
+   "title": "Taste Transfer During a Single Bishul",
+   "about": "warming pita bread on the lid of a meat soup pot"
+  },
+  {
+   "at": 348,
+   "title": "Stringent Views on Transfer During Cooking",
+   "about": "Havot Da'at, Yad Yehuda, Darke Teshubah, Kaf HaHayim"
+  },
+  {
+   "at": 400,
+   "title": "Hakham Ovadia Yosef in Halikhot Olam",
+   "about": "milk splashing on a vegetable pot, bish'at bishul"
+  },
+  {
+   "at": 520,
+   "title": "Proof From Pashtida and Cake",
+   "about": "Sha'are Dura, meat boreka next to parev cake"
+  },
+  {
+   "at": 630,
+   "title": "Rav Pe'alim on Cooking an Egg on a Meat Pot",
+   "about": "Ben Ish Hai, eggs on pot lid, eating with cheese"
+  }
+ ],
+ "unsupported": [
+  "occurs",
+  "cases",
+  "single",
+  "olam"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the concept of nat bar nat dehetera when the transfer of taste occurs during cooking. He discusses cases such as warming bread or cooking an egg on the lid of a pot of boiling meat soup. He looks at sources on this question, including Havot Da'at, Kaf HaHayim, Hakham Ovadia Yosef, and the Ben Ish Hai.",
+ "subjects": [
+  "Nat bar nat dehetera",
+  "Masekhet Hullin",
+  "Hakham Ovadia Yosef",
+  "Kaf HaHayim",
+  "Ben Ish Hai",
+  "Rav Pe'alim",
+  "Havot Da'at",
+  "Darke Teshubah",
+  "Warming bread on a meat pot",
+  "Cooking eggs on a meat pot",
+  "Sha'are Dura on pashtida"
+ ],
+ "questions": [
+  "Can bread warmed on the lid of a pot of meat soup be eaten with a dairy meal?",
+  "Does nat bar nat dehetera work when the taste transfer happens during the cooking process itself?",
+  "Can an egg cooked on top of a meat pot be eaten with cheese?",
+  "What do poskim say when milk splashes onto the outside of a pot cooking parev vegetables?"
+ ],
+ "quality": "good",
+ "terms": "meat pot removed dairy even step taste cooking permitted situation bread nat thats fish inside put together yosef food pasta bishul contact maintain theres utensil vegetables walls went another barnat cake called diminished eaten milk next others outside rabbi soup stringent taam time transfer transferred words writes youre bar cheese dealing dehetera direct eggs example goes hetera injected matter meal means person produced remember since top understand 60th baraka barecca ben bishat book came didnt doesnt dont following gemara happens hayim item make making never noten pashtida placed poskim produce separate should speak steps talked though touching turn utensils wants yogurt according addressed already although apply baghdad case concept cooked difference directly done earlier equipment explain fact happening ill initial known listen melted midst might ovadia parav pealim pita proactively process proof quote rab recall regards room sadihe separately shouldnt someone sometimes splashes tell type uga water whats whether access action actions addition addressing adonale afilu afterwards ahead akov alam alternatively amen among approach arguments around aruchs aside avadya ayin baked baking balnat banate bani barna baruch become beyond bishata bishu biyosef boiled boiling breads breakfast briefly bring brought caking cap chacham chaim child circumstance class cleaned closer come comfortable coming conceptually considered conversation cook course crack daat darket debate debated debating dedicated defined defrost described dessert din discussed dispute draw dura easier easiest eat egg embedded enough entirely expensive explained explicitly extent familys fell filled first foods forth freezer front gam gave gemaras generally gimarasas give gives great haalef haamu halachically halachot halakha halichot hamutbet haolam happen hatchulin havent havot home hot hours house hungry ideally imagine imagined implying interestingly ishchai ishhaim isnt itll itself joseph kafah katan keep kigon kitchen knowledge kofi kokim kutah lechatechila leniency less line long lots loving made mahmir makes massech may meated mekeel mela melt memory mention mentioned mentions mindfully moist moistness moment morning mornings mutar name need netinat nonetheless notentaam occasion onto opinion originally ovadiyah overpowers page pan paravitam parib parv past permit physically pialim point pointed poskines practical practice problematic producing product prohibited proofs properly question quoted rachel ramifications rav read reason relevant result rights saif sake saying sedek seem sense several shaar shell shemuel shilot shire shubot shulchan side sided sif siman six sofe sources sourcing speaking specifically splashing statement states stewing suggested sunny svaradim swoop take taken talking telling ten terah terms teshubah tet therefore tonight transferring transfers true understanding unfreeze used vadiah vadiyah wait wall walling warmed wed weeks whole whose wife within write yad yehuda yod yodalet youd zivchai",
+ "words": 2220,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

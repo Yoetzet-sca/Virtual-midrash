@@ -1,0 +1,66 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:6q2te4ezw",
+ "title": "Chovot HaLevavot: Overcoming Difficult Parnasah Tests",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Waiting for Parnasah to Arrive",
+   "about": "parnasah waiting suspense not arriving"
+  },
+  {
+   "at": 52,
+   "title": "Parnasah With Limits and Difficult Work",
+   "about": "tsimtsum real needs hishtadlut jobs coworkers"
+  },
+  {
+   "at": 101,
+   "title": "The Lesson of the Man",
+   "about": "man Hashem miracle each day Bene Yisrael"
+  },
+  {
+   "at": 147,
+   "title": "Understanding the Test of Parnasah",
+   "about": "tests reward Hashem knowing what is good"
+  }
+ ],
+ "unsupported": [
+  "comes",
+  "involves",
+  "relates",
+  "bene",
+  "help",
+  "arrive",
+  "limits"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi discusses teachings from the Hovot HaLebabot regarding difficulties with parnasah, such as when money does not come, comes only according to exact needs, or involves difficult work. He relates these situations to the man that Hashem gave each day as a test for Bene Yisrael. He explains how trusting Hashem, staying calm, and praying can help a person pass these tests.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Bittahon",
+  "Parnasah",
+  "Parnasah be-simsum",
+  "Hishtadlut",
+  "The miracle of the man",
+  "Bene Yisrael",
+  "Tests from Hashem",
+  "Trust in Hashem",
+  "Tefilla"
+ ],
+ "questions": [
+  "What should someone think when their parnasah does not come?",
+  "Why did Hashem give the man to Bene Yisrael day by day?",
+  "How should a person view difficult working conditions or coworkers?",
+  "Why does Hashem test people with parnasah difficulties?",
+  "What can a person do instead of getting nervous about parnasah?"
+ ],
+ "quality": "good",
+ "terms": "person hashem test sometimes difficult hes doesnt man time day exactly good situation situations thats came collect knows meant parnasah people put should starting take whats working world class come days enjoyable every finds himself instead longer parnassah passing reason reward supposed therefore tomorrow torah waiting wants years able accident allowed amen amount appreciate back bariyom ben bittachon bnai born bothers brought calm care chavot collected concept controlling crazy created department didnt difficulty donated drive earlier either even exact explains extra fall feel find gave getting great happening happens hell hishtadut israel itself job kept later lavo love mann means miracle mitmahmehet moment money morning moshe needs nervous new night nothing ourselves parnasa parnassal passed passes pasuk police position prays pressure quota real reasons relied reminded shabbat shalom simple small smells speak states stays step stop surely suspense sweat takes tells tested theres times todays took trust trusts trying understand united vetsimtsum vivian vyomom ways welcome whole wonderful work works wouldnt year zal zalman",
+ "words": 702,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

@@ -1,0 +1,69 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:fe7qghxmi",
+ "title": "Chovot HaLevavot: Bitachon and Relying on People",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 1,
+   "title": "The Parable of the Farmer and the Trees",
+   "about": "farmer analogy, asking for favors, recognizing Hashem as provider"
+  },
+  {
+   "at": 139,
+   "title": "Hishtadlut and the Role of Intermediaries",
+   "about": "performing effort, thanking intermediaries, good through saddikim"
+  },
+  {
+   "at": 233,
+   "title": "Handling Disappointment and Complex Bitahon",
+   "about": "accepting outcomes, avoiding blame, viewing people as pipelines"
+  }
+ ],
+ "unsupported": [
+  "tending",
+  "individuals",
+  "directs",
+  "blessings",
+  "proper",
+  "gratitude",
+  "acknowledges",
+  "without",
+  "viewing",
+  "true",
+  "individual",
+  "direct",
+  "anger",
+  "endeavor",
+  "succeed",
+  "parable",
+  "handling",
+  "disappointment",
+  "complex"
+ ],
+ "claims": [],
+ "summary": "Rabbi Morris Mizrachi presents a teaching from Hovot HaLebabot comparing a person who turns to a friend for help to a farmer tending trees in the ground. He explains that individuals who do good act as intermediaries through whom Hashem directs blessings, and proper gratitude acknowledges their role without viewing them as the true source. He also discusses why an individual should not direct anger at others when an endeavor does not succeed.",
+ "subjects": [
+  "Hovot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Parable of the farmer and the tree",
+  "Hishtadlut",
+  "People as intermediaries for Hashem",
+  "Gratitude toward intermediaries",
+  "Avoiding frustration with others"
+ ],
+ "questions": [
+  "How does Hovot HaLebabot compare asking a friend for help to a farmer tending an orchard?",
+  "Why is it appropriate to thank a person who acts as an intermediary for good?",
+  "How should a person react when an intermediary fails to accomplish what was asked?",
+  "What role do other people play in bringing about Hashem's decrees?"
+ ],
+ "quality": "good",
+ "terms": "person hashem oranges tree good people supposed thank feel give thats trees youre bitachon comes doesnt favor gave needs someone speak always another ask best bithahon bring came complicated day decides didnt done dont emphasis farmer fault friend ground grow hes hurt job moving never nothing parts place plant produce serves should therefore theyre understand wants worthy able actions although around atzevel bad berachah besides better bithachon brings certain chavot chesed chobot class come company connect connected connection course crop cursing decided deserve digest donated effort either emtsai end even example flattering following friends fruition galin gives goal god great guy happen haqai haravot hard help helped helping hishtadlut hut interests intermediaries intermediary involved kalei kick knowing krabotna land lazy less levavot level lives lord message mind morning must pipelines producing puts rechavot regards required respecting role scream seem sends shaar shouldnt sign sliyach someones sometimes somewhat still store successful svastran talavot thanking theres though times todays turn tzaddikim upset used waters welcome whatever whats whenever whether wholesaler wonderful work wouldnt wrong yadah year",
+ "words": 795,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}

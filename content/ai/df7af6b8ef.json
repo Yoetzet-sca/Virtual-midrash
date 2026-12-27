@@ -1,0 +1,73 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:kv6zbdcki",
+ "title": "Chovot HaLevavot: Bitachon in Mitzvot vs Physical Matters",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Bitahon in Physical Matters vs Misvot",
+   "about": "Hobot HaLebabot, behira, and planning in misvot"
+  },
+  {
+   "at": 46,
+   "title": "Uncertainty in Gashmiyut and Business",
+   "about": "unknown outcomes in business, reliance on Hashem"
+  },
+  {
+   "at": 91,
+   "title": "Certainty and Obligation in Misvot",
+   "about": "choosing right over wrong, limits of bitahon in misvot"
+  },
+  {
+   "at": 139,
+   "title": "David HaMelech's Prayers in Tehillim",
+   "about": "praying for guidance, focus, and abodat Hashem"
+  },
+  {
+   "at": 232,
+   "title": "Praying for Strength to Perform Misvot",
+   "about": "divine strength, personal initiative, and free choice"
+  }
+ ],
+ "unsupported": [
+  "sefer",
+  "versus",
+  "ventures",
+  "call",
+  "require",
+  "planning",
+  "relying",
+  "prayers",
+  "divine",
+  "serving",
+  "obligation",
+  "perform"
+ ],
+ "claims": [],
+ "summary": "This class discusses teachings from Sefer Hobot HaLebabot regarding the differences between having bitahon in physical matters versus misvot and Torah. It explains that while business ventures have uncertain outcomes that call for trust in Hashem, misvot require personal choice and planning before relying on bitahon. The lesson also examines David HaMelech's prayers in Tehillim for focus and divine strength in serving Hashem.",
+ "subjects": [
+  "Sefer Hobot HaLebabot",
+  "Sha'ar HaBitahon",
+  "Bitahon in Gashmiyut",
+  "Bitahon in Misvot",
+  "Behira",
+  "David HaMelech",
+  "Tehillim",
+  "Abodat Hashem"
+ ],
+ "questions": [
+  "What is the difference between having bitahon in business and in misvot?",
+  "Why is personal choice necessary before relying on bitahon when doing misvot?",
+  "What did David HaMelech pray for regarding his abodat Hashem?",
+  "How can one pray for divine assistance in fulfilling misvot?"
+ ],
+ "quality": "good",
+ "terms": "hashem comes mitzvot prayed bitachon make avodat choose david help matters should bithahon choice eyes gashmiyut hamelech knowing mitzvah person apply avot bechira ben big bring cause certain change choosing chose class difference different focus focused formulate goes goods guide happen however life lord mentioned mind money never pesukim plan pray shahr take thats therefore times torah trust wrong ability able action along always amalek amor another areas aspect avirah away ball bat beginning bshlemut business buying cannot cant care chafatzti chavot chaya chilled chobot cholei conscious day differences difficulties donated dont ebarav eliyahu emunah example expected fear find first fruition give good haavot habba hands hell heres hes ill learn leirah lips lose major makes matter mazah mechazek miryam mishmat morning moshe move name necessarily niflaot number open opposite original path perfection physical put removing repoah reveal second semah seriously shemecha shrema sin speak spread strength strengthen strong studying teach tehillim thank theres theyre thought todays towards truth turn ulam vivian ways welcome whats whether within wonderful word work world yechavot yilu yisrael zephah",
+ "words": 758,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
