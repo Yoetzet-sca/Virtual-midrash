@@ -1,0 +1,78 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "avi-harari:tag:soundcloud,2010:tracks/2273753363",
+ "title": "Purim Parties at Night",
+ "topic": "Holidays",
+ "chapters": [
+  {
+   "at": 0,
+   "title": "Rava's Ruling in Masekhet Megillah",
+   "about": "Se'udat Purim at night, daytime obligation, Rav Ashi and Rav Kahana"
+  },
+  {
+   "at": 205,
+   "title": "The Ruling of Rav Hai Gaon in Bet Yosef",
+   "about": "The Ramah, taking an oath not to eat, Rav Hai Gaon's allowance"
+  },
+  {
+   "at": 334,
+   "title": "The Peri Hadash on Nighttime Lighting",
+   "about": "Orchot Hayim, eating by torchlight, difficulty from the Gemara's story"
+  },
+  {
+   "at": 466,
+   "title": "The Hida and the Text in Shibolei HaLeket",
+   "about": "Mahazik Berakha, ideal fulfillment versus she'at hadehak, Shibolei HaLeket"
+  },
+  {
+   "at": 580,
+   "title": "The Ra'avya on Night and Day Meals",
+   "about": "Comparison to Shabbat meals, Mordekhai, defense by the Bach"
+  },
+  {
+   "at": 678,
+   "title": "Halakhic Conclusions of the Shulhan Arukh and Ramah",
+   "about": "Shulhan Arukh, rejoicing at night, Mishna Berura, prioritizing daytime misvot"
+  }
+ ],
+ "unsupported": [
+  "propriety",
+  "ruling",
+  "attributed",
+  "balance",
+  "requirement",
+  "text",
+  "halakhic"
+ ],
+ "claims": [],
+ "summary": "Rabbi Harari examines the propriety of holding Purim parties and festive meals at night, beginning with the statement in Masekhet Megillah that the misva of Se'udat Purim is not fulfilled at night. He explores various rabbinic explanations of a ruling attributed to Rav Hai Gaon, as well as the position of the Ra'avya regarding nighttime meals. Finally, he outlines how the Shulhan Arukh and the Ramah balance the nighttime festivities with the requirement to hold the primary meal during the day.",
+ "subjects": [
+  "Masekhet Megillah",
+  "Se'udat Purim at night",
+  "Rav Ashi and Rav Kahana",
+  "Rabbi Yosef Karo",
+  "Rav Hai Gaon",
+  "Peri Hadash",
+  "The Hida",
+  "Shibolei HaLeket",
+  "Ra'avya in the Mordekhai",
+  "Shulhan Arukh",
+  "The Ramah",
+  "Mishna Berura"
+ ],
+ "questions": [
+  "Does one fulfill the obligation of Se'udat Purim by eating a meal on the night of Purim?",
+  "Why does the Gemara insist that the festive Purim meal must take place during the day?",
+  "How did the Peri Hadash and the Hida explain the ruling attributed to Rav Hai Gaon?",
+  "What was the position of the Ra'avya regarding a meal on Purim night?",
+  "How should celebrations on the night of Purim be conducted without detracting from the daytime misvot?"
+ ],
+ "quality": "good",
+ "terms": "night rav meal purim gemara fulfill should statement words mitzvah haigon day yosef didnt dont festivities ravah swear cant rejoicing situation daytime kahana torah understand against asher beit circumstance even haigaon halacha hell important lights make megillah mitzvot rabbi seudat shabbat theres balayla begin certain couldnt course dark doesnt eat hes might person points raavya remember result saying seems thats times according always aruch clear defend done effect ensuing explain fact following hadash however inappropriate kiddush last lines main mordechi place pressing quoted ramah rava response seodat shulchan story students studying suggests swore theyre time writes yah alternatively although amar another azulay baruch book cautionary certainly chaim clothing conversation david days difficulty earlier flame forgetting fulfilling good hagon halakha haleket hava highest holiday hovato ideal ikar importantly interestingly kana karo leading leh level machazik manot matanot meals means meat mentioned midrash mikra mistake name needy never nonetheless number opinion orchot order people peri practice present primary quotes quoting rabbis read responds seem seodah shibolei shouldnt speaking suggest taanit tafresh takes talks tells told try type understanding whats wont wrong yatsayide youre youve 17th accepted actual adonai aleph altogether amen angles answer appreciate approach appropriate arrived ashkenazic assumed assumption ate attempt avrava avukah avzayin away bach back based bat bchaim bechananya become ben benachisha berachah berachar besaudat best bet beth better biblical bida bitul biyosei bmisfat breakfast bring broadening broader burans buy case century charlie chobato cites claim class clearly come commentary concept conclude concludes consistently continues credence curious deals dechovato dedicated deemar deh dehovato difficult dilma dispense due duties easiest eaten eating efshalo end engaging enjoy enkoch enough entered entirely ester everyone evinim evionim explaining explains extended extensive fail familiar far fast fasted felt festive festivity finished follow food footnote forbidden found four friday front fulfilled furthermore gaon gave give god grander great haa hachida hadachak hademar hadnt hagaon haigonus hakadosh hala hamudbet happiness happy hapurim haram hashay hasheh hashem hayim heshiv himself holds hovatov ideally ill ilui inappropriately indeed inside interested interesting interjects invited involved italian ive joyous katan ketikina kids laasot laatu lalloyat lashamia late lechat lemor leodam levels light listen longer lthot made maharib maitaama making mandaf mandate maram maran masachet masechet maseich master matter meaning meant medieval megilat meir mention migilah mikram mind miriam mishlah mishloch mishra misleading mistaken misvot morning mornings moshe namely neglecting nicer nidari nishmat nobody opposite part partying partys pasuk per performed performing perhaps pesach piri pointing position poskim presentation presents proofs put question questions rabbanan rabbeinu reason reasoning rebi reception redo referring refuah remarks remembered repeat replay resh respect revert rishonim ruin ruined sadi sadihe sadiheh saif sarah saw seemingly sephardic seudah several shaat shamaim sheachalabala sheachalah sheasaa shelema shem shibuah simant simantaf simantafresh simchat simplest sirkish sitting sleep speak state stated states strength studied study summarize supposed tadihe take talking tehillah tell terideh though three torch torches treated tries turn ultimately unequivocally unideally uproot use used veamen wear whether whole woke work working wouldnt yasayide yatayi yatsayi yisrish yoy",
+ "words": 2467,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
