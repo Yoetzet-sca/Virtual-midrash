@@ -1,0 +1,57 @@
+{
+ "v": 6,
+ "tries": 1,
+ "model": "gemini-3.8-flash",
+ "id": "by:nrbky5exq",
+ "title": "Chovot Halevavot Shaar HaBitachon: The Fourth Condition of Bitachon",
+ "topic": null,
+ "chapters": [
+  {
+   "at": 0,
+   "title": "The Fourth Condition of Bitahon",
+   "about": "Hobot HaLebabot knowing what brings benefit"
+  },
+  {
+   "at": 93,
+   "title": "Trusting Hashem Knows Best",
+   "about": "relying on Hashem knowing what is good"
+  },
+  {
+   "at": 139,
+   "title": "Not Feeling Well Before Holidays",
+   "about": "understanding hard events and shul prayers"
+  },
+  {
+   "at": 192,
+   "title": "Remembering Hashem Knows Better",
+   "about": "accepting what Hashem gives as the best path"
+  }
+ ],
+ "unsupported": [
+  "react",
+  "remembering"
+ ],
+ "claims": [],
+ "summary": "Rabbi Mizrachi teaches the fourth condition of bitahon from Hobot HaLebabot. He explains that trusting Hashem means believing Hashem truly knows what is good for us and what we need. He discusses how to react when not feeling well before holidays or big events by remembering that Hashem knows better than we do.",
+ "subjects": [
+  "Hobot HaLebabot",
+  "Shaar HaBitahon",
+  "Bitahon",
+  "Trust in Hashem",
+  "Fourth condition of trust",
+  "Knowing what is good for a person",
+  "Not feeling well before holidays"
+ ],
+ "questions": [
+  "What is the fourth condition of trust in Hobot HaLebabot?",
+  "Why must we believe someone knows what is good for us before we trust them?",
+  "Why is it hard to fathom that not feeling well before holidays can be good?",
+  "What should a person tell himself when facing an unexpected event?"
+ ],
+ "quality": "good",
+ "terms": "good knows hashem whats better person trust best hard properly sometimes believe dont feel someone big hes btahon choice class course doesnt even forward long must path thank thats therefore understand vah youre able accept afraid allah allows always ben benefit bitachon blood brings cant chobot coming condition crossroad day dewaari difficult donated elias emptive event exactly example fathom feeling fleshly foundational fourth friend getting gives giving god gum gureh happening happens hatah holidays however interest israel khubat laura least levavot level levim life looks maribhahe maryam means meeting mentioned mewviem mind minds moment morning moshe mother need needs neshmat next perfect perplexed point pray pre present proceed reach rely salma seems shabbat shalom shara should shul sick sifat since son starting starts step suck sure tell telling tells though time times toalets todays truly trusting try understands vivian welcome wonderful yourself",
+ "words": 707,
+ "language": "en",
+ "made": "2026-12-27",
+ "by": "deepinfra whisper + gemini-3.8-flash"
+}
