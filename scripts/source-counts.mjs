@@ -1,6 +1,8 @@
 // Prints, for the SCA to look over, how many classes the live app holds for each teacher from each source.
 // Reads the published class list; changes nothing.
 const a = await (await fetch('https://kolsca.com/data/app.json')).json();
+// The older classes are published in a second file.
+try { a.classes.push(...((await (await fetch('https://kolsca.com/data/older.json')).json()).classes || [])); } catch (e) { console.log('older.json: ' + e.message); }
 const T = new Map(a.teachers.map((t) => [t.id, t]));
 const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const NAMES = { yt: 'YouTube', ig: 'Instagram', old: 'Old Virtual Midrash archive', sp: 'Spotify', bh: 'birkathatorah.com', gd: 'Google Drive', by: 'bneiyitzhak.com' };
