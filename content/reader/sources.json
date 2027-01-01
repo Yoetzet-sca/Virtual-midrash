@@ -1,0 +1,10 @@
+{
+  "note": "Which senders in the Reader inbox are shul newsletters, and where in each email the newsletter itself is. Only sources with \"approved\": true may be published; the rest are saved and wait for the SCA's yes.",
+  "sources": [
+    { "id": "by", "name": "Congregation Bnei Yitzhak", "from": "Bnei Yitzhak", "subject": "Shabbat Shalom", "link": "click here to download", "approved": true },
+    { "id": "me", "name": "Mikdash Eliyahu", "from": "Mikdash Eliyahu", "subject": "Shabbat Shalom", "link": "click here for newsletter", "approved": true },
+    { "id": "bt", "name": "Congregation Beth Torah", "from": "Congregation Beth Torah", "subject": "Shabbat Shalom", "link": "shabbat bulletin", "approved": true },
+    { "id": "ah", "name": "Ahaba Ve Ahva", "from": "Ahaba Ve Ahva", "subject": "Shabbat Shalom", "href": "newsletter[^/]*\\.pdf", "approved": true, "fetch": false, "why": "Its file host asks automated readers to stay out, so this one is still read by hand until Ahaba's move to MyShul." },
+    { "id": "ss", "name": "Sephardic Synagogue", "from": "Sephardic Synagogue", "subject": "Shabbat", "inline": true, "approved": false }
+  ]
+}
