@@ -1,0 +1,29 @@
+{
+ "shabbat": "2027-01-02",
+ "built": "2027-01-01T16:43:28+00:00",
+ "sections": [],
+ "closing": [],
+ "held": [],
+ "waiting": [
+  {
+   "name": "Congregation Bnei Yitzhak",
+   "status": "could not be split (gemini-3.6-flash: 402 {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and bi)"
+  },
+  {
+   "name": "Mikdash Eliyahu",
+   "status": "could not be split (gemini-3.6-flash: 402 {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and bi)"
+  },
+  {
+   "name": "Congregation Beth Torah",
+   "status": "could not be split (gemini-3.6-flash: 402 {\n  \"error\": {\n    \"code\": 402,\n    \"message\": \"Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and bi)"
+  },
+  {
+   "name": "Ahaba Ve Ahva",
+   "status": "link found; read by hand"
+  },
+  {
+   "name": "Sephardic Synagogue",
+   "status": "in the email itself"
+  }
+ ]
+}
