@@ -1,12 +1,12 @@
 name: Read the Shabbat Reader inbox
 # Keeps a copy of each week's shul newsletters from the Reader inbox, on the docs-store branch.
-# Reads mail only. Thursday evening and Friday morning, New York time; or by hand.
+# Reads mail only. Ten times between Thursday noon and Friday 11am, New York time; or by hand.
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 0 * * 5'   # Thursday 7:17pm EST
-    - cron: '43 14 * * 5'  # Friday 9:43am EST
-    - cron: '43 17 * * 5'  # Friday 12:43pm EST
+    # New York time, winter (in summer each run is an hour later on the clock): Thursday 12pm, 5pm, 7pm, 8pm, 9pm; Friday 6am, 8am, 9am, 10am, 11am
+    - cron: '3 17,22 * * 4'
+    - cron: '3 0,1,2,11,13,14,15,16 * * 5'
 permissions:
   contents: write
 concurrency: reader-inbox
@@ -16,16 +16,19 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - name: Read the inbox and save the newsletters
+      - name: Read the inbox, save the newsletters and build the draft
         env:
           READER_GMAIL_ADDRESS: ${{ secrets.READER_GMAIL_ADDRESS }}
           READER_GMAIL_APP_PASSWORD: ${{ secrets.READER_GMAIL_APP_PASSWORD }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           git config user.name "Virtual Midrash bot"
           git config user.email "noreply@github.com"
           git fetch -q origin docs-store:docs-store
           git worktree add -q /tmp/docs-store docs-store
           python3 scripts/reader-inbox.py /tmp/docs-store
+          pip install -q pdfplumber
+          python3 scripts/reader-build.py /tmp/docs-store || echo "The draft could not be built this time."
           cd /tmp/docs-store
           git add -A reader
           if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
