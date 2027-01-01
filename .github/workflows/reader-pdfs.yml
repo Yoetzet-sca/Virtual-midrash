@@ -1,0 +1,34 @@
+name: Save this week's newsletter PDFs
+# Run by hand: keeps a copy of the shul newsletters the Shabbat Reader is built from, on the docs-store branch.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "PDF links, separated by spaces"
+        required: true
+permissions:
+  contents: write
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          URLS: ${{ inputs.urls }}
+        run: |
+          git config user.name "Virtual Midrash bot"
+          git config user.email "noreply@github.com"
+          git fetch -q origin docs-store:docs-store
+          git worktree add -q /tmp/docs-store docs-store
+          cd /tmp/docs-store
+          for u in $URLS; do
+            case "$u" in https://*) ;; *) echo "skipped (not https): $u"; continue;; esac
+            name="$(printf '%s' "$u" | sha1sum | cut -c1-12).pdf"
+            curl -fsSL --max-time 60 --max-filesize 20000000 -o "/tmp/$name" -- "$u" || { echo "could not fetch $u"; continue; }
+            if [ "$(head -c 5 "/tmp/$name")" = "%PDF-" ]; then mv "/tmp/$name" "$name"; echo "saved $name"; else echo "not a PDF: $u"; fi
+          done
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -q -m "Newsletters for the Reader: $(git diff --cached --name-only | wc -l) saved"
+          git push -q origin docs-store
