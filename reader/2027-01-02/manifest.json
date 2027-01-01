@@ -1,0 +1,53 @@
+{
+ "shabbat": "2027-01-02",
+ "sources": {
+  "by": {
+   "name": "Congregation Bnei Yitzhak",
+   "approved": true,
+   "subject": "Shabbat Shalom!",
+   "received": "2026-12-31T19:01:27+00:00",
+   "status": "saved",
+   "file": "reader/2027-01-02/by.pdf",
+   "url": "https://f9z.qx7rk2.workers.dev/f/b16a59631e8c4460b6330b3de6efc1c86768d1d3.pdf",
+   "sha1": "c2d0dc49bb24dc5ed63cb6d1020ce7b6311522c5",
+   "bytes": 3949419
+  },
+  "me": {
+   "name": "Mikdash Eliyahu",
+   "approved": true,
+   "subject": "Shabbat Shalom!",
+   "received": "2026-12-31T19:00:51+00:00",
+   "status": "saved",
+   "file": "reader/2027-01-02/me.pdf",
+   "url": "https://pub-8e45651c79d44a4ea20d239de4143204.r2.dev/tjevrf88tvux.pdf",
+   "sha1": "10ee255830b3b016392dc8e48c1cedd93ae728c0",
+   "bytes": 4891315
+  },
+  "bt": {
+   "name": "Congregation Beth Torah",
+   "approved": true,
+   "subject": "Shabbat Shalom from Congregation Beth Torah!",
+   "received": "2027-01-01T14:01:49+00:00",
+   "status": "saved",
+   "file": "reader/2027-01-02/bt.pdf",
+   "url": "https://files.constantcontact.com/703ef816be/97d17844-848e-4cc8-b685-ec0c9c16fcb8.pdf",
+   "sha1": "e8f3d2803db11ac3830d0c8feb0753833f4a1d1b",
+   "bytes": 410863
+  },
+  "ah": {
+   "name": "Ahaba Ve Ahva",
+   "approved": true,
+   "subject": "Shabbat Shalom!",
+   "received": "2026-12-31T23:00:55+00:00",
+   "status": "link found; read by hand",
+   "why": "Its file host asks automated readers to stay out, so this one is still read by hand until Ahaba's move to MyShul."
+  },
+  "ss": {
+   "name": "Sephardic Synagogue",
+   "approved": false,
+   "subject": "Shabbat Shemot January 2, 2027  Candle lighting 4:22 PM Friday Minha\r\n 4:27 PM Updated",
+   "received": "2026-12-30T21:10:35+00:00",
+   "status": "in the email itself"
+  }
+ }
+}
